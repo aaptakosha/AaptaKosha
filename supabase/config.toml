@@ -1,0 +1,19 @@
+# Minimal Supabase CLI config. Run `supabase link --project-ref jabpsmcyyjdfwbditxrx`
+# then `supabase db push` to apply migrations/ to the hosted project.
+project_id = "jabpsmcyyjdfwbditxrx"
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = [
+  "http://localhost:3000/auth/callback",
+  "aaptakosha://auth/callback",
+]
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[auth.external.google]
+enabled = false
+client_id = "env(SUPABASE_AUTH_GOOGLE_CLIENT_ID)"
+secret = "env(SUPABASE_AUTH_GOOGLE_SECRET)"
