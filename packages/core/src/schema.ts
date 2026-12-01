@@ -1,0 +1,423 @@
+/**
+ * Content schema v1 — the single source of truth for every JSON file in
+ * packages/content/data. The validator (packages/content/scripts/validate.ts)
+ * parses each file with these schemas, so the apps can rely on the types.
+ */
+import { z } from "zod";
+
+export const SCHEMA_VERSION = 1 as const;
+
+/** content_id: lowercase, dot/dash separated, e.g. "charaka.sutra.01". */
+export const ContentId = z
+  .string()
+  .regex(/^[a-z0-9]+(?:[.-][a-z0-9]+)*$/, "content_id must be lowercase letters/digits separated by '.' or '-'");
+
+export const ContentKind = z.enum([
+  "samhita_chapter",
+  "curriculum_chapter",
+  "curriculum",
+  "assessment",
+  "flashcard_deck",
+  "study_note",
+  "study_module",
+  "dravya_set",
+  "daily_shloka_set",
+]);
+export type ContentKind = z.infer<typeof ContentKind>;
+
+const Str = z.string().min(1);
+const Unknown = z.record(z.string(), z.unknown());
+
+export const SourceRef = z.strictObject({
+  name: Str,
+  url: z.url().optional(),
+  role: Str.optional(),
+});
+
+// ------------------------------------------------------------------ samhita
+
+export const Tika = z.strictObject({
+  commentary_id: Str,
+  label_hi: Str,
+  text_hi: Str,
+});
+
+export const VerseKind = z.enum(["verse", "half_verse", "prose", "colophon", "editorial", "supplementary"]);
+
+/** One shloka / passage. Reading order inside a chapter is the array order. */
+export const Verse = z.strictObject({
+  verse_id: ContentId,
+  legacy_id: Str.optional(),
+  label: z.string(),
+  kind: VerseKind,
+  section_hi: Str.optional(),
+  /** Original Sanskrit — preserved exactly from the source witness. */
+  sanskrit: Str,
+  /** हिन्दी अनुवाद */
+  anuvad_hi: Str.optional(),
+  /** व्याख्या */
+  vyakhya_hi: Str.optional(),
+  /** टीका layers, in source order */
+  tika: z.array(Tika).optional(),
+  tika_block_ids: z.array(Str).optional(),
+  recitation: z.literal("ncism_explicit").optional(),
+  source_locator: Str.optional(),
+  verification_status: Str.optional(),
+  quality_flags: z.array(Str).optional(),
+});
+export type Verse = z.infer<typeof Verse>;
+
+export const Unit = z.strictObject({
+  unit_id: ContentId,
+  legacy_id: Str.optional(),
+  title_hi: Str,
+  summary_hi: Str.optional(),
+  range: Str.optional(),
+  verse_ids: z.array(ContentId),
+});
+export type Unit = z.infer<typeof Unit>;
+
+export const TikaBlock = z.strictObject({
+  block_id: Str,
+  range: Str.optional(),
+  title_hi: Str.optional(),
+  entries: z.array(Tika),
+  verse_ids: z.array(ContentId),
+  source_locator: Str.optional(),
+});
+export type TikaBlock = z.infer<typeof TikaBlock>;
+
+export const StudyAid = z.strictObject({
+  aid_id: Str,
+  type: Str,
+  title_hi: Str,
+  columns: z.array(z.string()).optional(),
+  rows: z.array(z.array(z.string())).optional(),
+  steps: z.array(z.unknown()).optional(),
+  items: z.array(z.unknown()).optional(),
+  note_hi: Str.optional(),
+  verse_ids: z.array(ContentId).optional(),
+  extra: Unknown.optional(),
+});
+
+export const RangeNote = z.strictObject({
+  range: Str,
+  kind: z.enum(["anuvad", "summary"]),
+  text_hi: Str,
+});
+
+export const SamhitaChapter = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("samhita_chapter"),
+  text_id: z.enum(["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara"]),
+  text_title_hi: Str,
+  section_id: Str,
+  section_title_hi: Str,
+  chapter_no: z.number().int().positive(),
+  title_hi: Str,
+  title_sa: Str.optional(),
+  title_en: Str.optional(),
+  /** full = Hindi anuvad on ≥90% of verses; partial = Sanskrit with partial layers; outline = no verse text yet */
+  completeness: z.enum(["full", "partial", "outline"]),
+  /** Classical formulations: academic study only, never self-treatment advice. */
+  academic_only: z.literal(true).optional(),
+  curriculum_refs: z.array(Str).optional(),
+  sources: z.array(SourceRef),
+  editorial_notes: z.array(Str).optional(),
+  units: z.array(Unit),
+  verses: z.array(Verse),
+  tika_blocks: z.array(TikaBlock).optional(),
+  study_aids: z.array(StudyAid).optional(),
+  range_notes: z.array(RangeNote).optional(),
+  colophon: Str.optional(),
+  study_prompts: z
+    .array(z.strictObject({ type: Str.optional(), topic: Str.optional(), prompt_hi: Str }))
+    .optional(),
+});
+export type SamhitaChapter = z.infer<typeof SamhitaChapter>;
+
+// ------------------------------------------------------- curriculum chapter
+
+export const CurriculumVerse = z.strictObject({
+  verse_id: ContentId,
+  label: Str,
+  sanskrit: Str,
+  meaning_en: Str.optional(),
+  after_label: Str.optional(),
+  note: Str.optional(),
+});
+
+export const CurriculumChapter = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("curriculum_chapter"),
+  curriculum_id: Str,
+  subject_id: Str,
+  paper: Str.optional(),
+  chapter_code: Str,
+  chapter_no: z.number().int().positive(),
+  title_en: Str,
+  text: Str.optional(),
+  status: Str.optional(),
+  scope_note: Str.optional(),
+  source_basis: Unknown.optional(),
+  learning_outcomes: z.array(Str),
+  key_terms: z.array(Str),
+  exam_focus: z.array(Str),
+  sections: z.array(
+    z.strictObject({
+      section_id: Str,
+      title: Str,
+      verse_range: Str.optional(),
+      paragraphs: z.array(z.string()).optional(),
+      focus: Str.optional(),
+    }),
+  ),
+  verses: z.array(CurriculumVerse),
+  supplementary_verses: z.array(CurriculumVerse).optional(),
+  student_support: Unknown.optional(),
+  samhita_ref: ContentId.optional(),
+});
+export type CurriculumChapter = z.infer<typeof CurriculumChapter>;
+
+// ---------------------------------------------------------- curriculum tree
+
+export type CurriculumNode = {
+  node_id: string;
+  node_type: string;
+  code: string;
+  name: string;
+  term?: number;
+  marks?: number;
+  lecture_hours?: number;
+  non_lecture_hours?: number;
+  status: string;
+  source_locator?: string;
+  content_ids?: string[];
+  children?: CurriculumNode[];
+};
+
+export const CurriculumNode: z.ZodType<CurriculumNode> = z.lazy(() =>
+  z.strictObject({
+    node_id: Str,
+    node_type: Str,
+    code: Str,
+    name: Str,
+    term: z.number().optional(),
+    marks: z.number().optional(),
+    lecture_hours: z.number().optional(),
+    non_lecture_hours: z.number().optional(),
+    status: Str,
+    source_locator: Str.optional(),
+    content_ids: z.array(ContentId).optional(),
+    children: z.array(CurriculumNode).optional(),
+  }),
+);
+
+export const Curriculum = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("curriculum"),
+  curriculum_id: Str,
+  version: Str,
+  year: z.number().int().min(1).max(4),
+  title_hi: Str,
+  title_en: Str,
+  source: SourceRef,
+  subjects: z.array(
+    z.strictObject({
+      subject_id: Str,
+      name_en: Str,
+      name_hi: Str.optional(),
+      nodes: z.array(CurriculumNode),
+    }),
+  ),
+});
+export type Curriculum = z.infer<typeof Curriculum>;
+
+// --------------------------------------------------------------- assessment
+
+export const Question = z
+  .strictObject({
+    question_id: ContentId,
+    legacy_id: Str.optional(),
+    prompt_hi: Str,
+    options: z.array(z.strictObject({ option_id: Str, text_hi: Str })).min(2),
+    correct_option_ids: z.array(Str).min(1),
+    explanation_hi: Str.optional(),
+    /** verse_ids / unit_ids / content_ids the question is based on */
+    refs: z.array(Str).optional(),
+    points: z.number().positive(),
+  })
+  .refine((q) => q.correct_option_ids.every((c) => q.options.some((o) => o.option_id === c)), {
+    message: "every correct_option_id must match an option",
+  })
+  .refine((q) => new Set(q.options.map((o) => o.option_id)).size === q.options.length, {
+    message: "option ids must be unique",
+  });
+export type Question = z.infer<typeof Question>;
+
+export const Assessment = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("assessment"),
+  title_hi: Str,
+  subject_id: Str,
+  chapter_ref: ContentId.optional(),
+  mode: Str,
+  status: Str,
+  curriculum_refs: z.array(Str).optional(),
+  questions: z.array(Question).min(1),
+});
+export type Assessment = z.infer<typeof Assessment>;
+
+// -------------------------------------------------------------- flashcards
+
+export const FlashcardDeck = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("flashcard_deck"),
+  title_hi: Str,
+  subject_id: Str.optional(),
+  cards: z
+    .array(z.strictObject({ card_id: ContentId, front: Str, back: Str, source_ref: ContentId.optional() }))
+    .min(1),
+});
+export type FlashcardDeck = z.infer<typeof FlashcardDeck>;
+
+// ------------------------------------------------------------ notes/modules
+
+export const StudyNote = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("study_note"),
+  subject_id: Str.optional(),
+  title: Str,
+  body_md: Str,
+  legacy_path: Str.optional(),
+});
+export type StudyNote = z.infer<typeof StudyNote>;
+
+export const StudyModule = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("study_module"),
+  subject_id: Str,
+  title_hi: Str,
+  subtitle_hi: Str.optional(),
+  terminology_note_hi: Str.optional(),
+  quick_revision: z.array(z.strictObject({ term: Str, meaning: Str })),
+  tables: z.array(z.strictObject({ title: Str, headers: z.array(z.string()), rows: z.array(z.array(z.string())) })),
+  concept_map: z.unknown().optional(),
+  mind_map: z.unknown().optional(),
+  diagram: z.unknown().optional(),
+  exam_zone: z.record(z.string(), z.array(z.string())).optional(),
+  active_recall: z.array(Str).optional(),
+  related: z.record(z.string(), ContentId).optional(),
+});
+export type StudyModule = z.infer<typeof StudyModule>;
+
+// ------------------------------------------------------------------- dravya
+
+export const ReviewStatus = z.enum(["needs_expert_review", "reviewed"]);
+
+export const Dravya = z.strictObject({
+  dravya_id: ContentId,
+  name_sa: Str,
+  name_hi: Str,
+  name_en: Str,
+  botanical_name: Str,
+  family: Str.optional(),
+  rasa: z.array(Str).min(1),
+  guna: z.array(Str).min(1),
+  virya: Str,
+  vipaka: Str,
+  karma: z.array(Str).min(1),
+  useful_part: z.array(Str).optional(),
+  review_status: ReviewStatus,
+  reviewed_by: Str.optional(),
+});
+export type Dravya = z.infer<typeof Dravya>;
+
+export const DravyaSet = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("dravya_set"),
+  title_en: Str,
+  title_hi: Str,
+  review_status: ReviewStatus,
+  disclaimer_en: Str,
+  disclaimer_hi: Str,
+  items: z.array(Dravya).min(1),
+});
+export type DravyaSet = z.infer<typeof DravyaSet>;
+
+// ------------------------------------------------------------ daily shloka
+
+export const DailyShlokaSet = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  content_id: ContentId,
+  kind: z.literal("daily_shloka_set"),
+  selection_note: Str,
+  items: z.array(z.strictObject({ chapter_id: ContentId, verse_id: ContentId })).min(1),
+});
+export type DailyShlokaSet = z.infer<typeof DailyShlokaSet>;
+
+// ----------------------------------------------------------------- registry
+
+export const RegistryEntry = z.strictObject({
+  content_id: ContentId,
+  kind: ContentKind,
+  /** path relative to packages/content/data */
+  path: Str,
+  title: Str.optional(),
+  title_hi: Str.optional(),
+  title_en: Str.optional(),
+  text_id: Str.optional(),
+  section_id: Str.optional(),
+  chapter_no: z.number().int().optional(),
+  chapter_code: Str.optional(),
+  chapter_ref: ContentId.optional(),
+  subject_ids: z.array(Str).optional(),
+  year: z.number().int().optional(),
+  completeness: z.enum(["full", "partial", "outline"]).optional(),
+  question_count: z.number().int().optional(),
+  card_count: z.number().int().optional(),
+  review_status: ReviewStatus.optional(),
+  provenance_path: Str.optional(),
+  order: z.number().int(),
+});
+export type RegistryEntry = z.infer<typeof RegistryEntry>;
+
+export const Registry = z.strictObject({
+  schema_version: z.literal(SCHEMA_VERSION),
+  library_sources: z.unknown().optional(),
+  entries: z.array(RegistryEntry).min(1),
+});
+export type Registry = z.infer<typeof Registry>;
+
+export const SCHEMAS_BY_KIND = {
+  samhita_chapter: SamhitaChapter,
+  curriculum_chapter: CurriculumChapter,
+  curriculum: Curriculum,
+  assessment: Assessment,
+  flashcard_deck: FlashcardDeck,
+  study_note: StudyNote,
+  study_module: StudyModule,
+  dravya_set: DravyaSet,
+  daily_shloka_set: DailyShlokaSet,
+} as const satisfies Record<ContentKind, z.ZodType>;
+
+export type ContentByKind = {
+  samhita_chapter: SamhitaChapter;
+  curriculum_chapter: CurriculumChapter;
+  curriculum: Curriculum;
+  assessment: Assessment;
+  flashcard_deck: FlashcardDeck;
+  study_note: StudyNote;
+  study_module: StudyModule;
+  dravya_set: DravyaSet;
+  daily_shloka_set: DailyShlokaSet;
+};
+export type AnyContent = ContentByKind[ContentKind];

@@ -1,0 +1,133 @@
+/**
+ * ContentRepository: typed, cached access to the content registry. The
+ * loader is injected so the same code works with bundled JSON (mobile,
+ * offline), build-time imports (web) and tests.
+ */
+import type {
+  AnyContent,
+  Assessment,
+  ContentByKind,
+  ContentKind,
+  DailyShlokaSet,
+  FlashcardDeck,
+  Registry,
+  RegistryEntry,
+  SamhitaChapter,
+  Verse,
+} from "./schema";
+import { SCHEMAS_BY_KIND } from "./schema";
+
+export type Loader = (entry: RegistryEntry) => Promise<unknown>;
+
+export type RepositoryOptions = {
+  /** Parse every loaded file with its zod schema (CI already does this; off by default for speed). */
+  validate?: boolean;
+};
+
+export const TEXT_ORDER = ["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara"] as const;
+
+export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
+  charaka: { hi: "चरकसंहिता", en: "Charaka Samhita" },
+  sushruta: { hi: "सुश्रुतसंहिता", en: "Sushruta Samhita" },
+  "ashtanga-hridaya": { hi: "अष्टाङ्गहृदय", en: "Ashtanga Hridaya" },
+  "madhava-nidana": { hi: "माधवनिदान", en: "Madhava Nidana" },
+  sarangadhara: { hi: "शार्ङ्गधरसंहिता", en: "Sharangadhara Samhita" },
+};
+
+export class ContentRepository {
+  readonly registry: Registry;
+  private readonly byId: Map<string, RegistryEntry>;
+  private readonly cache = new Map<string, Promise<AnyContent>>();
+
+  constructor(
+    registry: Registry,
+    private readonly loader: Loader,
+    private readonly options: RepositoryOptions = {},
+  ) {
+    this.registry = registry;
+    this.byId = new Map(registry.entries.map((e) => [e.content_id, e]));
+  }
+
+  entry(contentId: string): RegistryEntry | undefined {
+    return this.byId.get(contentId);
+  }
+
+  has(contentId: string): boolean {
+    return this.byId.has(contentId);
+  }
+
+  list<K extends ContentKind>(kind: K): RegistryEntry[] {
+    return this.registry.entries.filter((e) => e.kind === kind).sort((a, b) => a.order - b.order);
+  }
+
+  listBySubject(subjectId: string, kind?: ContentKind): RegistryEntry[] {
+    return this.registry.entries.filter((e) => e.subject_ids?.includes(subjectId) && (!kind || e.kind === kind));
+  }
+
+  /** Samhita chapters grouped by text, in canonical text order. */
+  samhitaLibrary(): { text_id: string; title: { hi: string; en: string }; chapters: RegistryEntry[] }[] {
+    const chapters = this.list("samhita_chapter");
+    return TEXT_ORDER.map((t) => ({
+      text_id: t,
+      title: TEXT_TITLES[t] ?? { hi: t, en: t },
+      chapters: chapters.filter((c) => c.text_id === t),
+    })).filter((g) => g.chapters.length > 0);
+  }
+
+  async get<K extends ContentKind>(contentId: string, kind?: K): Promise<ContentByKind[K]> {
+    const entry = this.byId.get(contentId);
+    if (!entry) throw new Error(`Unknown content_id: ${contentId}`);
+    if (kind && entry.kind !== kind) throw new Error(`${contentId} is a ${entry.kind}, not a ${kind}`);
+    let p = this.cache.get(contentId);
+    if (!p) {
+      p = this.loader(entry).then((raw) => {
+        const data = (raw as { default?: unknown })?.default ?? raw;
+        if (this.options.validate) return SCHEMAS_BY_KIND[entry.kind].parse(data) as AnyContent;
+        return data as AnyContent;
+      });
+      this.cache.set(contentId, p);
+      p.catch(() => this.cache.delete(contentId));
+    }
+    return p as Promise<ContentByKind[K]>;
+  }
+
+  async getMany<K extends ContentKind>(kind: K, filter?: (e: RegistryEntry) => boolean): Promise<ContentByKind[K][]> {
+    const entries = this.list(kind).filter((e) => !filter || filter(e));
+    return Promise.all(entries.map((e) => this.get(e.content_id, kind)));
+  }
+
+  assessments(subjectIds?: readonly string[]): Promise<Assessment[]> {
+    const wanted = subjectIds?.length ? new Set(subjectIds) : null;
+    return this.getMany("assessment", (e) => !wanted || (e.subject_ids ?? []).some((s) => wanted.has(s)));
+  }
+
+  decks(): Promise<FlashcardDeck[]> {
+    return this.getMany("flashcard_deck");
+  }
+
+  async verse(chapterId: string, verseId: string): Promise<{ chapter: SamhitaChapter; verse: Verse } | undefined> {
+    const chapter = await this.get(chapterId, "samhita_chapter");
+    const verse = chapter.verses.find((v) => v.verse_id === verseId || v.legacy_id === verseId);
+    return verse ? { chapter, verse } : undefined;
+  }
+
+  dailySet(): Promise<DailyShlokaSet> {
+    return this.get("daily-shloka.set", "daily_shloka_set");
+  }
+
+  /** Subjects that have at least one assessment, for "practice by subject". */
+  practiceSubjects(): string[] {
+    const s = new Set<string>();
+    for (const e of this.list("assessment")) for (const id of e.subject_ids ?? []) s.add(id);
+    return [...s];
+  }
+}
+
+/** Chapter id a verse id belongs to (verse ids are "<chapter_id>.<suffix>"). */
+export function chapterIdOfVerse(verseId: string, knownChapterIds: Iterable<string>): string | undefined {
+  let best: string | undefined;
+  for (const id of knownChapterIds) {
+    if (verseId.startsWith(id + ".") && (!best || id.length > best.length)) best = id;
+  }
+  return best;
+}
