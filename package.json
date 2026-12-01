@@ -1,0 +1,34 @@
+{
+  "name": "aaptakosha",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AaptaKosha — a study app for BAMS (Ayurveda) students. Monorepo: Expo Android app, Next.js web app, shared core and content.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaptakosha/AaptaKosha.git"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @aaptakosha/web dev",
+    "dev:mobile": "pnpm --filter @aaptakosha/mobile start",
+    "build:web": "pnpm --filter @aaptakosha/web build",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "lint": "eslint .",
+    "test": "pnpm --filter @aaptakosha/core test",
+    "content:validate": "pnpm --filter @aaptakosha/content validate",
+    "content:generate": "pnpm --filter @aaptakosha/content generate",
+    "ci": "pnpm content:validate && pnpm typecheck && pnpm lint && pnpm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.0.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}
