@@ -1,0 +1,1551 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.purva.07",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "purva",
+  "section_title_hi": "पूर्वखण्ड",
+  "chapter_no": 7,
+  "title_hi": "रोगगणना",
+  "title_sa": "रोगगणना",
+  "title_en": "Rogagaṇanā",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/42-%E0%A4%B6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%A7%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87",
+      "role": "primary printed/annotated witness; pages 98-120; explicitly preserves verse 204 and the Pūrva Khaṇḍa colophon"
+    },
+    {
+      "name": "Sanskrit Wikisource — Pūrva Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
+      "role": "independent Sanskrit witness; cross-check source for the chapter but not treated as complete where extraction is incomplete"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.purva.07.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "रोगगणना और ज्वर-भेद",
+      "range": "1-20",
+      "verse_ids": [
+        "sarangadhara.purva.07.1",
+        "sarangadhara.purva.07.2",
+        "sarangadhara.purva.07.3",
+        "sarangadhara.purva.07.4",
+        "sarangadhara.purva.07.5",
+        "sarangadhara.purva.07.6",
+        "sarangadhara.purva.07.7",
+        "sarangadhara.purva.07.8",
+        "sarangadhara.purva.07.9",
+        "sarangadhara.purva.07.10",
+        "sarangadhara.purva.07.11",
+        "sarangadhara.purva.07.12",
+        "sarangadhara.purva.07.13",
+        "sarangadhara.purva.07.14",
+        "sarangadhara.purva.07.15",
+        "sarangadhara.purva.07.16",
+        "sarangadhara.purva.07.17",
+        "sarangadhara.purva.07.18",
+        "sarangadhara.purva.07.19",
+        "sarangadhara.purva.07.20"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "अतिसार, ग्रहणी, प्रवाहिका और उदररोग",
+      "range": "21-45",
+      "verse_ids": [
+        "sarangadhara.purva.07.21",
+        "sarangadhara.purva.07.22",
+        "sarangadhara.purva.07.23",
+        "sarangadhara.purva.07.24",
+        "sarangadhara.purva.07.25",
+        "sarangadhara.purva.07.26",
+        "sarangadhara.purva.07.27",
+        "sarangadhara.purva.07.28",
+        "sarangadhara.purva.07.29",
+        "sarangadhara.purva.07.30",
+        "sarangadhara.purva.07.31",
+        "sarangadhara.purva.07.32",
+        "sarangadhara.purva.07.33",
+        "sarangadhara.purva.07.34",
+        "sarangadhara.purva.07.35",
+        "sarangadhara.purva.07.36",
+        "sarangadhara.purva.07.37",
+        "sarangadhara.purva.07.38",
+        "sarangadhara.purva.07.39",
+        "sarangadhara.purva.07.40",
+        "sarangadhara.purva.07.41",
+        "sarangadhara.purva.07.42",
+        "sarangadhara.purva.07.43",
+        "sarangadhara.purva.07.44",
+        "sarangadhara.purva.07.45"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "श्वास-कास, क्षय, शोथ और वृद्धि",
+      "range": "46-67",
+      "verse_ids": [
+        "sarangadhara.purva.07.46",
+        "sarangadhara.purva.07.47",
+        "sarangadhara.purva.07.48",
+        "sarangadhara.purva.07.49",
+        "sarangadhara.purva.07.50",
+        "sarangadhara.purva.07.51",
+        "sarangadhara.purva.07.52",
+        "sarangadhara.purva.07.53",
+        "sarangadhara.purva.07.54",
+        "sarangadhara.purva.07.55",
+        "sarangadhara.purva.07.56",
+        "sarangadhara.purva.07.57",
+        "sarangadhara.purva.07.58",
+        "sarangadhara.purva.07.59",
+        "sarangadhara.purva.07.60",
+        "sarangadhara.purva.07.61",
+        "sarangadhara.purva.07.62",
+        "sarangadhara.purva.07.63",
+        "sarangadhara.purva.07.64",
+        "sarangadhara.purva.07.65",
+        "sarangadhara.purva.07.66",
+        "sarangadhara.purva.07.67"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "व्रण और शूक/लिङ्ग रोग",
+      "range": "68-105",
+      "verse_ids": [
+        "sarangadhara.purva.07.68",
+        "sarangadhara.purva.07.69",
+        "sarangadhara.purva.07.70",
+        "sarangadhara.purva.07.71",
+        "sarangadhara.purva.07.72",
+        "sarangadhara.purva.07.73",
+        "sarangadhara.purva.07.74",
+        "sarangadhara.purva.07.75",
+        "sarangadhara.purva.07.76",
+        "sarangadhara.purva.07.77",
+        "sarangadhara.purva.07.78",
+        "sarangadhara.purva.07.79",
+        "sarangadhara.purva.07.80",
+        "sarangadhara.purva.07.81",
+        "sarangadhara.purva.07.82",
+        "sarangadhara.purva.07.83",
+        "sarangadhara.purva.07.84",
+        "sarangadhara.purva.07.85",
+        "sarangadhara.purva.07.86",
+        "sarangadhara.purva.07.87",
+        "sarangadhara.purva.07.88",
+        "sarangadhara.purva.07.89",
+        "sarangadhara.purva.07.90",
+        "sarangadhara.purva.07.91",
+        "sarangadhara.purva.07.92",
+        "sarangadhara.purva.07.93",
+        "sarangadhara.purva.07.94",
+        "sarangadhara.purva.07.95",
+        "sarangadhara.purva.07.96",
+        "sarangadhara.purva.07.97",
+        "sarangadhara.purva.07.98",
+        "sarangadhara.purva.07.99",
+        "sarangadhara.purva.07.100",
+        "sarangadhara.purva.07.101",
+        "sarangadhara.purva.07.102",
+        "sarangadhara.purva.07.103",
+        "sarangadhara.purva.07.104",
+        "sarangadhara.purva.07.105"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "त्वचा, मुख, कर्ण, नासिका और शिरोरोग",
+      "range": "106-145",
+      "verse_ids": [
+        "sarangadhara.purva.07.106",
+        "sarangadhara.purva.07.107",
+        "sarangadhara.purva.07.108",
+        "sarangadhara.purva.07.109",
+        "sarangadhara.purva.07.110",
+        "sarangadhara.purva.07.111",
+        "sarangadhara.purva.07.112",
+        "sarangadhara.purva.07.113",
+        "sarangadhara.purva.07.114",
+        "sarangadhara.purva.07.115",
+        "sarangadhara.purva.07.116",
+        "sarangadhara.purva.07.117",
+        "sarangadhara.purva.07.118",
+        "sarangadhara.purva.07.119",
+        "sarangadhara.purva.07.120",
+        "sarangadhara.purva.07.121",
+        "sarangadhara.purva.07.122",
+        "sarangadhara.purva.07.123",
+        "sarangadhara.purva.07.124",
+        "sarangadhara.purva.07.125",
+        "sarangadhara.purva.07.126",
+        "sarangadhara.purva.07.127",
+        "sarangadhara.purva.07.128",
+        "sarangadhara.purva.07.129",
+        "sarangadhara.purva.07.130",
+        "sarangadhara.purva.07.131",
+        "sarangadhara.purva.07.132",
+        "sarangadhara.purva.07.133",
+        "sarangadhara.purva.07.134",
+        "sarangadhara.purva.07.135",
+        "sarangadhara.purva.07.136",
+        "sarangadhara.purva.07.137",
+        "sarangadhara.purva.07.138",
+        "sarangadhara.purva.07.139",
+        "sarangadhara.purva.07.140",
+        "sarangadhara.purva.07.141",
+        "sarangadhara.purva.07.142",
+        "sarangadhara.purva.07.143",
+        "sarangadhara.purva.07.144",
+        "sarangadhara.purva.07.145"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "नेत्ररोग और तिमिर",
+      "range": "146-176",
+      "verse_ids": [
+        "sarangadhara.purva.07.146",
+        "sarangadhara.purva.07.147",
+        "sarangadhara.purva.07.148",
+        "sarangadhara.purva.07.149",
+        "sarangadhara.purva.07.150",
+        "sarangadhara.purva.07.151",
+        "sarangadhara.purva.07.152",
+        "sarangadhara.purva.07.153",
+        "sarangadhara.purva.07.154",
+        "sarangadhara.purva.07.155",
+        "sarangadhara.purva.07.156",
+        "sarangadhara.purva.07.157",
+        "sarangadhara.purva.07.158",
+        "sarangadhara.purva.07.159",
+        "sarangadhara.purva.07.160",
+        "sarangadhara.purva.07.161",
+        "sarangadhara.purva.07.162",
+        "sarangadhara.purva.07.163",
+        "sarangadhara.purva.07.164",
+        "sarangadhara.purva.07.165",
+        "sarangadhara.purva.07.166",
+        "sarangadhara.purva.07.167",
+        "sarangadhara.purva.07.168",
+        "sarangadhara.purva.07.169",
+        "sarangadhara.purva.07.170",
+        "sarangadhara.purva.07.171",
+        "sarangadhara.purva.07.172",
+        "sarangadhara.purva.07.173",
+        "sarangadhara.purva.07.174",
+        "sarangadhara.purva.07.175",
+        "sarangadhara.purva.07.176"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "योनिकन्द और गर्भरोग",
+      "range": "177-191",
+      "verse_ids": [
+        "sarangadhara.purva.07.177",
+        "sarangadhara.purva.07.178",
+        "sarangadhara.purva.07.179",
+        "sarangadhara.purva.07.180",
+        "sarangadhara.purva.07.181",
+        "sarangadhara.purva.07.182",
+        "sarangadhara.purva.07.183",
+        "sarangadhara.purva.07.184",
+        "sarangadhara.purva.07.185",
+        "sarangadhara.purva.07.186",
+        "sarangadhara.purva.07.187",
+        "sarangadhara.purva.07.188",
+        "sarangadhara.purva.07.189",
+        "sarangadhara.purva.07.190",
+        "sarangadhara.purva.07.191"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.07.unit-08",
+      "legacy_id": "LU8",
+      "title_hi": "अन्य उपद्रव और रोगों की अनन्तता",
+      "range": "192-204",
+      "verse_ids": [
+        "sarangadhara.purva.07.192",
+        "sarangadhara.purva.07.193",
+        "sarangadhara.purva.07.194",
+        "sarangadhara.purva.07.195",
+        "sarangadhara.purva.07.196",
+        "sarangadhara.purva.07.197",
+        "sarangadhara.purva.07.198",
+        "sarangadhara.purva.07.199",
+        "sarangadhara.purva.07.200",
+        "sarangadhara.purva.07.201",
+        "sarangadhara.purva.07.202",
+        "sarangadhara.purva.07.203",
+        "sarangadhara.purva.07.204"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.purva.07.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "पूर्वखण्डम् - सप्तमोऽध्यायः - TransLiteral Foundations TransLiteral A Nonprofit Public Service Initiative. Literature Ancestry Dictionary Prashna Search संस्कृत सूची | संस्कृत स्तोत्र साहित्य | संहिता | शार्ङ्गधर संहिता | पूर्वखण्डम् | सप्तमोऽध्यायः पूर्वखण्डम् प्रथमोऽध्यायः द्वितीयोऽध्यायः तृतीयोऽध्यायः चतुर्थोऽध्यायः पञ्चमोऽध्यायः षष्ठोऽध्यायः सप्तमोऽध्यायः पूर्वखण्डम् - सप्तमोऽध्यायः संहिता हिन्दू धर्मातील पवित्र आणि सर्वोच्च धर्मग्रन्थ वेदांतील मन्त्रांचे खण्ड होत. Tags : Ayurved samhita sanskrit sharangdhar samhita आयुर्वेद शार्ङ्गधर संहिता संस्कृत संहिता रोगगणना Translation - भाषांतर रोगाणां गणना पूर्वं मुनिभिर्या प्रकीर्त्तिता मयाऽत्र प्रोच्यते सैव तद्भेदा बहवो मताः ॥१॥",
+      "vyakhya_hi": "The author states that the previously taught enumeration of diseases is being presented, while acknowledging many subdivisions.",
+      "quality_flags": [
+        "scrape_artifact_suspected"
+      ]
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "ज्वरभेदाः पञ्चविंशतिरुद्दिष्टा ज्वरास्तद्भेद उच्यते पृथग्दोषैस्तथा द्वन्द्वभेदेन त्रिविधः स्मृतः एकश्च सन्निपातेन तद्भेदा बहवः स्मृताः ॥२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "विषमागन्तुज्वरयोर्भेदाः प्रायशः सन्निपातेन पञ्चस्युर्विषमज्वराः सन्ततः सततश्चैव अन्येद्युष्कस्तृतीयकः ॥३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "चातुर्थिकश्च पञ्च्ते कीर्त्तिता विषमज्वराः तथाऽगन्तुज्वरोऽप्येकस्त्रयोदशविधो मतः ॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "अभिचारग्रहावेशशापैरागन्तुकस्त्रिधा श्रमाच्छेदात्क्षताद्दाहाच्चतुर्द्धाघातजो ज्वरः ॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "कामाद्भीतेः शुचो रोषाद्विषादौषधगन्धतः अभिषङ्गज्वराः षट्स्युरेवं ज्वरविनिश्चयः ॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "अतीसारग्रहणीप्रवाहिकाणां भेदाः पृथक्त्रिदोषैः सर्वैश्च शोकादामाद्भयादपि अतीसारः सप्तधा स्याद् ग्रहणी पञ्चधा मता ॥७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "पृथग्दोषैः सन्निपातात्तथा चामेन पञ्चमी प्रवाहिका चतुर्द्धा स्यात्पृथग्दोषैस्तथाऽस्रतः ॥८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "अजीर्णालसयोर्भेदाः अजीर्णं त्रिविधं प्रोक्तं विष्टब्धं वायुना मतम् ॥९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "पित्ताद्विदग्धं विज्ञेयं कफेनामं तदुच्यते विषाजीर्णं रसादेकं दोषैः स्यादलसस्त्रिधा ॥१०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "विषूचीदण्डकालसकविलम्बिकानां भेदाः विषूची त्रिविधा प्रोक्ता दोषैः सा स्यात्पृथक्पृथक् दण्डकालसकश्चैव एकैव स्याद्विलम्बिका ॥११॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "अर्शश्चर्मकीलयोर्भेदाः अर्शांसि षड्विधान्याहुर्वातपित्तकफास्रतः सन्निपाताच्च संसर्गात्तेषां भेदो द्विधा स्मृतः ॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "सहजोत्तरजन्मभ्यां तथा शुष्कार्द्र भेदतः त्रिधैव चर्मकीलानि वातात्पित्तात्कफादपि ॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "कृमिभेदाः एकविंशतिभेदेन कृमयः स्युर्द्विधा च ते बाह्यास्तथाऽभ्यन्तराः स्युस्तेषु यूका बहिश्चराः ॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "लिक्षाश्चान्येऽन्तरचराः कफात्ते हृदयादकाः अन्त्रादा उदरावेष्टाश्चुरवश्च महागुदाः ॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "सुगन्धा दर्भकुसुमास्तथा रक्ताच्च मातरः सौरसा लोमविध्वंसा रोमद्वीपा उदुम्बराः ॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "केशादाश्च तथैवान्ये शकृज्जाता मकेरुकाः लेलिहाश्च सशूलाश्च सौसुरादाः ककेरुकाः ॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "तथाऽन्य कफरक्ताभ्यां संजातः स्नायुकः स्मृतः व्रणस्य कृमयश्चान्ये विषमा बाह्ययोनयः ॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "पाण्डुरोगकामलयोर्भेदाः पाण्डुरोगाश्च पञ्च स्युर्वातपित्तकफैस्त्रिधा त्रिदोषैर्मृत्तिकाभिश्च तथैका कामला स्मृता स्यात्कुम्भकामला चैका तथैकं च हलीमकम् ॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "रक्तपित्तभेदाः रक्तपित्तं त्रिधा प्रोक्तमूर्ध्वगं कफसंभवम् अधोगं मारुतं ज्ञेयं तद्द्वयेन द्विमार्गगम् ॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "कासभेदाः कासाः पञ्च समुद्दिष्टास्ते त्रयः स्युस्त्रिभिर्मलैः उरः क्षताच्चतुर्थः स्यात्क्षयाद्धातोश्च पञ्चमः ॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "क्षयभेदाः क्षयाः पञ्चैव विज्ञेयास्त्रिभिर्दोषैस्त्रयश्च ते चतुर्थः सन्निपातेन पञ्चमः स्यादुरःक्षतात् ॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "शोषभेदाः शोषाः स्युः षट्प्रकारेण स्त्रीप्रसङ्गाच्छुचो व्रणात् अध्वश्रमाच्च व्यायामाद् बार्धक्यादपि जायते ॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "श्वासभेदाः श्वासाश्च पञ्च विज्ञेयाः क्षुद्र ः! स्यात्तमकस्तथा ऊर्ध्वश्वासो महाश्वासच्छिन्नश्वासश्च पञ्चमः ॥२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "हिक्काभेदाः कथिताः पञ्च हिक्कास्तु तास्तु क्षुद्रा ऽन्नजा तथा गम्भीरा यमला चैव महती पञ्चमी तथा ॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "अग्निविकारभेदाः चत्वारोऽग्नेर्विकाराः स्युर्विषमो वातसम्भवः तीक्ष्णः पित्तात्कफान्मन्दो भस्मको वातपित्तयोः ॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "अरोचकभेदाः पञ्चैवारोचका ज्ञेया वातपित्तकफैस्त्रिधा सन्निपातान्मनस्तापात् छर्दिभेदाः छर्दयः सप्तधा मताः ॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "त्रिभिर्दोषैः पृथक्तिस्रः कृमिभिः सन्निपातजः घृणया च तथा स्त्रीणां गर्भाधानाच्च जायते ॥२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "स्वरभेदाः स्वरभेदाः षडेव स्युर्वातपित्तकफैस्त्रयः मेदसा सन्निपातेन क्षयात्षष्ठः प्रकीर्तितः ॥२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "तृष्णाभेदाः तृष्णा च षड्विधा प्रोक्तावातात्पित्तात्कफादपि त्रिदोषैरुपसर्गेण क्षयाद्धातोश्च षष्ठिका ॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "मूर्च्छाभ्रमनिद्रा तन्द्रा संन्यासग्लानि भेदाः मूर्च्छा चतुर्विधा ज्ञेयाः वातपित्तकफैः पृथक् ॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "चतुर्थी सन्निपातेन तथैकश्च भ्रमः स्मृतः निद्रा तन्द्रा च संन्यासो ग्लानिश्चैकैकशः स्मृताः ॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "मदरोगभेदाः मदाः सप्त समाख्याता वातपित्तकफैस्त्रयः त्रिदोषैरसृजा मद्याद्विषादपि स सप्तमः ॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "मदात्ययभेदास्तदवान्तरभेदाश्च मदात्ययश्चतुर्द्धा स्याद्वातपित्तकफादपि त्रिदोषैरपि विज्ञेय एकः परमदस्तथा ॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "पानाजीर्णं तथा चैकं तथैकः पानविभ्रमः पानात्ययस्तथा चैकः दाहभेदाः दाहाः सप्त मतास्तथा ॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "रक्तपित्तात्तथा रक्तात्तृष्णायाः पित्ततस्तथा धातुक्षयान्मर्मघाताद्र क्तपूर्णोदरादपि ॥३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "उन्मादभेदाः उन्मादाः षट् समाख्यातास्त्रिभिर्दोषैस्त्रयश्च ते सन्निपाताद्विषाज्ज्ञेयः षष्ठो दुःखेन चेतसः ॥३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "भूतोन्मादभेदाः भूतोन्मादा विंशतिः स्युस्ते देवाद्दानवादपि गन्धर्वात्किन्नराद्यक्षात्पितृभ्यो गुरुशापतः ॥३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "प्रेताच्च गुह्यकाद् वृद्धात्सिद्धाद्भूतात्पिशाचतः जलाधिदेवतायाश्च नागाच्च ब्रह्मराक्षसात् राक्षसादपि कूष्माण्डात्कृत्या वेतालयोरपि ॥३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "अपस्मारभेदाः अपस्मारश्चतुर्द्धा स्यात्समीरात्पित्ततस्तथा श्लेष्मणोऽपि तृतीयः स्याच्चतुर्थः सन्निपाततः ॥४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "आमवातभेदाः चत्वारश्चामवाताः स्युर्वातपित्तकफैस्त्रिधा चतुर्थः सन्निपातेन शूलभेदाः शूलान्यष्टौ बुधा जगुः ॥४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "पृथगदोषैस्त्रिधा द्वन्द्वभेदेन त्रिविधान्यपि आमेन सप्तमं प्रोक्तं सन्निपातेन चाष्टमम् ॥४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "परिणामशूलभेदाः परिणामभवं शूलमष्टधा परिकीर्त्तितम् मलैर्या शूलसंख्या स्यात्तैरेव परिणामजम् ॥४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "अन्नद्र वजरत्पित्तशूले अन्नद्र वभवं शूलं जरत्पित्तभवं तथा एकैकं गणितं सुज्ञैः उदावर्त्तभेदाः उदावर्त्तास्त्रयोदश ॥४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "एकः क्षुन्निग्रहात्प्रोक्तस्तृष्णारोधाद् द्वितीयकः ॥४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "निद्रा घातात्तृतीयः स्याच्चतुर्थः श्वासनिग्रहात् छर्दिरोधात्पञ्चमः स्यात्षष्ठः क्षवथुनिग्रहात् ॥४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "जृम्भारोधात्सप्तमः स्यादुद्गारग्रहतोऽष्टमः नवमः स्यादश्रुरोधाद्दशमः शुक्रधारणात् ॥४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "मूत्ररोधान्मलस्यापि रोधाद्वातविनिग्रहात् उदावर्त्तास्त्रयश्चैते घोरोपद्र वकारकाः ॥४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "आनाहभेदौ आनाहोद्विविधो ज्ञेय एकः पक्काशयोद्भवः आमाशयोद्भवश्चान्यः प्रत्यानाहः स कथ्यते ॥४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "उरोग्रहहृद्रो गयोर्भेदाः उरोग्रहस्तथा चैको हृद्रो गाः पञ्च कीर्त्तिताः वातादिभिस्त्रयः प्रोक्ताश्चतुर्थः सन्निपाततः पञ्चमः क्रिमिसञ्जातः उदररोगभेदाः तथाऽष्टावुदराणि च ॥५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "वातात्पित्तात्कफात्त्रीणि त्रिदोषेभ्यो जलादपि प्लीह्नः क्षताद्बद्धगुदादष्टमं परिकीर्त्तितम् ॥५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "गुल्मभेदाः गुल्मास्त्वष्टौ समाख्याता वातपित्तकफैस्त्रयः ॥५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "द्वन्द्वभेदास्त्रयः प्रोक्ताः सप्तमः सन्निपाततः रक्तादष्टमकः ख्यातः मूत्राघातभेदाः मूत्राघातास्त्रयोदश ॥५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "वातकुण्डलिका पूर्वा वाताष्ठीला ततः परा वातबस्तिस्तृतीयः स्यान्मूत्रातीतश्चतुर्थकः ॥५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "पञ्चमं मूत्रजठरं षष्ठो मूत्रक्षयः स्मृतः मूत्रोत्सर्गः सप्तमः स्यान्मूत्रग्रन्थिस्तथाऽष्टमः ॥५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "मूत्रशुक्रंतु नवमं विड्घातो दशमः स्मृतः मूत्रसादश्चोष्णवातोबस्तिकुण्डलिका तथा त्रयोऽप्येते मूत्रघाताः पृथग्घोराः प्रकीर्त्तिताः ॥५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "मूत्रकृच्छ्रभेदाः मूत्रकृच्छ्राणि चाष्टौ स्युर्वातपित्तकफैस्त्रिधा ॥५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "सन्निपाताचतुर्थं स्याच्छुक्रकृच्छ्रं च पञ्चमं विट्कृच्छ्रं षष्ठमाख्यातं घातकृच्छ्रं च सप्तमम् अष्टमं चाश्मरीकृच्छ्रं अश्मरीभेदाः चतुर्द्धा चाश्मरी मता ॥५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "वातात्पित्तात्कफाच्छुक्रात् तथा मेहाश्च विंशतिः ॥५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "कफजमेहभेदाः इक्षुमेहः सुरामेहः पिष्टमेहश्च सान्द्र कः शुक्रमेहोदकाख्यौ च लालामेहश्च शीतकः सिकताख्यः शनैर्मेहो दशैते कफसम्भवाः ॥६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "मञ्जिष्ठाख्यो हरिद्रा ख्यो नीलमेहश्च रक्तकः कृष्णमेहः क्षारमेहः षडेते पित्तसम्भवाः ॥६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.62",
+      "label": "62",
+      "kind": "verse",
+      "sanskrit": "पित्तजमेहभेदाः मञ्जिष्ठाख्यो हरिद्रा ख्यो नीलमेहश्च रक्तकः कृष्णमेहः क्षारमेहः षडेते पित्तसम्भवाः ॥६१ वातिकमेहभेदाः हस्तिमेहो वसामेहो मज्जामेहो मधुप्रभः चत्वारो वातजा मेहा इति मेहाश्च विंशतिः ॥६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.63",
+      "label": "63",
+      "kind": "verse",
+      "sanskrit": "सोमरोगप्रमेहपिटिकयोर्भेदः सोमरोगस्तथा चैकः प्रमेहपिटिका दश शराविका कच्छपिका पुत्रिणी विनताऽलजी ॥६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.64",
+      "label": "64",
+      "kind": "verse",
+      "sanskrit": "मसूरिका सर्षपिका जालिनी च विदारिका विद्र धिश्च दशैताः स्युः पिटिका मेहसम्भवाः ॥६४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.65",
+      "label": "65",
+      "kind": "verse",
+      "sanskrit": "मेदोदोषशोथरोगभेदाः मेदो दोषस्तथा चैकः शोथ रोगा नव स्मृताः दोषैः पृथग्द्वयैः सर्वैरभिघाताद्विषादपि ॥६५॥",
+      "vyakhya_hi": "Nine types of śotha are enumerated: individual doṣas, paired doṣas, sannipāta, trauma and poison."
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.66",
+      "label": "66",
+      "kind": "verse",
+      "sanskrit": "वृद्धिरोगभेदाः वृद्धयः सप्त गदिता वातात्पित्तात्कफेन च रक्तेन मेदसा मूत्रादन्त्रवृद्धिश्च सप्तमी ॥६६॥",
+      "vyakhya_hi": "Seven types of vṛddhi are enumerated: vāta, pitta, kapha, rakta, medas, mūtra and antravṛddhi."
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.67",
+      "label": "67",
+      "kind": "verse",
+      "sanskrit": "अण्डवृद्धि गण्डमालिका गण्डालजीरोगाः अण्डवृद्धिस्तथा चैका तथैका गण्डमालिका गण्डालजीति चैका स्याद् ग्रन्थिभेदाः ग्रन्थयो नवधा मताः ॥६७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.68",
+      "label": "68",
+      "kind": "verse",
+      "sanskrit": "त्रिभिर्दोषैस्त्रयो रक्ताच्छिराभिर्मेदसो व्रणात् अस्थ्ना मांसेन नवमः अर्बुदभेदाः षड्विधं स्यात्तथाऽबुदम् ॥६८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.69",
+      "label": "69",
+      "kind": "verse",
+      "sanskrit": "वातात्पित्तात्कफाद्र क्तान्मांसादपि च मेदसः ॥६९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.70",
+      "label": "70",
+      "kind": "verse",
+      "sanskrit": "श्लीपदभेदाः श्लीपदं च त्रिधा प्रोक्तं वातात्पित्तात्कफादपि ॥७०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.71",
+      "label": "71",
+      "kind": "verse",
+      "sanskrit": "विद्र धिः षड्विधः ख्यातो वातपित्तकफैस्त्रयः रक्तात् क्षतात् त्रिदोषैश्च व्रणाः पञ्चदशोदिताः ॥७१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.72",
+      "label": "72",
+      "kind": "verse",
+      "sanskrit": "१ तेषां चतुर्द्धा भेदाः स्युरागन्तुर्देहजस्तथा शुद्धो दुष्टश्च विज्ञेयस्तत्संख्या कथ्यते पृथक् वातव्रणः पित्तजश्च कफजो रक्तजो व्रणः ॥७२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.73",
+      "label": "73",
+      "kind": "verse",
+      "sanskrit": "वातपित्तभवश्चान्यो वातश्लेष्मभवस्तथा तथा पित्तकफाभ्यां च सन्निपातेन चाष्टमः ॥७३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.74",
+      "label": "74",
+      "kind": "verse",
+      "sanskrit": "नवमो वातरक्तेन दशमो रक्तपित्ततः श्लेष्मरक्तभवश्चान्यो वातपित्तासृगुद्भवः ॥७४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.75",
+      "label": "75",
+      "kind": "verse",
+      "sanskrit": "वातश्लेष्मासृगुत्पन्नः पित्तश्लेष्मास्रसंभवः सन्निपातासृगुद्भूत इति पञ्चदश व्रणाः ॥७५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.76",
+      "label": "76",
+      "kind": "verse",
+      "sanskrit": "सद्योव्रणभेदाः सद्योव्रणस्त्वष्टधा स्यादविकॢप्तविलम्बितौ छिन्नभिन्नप्रचलिता घृष्टविद्धनिपातिताः ॥७६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.77",
+      "label": "77",
+      "kind": "verse",
+      "sanskrit": "कोष्ठभेदभेदौ कोष्ठभेदो द्विधा प्रोक्तश्छिन्नान्त्रो निःसृतान्त्रकः ॥७७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.78",
+      "label": "78",
+      "kind": "verse",
+      "sanskrit": "अस्थिभङ्गभेदाः अस्थिभङ्गोऽष्टधा प्रोक्तो भग्नपृष्ठविदारितौ विवर्त्तितश्च विश्लिष्टस्तिर्यक्क्षिप्तस्त्वधोगतः ऊर्ध्वगः संधिभग्नश्च वह्निदग्धभेदाः वह्निदग्धश्चतुर्विधः ॥७८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.79",
+      "label": "79",
+      "kind": "verse",
+      "sanskrit": "प्लुष्टो विदग्धो दुर्दग्धः सम्यग्दग्धः प्रकीर्त्तितः ॥७९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.80",
+      "label": "80",
+      "kind": "verse",
+      "sanskrit": "नाडीव्रणभेदाः नाड्यः पञ्च समाख्याता वातपित्तकफैस्त्रिधा त्रिदोषैरपि शल्येन भगन्दरभेदाः तथाऽष्टौ स्युर्भगन्दराः ॥८०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.81",
+      "label": "81",
+      "kind": "verse",
+      "sanskrit": "शतपोनस्तु पवनादुष्ट्रग्रीवश्च पित्ततः परिस्रावो कफाज्ज्ञेय ऋजुर्वातकफोद्भवः ॥८१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.82",
+      "label": "82",
+      "kind": "verse",
+      "sanskrit": "परिक्षेपी मरुत्पित्तादर्शोजः कफपित्ततः आगन्तुजातश्चोन्मार्गी शङ्खावर्तस्त्रिदोषजः ॥८२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.83",
+      "label": "83",
+      "kind": "verse",
+      "sanskrit": "उपदंशभेदाः मेढ्रे पञ्चोपदंशाः स्युर्वातपित्तकफैस्त्रिधा सन्निपातेन रक्ताच्च शूकामयभेदाः मेढ्रे शूकामयास्तथा चतुर्विंशतिराख्याता लिङ्गार्शो ग्रथितं तथा ॥८३॥",
+      "vyakhya_hi": "The chapter continues with a numbered catalogue of penile/urogenital disorders."
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.84",
+      "label": "84",
+      "kind": "verse",
+      "sanskrit": "निवृत्तमवमन्थश्च मृदितं शतपोनकः अष्ठीलिका सर्षपिका त्वक्पाकश्चावपाटिका ॥८४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.85",
+      "label": "85",
+      "kind": "verse",
+      "sanskrit": "मांसपाकः स्पर्शहानिर्निरुद्धमणिरुत्तमा मांसार्बुदं पुष्करिका संमूढपिडिकाऽलजी ॥८५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.86",
+      "label": "86",
+      "kind": "verse",
+      "sanskrit": "रक्तार्बुदं विद्र धिश्च कुम्भिकातिलकालकः निरुद्धप्रकशः प्रोक्तस्तथैव परिवर्त्तिका ॥८६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.87",
+      "label": "87",
+      "kind": "verse",
+      "sanskrit": "कुष्ठभेदाः कुष्ठान्यष्टादशोक्तानि वातात् कापालिकं भवेत् पित्तेनोदुम्बरं प्रोक्तं कफान्मण्डलचर्चिके ॥८७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.88",
+      "label": "88",
+      "kind": "verse",
+      "sanskrit": "मरुत्पित्तादृष्यजिह्वं श्लेष्मवाताद्विपादिका तथा सिध्मैककुष्ठं च किटिभं चालसं तथा ॥८८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.89",
+      "label": "89",
+      "kind": "verse",
+      "sanskrit": "कफपित्तात् पुनर्दद्रुः पामा विस्फोटकं तथा महाकुष्ठं चर्मदलं पुण्डरीकं शतारुकम् ॥८९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.90",
+      "label": "90",
+      "kind": "verse",
+      "sanskrit": "त्रिदोषैः काकणं ज्ञेयं तथाऽन्यच्छिवत्रसंज्ञितम् तथा वातेन पित्तेन श्लेष्मणा च त्रिधा भवेत् ॥९०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.91",
+      "label": "91",
+      "kind": "verse",
+      "sanskrit": "क्षुद्र रोगभेदाः क्षुद्र रोगाः षष्टिसंख्यास्तेष्वादौ शर्करार्बुदम् इन्द्र वृद्धा पनसिका विवृताऽन्धालजी तथा ॥९१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.92",
+      "label": "92",
+      "kind": "verse",
+      "sanskrit": "वराहदंष्ट्रो वल्मीकं कच्छपी तिलकालकः गर्दभी रकसा चैव यवप्रख्या विदारिका ॥९२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.93",
+      "label": "93",
+      "kind": "verse",
+      "sanskrit": "कदरं मषकश्चैव नीलिका जालगर्दभः इरिवेल्ली जतुमणिर्गुदभ्रंशोऽग्निरोहिणी ॥९३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.94",
+      "label": "94",
+      "kind": "verse",
+      "sanskrit": "सन्निरुद्धगुदः कोठः कुनखोऽनुशयी तथा पद्मिनीकण्टकश्चिप्पमलसो मुखदूषिका ॥९४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.95",
+      "label": "95",
+      "kind": "verse",
+      "sanskrit": "कक्षावृषणकच्छूश्च गन्धः पाषाणगर्दभः राजिका च तथा व्यङ्गश्चतुर्द्धा परिकीर्त्तितः ॥९५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.96",
+      "label": "96",
+      "kind": "verse",
+      "sanskrit": "वातात्पित्तात्कफाद्र क्तादित्युक्तं व्यङ्गलक्षणम् विस्फोटाः क्षुद्र रोगेषु तेऽष्टधा परिकीर्त्तिताः ॥९६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.97",
+      "label": "97",
+      "kind": "verse",
+      "sanskrit": "पृथग्दोषैस्त्रयो द्वन्द्बैस्त्रिविधः सप्तमोऽसृजः अष्टमः सन्निपातेन क्षुद्र रुक्षु मसूरिका ॥९७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.98",
+      "label": "98",
+      "kind": "verse",
+      "sanskrit": "चतुर्दशप्रकारेण त्रिभिर्दोषैस्त्रिधा च सा द्वन्द्वजा विविधा प्रोक्ता सन्निपातेन सप्तमी ॥९८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.99",
+      "label": "99",
+      "kind": "verse",
+      "sanskrit": "अष्टमी त्वग्गता ज्ञेया नवमी रक्तजा स्मृता दशमी मांससञ्जाता चतस्रोऽन्याश्च दुस्तराः मेदोऽस्थिमज्जाशुक्रस्थाः क्षुद्र रोगा इतीरिताः ॥९९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.100",
+      "label": "100",
+      "kind": "verse",
+      "sanskrit": "विसर्पभेदाः विसर्परोगो नवधा वातपित्तकफैस्त्रिधा ॥१००॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.101",
+      "label": "101",
+      "kind": "verse",
+      "sanskrit": "त्रिधा स द्वन्द्वभेदेन सन्निपातेन सप्तमः अष्टमो वह्निदाहेन नवमश्चाभिघातजः ॥१०१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.102",
+      "label": "102",
+      "kind": "verse",
+      "sanskrit": "उदर्दशीतपित्तामयौ तथैकः श्लेष्मपित्ताभ्यामुदर्दः परिकीर्त्तितः वातपित्तेन चैकस्तु शीतपित्तामयः स्मृतः ॥१०२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.103",
+      "label": "103",
+      "kind": "verse",
+      "sanskrit": "अम्लपित्तभेदाः अम्लपित्तं त्रिधा प्रोक्तं वातेन श्लेष्मणा तथा तृतीयं श्लेष्मवाताभ्याम् वातरक्तभेदाः वातरक्तं तथाऽष्टधा ॥१०३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.104",
+      "label": "104",
+      "kind": "verse",
+      "sanskrit": "वाताधिक्येन पित्ताच्च कफाद्दोषत्रयेण च रक्ताधिक्येन दोषाणां द्वन्द्वेन त्रिविधः स्मृतः ॥१०४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.105",
+      "label": "105",
+      "kind": "verse",
+      "sanskrit": "वातरोगभेदाः अशीतिर्वातजा रोगाः कथ्यन्ते मुनिभाषिताः आक्षेपको हनुस्तम्भ ऊरुस्तम्भः शिरोग्रहः ॥१०५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.106",
+      "label": "106",
+      "kind": "verse",
+      "sanskrit": "बाह्यायामोऽन्तरायामः पार्श्वशूलं कटिग्रहः दण्डापतानकः खल्ली जिह्वास्तम्भस्तथाऽदितम् ॥१०६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.107",
+      "label": "107",
+      "kind": "verse",
+      "sanskrit": "पक्षाघातः क्रोष्टुशीर्षो मन्यास्तम्भश्च पङ्गुता कलायखञ्जता तूनी प्रतितूनी च खञ्जता ॥१०७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.108",
+      "label": "108",
+      "kind": "verse",
+      "sanskrit": "पादहर्षो गृध्रसी च विश्वाची चापबाहुकः अपतानो व्रणायामो वातकण्टोऽपतन्त्रकः ॥१०८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.109",
+      "label": "109",
+      "kind": "verse",
+      "sanskrit": "अङ्गभेदोऽङ्गशोषश्च मिन्मिनत्वं च गद्गदः प्रत्यष्ठीलाऽष्ठीलिका च वामनत्वं च कुब्जता ॥१०९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.110",
+      "label": "110",
+      "kind": "verse",
+      "sanskrit": "अङ्गपीडाऽङ्गशूलं च संकोचस्तम्भरूक्षताः अङ्गभङ्गोऽङ्गविभ्रंशो विड्ग्रहो बद्धविट्कता ॥११०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.111",
+      "label": "111",
+      "kind": "verse",
+      "sanskrit": "अङ्गपीडाऽङ्गशूलं च संकोचस्तम्भरूक्षताः अङ्गभङ्गोऽङ्गविभ्रंशो विड्ग्रहो बद्धविट्कता ॥११० मूकत्वमतिजृम्भा स्यादत्युद्गारोऽन्त्रकूजनम् वातप्रवृत्तिः स्फुरणं शिराणां पूरणं तथा ॥१११॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.112",
+      "label": "112",
+      "kind": "verse",
+      "sanskrit": "कम्पः कार्श्यं श्यावता च प्रलापः क्षिप्रमूत्रता निद्रा नाशः स्वेदनाशो दुर्बलत्वं बलक्षयः ॥११२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.113",
+      "label": "113",
+      "kind": "verse",
+      "sanskrit": "अतिप्रवृत्तिः शुक्रस्य कार्श्यं नाशश्च रेतसः अनवस्थितचित्तत्वं काठिन्यं विरसास्यता ॥११३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.114",
+      "label": "114",
+      "kind": "verse",
+      "sanskrit": "कषायवक्त्रताऽध्मानं प्रत्याध्मानं च शीतता रोमहर्षश्च भीरुत्वं तोदः कण्डू रसाज्ञता शब्दाज्ञता प्रसुप्तिश्च गन्धाज्ञत्वं दृशः क्षयः ॥११४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.115",
+      "label": "115",
+      "kind": "verse",
+      "sanskrit": "पित्तरोगभेदाः अथ पित्तभवा रोगाश्चत्वारिंशदिहोदिताः ॥११५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.116",
+      "label": "116",
+      "kind": "verse",
+      "sanskrit": "धूम्रोद्गारो विदाहः स्यादुष्णाङ्गत्वं मतिभ्रमः कान्तिहानिः कण्ठशोषो मुखशोषोऽल्पशुक्रता ॥११६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.117",
+      "label": "117",
+      "kind": "verse",
+      "sanskrit": "तिक्तास्यताऽम्लवक्त्रत्वं स्वेदस्रावोऽङ्गपाकता क्लमो हरितवर्णत्वमतृप्तिः पीतगात्रता ॥११७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.118",
+      "label": "118",
+      "kind": "verse",
+      "sanskrit": "रक्तस्रावोऽङ्गदरणं लोहगन्धास्यता तथा दौर्गन्ध्यं पीतमूत्रत्वमरतिः पीतविट्कता ॥११८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.119",
+      "label": "119",
+      "kind": "verse",
+      "sanskrit": "पीतावलोकनं पीतनेत्रता पीतदन्तता शीतेच्छा पीतनखता तेजोद्वेषोऽल्पनिद्र ता ॥११९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.120",
+      "label": "120",
+      "kind": "verse",
+      "sanskrit": "कोपश्च गात्रसादश्च भिन्नविट्कत्वमन्धता उष्णोच्छ्वासत्वमुष्णत्वं मूत्रस्य च मलस्य च ॥१२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.121",
+      "label": "121",
+      "kind": "verse",
+      "sanskrit": "तमसो दर्शनं पीतमण्डलानां च दर्शनम् निःसहत्वं च पित्तस्य चत्वारिंशद्रुजः स्मृताः ॥१२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.122",
+      "label": "122",
+      "kind": "verse",
+      "sanskrit": "कफरोगभेदाः कफस्य विंशतिः प्रोक्ता रोगास्तन्द्रा ऽतिनिद्र ता गौरवं मुखमाधुर्यं मुखलेपः प्रसेकता ॥१२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.123",
+      "label": "123",
+      "kind": "verse",
+      "sanskrit": "श्वेतावलोकनं श्वेतविट्कत्वं श्वेतमूत्रता श्वेताङ्गवर्णता शैत्यमुष्णेच्छा तिक्तकामिता ॥१२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.124",
+      "label": "124",
+      "kind": "verse",
+      "sanskrit": "मलाधिक्यं च शुक्रस्य बाहुल्यं बहुमूत्रता आलस्यं मन्दबुद्धित्वं तृप्तिर्घर्घरवाक्यता अचैतन्यं च गदिता विंशतिः श्लेष्मजा गदाः ॥१२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.125",
+      "label": "125",
+      "kind": "verse",
+      "sanskrit": "रक्तरोगभेदाः रक्तस्य च दश प्रोक्ता व्याधयस्तेषु गौरवम् ॥१२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.126",
+      "label": "126",
+      "kind": "verse",
+      "sanskrit": "रक्तमण्डलता रक्तनेत्रत्वं रक्तमूत्रता रक्तनिष्ठीवनं रक्तपिटिकानां च दर्शनम् औष्ण्यं च पूतिगन्धित्वं पीडा पाकश्च जायते ॥१२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.127",
+      "label": "127",
+      "kind": "verse",
+      "sanskrit": "मुखरोगभेदाः चतुःसप्ततिसंख्याका मुखरोगास्तथोदिताः ॥१२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.128",
+      "label": "128",
+      "kind": "verse",
+      "sanskrit": "ओष्ठरोगभेदाः तेष्वोष्ठरोगा गणिता एकादशमिता बुधैः वातपित्तकफैस्त्रेधा त्रिदोषैरसृजा तथा ॥१२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.129",
+      "label": "129",
+      "kind": "verse",
+      "sanskrit": "क्षतान्मांसार्बुदं चैव खण्डोष्ठं च जलार्बुदम् मेदोऽबुदं चार्बुदं च रोगा एकादशौष्ठजाः ॥१२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.130",
+      "label": "130",
+      "kind": "verse",
+      "sanskrit": "दन्तरोगभेदाः दन्तरोगा दशाख्याता दालनः कृमिदन्तकः दन्तहर्षः करालश्च दन्तचालश्च शर्करा अधिदन्तः श्यावदन्तो दन्तभेदः कपालिका ॥१३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.131",
+      "label": "131",
+      "kind": "verse",
+      "sanskrit": "दन्तमूलरोगभेदाः तथा त्रयोदशमिता दन्तमूलामयाः स्मृताः ॥१३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.132",
+      "label": "132",
+      "kind": "verse",
+      "sanskrit": "शीतादोपकुशौ द्वौ तु दन्तविद्र धिपुप्पुटौ अधिमांसो विदर्भश्च महासौषिरसौषिरौ ॥१३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.133",
+      "label": "133",
+      "kind": "verse",
+      "sanskrit": "तेष्वेव गतयः पञ्च वातात्पित्तात्कफादपि सन्निपाताद् गतिश्चान्या रक्तनाडी च पञ्चमी ॥१३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.134",
+      "label": "134",
+      "kind": "verse",
+      "sanskrit": "जिह्वारोगभेदाः तथा जिह्वाऽमयाः षट् स्युर्वातपित्तकफैस्त्रिधा अलासश्च चतुर्थः स्यादधिजिह्वश्च पञ्चमः ॥१३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.135",
+      "label": "135",
+      "kind": "verse",
+      "sanskrit": "षष्ठश्चैवोजपजिह्वः स्यात् तालुरोगभेदाः तथाऽष्टौ तालुजा गदाः ॥१३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.136",
+      "label": "136",
+      "kind": "verse",
+      "sanskrit": "अर्बुदं तालुपिटिका कच्छपी तालुसंहतिः गलशुण्डी तालुशोषस्तालुपाकश्च पुप्पुटः ॥१३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.137",
+      "label": "137",
+      "kind": "verse",
+      "sanskrit": "गलरोगभेदाः गलरोगास्तथा ख्याता अष्टादशमिता बुधैः वातरोहिणिका पूर्वं द्वितीया पित्तरोहिणी कफरोहिणिका प्रोक्ता त्रिदोषैरपि रोहिणी ॥१३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.138",
+      "label": "138",
+      "kind": "verse",
+      "sanskrit": "मेदोरोहिणिका वृन्दो गलौघो गलविद्र धिः स्वरहा तुण्डिकेरी च शतघ्नी शालुकोऽबुदम् ॥१३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.139",
+      "label": "139",
+      "kind": "verse",
+      "sanskrit": "गलायुर्वलयश्चापि वाताद् गण्डः कफात्तथा मेदोगण्डस्तथैव स्यादित्यष्टादश कण्ठजाः ॥१३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.140",
+      "label": "140",
+      "kind": "verse",
+      "sanskrit": "मुखान्तर्गतरोगभेदाः मुखान्तःसम्भवा रोगा अष्टौ ख्याता महर्षिभिः मुखपाको भवेद्वातात्पित्तात्तद्वत्कफादपि ॥१४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.141",
+      "label": "141",
+      "kind": "verse",
+      "sanskrit": "रक्ताच्च सन्निपाताच्च पूत्यास्योर्ध्वगुदावपि अर्बुदं चेति मुखजाश्चतुः सप्ततिरामयाः ॥१४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.142",
+      "label": "142",
+      "kind": "verse",
+      "sanskrit": "कर्णरोगभेदाः कर्णरोगाः समाख्याता अष्टादशमिता बुधैः वातात्पित्तात्कफाद्र क्तात्सन्निपाताच्च विद्र धिः ॥१४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.143",
+      "label": "143",
+      "kind": "verse",
+      "sanskrit": "शोथोऽबुदं पूतिकर्णः कर्णार्शः कर्णहल्लिका बाधिर्यं तन्त्रिका कण्डूः शष्कुली कृमिकर्णकः कर्णनादः प्रतीनाह इत्यष्टादश कर्णजाः ॥१४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.144",
+      "label": "144",
+      "kind": "verse",
+      "sanskrit": "कर्णपालीरोगभेदाः कर्णपालीसमुद्भूता रोगाः सप्त इहोदिताः ॥१४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.145",
+      "label": "145",
+      "kind": "verse",
+      "sanskrit": "उत्पातः पालिशोषश्च विदारी दुःखवर्द्धनः परिपोटश्च लेही च पिप्पली चेति संस्मृतः ॥१४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.146",
+      "label": "146",
+      "kind": "verse",
+      "sanskrit": "कर्णमूलरोगभेदाः कर्णमूलामयाः पञ्च वातात्पित्तात्कफादपि सन्निपाताच्च रक्ताच्च नासारोगभेदाः तथा नासाभवा गदाः ॥१४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.147",
+      "label": "147",
+      "kind": "verse",
+      "sanskrit": "अष्टादशैव संख्याताः प्रतिश्यायस्तु तेष्वपि वातात्पित्तात्कफाद्र क्तात्सन्निपातेन पञ्चमः ॥१४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.148",
+      "label": "148",
+      "kind": "verse",
+      "sanskrit": "अपीनसः पूतिनासो नासाऽशो भ्रंशथुः क्षवः नासाऽनाहः पूतिरक्तमर्बुदं दुष्टपीनसम् नासाशोषो घ्राणपाकः पूयस्रावश्च दीप्तकः ॥१४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.149",
+      "label": "149",
+      "kind": "verse",
+      "sanskrit": "शिरोरोगभेदाः तथा दश शिरोरोगा वातेनार्द्धावभेदकः शिरस्तापश्च वातेन पित्तपीडा तृतीयका ॥१४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.150",
+      "label": "150",
+      "kind": "verse",
+      "sanskrit": "चतुर्थी कफजा पीडा रक्तजा सन्निपातजा सूर्यावर्त्ताच्छिरः कम्पात्क्रिमिभिः शङ्खकेन च ॥१५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.151",
+      "label": "151",
+      "kind": "verse",
+      "sanskrit": "तथा कपालरोगाः स्युर्नव तेषूपशीर्षकम् ॥१५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.152",
+      "label": "152",
+      "kind": "verse",
+      "sanskrit": "कपालरोगभेदाः तथा कपालरोगाः स्युर्नव तेषूपशीर्षकम् अरुंषिका विद्र धिश्च दारुणं पिटिकाऽबुदम् इन्द्र लुप्तं च खलितं पलितं चेति ते नव ॥१५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.153",
+      "label": "153",
+      "kind": "verse",
+      "sanskrit": "नेत्ररोगभेदास्तत्रादौ वर्त्मरोगभेदाः तथा नेत्रभवाः ख्याताश्चतुर्नवतिरामयाः तेषु वर्त्मगदाः प्रोक्ताश्चतुर्विंशतिसंज्ञकाः ॥१५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.154",
+      "label": "154",
+      "kind": "verse",
+      "sanskrit": "कृच्छ्रोन्मीलः पक्ष्मपातः कफोत्क्लिष्टश्च लोहितः अरुङ्निमेषः कथितो रक्तोत्क्लिष्टः कुकूणकः ॥१५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.155",
+      "label": "155",
+      "kind": "verse",
+      "sanskrit": "पक्ष्मार्शः पक्ष्मरोधश्च पित्तोत्क्लिष्टश्च पोथकी क्लिष्टवर्त्मा च बहलः पक्ष्मोत्सङ्गस्तथाऽबुदम् ॥१५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.156",
+      "label": "156",
+      "kind": "verse",
+      "sanskrit": "कुम्भिका सिकतावर्त्म लगणोऽञ्जननामिका कर्दमः श्याववर्त्मा च बिसवर्त्मा तथाऽलजी उत्क्लिष्टवर्त्मेति गदाः प्रोक्ता वर्त्मसमुद्भवाः ॥१५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.157",
+      "label": "157",
+      "kind": "verse",
+      "sanskrit": "नेत्रसन्धिरोगभेदाः नेत्रसन्धिसमुद्भूता नव रोगाः प्रकीर्त्तिताः जलस्रावः कफस्रावो रक्तस्रावश्च पर्वणी ॥१५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.158",
+      "label": "158",
+      "kind": "verse",
+      "sanskrit": "पूयस्रावः क्रिमिग्रन्थिरुपनाहस्तथाऽलजी पूयालस इति प्रोक्ता रोगा नयनसन्धिजाः ॥१५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.159",
+      "label": "159",
+      "kind": "verse",
+      "sanskrit": "नेत्रशुक्लगतरोगभेदाः तथा शुक्लगता रोगा बुधैः प्रोक्तास्त्रयोदश ॥१५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.160",
+      "label": "160",
+      "kind": "verse",
+      "sanskrit": "शिरोत्पातः शिराहर्षः शिराजालं च शुक्तिका शुक्लार्म चाधिमांसार्म प्रस्तार्यर्म च पिष्टकः ॥१६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.161",
+      "label": "161",
+      "kind": "verse",
+      "sanskrit": "शिराजपिटिका चैव कफग्रथितकोऽजुनः स्नाय्वर्म शोणितार्म स्यादिति शुक्लगता गदाः ॥१६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.162",
+      "label": "162",
+      "kind": "verse",
+      "sanskrit": "नेत्रकृष्णगतरोगभेदाः तथा कृष्णसमुद्भूताः पञ्च रोगाः प्रकीर्तिताः शुद्धशुक्रं शिराशुक्रं क्षतशुक्रं तथाऽजका शिरासङ्गश्च सर्वेऽपि प्रोक्ताः कृष्णगता गदाः ॥१६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.163",
+      "label": "163",
+      "kind": "verse",
+      "sanskrit": "काचरोगभेदाः काचं तु षड्विधं ज्ञेयं वातात्पित्तात्कफादपि सन्निपाताच्च रक्ताच्च षष्ठं संसर्गसम्भवम् ॥१६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.164",
+      "label": "164",
+      "kind": "verse",
+      "sanskrit": "तिमिररोगभेदाः तिमिराणि षडेव स्युर्वातपित्तकफैस्त्रिधा संसर्गेण च रक्तेन षष्ठं स्यात्सन्निपाततः ॥१६४॥",
+      "vyakhya_hi": "Six types of timira are enumerated in the printed witness."
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.165",
+      "label": "165",
+      "kind": "verse",
+      "sanskrit": "लिङ्गनाशरोगभेदाः लिङ्गनाशः सप्तधा स्याद्वातात्पित्तात्कफेन च त्रिदोषैरुपसर्गेण संसर्गेणासृजा तथा ॥१६५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.166",
+      "label": "166",
+      "kind": "verse",
+      "sanskrit": "दृष्टिमण्डलरोगभेदाः अष्टधा दृष्टिरोगाः स्युस्तेषु पित्तविदग्धकम् अम्लपित्तविदग्धं च तथैवोष्णविदग्धकम् ॥१६६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.167",
+      "label": "167",
+      "kind": "verse",
+      "sanskrit": "नकुलान्ध्यं धूसरान्ध्यं रात्र्! यान्ध्यं ह्र्रस्वदृष्टिकः गम्भीरदृष्टिरित्येते रोगा दृष्टिगता मताः ॥१६७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.168",
+      "label": "168",
+      "kind": "verse",
+      "sanskrit": "अभिष्यन्दरोगभेदाः अभिष्यन्दाश्च चत्वारो रक्ताद्दोषैस्त्रिभिस्तथा ॥१६८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.169",
+      "label": "169",
+      "kind": "verse",
+      "sanskrit": "अधिमन्थरोगभेदाः चत्वारश्चाधिमन्थाः स्युर्वातपित्तकफास्रतः ॥१६९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.170",
+      "label": "170",
+      "kind": "verse",
+      "sanskrit": "सर्वाक्षिरोगभेदाः सर्वाक्षिरोगाश्चाष्टौ स्युस्तेषु वातविपर्ययः अल्पशोफोऽन्यतोवातस्तथा पाकात्ययः स्मृतः शुष्काक्षिपाकश्च तथा शोफोऽध्युषित एव च हताधिमन्थ इत्येते रोगाः सर्वाक्षिसम्भवाः ॥१७०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.171",
+      "label": "171",
+      "kind": "verse",
+      "sanskrit": "पुंस्त्वरोगभेदाः पुंस्त्वदोषास्तु पञ्चैव प्रोक्तास्तत्रेर्ष्यकः स्मृतः आसेक्यश्चैव कुम्भीकः सुगन्धिः षण्ढसंज्ञकः ॥१७१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.172",
+      "label": "172",
+      "kind": "verse",
+      "sanskrit": "शुक्रदोषभेदाः शुक्रदोषास्तथाऽष्टौ स्युर्वातात्पित्तात्कफेन च कुणपं श्लेष्मवाताभ्यां पूयाभं श्लेष्मपित्ततः ॥१७२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.173",
+      "label": "173",
+      "kind": "verse",
+      "sanskrit": "क्षीणं च वातपित्ताभ्यां ग्रन्थिलं श्लेष्मवाततः मलाभं सन्निपाताच्च शुक्रदोषा इतीरिताः ॥१७३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.174",
+      "label": "174",
+      "kind": "verse",
+      "sanskrit": "अथ स्त्रीरोगनामानि तत्रार्त्तवदोषभेदाः अथ स्त्रीरोगनामानि प्रोच्यन्ते पूर्वशास्त्रतः ॥१७४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.175",
+      "label": "175",
+      "kind": "verse",
+      "sanskrit": "अष्टावार्त्तवदोषाः स्युर्वातपित्तकफैस्त्रिधा पूयाभं कुणपं ग्रन्थिं क्षीणं मलसमं तथा ॥१७५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.176",
+      "label": "176",
+      "kind": "verse",
+      "sanskrit": "रक्तप्रदरभेदाः तथा च रक्तप्रदरं चतुर्विधमुदाहृतम् वातपित्तकफैस्त्रेधा चतुर्थं सन्निपाततः ॥१७६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.177",
+      "label": "177",
+      "kind": "verse",
+      "sanskrit": "योनिरोगभेदाः विंशतिर्योनिरोगाः स्युर्वातात्पित्तात्कफादपि सन्निपाताच्च रक्ताच्च लोहितक्षयतस्तथा ॥१७७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.178",
+      "label": "178",
+      "kind": "verse",
+      "sanskrit": "शुष्का च वामिनी चैव खण्डिताऽन्तर्मुखी तथा सूचीमुखी विप्लुता च जातघ्नी च परिप्लुता ॥१७८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.179",
+      "label": "179",
+      "kind": "verse",
+      "sanskrit": "उपप्लुता प्राक्चरणा महायोनिश्च कर्णिनी स्यान्नन्दा चातिचरणा योनिरोगा इतीरिताः ॥१७९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.180",
+      "label": "180",
+      "kind": "verse",
+      "sanskrit": "योनिकन्दभेदाः चतुर्विधं योनिकन्दं वातपित्तकफैस्त्रिधा चतुर्थं सन्निपातेन गर्भरोगभेदाः तथाष्टौ गर्भजा गदाः ॥१८०॥",
+      "vyakhya_hi": "The printed witness introduces eight गर्भजा disorders."
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.181",
+      "label": "181",
+      "kind": "verse",
+      "sanskrit": "उपविष्टकगर्भः स्यात्तथा नागोदरः स्मृतः मक्कल्लो मूढगर्भश्च विष्कम्भो गूढगर्भकः जरायुदोषो गर्भस्य पातश्चाष्टमकः स्मृतः ॥१८१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.182",
+      "label": "182",
+      "kind": "verse",
+      "sanskrit": "स्तनरोगभेदाः पञ्चैव स्तनरोगाः स्युर्वातात्पित्तात्कफादपि सन्निपातात्क्षताच्चैव स्तन्यरोगभेदाः तथा स्तन्योद्भवा गदाः ॥१८२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.183",
+      "label": "183",
+      "kind": "verse",
+      "sanskrit": "बालरोगेषु कथिताः स्त्रीदोषभेदाः स्त्रीदोषाश्चत्रयः स्मृताः ॥१८३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.184",
+      "label": "184",
+      "kind": "verse",
+      "sanskrit": "अदक्षपुरुषोत्पन्नः सपत्नीविहितस्तथा दैवाज्जातस्तृतीयस्तु सूतिकारोगभेदाः तथा ये सूतिकागदाः ॥१८४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.185",
+      "label": "185",
+      "kind": "verse",
+      "sanskrit": "ज्वरादयश्चिकित्स्यास्ते यथादोषं यथाबलम् ॥१८५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.186",
+      "label": "186",
+      "kind": "verse",
+      "sanskrit": "बालरोगभेदाः द्वाविंशतिर्बालरोगास्तेषु क्षीरभवास्त्रयः वातात्पित्तात्कफाच्चैव दन्तोद्भेदश्चतुर्थकः दन्तघातो दन्तशब्दोऽकालदन्ताऽहिपूतनम् ॥१८६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.187",
+      "label": "187",
+      "kind": "verse",
+      "sanskrit": "मुखपाको मुखस्रावो गुदपाकोपशीर्षके पद्मारुणस्तालुकण्टो विच्छिन्नं पारिगर्भिकः ॥१८७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.188",
+      "label": "188",
+      "kind": "verse",
+      "sanskrit": "दौर्बल्यं गात्रशोषश्च शय्यामूत्रं कुकूणकः रोदनं चाजगल्ली स्यादिति द्वाविंशतिः स्मृताः ॥१८८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.189",
+      "label": "189",
+      "kind": "verse",
+      "sanskrit": "बालग्रहभेदाः तथा बालग्रहाः ख्याता द्वादशैव मुनीश्वरैः स्कन्दग्रहो विशाखः स्याच्छ्वग्रहश्च पितृग्रहः ॥१८९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.190",
+      "label": "190",
+      "kind": "verse",
+      "sanskrit": "नैगमेयग्रहस्तद्वच्छकुनिः शीतपूतना मुखमण्डनिका तद्वत्पूतना चान्धपूतना रेवती चैव सङ्ख्याता तथा स्याच्छुष्करेवती ॥१९०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.191",
+      "label": "191",
+      "kind": "verse",
+      "sanskrit": "चरणभेदरोगभेदाः तथा चरणभेदास्तु वातरक्तादिकाश्च ये द्विचत्वारिंशदुक्तास्ते रोगेष्वेव मुनीश्वरैः ॥१९१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.192",
+      "label": "192",
+      "kind": "verse",
+      "sanskrit": "वातादिदोषभेदाः द्विषष्टिर्दोषभेदाः स्युः सन्निपातादिकाश्च ये तेऽपि रोगेषु गणिताः पृथक्प्रोक्ता न ते क्वचित् ॥१९२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.193",
+      "label": "193",
+      "kind": "verse",
+      "sanskrit": "पञ्चकर्मरोगभेदाः हीनमिथ्याऽतियोगानां भेदैः पञ्चदशोदिताः पञ्चकर्मभवा रोगा रोगेष्वेव प्रकीर्त्तिताः ॥१९३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.194",
+      "label": "194",
+      "kind": "verse",
+      "sanskrit": "स्नेहादीनां हीनादियोगजरोगभेदाः स्नेहस्वेदौ तथा धूमो गण्डूषोऽञ्जनतर्पणे षोढा अष्टादशैतज्जास्ताश्च रोगेषु लक्षिताः ॥१९४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.195",
+      "label": "195",
+      "kind": "verse",
+      "sanskrit": "शीतोष्णशल्यक्षारोपद्र वाः शीतोपद्र व एकः स्यादेकश्चोष्णोद्भवो मतः शल्योपद्र व एकश्च क्षाराच्चैकः स्मृतस्तथा ॥१९५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.196",
+      "label": "196",
+      "kind": "verse",
+      "sanskrit": "विषस्य विविधा भेदाः स्थावरं जङ्गमं चैव कृत्रिमं च त्रिधा विषम् ॥१९६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.197",
+      "label": "197",
+      "kind": "verse",
+      "sanskrit": "तेषां च कालकूटाद्यैर्नवधा स्थावरं विषम् जङ्गमं बहुधा प्रोक्तं तत्र लूता भुजङ्गमाः ॥१९७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.198",
+      "label": "198",
+      "kind": "verse",
+      "sanskrit": "वृश्चिका मूषिकाः कीटाः प्रत्येकं ते चतुर्विधाः दंष्ट्राविषं नखविषं बालशृङ्गास्थिभिस्तथा ॥१९८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.199",
+      "label": "199",
+      "kind": "verse",
+      "sanskrit": "मूत्रात्पुरीषाच्छुक्राच्च दृष्टेर्निश्वासतस्तथा लालायाः स्पर्शतस्तद्वत्तथा शङ्काविषं मतम् ॥१९९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.200",
+      "label": "200",
+      "kind": "verse",
+      "sanskrit": "कृत्रिमं द्विविधं प्रोक्तं गरदूषीविभेदतः सप्तधातुविषं ज्ञेयं तथा सप्तोपधातुजम् ॥२००॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.201",
+      "label": "201",
+      "kind": "verse",
+      "sanskrit": "तथैवोपविषेभ्यश्च जातं सप्तविधं मतम् दुष्टनीरविषं चैकं तथैकं दिग्धजं विषम् ॥२०१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.202",
+      "label": "202",
+      "kind": "verse",
+      "sanskrit": "कपिकच्छुभवा कण्डूर्दुष्टनीरभवा तथा तथा सूरणकण्डूश्च शोथो भल्लातजस्तथा ॥२०२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.203",
+      "label": "203",
+      "kind": "verse",
+      "sanskrit": "मदभेदाः मदश्चतुर्विधश्चान्यः पूगभङ्गाऽक्षकोद्र वैः चतुर्विधोऽन्यो द्र व्याणां फलत्वङ्मूलपत्रजः ॥२०३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.07.204",
+      "label": "204",
+      "kind": "verse",
+      "sanskrit": "इति प्रसिद्धा गणिता ये किलोपद्रवा भुवि असङ्ख्याश्चापरे धातुमूलजीवादिसम्भवाः ॥२०४॥",
+      "vyakhya_hi": "The conclusion distinguishes enumerated well-known disorders from innumerable others arising from dhātu, plant/root and living/non-living sources."
+    }
+  ],
+  "colophon": "इति श्रीदामोदरसूनुना शार्ङ्गधरेण विरचितायां शार्ङ्गधरसंहितायां पूर्वखण्डे रोगगणना नाम सप्तमोऽध्यायः॥७॥",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "topic": "ज्वर",
+      "prompt_hi": "ज्वर के दोषज, सन्निपातज, अभिघातज और अभिषंगज वर्गीकरण की संरचना समझाइए।"
+    },
+    {
+      "type": "application",
+      "topic": "source criticism",
+      "prompt_hi": "किसी शास्त्रीय रोग-नाम को आधुनिक रोग के साथ समान मानने से पहले किन स्रोत और परिभाषात्मक सावधानियों की आवश्यकता है?"
+    },
+    {
+      "type": "short_answer",
+      "topic": "chapter conclusion",
+      "prompt_hi": "श्लोक 204 में प्रसिद्ध/गणित रोगों और असंख्य अन्य रोगों के बीच क्या भेद किया गया है?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@aaptakosha/content",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AaptaKosha study content (Samhita texts, NCISM curriculum, assessments, notes, flashcards, dravya) in one validated JSON schema with a single registry.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./registry.json": "./data/registry.json"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "generate": "tsx scripts/generate-loaders.ts",
+    "validate": "tsx scripts/validate.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@aaptakosha/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3"
+  }
+}

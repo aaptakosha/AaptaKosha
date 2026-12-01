@@ -1,0 +1,1307 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.madhyama.06",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "madhyama",
+  "section_title_hi": "मध्यखण्ड",
+  "chapter_no": 6,
+  "title_hi": "चूर्णकल्पना",
+  "title_sa": "चूर्णकल्पना",
+  "title_en": "Cūrṇakalpanā",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Madhyama Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/मध्यखण्डम्",
+      "role": "primary online Sanskrit witness; complete chapter 1-166 and colophon"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/चूर्णकल्पना",
+      "role": "Chaukhamba Surbharati printed witness and Hindi Dīpikā; chapter pp. 152 onward"
+    },
+    {
+      "name": "BharatKosha — Chapter continuation",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/षष्ठोऽध्यायः-चूर्णकल्पना-127",
+      "role": "printed Dīpikā pages 161-164 and closing material"
+    },
+    {
+      "name": "E-Bharatisampat / independent digital witness",
+      "url": "https://www.ebharatisampat.in/",
+      "role": "cross-source chapter identification and sequence check"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.madhyama.06.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "चूर्ण की मूल कल्पना, अनुपान और भावना",
+      "range": "1-6",
+      "verse_ids": [
+        "sarangadhara.madhyama.06.1",
+        "sarangadhara.madhyama.06.2",
+        "sarangadhara.madhyama.06.3",
+        "sarangadhara.madhyama.06.4",
+        "sarangadhara.madhyama.06.5",
+        "sarangadhara.madhyama.06.6"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.06.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "प्रमुख सरल चूर्ण और औषध-गण",
+      "range": "7-26",
+      "verse_ids": [
+        "sarangadhara.madhyama.06.7",
+        "sarangadhara.madhyama.06.8",
+        "sarangadhara.madhyama.06.9",
+        "sarangadhara.madhyama.06.10",
+        "sarangadhara.madhyama.06.11",
+        "sarangadhara.madhyama.06.12",
+        "sarangadhara.madhyama.06.13",
+        "sarangadhara.madhyama.06.14",
+        "sarangadhara.madhyama.06.15",
+        "sarangadhara.madhyama.06.16",
+        "sarangadhara.madhyama.06.17",
+        "sarangadhara.madhyama.06.18",
+        "sarangadhara.madhyama.06.19",
+        "sarangadhara.madhyama.06.20",
+        "sarangadhara.madhyama.06.21",
+        "sarangadhara.madhyama.06.22",
+        "sarangadhara.madhyama.06.23",
+        "sarangadhara.madhyama.06.24",
+        "sarangadhara.madhyama.06.25",
+        "sarangadhara.madhyama.06.26"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.06.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "ज्वर, कास और अतिसार-ग्रहणी चूर्ण",
+      "range": "27-66",
+      "verse_ids": [
+        "sarangadhara.madhyama.06.27",
+        "sarangadhara.madhyama.06.28",
+        "sarangadhara.madhyama.06.29",
+        "sarangadhara.madhyama.06.30",
+        "sarangadhara.madhyama.06.31",
+        "sarangadhara.madhyama.06.32",
+        "sarangadhara.madhyama.06.33",
+        "sarangadhara.madhyama.06.34",
+        "sarangadhara.madhyama.06.35",
+        "sarangadhara.madhyama.06.36",
+        "sarangadhara.madhyama.06.37",
+        "sarangadhara.madhyama.06.38",
+        "sarangadhara.madhyama.06.39",
+        "sarangadhara.madhyama.06.40",
+        "sarangadhara.madhyama.06.41",
+        "sarangadhara.madhyama.06.42",
+        "sarangadhara.madhyama.06.43",
+        "sarangadhara.madhyama.06.44",
+        "sarangadhara.madhyama.06.45",
+        "sarangadhara.madhyama.06.46",
+        "sarangadhara.madhyama.06.47",
+        "sarangadhara.madhyama.06.48",
+        "sarangadhara.madhyama.06.49",
+        "sarangadhara.madhyama.06.50",
+        "sarangadhara.madhyama.06.51",
+        "sarangadhara.madhyama.06.52",
+        "sarangadhara.madhyama.06.53",
+        "sarangadhara.madhyama.06.54",
+        "sarangadhara.madhyama.06.55",
+        "sarangadhara.madhyama.06.56",
+        "sarangadhara.madhyama.06.57",
+        "sarangadhara.madhyama.06.58",
+        "sarangadhara.madhyama.06.59",
+        "sarangadhara.madhyama.06.60",
+        "sarangadhara.madhyama.06.61",
+        "sarangadhara.madhyama.06.62",
+        "sarangadhara.madhyama.06.63",
+        "sarangadhara.madhyama.06.64",
+        "sarangadhara.madhyama.06.65",
+        "sarangadhara.madhyama.06.66"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.06.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "दीपन-पाचन और उदर-शूल चूर्ण",
+      "range": "67-106",
+      "verse_ids": [
+        "sarangadhara.madhyama.06.67",
+        "sarangadhara.madhyama.06.68",
+        "sarangadhara.madhyama.06.69",
+        "sarangadhara.madhyama.06.70",
+        "sarangadhara.madhyama.06.71",
+        "sarangadhara.madhyama.06.72",
+        "sarangadhara.madhyama.06.73",
+        "sarangadhara.madhyama.06.74",
+        "sarangadhara.madhyama.06.75",
+        "sarangadhara.madhyama.06.76",
+        "sarangadhara.madhyama.06.77",
+        "sarangadhara.madhyama.06.78",
+        "sarangadhara.madhyama.06.79",
+        "sarangadhara.madhyama.06.80",
+        "sarangadhara.madhyama.06.81",
+        "sarangadhara.madhyama.06.82",
+        "sarangadhara.madhyama.06.83",
+        "sarangadhara.madhyama.06.84",
+        "sarangadhara.madhyama.06.85",
+        "sarangadhara.madhyama.06.86",
+        "sarangadhara.madhyama.06.87",
+        "sarangadhara.madhyama.06.88",
+        "sarangadhara.madhyama.06.89",
+        "sarangadhara.madhyama.06.90",
+        "sarangadhara.madhyama.06.91",
+        "sarangadhara.madhyama.06.92",
+        "sarangadhara.madhyama.06.93",
+        "sarangadhara.madhyama.06.94",
+        "sarangadhara.madhyama.06.95",
+        "sarangadhara.madhyama.06.96",
+        "sarangadhara.madhyama.06.97",
+        "sarangadhara.madhyama.06.98",
+        "sarangadhara.madhyama.06.99",
+        "sarangadhara.madhyama.06.100",
+        "sarangadhara.madhyama.06.101",
+        "sarangadhara.madhyama.06.102",
+        "sarangadhara.madhyama.06.103",
+        "sarangadhara.madhyama.06.104",
+        "sarangadhara.madhyama.06.105",
+        "sarangadhara.madhyama.06.106"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.06.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "जटिल बहुद्रव्य चूर्ण और अनुपान",
+      "range": "107-145",
+      "verse_ids": [
+        "sarangadhara.madhyama.06.107",
+        "sarangadhara.madhyama.06.108",
+        "sarangadhara.madhyama.06.109",
+        "sarangadhara.madhyama.06.110",
+        "sarangadhara.madhyama.06.111",
+        "sarangadhara.madhyama.06.112",
+        "sarangadhara.madhyama.06.113",
+        "sarangadhara.madhyama.06.114",
+        "sarangadhara.madhyama.06.115",
+        "sarangadhara.madhyama.06.116",
+        "sarangadhara.madhyama.06.117",
+        "sarangadhara.madhyama.06.118",
+        "sarangadhara.madhyama.06.119",
+        "sarangadhara.madhyama.06.120",
+        "sarangadhara.madhyama.06.121",
+        "sarangadhara.madhyama.06.122",
+        "sarangadhara.madhyama.06.123",
+        "sarangadhara.madhyama.06.124",
+        "sarangadhara.madhyama.06.125",
+        "sarangadhara.madhyama.06.126",
+        "sarangadhara.madhyama.06.127",
+        "sarangadhara.madhyama.06.128",
+        "sarangadhara.madhyama.06.129",
+        "sarangadhara.madhyama.06.130",
+        "sarangadhara.madhyama.06.131",
+        "sarangadhara.madhyama.06.132",
+        "sarangadhara.madhyama.06.133",
+        "sarangadhara.madhyama.06.134",
+        "sarangadhara.madhyama.06.135",
+        "sarangadhara.madhyama.06.136",
+        "sarangadhara.madhyama.06.137",
+        "sarangadhara.madhyama.06.138",
+        "sarangadhara.madhyama.06.139",
+        "sarangadhara.madhyama.06.140",
+        "sarangadhara.madhyama.06.141",
+        "sarangadhara.madhyama.06.142",
+        "sarangadhara.madhyama.06.143",
+        "sarangadhara.madhyama.06.144",
+        "sarangadhara.madhyama.06.145"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.06.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "अन्तिम योग: पञ्चनिम्ब से बकुलत्वक् तक",
+      "range": "146-166",
+      "verse_ids": [
+        "sarangadhara.madhyama.06.146",
+        "sarangadhara.madhyama.06.147",
+        "sarangadhara.madhyama.06.148",
+        "sarangadhara.madhyama.06.149",
+        "sarangadhara.madhyama.06.150",
+        "sarangadhara.madhyama.06.151",
+        "sarangadhara.madhyama.06.152",
+        "sarangadhara.madhyama.06.153",
+        "sarangadhara.madhyama.06.154",
+        "sarangadhara.madhyama.06.155",
+        "sarangadhara.madhyama.06.156",
+        "sarangadhara.madhyama.06.157",
+        "sarangadhara.madhyama.06.158",
+        "sarangadhara.madhyama.06.159",
+        "sarangadhara.madhyama.06.160",
+        "sarangadhara.madhyama.06.161",
+        "sarangadhara.madhyama.06.162",
+        "sarangadhara.madhyama.06.163",
+        "sarangadhara.madhyama.06.164",
+        "sarangadhara.madhyama.06.165",
+        "sarangadhara.madhyama.06.166"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.madhyama.06.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "अत्यन्तशुष्कं यद्द्रव्यं सुपिष्टं वस्त्रगालितम् तत्स्याच्चूर्णं रजः क्षोदस्तन्मात्रा कर्षसंमिता ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "चूर्णे गुडादिमानकल्पना चूर्णे गुडः समो देयः शर्कराद्विगुणा भवेत् चूर्णेषु भर्जितं हिंगु देयं नोत्क्लेदकृद्भवेत् ॥२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "चूर्णानुपानमानव्यवस्था लिहेच्चूर्णं द्र वैः सर्वैर्घृताद्यैर्द्विगुणोन्मितैः पिबेच्चतुर्गुणैरेव चूर्णमालोडितं द्र वैः ॥३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "चूर्णादीनां दोषानुसारेणानुपानमानकल्पना चूर्णावलेहगुटिकाकल्कानामनुपानकम् वातपित्तकफातङ्के त्रिद्व्येकपलमाहरेत् ॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "अनुपानस्यावश्यकता यथा तैलं जले क्षिप्तं क्षणेनैव प्रसर्पति अनुपानबलादङ्गे तथा सर्पति भेषजम् ॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "चूर्णार्थे भावनापरिमाणनिर्देशः द्र वेण यावता सम्यक्चूर्णं सर्वं प्लुतं भवेत् भावनायाः प्रमाणं तु चूर्णे प्रोक्तं भिषग्वरैः ॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "आमलक्यादिचूर्णं सर्वज्वरादौ आमलं चित्रकः पथ्या पिप्पली सैन्धवं तथा चूर्णितोऽय गणो ज्ञेयः सर्वज्वरविनाशनः भेदी रुचिकरः श्लेष्मजेता दीपनपाचनः ॥७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "पिप्पलीचूर्णं हिक्काज्वरादिषु मधुनापिप्पलीचूर्णं लिहेत्कासज्वरापहम् हिक्काश्वासहरं कण्ठ्यं प्लीहघ्नं बालकोचितम् ॥८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "पिप्पलीचूर्णं हिक्काज्वरादिषु मधुनापिप्पलीचूर्णं लिहेत्कासज्वरापहम् हिक्काश्वासहरं कण्ठ्यं प्लीहघ्नं बालकोचितम् ॥८ त्रिफलाचूर्णं मेहादिषु एका हरीतकी योज्या द्वौ च योज्यौ बिभीतकौ चत्वार्यामलकान्येव त्रिफलैषा प्रकीर्त्तिता ॥९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "त्रिफला मेहशोथघ्नी नाशयेद्विषमज्वरान् दीपनी श्लेष्मपित्तघ्नी कुष्ठहन्त्री रसायनी ॥१०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "सर्पिर्मधुभ्यां संयुक्ता सर्वनेत्रामयाञ्जयेत् ॥११॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "त्र्! यूषणचूर्णं दीपनादौ पिप्पली मरिचंशुण्ठी त्रिभिस्त्र्! यूषणमुच्यते दीपनं श्लेष्ममेदोघ्नं कुष्ठपीनसनाशनम् जयेदरोचकं सामं मेहगुल्मगलामयान् ॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "त्र्! यूषणचूर्णं दीपनादौ पिप्पली मरिचंशुण्ठी त्रिभिस्त्र्! यूषणमुच्यते दीपनं श्लेष्ममेदोघ्नं कुष्ठपीनसनाशनम् जयेदरोचकं सामं मेहगुल्मगलामयान् ॥१२ पंचकोलचूर्णमरुच्यादौ पिप्पलीचव्यविश्वाह्वपिप्पलीमूलचित्रकैः ॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "पञ्चकोलमिति ख्यातं रुच्यं पाचनदीपनम् आनाहप्लीहगुल्मघ्नं शूलश्लेष्मोदरापहम् ॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "त्रिगन्धचतुर्जातचूर्णयोर्गुणाः त्रिगन्धमेलात्वक्पत्रैश्चतुर्जातं सकेशरैः त्रिगन्धं सचतुर्जातं रूक्षोष्णं लघु पित्तकृत् वर्ण्यं रुचिकरं तीक्ष्णं पित्तश्लेष्मामयाञ्जयेत् ॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "कृष्णादिचूर्णं शिशूनां ज्वरातिसारादौ कृष्णारुणामुस्तकशृङ्गिकाणां तुल्येन चूर्णेन समाक्षिकेण ज्वरातिसारः प्रशमं प्रयाति सश्वासकासः सवमिः शिशूनाम् ॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "जीवनीयगणः काकोली क्षीरकाकोली जीवकर्षभकौ तथा मेदा चान्या महामेदा जीवन्ती मधुकं तथा ॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "मुद्गपर्णी माषपर्णी जीवनीयो गणस्त्वयम् जीवनीयो गणः स्वादुर्गर्भसन्धानकृद् गुरुः ॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "स्तन्यकृद् बृंहणो वृष्यः स्निग्धः शीतस्तृषाऽपहः रक्तपित्तं क्षतं शोषं ज्वरदाहानिलाञ्जयेत् ॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "अष्टवर्गः द्वे मेदे द्वे च काकोल्यौ जीवकर्षभकौ तथा ॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "ऋद्धिवृद्धी च तैः सर्वैरष्टवर्ग उदाहृतः अष्टवर्गो बुधैः प्रोक्तो जीवनीयसमो गुणैः ॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "लवणपञ्चकचूर्णं सृष्टविण्मूत्रादौ सिन्धु सौवर्चलं चैव विडं सामुद्रि कं गुडम् एकद्वित्रिचतुः पञ्चलवणानि क्रमाद्विदुः ॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "तेषु मुख्यं सैन्धवं स्यादनुक्ते तत्प्रयोजयेत् सैन्धवाद्यं रोमकान्तं ज्ञेयं लवणपञ्चकम् ॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "मधुरं सृष्टविण्मूत्रं स्निग्धं सूक्ष्मं बलापहम् वीर्योष्णं दीपनं तीक्ष्णं कफपित्तविवर्द्धनम् ॥२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "क्षारयोगः स्वर्जिका यावशूकश्च क्षारयुग्ममुदाहृतम् ज्ञेयौ वह्निसमौ क्षारौ स्वर्जिकायाव शूकजौ ॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "क्षाराश्चान्येऽपि गुल्मार्शोग्रहणीरुक्छिदः सराः पाचनाः कृमिपुंस्त्वघ्नाः शर्कराऽश्मरिनाशनाः ॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "सुदर्शनचूर्णं सर्वज्वरादौ त्रिफला रजनीयुग्मं कण्टकारीयुगं शटी त्रिकटु ग्रन्थिकं मूर्वा गुडूची धन्वयासकः ॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "कटुका पर्पटो मुस्तं त्रायमाणा च बालकम् निम्बः पुष्करमूलं च मधुयष्टी च वत्सकम् ॥२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "यवानीन्द्र यवो भार्ङ्गीशिग्रुबीजं सुराष्ट्रजा वचात्वक्पद्मकोशीरचन्दनातिविषाबलाः ॥२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "शालिपर्णी पृश्निपर्णी विडङ्गं तगरं तथा चित्रको देवकाष्ठं च चव्यं पत्रं पटोलजम् ॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "जीवकर्षभकौ चैव लवङ्गं वंशलोचना पुण्डरीकं च काकोली पत्रकं जातिपत्रकम् ॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "तालीसपत्रं च तथा समभागानि चूर्णयेत् सर्वचूर्णस्य चार्द्धांशं कैरातं निक्षिपेत्सुधीः ॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "एतत्सुदर्शनं नाम चूर्णं दोषत्रयापहम् ज्वरांश्च निखिलान्हन्यान्नात्र कार्या विचारणा ॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "पृथग्द्वन्द्वागन्तुजांश्च धातुस्थान्विषमज्वरान् सन्निपातोद्भवांश्चापि मानसानपि नाशयेत् ॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "शीतज्वरैकाहिकादीन्मोहं तन्द्रा ं! भ्रमं तृषाम् श्वासं कासं च पाण्डुं च हृद्रो गं हन्ति कामलाम् ॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "त्रिकपृष्ठकटीजानुपार्श्वशूलनिवारणम् शीताम्बुना पिबेद्धीमान्सर्वज्वरनिवृत्तये ॥३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "सुदर्शनं यथा चक्रं दानवानां विनाशनम् तद्वज्ज्वराणां सर्वेषामिदं चूर्णं प्रणाशनम् ॥३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "त्रिफलापिप्पलीचूर्णं कासश्वासज्वरेषु कासश्वासज्वरहरा त्रिफला पिप्पलीयुता चूर्णिता मधुना लीढा भेदिनी चाग्निबोधिनी ॥३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "कट्फलादिचूर्णं ज्वरादौ कट्फलं मुस्तकं तिक्ता शटी शृङ्गी च पौष्करम् चूर्णमेषां च मधुना शृङ्गवेररसेन वा ॥३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "लिहेज्ज्वरहरं कण्ठ्यं कासश्वासारुचीर्जयेत् वायुं छर्दिं तथा शूलं क्षयं चैव व्यपोहति ॥४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "बृहत्कट्फलादिचूर्णं शूलानिलादिषु कट्फलं पौष्करं शृङ्गी मुस्ता त्रिकटुकं शटी समस्तान्येकशो वाऽपि सूक्ष्मचूर्णानि कारयेत् ॥४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "आर्द्र कस्वरसक्षौद्रै र्लिह्यात्कफविनाशनम् शूलानिलारुचिच्छर्दिकासश्वासक्षयापहम् ॥४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "द्वितीयं कट्फलादिचूर्णं श्वासादिषु कट्फलं पौष्करं कृष्णा शृङ्गी च मधुना सह श्वासकासज्वरहरः श्रेष्ठो लेहः कफान्तकृत् ॥४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "शृङ्ग्यादिचूर्णं विषाचूर्णं च शिशोः कासज्वरच्छर्दिषु शृङ्गी प्रतिविषा कृष्णा चूर्णिता मधुना लिहेत् शिशोः कासज्वरच्छर्दिशान्त्यै वा केवला विषा ॥४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "यवक्षारादिचूर्णं शिशोः कासे यिवक्षारविषाशृङ्गीमागधीपौष्करोद्भवम् चूर्णं क्षौद्र युतं लीढंपञ्चकासाञ्जयेच्छिशोः ॥४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "शुण्ठ्यादिचूर्णमामातीसारे शुण्ठीप्रतिविषाहिङ्गुमुस्ताकुटजचित्रकैः चूर्णमुष्णाम्बुना पीतमामातीसारनाशनम् ॥४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "हरीतक्यादिचूर्णमामातीसारे हरीतकी प्रतिविषा सिन्धु सौवर्चलं वचा हिङ्गु चेति कृतं चूर्णं पिबेदुष्णेन वारिणा ॥४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "आमातीसारशमनं ग्राहि चाग्निप्रबोधनम् लघुगङ्गाधरचूर्णं पक्वातिसारे मुस्तमिन्द्र यवं बिल्वं लोध्रं मोचरसं तथा धातकीं चूर्णयेत्तक्रगुडाभ्यां पाययेत्सुधीः ॥४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "सर्वातीसारशमनं निरुणद्धि प्रवाहिकाम् लघुगङ्गाधरं नाम चूर्णं संग्राहकं परम् ॥४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "बृहद्गङ्गाधरचूर्णं प्रवाहिकादौ मुस्तारलुकशुण्ठीभिर्धातकीलोध्रबालकैः बिल्वमोचरसाभ्यां च पाठेन्द्र यववत्सकैः ॥५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "आम्रबीजं प्रतिविषा लज्जालुरिति चूर्णितम् क्षौद्र तण्डुलपानीयैः पीतैर्याति प्रवाहिका ॥५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "सर्वातिसारा ग्रहणी प्रशमं याति वेगतः वृद्धगङ्गाधरं चूर्णं सरिद्वेगविबन्धकम् ॥५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "अजमोदादिचूर्णमतीसारे अजमोदा मोचरसं सशृङ्गवेरं सधातकीकुसुमम् गोदधिमन्थितयुक्तं गङ्गामपि वाहिनीं रुन्ध्यात् ॥५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "मरिचादिचूर्णं ग्रहण्यादौ तक्रेण यः पिबेन्नित्यं चूर्णं मरिचसंभवम् ॥५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "चित्रसौवर्चलोपेतं ग्रहणी तस्य नश्यति उदरप्लीहमन्दाग्निगुल्मार्शोनाशनं भवेत् ॥५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "कपित्थाष्टकं चूर्णं ग्रहण्यादौ अष्टौ भागाः कपित्थस्य षड्भागा शर्करा मता दाडिमं तिन्तिडीकं च श्रीफलं धातकी तथा ॥५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "अजमोदा च पिप्पल्यः प्रत्येकं स्युस्त्रिभागिकाः मरिचं जीरकं धान्यं ग्रन्थिकं बालकं तथा ॥५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "सौवर्चलं यवानी च चातुर्जातं सचित्रकम् नागरं चैकभागाः स्युः प्रत्येकं सूक्ष्मचूर्णितम् ॥५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "कपित्थाष्टकसंज्ञं स्याच्चूर्णमेतद् गलामयान् अतीसारं क्षयं गुल्मं ग्रहणीं च व्यपोहति ॥५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "लघुदाडिमाष्टकचूर्णमरुच्यादौ कासज्वरादिषु च दाडिमी द्विपला ग्राह्या खंडा चाष्टपलाऽपि च त्रिगंधस्य पलं चैकं त्रिकटु स्यात्पलत्रयम् ॥६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "एतदेकीकृतं सर्वं चूर्णं स्याद्दाडिमाष्टकम् रुचिकृद्दीपनं कंठ्यं ग्राहि कासज्वरापहम् ॥६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.62",
+      "label": "62",
+      "kind": "verse",
+      "sanskrit": "बृहद्दाडिमाष्टकचूर्णमतीसारादौ दाडिमस्य पलान्यष्टौ शर्करायाः पलाष्टकम् पिप्पली पिप्पलीमूलं यवानी मरिचं तथा ॥६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.63",
+      "label": "63",
+      "kind": "verse",
+      "sanskrit": "धान्यकं जीरकं शुण्ठी प्रत्येकं पलसम्मितम् कर्षमात्रा तुगाक्षीरीत्वक्पत्रैलाश्च केशरम् ॥६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.64",
+      "label": "64",
+      "kind": "verse",
+      "sanskrit": "प्रत्येकं कोलमात्राः स्युस्तच्चूर्णं दाडिमाष्टकम् अतीसारं क्षयं गुल्मं ग्रहणीं च गलग्रहम् मन्दाग्निं पीनसं कासं चूर्णमेतद्व्यपोहति ॥६४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.65",
+      "label": "65",
+      "kind": "verse",
+      "sanskrit": "पिप्पल्यादिचूर्णं वातग्रहण्याम् इ!पिप्पली बृहती व्याघ्री यवक्षारकलिङ्गकाः चित्रकं सारिवा पाठा शटी लवणपञ्चकम् ॥६५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.66",
+      "label": "66",
+      "kind": "verse",
+      "sanskrit": "पिप्पल्यादिचूर्णं वातग्रहण्याम् इ!पिप्पली बृहती व्याघ्री यवक्षारकलिङ्गकाः चित्रकं सारिवा पाठा शटी लवणपञ्चकम् ॥६५ तच्चूर्णं पाययेद्दध्ना सुरयोष्णाम्बुनाऽपि वा मारुतग्रहणीदोषशमनं परमं हितमि! ॥६६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.67",
+      "label": "67",
+      "kind": "verse",
+      "sanskrit": "लवङ्गादिचूर्णमरोचकादौ लवङ्गं शुद्धकर्पूरमेलात्वङ्नागकेशरम् जातीफलमुशीरं च नागरं कृष्णजीरकम् ॥६७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.68",
+      "label": "68",
+      "kind": "verse",
+      "sanskrit": "कृष्णागरुस्तुगाक्षीरी मांसी नीलोत्पलंकणा चन्दनं तगरं बालं कङ्कोलंचेति चूर्णयेत् ॥६८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.69",
+      "label": "69",
+      "kind": "verse",
+      "sanskrit": "समभागानि सर्वाणि सर्वेभ्योऽद्धा सिता भवेत् लवङ्गाद्यमिदं चूर्णं राजार्हं वह्निदीपनम् ॥६९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.70",
+      "label": "70",
+      "kind": "verse",
+      "sanskrit": "रोचनं तर्पणं वृष्यं त्रिदोषघ्नं बलप्रदम् हृद्रो गं कण्ठरोगं च कासं हिक्कां च पीनसम् ॥७०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.71",
+      "label": "71",
+      "kind": "verse",
+      "sanskrit": "यक्ष्माणं तमकं श्वासमतीसारमुरःक्षतम् प्रमेहारुचिगुल्मादीन्ग्रहणीमपि नाशयेत् ॥७१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.72",
+      "label": "72",
+      "kind": "verse",
+      "sanskrit": "जातीफलादिचूर्णं ग्रहण्यादौ जातीफललवङ्गैलापत्रत्वङ्नागकेशरैः ॥७२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.73",
+      "label": "73",
+      "kind": "verse",
+      "sanskrit": "कर्पूरचन्दनतिलैस्त्वक्क्षीरीतगरामलैः तालीसपिप्पलीपथ्यास्थूलजीरकचित्रकैः ॥७३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.74",
+      "label": "74",
+      "kind": "verse",
+      "sanskrit": "शुण्ठीविडङ्गमरिचैः समभागविचूर्णितैः यावन्त्येतानि सर्वाणि कुर्याद्भङ्गां च तावतीम् ॥७४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.75",
+      "label": "75",
+      "kind": "verse",
+      "sanskrit": "सर्वचूर्णसमा देया शर्करा च भिषग्वरैः कर्षमात्रं ततः खादेन्मधुना प्लावितं सुधीः ॥७५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.76",
+      "label": "76",
+      "kind": "verse",
+      "sanskrit": "अस्य प्रभावाद् ग्रहणीकासश्वासारुचिक्षयाः वातश्लेष्मप्रतिश्यायाः प्रशमं यान्ति वेगतः ॥७६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.77",
+      "label": "77",
+      "kind": "verse",
+      "sanskrit": "महाखाण्डवचूर्णमरुच्यादौ मरिचं नागपुष्पाणि तालीसं लवणानि च प्रत्येकमेकभागाः स्युः पिप्पलीमूलचित्रकैः ॥७७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.78",
+      "label": "78",
+      "kind": "verse",
+      "sanskrit": "त्वक्कणातिन्तिडीकं च जीरकं च द्बिभागिकम् धान्याम्लवेतसौ विश्वं भद्रै ला बदराणि च ॥७८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.79",
+      "label": "79",
+      "kind": "verse",
+      "sanskrit": "अजमोदा जलधरः प्रत्येकं स्युस्त्रिभागिकाः सर्वौषधिचतुर्थांशं दाडिमस्य फलं भवेत् ॥७९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.80",
+      "label": "80",
+      "kind": "verse",
+      "sanskrit": "द्र व्येभ्यो निखिलेभ्यश्च सिता देयाऽद्धमात्रया महाखाण्डवसंज्ञं स्याच्चूर्णमेतत्सुरोचनम् ॥८०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.81",
+      "label": "81",
+      "kind": "verse",
+      "sanskrit": "अग्निदीप्तिकरं हृद्यं कासातीसारनाशनम् हृद्रो गकण्ठजठरमुखरोगप्रणाशनम् ॥८१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.82",
+      "label": "82",
+      "kind": "verse",
+      "sanskrit": "विषूचिकां तथाध्मानमर्शोगुल्मकृमीनपि छर्दिं पञ्चविधां श्वासं चूर्णमेतद्व्यपोहति ॥८२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.83",
+      "label": "83",
+      "kind": "verse",
+      "sanskrit": "नारायणचूर्णमुदरादौ चित्रकं त्रिफला व्योषं जीरकं हपुषा वचा यवानी पिप्पलीमूलं शतपुष्पाऽजगन्धिका ॥८३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.84",
+      "label": "84",
+      "kind": "verse",
+      "sanskrit": "अजमोदा शटी धान्यं विडङ्गं स्थूलजीरकम् हेमाह्वा पौष्करं मूलं क्षारौ लवणपञ्चकम् ॥८४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.85",
+      "label": "85",
+      "kind": "verse",
+      "sanskrit": "कुष्ठं चेति समांशानि विशाला स्याद् द्विभागिका त्रिवृत्त्रिभागा विज्ञेया दन्त्या भागत्रयं भवेत् ॥८५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.86",
+      "label": "86",
+      "kind": "verse",
+      "sanskrit": "चतुर्भागा शातला स्यात्सर्वाण्येकत्र चूर्णयेत् पाचनस्नेहनाद्यैश्च स्निग्धकोष्ठस्य रोगिणः ॥८६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.87",
+      "label": "87",
+      "kind": "verse",
+      "sanskrit": "दद्याच्चूर्णं विरेकाय सर्वरोगप्रणाशनम् हृद्रो गे पाण्डुरोगे च कासे श्वासे भगन्दरे ॥८७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.88",
+      "label": "88",
+      "kind": "verse",
+      "sanskrit": "मन्देऽग्नौ च ज्वरे कुष्ठे ग्रहण्यां च गलग्रहे दद्याद्युक्तानुपानेन तथाध्माने सुरादिभिः ॥८८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.89",
+      "label": "89",
+      "kind": "verse",
+      "sanskrit": "गुल्मे बदरनीरेण विड्भेदे दधिमस्तुना उष्णाम्बुभिरजीर्णे च वृक्षाम्लैः परिकर्त्तिषु ॥८९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.90",
+      "label": "90",
+      "kind": "verse",
+      "sanskrit": "उष्ट्रीदुग्धेनोदरेषु तथा तक्रेण वा गवाम् प्रसन्नया वातरोगे दाडिमाम्भोभिरर्शसि ॥९०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.91",
+      "label": "91",
+      "kind": "verse",
+      "sanskrit": "द्विविधे च विषे दद्याद् घृतेन विषनाशनम् चूर्णं नारायणं नाम दुष्टरोगगणापहम् ॥९१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.92",
+      "label": "92",
+      "kind": "verse",
+      "sanskrit": "हपुषाद्यं चूर्णमजीर्णोदरादौ हपुषा त्रिफला चैव त्रायमाणा च पिप्पली हेमक्षीरी त्रिवृच्चैव शातला कटुका वचा ॥९२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.93",
+      "label": "93",
+      "kind": "verse",
+      "sanskrit": "नीलिनी सैन्धवं कृष्णं लवणं चेति चूर्णयेत् उष्णोदकेन मूत्रेण दाडिमत्रिफलारसैः ॥९३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.94",
+      "label": "94",
+      "kind": "verse",
+      "sanskrit": "तथा मांसरसेनापि यथायोग्यं पिबेन्नरः अजीर्णे प्लीह्नि गुल्मेषु शोफार्शोविषमाग्निषु ॥९४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.95",
+      "label": "95",
+      "kind": "verse",
+      "sanskrit": "पञ्चसमचूर्णं शूलादौ शुण्ठी हरीतकी कृष्णा त्रिवृत्सौवर्चलं तथा समभागानि सर्वाणि सूक्ष्मचूर्णानि कारयेत् ॥९५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.96",
+      "label": "96",
+      "kind": "verse",
+      "sanskrit": "ज्ञेयं पञ्च समं चूर्णमेतच्छूलहरं परम् आध्मानजठरार्शोघ्नमामवातहरंस्मृतम् ॥९६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.97",
+      "label": "97",
+      "kind": "verse",
+      "sanskrit": "नाराचचूर्णमाध्मानशूलादौ कर्षमात्रा भवेत्कृष्णा त्रिवृता स्यात्पलोन्मिता खण्डात्पलं च विज्ञेयं चूर्णमेकत्र कारयेत् ॥९७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.98",
+      "label": "98",
+      "kind": "verse",
+      "sanskrit": "कर्षोन्मितं लिहेदेतत्क्षौद्रे णाध्माननाशनम् गाढविट्कोदरकफान्पित्तशूलं च नाशयेत् ॥९८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.99",
+      "label": "99",
+      "kind": "verse",
+      "sanskrit": "लवणत्रितयाद्यं चूर्णं यकृत्प्लीहादौ लवणत्रितयं क्षारौ शतपुष्पाद्वयं वचा अजमोदाऽजगन्धा च हपुषा जीरकद्वयम् ॥९९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.100",
+      "label": "100",
+      "kind": "verse",
+      "sanskrit": "मरिचं पिप्पलीमूलं पिप्पली गजपिप्पली हिङ्गु च हिङ्गुपत्री च शटी पाठोपकुञ्चिका ॥१००॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.101",
+      "label": "101",
+      "kind": "verse",
+      "sanskrit": "शुण्ठीचित्रकचव्यानि विडङ्गं चाम्लवेतसम् दाडिमं तिन्तिडीकं च त्रिवद् दन्ती शतावरी ॥१०१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.102",
+      "label": "102",
+      "kind": "verse",
+      "sanskrit": "इन्द्र वारुणिका भार्ङ्गी देवदारु यवानिका कुस्तुम्बुरुस्तुम्बुरूणि पौष्करं बदराणि च ॥१०२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.103",
+      "label": "103",
+      "kind": "verse",
+      "sanskrit": "शिवा चेति समांशानां चूर्णमेकत्र कारयेत् भावयेदार्द्र करसैर्बीजपूररसैस्तथा ॥१०३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.104",
+      "label": "104",
+      "kind": "verse",
+      "sanskrit": "तत्पिबेत्सर्पिषा जीर्णमद्येनोष्णोदकेन वा कोलाम्भसा वा तक्रेण दुग्धेनौष्ट्रेण मस्तुना ॥१०४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.105",
+      "label": "105",
+      "kind": "verse",
+      "sanskrit": "यकृत्प्लीहकटीशूलगुदकुक्षिहृदामयान् अर्शोविष्टम्भमन्दाग्निगुल्मप्लीहोदराणि च ॥१०५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.106",
+      "label": "106",
+      "kind": "verse",
+      "sanskrit": "हिक्काध्मानश्वासकासाञ्जयेदेतान्न संशयः एतैरेवौषधैः सम्यग्घृतं वा साधयेद्भिषक् ॥१०६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.107",
+      "label": "107",
+      "kind": "verse",
+      "sanskrit": "तुम्बुर्वादिचूर्णं शूलादौ तुम्बुरूणि त्रिलवणं यवानी पुष्कराह्वयम् ॥१०७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.108",
+      "label": "108",
+      "kind": "verse",
+      "sanskrit": "यवक्षाराभयाहिङ्गुविडङ्गानि समानि च त्रिवृत् त्रिभागा विज्ञेया सूक्ष्मचूर्णानि कारयेत् ॥१०८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.109",
+      "label": "109",
+      "kind": "verse",
+      "sanskrit": "पिबेदुष्णेन तोयेन यवक्वाथेन वा पिबेत् जयेत्सर्वाणि शूलानि गुल्माध्मानोदराणि च ॥१०९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.110",
+      "label": "110",
+      "kind": "verse",
+      "sanskrit": "चित्रकाद्यं चूर्णं मन्दाग्न्यादौ चित्रको नागरं हिङ्गु पिप्पली पिप्पलीजटा चव्याजमोदामरिचं प्रत्येकं कर्षसम्मितम् ॥११०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.111",
+      "label": "111",
+      "kind": "verse",
+      "sanskrit": "स्वर्जिका च यवक्षारः सिन्धु सौवर्चलं बिडम् सामुद्र कं रोमकं च कोलमात्राणि कारयेत् ॥१११॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.112",
+      "label": "112",
+      "kind": "verse",
+      "sanskrit": "एकीकृत्याखिलं चूर्णं भावयेन्मातुलुङ्गजैः रसैर्दाडिमजैर्वाऽपि शोषयेदातपेन च ॥११२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.113",
+      "label": "113",
+      "kind": "verse",
+      "sanskrit": "एतच्चूर्णं जयेद् गुल्मं ग्रहणीमामजां रुजम् अग्निं च कुरुते दीप्तं रुचिकृत्कफनाशनम् ॥११३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.114",
+      "label": "114",
+      "kind": "verse",
+      "sanskrit": "वडवानलचूर्णं मन्दाग्न्यादौ सैन्धवं पिप्पलीमूलं पिप्पलीचव्य चित्रकम् शुण्ठी हरीतकी चेति क्रमवृद्धानि चूर्णयेत् ॥११४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.115",
+      "label": "115",
+      "kind": "verse",
+      "sanskrit": "अजमोदादिचूर्णमामवातशोथादौ अजमोदा विडङ्गानि सैन्धवं देवदारु च चित्रकः पिप्पलीमूलं शतपुष्पा च पिप्पली ॥११५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.116",
+      "label": "116",
+      "kind": "verse",
+      "sanskrit": "मरिचं चेति कर्षांशं प्रत्येकं कारयेद् बुधः कर्षास्तु पञ्च पथ्याया दश स्युर्वृद्धदारुकात् ॥११६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.117",
+      "label": "117",
+      "kind": "verse",
+      "sanskrit": "नागराच्च दशैव स्युः सर्वाण्येकत्र चूर्णयेत् पिबेत्कोष्णजलेनैव चूर्णं श्वयथुनाशनम् ॥११७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.118",
+      "label": "118",
+      "kind": "verse",
+      "sanskrit": "आमवातरुजं हन्ति सन्धिपीडां च गृध्रसीम् कटिपृष्ठगुदस्थां च जङ्घयोश्च रुजं जयेत् ॥११८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.119",
+      "label": "119",
+      "kind": "verse",
+      "sanskrit": "तूनीप्रतूनीविश्वाचीकफवातामयाञ्जयेत् समेन वा गुडेनास्य वटकान्कारयेद्भिषक् ॥११९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.120",
+      "label": "120",
+      "kind": "verse",
+      "sanskrit": "शुण्ठ्यादिचूर्णं श्वासादौ शुण्ठी सौवर्चलं हिङ्गु दाडिमं चाम्लवेतसम् चूर्णमुष्णाम्बुना पेयं श्वासहृद्रो गशान्तये ॥१२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.121",
+      "label": "121",
+      "kind": "verse",
+      "sanskrit": "हिङ्ग्वादिचूर्णं शूलादौ हिङ्गु पाठाऽभया धान्यं दाडिमं चित्रकः शटी ॥१२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.122",
+      "label": "122",
+      "kind": "verse",
+      "sanskrit": "अजमोदा त्रिकटुकं हपुषा चाम्लवेतसम् अजगन्धा तिन्तिडीकं जीरकं पौष्करं वचा ॥१२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.123",
+      "label": "123",
+      "kind": "verse",
+      "sanskrit": "चव्यं क्षारद्वयं पञ्च लवणानि विचूर्णयेत् प्राग्भोजनस्य मध्ये वा चूर्णमेतत्प्रयोजयेत् ॥१२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.124",
+      "label": "124",
+      "kind": "verse",
+      "sanskrit": "पिबेद्वा जीर्णमद्येन तक्रेणोष्णोदकेन वा गुल्मे वातकफोद्भूते हृद्ग्रहेऽष्ठीलिकासु च ॥१२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.125",
+      "label": "125",
+      "kind": "verse",
+      "sanskrit": "हृद्वस्तिपार्श्वशूलेषु शूले च गुदयोनिजे मूत्रकृच्छ्रे तथानाहे पाण्डुरोगेऽरुचौ तथा ॥१२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.126",
+      "label": "126",
+      "kind": "verse",
+      "sanskrit": "हिक्कायां यकृति प्लीह्नि कासे श्वासे गलग्रहे ग्रहण्यर्शोविकारेषु चूर्णमेतत्प्रशस्यते ॥१२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.127",
+      "label": "127",
+      "kind": "verse",
+      "sanskrit": "भावितं मातुलुङ्गस्य बहुशः स्वरसेन वा कुर्याच्च गुटिका बह्व्यो वातश्लेष्मामयापहाः ॥१२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.128",
+      "label": "128",
+      "kind": "verse",
+      "sanskrit": "यवानीखाण्डवचूर्णमरोचकादौ यवानी दाडिमं शुण्ठी तिन्तिडीकाम्लवेतसौ बदराम्लं च कुर्वीत चतुःशाणमितानि च ॥१२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.129",
+      "label": "129",
+      "kind": "verse",
+      "sanskrit": "सार्धद्विशाणंमरिचं पिप्पली दशशाणिका त्वक्सौवर्चलधान्याकं जीरकं द्विद्विशाणकम् ॥१२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.130",
+      "label": "130",
+      "kind": "verse",
+      "sanskrit": "चतुःषष्टिमितैः शाणैः शर्करामत्र योजयेत् चूर्णितं सर्वमेकत्र यवानीखाण्डवाभिधम् ॥१३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.131",
+      "label": "131",
+      "kind": "verse",
+      "sanskrit": "चूर्णं जयेत्पाण्डुरोगं हृद्रो गं ग्रहणीं ज्वरम् छर्दिशोकातिसारांश्च प्लीहानाहविबन्धताः अरुचिं शूलमन्दाग्निमर्शोजिह्वागलामयान् ॥१३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.132",
+      "label": "132",
+      "kind": "verse",
+      "sanskrit": "तालीसादिचूर्णमरोचकादौ तालीसं मरिचं शुण्ठी पिप्पली वंशरोचना एकद्वित्रिचतुःपञ्चकर्षैर्भागान्प्रकल्पयेत् ॥१३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.133",
+      "label": "133",
+      "kind": "verse",
+      "sanskrit": "एलात्वचोस्तु कर्षार्द्धं प्रत्येकं भागमाचरेत् द्वात्रिंशत्कर्षतुलिता प्रदेया शर्करा बुधैः ॥१३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.134",
+      "label": "134",
+      "kind": "verse",
+      "sanskrit": "तालीसाद्यमिदं चूर्णं रोचनं पाचनं स्मृतम् कासश्वासज्वरहरं छर्द्यतीसारनाशनम् ॥१३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.135",
+      "label": "135",
+      "kind": "verse",
+      "sanskrit": "शोषाध्मानहरं प्लीहाग्रहणीपाण्डुरोगजित् पक्त्वा वा शर्करां चूर्णं क्षिपेत्स्याद् गुटिका ततः ॥१३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.136",
+      "label": "136",
+      "kind": "verse",
+      "sanskrit": "सितोपलादिचूर्णं कासक्षयपित्तदाहादौ सितोपला षोडश स्यादष्टौ स्याद्वंशरोचना पिप्पली स्याच्चतुष्कर्षा स्यादेला च द्विकार्षिकी ॥१३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.137",
+      "label": "137",
+      "kind": "verse",
+      "sanskrit": "एकः कर्षस्त्वचः कार्यश्चूर्णयेत्सर्वमेकतः सितोपलादिकं चूर्णं मधुसर्पिर्युतं लिहेत् ॥१३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.138",
+      "label": "138",
+      "kind": "verse",
+      "sanskrit": "श्वासकासक्षयहरं हस्तपादाङ्गदाहजित् मन्दाग्निं सुप्तजिह्वत्वं पार्श्वशूलमरोचकम् ज्वरमूर्ध्वगतं रक्तं पित्तमाशु व्यपोहति ॥१३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.139",
+      "label": "139",
+      "kind": "verse",
+      "sanskrit": "लवणभास्करचूर्णं ग्रहणीगुल्मादौ समुद्र लवणं कार्यमष्टकर्षमितं बुधैः पञ्चसौवर्चलं ग्राह्यं बिडं सैन्धवधान्यके ॥१३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.140",
+      "label": "140",
+      "kind": "verse",
+      "sanskrit": "पिप्पली पिप्पलीमूलं कृष्णजीरकपत्रकम् नागकेशरतालीसमम्लवेतसकं तथा ॥१४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.141",
+      "label": "141",
+      "kind": "verse",
+      "sanskrit": "द्विकर्षमात्राण्येतानि प्रत्येकं कारयेद् बुधः मरिचं जीरकं विश्वमेकैकं कर्षमात्रकम् ॥१४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.142",
+      "label": "142",
+      "kind": "verse",
+      "sanskrit": "दाडिमंस्याच्चतुष्कर्षं त्वगेला चार्द्धकार्षिकी एतच्चूर्णीकृतं सर्वं लवणं भास्कराभिधम् ॥१४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.143",
+      "label": "143",
+      "kind": "verse",
+      "sanskrit": "शाणप्रमाणं देयं तु मस्तुतक्रसुरासवैः वातश्लेष्मभवं गुल्मं प्लीहानमुदरं क्षयम् ॥१४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.144",
+      "label": "144",
+      "kind": "verse",
+      "sanskrit": "अर्शांसि ग्रहणीं कुष्ठं विबन्धं च भगन्दरम् शोफं शूलं श्वासकासावामवातं च हृद्रुजम् ॥१४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.145",
+      "label": "145",
+      "kind": "verse",
+      "sanskrit": "मन्दाग्निं नाशयेदेतद् दीपनं पाचनं परम् सर्वलोकहितार्थाय भास्करेणोदितं पुरा ॥१४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.146",
+      "label": "146",
+      "kind": "verse",
+      "sanskrit": "एलादिचूर्णं छर्दिरोगे एलाप्रियङ्गुमुस्तानि कोलमज्जा च पिप्पली श्रीचन्दनं तथा लाजा लवङ्गं नागकेशरम् ॥१४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.147",
+      "label": "147",
+      "kind": "verse",
+      "sanskrit": "एतच्चूर्णीकृतं सर्वं सिताक्षौद्र युतं लिहेत् वातपित्तकफोद्भूतां छर्दिं हन्त्यतिवेगतः ॥१४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.148",
+      "label": "148",
+      "kind": "verse",
+      "sanskrit": "व्याघ्रीचूर्णमूर्ध्ववातमहाश्वासादौ व्यिआ!घ्रीजीरकधात्रीणां चूर्णं मधुयुतंलिहेत् ऊर्ध्ववातमहाश्वासतमकैर्मुच्यते क्षणात् ॥१४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.149",
+      "label": "149",
+      "kind": "verse",
+      "sanskrit": "पञ्चनिम्बचूर्णं कुष्ठादौ मूलं पत्रं फलं पुष्पं त्वचं निम्बात्समाहरेत् सूक्ष्मचूर्णमिदंकुर्यात्पलैः पञ्चदशोन्मितैः ॥१४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.150",
+      "label": "150",
+      "kind": "verse",
+      "sanskrit": "लोहभस्महरीतक्यौ चक्रमर्दकचित्रकौ भल्लातकं बिडङ्गानि शर्करामलकं निशा ॥१५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.151",
+      "label": "151",
+      "kind": "verse",
+      "sanskrit": "पिप्पली मरिचं शुण्ठी वाकुची कृतमालकः गोक्षुरश्च पलोन्मानमेकैकं कारयेद् बुधः ॥१५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.152",
+      "label": "152",
+      "kind": "verse",
+      "sanskrit": "सर्वमेकीकृतं चूर्णं भृङ्गराजेन भावयेत् अष्टभागावशिष्टेन खदिरासनवारिणा ॥१५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.153",
+      "label": "153",
+      "kind": "verse",
+      "sanskrit": "भावयित्वा च संशुष्कं कर्षमात्रं ततः पिबेत् खदिरासनतोयेन सर्पिषा पयसाथवा ॥१५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.154",
+      "label": "154",
+      "kind": "verse",
+      "sanskrit": "मासेन सर्वकुष्ठानि विनिहन्ति रसायनम् पञ्चनिम्बमिदं चूर्णं सर्वरोगप्रणाशनम् ॥१५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.155",
+      "label": "155",
+      "kind": "verse",
+      "sanskrit": "शतावरीचूर्णं वाजीकरणे शतावरी गोक्षुरश्च बीजं च कपिकच्छुजम् गाङ्गेरुकी चातिबला बीजमिक्षुरकोद्भवम् ॥१५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.156",
+      "label": "156",
+      "kind": "verse",
+      "sanskrit": "चूर्णितं सर्वमेकत्र गोदुग्धेन पिबेन्निशि न तृप्तिं याति नारीभिर्नरश्चूर्णप्रभावतः ॥१५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.157",
+      "label": "157",
+      "kind": "verse",
+      "sanskrit": "अश्वगन्धादिचूर्णं वाजीकरणे अश्वगन्धा दशपला तन्मात्रो वृद्धदारकः चूर्णीकृत्योभयं विद्वान्घृतभाण्डे निधापयेत् ॥१५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.158",
+      "label": "158",
+      "kind": "verse",
+      "sanskrit": "सप्तमुष्टिक इत्येष सन्निपातज्वरं जयेत् आमवातहरः कण्ठहृद्वक्त्राणां विशोधनः ॥१५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.159",
+      "label": "159",
+      "kind": "verse",
+      "sanskrit": "कर्षैकं पयसा पीत्वा नारीभिर्नैव तृप्यति अगत्वा प्रमदां भूयाद्वलीपलितवर्जितः ॥१५८ मुसल्यादिचूर्णं क्लीवतायाम् मुसलीकन्दचूर्णं तु गुडूचीसत्त्वसंयुतम् वानरीगोक्षुराभ्यां च शाल्मलीशर्करामलैः आलोड्य घृतदुग्धेन पाययेत्कामवर्धनम् ॥१५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.160",
+      "label": "160",
+      "kind": "verse",
+      "sanskrit": "नवायसचूर्णं पाण्डुरोगादौ चित्रकं त्रिफला मुस्तं विडङ्गं त्र्! यूषणानि च समभागानि कार्याणि नव भागा हतायसः ॥१६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.161",
+      "label": "161",
+      "kind": "verse",
+      "sanskrit": "एतदेकीकृतं चूर्णं मधुसर्पिर्युतं लिहेत् गोमूत्रमथवा तक्रमनुपाने प्रशस्यते ॥१६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.162",
+      "label": "162",
+      "kind": "verse",
+      "sanskrit": "पाण्डुरोगं जयत्युग्रं हृद्रो गं च भगन्दरम् शोथकुष्ठोदरार्शांसि मन्दाग्निमरुचिं कृमीन् ॥१६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.163",
+      "label": "163",
+      "kind": "verse",
+      "sanskrit": "आकारकरभादिचूर्णं स्तम्भने आकारकरभः शुण्ठी कङ्कोलं कुङ्कुमं कणा जातीफलं लवङ्गं च चन्दनं चेति कार्षिकान् ॥१६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.164",
+      "label": "164",
+      "kind": "verse",
+      "sanskrit": "चूर्णानि मानतः कुर्यादहिफेनं पलोन्मितं सर्वमेकीकृतं चूर्णं माषैकं मधुना लिहेत् ॥१६४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.165",
+      "label": "165",
+      "kind": "verse",
+      "sanskrit": "शुक्रस्तम्भकरं चूर्णं पुंसामानन्दकारकम् नारीणां प्रीतिजननं सेवेत निशि कामुकः ॥१६५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.06.166",
+      "label": "166",
+      "kind": "verse",
+      "sanskrit": "बकुलत्वक्चूर्णं दन्तदार्ढ्ये बकुलत्वग्भवं चूर्णं घर्षयेद्दन्तपङ्क्तिषु वज्रादपि दृढीभूता दन्ताः स्युश्चपला ध्रुवम् ॥१६६॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-6",
+      "kind": "summary",
+      "text_hi": "चूर्ण के लिए अत्यन्त शुष्क द्रव्य को सूक्ष्म पीसकर वस्त्र से छानने का लक्षण दिया है। गुड, शर्करा और भर्जित हिंगु की मात्रा तथा अनुपान और भावना की भूमिका स्पष्ट की गई है।"
+    },
+    {
+      "range": "7-26",
+      "kind": "summary",
+      "text_hi": "प्रारम्भिक भाग में सरल चूर्णों और औषध-गणों की रचना तथा उनके पारंपरिक गुण-कर्म बताए गए हैं; विशेष रूप से त्रिफला, त्रिकटु, पञ्चकोल, जीवनीय गण, अष्टवर्ग, लवणपञ्चक और क्षारयोग।"
+    },
+    {
+      "range": "27-45",
+      "kind": "summary",
+      "text_hi": "सुदर्शन तथा ज्वर, कास, श्वास और बालरोगों से जुड़े अनेक चूर्णों का वर्णन है।"
+    },
+    {
+      "range": "46-66",
+      "kind": "summary",
+      "text_hi": "अमातिसार, पक्वातिसार, प्रवाहिका और ग्रहणी के लिए लघु/बृहद/वृद्ध गङ्गाधर तथा अन्य संग्रहक चूर्णों का क्रम मिलता है।"
+    },
+    {
+      "range": "67-106",
+      "kind": "summary",
+      "text_hi": "दीपन-पाचन और उदर-शूल सम्बन्धी विस्तृत योग आते हैं, जिनमें लवङ्गादि, जातीफलादि, महाखाण्डव, नारायण और हपुषादि चूर्ण प्रमुख हैं।"
+    },
+    {
+      "range": "107-145",
+      "kind": "summary",
+      "text_hi": "शूल, मन्दाग्नि, आमवात, श्वास तथा ग्रहणी आदि के लिए अनेक जटिल बहुद्रव्य चूर्ण और उनके अनुपान दिए गए हैं।"
+    },
+    {
+      "range": "146-166",
+      "kind": "summary",
+      "text_hi": "अन्तिम भाग में एलादि, व्याघ्री, पञ्चनिम्ब, शतावरी, अश्वगन्धा, मुसली, नवायस और आकारकरभादि चूर्णों का वर्णन है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायां मध्यखण्डे चूर्णकल्पनानाम षष्ठोऽध्यायः॥६॥",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "अनुपान को भेषज की शरीर में गति के संदर्भ में अध्याय 6 किस प्रकार समझाता है?"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "त्रिफला की शास्त्रीय मात्रा-रचना और उसके वर्णित गुणों का सार लिखिए।"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "चूर्णों के classical indications को आधुनिक clinical diagnosis से जोड़ते समय canonical text, Dīpikā और modern interpretation को अलग क्यों रखना चाहिए?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "विकृत OCR/टाइपसेट पाठ में verse numbering दोहरने जैसी समस्या मिलने पर canonical sequence को कैसे सुरक्षित रखना चाहिए?"
+    }
+  ]
+}

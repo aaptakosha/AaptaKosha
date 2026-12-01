@@ -1,0 +1,1452 @@
+{
+  "schema_version": 1,
+  "content_id": "curriculum.ncism.bams.y1",
+  "kind": "curriculum",
+  "curriculum_id": "bams_ncism_1",
+  "version": "2021-22",
+  "year": 1,
+  "title_hi": "प्रथम व्यावसायिक बी.ए.एम.एस.",
+  "title_en": "First Professional BAMS",
+  "source": {
+    "name": "NCISM BAMS curriculum (structure as recorded in the legacy AaptaKosha migrations)",
+    "url": "https://ncismindia.org/"
+  },
+  "subjects": [
+    {
+      "subject_id": "AyUG-SN-AI",
+      "name_en": "Sanskrit evam Ayurved Itihas",
+      "name_hi": "संस्कृत एवं आयुर्वेद इतिहास",
+      "nodes": [
+        {
+          "node_id": "y1-sn-ai-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Summary / Examination (Papers & Mark Distribution)",
+          "children": [
+            {
+              "node_id": "y1-snai1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "संस्कृतवर्णानाम् परिचयः",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/01-varnamala-uccharana.md",
+              "content_ids": [
+                "note.sanskrit.01-varnamala-uccharana"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "संज्ञा-प्रकरणम्",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/02-samjna-avyaya.md",
+              "content_ids": [
+                "note.sanskrit.02-samjna-avyaya"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "उपसर्गाः",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/08-upasarga-pratyaya.md",
+              "content_ids": [
+                "note.sanskrit.08-upasarga-pratyaya"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "अव्ययम्",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/02-samjna-avyaya.md",
+              "content_ids": [
+                "note.sanskrit.02-samjna-avyaya"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "कारक-प्रकरणम् तथा वाच्यप्रयोगः",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/05-karaka-vibhakti.md",
+              "content_ids": [
+                "note.sanskrit.05-karaka-vibhakti"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "सन्धि",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/06-sandhi.md",
+              "content_ids": [
+                "note.sanskrit.06-sandhi"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "समास-प्रकरणम्",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/07-samasa.md",
+              "content_ids": [
+                "note.sanskrit.07-samasa"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "शब्दरूपाणि",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/03-shabdarupa-sarvanama.md",
+              "content_ids": [
+                "note.sanskrit.03-shabdarupa-sarvanama"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "धातुरूपाणि",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/04-dhaturupa.md",
+              "content_ids": [
+                "note.sanskrit.04-dhaturupa"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "प्रत्ययाः",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "content/sanskrit/08-upasarga-pratyaya.md",
+              "content_ids": [
+                "note.sanskrit.08-upasarga-pratyaya"
+              ]
+            },
+            {
+              "node_id": "y1-snai1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "विशेषण-विशेष्यम्",
+              "term": 3,
+              "status": "structure_ready"
+            }
+          ]
+        },
+        {
+          "node_id": "y1-sn-ai-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Summary / Examination (Papers & Mark Distribution)",
+          "children": [
+            {
+              "node_id": "y1-snai2-a",
+              "node_type": "unit",
+              "code": "A",
+              "name": "Sanskrit",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II Part A",
+              "children": [
+                {
+                  "node_id": "y1-snai2-a1",
+                  "node_type": "unit",
+                  "code": "1",
+                  "name": "निरुक्ति तथा पर्यायपदानि",
+                  "term": 1,
+                  "status": "structure_ready",
+                  "source_locator": "content/sanskrit/paper-2/part-a/01-nirukti-paryaya.md",
+                  "content_ids": [
+                    "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+                  ]
+                },
+                {
+                  "node_id": "y1-snai2-a2",
+                  "node_type": "unit",
+                  "code": "2",
+                  "name": "परिभाषापदानि",
+                  "term": 1,
+                  "status": "structure_ready",
+                  "source_locator": "content/sanskrit/paper-2/part-a/02-paribhasha.md",
+                  "content_ids": [
+                    "note.sanskrit.paper-2.part-a.02-paribhasha"
+                  ]
+                },
+                {
+                  "node_id": "y1-snai2-a3",
+                  "node_type": "unit",
+                  "code": "3",
+                  "name": "अष्टाङ्गहृदयम् — prescribed selected chapters",
+                  "term": 2,
+                  "status": "structure_ready",
+                  "source_locator": "content/sanskrit/paper-2/part-a/03-ashtanga-hridaya.md",
+                  "content_ids": [
+                    "note.sanskrit.paper-2.part-a.03-ashtanga-hridaya"
+                  ]
+                },
+                {
+                  "node_id": "y1-snai2-a4",
+                  "node_type": "unit",
+                  "code": "4",
+                  "name": "आयुर्वेद सुभाषित",
+                  "term": 2,
+                  "status": "structure_ready",
+                  "source_locator": "content/sanskrit/paper-2/part-a/04-ayurveda-subhashita.md",
+                  "content_ids": [
+                    "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+                  ]
+                },
+                {
+                  "node_id": "y1-snai2-a5",
+                  "node_type": "unit",
+                  "code": "5",
+                  "name": "पञ्चतन्त्रम् — prescribed stories",
+                  "term": 2,
+                  "status": "structure_ready",
+                  "source_locator": "content/sanskrit/paper-2/part-a/05-panchatantra.md",
+                  "content_ids": [
+                    "note.sanskrit.paper-2.part-a.05-panchatantra"
+                  ]
+                }
+              ]
+            },
+            {
+              "node_id": "y1-snai2-b",
+              "node_type": "unit",
+              "code": "B",
+              "name": "Ayurved Itihas",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II Part B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-PV",
+      "name_en": "Padartha Vijnanam",
+      "name_hi": "पदार्थ विज्ञानम्",
+      "nodes": [
+        {
+          "node_id": "y1-pv-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Contents of Course",
+          "children": [
+            {
+              "node_id": "y1-pv-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Ayurveda Nirupana",
+              "term": 1,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 1",
+              "content_ids": [
+                "note.padartha-vijnanam.01-ayurveda-nirupana"
+              ]
+            },
+            {
+              "node_id": "y1-pv-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Padartha and Darshana Nirupana",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 2",
+              "content_ids": [
+                "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Dravya vijnaneeyam",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 3",
+              "content_ids": [
+                "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Guna vijnaneeyam",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 4",
+              "content_ids": [
+                "note.padartha-vijnanam.04-guna-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Karma vijnaneeyam",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 5",
+              "content_ids": [
+                "note.padartha-vijnanam.05-karma-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Samanya vijnaneeyam",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 6",
+              "content_ids": [
+                "note.padartha-vijnanam.06-samanya-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Vishesha vijnaneeyam",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 7",
+              "content_ids": [
+                "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Samavaya vijnaneeyam",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 8",
+              "content_ids": [
+                "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Abhava vijnaneeyam",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 9",
+              "content_ids": [
+                "note.padartha-vijnanam.09-abhava-vijnaneeyam"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "y1-pv-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Examination/Paper structure",
+          "children": [
+            {
+              "node_id": "y1-pv2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Pariksha",
+              "term": 1,
+              "marks": 26.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 1",
+              "content_ids": [
+                "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+              ]
+            },
+            {
+              "node_id": "y1-pv2-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Aptopdesha Pariksha/Pramana",
+              "term": 1,
+              "marks": 6.0,
+              "non_lecture_hours": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 2",
+              "content_ids": [
+                "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+              ]
+            },
+            {
+              "node_id": "y1-pv2-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Pratyaksha Pariksha/Pramana",
+              "term": 2,
+              "marks": 42.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 14.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 3",
+              "content_ids": [
+                "note.padartha-vijnanam.12-pratyaksha-pariksha-pramana"
+              ]
+            },
+            {
+              "node_id": "y1-pv2-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Anumana Pariksha/Pramana",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 4",
+              "content_ids": [
+                "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+              ]
+            },
+            {
+              "node_id": "y1-pv2-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Yukti Pariksha/Pramana",
+              "term": 3,
+              "marks": 32.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 5",
+              "content_ids": [
+                "note.padartha-vijnanam.14-yukti-pariksha-pramana"
+              ]
+            },
+            {
+              "node_id": "y1-pv2-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Upamana Pramana",
+              "term": 3,
+              "marks": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 6",
+              "content_ids": [
+                "note.padartha-vijnanam.15-upamana-pramana"
+              ]
+            },
+            {
+              "node_id": "y1-pv2-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Karya-Karana Siddhanta",
+              "term": 3,
+              "marks": 11.0,
+              "lecture_hours": 13.0,
+              "non_lecture_hours": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper II topic 7",
+              "content_ids": [
+                "note.padartha-vijnanam.16-karya-karana-siddhanta"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-SA1",
+      "name_en": "Samhita Adhyayan-1",
+      "name_hi": "संहिता अध्ययन-१",
+      "nodes": [
+        {
+          "node_id": "y1-sa1-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Contents of Course",
+          "children": [
+            {
+              "node_id": "y1-sa1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Introduction to Samhita",
+              "term": 1,
+              "lecture_hours": 15.0,
+              "non_lecture_hours": 9.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 1"
+            },
+            {
+              "node_id": "y1-sa1-2",
+              "node_type": "chapter",
+              "code": "AH.Su.1",
+              "name": "Ayushkamiya Adhyaya",
+              "term": 1,
+              "marks": 50.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 3.0,
+              "status": "published",
+              "source_locator": "Table 2, Ashtanga Hridaya Sutrasthana 1",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-1",
+                "ashtanga.hridaya.sutra.01"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-3",
+              "node_type": "chapter",
+              "code": "AH.Su.2",
+              "name": "AH Su.2 Dinacharya Adhyaya",
+              "term": 1,
+              "status": "published",
+              "source_locator": "Paper I topic 3",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-2",
+                "ashtanga.hridaya.sutra.02"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-4",
+              "node_type": "chapter",
+              "code": "AH.Su.3",
+              "name": "AH Su.3 Rutucarya Adhyaya",
+              "term": 1,
+              "status": "published",
+              "source_locator": "Paper I topic 4",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-3",
+                "ashtanga.hridaya.sutra.03"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-5",
+              "node_type": "chapter",
+              "code": "AH.Su.4",
+              "name": "AH Su.4 Roganutpadaniya Adhyaya",
+              "term": 1,
+              "status": "published",
+              "source_locator": "Paper I topic 5",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-4",
+                "ashtanga.hridaya.sutra.04"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-6",
+              "node_type": "chapter",
+              "code": "AH.Su.5",
+              "name": "AH Su.5 Dravadravya Vijnaniya Adhyaya",
+              "term": 1,
+              "status": "published",
+              "source_locator": "Paper I topic 6",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-5"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-7",
+              "node_type": "chapter",
+              "code": "AH.Su.6",
+              "name": "AH Su.6 Annaswaroopa Vijnaneeya Adhyaya",
+              "term": 2,
+              "status": "published",
+              "source_locator": "Paper I topic 7",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-6"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-8",
+              "node_type": "chapter",
+              "code": "AH.Su.7",
+              "name": "AH Su.7 Annaraksha Adhyaya",
+              "term": 2,
+              "status": "published",
+              "source_locator": "Paper I topic 8",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-7"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-9",
+              "node_type": "chapter",
+              "code": "AH.Su.8",
+              "name": "AH Su.8 Matrashitiya Adhyaya",
+              "term": 2,
+              "status": "published",
+              "source_locator": "Paper I topic 9",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-8"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-10",
+              "node_type": "chapter",
+              "code": "AH.Su.9",
+              "name": "AH Su.9 Dravyaadi Vijnaniya Adhyaya",
+              "term": 2,
+              "status": "published",
+              "source_locator": "Paper I topic 10",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-9"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-11",
+              "node_type": "chapter",
+              "code": "AH.Su.10",
+              "name": "AH Su.10 Rasabhediya Adhyaya",
+              "term": 2,
+              "status": "published",
+              "source_locator": "Paper I topic 11",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-10"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-12",
+              "node_type": "chapter",
+              "code": "AH.Su.11",
+              "name": "AH Su.11 Doshadi Vijnaniya Adhyaya",
+              "term": 3,
+              "status": "published",
+              "source_locator": "Paper I topic 12",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-11"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-13",
+              "node_type": "chapter",
+              "code": "AH.Su.12",
+              "name": "AH Su.12 Doshabhediya Adhyaya",
+              "term": 3,
+              "status": "published",
+              "source_locator": "Paper I topic 13",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-12"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-14",
+              "node_type": "chapter",
+              "code": "AH.Su.13",
+              "name": "AH Su.13 Doshopakramaniya Adhyaya",
+              "term": 3,
+              "status": "published",
+              "source_locator": "Paper I topic 14",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-13"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-15",
+              "node_type": "chapter",
+              "code": "AH.Su.14",
+              "name": "AH Su.14 Dvividhopakramaniya Adhyaya",
+              "term": 3,
+              "status": "published",
+              "source_locator": "Paper I topic 15",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-14"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-16",
+              "node_type": "chapter",
+              "code": "AH.Su.15",
+              "name": "AH Su.15 Shodhanadigana Sangraha Adhyaya",
+              "term": 3,
+              "status": "published",
+              "source_locator": "Paper I topic 16",
+              "content_ids": [
+                "ncism.y1.ayug-sa1.ah-su-15"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-17",
+              "node_type": "chapter",
+              "code": "Ch.Su.1",
+              "name": "Ch Su.1 Deerghanjiviteeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 17",
+              "content_ids": [
+                "charaka.sutra.01",
+                "charaka.sutra.01.ncism-revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-18",
+              "node_type": "chapter",
+              "code": "Ch.Su.2",
+              "name": "Ch Su.2 Apamarga Tanduliya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 18",
+              "content_ids": [
+                "charaka.sutra.02",
+                "charaka.sutra.02.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-19",
+              "node_type": "chapter",
+              "code": "Ch.Su.3",
+              "name": "Ch Su.3 Aragvadhiya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 19",
+              "content_ids": [
+                "charaka.sutra.03",
+                "charaka.sutra.03.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-20",
+              "node_type": "chapter",
+              "code": "Ch.Su.4",
+              "name": "Ch Su.4 Shadvirechana-shatashritiya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 20",
+              "content_ids": [
+                "charaka.sutra.04",
+                "charaka.sutra.04.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-21",
+              "node_type": "chapter",
+              "code": "Ch.Su.5",
+              "name": "Ch Su.5 Matrashiteeya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 21",
+              "content_ids": [
+                "charaka.sutra.05",
+                "charaka.sutra.05.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-22",
+              "node_type": "chapter",
+              "code": "Ch.Su.6",
+              "name": "Ch Su.6 Tasyashiteeya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 22",
+              "content_ids": [
+                "charaka.sutra.06",
+                "charaka.sutra.06.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-23",
+              "node_type": "chapter",
+              "code": "Ch.Su.7",
+              "name": "Ch Su.7 Naveganadharaniya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 23",
+              "content_ids": [
+                "charaka.sutra.07",
+                "charaka.sutra.07.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-24",
+              "node_type": "chapter",
+              "code": "Ch.Su.8",
+              "name": "Ch Su.8 Indriyopakramaniya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 24",
+              "content_ids": [
+                "charaka.sutra.08",
+                "charaka.sutra.08.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-25",
+              "node_type": "chapter",
+              "code": "Ch.Su.9",
+              "name": "Ch Su.9 Khuddakachatushpada Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 25",
+              "content_ids": [
+                "charaka.sutra.09",
+                "charaka.sutra.09.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-26",
+              "node_type": "chapter",
+              "code": "Ch.Su.10",
+              "name": "Ch Su.10 Mahachatushpada Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 26",
+              "content_ids": [
+                "charaka.sutra.10",
+                "charaka.sutra.10.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-27",
+              "node_type": "chapter",
+              "code": "Ch.Su.11",
+              "name": "Ch Su.11 Tisraishaniya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 27",
+              "content_ids": [
+                "charaka.sutra.11",
+                "charaka.sutra.11.revision"
+              ]
+            },
+            {
+              "node_id": "y1-sa1-28",
+              "node_type": "chapter",
+              "code": "Ch.Su.12",
+              "name": "Ch Su.12 Vatakalakaliya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 28",
+              "content_ids": [
+                "charaka.sutra.12",
+                "charaka.sutra.12.revision"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-RS",
+      "name_en": "Rachana Sharira",
+      "name_hi": "रचना शारीर",
+      "nodes": [
+        {
+          "node_id": "y1-rs-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Contents of Course",
+          "children": [
+            {
+              "node_id": "y1-rs-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Shariropkramaniya Shaarira",
+              "term": 1,
+              "marks": 6.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 1"
+            },
+            {
+              "node_id": "y1-rs-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Paribhasha Shaarira",
+              "term": 1,
+              "marks": 4.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 2"
+            },
+            {
+              "node_id": "y1-rs-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Garbha Shaarira",
+              "term": 1,
+              "marks": 15.0,
+              "lecture_hours": 17.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 3"
+            },
+            {
+              "node_id": "y1-rs-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Asthi Shaarira",
+              "term": 1,
+              "marks": 4.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 4"
+            },
+            {
+              "node_id": "y1-rs-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Sandhi Shaarira",
+              "term": 2,
+              "marks": 4.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 5"
+            },
+            {
+              "node_id": "y1-rs-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Snayu Sharir",
+              "term": 2,
+              "marks": 3.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 6"
+            },
+            {
+              "node_id": "y1-rs-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Peshi Shaarira",
+              "term": 2,
+              "marks": 3.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 7"
+            },
+            {
+              "node_id": "y1-rs-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Kesha, Danta, Nakha Sharir",
+              "term": 2,
+              "marks": 4.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 8"
+            }
+          ]
+        },
+        {
+          "node_id": "y1-rs-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "E-Paper Layout, Paper II",
+          "children": [
+            {
+              "node_id": "y1-rs2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Pramana Sharira",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 1"
+            },
+            {
+              "node_id": "y1-rs2-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Koshtha Evam Ashaya Sharira",
+              "term": 1,
+              "marks": 4.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 2"
+            },
+            {
+              "node_id": "y1-rs2-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Sira Sharir",
+              "term": 2,
+              "marks": 4.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 3"
+            },
+            {
+              "node_id": "y1-rs2-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Dhamani Sharir",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 4"
+            },
+            {
+              "node_id": "y1-rs2-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Strotas Shaarira",
+              "term": 2,
+              "marks": 7.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 5"
+            },
+            {
+              "node_id": "y1-rs2-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Kala Shaarira",
+              "term": 3,
+              "marks": 4.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 6"
+            },
+            {
+              "node_id": "y1-rs2-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Indriya Shaarira",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 7"
+            },
+            {
+              "node_id": "y1-rs2-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Twacha Sharir",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 8"
+            },
+            {
+              "node_id": "y1-rs2-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Marma Sharira",
+              "term": 2,
+              "marks": 15.0,
+              "lecture_hours": 13.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-KS",
+      "name_en": "Kriya Sharira",
+      "name_hi": "क्रिया शारीर",
+      "nodes": [
+        {
+          "node_id": "y1-ks-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Contents of Course",
+          "children": [
+            {
+              "node_id": "y1-ks-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Sharir",
+              "term": 1,
+              "marks": 8.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 1",
+              "content_ids": [
+                "module.kriya-sharir.01",
+                "note.kriya-sharir.01-sharir"
+              ]
+            },
+            {
+              "node_id": "y1-ks-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Basic principles of Ayurveda",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 2"
+            },
+            {
+              "node_id": "y1-ks-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Tridosha",
+              "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 3"
+            },
+            {
+              "node_id": "y1-ks-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Vata Dosha",
+              "term": 1,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 4"
+            },
+            {
+              "node_id": "y1-ks-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Pitta Dosha",
+              "term": 1,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 5"
+            },
+            {
+              "node_id": "y1-ks-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Kapha Dosha",
+              "term": 2,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 6"
+            },
+            {
+              "node_id": "y1-ks-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Dosha Vriddhi-Kshaya",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 7"
+            },
+            {
+              "node_id": "y1-ks-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Kriyakala",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 8"
+            },
+            {
+              "node_id": "y1-ks-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Prakriti",
+              "term": 2,
+              "marks": 7.0,
+              "lecture_hours": 7.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 9"
+            },
+            {
+              "node_id": "y1-ks-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Ahara",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, Paper I topic 10"
+            }
+          ]
+        },
+        {
+          "node_id": "y1-ks-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "E-Paper Layout, Paper II",
+          "children": [
+            {
+              "node_id": "y1-ks2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Dhatu",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 1"
+            },
+            {
+              "node_id": "y1-ks2-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Rasa Dhatu",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 2"
+            },
+            {
+              "node_id": "y1-ks2-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Rakta Dhatu",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 3"
+            },
+            {
+              "node_id": "y1-ks2-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Mamsa Dhatu",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 4"
+            },
+            {
+              "node_id": "y1-ks2-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Meda Dhatu",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 5"
+            },
+            {
+              "node_id": "y1-ks2-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Asthi Dhatu",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 6"
+            },
+            {
+              "node_id": "y1-ks2-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Majja Dhatu",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 7"
+            },
+            {
+              "node_id": "y1-ks2-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Shukra Dhatu",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 8"
+            },
+            {
+              "node_id": "y1-ks2-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Concept of Ashraya-Ashrayi bhava",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 9"
+            },
+            {
+              "node_id": "y1-ks2-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Ojas",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 10"
+            },
+            {
+              "node_id": "y1-ks2-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Upadhatu: Stanya, Artava, Tvak",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 11"
+            },
+            {
+              "node_id": "y1-ks2-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Mala: Purisha, Mutra, Sveda, Dhatumala",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 12"
+            },
+            {
+              "node_id": "y1-ks2-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Indriya Vidnyan",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 13"
+            },
+            {
+              "node_id": "y1-ks2-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Manas",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 14"
+            },
+            {
+              "node_id": "y1-ks2-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Atma",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 15"
+            },
+            {
+              "node_id": "y1-ks2-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Nidra & Swapna",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 16"
+            },
+            {
+              "node_id": "y1-ks2-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Haemopoetic system",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 17"
+            },
+            {
+              "node_id": "y1-ks2-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Immunity",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 18"
+            },
+            {
+              "node_id": "y1-ks2-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Physiology of cardio-vascular system",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 19"
+            },
+            {
+              "node_id": "y1-ks2-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "Muscle physiology",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 20"
+            },
+            {
+              "node_id": "y1-ks2-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Adipose tissue",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 21"
+            },
+            {
+              "node_id": "y1-ks2-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Physiology of male and female reproductive system",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 22"
+            },
+            {
+              "node_id": "y1-ks2-23",
+              "node_type": "unit",
+              "code": "23",
+              "name": "Physiology of Excretion",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 23"
+            },
+            {
+              "node_id": "y1-ks2-24",
+              "node_type": "unit",
+              "code": "24",
+              "name": "Special Senses, Sleep and Dreams",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper II topic 24"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

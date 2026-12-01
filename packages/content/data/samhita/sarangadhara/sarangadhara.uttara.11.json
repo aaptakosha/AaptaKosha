@@ -1,0 +1,1209 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.uttara.11",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "uttara",
+  "section_title_hi": "उत्तरखण्ड",
+  "chapter_no": 11,
+  "title_hi": "लेपमूर्धतैलकर्णपूरणविधिः",
+  "title_sa": "लेपमूर्धतैलकर्णपूरणविधिः",
+  "title_en": "Lepamūrdhatailakarṇapūraṇavidhi",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Uttara Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/उत्तरखण्डम्",
+      "role": "primary Sanskrit witness; chapter identity, v1-152 and colophon"
+    },
+    {
+      "name": "TransLiteral Foundations — Uttara Khaṇḍa Chapter 11",
+      "url": "https://www.transliteral.org/pages/z210314214544/view",
+      "role": "independent online Sanskrit witness; v119-152 and colophon cross-check, including chapter closing"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/",
+      "role": "printed Dīpikā witness and Hindi commentary/source reconciliation"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.uttara.11.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "लेप की मूल संकल्पना और प्रारम्भिक योग",
+      "range": "1-19",
+      "verse_ids": [
+        "sarangadhara.uttara.11.1",
+        "sarangadhara.uttara.11.2",
+        "sarangadhara.uttara.11.3",
+        "sarangadhara.uttara.11.4",
+        "sarangadhara.uttara.11.5",
+        "sarangadhara.uttara.11.6",
+        "sarangadhara.uttara.11.7",
+        "sarangadhara.uttara.11.8",
+        "sarangadhara.uttara.11.9",
+        "sarangadhara.uttara.11.10",
+        "sarangadhara.uttara.11.11",
+        "sarangadhara.uttara.11.12",
+        "sarangadhara.uttara.11.13",
+        "sarangadhara.uttara.11.14",
+        "sarangadhara.uttara.11.15",
+        "sarangadhara.uttara.11.16",
+        "sarangadhara.uttara.11.17",
+        "sarangadhara.uttara.11.18",
+        "sarangadhara.uttara.11.19"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.11.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "त्वचा, केश, श्वित्र, नेत्र और शिरःपीडा लेप",
+      "range": "20-70",
+      "verse_ids": [
+        "sarangadhara.uttara.11.20",
+        "sarangadhara.uttara.11.21",
+        "sarangadhara.uttara.11.22",
+        "sarangadhara.uttara.11.23",
+        "sarangadhara.uttara.11.24",
+        "sarangadhara.uttara.11.25",
+        "sarangadhara.uttara.11.26",
+        "sarangadhara.uttara.11.27",
+        "sarangadhara.uttara.11.28",
+        "sarangadhara.uttara.11.29",
+        "sarangadhara.uttara.11.30",
+        "sarangadhara.uttara.11.31",
+        "sarangadhara.uttara.11.32",
+        "sarangadhara.uttara.11.33",
+        "sarangadhara.uttara.11.34",
+        "sarangadhara.uttara.11.35",
+        "sarangadhara.uttara.11.36",
+        "sarangadhara.uttara.11.37",
+        "sarangadhara.uttara.11.38",
+        "sarangadhara.uttara.11.39",
+        "sarangadhara.uttara.11.40",
+        "sarangadhara.uttara.11.41",
+        "sarangadhara.uttara.11.42",
+        "sarangadhara.uttara.11.43",
+        "sarangadhara.uttara.11.44",
+        "sarangadhara.uttara.11.45",
+        "sarangadhara.uttara.11.46",
+        "sarangadhara.uttara.11.47",
+        "sarangadhara.uttara.11.48",
+        "sarangadhara.uttara.11.49",
+        "sarangadhara.uttara.11.50",
+        "sarangadhara.uttara.11.51",
+        "sarangadhara.uttara.11.52",
+        "sarangadhara.uttara.11.53",
+        "sarangadhara.uttara.11.54",
+        "sarangadhara.uttara.11.55",
+        "sarangadhara.uttara.11.56",
+        "sarangadhara.uttara.11.57",
+        "sarangadhara.uttara.11.58",
+        "sarangadhara.uttara.11.59",
+        "sarangadhara.uttara.11.60",
+        "sarangadhara.uttara.11.61",
+        "sarangadhara.uttara.11.62",
+        "sarangadhara.uttara.11.63",
+        "sarangadhara.uttara.11.64",
+        "sarangadhara.uttara.11.65",
+        "sarangadhara.uttara.11.66",
+        "sarangadhara.uttara.11.67",
+        "sarangadhara.uttara.11.68",
+        "sarangadhara.uttara.11.69",
+        "sarangadhara.uttara.11.70"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.11.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "प्रलेप-प्रदेह और व्रण-लेप क्रम",
+      "range": "71-88",
+      "verse_ids": [
+        "sarangadhara.uttara.11.71",
+        "sarangadhara.uttara.11.72",
+        "sarangadhara.uttara.11.73",
+        "sarangadhara.uttara.11.74",
+        "sarangadhara.uttara.11.75",
+        "sarangadhara.uttara.11.76",
+        "sarangadhara.uttara.11.77",
+        "sarangadhara.uttara.11.78",
+        "sarangadhara.uttara.11.79",
+        "sarangadhara.uttara.11.80",
+        "sarangadhara.uttara.11.81",
+        "sarangadhara.uttara.11.82",
+        "sarangadhara.uttara.11.83",
+        "sarangadhara.uttara.11.84",
+        "sarangadhara.uttara.11.85",
+        "sarangadhara.uttara.11.86",
+        "sarangadhara.uttara.11.87",
+        "sarangadhara.uttara.11.88"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.11.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "व्रण तथा विविध रोगों के लेप",
+      "range": "89-120",
+      "verse_ids": [
+        "sarangadhara.uttara.11.89",
+        "sarangadhara.uttara.11.90",
+        "sarangadhara.uttara.11.91",
+        "sarangadhara.uttara.11.92",
+        "sarangadhara.uttara.11.93",
+        "sarangadhara.uttara.11.94",
+        "sarangadhara.uttara.11.95",
+        "sarangadhara.uttara.11.96",
+        "sarangadhara.uttara.11.97",
+        "sarangadhara.uttara.11.98",
+        "sarangadhara.uttara.11.99",
+        "sarangadhara.uttara.11.100",
+        "sarangadhara.uttara.11.101",
+        "sarangadhara.uttara.11.102",
+        "sarangadhara.uttara.11.103",
+        "sarangadhara.uttara.11.104",
+        "sarangadhara.uttara.11.105",
+        "sarangadhara.uttara.11.106",
+        "sarangadhara.uttara.11.107",
+        "sarangadhara.uttara.11.108",
+        "sarangadhara.uttara.11.109",
+        "sarangadhara.uttara.11.110",
+        "sarangadhara.uttara.11.111",
+        "sarangadhara.uttara.11.112",
+        "sarangadhara.uttara.11.113",
+        "sarangadhara.uttara.11.114",
+        "sarangadhara.uttara.11.115",
+        "sarangadhara.uttara.11.116",
+        "sarangadhara.uttara.11.117",
+        "sarangadhara.uttara.11.118",
+        "sarangadhara.uttara.11.119",
+        "sarangadhara.uttara.11.120"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.11.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "मूर्धतैल और शिरोबस्ति",
+      "range": "121-127",
+      "verse_ids": [
+        "sarangadhara.uttara.11.121",
+        "sarangadhara.uttara.11.122",
+        "sarangadhara.uttara.11.123",
+        "sarangadhara.uttara.11.124",
+        "sarangadhara.uttara.11.125",
+        "sarangadhara.uttara.11.126",
+        "sarangadhara.uttara.11.127"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.11.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "कर्णपूरण और कर्णरोग सम्बन्धी योग",
+      "range": "128-152",
+      "verse_ids": [
+        "sarangadhara.uttara.11.128",
+        "sarangadhara.uttara.11.129",
+        "sarangadhara.uttara.11.130",
+        "sarangadhara.uttara.11.131",
+        "sarangadhara.uttara.11.132",
+        "sarangadhara.uttara.11.133",
+        "sarangadhara.uttara.11.134",
+        "sarangadhara.uttara.11.135",
+        "sarangadhara.uttara.11.136",
+        "sarangadhara.uttara.11.137",
+        "sarangadhara.uttara.11.138",
+        "sarangadhara.uttara.11.139",
+        "sarangadhara.uttara.11.140",
+        "sarangadhara.uttara.11.141",
+        "sarangadhara.uttara.11.142",
+        "sarangadhara.uttara.11.143",
+        "sarangadhara.uttara.11.144",
+        "sarangadhara.uttara.11.145",
+        "sarangadhara.uttara.11.146",
+        "sarangadhara.uttara.11.147",
+        "sarangadhara.uttara.11.148",
+        "sarangadhara.uttara.11.149",
+        "sarangadhara.uttara.11.150",
+        "sarangadhara.uttara.11.151",
+        "sarangadhara.uttara.11.152"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.uttara.11.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "लेपस्य नामानि तद्भेदाश्च आलेपस्य च नामानि लिप्तो लेपश्च लेपनम् दोषघ्नो विषहा वर्ण्यो मुखलेपस्त्रिधा मतः ॥१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "लेपस्य मात्रा त्रिप्रमाणश्चतुर्भागस्त्रिभागोऽधाङ्गुलोन्नतः आद्रो र्! व्याधिहरः स स्याच्छुष्को दूषयतिच्छविम् ॥२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "शोथघ्नो लेपः पुनर्नवा दारु शुण्ठीं सिद्धार्थं शिग्रुमेव च पिष्ट्वा चैवारनालेन प्रलेपः सर्वशोथजित् ॥३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "दाहनाशको लेपः बिभीतफलमज्जाया लेपो दाहार्त्तिनाशनः ॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "विसर्पशोथव्रणादौ दशाङ्गलेपः शिरीषं मधुयष्टी च तगरं रक्तचन्दनम् एला मांसी निशायुग्मं कुष्ठं बालकमेव च इति संचूर्ण्य लेपोऽय पञ्चमांशघृतप्लुतः ॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "जलेन क्रियते सुज्ञैर्दशाङ्ग इति संज्ञितः विसर्पान्विषविस्फोटशोथान्दुष्टव्रणाञ्जयेत् ॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "आरुष्करशोथघ्नो लेपः अजादुग्धतिलैर्लेपो नवनीतेन संयुतः शोथमारुष्करं हन्ति लेपो वा कृष्णमृत्तिकैः ॥७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "कीटघ्नो लेपः लाङ्गल्यतिविषाऽलाबुजालिनीमूलबीजकैः लेपो धान्याम्बुसम्पिष्टः कीटविस्फोटनाशनः ॥८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "मुखकान्तिकरो लेपः रक्तचन्दनमञ्जिष्ठलोध्रकुष्ठप्रियङ्गवः वटाङ्कुरा मसूराश्च व्यङ्गघ्ना मुखकान्तिदाः ॥९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "मुखकान्तिकरं लेपान्तरम् मातुलुङ्गजटा सर्पिः शिला गोशकृतो रसः मुखकान्तिकरो लेपः पिटिकाव्यङ्गकालजित् ॥१०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "तारुण्यपिटिकाऽपहा लेपा लोध्रधान्यवचालेपस्तारुण्यपिटिकाऽपहः तद्वद्गोरोचनायुक्तं मरिचं मुखलेपनम् सिद्धार्थकवचालोध्रसैन्धवैश्च प्रलेपनम् ॥११॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "व्यङ्गहरा लेपाः व्यङ्गेषु चार्जुनत्वग्वामञ्जिष्ठा वा समाक्षिका लेपः सनवनीतो वा श्वेताश्वखुरजामषी ॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "मुखकार्ष्ण्ये लेपः अर्कक्षीरहरिद्रा भ्यां मर्दयित्वा विलेपनात् मुखकार्ष्ण्यं शमं याति चिरकालोद्भवं ध्रुवम् ॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "तत्रैव लेपान्तरम् वटस्य पाण्डुपत्राणि मालती रक्तचन्दनम् ॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "कुष्ठं कालीयकं लोध्रमेभिर्लेपं प्रयोजयेत् तारुण्यपिटिकाव्यङ्गनीलिकादिविनाशनम् ॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "अरुंषिकायां लेपः पुराणमथ पिण्याकं पुरीषं कुक्कुटस्य च मूत्रपिष्टः प्रलेपोऽय शीघ्रं हन्यादरुंषिकाम् ॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "तत्रैव लेपान्तरम् खदिरारिष्टजम्बूनां त्वग्भिर्वा मूत्रसंयुतैः कुटजत्वक्सैन्धवं च लेपो हन्यादरुंषिकाम् ॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "दारुणके लेपः प्रियाल बीजमधुककुष्ठमाषैः ससैन्धवैः कार्यो दारुणके मूर्ध्नि प्रलेपो मधुसंयुतः ॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "तत्रैवान्यल्लेपद्वयम् दुग्धेन खाखसं बीजं प्रलेपाद्दारुणं जयेत् आम्रबीजस्य चूर्णं तु शिवाचूर्णसमं द्वयम् दुग्धपिष्टः प्रलेपोऽय दारुणं हन्ति दारुणम् ॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "इन्द्र लुप्ते लेपः रसस्तिक्तपटोलस्य पत्राणां तद्विलेपनात् इन्द्र लुप्तं शमं याति त्रिभिरेव दिनैर्ध्रुवम् ॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "अत्रैवान्येऽपि लेपाः इन्द्र लुप्तापहो लेपो मधुना बृहतीरसः गुञ्जामूलं फलं वाऽपि भल्लातकरसोऽपि वा ॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "केशवर्द्धको लेपः गोक्षुरस्तिलपुष्पाणि तुल्ये च मधुसर्पिषी शिरः प्रलेपनं तेन केशसंवर्धनं परम् ॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "रोमोत्पादको लेपः हस्तिदन्तमषीं कृत्वा छागीदुग्धं रसाञ्जनम् रोमाण्यनेन जायन्ते लेपात्पाणितलेष्वपि ॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "इन्द्र लुप्तघ्नोऽन्यो लेपः यष्टीन्दीवरमृद्वीकातैलाज्यक्षीरलेपनैः इन्द्र लुप्तं शमं याति केशाः स्युः सघना दृढाः ॥२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "केशवर्द्धकोऽन्यो लेपः चतुष्पदानां त्वग्रोमनखशृङ्गास्थिभस्मभिः तैलेन सह लेपोऽय रोमसंजननः परः ॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "केशकृष्णीकरणलेपः इन्द्र वारुणिकाबीजतैलेनाभ्यङ्गमाचरेत् प्रत्यहं तेन जायन्ते कुन्तला भृङ्गसन्निभाः ॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "पलितघ्नो लेपः अयोरजो भृङ्गराजस्त्रिफला कृष्णमृत्तिका स्थितमिक्षुरसे मासं लेपनात्पलितं जयेत् ॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः धात्रीफलत्रयं पथ्ये द्वे तथैकं बिभीतकम् पञ्चाम्रमज्जा लोहस्य कर्षैकं च प्रदीयते ॥२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "पिष्ट्वा लोहमये भाण्डे स्थापयेदुषितं निशि लेपोऽय हन्ति न चिरादकालपलितं महत् ॥२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "अन्यः केशकृष्णीकरणलेपः त्रिफला नीलिकापत्रं लोहं भृङ्गरजः समम् अविमूत्रेण सम्पिष्टं लेपात्कृष्णीकरं स्मृतम् ॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "पलितनाशककल्पविधिः त्रिफला लोहचूर्णं च दाडिमत्वग्बिसं तथा प्रत्येकं पञ्चपलिकं चूर्णं कुर्याद्विचक्षणः ॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "भृङ्गराजरसस्यापि प्रस्थषट्कं प्रदापयेत् क्षिप्त्वा लोहमये पात्रे भूमिमध्ये निधापयेत् ॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "मासमेकं ततः कुर्याच्छागीदुग्धेन लेपनम् कूर्चे शिरसि रात्रौ च संवेष्ट्यैरण्डपत्रकैः ॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "स्वपेत्प्रातस्ततः कुर्यात्स्नानं तेन च जायते पलितस्य विनाशश्च त्रिभिर्लेपैर्न संशयः ॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "केशनाशको लेपः शङ्खचूर्णस्य भागौ द्वौ हरितालं च भागिकम् ॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "मनः शिला चार्धभागा स्वर्जिका चैकभागिका लेपोऽय वारिपिष्टस्तु केशानुत्पाट्य दीयते ॥३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "अनया लेपयुक्त्या च सप्तवेलं प्रयुक्तया निर्मूलं केशस्थानं स्यात्क्षपणस्य शिरो यथा ॥३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः तालकं शाणयुग्मं स्यात्षट् शाणं शङ्खचूर्णकम् द्विशाणिकं पलाशस्य क्षारं दत्त्वा प्रमर्दयेत् ॥३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "कदलीदण्डतोयेन रविपत्ररसेन वा अस्यापि सप्तभिर्लेपै रोम्णां शातनमुत्तमम् ॥३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "श्वित्रनाशको लेपः सुवर्णपुष्पी कासीसं विडङ्गानि मनः शिला रोचना सैन्धवं चैव लेपनाच्छिवत्रनाशनम् ॥४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "अन्योः लेपः वायस्येडगजाकुष्ठकृष्णाभिर्गुटिका कृता बस्तमूत्रेण सम्पिष्टा प्रलेपाच्छिवत्रनाशिनी ॥४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "लेपान्तरम् तालकं शाणमात्रं स्याच्चतुःशाणा च वाकुची गोमूत्रपिष्टं तच्चूर्णं लेपनाच्छिक्त्रनाशनम् ॥४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "सर्वश्वित्रहरलेपः वाकुची वेतसो लाक्षा काकोदुम्बरिका कणा रसाञ्जनमयश्चूर्णं तिलाः कृष्णास्तदेकतः ॥४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "चूर्णयित्वा गवां पित्तैः पिष्ट्वा च गुटिका कृता अस्याः प्रलेपाच्छिवत्राणि प्रणश्यन्त्यतिवेगतः ॥४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "सिध्महरो लेपः धात्री सर्जरसश्चैव यवक्षारश्च चूर्णितः सौवीरेण प्रलेपोऽय प्रयोज्यः सिध्मनाशने ॥४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः दार्वी मूलकबीजानि तालकं सुरदारु च ताम्बूलपत्रं सर्वाणि कार्षिकाणि पृथक्पृथक् ॥४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "शङ्खचूर्णं शाणमात्रं सर्वाण्येकत्र कारयेत् लेपोऽय वारिणा पिष्टः सिध्मनां नाशनः परः ॥४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "नेत्ररोगहरो लेपः हरीतकी सैन्धवं च गैरिकं च रसाञ्जनम् विडालको जले पिष्टः सर्वनेत्रामयापहः ॥४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः रसाञ्जनं व्योषयुतं सम्पिष्टं वटकीकृतम् कण्डूं पाकान्वितां हन्ति लेपादञ्जननामिकाम् ॥४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "दद्रू कण्ड्वादौ लेपः प्रपुन्नाटस्य बीजानि वाकुची सर्षपास्तिलाः कुष्ठं निशाद्वयं मुस्तं पिष्ट्वा तक्रेण चैकतः प्रलेपादस्य नश्यन्ति दद्रू कण्डूविचर्चिकाः ॥५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "पामादिषु लेपः हेमक्षीरी विडङ्गानि दरदं गन्धकस्तथा दद्रू घ्नः कुष्ठसिन्दूरे सर्वाण्येकत्र मर्दयेत् ॥५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "धत्तूरनिम्बताम्बूलीपत्राणां स्वरसैः पृथक् अस्य प्रलेपमात्रेण पामादद्रू विर्चिकाः ॥५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "कण्डूश्च रकसश्चैव प्रशमं यान्ति वेगतः ॥५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "कण्डूपामादिष्वन्यो लेपः दूर्वाऽभया सैन्धवं च चक्रमर्दः कुठेरकः एभिस्तक्रयुतो लेपः कण्डूपामाविनाशनः ॥५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "तत्रैवान्यो लेपः दूर्वानिशायुतो लेपः कण्डूपामाविनाशनः कृमिदद्रुहरश्चैव शीतपित्तापहः स्मृतः ॥५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "दद्रू घ्नो लेपः सिद्धार्थरजनीकुष्ठप्रपुन्नाटतिलैः सह कटुतैलेन संमिश्रं दद्रू घ्नं च प्रलेपनम् ॥५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "वातविसर्पहा लेपः रास्ना नीलोत्पलं दारु चन्दनं मधुकं बला घृतक्षीरयुतो लेपो वातवीसर्पनाशनः ॥५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "पित्तविसर्पहा लेपः मृणालं चन्दनं लोध्रमुशीरं कमलोत्पलम् सारिवामलकी पथ्या लेपः पित्तविसर्पनुत् ॥५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "कफविसर्पघ्नो लेपः त्रिफला पद्मकोशीरं समङ्गा करवीरकम् नलमूलमनन्ता च लेपः श्लेष्मविसर्पहा ॥५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "पित्तवातरक्तघ्नो लेपः मांसी सर्जरसो लोध्रं मधुकं सहरेणुकम् मूर्वा नीलोत्पलं पद्मं शिरीषकुसुमैः सह प्रलेपः पित्तवातास्रे शतधौतघृतप्लुतः ॥६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "नासासृतरक्तहरो लेपः आमलं घृतभृष्टं तु पिष्टं काञ्जिकवारिभिः जयेन्मूर्ध्नि प्रलेपेन रक्तं नासिकया सृतम् ॥६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.62",
+      "label": "62",
+      "kind": "verse",
+      "sanskrit": "वातजशिरःपीडाहरो लेपः कुष्ठमेरण्डतैलेन लेपात्काञ्जिकपेषितम् शिरोऽत्ति वातजां हन्यात्पुष्पं वा मुचुकुन्दजम् ॥६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.63",
+      "label": "63",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः देवदारुं नतं कुष्ठं नलदं विश्वभेषजम् सकाञ्जिकः स्नेहयुक्तो लेपो वातशिरोऽत्तिनुत् ॥६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.64",
+      "label": "64",
+      "kind": "verse",
+      "sanskrit": "रक्तपित्तजशिरःपीडाहरो लेपः चन्दनोशीरयष्ट्याह्वबलाव्याघ्रनखोत्पलैः क्षीरपिष्टैः प्रलेपः स्याद्र क्तपित्तशिरोऽत्तिजित् ॥६४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.65",
+      "label": "65",
+      "kind": "verse",
+      "sanskrit": "रक्तपित्तहरो लेपः धात्रीकसेरुह्रीबेरपद्मपद्मकचन्दनैः दूर्वोशीरनलानां च मूलैः कुर्यात्प्रलेपनम् ॥६५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.66",
+      "label": "66",
+      "kind": "verse",
+      "sanskrit": "शिरोऽत्ति पित्तजां हन्याद्र क्तपित्तरुजं तथा ॥६६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.67",
+      "label": "67",
+      "kind": "verse",
+      "sanskrit": "कफजशिरःपीडाहरो लेपः हरेणुनतशैलेयमुस्तैलागरुदारुभिः मांसीरास्नारुबूकश्च कोष्णो लेपः कफार्त्तिनुत् ॥६७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.68",
+      "label": "68",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः शुण्ठीकुष्ठप्रपुन्नाटदेवकाष्ठैः सरोहिषैः मूत्रपिष्टैः सुखोष्णैश्च लेपः श्लेष्मशिरोऽत्तिनुत् ॥६८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.69",
+      "label": "69",
+      "kind": "verse",
+      "sanskrit": "सूर्यावर्त्तार्धावभेदकयोर्लेपः सारिवाकुष्ठमधुकवचाकृष्णोत्पलैस्तथा लेपः सकाञ्जिकस्नेहः सूर्यावर्त्तार्धभेदयोः ॥६९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.70",
+      "label": "70",
+      "kind": "verse",
+      "sanskrit": "सर्वशिरःपीडाहरो लेपः वरी नीलोत्पलं दूर्वा तिलाः कृष्णा पुनर्नवा शङ्खकेऽनन्तवाते च लेपः सर्वशिरोऽत्तिजित् ॥७०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.71",
+      "label": "71",
+      "kind": "verse",
+      "sanskrit": "लेपस्य भेदद्वयम् अथ लेपविधिश्चान्यः प्रोच्यते सुज्ञसम्मतः द्वौ तस्य कथितौ भेदौ प्रलेपाख्यप्रदेहकौ ॥७१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.72",
+      "label": "72",
+      "kind": "verse",
+      "sanskrit": "तयोर्लक्षणम् चर्माद्र रं! माहिषं यद्वत्प्रोन्नतं सा मितिस्तयोः शीतस्तनुर्विशोषी च प्रलेपः परिकीर्त्तितः आद्रो र्! घनस्तथोष्णः स्यात्प्रदेहः श्लेष्मवातहा ॥७२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.73",
+      "label": "73",
+      "kind": "verse",
+      "sanskrit": "लेपविधिः रोमाभिमुखमादेयौ प्रलेपाख्यप्रदेहकौ वीर्यं सम्यग्विशत्याशु रोमकूपैः शिरामुखैः ॥७३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.74",
+      "label": "74",
+      "kind": "verse",
+      "sanskrit": "रात्रौ लेपनिषिद्धता न रात्रौ लेपनं कुर्याच्छुष्यमाणं न धारयेत् शुष्यमाणमुपेक्षेत प्रदेहं पीडनं प्रति ॥७४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.75",
+      "label": "75",
+      "kind": "verse",
+      "sanskrit": "रात्रिलेपनिषेधे हेतुः तमसा पिहतो ह्यूष्मा रोमकूपमुखे स्थितः विना लेपेन निर्याति रात्रौ नो लेपयेदतः ॥७५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.76",
+      "label": "76",
+      "kind": "verse",
+      "sanskrit": "रोगविशेषे रात्रौ लेपाज्ञा रात्रावपि प्रलेपादिविधिः कार्यो विचक्षणैः अपक्वशोथे गम्भीरे रक्तश्लेष्मसमुद्भवे ॥७६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.77",
+      "label": "77",
+      "kind": "verse",
+      "sanskrit": "व्रणविषये लेपक्रमनिर्देशः आदौ शोथहरो लेपो द्वितीयो रक्तसेचनः तृतीयश्चोपनाहः स्याच्चतुर्थः पाटनक्रमः ॥७७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.78",
+      "label": "78",
+      "kind": "verse",
+      "sanskrit": "पञ्चमः शोधनो भूयात्षष्ठो रोपण इष्यते सप्तमो वर्णकरणो व्रणस्यैते क्रमा मताः ॥७८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.79",
+      "label": "79",
+      "kind": "verse",
+      "sanskrit": "वातजव्रणशोथहरो लेपः बीजपूरजटा हिंस्रा देवदारु महौषधम् रास्नाऽग्निमन्थो लेपोऽय वातशोथविनाशनः ॥७९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.80",
+      "label": "80",
+      "kind": "verse",
+      "sanskrit": "पित्तजव्रणशोथघ्नो लेपः मधुकं चन्दनं मूर्वा नलमूलं च पद्मकम् उशीरं बालकं पद्मं पित्तशोथे प्रलेपनम् ॥८०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.81",
+      "label": "81",
+      "kind": "verse",
+      "sanskrit": "कफजव्रणशोथघ्नो लेपः कृष्णा पुराणपिण्याकं शिग्रुत्वक्सिकता शिवा मूत्रपिष्टः सुखोष्णोऽय प्रदेहः श्लेष्मशोथहा ॥८१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.82",
+      "label": "82",
+      "kind": "verse",
+      "sanskrit": "आगन्तुकरक्तजव्रणशोथघ्नो लेपः द्वे निशे चन्दने द्वे च शिवा दूर्वा पुनर्नवा ॥८२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.83",
+      "label": "83",
+      "kind": "verse",
+      "sanskrit": "उशीरं पद्मकं लोध्रं गैरिकं च रसाञ्जनम् आगन्तुके रक्तजे च शोथे कुर्यात्प्रलेपनम् ॥८३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.84",
+      "label": "84",
+      "kind": "verse",
+      "sanskrit": "व्रणपाचको लेपः शणमूलकशिग्रूणां फलानि तिलसर्षपाः सवचः किण्वमतसी प्रदेहः पाचनः स्मृतः ॥८४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.85",
+      "label": "85",
+      "kind": "verse",
+      "sanskrit": "व्रणदारणे लेपाः तत्र दन्त्यादिलेपः दन्ती चित्रकमूलत्वक्स्नुह्यर्कपयसी गुडः भल्लातकास्थिकासीसं सैन्धवं दारणः स्मृतः ॥८५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.86",
+      "label": "86",
+      "kind": "verse",
+      "sanskrit": "चिरबिल्वादिलेपः चिरबिल्वोऽग्निको दन्ती चित्रको हयमारकः कपोतकङ्कगृध्राणां मलं लेपेन दारणम् ॥८६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.87",
+      "label": "87",
+      "kind": "verse",
+      "sanskrit": "स्वर्जिकादिहेमक्षीरीलेपौ स्वर्जिकायावशूकाद्याः क्षारा लेपेन दारणाः हेमक्षीर्यास्तथा लेपो व्रणे परमदारणः ॥८७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.88",
+      "label": "88",
+      "kind": "verse",
+      "sanskrit": "व्रणशोधनरोपणो लेपः तिलसैन्धवयष्ट्याह्वनिम्बपत्रनिशायुगैः त्रिवृद्घृतयुतैः पिष्टैः प्रलेपो व्रणशोधनः ॥८८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.89",
+      "label": "89",
+      "kind": "verse",
+      "sanskrit": "व्रणशोधनरोपणो लेपः निम्बपत्रघृतक्षौद्र दार्वीमधुकसंयुतः तिलैश्च सह संयुक्तो लेपः शोधनरोपणः ॥८९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.90",
+      "label": "90",
+      "kind": "verse",
+      "sanskrit": "व्रणकृमिघ्नो लेपः करञ्जारिष्टनिर्गुण्डीलेपो हन्याद् व्रणकृमीन् लशुनस्याथवा लेपो हिङ्गुनिम्बभवोऽथवा ॥९०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.91",
+      "label": "91",
+      "kind": "verse",
+      "sanskrit": "दुष्टव्रणप्रशमनो लेपः निम्बपत्रं तिला दन्ती त्रिवृत्सैन्धवमाक्षिकम् द्रुष्टव्रणप्रशमनो लेपः शोधनरोपणः ॥९१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.92",
+      "label": "92",
+      "kind": "verse",
+      "sanskrit": "अन्तर्विद्र धिजशूलघ्नो लेपः मदनस्य फलं तिक्तां पिष्ट्वा काञ्जिकवारिणा कोष्णं कुर्यान्नाभिलेपं शूलशान्तिर्भवेत्ततः ॥९२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.93",
+      "label": "93",
+      "kind": "verse",
+      "sanskrit": "वातविद्र धिहरो लेपः शिग्रुशेफालिकैरण्डयवगोधूममुद्गकैः सुखोष्णो बहलो लेपः प्रयोज्यो वातविद्र धौ ॥९३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.94",
+      "label": "94",
+      "kind": "verse",
+      "sanskrit": "पित्तविद्र धिहरो लेपः पैत्तिके सर्पिषा लाजामधुकैः शर्कराऽन्वितैः प्रलिम्पेत्क्षीरपिष्टैर्वा पयस्योशीरचन्दनैः ॥९४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.95",
+      "label": "95",
+      "kind": "verse",
+      "sanskrit": "कफविद्र धिहरो लेपः इष्टिका सिकता लोहकिट्टं गोशकृता सह सुखोष्णश्च प्रदेहोऽय मूत्रैः स्याच्छ्लेष्मविद्र धौ ॥९५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.96",
+      "label": "96",
+      "kind": "verse",
+      "sanskrit": "आगन्तुकविद्र धिहरो लेपः रक्तचन्दनमञ्जिष्ठानिशामधुकगैरिकैः क्षीरेण विद्र धौ लेपो रक्तागन्तुनिमित्तजे ॥९६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.97",
+      "label": "97",
+      "kind": "verse",
+      "sanskrit": "वातजगलगण्डहरो लेपः निचुलः शिग्रुबीजानि दशमूलमथापि वा प्रदेहो वातगण्डेषु सुखोष्णः सम्प्रदीयते ॥९७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.98",
+      "label": "98",
+      "kind": "verse",
+      "sanskrit": "कफजगलगण्डहरो लेपः देवदारु विशाला च कफगण्डे प्रदेहकः ॥९८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.99",
+      "label": "99",
+      "kind": "verse",
+      "sanskrit": "अपचीनाशको लेपः सर्षपारिष्टपत्राणि दग्ध्वा भल्लातकैः सह छागमूत्रेण संपिष्टमपचीघ्नं प्रलेपनम् ॥९९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.100",
+      "label": "100",
+      "kind": "verse",
+      "sanskrit": "गण्डमालादिषु लेपः सर्षपाः शिग्रुबीजानि शणबीजातसीयवाः मूलकस्य च बीजानि तक्रेणाम्लेन पेषयेत् गण्डमालाऽबुदं गण्डं लेपेनानेन शाम्यति ॥१००॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.101",
+      "label": "101",
+      "kind": "verse",
+      "sanskrit": "गृधस्यादिषु लेपः तक्षयित्वा क्षुरेणाङ्गं केवलानिलपीडितम् तत्र प्रदेहं दद्याच्च पिष्टं गुञ्जाफलैः कृतम् ॥१०१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.102",
+      "label": "102",
+      "kind": "verse",
+      "sanskrit": "तेनापबाहुजा पीडा विश्वाची गृध्रसी तथा अन्याऽपि वातजा पीडा प्रशमं याति वेगतः ॥१०२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.103",
+      "label": "103",
+      "kind": "verse",
+      "sanskrit": "श्लीपदरोगहरो लेपः धत्तूरैरण्डनिर्गुण्डीवर्षाभूशिग्रुसर्षपैः प्रलेपः श्लीपदं हन्ति चिरोत्थमपि दारुणम् ॥१०३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.104",
+      "label": "104",
+      "kind": "verse",
+      "sanskrit": "कुरण्डघ्नो लेपः आजाजीहपुषाकुष्ठमेरण्डबदरान्वितम् काञ्जिकेन तु संपिष्टं कुरण्डघ्नं प्रलेपनम् ॥१०४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.105",
+      "label": "105",
+      "kind": "verse",
+      "sanskrit": "उपदंशे लेपः करवीरस्य मूलेन परिपिष्टेन वारिणा असाध्याऽपि व्रजत्यस्तं लिङ्गोत्था रुक्प्रलेपनात् ॥१०५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.106",
+      "label": "106",
+      "kind": "verse",
+      "sanskrit": "तत्रान्यो लेपः दहेत्कटाहे त्रिफलां सा मषी मधुसंयुता उपदंशे प्रलेपोऽय सद्यो रोपयति व्रणम् ॥१०६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.107",
+      "label": "107",
+      "kind": "verse",
+      "sanskrit": "अन्यो लेपः रसाञ्जनं शिरीषेण पथ्यया च समन्वितम् सक्षौद्रं लेपनं योज्यमुपदंशगदापहम् ॥१०७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.108",
+      "label": "108",
+      "kind": "verse",
+      "sanskrit": "अग्निदग्धे लेपाः अग्निदग्धे तुगाक्षीरीप्लक्षचन्दनगैरिकैः सामृतैः सर्पिषा स्निग्धैरालेपं कारयेद्भिषक् ॥१०८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.109",
+      "label": "109",
+      "kind": "verse",
+      "sanskrit": "तिन्दुकीत्वक्कषायैर्वा घृतमिश्रः प्रलेपयेत् यवान्दग्ध्वा मषी कार्या तैलेन युतया तथा दद्यात्सर्वाग्निदग्धेषु प्रलेपो व्रणरोपणः ॥१०९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.110",
+      "label": "110",
+      "kind": "verse",
+      "sanskrit": "योनिसङ्कोचको लेपः पलाशोदुम्बरफलैस्तिलतैलसमन्वितैः मधुना योनिमालिम्पेद् गाढीकरणमुत्तमम् ॥११०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.111",
+      "label": "111",
+      "kind": "verse",
+      "sanskrit": "तत्रैवान्यो लेपः माकन्दफलसंयुक्तमधुकर्पूरलेपनात् गतेऽपि यौवने स्त्रीणां योनिर्गाढाऽतिजायते ॥१११॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.112",
+      "label": "112",
+      "kind": "verse",
+      "sanskrit": "लिङ्गस्तनादिवृद्धौ लेपः मरिचं सैन्धवं कृष्णा तगरं बृहतीफलम् ॥११२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.113",
+      "label": "113",
+      "kind": "verse",
+      "sanskrit": "अपामार्गस्तिलाः कुष्ठं यवा माषाश्च सर्षपाः अश्वगन्धा च तच्चूर्णं मधुना सह योजयेत् ॥११३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.114",
+      "label": "114",
+      "kind": "verse",
+      "sanskrit": "अस्य सन्ततलेपेन मर्दनाच्च प्रजायते लिङ्गवृद्धिः स्तनोत्सेधः संहतिर्भुजकर्णयोः ॥११४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.115",
+      "label": "115",
+      "kind": "verse",
+      "sanskrit": "लिङ्गवृद्धिकरो लेपः सिताऽश्वगन्धासिन्धूत्थछागक्षीरैर्घृतं पचेत् तल्लेपान्मर्दनाल्लिङ्गवृद्धिः सञ्जायते परा ॥११५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.116",
+      "label": "116",
+      "kind": "verse",
+      "sanskrit": "योनिद्रा वकरो लेपः इन्द्र वारुणिकापत्ररसैः सूतं विमर्दयेत् रक्तस्य करवीरस्य काष्ठेन च मुहुर्मुहुः तल्लिप्तलिङ्गसंयोगाद्योनिद्रा वोऽभिजायते ॥११६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.117",
+      "label": "117",
+      "kind": "verse",
+      "sanskrit": "गात्रदुर्गन्धहरो लेपः ताम्बूलपत्रचूर्णं तु चूर्णं कुष्ठशिवाभवम् वारिणा लेपनं कुर्याद् गात्रदौर्गन्ध्यनाशनम् ॥११७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.118",
+      "label": "118",
+      "kind": "verse",
+      "sanskrit": "स्वेददौर्गन्ध्यहरो लेपः कुलित्थसक्तवः कुष्ठं मांसी चन्दनजं रजः ॥११८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.119",
+      "label": "119",
+      "kind": "verse",
+      "sanskrit": "सक्तवश्चणकस्यैव त्वक्चैवैकत्र कारयेत् स्वेददौर्गन्ध्यनाशश्च जायतेऽस्यावधूलनात् ॥११९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.120",
+      "label": "120",
+      "kind": "verse",
+      "sanskrit": "वशीकरणलेपः वचा सौवर्चलं कुष्ठं रजन्यौ मरिचानि च एतल्लेपप्रभावेण वशीकरणमुत्तमम् ॥१२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.121",
+      "label": "121",
+      "kind": "verse",
+      "sanskrit": "अथ मूर्धतैलविधिः तत्र मूर्धतैलभेदाः अभ्यङ्गः परिषेकश्च पिचुर्बस्तिरिति क्रमात् मूर्धतैलं चतुर्धा स्याद्बलवच्च यथोत्तरम् ॥१२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.122",
+      "label": "122",
+      "kind": "verse",
+      "sanskrit": "केवलशिरोबस्तिविधिकथने हेतुनिर्देशः त्रयोऽभ्यङ्गादयः पूर्वे प्रसिद्धाःसर्वतःस्मृताः शिरोबस्तिविधिश्चात्र प्रोच्यतेसुज्ञसंमतः ॥१२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.123",
+      "label": "123",
+      "kind": "verse",
+      "sanskrit": "अथ शिरोबस्तिविधिः शिरोबस्तिश्चर्मणःस्याद् द्विमुखो द्वादशाङ्गुलः शिरः प्रमाणं तं बद्ध्वा मस्तके माषपिष्टकैः सन्धिरोधं विधायादौ स्नेहैः कोष्णैः प्रपूरयेत् ॥१२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.124",
+      "label": "124",
+      "kind": "verse",
+      "sanskrit": "तत्र शिरोबस्तिधारणकालविधिनिर्देशः तावद्धार्यस्तु यावत्स्यान्नासानेत्रमुखस्रुतिः वेदनोपशमोवाऽपि मात्राणां वा सहस्रकम् ॥१२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.125",
+      "label": "125",
+      "kind": "verse",
+      "sanskrit": "शिरोबस्तिप्रयोगकालविधिनिर्देशः विना भोजनमेवात्र शिरोबस्तिः प्रशस्यते प्रयोज्यस्तु शिरोबस्तिः पञ्चसप्ताहमेव वा ॥१२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.126",
+      "label": "126",
+      "kind": "verse",
+      "sanskrit": "शिरोबस्त्युत्तराङ्गकृत्यम् विमोच्य शिरसोबस्तिं गृह्णीयाच्च समन्ततः उर्ध्वकायं ततः कोष्णनीरैः स्नानं च कारयेत् ॥१२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.127",
+      "label": "127",
+      "kind": "verse",
+      "sanskrit": "शिरोबस्तिगुणाः अनेन दुर्जया रोगा वातजा यान्ति सङ्क्षयम् शिरः कम्पादयस्तेन सर्वकालेषु युज्यते ॥१२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.128",
+      "label": "128",
+      "kind": "verse",
+      "sanskrit": "कर्णपूरणविधिः स्वेदयेत्कर्णदेशं तु किञ्चिन्नुः पार्श्वशायिनः मूत्रैः स्नेहै रसैः कोष्णैस्ततः श्रोत्रं प्रपूरयेत् ॥१२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.129",
+      "label": "129",
+      "kind": "verse",
+      "sanskrit": "कर्णस्थौषधधारणकालावधिः कर्णं च पूरितं रक्षेच्छतं पञ्चशतानि वा सहस्रं वाऽपि मात्राणां श्रोत्रकण्ठशिरोगदे ॥१२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.130",
+      "label": "130",
+      "kind": "verse",
+      "sanskrit": "मात्रालक्षणम् स्वजानुनः करावर्त्तं कुर्याच्छोटिकया युतम् एषा मात्रा भवेदेका सर्वत्रैवैष निश्चयः ॥१३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.131",
+      "label": "131",
+      "kind": "verse",
+      "sanskrit": "रसाद्यनुसारेण कर्णपूरणसमयभेदः रसाद्यैः पूरणं कर्णे भोजनात्प्राक्प्रशस्यते तैलाद्यैः पूरणं कर्णे भास्करेऽस्तमुपागते ॥१३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.132",
+      "label": "132",
+      "kind": "verse",
+      "sanskrit": "कर्णशूलहरो रसः पीतार्कपत्रमाज्येन लिप्तं वह्नौ प्रतापयेत् तद्र सः श्रवणे क्षिप्तः कर्णशूलहरः परः ॥१३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.133",
+      "label": "133",
+      "kind": "verse",
+      "sanskrit": "कर्णशूले बस्तमूत्रप्रयोगः कर्णशूलातुरे कोष्णं बस्तमूत्रं ससैन्धवम् निःक्षिपेत्तेन शाम्यन्ति शूलपाकादिका रुजः ॥१३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.134",
+      "label": "134",
+      "kind": "verse",
+      "sanskrit": "कर्णशूलेऽन्ये प्रयोगाः शृङ्गबेरं च मधुकं मधु सैन्धवमामलम् ॥१३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.135",
+      "label": "135",
+      "kind": "verse",
+      "sanskrit": "तिलपर्णीरसस्तैलं टङ्कणं निम्बुकद्र वम् कदुष्णं कर्णयोर्देयमेतद्वा वेदनाऽपहम् ॥१३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.136",
+      "label": "136",
+      "kind": "verse",
+      "sanskrit": "तत्रैव प्रयोगान्तरम् कपित्थमातुलुङ्गाम्लशृबेररसैः शुभैः सुखोष्णैः पूरयेत्कर्णं कर्णशूलोपशान्तये ॥१३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.137",
+      "label": "137",
+      "kind": "verse",
+      "sanskrit": "तत्रैवार्काङ्कुरप्रयोगः अर्काङ्कुरानम्लपिष्टांस्तैलाक्तांल्लवणान्वितान् सन्निदध्यात्स्नुहीकाण्डे कोरितेतच्छदावृते ॥१३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.138",
+      "label": "138",
+      "kind": "verse",
+      "sanskrit": "पुटपाकक्रमं कृत्वा रसैस्तच्च प्रपूरयेत् सुखोष्णैस्तेन शाम्यन्ति कर्णपीडाः सुदारुणाः ॥१३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.139",
+      "label": "139",
+      "kind": "verse",
+      "sanskrit": "तत्रैव दीपिकातैलम् महतः पञ्चमूलस्य काण्डान्यष्टाङ्गुलानि च क्षौमेणावेष्ट्य संसिच्य तैलेनादीपयेत्ततः ॥१३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.140",
+      "label": "140",
+      "kind": "verse",
+      "sanskrit": "यत्तैलं च्यवते तेभ्यः सुखोष्णं तेन पूरयेत् ज्ञेयं तद्दीपिकातैलंसद्यो गृह्णातिवेदनाम् एवं स्याद्दीपिकातैलं कुष्ठे देवतरौ तथा ॥१४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.141",
+      "label": "141",
+      "kind": "verse",
+      "sanskrit": "तत्रैव स्योनाकतैलम् तैलं स्योनाकमूलेन मन्देऽग्नौ परिपाचितम् हरेदाशु त्रिदोषोत्थं कर्णशूलं प्रपूरणात् ॥१४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.142",
+      "label": "142",
+      "kind": "verse",
+      "sanskrit": "कर्णनादे यष्टीवसा कल्कक्वाथेन यष्ट्याह्वकाकोलीमाषधान्यकैः सूकरस्य वसां पक्त्वा कर्णनादार्त्तिनाशिनी ॥१४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.143",
+      "label": "143",
+      "kind": "verse",
+      "sanskrit": "कर्णरोगे स्वर्जिकादितैलम् स्वर्जिका मूलकं शुष्कं हिङ्गु कृष्णासमन्वितम् ॥१४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.144",
+      "label": "144",
+      "kind": "verse",
+      "sanskrit": "शतपुष्पा च तैस्तैलं पक्वं शुक्तचतुर्गुणम् प्रणादं शूलबाधिर्यं स्रावं कर्णस्य नाशयेत् ॥१४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.145",
+      "label": "145",
+      "kind": "verse",
+      "sanskrit": "बाधिर्येऽपामार्गक्षारतैलम् अपामार्गक्षारजले तत्क्षारं कल्कितं क्षिपेत् तेन पक्वं जयेत्तैलं बाधिर्यं कर्णनादकम् ॥१४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.146",
+      "label": "146",
+      "kind": "verse",
+      "sanskrit": "कर्णनाड्यां शम्बूकतैलम् शम्बूकस्य तु मांसेन पचेत्तैलं तु सार्षपम् तस्य पूरणमात्रेण कर्णनाडी प्रशाम्यति ॥१४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.147",
+      "label": "147",
+      "kind": "verse",
+      "sanskrit": "कर्णस्रावनाशको योगः चूर्णं पञ्चकषायाणां कपित्थरसमेव च कर्णस्रावे प्रशंसन्ति पूरणं मधुना सह ॥१४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.148",
+      "label": "148",
+      "kind": "verse",
+      "sanskrit": "पञ्च कषायाः तिन्दुकान्यभया लोध्रः समङ्गा चामलक्यपि ज्ञेयाः पञ्च कषायास्तु कर्मण्यस्मिन्भिषग्वरैः ॥१४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.149",
+      "label": "149",
+      "kind": "verse",
+      "sanskrit": "कर्णस्रावादौ स्वर्जिकादियोगः स्वर्जिकाचूर्णसंयुक्तं बीजपूररसं क्षिपेत् कर्णस्रावरुजा दाहाः प्रणश्यन्ति न संशयः ॥१४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.150",
+      "label": "150",
+      "kind": "verse",
+      "sanskrit": "पूतिकर्णे आम्रादितैलम् आम्रजम्बूप्रवालानि मधूकस्य वटस्य च एभिः संसाधितं तैलं पूतिकर्णोपशान्तिकृत् ॥१५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.151",
+      "label": "151",
+      "kind": "verse",
+      "sanskrit": "कर्णकीटनाशकौ योगौ पूरणं हरितालेन गवां मूत्रयुतेन च अथवा सार्षपं तैलं कर्णकीटहरं परम् ॥१५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.11.152",
+      "label": "152",
+      "kind": "verse",
+      "sanskrit": "कर्णकीटेऽन्यो योगः स्वरसं शिग्रुमूलस्य सूर्यावर्त्तरसं तथा त्र्! यूषणं चूर्णितं चैव कपिकच्छूजटारसम् कृत्वैकत्र क्षिपेत्कर्णे कर्णकीटहरं परम् ॥१५२॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-19",
+      "kind": "summary",
+      "text_hi": "लेप की संज्ञा, भेद, मात्रा और अनेक त्वचा-मुख सम्बन्धी पारंपरिक योगों का आरम्भिक वर्णन है।"
+    },
+    {
+      "range": "20-47",
+      "kind": "summary",
+      "text_hi": "केश, पलित, श्वित्र और अन्य त्वचा/रोमसम्बन्धी अवस्थाओं के लिए विविध पारंपरिक लेप वर्णित हैं।"
+    },
+    {
+      "range": "48-70",
+      "kind": "summary",
+      "text_hi": "नेत्र, कण्डू, विसर्प तथा विभिन्न प्रकार की शिरःपीडा के लिए शास्त्रीय लेपयोग दिये गये हैं।"
+    },
+    {
+      "range": "71-88",
+      "kind": "summary",
+      "text_hi": "प्रलेप और प्रदेह के भेद, प्रयोग के सामान्य सिद्धान्त तथा व्रण-लेप का क्रम बताया गया है।"
+    },
+    {
+      "range": "89-107",
+      "kind": "summary",
+      "text_hi": "व्रण, विद्रधि, गण्डमाला और अन्य अवस्थाओं के लिए अनेक लेपयोग दिये गये हैं।"
+    },
+    {
+      "range": "108-120",
+      "kind": "summary",
+      "text_hi": "दग्ध, जननाङ्ग, दुर्गन्ध तथा अन्य विविध पारंपरिक लेपों का वर्णन है।"
+    },
+    {
+      "range": "121-127",
+      "kind": "summary",
+      "text_hi": "मूर्धतैल के चार भेद और शिरोबस्ति का संक्षिप्त विधि-वर्णन है।"
+    },
+    {
+      "range": "128-152",
+      "kind": "summary",
+      "text_hi": "कर्णपूरण तथा कर्णशूल, कर्णनाद, बाधिर्य, कर्णस्राव और कर्णकीट सम्बन्धी पारंपरिक योगों का वर्णन है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायामुत्तरखण्डे लेपमूर्धतैलकर्णपूरणविधिर्नामैकादशोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "प्रलेप और प्रदेह के शास्त्रीय भेद को अध्याय के आधार पर समझाइए।"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "शिरोबस्ति को मूर्धतैल-विधि के किस क्रम में रखा गया है?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "इस अध्याय के पारंपरिक रोग-नाम और therapeutic claims को आधुनिक diagnosis/evidence के समान क्यों नहीं माना जाना चाहिए?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "क्यों canonical Sanskrit, Dīpikā commentary और आधुनिक clinical interpretation को अलग-अलग layers में रखना आवश्यक है?"
+    }
+  ]
+}

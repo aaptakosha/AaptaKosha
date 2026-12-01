@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.purva.05",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "purva",
+  "section_title_hi": "पूर्वखण्ड",
+  "chapter_no": 5,
+  "title_hi": "कलादिकाख्यानम्",
+  "title_sa": "कलादिकाख्यानम्",
+  "title_en": "Kalādikākhyānam",
+  "completeness": "outline",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/granth/sharangadhara-samhita-hindi/42-%E0%A4%B6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%A7%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87",
+      "role": "primary printed/annotated witness; pages 74-88; explicitly reaches verse 122 and colophon"
+    },
+    {
+      "name": "Sanskrit Wikisource — Pūrva Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
+      "role": "independent Sanskrit witness; useful for sequence and selected verses but web extraction compresses large sections"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.purva.05.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "शरीर की संख्यात्मक संरचना",
+      "range": "1-8",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.05.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "कला, आशय, धातु और उपधातु",
+      "range": "9-29",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.05.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "त्वचा और मर्म",
+      "range": "30-55",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.05.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "शिरा, धमनी, स्नायु, अस्थि और सन्धि",
+      "range": "56-90",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.05.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "मांसपेशी, देह और मनोवैचारिक आयाम",
+      "range": "91-119",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.05.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "क्रोध, लोभ, बन्धन-मोक्ष, व्याधि और आरोग्य",
+      "range": "120-122",
+      "verse_ids": []
+    }
+  ],
+  "verses": [],
+  "colophon": "इति श्रीदामोदरसूनुना शार्ङ्गधरेण विरचितायां शार्ङ्गधरसंहितायां पूर्वखण्डे कलादिकाख्यानं नाम पञ्चमोऽध्यायः।।५।।",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "topic": "कला",
+      "prompt_hi": "सप्त कला का पारम्परिक ढाँचा क्या है और कलाओं को धातु/आशय से कैसे जोड़ा गया है?"
+    },
+    {
+      "type": "application",
+      "topic": "classical anatomy",
+      "prompt_hi": "शास्त्रीय संख्या-वर्णनों को आधुनिक anatomical counts के साथ पढ़ते समय किन स्रोत-सीमाओं को ध्यान में रखना चाहिए?"
+    },
+    {
+      "type": "short_answer",
+      "topic": "व्याधि-आरोग्य",
+      "prompt_hi": "अध्याय के अंतिम श्लोक में व्याधि और आरोग्य का सम्बन्ध कैसे व्यक्त हुआ है?"
+    }
+  ]
+}

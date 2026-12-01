@@ -1,0 +1,1749 @@
+{
+  "schema_version": 1,
+  "content_id": "curriculum.ncism.bams.y2",
+  "kind": "curriculum",
+  "curriculum_id": "bams_ncism_2",
+  "version": "2021-22",
+  "year": 2,
+  "title_hi": "द्वितीय व्यावसायिक बी.ए.एम.एस.",
+  "title_en": "Second Professional BAMS",
+  "source": {
+    "name": "NCISM BAMS curriculum (structure as recorded in the legacy AaptaKosha migrations)",
+    "url": "https://ncismindia.org/"
+  },
+  "subjects": [
+    {
+      "subject_id": "AyUG-RB",
+      "name_en": "Rasashastra evam Bhaishajyakalpana",
+      "name_hi": "रसशास्त्र एवं भैषज्यकल्पना",
+      "nodes": [
+        {
+          "node_id": "y2-rb-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Ayurvediya Aushadhi Nirmana Vigyana",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Paper 1",
+          "children": [
+            {
+              "node_id": "y2-rb1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Chronological development of Ayurvediya Aushadhi Nirmana",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Paribhasha (Terminology)",
+              "term": 1,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Adharbhuta Siddhanta (Application of fundamental principles)",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Yantropakaranani-I (Equipments and machineries)",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Yantropakaranani-II (Equipments, fuel and Heating Devices)",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Kalpana Nirmana I (Primary & Secondary dosage forms)",
+              "term": 1,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Kalpana Nirmana-II (Method of Preparation of different dosage forms & Dietary Supplements)",
+              "term": 1,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Rasa Dravya Parichaya-I",
+              "term": 2,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Rasa Dravya Parichaya-II",
+              "term": 2,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Rasadravya Parichaya-III",
+              "term": 2,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Kalpana Nirman-III (Method of Preparation of different dosage forms)",
+              "term": 2,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Chaturvidha Rasayana",
+              "term": 2,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Current and emerging trend in Ayurvedic pharmaceuticals",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            },
+            {
+              "node_id": "y2-rb1-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "GMP (Schedule T) & Regulatory aspects of Ayurvedic drugs",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 1"
+            }
+          ]
+        },
+        {
+          "node_id": "y2-rb-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Question paper pattern / distribution of theory examination",
+          "children": [
+            {
+              "node_id": "y2-rb2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Aushadhi Prayoga Vigyana",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Single drug (Herbal & Mineral)",
+              "term": 1,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Single drug (Bhasma, Shuddha & Pishti)",
+              "term": 2,
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Aushadhi Kalpa-I (Compound formulations)",
+              "term": 2,
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Aushadhi Kalpa-II (Compound Drugs/Formulations)",
+              "term": 3,
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Dosage Forms & Cosmetic Products",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Nutraceuticals",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Anupana Prayoga for Aushadhi Kalpa",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Aushadhi Prayoga Marga",
+              "term": 3,
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Rational prescription along with safe dispensing of Ayurvedic formulations",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Traditional & Local health Practices",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            },
+            {
+              "node_id": "y2-rb2-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Pharmacovigilance for Ayurveda drugs",
+              "term": 3,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6-F Paper 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-AT",
+      "name_en": "Agada Tantra evam Vidhi Vaidyaka",
+      "name_hi": "अगद तन्त्र एवं विधि वैद्यक",
+      "nodes": [
+        {
+          "node_id": "y2-at-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper 1",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Paper 1",
+          "children": [
+            {
+              "node_id": "y2-at-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Concepts of Agada Tantra (Clinical Toxicology)",
+              "term": 1,
+              "marks": 13.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 1"
+            },
+            {
+              "node_id": "y2-at-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Visha Chikitsa (Management of Poisoning)",
+              "term": 1,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 2"
+            },
+            {
+              "node_id": "y2-at-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Vishakta aahara pariksha and Viruddha ahara",
+              "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 3"
+            },
+            {
+              "node_id": "y2-at1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Garavisha and Dooshivisha",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 4"
+            },
+            {
+              "node_id": "y2-at1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Visha Upadrava and diseases caused due to exposure to Visha/poisons",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 5"
+            },
+            {
+              "node_id": "y2-at1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Asphyxial deaths",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 6"
+            },
+            {
+              "node_id": "y2-at1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Dermatological manifestations of visha/poisons",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 7"
+            },
+            {
+              "node_id": "y2-at1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Therapeutic utility of Agada yoga",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 8"
+            },
+            {
+              "node_id": "y2-at1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Kritrima visha / Sthavara Visha – Poisons of Metallic origin",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 9"
+            },
+            {
+              "node_id": "y2-at1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Jangama Visha",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 10"
+            },
+            {
+              "node_id": "y2-at1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Substances of abuse",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 11"
+            },
+            {
+              "node_id": "y2-at1-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Agada Tantra perspectives on cancer",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 12"
+            },
+            {
+              "node_id": "y2-at1-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Vaidya sadvritta and duties/responsibilities of medical practitioner; Forensic medicine and medical jurisprudence",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 13"
+            },
+            {
+              "node_id": "y2-at1-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Legal Procedures / Injury",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 14"
+            },
+            {
+              "node_id": "y2-at1-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Pregnancy, delivery and abortion / Thanatology",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 15"
+            },
+            {
+              "node_id": "y2-at1-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Environmental Toxicology / Personal identity",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 16"
+            },
+            {
+              "node_id": "y2-at1-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Forensic psychiatry / Forensic science laboratory",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 17"
+            },
+            {
+              "node_id": "y2-at1-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Laws, Acts, Rules and Regulations",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 18"
+            },
+            {
+              "node_id": "y2-at1-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Sthavara visha – Poisons of Plant origin",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 19"
+            },
+            {
+              "node_id": "y2-at1-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "Sexual offences",
+              "status": "structure_ready",
+              "source_locator": "Paper I blueprint item 20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-SA2",
+      "name_en": "Samhita Adhyayan-2",
+      "name_hi": "संहिता अध्ययन-२",
+      "nodes": [
+        {
+          "node_id": "y2-sa2-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper 1",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Paper 1",
+          "children": [
+            {
+              "node_id": "y2-sa2-1",
+              "node_type": "chapter",
+              "code": "Cha.Su.13",
+              "name": "Sneha Adhyaya",
+              "term": 1,
+              "marks": 37.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 1"
+            },
+            {
+              "node_id": "y2-sa2-2",
+              "node_type": "chapter",
+              "code": "Cha.Su.14",
+              "name": "Sveda Adhyaya",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 2"
+            },
+            {
+              "node_id": "y2-sa2-3",
+              "node_type": "chapter",
+              "code": "Cha.Su.15",
+              "name": "Upakalpaneeya Adhyaya",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2, topic 3"
+            },
+            {
+              "node_id": "y2-sa2-4",
+              "node_type": "chapter",
+              "code": "Cha.Su.16",
+              "name": "Chikitsaprabhritiya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 4"
+            },
+            {
+              "node_id": "y2-sa2-5",
+              "node_type": "chapter",
+              "code": "Cha.Su.17",
+              "name": "Kiyantashiraseeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 5"
+            },
+            {
+              "node_id": "y2-sa2-6",
+              "node_type": "chapter",
+              "code": "Cha.Su.18",
+              "name": "Trisotheeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 6"
+            },
+            {
+              "node_id": "y2-sa2-7",
+              "node_type": "chapter",
+              "code": "Cha.Su.19",
+              "name": "Ashtodareeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 7"
+            },
+            {
+              "node_id": "y2-sa2-8",
+              "node_type": "chapter",
+              "code": "Cha.Su.20",
+              "name": "Maharoga Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 8"
+            },
+            {
+              "node_id": "y2-sa2-9",
+              "node_type": "chapter",
+              "code": "Cha.Su.21",
+              "name": "Ashtauninditeeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 9"
+            },
+            {
+              "node_id": "y2-sa2-10",
+              "node_type": "chapter",
+              "code": "Cha.Su.22",
+              "name": "Langhanabrimhaneeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 10"
+            },
+            {
+              "node_id": "y2-sa2-11",
+              "node_type": "chapter",
+              "code": "Cha.Su.23",
+              "name": "Santarpaneeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 11"
+            },
+            {
+              "node_id": "y2-sa2-12",
+              "node_type": "chapter",
+              "code": "Cha.Su.24",
+              "name": "Vidhishoniteeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 12"
+            },
+            {
+              "node_id": "y2-sa2-13",
+              "node_type": "chapter",
+              "code": "Cha.Su.25",
+              "name": "Yajjapurusheeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 13"
+            },
+            {
+              "node_id": "y2-sa2-14",
+              "node_type": "chapter",
+              "code": "Cha.Su.26",
+              "name": "Atreyabhadrakaapyeeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 14"
+            },
+            {
+              "node_id": "y2-sa2-15",
+              "node_type": "chapter",
+              "code": "Cha.Su.27",
+              "name": "Annapaana vidhi Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 15"
+            },
+            {
+              "node_id": "y2-sa2-16",
+              "node_type": "chapter",
+              "code": "Cha.Su.28",
+              "name": "Vividhashitapeeteeya Adhyaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 16"
+            },
+            {
+              "node_id": "y2-sa2-17",
+              "node_type": "chapter",
+              "code": "Cha.Su.29",
+              "name": "Dashapraanaayataneeya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 17"
+            },
+            {
+              "node_id": "y2-sa2-18",
+              "node_type": "chapter",
+              "code": "Cha.Su.30",
+              "name": "Arthedashamahamooleeya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 18"
+            },
+            {
+              "node_id": "y2-sa2-19",
+              "node_type": "chapter",
+              "code": "Cha.Ni.01",
+              "name": "Jwara nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 19"
+            },
+            {
+              "node_id": "y2-sa2-20",
+              "node_type": "chapter",
+              "code": "Cha.Ni.02",
+              "name": "Raktapitta nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 20"
+            },
+            {
+              "node_id": "y2-sa2-21",
+              "node_type": "chapter",
+              "code": "Cha.Ni.03",
+              "name": "Gulma nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 21"
+            },
+            {
+              "node_id": "y2-sa2-22",
+              "node_type": "chapter",
+              "code": "Cha.Ni.04",
+              "name": "Prameha nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 22"
+            },
+            {
+              "node_id": "y2-sa2-23",
+              "node_type": "chapter",
+              "code": "Cha.Ni.05",
+              "name": "Kushta nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 23"
+            },
+            {
+              "node_id": "y2-sa2-24",
+              "node_type": "chapter",
+              "code": "Cha.Ni.06",
+              "name": "Shosha nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 24"
+            },
+            {
+              "node_id": "y2-sa2-25",
+              "node_type": "chapter",
+              "code": "Cha.Ni.07",
+              "name": "Unmada nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 25"
+            },
+            {
+              "node_id": "y2-sa2-26",
+              "node_type": "chapter",
+              "code": "Cha.Ni.08",
+              "name": "Apasmara nidana Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 26"
+            },
+            {
+              "node_id": "y2-sa2-27",
+              "node_type": "chapter",
+              "code": "Cha.Vi.01",
+              "name": "Rasa vimana Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 27"
+            },
+            {
+              "node_id": "y2-sa2-28",
+              "node_type": "chapter",
+              "code": "Cha.Vi.02",
+              "name": "Trividha kuksheeya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 28"
+            },
+            {
+              "node_id": "y2-sa2-29",
+              "node_type": "chapter",
+              "code": "Cha.Vi.03",
+              "name": "Janapadodhwansaneeya Vimanam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 29"
+            },
+            {
+              "node_id": "y2-sa2-30",
+              "node_type": "chapter",
+              "code": "Cha.Vi.04",
+              "name": "Trividha roga vishesha vijnyaneeya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 30"
+            },
+            {
+              "node_id": "y2-sa2-31",
+              "node_type": "chapter",
+              "code": "Cha.Vi.05",
+              "name": "Sroto vimana Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 31"
+            },
+            {
+              "node_id": "y2-sa2-32",
+              "node_type": "chapter",
+              "code": "Cha.Vi.06",
+              "name": "Roganika vimana Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 32"
+            },
+            {
+              "node_id": "y2-sa2-33",
+              "node_type": "chapter",
+              "code": "Cha.Vi.07",
+              "name": "Vyadhita rupeeya vimana Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 33"
+            },
+            {
+              "node_id": "y2-sa2-34",
+              "node_type": "chapter",
+              "code": "Cha.Vi.08",
+              "name": "Rogabhishagjiteeyam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 34"
+            },
+            {
+              "node_id": "y2-sa2-35",
+              "node_type": "chapter",
+              "code": "Cha.Sha.01",
+              "name": "Katithapurusheeya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 35"
+            },
+            {
+              "node_id": "y2-sa2-36",
+              "node_type": "chapter",
+              "code": "Cha.Sha.02",
+              "name": "Atulyagothreeyam Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 36"
+            },
+            {
+              "node_id": "y2-sa2-37",
+              "node_type": "chapter",
+              "code": "Cha.Sha.03",
+              "name": "Khuddika garbhavakranti Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 37"
+            },
+            {
+              "node_id": "y2-sa2-38",
+              "node_type": "chapter",
+              "code": "Cha.Sha.04",
+              "name": "Mahatee garbhavakranti Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 38"
+            },
+            {
+              "node_id": "y2-sa2-39",
+              "node_type": "chapter",
+              "code": "Cha.Sha.05",
+              "name": "Purushavichaya Shareera Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 39"
+            },
+            {
+              "node_id": "y2-sa2-40",
+              "node_type": "chapter",
+              "code": "Cha.Sha.06",
+              "name": "Sareeravichaya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 40"
+            },
+            {
+              "node_id": "y2-sa2-41",
+              "node_type": "chapter",
+              "code": "Cha.Sha.07",
+              "name": "Sareerasankhya sareera Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 41"
+            },
+            {
+              "node_id": "y2-sa2-42",
+              "node_type": "chapter",
+              "code": "Cha.Sha.08",
+              "name": "Jathisutreeya Adhyaya",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 42"
+            },
+            {
+              "node_id": "y2-sa2-43",
+              "node_type": "chapter",
+              "code": "Cha.In.1",
+              "name": "Varnasvariyam Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 43"
+            },
+            {
+              "node_id": "y2-sa2-44",
+              "node_type": "chapter",
+              "code": "Cha.In.2",
+              "name": "Pushpitakam Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 44"
+            },
+            {
+              "node_id": "y2-sa2-45",
+              "node_type": "chapter",
+              "code": "Cha.In.3",
+              "name": "Parimarshaneeyam Indriyam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 45"
+            },
+            {
+              "node_id": "y2-sa2-46",
+              "node_type": "chapter",
+              "code": "Cha.In.4",
+              "name": "Indriyaneekam Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 46"
+            },
+            {
+              "node_id": "y2-sa2-47",
+              "node_type": "chapter",
+              "code": "Cha.In.5",
+              "name": "Purvarupeeyam Indriyam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 47"
+            },
+            {
+              "node_id": "y2-sa2-48",
+              "node_type": "chapter",
+              "code": "Cha.In.6",
+              "name": "Katamanisharireeyam Indriyam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 48"
+            },
+            {
+              "node_id": "y2-sa2-49",
+              "node_type": "chapter",
+              "code": "Cha.In.7",
+              "name": "Pannarupiyam Indriyam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 49"
+            },
+            {
+              "node_id": "y2-sa2-50",
+              "node_type": "chapter",
+              "code": "Cha.In.8",
+              "name": "Avakshiraseeyam Indriyam Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 50"
+            },
+            {
+              "node_id": "y2-sa2-51",
+              "node_type": "chapter",
+              "code": "Cha.In.9",
+              "name": "Yasya shyavanimittiya Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 51"
+            },
+            {
+              "node_id": "y2-sa2-52",
+              "node_type": "chapter",
+              "code": "Cha.In.10",
+              "name": "Sadyomaraneeyam Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 52"
+            },
+            {
+              "node_id": "y2-sa2-53",
+              "node_type": "chapter",
+              "code": "Cha.In.11",
+              "name": "Anujyotiyam Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 53"
+            },
+            {
+              "node_id": "y2-sa2-54",
+              "node_type": "chapter",
+              "code": "Cha.In.12",
+              "name": "Gomayachurniyam Indriya Adhyaya",
+              "term": 3,
+              "status": "structure_ready",
+              "source_locator": "Paper I topic 54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-DG",
+      "name_en": "Dravyaguna Vijnana",
+      "name_hi": "द्रव्यगुण विज्ञान",
+      "nodes": [
+        {
+          "node_id": "y2-dg-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Fundamental Dravyaguna",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Paper 1",
+          "children": [
+            {
+              "node_id": "y2-dg1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Dravyaguna Vigyana",
+              "term": 1,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Dravya",
+              "term": 1,
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Guna",
+              "term": 1,
+              "marks": 11.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Rasa",
+              "term": 1,
+              "marks": 11.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Vipaka",
+              "term": 1,
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Virya",
+              "term": 1,
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Prabhava",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Interrelation of Rasa-Guna-Virya-Vipaka-Prabhava",
+              "term": 1,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Karma",
+              "term": 1,
+              "marks": 11.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Karmas of Dashemani Gana",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Principles of General Pharmacology",
+              "term": 3,
+              "marks": 20.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Mishraka Gana",
+              "term": 3,
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Nomenclature of dravya as per Nighantu, Vedic taxonomy and Botany",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Prashasta Bheshaja, Bheshaja Pariksha and drug evaluation method with correlation as per Pharmacognosy",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Dravyasangrahana and Drug collection methods as per GFCP",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "GCP (Good cultivation practices), seed bank, conservation of medicinal plants, knowledge about RET medicinal plants",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Abhava Pratinidhi Dravya (substitutes)",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Classifications and techniques of aqueous and alcoholic extracts",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Adverse drug reaction and Pharmacovigilance with recent updates",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "NMPB, CCRAS, API, GCTM and PCIMH",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Vrikshayurveda and Ethno-medicine",
+              "term": 3,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            },
+            {
+              "node_id": "y2-dg1-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Network pharmacology and Bioinformatics",
+              "term": 3,
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper I"
+            }
+          ]
+        },
+        {
+          "node_id": "y2-dg-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Question paper pattern / distribution of theory examination"
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-RN",
+      "name_en": "Roga Nidan evam Vikriti Vijnana",
+      "name_hi": "रोग निदान एवं विकृति विज्ञान",
+      "nodes": [
+        {
+          "node_id": "y2-rn-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Question paper pattern / distribution of theory examination",
+          "children": [
+            {
+              "node_id": "y2-rn1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Roga nidana – Pathophysiology and clinical diagnosis",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Pareeksha",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Methods of Rogi pareeksha",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Sapeksha nidana - Vyavacchedaka nidana",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Upashaya/ Anupashaya",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Dosha Vikriti",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Doshagati and Rogamarga",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Srotodushti",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Concept of Ama",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Assessment of Ama",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Sthana samshraya – Poorvaroopa",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Dushya dushti",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Samprapti",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Rupa",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Vyadhinamakarana",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Vyadhi",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Ashtanindita (Endocrine disorders)",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Janapadodhwamsa vikara (Pandemic disorders)",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Nidanarthakara Vyadhi, Vyadhisankara",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "Vyadhikshamatva",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Rogi bala Pareeksha",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Dhatu Paka",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-23",
+              "node_type": "unit",
+              "code": "23",
+              "name": "Infection and Nutritional disorders",
+              "term": 1,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-24",
+              "node_type": "unit",
+              "code": "24",
+              "name": "Upadrava",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-25",
+              "node_type": "unit",
+              "code": "25",
+              "name": "Arishta",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-26",
+              "node_type": "unit",
+              "code": "26",
+              "name": "Vyadhi bala pareeksha",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-27",
+              "node_type": "unit",
+              "code": "27",
+              "name": "Sadhyasadhyatva – Prognosis",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-rn1-28",
+              "node_type": "unit",
+              "code": "28",
+              "name": "Digital health and Artificial intelligence in the context of Roganidana",
+              "term": 2,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            }
+          ]
+        },
+        {
+          "node_id": "y2-rn-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Question paper pattern / distribution of theory examination"
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-SW",
+      "name_en": "Swasthavritta evam Yoga",
+      "name_hi": "स्वस्थवृत्त एवं योग",
+      "nodes": [
+        {
+          "node_id": "y2-sw-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Principles of Swasthavritta, Yoga and Naturopathy",
+          "status": "structure_ready",
+          "source_locator": "Table 2: Paper 1",
+          "children": [
+            {
+              "node_id": "y2-sw1-topic-01",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Swastha and Swasthya",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-02",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Healthy Life style - Dinacharya (Daily regimen)",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-03",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Ratricharya",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-04",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Ritucharya",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-05",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Roganutpadaniya",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-06",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Sadvritta",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-07",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Ahara",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-08",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Rasayana for Swastha",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-09",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Yoga",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y2-sw1-topic-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Naturopathy",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            }
+          ]
+        },
+        {
+          "node_id": "y2-sw-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Question paper pattern / distribution of theory examination",
+          "children": [
+            {
+              "node_id": "y2-sw2-topic-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Janapadodhwamsa / Maraka Vyadhi",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Environmental health",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Disaster management",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Occupational Health",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "School health services",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Disinfection",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Primary health care",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-18",
+              "node_type": "topic",
+              "code": "18",
+              "name": "Mother and Child health care",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Family welfare programme",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Preventive Geriatrics",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "World Health Organization and International health agencies",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-22",
+              "node_type": "topic",
+              "code": "22",
+              "name": "Vital Statistics",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-23",
+              "node_type": "topic",
+              "code": "23",
+              "name": "Health Administration",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-24",
+              "node_type": "topic",
+              "code": "24",
+              "name": "National Health Programmes",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y2-sw2-topic-25",
+              "node_type": "topic",
+              "code": "25",
+              "name": "National Health Policy",
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

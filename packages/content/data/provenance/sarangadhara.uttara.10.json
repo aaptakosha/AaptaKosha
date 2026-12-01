@@ -1,0 +1,104 @@
+{
+  "content_id": "sarangadhara.uttara.10",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-10-gandushadividhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-21",
+      "primary_online_witness": "1-21",
+      "independent_witness": "1-21",
+      "discrepancy_note": "No numbering discrepancy found in the checked primary and independent witnesses; chapter closes at v21."
+    },
+    "source_reconciliation": {
+      "finding": "Primary Wikisource and independent E-Bharatisampat witnesses agree on the Chapter 10 identity, continuous v1-21 sequence and colophon. BharatKosha provides the Dīpikā/printed witness and explanatory context.",
+      "resolution": "Canonical layer follows the reconciled v1-21 sequence. No numbering gap was found.",
+      "commentary_note": "Dīpikā explanations and interpretive material remain separate from canonical Sanskrit.",
+      "safety_note": "The chapter contains classical oral-rinse/holding, gargling and oral-application classifications, quantities and traditional therapeutic claims. It is historical/classical BAMS source material, not modern self-treatment or clinical protocol guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-5",
+        "topic": "गण्डूष-कवल के भेद, दोषानुसार स्वरूप और मात्रा"
+      },
+      {
+        "range": "6-7",
+        "topic": "पात्रता, पूर्वतैयारी और धारणकाल"
+      },
+      {
+        "range": "8-15",
+        "topic": "वात, दाह, मुखव्रण, दन्तचाल, मुखशोष और मुखपाक के पारंपरिक गण्डूष"
+      },
+      {
+        "range": "16-17",
+        "topic": "गण्डूष-कवल-प्रतिसारण में द्रव्यसाम्य और कवलयोग"
+      },
+      {
+        "range": "18-19",
+        "topic": "प्रतिसारण के तीन भेद और दन्त-मुख-कण्ठरोगों के लिए चूर्ण"
+      },
+      {
+        "range": "20-21",
+        "topic": "हीनयोग-अतियोग के लक्षण और सम्यक् गण्डूष के लक्षण"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-7",
+        "coverage": "Dīpikā explains the four gandaūṣa classes, their doṣa-oriented descriptions, dose terminology, age and holding-time statements."
+      },
+      {
+        "range": "8-15",
+        "coverage": "Dīpikā explains the named traditional formulations and the textual therapeutic claims associated with oral disorders."
+      },
+      {
+        "range": "16-19",
+        "coverage": "Dīpikā explains the relationship among gandaūṣa, kavala and pratisāraṇa and discusses the listed substances."
+      },
+      {
+        "range": "20-21",
+        "coverage": "Dīpikā explains the traditional signs of insufficient/excessive use and the signs described as proper cleansing."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-21",
+      "primary_online_extent_verified": "1-21",
+      "independent_witness_extent_verified": "1-21",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled online witness 1-21",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "गण्डूष के कितने मुख्य भेद बताए गए हैं?",
+        "answer": "चार—स्नैहिक, शमन, शोधन और रोपण।"
+      },
+      {
+        "type": "short_answer",
+        "question": "गण्डूष और कवल में द्रव तथा कल्क के संदर्भ में शास्त्रीय अंतर लिखिए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "प्रतिसारण के तीन भेद कौन-से हैं?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "गण्डूष के पारंपरिक therapeutic claims को canonical Sanskrit और Dīpikā commentary में अलग रखना क्यों आवश्यक है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "हीनयोग और अतियोग के शास्त्रीय लक्षणों को आधुनिक clinical adverse-event criteria के समान मानना क्यों उचित नहीं है?"
+      }
+    ]
+  }
+}

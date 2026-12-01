@@ -1,0 +1,594 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.uttara.08",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "uttara",
+  "section_title_hi": "उत्तरखण्ड",
+  "chapter_no": 8,
+  "title_hi": "नस्यविधिः",
+  "title_sa": "नस्यविधिः",
+  "title_en": "Nasyavidhi",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Uttara Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/उत्तरखण्डम्",
+      "role": "independent Sanskrit witness; chapter sequence and v1-63 extent cross-check"
+    },
+    {
+      "name": "Peter Freund / Vedic Literature — Śārṅgadhara Saṃhitā Uttara Khaṇḍa",
+      "url": "https://www.peterffreund.com/Vedic_Literature/sharngadhara/sharngadhara_samhita_uttara.html",
+      "role": "controlled online Sanskrit witness; continuous v1-63 and colophon"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/",
+      "role": "printed Dīpikā witness and commentary/source reconciliation"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "नस्य का स्वरूप, भेद और पात्रता",
+      "range": "1-6",
+      "verse_ids": [
+        "sarangadhara.uttara.08.1",
+        "sarangadhara.uttara.08.2",
+        "sarangadhara.uttara.08.3",
+        "sarangadhara.uttara.08.4",
+        "sarangadhara.uttara.08.5",
+        "sarangadhara.uttara.08.6"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "विरेचन नस्य, अवपीड और प्रधमन",
+      "range": "7-17",
+      "verse_ids": [
+        "sarangadhara.uttara.08.7",
+        "sarangadhara.uttara.08.8",
+        "sarangadhara.uttara.08.9",
+        "sarangadhara.uttara.08.10",
+        "sarangadhara.uttara.08.11",
+        "sarangadhara.uttara.08.12",
+        "sarangadhara.uttara.08.13",
+        "sarangadhara.uttara.08.14",
+        "sarangadhara.uttara.08.15",
+        "sarangadhara.uttara.08.16",
+        "sarangadhara.uttara.08.17"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "अवपीड-प्रधमन के चयनित योग",
+      "range": "18-23",
+      "verse_ids": [
+        "sarangadhara.uttara.08.18",
+        "sarangadhara.uttara.08.19",
+        "sarangadhara.uttara.08.20",
+        "sarangadhara.uttara.08.21",
+        "sarangadhara.uttara.08.22",
+        "sarangadhara.uttara.08.23"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "बृंहण नस्य और मर्श",
+      "range": "24-37",
+      "verse_ids": [
+        "sarangadhara.uttara.08.24",
+        "sarangadhara.uttara.08.25",
+        "sarangadhara.uttara.08.26",
+        "sarangadhara.uttara.08.27",
+        "sarangadhara.uttara.08.28",
+        "sarangadhara.uttara.08.29",
+        "sarangadhara.uttara.08.30",
+        "sarangadhara.uttara.08.31",
+        "sarangadhara.uttara.08.32",
+        "sarangadhara.uttara.08.33",
+        "sarangadhara.uttara.08.34",
+        "sarangadhara.uttara.08.35",
+        "sarangadhara.uttara.08.36",
+        "sarangadhara.uttara.08.37"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "प्रतिमर्श नस्य और बिन्दुमात्रा",
+      "range": "38-46",
+      "verse_ids": [
+        "sarangadhara.uttara.08.38",
+        "sarangadhara.uttara.08.39",
+        "sarangadhara.uttara.08.40",
+        "sarangadhara.uttara.08.41",
+        "sarangadhara.uttara.08.42",
+        "sarangadhara.uttara.08.43",
+        "sarangadhara.uttara.08.44",
+        "sarangadhara.uttara.08.45",
+        "sarangadhara.uttara.08.46"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "नस्यग्रहण और पश्चात्कर्म",
+      "range": "47-56",
+      "verse_ids": [
+        "sarangadhara.uttara.08.47",
+        "sarangadhara.uttara.08.48",
+        "sarangadhara.uttara.08.49",
+        "sarangadhara.uttara.08.50",
+        "sarangadhara.uttara.08.51",
+        "sarangadhara.uttara.08.52",
+        "sarangadhara.uttara.08.53",
+        "sarangadhara.uttara.08.54",
+        "sarangadhara.uttara.08.55",
+        "sarangadhara.uttara.08.56"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.08.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "शुद्धि-लक्षण और पञ्चकर्म संक्षेप",
+      "range": "57-63",
+      "verse_ids": [
+        "sarangadhara.uttara.08.57",
+        "sarangadhara.uttara.08.58",
+        "sarangadhara.uttara.08.59",
+        "sarangadhara.uttara.08.60",
+        "sarangadhara.uttara.08.61",
+        "sarangadhara.uttara.08.62",
+        "sarangadhara.uttara.08.63"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.uttara.08.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "नस्यं तत्कथ्यते धीरैर्नासाग्राह्यं यदौषधम् । नावनं नस्यकर्मेति तस्य नामद्वयं मतम् ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "नस्यभेदो द्विधा प्रोक्तो रेचनं स्नेहनं तथा । रेचनं कर्षणं प्रोक्तं स्नेहनं बृंहणं मतम् ॥ २ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "कफपित्तानिलध्वंसे पूर्वमध्यापराह्णके । दिने तु गृह्यते नस्यं रात्रावप्युत्कटे गदे ॥ ३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "नस्यं त्यजेद्भोजनान्ते दुर्दिने चापतर्पणे । तथा नवप्रतिश्यायी गर्भिणी गरदूषितः ॥ ४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "अजीर्णीदत्तबस्तिश्च पीतस्नेहोदकासवः । क्रुद्धः शोकाभिभूतश्च तृषाऽत्तो वृद्धबालकौ । वेगावरोधी स्नातश्च स्नातुकामश्च वर्जयेत् ॥ ५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "अष्टवर्षस्य बालस्य नस्यकर्म समाचरेत् । अशीतिवर्षादूर्ध्वं च नावनं नैव दीयते ॥ ६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "अथ वैरेचनं नस्यं ग्राह्यं तैलैः सुतीक्ष्णकैः । तीक्ष्णभेषजसिद्धैर्वा स्नेहैः क्वाथै रसैस्तथा ॥ ७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "नासिकारन्ध्रयोरष्टौ षट् चत्वारश्च बिन्दवः । प्रत्येकं रेचने योज्या मुख्यमध्यान्त्यमात्रया ॥ ८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "नस्यकर्मणि दातव्यं शाणैकं तीक्ष्णमौषधम् । हिङ्गु स्याद्यावमात्रं तु माषैकं सैन्धवं मतम् ॥ ९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "क्षीरं चैवाष्टशाणं स्यात्पानीयं च त्रिकार्षिकम् । कार्षिकं मधुरं द्रव्यं नस्यकर्मणि योजयेत् ॥ १० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "अवपीडः प्रधमनं द्वौ भेदावपरौ स्मृतौ । शिरोविरेचनस्यात्र तौ तु देयौ यथायथम् ॥ ११ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "कल्कीकृतादौषधाद्यः पीडितो निःसृतो रसः । सोऽवपीडः समुद्दिष्टस्तीक्ष्णद्रव्यसमुद्भवः ॥ १२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "षडङ्गुला द्विवक्रा वा नाडी चूर्णं तया धमेत् । तीक्ष्णं कोलमितं वक्त्रवातैः प्रधमनं हि तत् ॥ १३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "ऊर्ध्वजत्रुगते रोगे कफजे स्वरसंक्षये । अरोचके प्रतिश्याये शिरःशूले च पीनसे । शोफापस्मारकुष्ठेषु नस्यं वैरेचनं हितम् ॥ १४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "भीरुस्त्रीकृशबालानां नस्यं स्नेहेन दीयते ॥ १५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "गलरोगे सन्निपाते निद्रायां विषमज्वरे । मनोविकारे कृमिषु युज्यते चावपीडनम् ॥ १६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "अत्यन्तोत्कटदोषेषु विसंज्ञेषु च दीयते । चूर्णं प्रधमनं धीरैस्तद्धि तीक्ष्णतरं यतः ॥ १७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "नस्यं स्याद्गुडशुण्ठीभ्यां पिप्पल्या सैन्धवेन च । जलपिष्टेन तेनाक्षिकर्णनासाशिरोगदाः ॥ १८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "मन्याहनुगलोद्भूता नश्यन्ति भुजपृष्ठजाः ॥ १९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "मधूकसारकृष्णाभ्यां वचामरिचसैन्धवैः । नस्यं कोष्णजले पिष्टं दद्यात्सञ्ज्ञाप्रबोधनम् । अपस्मारे तथोन्मादे सन्निपातेऽपतन्त्रके ॥ २० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "सैन्धवं श्वेतमरिचं सर्षपाः कुष्ठमेव च । बस्तमूत्रेण पिष्टानि नस्यं तन्द्रानिवारणम् ॥ २१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "रोहितमत्स्यपित्तेन भावितं सैन्धवं वचा ॥ २२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "मरिचं पिप्पली शुण्ठी कङ्कोलं लशुनं परम् । कट्फलं चेति तच्चूर्णं देयं प्रधमनं बुधैः ॥ २३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "अथ बृंहणनस्यस्य कल्पना कथ्यतेऽधुना । मर्शश्च प्रतिमर्शश्च द्वौ भेदौ स्नेहनौ मतौ ॥ २४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "मर्शस्य तर्पणी मात्रा मुख्या शाणैः स्मृताऽष्टभिः । मध्यमा च चतुःशाणैर्हीना शाणमिता स्मृता ॥ २५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "एकैकस्मिंस्तु मात्रेयं देया नासापुटे बुधैः । मर्शस्य द्वित्रिवेलं वा वीक्ष्य दोषबलाबलम् ॥ २६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "एकान्तरं द्व्यन्तरं वा नस्यं दद्याद्विचक्षणः । त्र्यहं पञ्चाहमथवा सप्ताहंवा सुयन्त्रितम् ॥ २७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "मर्शे शिरोविरेके च व्यापदो विविधाः स्मृताः । दोषोत्क्लेशात्क्षयाच्चैव विज्ञेयास्ता यथाक्रमम् ॥ २८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "दोषोत्क्लेशनिमित्तासु युञ्ज्याद्वमनशोधनम् । अथ क्षयनिमित्तासु यथास्वं बृंहणं हितम् ॥ २९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "शिरोनासाऽक्षिरोगेषु सूर्यावर्त्तार्धभेदके । दन्तरोगे बले हीने मन्याबाह्वंसजे गदे ॥ ३० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "मुखशोषे कर्णनादे वातपित्तगदे तथा । अकालपलिते चैव केशश्मश्रुप्रपातने । युज्यते बृंहणं नस्यं स्नेहैर्वा मधुरद्रवैः ॥ ३१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "सशर्करं पयःपिष्ठं भृष्टमाज्येन कुङ्कुमम् ॥ ३२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "नस्यप्रयोगतो हन्याद्वातरक्तभवा रुजः । भ्रूशङ्खाक्षिशिरःकर्णसूर्यावर्त्तार्धभेदकान् ॥ ३३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "नस्यं स्यादणुतैलेन तथा नारायणेन वा । माषादिना वा सर्पिर्भिस्तत्तद्भेषजसाधितैः ॥ ३४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "तैलं कफे स्याद्वाते च केवले पवने वसा । दद्यान्नस्यं सदा पित्ते सर्पिर्मज्जानमेव च ॥ ३५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "माषात्मगुप्तारास्नाभिर्बलारुबुकरोहिषैः । कृतोऽश्वगन्धया क्वाथो हिङ्गुसैन्धवसंयुतः ॥ ३६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "कोष्णो नस्यप्रयोगेण पक्षाघातं सकम्पनम् । जयेदर्दितवातं च मन्यास्तम्भापबाहुकौ ॥ ३७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "प्रतिमर्शस्य मात्रा तु द्विद्विबिन्दुमिता मता । प्रत्येकशो नस्तकयोः स्नेहेनेति विनिश्चितम् ॥ ३८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "स्नेहे ग्रन्थिद्वयं यावन्निमग्ना चोद्धृता ततः । तर्जनी यं स्रवेद्विन्दुं सा मात्रा बिन्दुसञ्ज्ञिता ॥ ३९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "एवं विधैर्बिन्दुसञ्ज्ञैरष्टभिः शाण उच्यते । स देयो मर्शनस्ये तु प्रतिमर्शो द्विबिन्दुकः ॥ ४० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "समयाः प्रतिमर्शस्य बुधैः प्रोक्ताश्चतुर्दश । प्रभाते दन्तकाष्ठान्ते गृहान्निर्गमने तथा ॥ ४१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "व्यायामाध्वव्यवायान्ते विण्मूत्रान्तेऽञ्जने कृते । कवलान्ते भोजनान्ते दिवासुप्तोत्थिते तथा । वमनान्ते तथा सायं प्रतिमर्शः प्रयुज्यते ॥ ४२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "ईषदुच्छिक्कनात्स्नेहो यदा वक्त्रं प्रपद्यते ॥ ४३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "नस्ये निषिक्तं तं विद्यात्प्रतिमर्शप्रमाणतः । उच्छिन्दन्न पिबेच्चैतन्निष्ठीवेन्मुखमागतम् ॥ ४४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "क्षीणे तृष्णास्यशीर्षार्त्ते बाले वृद्धे च युज्यते । प्रतिमर्शेन शाम्यन्ति रोगाश्चैवोर्ध्वजत्रुजाः । वलीपलितनाशश्च बलमिन्द्रियजं भवेत् ॥ ४५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "बिभीतनिम्बगम्भारी शिवा शेलुश्च काकिनी । एकैकतैलनस्येन पलितं नश्यति ध्रुवम् ॥ ४६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "अथ नस्यविधिं वक्ष्ये नस्यग्रहणहेतवे । देशे वातरजोमुक्ते कृतदन्तनिघर्षणम् ॥ ४७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "विशुद्धं धूमपानेन स्विन्नभालगलं तथा । उत्तानशायिनं किंचित्प्रलम्बशिरसं नरम् ॥ ४८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "आस्तीर्णहस्तपादं च वस्त्राच्छादितलोचनम् । समुन्नमितनासाऽग्रं वैद्यौ नस्येन योजयेत् ॥ ४९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "कोष्णमच्छिन्नधारं च हेमतारादिशुक्तिभिः । शुक्त्या वा यत्र युक्त्या वा प्लोतैर्वा नस्यमाचरेत् ॥ ५० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "नस्येष्वासिच्यमानेषु शिरो नैव प्रकम्पयेत् । न कुप्येन्न प्रभाषेत नोच्छिन्देन्नहसेत्तथा ॥ ५१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "एतैर्हि विहितः स्नेहो नैवान्तः संप्रपद्यते ॥ ५२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "ततः कासप्रतिश्यायशिरोऽक्षिगदसम्भवः । शृङ्गाटकमभिप्लाव्य स्थापयेन्न गिलेद्द्रवम् ॥ ५३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "पञ्च सप्त दशैव स्युर्मात्रा नस्यस्य धारणे ॥ ५४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "उपविश्याथ निष्ठीवेन्नासावक्त्रगतं द्रवम् । वामदक्षिणपार्श्वाभ्यां निष्ठीवेत्सम्मुखे न हि ॥ ५५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "नस्ये नीते मनस्तापं रजः क्रोधं च सन्त्यजेत् । शयीत निद्रां त्यक्त्वा च प्रोत्तानो वाक्शतं नरः । तथा वैरेचनस्यान्ते धूमो वा कवलो हितः ॥ ५६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "नस्ये त्रीण्युपदिष्टानि लक्षणानि प्रयोगतः । शुद्धिहीनातियोगानि विशेषाच्छास्त्रचिन्तकैः ॥ ५७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "लाघवं मनसः शुद्धिः स्रोतसां व्याधिसंक्षयः । चित्तेन्द्रियप्रसादश्च शिरसः शुद्धिलक्षणम् ॥ ५८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "कण्डूपदेहो गुरुतास्रोतसां कफसंस्रवः । मूर्ध्नि हीनविशुद्धेस्तु लक्षणं परिकीर्त्तितम् ॥ ५९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "मस्तुलुङ्गागमो वातवृद्धिरिन्द्रियविभ्रमः । शून्यता शिरसश्चापि मूर्ध्नि गाढं विरेचिते ॥ ६० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "हीनातिशुद्धे शिरसि कफवातघ्नमाचरेत् । सम्यग्विशुद्धे शिरसि सर्पिर्नस्ये निषेचयेत् ॥ ६१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.62",
+      "label": "62",
+      "kind": "verse",
+      "sanskrit": "कफप्रसेकः शिरसो गुरुतेन्द्रियविभ्रमः । लक्षणं तदतिस्निग्धे तत्र रूक्षं प्रदापयेत् । भोजयेच्चानभिष्यन्दि नस्याचारिकमादिशेत् ॥ ६२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.08.63",
+      "label": "63",
+      "kind": "verse",
+      "sanskrit": "वमनं रेचनं नस्यं निरूहश्चानुवासनम् । एतानि पञ्च कर्माणि कथितानि मुनीश्वरैः ॥ ६३ ॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-6",
+      "kind": "summary",
+      "text_hi": "नस्य की संज्ञा, दो प्रमुख भेद, काल तथा पारंपरिक अर्ह-अनर्ह अवस्थाओं का वर्णन है।"
+    },
+    {
+      "range": "7-17",
+      "kind": "summary",
+      "text_hi": "विरेचन नस्य की औषधि-मात्रा, अवपीड और प्रधमन के स्वरूप तथा पारंपरिक उपयोग का वर्णन है।"
+    },
+    {
+      "range": "18-23",
+      "kind": "summary",
+      "text_hi": "अवपीड और प्रधमन के कुछ शास्त्रीय योग दिए गए हैं।"
+    },
+    {
+      "range": "24-37",
+      "kind": "summary",
+      "text_hi": "बृंहण नस्य में मर्श-प्रतिमर्श, मात्रा, आवृत्ति, उपयोग और दोषानुसार स्नेह का वर्णन है।"
+    },
+    {
+      "range": "38-46",
+      "kind": "summary",
+      "text_hi": "प्रतिमर्श की मात्रा, बिन्दु की परिभाषा, चौदह समय और कुछ पारंपरिक उपयोगों का वर्णन है।"
+    },
+    {
+      "range": "47-56",
+      "kind": "summary",
+      "text_hi": "नस्य ग्रहण की पारंपरिक तैयारी, धारण, सावधानियाँ और पश्चात्कर्म का वर्णन है।"
+    },
+    {
+      "range": "57-62",
+      "kind": "summary",
+      "text_hi": "शुद्धि, हीनशुद्धि, अतिशुद्धि और अतिस्निग्धता के पारंपरिक लक्षण तथा शास्त्रीय प्रतिक्रिया बताई गई है।"
+    },
+    {
+      "range": "63",
+      "kind": "summary",
+      "text_hi": "अध्याय अंत में पाँच कर्मों के नाम संक्षेप में देता है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायामुत्तरखण्डे नस्यविधिर्नामाष्टमोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "अवपीड और प्रधमन नस्य के स्वरूप का शास्त्रीय अंतर लिखिए।"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "मर्श और प्रतिमर्श नस्य में मात्रा तथा प्रयोग-समय के संदर्भ में क्या भेद बताया गया है?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "नस्य के पारंपरिक procedural वर्णन को canonical Sanskrit और Dīpikā commentary की अलग layers में रखना क्यों आवश्यक है?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "इस अध्याय की मात्रा और प्रशासन-विधि को आधुनिक self-treatment protocol में बदलना शैक्षिक रूप से क्यों अनुचित होगा?"
+    }
+  ]
+}

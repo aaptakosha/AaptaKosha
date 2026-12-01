@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.madhyama.11",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "madhyama",
+  "section_title_hi": "मध्यखण्ड",
+  "chapter_no": 11,
+  "title_hi": "धातुशोधनमारणकल्पना",
+  "title_sa": "धातुशोधनमारणकल्पना",
+  "title_en": "Dhātuśodhanamāraṇakalpanā",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Madhyama Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/मध्यखण्डम्",
+      "role": "primary online Sanskrit witness; complete Chapter 11 sequence 1-104 and colophon"
+    },
+    {
+      "name": "BharatKosha — Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/एकादशोऽध्यायः-धातुशोधनमारणकल्पना-183",
+      "role": "printed Chaukhamba Surbharati witness; Chapter 11 across pp. 172-183 with Sanskrit, Hindi explanation and Dīpikā notes"
+    },
+    {
+      "name": "Parul University scanned Madhyama PDF",
+      "url": "https://www.paruluniversity.ac.in/parul-institute-of-ayurved/pdf/PIA-Institute/E%20Shamhita/Sharangadhara%20Samita/02sharngadhara_samhita_madhya.pdf",
+      "role": "independent scanned witness for printed Sanskrit sequence"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.madhyama.11.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "सप्तधातु, शोधन और स्वर्णमारण",
+      "range": "1-20",
+      "verse_ids": [
+        "sarangadhara.madhyama.11.1",
+        "sarangadhara.madhyama.11.2",
+        "sarangadhara.madhyama.11.3",
+        "sarangadhara.madhyama.11.4",
+        "sarangadhara.madhyama.11.5",
+        "sarangadhara.madhyama.11.6",
+        "sarangadhara.madhyama.11.7",
+        "sarangadhara.madhyama.11.8",
+        "sarangadhara.madhyama.11.9",
+        "sarangadhara.madhyama.11.10",
+        "sarangadhara.madhyama.11.11",
+        "sarangadhara.madhyama.11.12",
+        "sarangadhara.madhyama.11.13",
+        "sarangadhara.madhyama.11.14",
+        "sarangadhara.madhyama.11.15",
+        "sarangadhara.madhyama.11.16",
+        "sarangadhara.madhyama.11.17",
+        "sarangadhara.madhyama.11.18",
+        "sarangadhara.madhyama.11.19",
+        "sarangadhara.madhyama.11.20"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.11.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "रजत, आर/पित्तल, कांस्य और ताम्रमारण",
+      "range": "21-35",
+      "verse_ids": [
+        "sarangadhara.madhyama.11.21",
+        "sarangadhara.madhyama.11.22",
+        "sarangadhara.madhyama.11.23",
+        "sarangadhara.madhyama.11.24",
+        "sarangadhara.madhyama.11.25",
+        "sarangadhara.madhyama.11.26",
+        "sarangadhara.madhyama.11.27",
+        "sarangadhara.madhyama.11.28",
+        "sarangadhara.madhyama.11.29",
+        "sarangadhara.madhyama.11.30",
+        "sarangadhara.madhyama.11.31",
+        "sarangadhara.madhyama.11.32",
+        "sarangadhara.madhyama.11.33",
+        "sarangadhara.madhyama.11.34",
+        "sarangadhara.madhyama.11.35"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.11.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "नाग, वङ्ग और लौहमारण",
+      "range": "36-52",
+      "verse_ids": [
+        "sarangadhara.madhyama.11.36",
+        "sarangadhara.madhyama.11.37",
+        "sarangadhara.madhyama.11.38",
+        "sarangadhara.madhyama.11.39",
+        "sarangadhara.madhyama.11.40",
+        "sarangadhara.madhyama.11.41",
+        "sarangadhara.madhyama.11.42",
+        "sarangadhara.madhyama.11.43",
+        "sarangadhara.madhyama.11.44",
+        "sarangadhara.madhyama.11.45",
+        "sarangadhara.madhyama.11.46",
+        "sarangadhara.madhyama.11.47",
+        "sarangadhara.madhyama.11.48",
+        "sarangadhara.madhyama.11.49",
+        "sarangadhara.madhyama.11.50",
+        "sarangadhara.madhyama.11.51",
+        "sarangadhara.madhyama.11.52"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.11.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "उपधातु शोधन-मारण",
+      "range": "53-76",
+      "verse_ids": [
+        "sarangadhara.madhyama.11.53",
+        "sarangadhara.madhyama.11.54",
+        "sarangadhara.madhyama.11.55",
+        "sarangadhara.madhyama.11.56",
+        "sarangadhara.madhyama.11.57",
+        "sarangadhara.madhyama.11.58",
+        "sarangadhara.madhyama.11.59",
+        "sarangadhara.madhyama.11.60",
+        "sarangadhara.madhyama.11.61",
+        "sarangadhara.madhyama.11.62",
+        "sarangadhara.madhyama.11.63",
+        "sarangadhara.madhyama.11.64",
+        "sarangadhara.madhyama.11.65",
+        "sarangadhara.madhyama.11.66",
+        "sarangadhara.madhyama.11.67",
+        "sarangadhara.madhyama.11.68",
+        "sarangadhara.madhyama.11.69",
+        "sarangadhara.madhyama.11.70",
+        "sarangadhara.madhyama.11.71",
+        "sarangadhara.madhyama.11.72",
+        "sarangadhara.madhyama.11.73",
+        "sarangadhara.madhyama.11.74",
+        "sarangadhara.madhyama.11.75",
+        "sarangadhara.madhyama.11.76"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.11.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "सत्त्वपातन और रत्नकल्पना",
+      "range": "77-92",
+      "verse_ids": [
+        "sarangadhara.madhyama.11.77",
+        "sarangadhara.madhyama.11.78",
+        "sarangadhara.madhyama.11.79",
+        "sarangadhara.madhyama.11.80",
+        "sarangadhara.madhyama.11.81",
+        "sarangadhara.madhyama.11.82",
+        "sarangadhara.madhyama.11.83",
+        "sarangadhara.madhyama.11.84",
+        "sarangadhara.madhyama.11.85",
+        "sarangadhara.madhyama.11.86",
+        "sarangadhara.madhyama.11.87",
+        "sarangadhara.madhyama.11.88",
+        "sarangadhara.madhyama.11.89",
+        "sarangadhara.madhyama.11.90",
+        "sarangadhara.madhyama.11.91",
+        "sarangadhara.madhyama.11.92"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.11.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "शिलाजतु, मण्डूर और क्षारकल्पना",
+      "range": "93-104",
+      "verse_ids": [
+        "sarangadhara.madhyama.11.93",
+        "sarangadhara.madhyama.11.94",
+        "sarangadhara.madhyama.11.95",
+        "sarangadhara.madhyama.11.96",
+        "sarangadhara.madhyama.11.97",
+        "sarangadhara.madhyama.11.98",
+        "sarangadhara.madhyama.11.99",
+        "sarangadhara.madhyama.11.100",
+        "sarangadhara.madhyama.11.101",
+        "sarangadhara.madhyama.11.102",
+        "sarangadhara.madhyama.11.103",
+        "sarangadhara.madhyama.11.104"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.madhyama.11.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "स्वर्णतारारताम्राणि नागवङ्गौ च तीक्ष्णकम् । धातवः सप्त विज्ञेयास्ततस्ताञ्छोधयेद् बुधः ॥१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "स्वर्णतारारताम्रायः पत्राण्यग्नौ प्रतापयेत् । निषिञ्चेत्तप्ततप्तानि तैले तक्रे च काञ्जिके ॥२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "गोमूत्रे च कुलत्थानां कषाये च त्रिधा त्रिधा । एवं स्वर्णादिलोहानां विशुद्धिः सम्प्रजायते ॥३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "नागवङ्गौ प्रतप्तौ च गालितौ तौ निषेचयेत् । त्रिधा त्रिधा विशुद्धिः स्याद्रविदुग्धेन च त्रिधा ॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "स्वर्णाच्च द्विगुणं सूतमम्लेन सह मर्दयेत् । तद्गोलकसमं गन्धं निदध्यादधरोत्तरम् ॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "गोलकं च ततो रुन्ध्याच्छरावदृढसम्पुटे । त्रिंशद्वनोपलैर्दद्यात्पुटान्येवं चतुर्दश । निरुत्थं जायते भस्म गन्धो देयः पुनः पुनः ॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "काञ्चने गालिते नागं षोडशांशेन निक्षिपेत् ॥७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "चूर्णयित्वा तथाऽम्लेन घृष्ट्वा कृत्वा च गोलकम् । गोलकेन समं गन्धं दत्त्वा चैवाधरोत्तरम् ॥८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "शरावसम्पुटे धृत्वा पुटेत् त्रिंशद्वनोपलैः । एवं सप्तपुटैर्हेम निरुत्थं भस्म जायते ॥९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "काञ्चनाररसैर्घृष्ट्वा समसूतकगन्धयोः । कज्जल्या हेमपत्राणि लेपयेत्सममात्रया ॥१०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "काञ्चनारत्वचः कल्को मूषायुग्मं प्रकल्पयेत् । धृत्वा तत्संपुटे गोलं मृण्मूषासंपुटे च तत् ॥११॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "निधाय संधिरोधं च कृत्वा संशोष्य गोमयैः । वह्निं खरतरं कुर्यादेवं दद्यात्पुटत्रयम् । निरुत्थं जायते भस्म सर्वकार्येषु योजयेत् ॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "काञ्चनारप्रकारेण लाङ्गली हन्ति काञ्चनम् । ज्वालामुखी यथा हन्यात्तथा हन्ति मनः शिला ॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "शिलासिन्दूरयोश्चूर्णं समयोरर्कदुग्धकैः ॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "सप्तैव भावना दद्याच्छोषयेच्च पुनः पुनः । ततस्तु गालिते हेम्नि कल्कोऽय दीयते समः ॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "पुनर्धमेदतितरां यथा कल्को विलीयते । एवं वेलात्रयं दद्यात्कल्कं हेममृतिर्भवेत् ॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "पारावतमलैर्लिम्पेदथवा कुक्कुटोद्भवैः । हेमपत्राणि तेषां च प्रदद्यादधरोत्तरम् ॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "गन्धचूर्णं समं दत्त्वा शरावयुगसम्पुटे । प्रदद्यात्कुक्कुटपुटं पञ्चभिर्गोमयोपलैः ॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "एवं नवपुटान्दद्याद्दशमं च महापुटम् । त्रिंशद्वनोपलैर्देयं जायते हेमभस्मकम् ॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "सुवर्णं च भवेत्स्वादु तिक्तं स्निग्धं हिमं गुरु । बुद्धिविद्यास्मृतिकरं विषहारि रसायनम् ॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "भागैकं तालकं मर्द्यं जम्भेनाम्लेन केनचित् । तेन भागत्रयं तारपत्राणि परिलेपयेत् ॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "धृत्वा मूषापुटे रुद्ध्वा पुटेत्त्रिंशद्वनोपलैः । समुद्धृत्य पुनस्तालं दत्त्वा रुद्ध्वा पुटे पचेत् । एवं चतुर्दशपुटैस्तारभस्म प्रजायते ॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "स्नुहीक्षीरेण सम्पिष्टं माक्षिकं तेन लेपयेत् ॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "तालकस्य प्रकारेण तारपत्राणि बुद्धिमान् । पुटेच्चतुर्दशपुटैस्तार भस्म प्रजायते ॥२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "अर्कक्षीरेण सम्पिष्टो गन्धकस्तेन लेपयेत् । समेनारस्य पत्राणि शुद्धान्यम्लद्रवैर्मुहुः ॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "ततो मूषापुटे धृत्वा पुटेद्गजपुटेन च । एवं पुटद्वयेनैव भस्मारं भवति ध्रुवम् । आरवत्कांस्यमप्येवं भस्मतां याति निश्चितम् ॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "अर्कक्षीरवदाजं स्यात्क्षीरं निर्गुण्डिका तथा । ताम्ररीतिध्वनिवधे समगन्धकयोगतः ॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "सूक्ष्माणि ताम्रपत्राणि कृत्वा संस्वेदयेद् बुधः । वासरत्रयमम्लेन ततः खल्वे विनिक्षिपेत् ॥२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "पादांशं सूतकं दत्त्वा याममम्लेन मर्दयेत् । तत उद्धृत्य पत्राणि लेपयेद् द्विगुणेन च ॥२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "गन्धकेनाम्लघृष्टेन तस्य कुर्याच्च गोलकम् । ततः पिष्ट्वा च मीनाक्षीं चाङ्गेरीं वा पुनर्नवाम् ॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "तत्कल्केन बहिर्गोलं लेपयेदङ्गुलोन्मितम् । धृत्वा तद्गोलकं भाण्डे शरावेण च रोधयेत् ॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "वालुकाभिः प्रपूर्याथ विभूतिलवणांबुभिः । दत्त्वा भांडमुखे मुद्रां ततश्चुल्यां विपाचयेत् ॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "क्रमवृद्धाग्निना सम्यग्यावद्याम चतुष्टयम् । स्वाङ्गशीतलमुद्धृत्य मर्दयेत्सूरणद्रवैः ॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "दिनैकं गोलकं कुर्यादर्द्धगन्धेन लेपयेत् । सघृतेन ततो मूषां पुटे गजपुटे पचेत् ॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "स्वाङ्गशीतं समुद्धृत्य मृतं ताम्रं शुभं भवेत् । वांतिं भ्रांतिं क्लमं मूर्च्छां न करोति कदाचन ॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "ताम्बूलीरससम्पिष्टशिलालेपात्पुनः पुनः । द्वात्रिंशद्भिः पुटैर्नागो निरुत्थो याति भस्मताम् ॥३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "अश्वत्थचिञ्चात्वक्चूर्णं चतुर्थांशेन निक्षिपेत् । मृत्पात्रे द्राविते नागे लोहदर्व्या प्रचालयेत् ॥३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "यामैकेन भवेद्भस्म तत्तुल्यां च मनःशिलाम् । काञ्जिकेन द्वयं पिष्ट्वा पचेद् दृढपुटेन च ॥३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "स्वाङ्गशीतं पुनः पिष्ट्वा शिलया काञ्जिकेन च । पुनः पुटेच्छरावाभ्यामेवं षष्टिपुटैर्मृतिः ॥३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "मृत्पात्रे द्राविते वङ्गे चिञ्चाऽश्वत्थत्वचो रजः । क्षिप्त्वा तेन चतुर्थांशमयोदर्व्या प्रचालयेत् ॥४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "ततो द्वियाममात्रेण वङ्गभस्म प्रजायते ॥४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "अथ भस्मसमं तालं क्षिप्त्वाऽम्लेन प्रमर्दयेत् । ततो गजपुटे पक्त्वा पुनरम्लेन मर्दयेत् ॥४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "तालेन दशमांशेन याममेकं ततः पुटेत् । एवं दशपुटैः पक्वो वङ्गस्तु म्रियते ध्रुवम् ॥४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "शुद्धं लोहभवं चूर्णं पातालगरुडीरसैः । मर्दयित्वा पुटेद्वह्नौ दद्यादेवं पुटत्रयम् ॥४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "पुटत्रयं कुमार्या च कुठारच्छिन्निकारसैः । पुटषट्कं ततो दद्यादेवं तीक्ष्णमृतिर्भवेत् ॥४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "क्षिपेत्तु द्वादशांशेन दरदं तीक्ष्णचूर्णतः । मर्दयेत्कन्यकाद्रावैर्यामयुग्मं ततः पुटेत् ॥४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "एवं सप्तपुटैर्मृत्युं लोहचूर्णमवाप्नुयात् । रसैः कुठारच्छिन्नायाः पातालगरुडीरसैः । स्तन्येन चार्कदुग्धेन तीक्ष्णस्यैवं मृतिर्भवेत् ॥४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "सूतकाद् द्विगुणं गन्धं दत्वा कुर्याच्च कज्जलीम् । द्वयोः समं लोहचूर्णं मर्दयेत्कन्यकाद्रवैः ॥४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "यामयुग्मं ततः पिण्डं कृत्वा ताम्रस्य पात्रके । घर्मे धृत्वा रुबूकस्य पत्रैराच्छादयेद् बुधः ॥४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "यामार्द्धेनोष्णतां यायाद्धान्यराशौ न्यसेत्ततः । दत्त्वोपरि शरावं तु त्रिदिनान्ते समुद्धरेत् ॥५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "पिष्ट्वा च गालयेद्वस्त्रादेवं वारितरं भवेत् । एवं सर्वाणि लोहानि स्वर्णादीन्यपि मारयेत् ॥५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "शिलागन्धार्कदुग्धाक्ताः स्वर्णाद्याः सर्वधातवः । म्रियन्ते द्वादशपुटैः सत्यं गुरुवचो यथा ॥५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "माक्षिकं तुत्थकाभ्रौ च नीलाञ्जनशिलालकाः । रसकञ्चेति विज्ञेया एते सप्तोपधातवः ॥५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "माक्षिकस्य त्रयो भागा भागैकं सैन्धवस्य च । मातुलुङ्गद्रवैर्वाऽथ जम्बीरोत्थद्रवैः पचेत् ॥५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "चालयेल्लोहजे पात्रे यावत्पात्रं सुलोहितम् । भवेत्तप्तं तु संशुद्धिं स्वर्णमाक्षिकमृच्छति ॥५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "कुलत्थस्य कषायेण घृष्ट्वा तैलेन वा पुटेत् । तक्रेण वाजमूत्रेण म्रियते स्वर्णमाक्षिकम् ॥५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "कर्कोटीमेषशृङ्ग्युत्थैर्द्रवैर्जम्बीरजैर्दिनम् । भावयेदातपे तीव्रे विमला शुद्ध्य्ति ध्रुवम् ॥५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "विष्ठया मर्दयेत् तुत्थं मार्जारककपोतयोः ॥५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "दशांशं टङ्कणं दत्त्वा पचेन्मृदुपुटे ततः । पुटं दध्ना तथा क्षौद्रैर्देयं तुत्थविशुद्धये ॥५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "कृष्णाभ्रकं धमेद्वह्नौ ततः क्षीरे विनिक्षिपेत् । भिन्नपत्रं तु तत्कृत्वा तण्डुलीयाम्लयोर्द्रवयोर्भावयेदष्टयामं तदेवं शुद्ध्य्ति चाभ्रकम् ॥६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "कृत्वा धान्याभ्रकं तत्तु शोषयित्वाऽथ मर्दयेत् । अर्कक्षीरैर्दिनं खल्वे चक्राकारं च कारयेत् ॥६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.62",
+      "label": "62",
+      "kind": "verse",
+      "sanskrit": "वेष्टयेदर्कपत्रैश्च सम्यग्गजपुटे पचेत् । पुनर्मर्द्यं पुनः पाच्यं सप्तवारं प्रयत्नतः ॥६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.63",
+      "label": "63",
+      "kind": "verse",
+      "sanskrit": "ततो वटजटाक्वाथैस्तद्वद्देयं पुटत्रयम् । म्रियते नात्र संदेहः सर्वयोगेषु योजयेत् ॥६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.64",
+      "label": "64",
+      "kind": "verse",
+      "sanskrit": "तुल्यं घृतं मृताभ्रेण लोहपात्रे विपाचयेत् । घृते जीर्णे तदभ्रं तु सर्वयोगेषु योजयेत् ॥६४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.65",
+      "label": "65",
+      "kind": "verse",
+      "sanskrit": "मृतं त्वभ्रं हरेन्मृत्युं जरापलितनाशनम् । अनुपानैश्च संयुक्तं तत्तद्रोगहरं परम् ॥६५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.66",
+      "label": "66",
+      "kind": "verse",
+      "sanskrit": "शुद्धं धान्याभ्रकं मुस्तशुण्ठीषड्भागयोजितम् । मर्दयेत्काञ्जिकेनैव दिनं चित्रकजै रसैः ॥६६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.67",
+      "label": "67",
+      "kind": "verse",
+      "sanskrit": "ततो गजपुटं दद्यात्तस्मादुद्धृत्य मर्दयेत् । त्रिफलावारिणा तद्वत्पुटेदेवं पुटैस्त्रिभिः ॥६७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.68",
+      "label": "68",
+      "kind": "verse",
+      "sanskrit": "वलागोमूत्रमुसलीतुलसीसूरणद्रवैः । मर्दितं पुटितं वह्नौ त्रित्रिवेलं व्रजेन्मृतिम् ॥६८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.69",
+      "label": "69",
+      "kind": "verse",
+      "sanskrit": "धान्याभ्रकस्य भागैकं द्वौ भागौ टङ्कणस्य च ॥६९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.70",
+      "label": "70",
+      "kind": "verse",
+      "sanskrit": "पिष्ट्वा तदन्धमूषायां रुद्ध्वा तीव्राग्निना पचेत् । स्वभावं शीतलं चूर्णं सर्वरोगेषु योजयेत् ॥७०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.71",
+      "label": "71",
+      "kind": "verse",
+      "sanskrit": "नीलाञ्जनं चूर्णयित्वा जम्बीरद्रवभावितम् । दिनैकमातपे शुद्धं भवेत्कार्येषु योजयेत् ॥७१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.72",
+      "label": "72",
+      "kind": "verse",
+      "sanskrit": "एवं गैरिककासीसटङ्कणानि वराटिका । तौरी शङ्खं च कङ्कुष्ठं शुद्धिमायाति निश्चितम् ॥७२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.73",
+      "label": "73",
+      "kind": "verse",
+      "sanskrit": "पचेत्त्र्यहमजामूत्रैर्दोलायन्त्रे मनःशिलाम् । भावयेत्सप्तधा पित्तैरजायाः शुद्धिमृच्छति ॥७३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.74",
+      "label": "74",
+      "kind": "verse",
+      "sanskrit": "तालकं कणशः कृत्वा तच्चूर्णं काञ्जिके क्षिपेत् । दोलायन्त्रेण यामैकं ततः कूष्माण्डजैर्द्रवैः ॥७४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.75",
+      "label": "75",
+      "kind": "verse",
+      "sanskrit": "तिलतैले पचेद्यामं यामं च त्रिफलाजलैः । एवं यन्त्रे चतुर्यामं पाच्यं शुद्ध्य्ति तालकम् ॥७५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.76",
+      "label": "76",
+      "kind": "verse",
+      "sanskrit": "नृमूत्रेवाऽथ गोमूत्रे सप्ताहं रसकं पचेत् । दोलायन्त्रेण शुद्धिः स्यात्ततः कार्येषु योजयेत् ॥७६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.77",
+      "label": "77",
+      "kind": "verse",
+      "sanskrit": "लाक्षामीनपयश्छागं टङ्कणं मृगशृङ्गकम् । पिण्याकं सर्षपाः शिग्रुर्गुञ्जोर्णागुडसैन्धवाः । यवतिक्ता घृतं क्षौद्रं यथालाभं विचूर्णयेत् ॥७७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.78",
+      "label": "78",
+      "kind": "verse",
+      "sanskrit": "एभिर्विमिश्रिताः सर्वे धातवो गाढवह्निना । मूषाध्माताः प्रजायन्ते मुक्तसत्त्वा न संशयः ॥७८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.79",
+      "label": "79",
+      "kind": "verse",
+      "sanskrit": "कुलत्थकोद्रवक्वाथैर्दोलायन्त्रे विपाचयेत् । व्याघ्रीकन्दगतं वज्रं त्रिदिनं शुद्धिमृच्छति ॥७९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.80",
+      "label": "80",
+      "kind": "verse",
+      "sanskrit": "तप्तं तप्तं तु तद्वज्रं खरमूत्रैर्निषेचयेत् । पुनस्तप्यं पुनः सेच्यमेवं कुर्यात्त्रिसप्तधा ॥८०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.81",
+      "label": "81",
+      "kind": "verse",
+      "sanskrit": "मत्कुणैस्तालकं पिष्ट्वा यावद्भवति गोलकम् । तद्गोले निहितं वज्रं तद्गोलं वह्निना धमेत् ॥८१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.82",
+      "label": "82",
+      "kind": "verse",
+      "sanskrit": "सिञ्चयेदश्वमूत्रेण तद्गोले च क्षिपेत्पुनः । रुद्ध्वा ध्मातं पुनः सेच्यमेवं कुर्यात्त्रिसप्तधा ॥८२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.83",
+      "label": "83",
+      "kind": "verse",
+      "sanskrit": "एवं च म्रियते वज्रं चूर्णं सर्वत्र योजयेत् ॥८३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.84",
+      "label": "84",
+      "kind": "verse",
+      "sanskrit": "हिङ्गुसैन्धवसंयुक्ते क्वाथे कौलत्थजे क्षिपेत् । तप्तं तप्तं पुनर्वज्रं भूयाच्चूर्णं त्रिसप्तधा ॥८४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.85",
+      "label": "85",
+      "kind": "verse",
+      "sanskrit": "मण्डूकं कांस्यजे पात्रे निगृह्य स्थापयेत्सुधीः । स भीतो मूत्रयेत्तत्र तन्मूत्रे वज्रमावपेत् । तप्तं तप्तं च बहुधा वज्रस्यैवं मृतिर्भवेत् ॥८५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.86",
+      "label": "86",
+      "kind": "verse",
+      "sanskrit": "वैक्रान्तं वज्रवच्छोद्ध्यं नीलं वा लोहितं तथा । हयमूत्रेण तत्सेच्यं तप्तं तप्तं द्विसप्तधा ॥८६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.87",
+      "label": "87",
+      "kind": "verse",
+      "sanskrit": "ततस्तु मेषशृङ्ग्युक्तपञ्चाङ्गे गोलके क्षिपेत् । पुटेन्मूषापुटे रुद्ध्वा कुर्यादेवं च सप्तधा ॥८७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.88",
+      "label": "88",
+      "kind": "verse",
+      "sanskrit": "वैक्रान्तं भस्मतां याति वज्रस्थाने नियोजयेत् ॥८८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.89",
+      "label": "89",
+      "kind": "verse",
+      "sanskrit": "स्वेदयेद्दोलिकायन्त्रे जयन्त्याः स्वरसेन च । मणिमुक्ताप्रवालानां यामकं शोधनं भवेत् ॥८९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.90",
+      "label": "90",
+      "kind": "verse",
+      "sanskrit": "कुमार्यास्तण्डुलीयेन स्तन्येन च निषेचयेत् । प्रत्येकं सप्तवेलं च तप्ततप्तानि कृत्स्नशः ॥९०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.91",
+      "label": "91",
+      "kind": "verse",
+      "sanskrit": "मौक्तिकानि प्रवालानि तथा रत्नान्यशेषतः । क्षणाद्विविधवर्णानि म्रियन्ते नात्र संशयः ॥९१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.92",
+      "label": "92",
+      "kind": "verse",
+      "sanskrit": "उक्तमाक्षिकवन्मुक्ताः प्रवालानि च मारयेत् । वज्रवत्सर्वरत्नानि शोधयेन्मारयेत्तथा ॥९२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.93",
+      "label": "93",
+      "kind": "verse",
+      "sanskrit": "शिलाजतु समानीय ग्रीष्मतप्तशिलाच्युतम् । गोदुग्धैस्त्रिफलाक्वाथैर्भृङ्गद्रावैश्च मर्दयेत् । आतपे दिनमेकैकं तच्छुष्कं शुद्धतां व्रजेत् ॥९३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.94",
+      "label": "94",
+      "kind": "verse",
+      "sanskrit": "मुख्यां शिलाजतुशिलां सूक्ष्मखण्डप्रकल्पिताम् । निक्षिप्यात्युष्णपानीये यामैकं स्थापयेत्सुधीः ॥९४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.95",
+      "label": "95",
+      "kind": "verse",
+      "sanskrit": "मर्दयित्वा ततो नीरं गृह्णीयाद्वस्त्रगालितम् । स्थापयित्वा च मृत्पात्रे धारयेदातपे बुधः ॥९५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.96",
+      "label": "96",
+      "kind": "verse",
+      "sanskrit": "उपरिस्थं घनं यत्स्यात्तत्क्षिपेदन्यपात्रके । धारयेदातपे धीमानुपरिस्थं घनं नयेत् ॥९६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.97",
+      "label": "97",
+      "kind": "verse",
+      "sanskrit": "एवं पुनः पुनर्नीत्वा द्विमासाभ्यां शिलाजतु । भूयात्कार्यक्षमं वह्नौ क्षिप्तं लिङ्गोपमं भवेत् ॥९७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.98",
+      "label": "98",
+      "kind": "verse",
+      "sanskrit": "निर्धूमं च ततः शुद्धं सर्वकर्मसु योजयेत् । अधः स्थितं च यच्छेषं तस्मिन्नीरं विनिक्षिपेत् ॥९८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.99",
+      "label": "99",
+      "kind": "verse",
+      "sanskrit": "विमर्द्य धारयेद्घर्मे पूर्ववच्चैव तन्नयेत् ॥९९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.100",
+      "label": "100",
+      "kind": "verse",
+      "sanskrit": "अक्षाङ्गारैर्धमेत्किट्टं लोहजं तद्गवां जलैः । सेचयेत्तप्ततप्तं तत्सप्तवारं पुनः पुनः ॥१००॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.101",
+      "label": "101",
+      "kind": "verse",
+      "sanskrit": "चूर्णयित्वा ततः क्वाथैर्द्विगुणैस्त्रिफलाभवैः । आलोड्य भर्जयेद्वह्नौ मण्डूरं जायते वरम् ॥१०१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.102",
+      "label": "102",
+      "kind": "verse",
+      "sanskrit": "क्षीरवृक्षस्य काष्ठानि शुष्काण्यग्नौ प्रदीपयेत् । नीत्वा तद्भस्म मृत्पात्रे क्षिप्त्वा नीरे चतुर्गुणे । विमर्द्य धारयेद्रा त्रौ प्रातरच्छं जलं नयेत् ॥१०२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.103",
+      "label": "103",
+      "kind": "verse",
+      "sanskrit": "तन्नीरं क्वाथयेद्वह्नौ यावत्सर्वं विशुष्यति । ततः पात्रात्समुल्लिख्य क्षारो ग्राह्यः सितप्रभः ॥१०३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.11.104",
+      "label": "104",
+      "kind": "verse",
+      "sanskrit": "चूर्णाभः प्रतिसार्यः स्यात्पेयः स्यात्क्वाथवत्स्थितः । इति क्षारद्वयं धीमानुक्तकार्येषु योजयेत् ॥१०४॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-4",
+      "kind": "summary",
+      "text_hi": "अध्याय पहले सात धातुओं की गणना करता है और शोधन की मूल अवधारणा रखता है।"
+    },
+    {
+      "range": "5-20",
+      "kind": "summary",
+      "text_hi": "स्वर्ण के लिए अनेक मारण-विधियाँ दी गई हैं और उसके भस्म के पारंपरिक गुणों का वर्णन मिलता है।"
+    },
+    {
+      "range": "21-35",
+      "kind": "summary",
+      "text_hi": "रजत, आर/पित्तल, कांस्य और ताम्र के मारण-विधानों का क्रम आता है।"
+    },
+    {
+      "range": "36-52",
+      "kind": "summary",
+      "text_hi": "नाग, वङ्ग और लौह/तीक्ष्ण के मारण-विधानों के बाद सर्वधातु के सामान्य विधान का उल्लेख है।"
+    },
+    {
+      "range": "53-76",
+      "kind": "summary",
+      "text_hi": "उपधातुओं के रूप में माक्षिक, तुत्थ, अभ्रक, नीलाञ्जन, मनःशिला, हरिताल और रसक की गणना तथा उनके शोधन-मारण का वर्णन है।"
+    },
+    {
+      "range": "77-78",
+      "kind": "summary",
+      "text_hi": "सत्त्वपातन की संकल्पना प्रस्तुत की जाती है।"
+    },
+    {
+      "range": "79-92",
+      "kind": "summary",
+      "text_hi": "रत्नों में वज्र, वैक्रान्त, मणि, मुक्ता और प्रवाल के शोधन-मारण का वर्णन है।"
+    },
+    {
+      "range": "93-99",
+      "kind": "summary",
+      "text_hi": "शिलाजतु के शोधन के दो क्रम दिये गये हैं।"
+    },
+    {
+      "range": "100-101",
+      "kind": "summary",
+      "text_hi": "मण्डूर के शोधन और मारण का वर्णन है।"
+    },
+    {
+      "range": "102-104",
+      "kind": "summary",
+      "text_hi": "अंत में क्षार की कल्पना तथा उसके पारंपरिक प्रयोगों का संक्षिप्त वर्णन देकर अध्याय समाप्त होता है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायां मध्यखण्डे धातुशोधनमारणनामैकादशोऽध्यायः"
+}

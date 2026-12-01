@@ -1,0 +1,134 @@
+{
+  "content_id": "sarangadhara.uttara.04",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-04-virecanavidhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-49",
+      "primary_online_witness": "1-49",
+      "printed_dipika_witness": "1-49"
+    },
+    "source_reconciliation": {
+      "finding": "Wikisource presents a continuous 49-verse Virecanavidhi chapter with colophon. BharatKosha Dīpikā independently displays the seasonal formulations and closing verses and provides Hindi commentary.",
+      "normalization_note": "Minor OCR/typographical artifacts in the online witness were reconciled against BharatKosha where the reading was directly controlled, e.g. v26 'त्र्यहम्'. No verse-number gap was found in the primary witness.",
+      "commentary_note": "Dīpikā explanations, modern botanical equivalence and clinical interpretation remain commentary/learning layers and are not merged into canonical Sanskrit.",
+      "safety_note": "This chapter contains classical purgation indications, contraindications, dose terminology, formulations and management of complications. It is historical/classical BAMS source material, not modern unsupervised treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-5",
+        "topic": "विरेचन की पूर्वतैयारी, काल और संशोधन की श्रेष्ठता"
+      },
+      {
+        "range": "6-11",
+        "topic": "विरेचनार्ह रोग और अनर्ह व्यक्ति"
+      },
+      {
+        "range": "12-17",
+        "topic": "कोष्ठभेद, मात्रा और विरेचनद्रव्य"
+      },
+      {
+        "range": "18-20",
+        "topic": "दोषानुसार विरेचनयोग और एरण्डतैल"
+      },
+      {
+        "range": "21-26",
+        "topic": "ऋतुनुसार तथा सर्वर्तुक विरेचनयोग"
+      },
+      {
+        "range": "27-34",
+        "topic": "अभयादिमोदक और उसके पारंपरिक फल"
+      },
+      {
+        "range": "35-39",
+        "topic": "विरेचनानन्तर आचार और सम्यग्/दुर्विरिक्त लक्षण"
+      },
+      {
+        "range": "40-45",
+        "topic": "अतिविरेचन के लक्षण और पारंपरिक प्रबंधन"
+      },
+      {
+        "range": "46-49",
+        "topic": "सुविरिक्त लक्षण, फल, निषिद्ध कर्म और पथ्य"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-5",
+        "coverage": "Dīpikā explains the preparatory sequence, timing and rationale of śodhana."
+      },
+      {
+        "range": "6-11",
+        "coverage": "Dīpikā explains indications and exclusions in the traditional framework."
+      },
+      {
+        "range": "12-17",
+        "coverage": "Dīpikā discusses koṣṭha categories, dose terminology and drug intensity."
+      },
+      {
+        "range": "18-20",
+        "coverage": "Dīpikā explains doṣa-oriented preparations and eraṇḍa taila use."
+      },
+      {
+        "range": "21-26",
+        "coverage": "Dīpikā gives Hindi explanations for the six seasonal preparations and sarvarttuka yoga."
+      },
+      {
+        "range": "27-34",
+        "coverage": "Dīpikā explains Abhayādi modaka and its traditional claims."
+      },
+      {
+        "range": "35-39",
+        "coverage": "Dīpikā explains post-virecana regimen and inadequate-purgation signs."
+      },
+      {
+        "range": "40-45",
+        "coverage": "Dīpikā explains excessive purgation signs, traditional management and diet."
+      },
+      {
+        "range": "46-49",
+        "coverage": "Dīpikā explains proper purgation signs, traditional benefits, restrictions and pathya."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-49",
+      "primary_online_extent_verified": "1-49",
+      "printed_witness_extent_verified": "1-49",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "canonical_full_verse_transcription": "complete for primary online witness 1-49; directly controlled OCR normalization only where independently witnessed",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_diagnostic_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "विरेचन से पहले किन पूर्वकर्मों का उल्लेख है?",
+        "answer": "स्नेहन और स्वेदन; वमन का भी पूर्वसंदर्भ दिया गया है"
+      },
+      {
+        "type": "short_answer",
+        "question": "मृदु, मध्यम और क्रूर कोष्ठ की शास्त्रीय विशेषताओं तथा उनसे संबंधित विरेचनतीव्रता को समझाइए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "विरेचनार्ह और विरेचनानर्ह अवस्थाओं का तुलनात्मक सार लिखिए।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "ऋतुनुसार विरेचनयोगों को पढ़ते समय canonical Sanskrit, Dīpikā commentary और आधुनिक pharmacological interpretation को अलग रखने की आवश्यकता क्यों है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "दुर्विरेचन और अतिविरेचन के शास्त्रीय वर्णन को आधुनिक clinical management protocol मानने के बजाय educational source layer में कैसे प्रस्तुत किया जाना चाहिए?"
+      }
+    ]
+  }
+}

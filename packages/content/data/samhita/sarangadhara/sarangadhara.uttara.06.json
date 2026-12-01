@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.uttara.06",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "uttara",
+  "section_title_hi": "उत्तरखण्ड",
+  "chapter_no": 6,
+  "title_hi": "निरूहबस्तिविधिः",
+  "title_sa": "निरूहबस्तिविधिः",
+  "title_en": "Nirūhabastividhi",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Uttara Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/उत्तरखण्डम्",
+      "role": "primary Sanskrit witness; continuous chapter v1-35 and colophon"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/",
+      "role": "printed Dīpikā witness for commentary and source reconciliation"
+    },
+    {
+      "name": "E-Bharatisampat — Śārṅgadhara Saṃhitā",
+      "url": "https://www.ebharatisampat.in/",
+      "role": "independent textual witness for cross-checking"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "निरूहबस्ति का स्वरूप और मात्रा",
+      "range": "1-3",
+      "verse_ids": [
+        "sarangadhara.uttara.06.1",
+        "sarangadhara.uttara.06.2",
+        "sarangadhara.uttara.06.3"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "पात्रता और अनर्हता",
+      "range": "4-7",
+      "verse_ids": [
+        "sarangadhara.uttara.06.4",
+        "sarangadhara.uttara.06.5",
+        "sarangadhara.uttara.06.6",
+        "sarangadhara.uttara.06.7"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "दानविधि और सम्यग्-दुर्निरूढ़ लक्षण",
+      "range": "8-15",
+      "verse_ids": [
+        "sarangadhara.uttara.06.8",
+        "sarangadhara.uttara.06.9",
+        "sarangadhara.uttara.06.10",
+        "sarangadhara.uttara.06.11",
+        "sarangadhara.uttara.06.12",
+        "sarangadhara.uttara.06.13",
+        "sarangadhara.uttara.06.14",
+        "sarangadhara.uttara.06.15"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "बस्तियों के कार्यभेद",
+      "range": "16-24",
+      "verse_ids": [
+        "sarangadhara.uttara.06.16",
+        "sarangadhara.uttara.06.17",
+        "sarangadhara.uttara.06.18",
+        "sarangadhara.uttara.06.19",
+        "sarangadhara.uttara.06.20",
+        "sarangadhara.uttara.06.21",
+        "sarangadhara.uttara.06.22",
+        "sarangadhara.uttara.06.23",
+        "sarangadhara.uttara.06.24"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "द्रव्यसंयोजन और दोषानुसार मात्रा",
+      "range": "25-28",
+      "verse_ids": [
+        "sarangadhara.uttara.06.25",
+        "sarangadhara.uttara.06.26",
+        "sarangadhara.uttara.06.27",
+        "sarangadhara.uttara.06.28"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "नामित निरूह बस्तियाँ",
+      "range": "29-34",
+      "verse_ids": [
+        "sarangadhara.uttara.06.29",
+        "sarangadhara.uttara.06.30",
+        "sarangadhara.uttara.06.31",
+        "sarangadhara.uttara.06.32",
+        "sarangadhara.uttara.06.33",
+        "sarangadhara.uttara.06.34"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.06.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "पथ्यापथ्य",
+      "range": "35",
+      "verse_ids": [
+        "sarangadhara.uttara.06.35"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.uttara.06.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "निरूहबस्तिर्बहुधा भिद्यते कारणान्तरैः । तैरेव तस्य नामानि कृतानि मुनिपुङ्गवैः ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "निरूहस्यापरं नाम प्रोक्तमास्थापनं बुधैः । स्वस्थानस्थापनाद्दोषधातूनां स्थापनं मतम् ॥ २ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "निरूहस्य प्रमाणं च प्रस्थं पादोत्तरं परम् । मध्यमं प्रस्थमुद्दिष्टं हीनस्य कुडवास्त्रयः ॥ ३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "अतिस्निग्धोत्क्लिष्टदोषौ क्षतोरस्कः कृशस्तथा । आध्मानच्छर्दिहिक्काऽशकासश्वासप्रपीडितः ॥ ४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "गुदशोफातिसारार्त्तो विषूचीकुष्ठसंयुतः । गर्भिणी मधुमेही च नास्थाप्यश्च जलोदरी ॥ ५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "वातव्याधावुदावर्त्ते वातासृग्विषमज्वरे । मूर्च्छातृष्णोदरानाहमूत्रकृच्छ्राश्मरीषु च ॥ ६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "वृद्धासृग्दरमन्दाग्निप्रमेहेषु निरूहणम् । शूलेऽम्लपित्ते हृद्रोगे योजयेद्विधिवद् बुधः ॥ ७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "उत्सृष्टानिलविण्मूत्रं स्निग्धस्विन्नमभोजितम् । मध्याह्ने गृहमध्ये च यथायोग्यं निरूहयेत् ॥ ८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "स्नेहबस्तिविधानेन बुधः कुर्यान्निरूहणम् । जाते निरूहे च ततो भवेदुत्कटकासनः ॥ ९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "तिष्ठेन्मुहूर्त्तमात्रं तु निरूहागमनेच्छया । अनायातं मुहूर्तं तु निरूहं शौधनैर्हरेत् । निरूहैरेव मतिमान्क्षारमूत्राम्लसैन्धवैः ॥ १० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "यस्य क्रमेण गच्छन्ति विट्पित्तकफवायवः । लाघवं चोपजायेत सुनिरूहं तमादिशेत् ॥ ११ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "यस्य स्याद्बस्तिरल्पाल्पवेगो हीनमलानिलः । मूर्च्छार्त्तिजाड्यारुचिमान्दुर्निरूहं तमादिशेत् ॥ १२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "अनेन विधिना युञ्ज्यान्निरूहं बस्तिदानवित् । द्वितीयं वा तृतीयं वा चतुर्थं वा यथोचितम् ॥ १३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "पित्तश्लेष्मानिलाविष्टं क्षीरयूषरसैः क्रमात् । निरूहं भोजयित्वा च ततस्तदनुवासयेत् ॥ १४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "सुकुमारस्य वृद्धस्य बालस्य च मृदुर्हितः । बस्तिस्तीक्ष्णः प्रयुक्तस्तु तेषां हन्याद् बलायुषी ॥ १५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "दद्यादुत्क्लेशनं पूर्वं मध्ये दोषहरं ततः । पश्चात्संशमनीयं च दद्याद्बस्तिं विचक्षणः ॥ १६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "एरण्डबीजं मधुकं पिप्पली सैन्धवं वचा । हपुषाफलकल्कश्च बस्तिरुत्क्लेशनः स्मृतः ॥ १७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "शताह्वा मधुकं बिल्वं कौटजं फलमेव च । सकाञ्जिकः सगोमूत्रो बस्तिर्दोषहरः स्मृतः ॥ १८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "प्रियङ्गुर्मधुकं मुस्ता तथैव च रसाञ्जनम् । सक्षीरः शस्यते बस्तिर्दोषाणां शमनः स्मृतः ॥ १९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "शोधनद्रव्यनिष्क्वाथैस्तत्कल्कैः स्नेहसैन्धवैः । युक्त्या खजेन मथिता बस्तयः शोधनाः स्मृताः ॥ २० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "त्रिफलाक्वाथगोमूत्रक्षौद्रक्षारसमायुताः । ऊषकादिप्रतीवापैर्बस्तयो लेखनाः स्मृताः ॥ २१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "बृंहणद्रव्यनिष्क्वाथकल्कैर्मधुरकैर्युताः । सर्पिर्मांसरसोपेता बस्तयो बृंहणाः स्मृताः ॥ २२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "बदर्यैरावतीशेलुशाल्मलीधन्वनागराः । क्षीरसिद्धाः क्षौद्रयुक्ता नाम्ना पिच्छिलसंज्ञिताः ॥ २३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "अजोरभ्रैणरुधिरैर्युक्ता देया विचक्षणैः । मात्रा पिच्छिलबस्तीनां पलैर्द्वादशभिर्मता ॥ २४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "दत्त्वादौ सैन्धवस्याक्षं मधुनः प्रसृतिद्वयम् । विनिर्मथ्य ततो दद्यात्स्नेहस्य प्रसृतित्रयम् ॥ २५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "एकीभूते ततः स्नेहे कल्कस्य प्रसृतिं क्षिपेत् । संमूर्च्छिते कषायं तु चतुःप्रसृतिसंमितम् ॥ २६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "क्षिप्त्वा विमथ्य दद्याच्च निरूहं कुशलो भिषक् । वाते चतुष्पलं क्षौद्रं दद्यात्स्नेहस्य षट्पलम् ॥ २७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "पित्ते चतुष्पलं क्षौद्रं स्नेहं दद्यात्पलत्रयम् । कफे च षट्पलं क्षौद्रं क्षिपेत्स्नेहं चतुष्पलम् ॥ २८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "एरण्डक्वाथतुल्यांशं मधु तैलं पलाष्टकम् ॥ २९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "शतपुष्पापलार्धेन सैन्धवार्धेन संयुतम् । मधुतैलिकसंज्ञोऽय बस्तिः खजविलोडितः ॥ ३० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "मेदोगुल्मकृमिप्लीहमलोदावर्त्तनाशनः । बलवर्णकरश्चैव वृष्यो दीपनबृंहणः ॥ ३१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "क्षौद्राज्यक्षीरतैलानां प्रसृतं प्रसृतं भवेत् । हपुषासैन्धवाक्षांशो बस्तिः स्याद्दीपनः परः ॥ ३२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "एरण्डमूलनिष्क्वाथो मधु तैलं ससैन्धवम् । एष युक्तरथो बस्तिः सवचापिप्पलीफलः ॥ ३३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "पञ्चमूलस्य निष्क्वाथस्तैलं मागधिका मधु । ससैन्धवः समधुकः सिद्धबस्तिरिति स्मृतः ॥ ३४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.06.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "स्नानमुष्णोदकैः कुर्याद्दिवास्वप्नमजीर्णताम् । वर्जयेदपरं सर्वमाचरेत्स्नेहबस्तिवत् ॥ ३५ ॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-3",
+      "kind": "summary",
+      "text_hi": "निरूहबस्ति के नाम, आस्थापन पर्याय और पारंपरिक मात्रा-विधान का वर्णन है।"
+    },
+    {
+      "range": "4-7",
+      "kind": "summary",
+      "text_hi": "आस्थापन के लिए अनर्ह तथा निरूह के लिए योग्य अवस्थाओं का शास्त्रीय वर्गीकरण दिया गया है।"
+    },
+    {
+      "range": "8-15",
+      "kind": "summary",
+      "text_hi": "निरूह देने की पारंपरिक व्यवस्था, सम्यक् एवं दुर्निरूढ़ लक्षण और कोमल व्यक्तियों में मृदु बस्ति का महत्व बताया गया है।"
+    },
+    {
+      "range": "16-24",
+      "kind": "summary",
+      "text_hi": "उत्क्लेशन से शमन तक बस्तियों के कार्यभेद तथा शोधन, लेखन, बृंहण और पिच्छिल बस्तियों का वर्णन है।"
+    },
+    {
+      "range": "25-28",
+      "kind": "summary",
+      "text_hi": "मधु, स्नेह, कल्क, क्वाथ तथा दोषानुसार पारंपरिक संयोजन-मात्रा का वर्णन है।"
+    },
+    {
+      "range": "29-34",
+      "kind": "summary",
+      "text_hi": "मधुतैलिक, दीपनीय, युक्तरथ और सिद्धबस्ति के पारंपरिक योग दिए गए हैं।"
+    },
+    {
+      "range": "35",
+      "kind": "summary",
+      "text_hi": "निरूह के बाद पथ्यापथ्य का संक्षिप्त निर्देश है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायामुत्तरखण्डे निरूहबस्तिविधिर्नाम षष्ठोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "निरूहबस्ति के योग्य और अयोग्य अवस्थाओं का शास्त्रीय वर्गीकरण समझाइए।"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "उत्क्लेशन, दोषहर और संशमनी बस्ति के क्रम को समझाइए।"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "निरूहबस्ति के द्रव्य-संयोजन को पढ़ते समय canonical Sanskrit और Dīpikā commentary को अलग रखना क्यों आवश्यक है?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "इस अध्याय की procedural सामग्री को आधुनिक unsupervised treatment protocol के रूप में प्रस्तुत न करने का शैक्षिक कारण क्या है?"
+    }
+  ]
+}

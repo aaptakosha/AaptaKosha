@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.hridaya.sutra.02.revision",
+  "kind": "assessment",
+  "title_hi": "अष्टाङ्गहृदय — सूत्रस्थान २ दिनचर्या अभ्यास",
+  "subject_id": "AyUG-SA1",
+  "chapter_ref": "ashtanga.hridaya.sutra.02",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "samhita:ashtanga-hridaya",
+    "samhita:ashtanga-hridaya:sutrasthana",
+    "chapter:2"
+  ],
+  "questions": [
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q1",
+      "legacy_id": "q1",
+      "prompt_hi": "ब्राह्ममुहूर्त में उठने का मुख्य उद्देश्य क्या बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आयु की रक्षा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल व्यायाम"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल भोजन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल अध्ययन"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.1"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q2",
+      "legacy_id": "q2",
+      "prompt_hi": "दन्तकाष्ठ कैसा होना चाहिए?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बहुत कठोर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कोमल अग्रभाग वाला और लगभग 12 अंगुल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "बहुत छोटा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "टेढ़ा"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.3"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q3",
+      "legacy_id": "q3",
+      "prompt_hi": "किन अवस्थाओं में दन्तधावन का निषेध बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अजीर्ण आदि रोगावस्थाओं में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल स्वस्थ व्यक्ति में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल बालों में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल वृद्धों में"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.4"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q4",
+      "legacy_id": "q4",
+      "prompt_hi": "अभ्यङ्ग किन स्थानों पर विशेष रूप से करना कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शिर, श्रवण और पाद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल उदर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल हस्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल पृष्ठ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.9"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q5",
+      "legacy_id": "q5",
+      "prompt_hi": "व्यायाम का कौन-सा परिणाम श्लोक 10 में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "लाघव और कर्मसामर्थ्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अजीर्ण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "तन्द्रा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कफवृद्धि"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q6",
+      "legacy_id": "q6",
+      "prompt_hi": "किन्हें व्यायाम से बचना चाहिए?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बाल, वृद्ध, अजीर्ण तथा वात-पित्त रोगी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल बलवान"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल युवा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल स्वस्थ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.11"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q7",
+      "legacy_id": "q7",
+      "prompt_hi": "अतिव्यायाम से कौन-सा विकार हो सकता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कास और ज्वर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल लाघव"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल पुष्टि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल निद्रा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.13"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q8",
+      "legacy_id": "q8",
+      "prompt_hi": "उद्वर्तन का प्रमुख प्रभाव क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कफहर और मेदविलयन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कफवर्धन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अग्निमन्द्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "निद्रानाश"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.15"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q9",
+      "legacy_id": "q9",
+      "prompt_hi": "उष्ण जल का अधोभाग पर परिषेक कैसा कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बलावह"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बलहृत"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "निषिद्ध"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अप्रभावी"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.17"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q10",
+      "legacy_id": "q10",
+      "prompt_hi": "स्नान किन अवस्थाओं में गर्हित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अर्दित, नेत्र/कर्णरोग, अतिसार, अजीर्ण आदि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सभी स्वस्थों में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल दिन में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल भोजन से पहले"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.18"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q11",
+      "legacy_id": "q11",
+      "prompt_hi": "आहार कब लेना चाहिए?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "जीर्णे, हितं, मितं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अजीर्णे"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अत्यधिक मात्रा में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल रात्रि में"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.19"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q12",
+      "legacy_id": "q12",
+      "prompt_hi": "सुख का धर्म से क्या सम्बन्ध बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धर्म के बिना सुख नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धर्म का कोई सम्बन्ध नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुख केवल धन से है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुख केवल निद्रा से है"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.20"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q13",
+      "legacy_id": "q13",
+      "prompt_hi": "किस प्रकार की संगति का सेवन करना चाहिए?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कल्याणमित्रों की"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सर्वथा किसी की नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल शत्रुओं की"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल अजनबियों की"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.21"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q14",
+      "legacy_id": "q14",
+      "prompt_hi": "सद्वृत्त में किन पापकर्मों को त्यागने का निर्देश है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "काय-वाक्-मानस से दस पापकर्म"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल शारीरिक कर्म"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल वाणी"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल विचार"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.22"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q15",
+      "legacy_id": "q15",
+      "prompt_hi": "रोगी और शोकाकुल लोगों के प्रति क्या करना चाहिए?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शक्ति अनुसार सहायता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उपेक्षा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अपमान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दण्ड"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.23"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q16",
+      "legacy_id": "q16",
+      "prompt_hi": "वाणी के विषय में कौन-सा निर्देश है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "हित, मित, कालोचित और पेशल बोलना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हमेशा कठोर बोलना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "बहुत बोलना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कभी न बोलना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.26"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q17",
+      "legacy_id": "q17",
+      "prompt_hi": "व्यवहार में किस मार्ग का अनुसरण करना चाहिए?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सभी धर्मों में मध्यम मार्ग"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अति"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पूर्ण निषेध"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अविचारित अनुकरण"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.30"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q18",
+      "legacy_id": "q18",
+      "prompt_hi": "यात्रा में कौन-सा सुरक्षा निर्देश है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सन्दिग्ध नाव/वृक्ष पर न चढ़ना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तेज दौड़ना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सिर पर भारी भार रखना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अग्नि के पास जाना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.34"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q19",
+      "legacy_id": "q19",
+      "prompt_hi": "लोकव्यवहार सीखने के लिए बुद्धिमान का आचार्य कौन है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "लोक"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल एक व्यक्ति"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल धन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल शत्रु"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.45"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.02.revision.q20",
+      "legacy_id": "q20",
+      "prompt_hi": "अध्याय के अनुसार सद्व्रत का संक्षिप्त आधार क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "काय-वाक्-चित्त संयम और परार्थबुद्धि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अतिभोग"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अतिनिद्रा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "असंयम"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.02.46"
+      ],
+      "points": 1
+    }
+  ]
+}

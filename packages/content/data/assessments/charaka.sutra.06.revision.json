@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "content_id": "charaka.sutra.06.revision",
+  "kind": "assessment",
+  "title_hi": "तस्याशितीय अध्याय — Revision Test",
+  "subject_id": "AyUG-SA1",
+  "chapter_ref": "charaka.sutra.06",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "questions": [
+    {
+      "question_id": "charaka.sutra.06.revision.q01",
+      "legacy_id": "q01",
+      "prompt_hi": "तस्याशितीय अध्याय का मुख्य विषय क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ऋतुचर्या और ऋतुसात्म्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल निदान"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल शल्यकर्म"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल औषधनिर्माण"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.001"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q02",
+      "legacy_id": "q02",
+      "prompt_hi": "वर्ष को कितने ऋतु-विभागों में समझाया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चार"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पाँच"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छः"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आठ"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "refs": [
+        "charaka.sutra.06.004"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q03",
+      "legacy_id": "q03",
+      "prompt_hi": "शिशिर से ग्रीष्म तक का काल किस नाम से कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "विसर्ग"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आदान"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ऋतुसन्धि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ओकःसात्म्य"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "refs": [
+        "charaka.sutra.06.004"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q04",
+      "legacy_id": "q04",
+      "prompt_hi": "वर्षा, शरद् और हेमन्त किस काल से सम्बद्ध हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आदान"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "विसर्ग"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल शिशिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल ग्रीष्म"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "refs": [
+        "charaka.sutra.06.007"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q05",
+      "legacy_id": "q05",
+      "prompt_hi": "आदानकाल में क्रमशः कौन-से रस बढ़ते बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मधुर-लवण-अम्ल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तिक्त-कषाय-कटु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कटु-मधुर-लवण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अम्ल-मधुर-तिक्त"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "refs": [
+        "charaka.sutra.06.006"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q06",
+      "legacy_id": "q06",
+      "prompt_hi": "हेमन्त में अग्नि कैसी बताई गई है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अत्यन्त दुर्बल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बलिनां बली"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सदा मंद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अनिश्चित"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "refs": [
+        "charaka.sutra.06.009"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q07",
+      "legacy_id": "q07",
+      "prompt_hi": "हेमन्त में किन आहार-विहार से बचने को कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वातल, लघु, प्रवात और प्रमिताहार"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्निग्ध और उष्ण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गुरु और उष्ण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उष्ण जल"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.018"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q08",
+      "legacy_id": "q08",
+      "prompt_hi": "शिशिर में कौन-सी व्यवस्था अपनाई जाती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "हैमन्तिक विधि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ग्रीष्म विधि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शरद् विधि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल उपवास"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.020"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q09",
+      "legacy_id": "q09",
+      "prompt_hi": "वसन्त में संचित श्लेष्म किसे बाधित करता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कायाग्नि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल त्वचा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल दृष्टि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल श्रवण"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.022"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q10",
+      "legacy_id": "q10",
+      "prompt_hi": "ग्रीष्म में किस प्रकार का अन्नपान हितकर बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्वादु, शीत, द्रव, स्निग्ध"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कटु, उष्ण, रूक्ष"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल लवण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल अम्ल"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.027"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q11",
+      "legacy_id": "q11",
+      "prompt_hi": "ग्रीष्म में किससे विरत रहने को कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "लवण-अम्ल-कटु-उष्ण आहार और व्यायाम"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शीतल जल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चन्दन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शीतगृह"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.029"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q12",
+      "legacy_id": "q12",
+      "prompt_hi": "वर्षा में किस कारण से अग्निबल क्षीण होने का वर्णन है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वर्षाकालीन पर्यावरणीय परिस्थितियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल उपवास"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल शीत"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.033",
+        "charaka.sutra.06.034"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q13",
+      "legacy_id": "q13",
+      "prompt_hi": "वर्षा में किस प्रकार के यव-गोधूम-शालि का उल्लेख है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पुराण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल नव"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल कच्चे"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल तिक्त"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.038"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q14",
+      "legacy_id": "q14",
+      "prompt_hi": "शरद् में मुख्यतः कौन-सा दोष प्रकुपित होने का वर्णन है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पित्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वात"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कफ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "त्रिदोष समान"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.041"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q15",
+      "legacy_id": "q15",
+      "prompt_hi": "शरद् में किस प्रकार का अन्नपान सुझाया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मधुर, लघु, शीत, सतिक्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अत्यन्त उष्ण और गुरु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल अम्ल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल लवण"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.042"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q16",
+      "legacy_id": "q16",
+      "prompt_hi": "हंसोदक किस ऋतु के संदर्भ में वर्णित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शरद्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ग्रीष्म"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वसन्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शिशिर"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.046",
+        "charaka.sutra.06.047"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q17",
+      "legacy_id": "q17",
+      "prompt_hi": "ओकःसात्म्य किससे सम्बन्धित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अभ्यास से सुखकर बन जाने वाली अनुकूलता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल ऋतु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल देश"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल रोग"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.049"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q18",
+      "legacy_id": "q18",
+      "prompt_hi": "देशसात्म्य के लिए किस सिद्धान्त का विचार किया जाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "विपरीतगुण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सदैव समानगुण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल मधुरगुण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल शीतगुण"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.050"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q19",
+      "legacy_id": "q19",
+      "prompt_hi": "अध्याय में ऋतुचर्या का अध्ययन किन दो आधारों से जुड़ा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आहार और चेष्टा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल औषध"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल निदान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल शल्य"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.003"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.06.revision.q20",
+      "legacy_id": "q20",
+      "prompt_hi": "श्लोक 51 में अध्याय का सार किस विषय में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ऋतु-ऋतु में सेवनीय-असेवनीय और सात्म्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल हेमन्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल वर्षा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल शरद्"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.06.051"
+      ],
+      "points": 1
+    }
+  ]
+}

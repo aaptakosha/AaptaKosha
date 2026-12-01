@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.uttara.02",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "uttara",
+  "section_title_hi": "उत्तरखण्ड",
+  "chapter_no": 2,
+  "title_hi": "स्वेदविधि",
+  "title_sa": "स्वेदविधि",
+  "title_en": "Svedavidhi",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Uttara Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/उत्तरखण्डम्",
+      "role": "primary Sanskrit witness; complete 35-verse chapter and colophon"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/252",
+      "role": "printed witness with Hindi Dīpikā; chapter page 252 and continuation pages"
+    },
+    {
+      "name": "Śabdakalpadruma / Wikisource",
+      "url": "https://sa.wikisource.org/wiki/शब्दकल्पद्रुमः/स्वर्गलोकेशः",
+      "role": "independent lexicographic witness quoting the opening Svedavidhi verses"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "स्वेद के भेद और दोषानुसार प्रयोग",
+      "range": "1-5",
+      "verse_ids": [
+        "sarangadhara.uttara.02.1",
+        "sarangadhara.uttara.02.2",
+        "sarangadhara.uttara.02.3",
+        "sarangadhara.uttara.02.4",
+        "sarangadhara.uttara.02.5"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "स्वेद्य व्यक्ति, काल और फल",
+      "range": "6-11",
+      "verse_ids": [
+        "sarangadhara.uttara.02.6",
+        "sarangadhara.uttara.02.7",
+        "sarangadhara.uttara.02.8",
+        "sarangadhara.uttara.02.9",
+        "sarangadhara.uttara.02.10",
+        "sarangadhara.uttara.02.11"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "स्वेदानर्हता और अतिस्वेद",
+      "range": "12-15",
+      "verse_ids": [
+        "sarangadhara.uttara.02.12",
+        "sarangadhara.uttara.02.13",
+        "sarangadhara.uttara.02.14",
+        "sarangadhara.uttara.02.15"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "ताप एवं ऊष्म स्वेद",
+      "range": "16-21",
+      "verse_ids": [
+        "sarangadhara.uttara.02.16",
+        "sarangadhara.uttara.02.17",
+        "sarangadhara.uttara.02.18",
+        "sarangadhara.uttara.02.19",
+        "sarangadhara.uttara.02.20",
+        "sarangadhara.uttara.02.21"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "उपनाह एवं महाशाल्वण स्वेद",
+      "range": "22-27",
+      "verse_ids": [
+        "sarangadhara.uttara.02.22",
+        "sarangadhara.uttara.02.23",
+        "sarangadhara.uttara.02.24",
+        "sarangadhara.uttara.02.25",
+        "sarangadhara.uttara.02.26",
+        "sarangadhara.uttara.02.27"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "द्रवस्वेद एवं अवगाहन",
+      "range": "28-33",
+      "verse_ids": [
+        "sarangadhara.uttara.02.28",
+        "sarangadhara.uttara.02.29",
+        "sarangadhara.uttara.02.30",
+        "sarangadhara.uttara.02.31",
+        "sarangadhara.uttara.02.32",
+        "sarangadhara.uttara.02.33"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.02.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "स्वेदन की समाप्ति और पश्चात्कर्म",
+      "range": "34-35",
+      "verse_ids": [
+        "sarangadhara.uttara.02.34",
+        "sarangadhara.uttara.02.35"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.uttara.02.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "स्वेदश्चतुर्विधः प्रोक्तस्तापोष्मौ स्वेदसंज्ञितौ । उपनाहो द्रवः स्वेदः सर्वे वातार्त्तिहारिणः ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "स्वेदौ तापोष्मजौ प्रायःश्लेष्मघ्नौ समुदीरितौ । उपनाहस्तु वातघ्नः पित्तसङ्गे द्रवो हितः ॥ २ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "महाबले महाव्याधौ शीते स्वेदो महान्स्मृतः । दुर्बले दुर्बलः स्वेदो मध्ये मध्यतमो मतः ॥ ३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "बलासे रूक्षणः स्वेदो रूक्षस्निग्धः कफानिले । कफमेदावृते वाते कोष्णं गेहं रवेः करान् ॥ ४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "नियुद्धं मार्गगमनं गुरुप्रावरणं ध्रुवम् । चिन्ताव्यायामभाराश्च सेवेतामयमुक्तये ॥ ५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "येषां नस्यं विधातव्यं वस्तिश्चापि हि देहिनाम् । शोधनीयाश्च ये केचित्पूर्वं स्वेद्याश्च ते मताः ॥ ६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "स्वेद्याः पूर्वं त्रयः प्लीहभगन्दर्यर्शसस्तथा । अश्मर्यश्चातुरो जन्तुः समये शस्त्रकर्मणः ॥ ७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "पश्चात्स्वेद्या गते शल्ये मूढगर्भगदे तथा । काले प्रजाताऽकाले वा पश्चात्स्वेद्या नितम्बिनी ॥ ८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "सर्वान्स्वेद्यान्निवाते च जीर्णाहारे च कारयेत् ॥ ९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "स्वेदाद्धातुस्थिता दोषाः स्नेहक्लिन्नस्य देहिनः । द्रवत्वं प्राप्य कोष्ठान्तर्गता यान्ति विरेचताम् ॥ १० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "स्विद्यमानशरीरस्य हृदयं शीतलैः स्पृशेत् । स्नेहाभ्यक्तशरीरस्य शीतैराच्छाद्य चक्षुषी ॥ ११ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "अजीर्णी दुर्बलो मेही क्षतक्षीणः पिपासितः । अतिसारी रक्तपित्ती पाण्डुरोगी तथोदरी ॥ १२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "मदार्त्तो गर्भिणी चैव न हि स्वेद्या विजानता । एतानपि मृदुस्वेदैः स्वेदसाध्यानुपाचरेत् ॥ १३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "मृदुस्वेदं प्रयुञ्जीत तथा हृन्मुष्कदृष्टिषु ॥ १४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "अतिस्वेदात् सन्धिपीडा दाहस्तृष्णा क्लमो भ्रमः । पित्तासृक्पिटिकाकोपस्तत्र शीतैरुपाचरेत् ॥ १५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "तेषु तापाभिधः स्वेदो वालुकावस्त्रपाणिभिः । कपालकन्दुकाङ्गारैर्यथायोग्यं प्रयुज्यते ॥ १६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "ऊष्मस्वेदः प्रयोक्तव्यो लोहपिण्डेष्टकाश्मभिः । प्रतप्तैरम्लसिक्तैश्च कार्ये रल्लकवेष्टिते ॥ १७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "अथवा वातनिर्णाशिद्रव्यक्वाथरसादिभिः । उष्णैर्घटं पूरयित्वा पार्श्वे छिद्रं निधाय च । विमुद्र्य त्रिखण्डां च धातुजां काष्ठवंशजाम् । षडङ्गुलास्यां गोपुच्छां नलिकां युञ्ज्याद् द्विहस्तिकाम् ॥ १८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "सुखोपविष्टं स्वभ्यक्तं गुरुप्रावरणावृतम् । हस्तिशुण्डिकया नाड्या स्वेदयेद्वातरोगिणम् ॥ १९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "पुरुषायाममात्रां वा भूमिमुत्कीर्य खादिरैः । काष्ठैर्दग्ध्वा तथाऽभ्युक्ष्य क्षीरधान्याम्लवारिभिः ॥ २० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "वातघ्नपत्रैराच्छाद्य शयानं स्वेदयेन्नरम् । एवं माषादिभिः स्विन्नैः शयानं स्वेदमाचरेत् ॥ २१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "अथोपनाहस्वेदं च कुर्याद्वातहरौषधैः । प्रदिह्य देहं वातार्त्तं क्षीरमांसरसान्वितैः । अम्लपिष्टैः सलवणैः सुखोष्णैः स्नेहसंयुतैः ॥ २२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "उपग्राम्यानूपमांसैर्जीवनीयगणेन च ॥ २३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "दधिसौवीरकक्षारैर्वीरतर्वादिना तथा । कुलत्थमाषगोधूमैरतसीतिलसर्षपैः ॥ २४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "शतपुष्पादेवदारुशेफालीस्थूलजीरकैः । एरण्डमूलबीजैश्च रास्नामूलकशिग्रुभिः ॥ २५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "मिशिकृष्णाकुठेरैश्च लवणैरम्लसंयुतैः । प्रसारिण्यश्वगन्धाभ्यां बलाभिर्दशमूलकैः ॥ २६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "गुडूचीवानरीबीजैर्यथालाभं समाहृतैः । क्षुण्णैः स्विन्नैश्च वस्त्रेण बद्धैः संस्वेदयेन्नरम् ॥ २७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "द्रवस्वेदस्तु वातघ्नद्रव्यक्वाथेन पूरिते । कटाहे कोष्ठके वाऽपि सूपविष्टोऽवगाहयेत् ॥ २८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "नाभेः षडङ्गुलं यावन्मग्नः क्वाथस्य धारया ॥ २९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "कोष्णया स्कन्धयोः सिक्तस्तिष्ठेत्स्निग्धतनुर्नरः । एवं तैलेन दुग्धेन सर्पिषा स्वेदयेन्नरम् ॥ ३० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "एकान्तरे द्व्यन्तरे वा स्नेहो युक्तोऽवगाहने ॥ ३१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "शिरामुखैर्लोमकूपैर्धमनीभिश्च तर्पयेत् । शरीरे बलमाधत्ते युक्तः स्नेहोऽवगाहने ॥ ३२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "जलसिक्तस्य वर्धन्ते यथा मूलेऽङ्कुरास्तरोः । तथा धातुविवृद्धिर्हि स्नेहसिक्तस्य जायते । नातः परतरः कश्चिदुपायो वातनाशनः ॥ ३३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "शीतशूलाद्युपरमे स्तम्भगौरवनिग्रहे । दीप्ताग्नौ मार्दवे जाते स्वेदनाद्विरतिर्मता ॥ ३४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.02.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "सम्यक् स्विन्नं विमृदितं स्नानमुष्णाम्बुभिः शनैः । भोजयेच्चानभिष्यन्दि व्यायामं च न कारयेत् ॥ ३५ ॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-5",
+      "kind": "summary",
+      "text_hi": "अध्याय स्वेद के चार मुख्य भेदों और वात-कफ-पित्त के संदर्भ में उनके पारंपरिक प्रयोग तथा रोगी-बलानुसार स्वेदन की तीव्रता बताता है।"
+    },
+    {
+      "range": "6-11",
+      "kind": "summary",
+      "text_hi": "कुछ व्यक्तियों/कर्मों में स्वेदन पहले, दोनों ओर या बाद में करने का वर्णन है; स्वेद का समय, फल और स्वेदित शरीर की रक्षा भी बताई गई है।"
+    },
+    {
+      "range": "12-15",
+      "kind": "summary",
+      "text_hi": "स्वेद के लिए अनुपयुक्त अवस्थाएँ, मृदु स्वेद के क्षेत्र तथा अतिस्वेद के लक्षणों का वर्णन मिलता है।"
+    },
+    {
+      "range": "16-21",
+      "kind": "summary",
+      "text_hi": "ताप और ऊष्म स्वेद के कई पारंपरिक रूप तथा वातरोग में उनके प्रयोग का वर्णन है।"
+    },
+    {
+      "range": "22-27",
+      "kind": "summary",
+      "text_hi": "उपनाह और महाशाल्वण स्वेद में प्रयुक्त द्रव्य-समूहों का शास्त्रीय वर्णन है।"
+    },
+    {
+      "range": "28-33",
+      "kind": "summary",
+      "text_hi": "द्रवस्वेद, अवगाहन तथा स्नेहयुक्त अवगाहन के पारंपरिक वर्णन और फल दिए गए हैं।"
+    },
+    {
+      "range": "34-35",
+      "kind": "summary",
+      "text_hi": "जब शीत-शूल आदि शांत हों, जठराग्नि प्रदीप्त हो और शरीर में अपेक्षित मार्दव आ जाए तो स्वेदन रोकने तथा बाद की देखभाल का निर्देश है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायामुत्तरखण्डे स्वेदविधिर्नाम द्वितीयोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "रोगी-बल, रोग-बल और ऋतु के आधार पर स्वेदन की तीव्रता कैसे निर्धारित की गई है?"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "स्वेदानर्ह अवस्थाओं और मृदुस्वेद की आवश्यकता वाले क्षेत्रों का सार लिखिए।"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "स्वेदविधि के शास्त्रीय procedural descriptions को आधुनिक clinical procedure के रूप में प्रस्तुत करते समय canonical text और commentary/modern safety layer को कैसे अलग रखना चाहिए?"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "content_id": "sarangadhara.uttara.06",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-06-niruhabastividhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-35",
+      "primary_online_witness": "1-35",
+      "independent_witness": "1-35",
+      "discrepancy_note": "No numbering discrepancy found in the checked primary witness; chapter closes at v35."
+    },
+    "source_reconciliation": {
+      "finding": "Wikisource presents a continuous 35-verse Nirūhabastividhi chapter and colophon; the chapter is directly adjacent to the preceding Snehabastividhi and following Uttarabastividhi, confirming sequence.",
+      "resolution": "Canonical layer follows the controlled primary witness v1-35. No numbering gap was found; commentary and modern procedural interpretation remain separate.",
+      "commentary_note": "Dīpikā explanations and cross-text references remain commentary/learning layers and are not merged into canonical Sanskrit.",
+      "safety_note": "This chapter contains classical basti indications, exclusions, quantities, formulations and procedural descriptions. It is historical/classical BAMS source material, not modern unsupervised treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-3",
+        "topic": "निरूहबस्ति का स्वरूप, आस्थापन नाम और मात्रा"
+      },
+      {
+        "range": "4-7",
+        "topic": "आस्थापनानर्ह तथा निरूहबस्तियोग्य अवस्थाएँ"
+      },
+      {
+        "range": "8-15",
+        "topic": "निरूहदान, सम्यग्-दुर्निरूढ लक्षण और क्रम"
+      },
+      {
+        "range": "16-24",
+        "topic": "उत्क्लेशन, दोषहर, शमन, शोधन, लेखन, बृंहण और पिच्छिल बस्ति"
+      },
+      {
+        "range": "25-28",
+        "topic": "निरूहद्रव्य-संयोजन और दोषानुसार मात्रा"
+      },
+      {
+        "range": "29-34",
+        "topic": "मधुतैलिक, दीपनीय, युक्तरथ और सिद्धबस्ति"
+      },
+      {
+        "range": "35",
+        "topic": "पथ्यापथ्य"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-15",
+        "coverage": "Dīpikā explains terminology, पात्रता, timing and traditional signs of proper/improper administration."
+      },
+      {
+        "range": "16-24",
+        "coverage": "Dīpikā explains functional categories of basti and their classical ingredient groups."
+      },
+      {
+        "range": "25-34",
+        "coverage": "Dīpikā explains the classical mixing sequence and named basti formulations."
+      },
+      {
+        "range": "35",
+        "coverage": "Dīpikā explains post-basti regimen by reference to the preceding sneha-basti framework."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-35",
+      "primary_online_extent_verified": "1-35",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled primary online witness 1-35",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "निरूहबस्ति का अन्य नाम क्या बताया गया है?",
+        "answer": "आस्थापन"
+      },
+      {
+        "type": "short_answer",
+        "question": "निरूहबस्ति के योग्य और अयोग्य अवस्थाओं का शास्त्रीय वर्गीकरण समझाइए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "उत्क्लेशन, दोषहर और संशमनी बस्ति के क्रम को समझाइए।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "निरूहबस्ति के द्रव्य-संयोजन को पढ़ते समय canonical Sanskrit और Dīpikā commentary को अलग रखना क्यों आवश्यक है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "इस अध्याय की procedural सामग्री को आधुनिक unsupervised treatment protocol के रूप में प्रस्तुत न करने का शैक्षिक कारण क्या है?"
+      }
+    ]
+  }
+}

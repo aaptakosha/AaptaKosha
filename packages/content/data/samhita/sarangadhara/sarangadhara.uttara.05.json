@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.uttara.05",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "uttara",
+  "section_title_hi": "उत्तरखण्ड",
+  "chapter_no": 5,
+  "title_hi": "स्नेहबस्तिविधि",
+  "title_sa": "स्नेहबस्तिविधि",
+  "title_en": "Snehabastividhi",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Uttara Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/उत्तरखण्डम्",
+      "role": "primary Sanskrit witness; continuous chapter v1-51 and colophon"
+    },
+    {
+      "name": "E-Bharatisampat — Śārṅgadhara Saṃhitā",
+      "url": "https://www.ebharatisampat.in/read_chapter.php?bookid=NDcxNjcxMjQ1MjI2MTQy",
+      "role": "independent textual witness; confirms closing v46-51 and colophon"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/",
+      "role": "printed Dīpikā witness for commentary and source reconciliation"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "बस्ति के भेद और मात्रा",
+      "range": "1-5",
+      "verse_ids": [
+        "sarangadhara.uttara.05.1",
+        "sarangadhara.uttara.05.2",
+        "sarangadhara.uttara.05.3",
+        "sarangadhara.uttara.05.4",
+        "sarangadhara.uttara.05.5"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "पात्रता, उपकरण और फल",
+      "range": "6-15",
+      "verse_ids": [
+        "sarangadhara.uttara.05.6",
+        "sarangadhara.uttara.05.7",
+        "sarangadhara.uttara.05.8",
+        "sarangadhara.uttara.05.9",
+        "sarangadhara.uttara.05.10",
+        "sarangadhara.uttara.05.11",
+        "sarangadhara.uttara.05.12",
+        "sarangadhara.uttara.05.13",
+        "sarangadhara.uttara.05.14",
+        "sarangadhara.uttara.05.15"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "काल, भोजन और मात्रा-विधान",
+      "range": "16-21",
+      "verse_ids": [
+        "sarangadhara.uttara.05.16",
+        "sarangadhara.uttara.05.17",
+        "sarangadhara.uttara.05.18",
+        "sarangadhara.uttara.05.19",
+        "sarangadhara.uttara.05.20",
+        "sarangadhara.uttara.05.21"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "अनुवासन बस्ति का पारंपरिक क्रम",
+      "range": "22-30",
+      "verse_ids": [
+        "sarangadhara.uttara.05.22",
+        "sarangadhara.uttara.05.23",
+        "sarangadhara.uttara.05.24",
+        "sarangadhara.uttara.05.25",
+        "sarangadhara.uttara.05.26",
+        "sarangadhara.uttara.05.27",
+        "sarangadhara.uttara.05.28",
+        "sarangadhara.uttara.05.29",
+        "sarangadhara.uttara.05.30"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "सम्यगनुवासन और बस्तिसंख्या",
+      "range": "31-40",
+      "verse_ids": [
+        "sarangadhara.uttara.05.31",
+        "sarangadhara.uttara.05.32",
+        "sarangadhara.uttara.05.33",
+        "sarangadhara.uttara.05.34",
+        "sarangadhara.uttara.05.35",
+        "sarangadhara.uttara.05.36",
+        "sarangadhara.uttara.05.37",
+        "sarangadhara.uttara.05.38",
+        "sarangadhara.uttara.05.39",
+        "sarangadhara.uttara.05.40"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "बस्ति-व्यापद और प्रत्यागमन",
+      "range": "41-46",
+      "verse_ids": [
+        "sarangadhara.uttara.05.41",
+        "sarangadhara.uttara.05.42",
+        "sarangadhara.uttara.05.43",
+        "sarangadhara.uttara.05.44",
+        "sarangadhara.uttara.05.45",
+        "sarangadhara.uttara.05.46"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.05.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "गुडूच्यादि तैल, व्यापद और पथ्य",
+      "range": "47-51",
+      "verse_ids": [
+        "sarangadhara.uttara.05.47",
+        "sarangadhara.uttara.05.48",
+        "sarangadhara.uttara.05.49",
+        "sarangadhara.uttara.05.50",
+        "sarangadhara.uttara.05.51"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.uttara.05.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "बस्तिर्द्विधाऽनुवासाख्यो निरूहश्च ततः परम् । बस्तिभिर्दीयते यस्मात्तस्माद्बस्तिरिति स्मृतः ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "यः स्नेहैर्दीयते स स्यादनुवासननामकः । कषायक्षीरतैलैर्यो निरूहः स निगद्यते ॥ २ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "तत्रानुवासनाख्यो हि बस्तिर्यः सोऽत्र कथ्यते । पूर्वमेव ततो बस्तिर्निरूहाख्यो भविष्यति ॥ ३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "निरूहादुत्तरश्चैव बस्तिः स्यादुत्तराभिधः । अनुवासनभेदश्च मात्राबस्तिरुदीरितः ॥ ४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "पलद्वयं तस्य मात्रा तस्मादर्धाऽपि वा भवेत् ॥ ५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "अनुवास्यस्तु रूक्षः स्यात्तीक्ष्णाग्निः केवलानिली ॥ ६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "नानुवास्यस्तु कुष्ठी स्यान्मेही स्थूलस्तथोदरी । नास्थाप्या नानुवास्याः स्युरजीर्णोन्मादतृड्युताः । शोकमूर्च्छाऽरुचिभयश्वासकासक्षयातुराः ॥ ७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "नेत्रं कार्यं सुवर्णादिधातुभिर्वृक्षवेणुभिः । नलैर्दन्तैर्विषाणाग्रैर्मणिभिर्वा विधीयते ॥ ८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "एकवर्षात्तु षड्वर्षं यावन्मानं षडङ्गुलम् । ततो द्वादशकं यावन्मानं स्यादष्टसम्मितम् । ततः परं द्वादशभिरङ्गुलैर्नेत्रदीर्घता ॥ ९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "मुद्गच्छिद्रं कलायाभं छिद्रं कोलास्थिसन्निभम् । यथासङ्ख्यं भवेन्नेत्रं श्लक्ष्णं गोपुच्छसन्निभम् ॥ १० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "आतुराङ्गुष्ठमानेन मूले स्थूलं विधीयते । कनिष्ठिकापरीणाहमग्रे च गुटिकामुखम् ॥ ११ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "तन्मूले कर्णिके द्वे च कार्ये भागाच्चतुर्थकात् । योजयेत्तत्र बस्तिं च बन्धद्वयविधानतः ॥ १२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "मृगाजशूकरगवां महिषस्यापि वा भवेत् । मूत्रकोशस्य बस्तिस्तु तदलाभेन चर्मजः । कषायरक्तः सुमृदुर्बस्तिः स्निग्धो दृढो हितः ॥ १३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "व्रणबस्तेस्तु नेत्रं स्याच्छ्लक्ष्णमष्टाङ्गुलोन्मितम् । मुद्गच्छिद्रं गृध्रपक्षनलिकापरिणाहि च ॥ १४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "शरीरोपचयं वर्णं बलमारोग्यमायुषः । कुरुते परिवृद्धिं च बस्तिः सम्यगुपासितः ॥ १५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "दिवा शीते वसन्ते च स्नेहबस्तिः प्रदीयते । ग्रीष्मवर्षाशरत्काले रात्रौ स्यादनुवासनम् ॥ १६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "न चातिस्निग्धमशनं भोजयित्वाऽनुवासयेत् ॥ १७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "मदं मूर्च्छां च जनयेद् द्विधा स्नेहः प्रयोजितः । रूक्षं भुक्तवतोऽत्यन्नं बलं वर्णश्च हीयते ॥ १८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "हीनमात्रावुभौ बस्ती नातिकार्यकरौ स्मृतौ । अतिमात्रौ तथानाहक्लमातीसारकारकौ ॥ १९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "उत्तमस्य पलैः षड्भिर्मध्यमस्य पलैस्त्रिभिः । पलाद्यर्धेन हीनस्य युक्ता मात्राऽनुवासने ॥ २० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "शताह्वासैन्धवाभ्यां च देयं स्नेहे च चूर्णकम् । तन्मात्रोत्तममध्यान्त्याः षट्चतुर्द्वयमाषकैः ॥ २१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "विरेचनात्सप्तरात्रे गते जातबलाय च । भक्तान्नायानुवास्याय बस्तिर्देयोऽनुवासनः ॥ २२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "अथानुवास्यं स्वभ्यक्तमुष्णाम्बुस्वेदितं शनैः । भोजयित्वा यथाशास्त्रं कृतचङ्क्रमणं ततः ॥ २३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "उत्सृष्टानिलविण्मूत्रं योजयेत्स्नेहबस्तिना । सुप्तस्य वामपार्श्वेन वामजङ्घाप्रसारिणः ॥ २४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "कुञ्चितापरजङ्घस्य नेत्रं स्निग्धगुदे न्यसेत् । बद्ध्वा बस्तिमुखं स्रूत्रैर्वामहस्तेन धारयेत् ॥ २५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "पीडयेद्दक्षिणेनैव मध्यवेगेन धीरधीः । जृम्भाकासक्षवादींश्च बस्तिकाले न कारयेत् ॥ २६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "त्रिंशन्मात्रामितः कालः प्रोक्तो बस्तेस्तु पीडने । ततः प्रणिहितः स्नेह उत्तानो वाक्शतं भवेत् ॥ २७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "जानुमण्डलमावेष्ट्य कुर्याच्छोटिकया युतम् । एका मात्रा भवेदेषा सर्वत्रैष विनिश्चयः ॥ २८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "प्रसारितैः सर्वगात्रैर्यथावीर्यं विसर्पति । ताडयेत्तलयोरेनं त्रीन्वारांश्च शनैः शनैः ॥ २९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "स्फिजोश्चैवं ततः श्रोणीं शय्यां चैवोत्क्षिपेत्ततः । जाते विधाने तु ततः कुर्यान्निद्रां यथासुखम् ॥ ३० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "सानिलः सपुरीषश्च स्नेहः प्रत्येति यस्य तु । उपद्रवं विना शीघ्रं स सम्यगनुवासितः ॥ ३१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "जीर्णान्नमथ सायाह्ने स्नेहेप्रत्यागते पुनः । लघ्वन्नं भोजयेत्कामं दीप्ताग्निस्तु नरो यदि ॥ ३२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "अनुवासिताय दातव्यमितरेऽह्नि सुखोदकम् । धान्यशुण्ठीकषायो वा स्नेहव्यापत्तिनाशनम् ॥ ३३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "अनेन विधिना षड् वा सप्तवाऽष्टौ नवापि वा । विधेया बस्तयस्तेषामन्ते चैवनिरूहणम् ॥ ३४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "दत्तस्तु प्रथमो वस्तिः स्नेहयेद्बस्तिवङ्क्षणैः । सम्यग्दत्तो द्वितीयस्तु मूर्धस्थमनिलं जयेत् ॥ ३५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "बलं वर्णं च जनयेत्तृतीयस्तु प्रयोजितः । चतुर्थपञ्चमौ दत्तौ स्नेहयेतां रसासृजी ॥ ३६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "षष्ठो मांसं स्नेहयति सप्तमो मेद एव च । अष्टमो नवमश्चापि मज्जानं च यथाक्रमम् ॥ ३७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "एवं शुक्रगतान्दोषान्द्विगुणः साधु साधयेत् । अष्टादशाष्टादशकान्बस्तीनां यो निषेवयेत् । स कुञ्जरबलोऽप्यश्वं जयेत्तुल्योऽमरप्रभः ॥ ३८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "रूक्षाय बहुवाताय स्नेहबस्तिं दिने दिने । दद्याद् वैद्यस्तथाऽन्येषामन्यां बाधामपाहरेत् ॥ ३९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "स्नेहोऽल्पमात्रो रूक्षाणां दीर्घकालमनत्ययः । तथा निरूहः स्निग्धानामल्पमात्रः प्रशस्यते ॥ ४० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "अथवा यस्य तत्कालं स्नेहो निर्याति केवलः । तस्यान्योऽन्यतरो देयो न हि स्निह्यत्यतिष्ठति ॥ ४१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "अशुद्धस्य मलोन्मिश्रः स्नेहो नैति यदा पुनः । तदा शैथिल्यमाध्मानं शूलं श्वासश्च जायते ॥ ४२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "पक्वाशये गुरुत्वं च तत्र दद्यान्निरूहणम् । तीक्ष्णं तीक्ष्णौषधैर्युक्ताफलवर्तिंर्हिता तथा ॥ ४३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "यथाऽनुलोमनं वायुर्मलं स्नेहश्च जायते । तथा विरेचनं दद्यात्तीक्ष्णं नस्यं च शस्यते ॥ ४४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "यस्य नोपद्रवं कुर्यात्स्नेहबस्तिरनिःसृतः । सर्वोऽल्पो वा वृते रौक्ष्यादुपेक्ष्यः स विजानता ॥ ४५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "अनायातं त्वहोरात्रे स्नेहं संशोधनैर्हरेत् । स्नेहबस्तावनायाते नान्यः स्नेहो विधीयते ॥ ४६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "गुडूच्येरण्डपूतीकभार्ङ्गीविषकरोहिषम् । शतावरीं सहचरं काकनासां पलोन्मिताम् ॥ ४७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "यवमाषातसीकोलकुलत्थान्प्रसृतोन्मितान् । चतुद्रोणेऽम्भसः पक्त्वा द्रोणशेषेण तेन च ॥ ४८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "पचेत्तैलाढकं पेष्यैर्जीवनीयैः पलोन्मितैः । अनुवासनमेतद्धि सर्ववातविकारनुत् ॥ ४९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "षटसप्ततिव्यापदस्तु जायन्ते बस्तिकर्मणः । दूषितात्समुदायेन ताश्चिकित्स्यास्तु सुश्रुतात् ॥ ५० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.05.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "पानहारविहाराश्च परिहाराश्च कृत्स्नशः । स्नेहपानसमाः कार्या नात्रकार्याविचारणा ॥ ५१ ॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-5",
+      "kind": "summary",
+      "text_hi": "अध्याय अनुवासन और निरूह बस्ति के मूल भेद तथा मात्रा-बस्ति की मात्रा बताता है।"
+    },
+    {
+      "range": "6-15",
+      "kind": "summary",
+      "text_hi": "अनुवासन के योग्य-अयोग्य व्यक्ति, बस्तिनेत्र के पारंपरिक वर्णन और सम्यक् बस्तिसेवन के फल दिए गए हैं।"
+    },
+    {
+      "range": "16-21",
+      "kind": "summary",
+      "text_hi": "ऋतु/काल, भोजन और पारंपरिक मात्रा-विधान का वर्णन है।"
+    },
+    {
+      "range": "22-30",
+      "kind": "summary",
+      "text_hi": "विरेचन के बाद अनुवासन तथा अनुवासन बस्ति की पारंपरिक प्रक्रिया और पश्चात्कर्म वर्णित हैं।"
+    },
+    {
+      "range": "31-40",
+      "kind": "summary",
+      "text_hi": "सम्यगनुवासन के लक्षण, प्रत्यागमन, क्रमिक बस्ति-संख्या और स्नेहमात्रा का वर्णन है।"
+    },
+    {
+      "range": "41-46",
+      "kind": "summary",
+      "text_hi": "स्नेह के शीघ्र या विलम्बित प्रत्यागमन तथा संबंधित पारंपरिक व्यवस्थाएँ दी गई हैं।"
+    },
+    {
+      "range": "47-51",
+      "kind": "summary",
+      "text_hi": "गुडूच्यादि तैल, बस्तिकर्म की 76 व्याप्तियाँ और अनुवासन के पथ्य-विहार का समापन वर्णन है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायामुत्तरखण्डे स्नेहबस्तिविधिर्नाम पञ्चमोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "अनुवासन और निरूह बस्ति के शास्त्रीय भेद को समझाइए।"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "मात्राबस्ति और अनुवासन के संदर्भ में मात्रा-विधान का सार लिखिए।"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "बस्ति-अध्याय में canonical Sanskrit, Dīpikā commentary और आधुनिक procedural interpretation को अलग रखने की आवश्यकता क्यों है?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "अध्याय में वर्णित बस्तिकर्म-व्यापद को आधुनिक clinical protocol के रूप में प्रस्तुत करने के बजाय historical/classical learning layer में कैसे रखा जाना चाहिए?"
+    }
+  ]
+}

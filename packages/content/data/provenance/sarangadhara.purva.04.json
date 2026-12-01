@@ -1,0 +1,74 @@
+{
+  "content_id": "sarangadhara.purva.04",
+  "legacy_path": "content/samhita/sarangadhara/purva/chapter-04-dipanapachanadikathana/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_count": 35,
+    "source_reconciliation": {
+      "finding": "The compact Wikisource/TransLiteral online Sanskrit witness ends at verse 25, but the printed Dīpikā edition continues through verses 26-35 and closes the chapter there.",
+      "resolution": "Printed Dīpikā sequence 1-35 is adopted as the chapter extent. Verses 1-25 are cross-checked against independent online Sanskrit witnesses; verses 26-35 are retained from the verified printed witness.",
+      "colophon_verified": "इति श्रीदामोदरसूनुना शार्ङ्गधरेण विरचितायां शार्ङ्गधरसंहितायां पूर्वखण्डे दीपनपाचनादिकथनं नाम चतुर्थोऽध्यायः ।। ४ ।।"
+    },
+    "commentary_mapping": [
+      {
+        "range": "1-2",
+        "coverage": "Dīpikā explains the conceptual distinction between dīpana and pācana and gives an illustrative analogy; educational commentary should retain the distinction without importing modern physiology as canonical meaning."
+      },
+      {
+        "range": "3-14",
+        "coverage": "Dīpikā explains the therapeutic-action categories and their examples; examples remain source-attributed traditional materia-medica statements."
+      },
+      {
+        "range": "15-24",
+        "coverage": "Dīpikā discusses śukra/retas-related categories, subtle penetration, systemic spread, intoxicating and poison-like properties, and kapha/āma-related obstruction."
+      },
+      {
+        "range": "25-35",
+        "coverage": "Dīpikā groups guṇa-based therapeutic actions and explains the functional meanings of the paired qualities."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_count_verified": "35",
+      "verses_1_25_cross_checked": true,
+      "verses_26_35_printed_witness_verified": true,
+      "colophon_verified": true,
+      "hindi_translation_present": true,
+      "commentary_mapped": true,
+      "fabricated_commentary_avoided": true,
+      "online_witness_discrepancy_recorded": true,
+      "canonical_layer_separated_from_educational_layer": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "verses",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "topic": "दीपन-पाचन",
+        "question": "चित्रक को किस श्रेणी में रखा गया है?",
+        "answer": "दीपन-पाचन"
+      },
+      {
+        "type": "mcq",
+        "topic": "शमन",
+        "question": "शमन द्रव्य का मुख्य लक्षण क्या है?",
+        "answer": "विषम दोषों को सम करना बिना सम दोषों को शोधित या कुपित किये"
+      },
+      {
+        "type": "short_answer",
+        "topic": "शोधन",
+        "question": "अनुलोमन, संस्रंसन, भेदन, रेचन, वमन और शोधन में मूल कार्यात्मक अंतर लिखिए।"
+      },
+      {
+        "type": "application",
+        "topic": "गुण-आधारित चिकित्सा",
+        "question": "बृंहण और रूक्षण द्रव्यों के गुणों में किस प्रकार का विरोध दिखाई देता है? उदाहरण सहित समझाइए।"
+      },
+      {
+        "type": "short_answer",
+        "topic": "गुण",
+        "question": "स्थिर, सर और पिच्छिल गुणों के शरीरगत कार्यों का संक्षिप्त वर्णन कीजिए।"
+      }
+    ]
+  }
+}

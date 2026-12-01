@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "content_id": "charaka.sutra.05.revision",
+  "kind": "assessment",
+  "title_hi": "चरक सूत्रस्थान अध्याय 5 · मात्राशितीय पुनरावृत्ति",
+  "subject_id": "AyUG-SA1",
+  "chapter_ref": "charaka.sutra.05",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "questions": [
+    {
+      "question_id": "charaka.sutra.05.revision.q01",
+      "legacy_id": "q01",
+      "prompt_hi": "आहार की मात्रा मुख्यतः किस पर निर्भर मानी गई है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्निबल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ऋतु मात्र"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल आयु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल देश"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.003",
+        "charaka.sutra.05.unit-01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q02",
+      "legacy_id": "q02",
+      "prompt_hi": "गुरु आहार की मात्रा के विषय में कौन-सा सिद्धान्त दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अर्ध या त्रिभाग सौहित्य का विचार"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "असीमित सेवन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल उपवास"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल रात्रि सेवन"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.007",
+        "charaka.sutra.05.unit-01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q03",
+      "legacy_id": "q03",
+      "prompt_hi": "मात्रावान् आहार का शास्त्रीय परिणाम क्या बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रकृति, बल, वर्ण, सुख और आयु का समर्थन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल तृष्णा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल स्वेद"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.008",
+        "charaka.sutra.05.unit-01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q04",
+      "legacy_id": "q04",
+      "prompt_hi": "नित्यसेवन के लिए किन द्रव्यों का उदाहरण दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "षष्टिक, शालि, मुद्ग आदि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल माष"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल दधि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल मत्स्य"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.012",
+        "charaka.sutra.05.unit-01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q05",
+      "legacy_id": "q05",
+      "prompt_hi": "अञ्जन के नित्य प्रयोग के लिए कौन-सा नाम आता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सौवीरमञ्जन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रसाञ्जन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मनःशिला"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हरिताल"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.015",
+        "charaka.sutra.05.unit-02"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q06",
+      "legacy_id": "q06",
+      "prompt_hi": "तीक्ष्ण अञ्जन दिन में क्यों न लगाने को कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "विरेक से दुर्बल दृष्टि सूर्य के प्रकाश में क्लान्त होती है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "क्योंकि निद्रा आती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "क्योंकि भूख बढ़ती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "क्योंकि प्यास लगती है"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.017",
+        "charaka.sutra.05.unit-02"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q07",
+      "legacy_id": "q07",
+      "prompt_hi": "धूमवर्ति की तैयारी में वर्तिकरण का वर्णन किस क्रम में आता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "द्रव्यों को पीसकर वर्ति बनाना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल जल में उबालना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल चूर्ण सेवन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल लेप करना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.023",
+        "charaka.sutra.05.unit-03"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q08",
+      "legacy_id": "q08",
+      "prompt_hi": "धूमपान के शास्त्रीय प्रकारों में कौन-सा समूह मिलता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रायोगिक, स्नैहिक और वैरेचनिक"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल शीत और उष्ण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल गुरु और लघु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल दिवा और रात्रि"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.025",
+        "charaka.sutra.05.unit-03"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q09",
+      "legacy_id": "q09",
+      "prompt_hi": "प्रयोग-धूमपान के कालों का उल्लेख किस श्लोक में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्लोक 33"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "श्लोक 23"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "श्लोक 43"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोक 53"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.033",
+        "charaka.sutra.05.unit-04"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q10",
+      "legacy_id": "q10",
+      "prompt_hi": "सम्यक् धूमपान के लक्षणों में क्या वर्णित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "हृदय-कण्ठेन्द्रिय-शुद्धि और शिरोलघुता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तीव्र तृष्णा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मूर्च्छा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रक्तस्राव"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.038",
+        "charaka.sutra.05.unit-04"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q11",
+      "legacy_id": "q11",
+      "prompt_hi": "धूमपान की निषिद्ध अवस्थाओं का विस्तृत वर्णन किस खण्ड में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्लोक 41 से आगे"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "श्लोक 11 से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "श्लोक 71 से"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोक 101 से"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.041",
+        "charaka.sutra.05.unit-05"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q12",
+      "legacy_id": "q12",
+      "prompt_hi": "धूमनेत्र के लिए किस प्रकार के माप का उल्लेख है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चतुर्विंशति तथा अन्य निर्दिष्ट अंगुल-माप"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल एक अंगुल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल हस्त-माप"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कोई माप नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.049",
+        "charaka.sutra.05.unit-05"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q13",
+      "legacy_id": "q13",
+      "prompt_hi": "सम्यक् धूमपान के बाद दोष-लघुता से सम्बन्धित संकेत किस श्लोक में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्लोक 52"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "श्लोक 42"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "श्लोक 62"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोक 72"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.052",
+        "charaka.sutra.05.unit-05"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q14",
+      "legacy_id": "q14",
+      "prompt_hi": "अणुतैल के नस्य-कालों का उल्लेख किस ऋतु-समूह के साथ है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रावृट्, शरद् और वसन्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हेमन्त और शिशिर בלבד"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल ग्रीष्म"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल वर्षा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.057",
+        "charaka.sutra.05.unit-06"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q15",
+      "legacy_id": "q15",
+      "prompt_hi": "अणुतैल की मात्रा का उल्लेख किस श्लोक में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्लोक 68"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "श्लोक 58"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "श्लोक 78"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोक 88"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.068",
+        "charaka.sutra.05.unit-06"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q16",
+      "legacy_id": "q16",
+      "prompt_hi": "दन्तपवन के प्रयोग में मुख्य उद्देश्य क्या बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गन्ध, वैरस्य और जिह्वा-दन्त-मुख के मल का निवारण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल स्वेद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल तृष्णा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.072",
+        "charaka.sutra.05.unit-07"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q17",
+      "legacy_id": "q17",
+      "prompt_hi": "जिह्वानिर्लेखन के लिए कैसा उपकरण कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अतीक्ष्ण और अनृजु नहीं, अर्थात् उपयुक्त कोमलता वाला"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अत्यन्त तीक्ष्ण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "टेढ़ा और धारदार"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल काष्ठ का"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.075",
+        "charaka.sutra.05.unit-07"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q18",
+      "legacy_id": "q18",
+      "prompt_hi": "तैलगण्डूष के लाभों में क्या वर्णित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दन्तों की सहनशीलता और मुख-स्वास्थ्य से सम्बन्धित लाभ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल दृष्टि-वृद्धि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल ज्वर"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.080",
+        "charaka.sutra.05.unit-07"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q19",
+      "legacy_id": "q19",
+      "prompt_hi": "अभ्यङ्ग के सामान्य प्रभावों में क्या वर्णित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शरीर को दृढ़ और त्वचा को सुस्थिर बनाने वाला"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल पाचन रोकना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल तन्द्रा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल तृष्णा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.086",
+        "charaka.sutra.05.unit-08"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.05.revision.q20",
+      "legacy_id": "q20",
+      "prompt_hi": "पादाभ्यङ्ग के लाभ किस श्लोक-समूह में वर्णित हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "90–92"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "70–72"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "100–102"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "10–12"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "charaka.sutra.05.090",
+        "charaka.sutra.05.unit-08"
+      ],
+      "points": 1
+    }
+  ]
+}

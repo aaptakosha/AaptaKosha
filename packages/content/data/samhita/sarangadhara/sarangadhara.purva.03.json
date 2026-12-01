@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.purva.03",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "purva",
+  "section_title_hi": "पूर्वखण्ड",
+  "chapter_no": 3,
+  "title_hi": "नाडीपरीक्षादिविधिः",
+  "title_sa": "नाडीपरीक्षादिविधिः",
+  "title_en": "Nāḍīparīkṣādividhiḥ",
+  "completeness": "outline",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/नाड़ी-परीक्षा-का-स्थान",
+      "role": "primary working printed witness"
+    },
+    {
+      "name": "Sanskrit Wikisource — Pūrva Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
+      "role": "independent Sanskrit witness; incomplete for this chapter"
+    },
+    {
+      "name": "Dīpikā commentary by Dr. Brahmānanda Tripāṭhī",
+      "role": "Hindi commentary and explanatory witness as reproduced in BharatKosha"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.purva.03.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "नाड़ी के मूल लक्षण और दोषानुसार गतियाँ",
+      "range": "1-11",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.03.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "दूत-परीक्षा और शकुन-विचार",
+      "range": "12-20",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.03.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "चिकित्स्य रोगी, भिषक्, परिचारक और भेषज",
+      "range": "21-28",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.03.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "दुःस्वप्न और पारम्परिक शान्तिकर्म",
+      "range": "29-35",
+      "verse_ids": []
+    },
+    {
+      "unit_id": "sarangadhara.purva.03.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "शुभस्वप्न और अध्याय-समापन",
+      "range": "36-41",
+      "verse_ids": []
+    }
+  ],
+  "verses": [],
+  "range_notes": [
+    {
+      "range": "1-11",
+      "kind": "summary",
+      "text_hi": "नाड़ी के स्पर्श और गति को वात-पित्त-कफ तथा अन्य शारीरिक अवस्थाओं से जोड़कर वर्णित किया गया है; अध्याय में नाड़ी-परीक्षण के साथ अन्य रोगी-परीक्षण की आवश्यकता को भी समझाया गया है."
+    },
+    {
+      "range": "12-25",
+      "kind": "summary",
+      "text_hi": "दूत, वैद्य और परिचारक के गुणों तथा रोगी की चिकित्स्य-अवस्था का वर्णन है; यह चिकित्सा-व्यवस्था को केवल औषधि तक सीमित नहीं रखता."
+    },
+    {
+      "range": "26-28",
+      "kind": "summary",
+      "text_hi": "भेषज के प्रशस्त गुण और चिकित्सा के चार पाद—भिषक्, द्रव्य, उपस्थाता और रोगी—को उपचार-सफलता के आधार के रूप में रखा गया है."
+    },
+    {
+      "range": "29-41",
+      "kind": "summary",
+      "text_hi": "स्वप्नों को शुभ-अशुभ संकेतों के रूप में वर्गीकृत किया गया है और उनके पारम्परिक फल तथा दुःस्वप्न के बाद बताए गये अनुष्ठानिक उपाय दिये गये हैं."
+    }
+  ],
+  "colophon": "इति श्रीदामोदरसूनुना शार्ङ्गधरेण विरचितायां शार्ङ्गधरसंहितायां पूर्वखण्डे नाडीपरीक्षादिविधिर्नाम तृतीयोऽध्यायः ।।३।।",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "topic": "भेषज",
+      "prompt_hi": "भेषज के प्रशस्त गुणों का संक्षेप में वर्णन करें।"
+    },
+    {
+      "type": "application",
+      "topic": "clinical reasoning",
+      "prompt_hi": "नाड़ी-परीक्षा के संकेतों को रोग-निश्चय के अन्य परीक्षणों के साथ कैसे जोड़ा जाना चाहिए?"
+    },
+    {
+      "type": "short_answer",
+      "topic": "स्वप्न",
+      "prompt_hi": "अध्याय में शुभ और अशुभ स्वप्नों के वर्णन की संरचना समझाइए।"
+    }
+  ]
+}

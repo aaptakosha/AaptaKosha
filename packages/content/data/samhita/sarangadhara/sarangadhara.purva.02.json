@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.purva.02",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "purva",
+  "section_title_hi": "पूर्वखण्ड",
+  "chapter_no": 2,
+  "title_hi": "भैषज्याख्यानकम्",
+  "title_sa": "भैषज्याख्यानकम्",
+  "title_en": "Bhaiṣajyākhyānakam",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/४-शार्ङ्गधरसंहिता-पूर्वखण्डे",
+      "role": "primary working printed/annotated witness; confirms Chapter 2 and printed ending at verse 50"
+    },
+    {
+      "name": "Sanskrit Wikisource — Pūrva Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
+      "role": "independent Sanskrit cross-check; useful but incomplete for this chapter"
+    },
+    {
+      "name": "TransLiteral — Pūrva Khaṇḍa Chapter 2",
+      "url": "https://www.transliteral.org/pages/z210314210614/view",
+      "role": "secondary Sanskrit witness; likewise omits/renumbers portions"
+    },
+    {
+      "name": "Chowkhamba Sanskrit Studies, 2001 text/translation catalogue",
+      "url": "https://books.google.com/books/about/%C5%9A%C4%81r%E1%B9%85gadhara_Sa%E1%B9%83hit%C4%81_of_%C5%9A%C4%81r%E1%B9%85ga.html?id=h-baAAAAMAAJ",
+      "role": "independent bibliographic witness for Chapter 2"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.purva.02.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "औषध-सेवन के काल",
+      "range": "1-12",
+      "verse_ids": [
+        "sarangadhara.purva.02.1",
+        "sarangadhara.purva.02.2",
+        "sarangadhara.purva.02.3",
+        "sarangadhara.purva.02.4",
+        "sarangadhara.purva.02.5",
+        "sarangadhara.purva.02.6",
+        "sarangadhara.purva.02.7",
+        "sarangadhara.purva.02.8",
+        "sarangadhara.purva.02.9",
+        "sarangadhara.purva.02.10",
+        "sarangadhara.purva.02.11",
+        "sarangadhara.purva.02.12"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.02.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "द्रव्य के रस-गुण-वीर्य-विपाक-प्रभाव",
+      "range": "13-23",
+      "verse_ids": [
+        "sarangadhara.purva.02.13",
+        "sarangadhara.purva.02.14",
+        "sarangadhara.purva.02.15",
+        "sarangadhara.purva.02.16",
+        "sarangadhara.purva.02.17",
+        "sarangadhara.purva.02.18",
+        "sarangadhara.purva.02.19",
+        "sarangadhara.purva.02.20",
+        "sarangadhara.purva.02.21",
+        "sarangadhara.purva.02.22",
+        "sarangadhara.purva.02.23"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.02.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "द्रव्य-प्रधानता, वीर्य, विपाक और प्रभाव",
+      "range": "24-38",
+      "verse_ids": [
+        "sarangadhara.purva.02.24",
+        "sarangadhara.purva.02.25",
+        "sarangadhara.purva.02.26",
+        "sarangadhara.purva.02.27",
+        "sarangadhara.purva.02.28",
+        "sarangadhara.purva.02.29",
+        "sarangadhara.purva.02.30",
+        "sarangadhara.purva.02.31",
+        "sarangadhara.purva.02.32",
+        "sarangadhara.purva.02.33",
+        "sarangadhara.purva.02.34",
+        "sarangadhara.purva.02.35",
+        "sarangadhara.purva.02.36",
+        "sarangadhara.purva.02.37",
+        "sarangadhara.purva.02.38"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.02.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "ऋतुचक्र, दोषचय-प्रकोप और यमदंष्ट्रा",
+      "range": "39-44",
+      "verse_ids": [
+        "sarangadhara.purva.02.39",
+        "sarangadhara.purva.02.40",
+        "sarangadhara.purva.02.41",
+        "sarangadhara.purva.02.42",
+        "sarangadhara.purva.02.43",
+        "sarangadhara.purva.02.44"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.02.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "दोष-प्रकोप एवं प्रशमन के आहार-विहार कारण",
+      "range": "45-50",
+      "verse_ids": [
+        "sarangadhara.purva.02.45",
+        "sarangadhara.purva.02.46",
+        "sarangadhara.purva.02.47",
+        "sarangadhara.purva.02.48",
+        "sarangadhara.purva.02.49",
+        "sarangadhara.purva.02.50"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.purva.02.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "भैषज्यमभ्यवहरेत् प्रभाते प्रायशो बुधः। कषायांश्च विशेषेण तत्र भेदस्तु दर्शितः॥१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "ज्ञेयः पञ्चविधः कालो भैषज्यग्रहणे नृणाम्। किञ्चित् सूर्योदये जाते तथा दिवसभोजने॥२॥ सायन्तने भोजने च मुहुश्चापि तथा निशि।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "प्रायशः पित्तकफोद्रेके विरेकवमनार्थयोः॥३॥ लेखनार्थं च भैषज्यं प्रभाते तत् समाहरेत्।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "एवं स्यात् प्रथमः कालो भैषज्यग्रहणे नृणाम्॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "भैषज्यं विगुणेऽपाने भोजनाग्रे प्रशस्यते। अरुचौ चित्रभोज्यैश्च मिश्रं रुचिरमाहरेत्॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "समानवाते विगुणे मन्देऽग्नावग्निदीपनम्। दद्याद् भोजनमध्ये च भैषज्यं कुशलो भिषक्॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "व्यानकोपे च भैषज्यं भोजनान्ते समाहरेत्। हिक्काऽऽक्षेपककम्पेषु पूर्वमन्ते च भोजनात्॥७॥ एवं द्वितीयकालश्च प्रोक्तो भैषज्यकर्मणि।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "उदाने कुपिते वाते स्वरभङ्गादिकारिणि॥८॥ ग्रासे ग्रासान्तरे देयं भैषज्यं सान्ध्यभोजने।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "प्राणे प्रदुष्टे सान्ध्यस्य भुक्तस्यान्ते च दीयते॥९॥ औषधं प्रायशो धीरैः कालोऽयं स्यात् तृतीयकः।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "मुहुर्मुहुश्च तृट्छर्दिहिक्काश्वासगरेषु च॥१०॥ सान्नं च भेषजं दद्यादिति कालश्चतुर्थकः।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "ऊर्ध्वजत्रुविकारेषु लेखने बृंहणे तथा॥११॥ पाचनं शमनं देयमनन्नं भेषजं निशि।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "इति पञ्चमकालश्च प्रोक्तो भेषज्यकर्मणि॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "द्रव्ये रसो गुणो वीर्यं विपाकः शक्तिरेव च। संवेदनक्रमादेताः पञ्चावस्थाः प्रकीर्तिताः॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "द्रव्यमेव रसादीनां श्रेष्ठं ते हि तदाश्रयाः। पञ्चभूतात्मकं तत्तु क्ष्मामधिष्ठाय जायते॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "अम्बुयोन्यग्निपवननभसां समवायतः। तन्निर्वृत्तिर्विशेषश्च व्यपदेशस्तु भूयसा॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "मधुरोऽम्लः पटुश्चैव कटुतिक्तकषायकाः। इत्येते षड्रसाः ख्याता नानाद्रव्यसमाश्रिताः॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "स्नेहनप्रीणनाह्लादमार्दवैरुपलभ्यते। मुखस्थो मधुरश्चास्यं व्याप्युर्वल्लिम्पतीव च॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "दन्तहर्षान्मुखस्रावात् स्वेदनान्मुखबोधनात्। विदाहाच्चास्य कण्ठस्य प्राश्यैवाम्लरसं वदेत्॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "प्रलीयन् क्लेदविष्यन्दमार्दवं कुरुते मुखे। यः शीघ्रं लवणो ज्ञेयः स विदाहान्मुखस्य च॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "संवेजयेद् यो रसनां निपाते तुदतीव च। विर्दहन् मुखनासाक्षि संस्रावी स कटुः स्मृतः॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "प्रतिहन्ति निपाते यो रसनां स्वदते न च। स तिक्तो मुखवैशद्यशोषप्रह्लादकारकः॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "वैशद्यस्तम्भजाड्यैर्यो रसनां योजयेद् रसः। बध्नातीव च यः कण्ठं कषायः स विकास्यपि॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "धराम्बुक्ष्मानलजलज्वलनैनाकाशमारुतैः। वावग्निक्ष्मानिलैर्भूतद्वयै रसभवः क्रमात्॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "गुरुः स्निग्धश्च तीक्ष्णश्च रूक्षो लघुरिति क्रमात्। धराम्बुवह्निपवनव्योम्नां प्रायो गुणाः स्मृताः॥२४॥ एष्वेवान्तर्भवन्त्यन्ये गुणेषु गुणसञ्चयाः।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "गुरु वातहरं पुष्टिश्लेष्मकृच्चिरपाकि च॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "तीक्ष्णं पित्तकरं प्रायो लेखनं कफवातहृत्॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "लघु पथ्यं परं प्रोक्तं कफघ्नं शीघ्रपाकि च॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "वीर्यमुष्णं तथा शीतं प्रायशो द्रव्यसंश्रयम्। तत्सर्वमग्नीषोमीयं दृश्यते भुवनत्रये॥२८॥ अत्रैवान्तर्भविष्यन्ति वीर्याण्यन्यानि यान्यपि।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "शीतं तु ह्लादनं स्तम्भि मूर्च्छातृट्स्वेददाहनुत्॥२९॥ उष्णं भवति शीतस्य विपरीतं च पाचनम्।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "त्रिधा विपाको द्रव्यस्य स्वाद्वम्लकटुकात्मकः॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "मिष्टः पटुश्च मधुरमम्लोऽम्लं पच्यते रसः। कषायकटुतिक्तानां पाकः स्यात् प्रायशः कटुः॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "मधुराज्जायते श्लेष्मा पित्तमम्लाच्च जायते। कटुकाज्जायते वायुः कर्माणीति विपाकतः॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "जाठरेणाग्निना योगाद् यदुदेति रसान्तरम्। रसानां परिणामान्ते स विपाक इति स्मृतः॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "प्रभावस्तु यथा धात्री लकुचस्य रसादिभिः। समापि कुरुते दोषत्रितयस्य विनाशनम्॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "क्वचित्तु केवलं द्रव्यं कर्म कुर्यात् प्रभावतः। ज्वरं हन्ति शिरोबद्धा सहदेवीजटा यथा॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "रसवीर्यविपाकानां सामान्यं यत्र लक्ष्यते। विशेषः कर्मणां चैव प्रभावस्तस्य स स्मृतः॥३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "मणीनां धारणीयानां कर्म यद् विविधात्मकम्। तत् प्रभावकृतं तेषां प्रभावोऽचिन्त्य उच्यते॥३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "क्वचिद् रसो गुणो वीर्यं विपाकः शक्तिरेव च। कर्म स्वं स्वं प्रकुर्वन्ति द्रव्यमाश्रित्य ये स्थिताः॥३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "चयकोपशमा यस्मिन् दोषाणां सम्भवन्ति हि। ऋतुषट्कं तदाख्यातं रवे राशिषु सङ्क्रमात्॥३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "ग्रीष्मो मेषवृषौ प्रोक्तो प्रावृङ्मिथुनकर्कयोः। सिंहकन्ये स्मृता वर्षास्तुलावृश्चिकयोः शरत्॥४०॥ धनुर्ग्राहौ च हेमन्तो वसन्तः कुम्भमीनयोः।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "ग्रीष्मे सञ्चीयते वायुः प्रावृट्काले प्रकुप्यति॥४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "वर्षासु चीयते पित्तं शरत्काले प्रकुप्यति। हेमन्ते चीयते श्लेष्मा वसन्ते च प्रकुप्यति॥४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "प्रायेण प्रशमं याति च्चयमेव समीरणः। शरत्काले वसन्ते च पित्तं प्रावृड् ऋतौ कफः॥४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "कार्तिकस्य दिनान्यष्टावष्टावाग्रयणस्य च। यमदंष्ट्रा समाख्याता स्वल्पभुक्तो हि जीवति॥४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "चयकोपशमा दोषा विहाराऽऽहारसेवनैः। समानैर्यान्त्यकालेऽपि विपरीतैर्विपर्ययम्॥४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "लघुरूक्षमिताहारादतिशीताच्छ्रमात् तथा। प्रदोषे कामशोकाभ्यां भीचिन्तारात्रिजागरैः॥४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "अभिघातादपां गाहाज्जीर्णेऽन्ने धातुसङ्क्षयात्। वायुः प्रकोपं यात्येभिः प्रत्यनीकैश्च शाम्यति॥४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "विदाहिकटुकाम्लोष्णभोज्यैरत्युष्णसेवनात्। मध्याह्ने क्षुत्तृषो रोधाज्जीर्यत्यत्रेऽर्धरात्रके॥४८॥ पित्तं प्रकोपं यात्येभिः प्रत्यनीकैश्च शाम्यति।"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "मधुरस्निग्धशीतादिभोज्यैर्दिवसनिद्रया। मन्देऽग्नौ च प्रभाते च भुक्तमात्रे तथाऽश्रमात्॥४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.02.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "श्लेष्मा प्रकोपं यात्येभिः प्रत्यनीकैश्च शाम्यति॥५०॥"
+    }
+  ]
+}

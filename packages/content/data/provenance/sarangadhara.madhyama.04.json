@@ -1,0 +1,94 @@
+{
+  "content_id": "sarangadhara.madhyama.04",
+  "legacy_path": "content/samhita/sarangadhara/madhyama/chapter-04-himakalpana/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "verified",
+    "verse_extent": {
+      "verified": "1-8"
+    },
+    "source_reconciliation": {
+      "finding": "All independent online witnesses agree on an 8-verse Himakalpanā chapter and its colophon.",
+      "core_rule": "One pala of crushed drug is soaked with six palas of water and left until extraction; the resulting cold infusion is called hima or śītakaṣāya, and its dose is stated to be like phāṇṭa.",
+      "distinction_from_phanta": "Phāṇṭa uses hot water, whereas hima is prepared by soaking the drug in cold/non-heated water. The distinction is procedural and should remain explicit in the student layer.",
+      "commentary_note": "BharatKosha's Dīpikā explains the practical overnight soaking/straining process and gives traditional interpretations of the named formulations. Those explanations remain commentary rather than additions to the canonical Sanskrit."
+    },
+    "topic_map": [
+      {
+        "range": "1",
+        "topic": "हिम/शीतकषाय की मूल निर्माण-विधि, जलानुपात और मात्रा"
+      },
+      {
+        "range": "2-3",
+        "topic": "आम्र-जम्बू-ककुभ तथा मरीच-मधुयष्टी-काकोदुम्बर-नीलोत्पल हिम"
+      },
+      {
+        "range": "4-5",
+        "topic": "नीलोत्पलादि शीतकषाय और वातपित्तज्वर आदि में उपयोग"
+      },
+      {
+        "range": "6",
+        "topic": "गुडूची हिम और वासा हिम"
+      },
+      {
+        "range": "7",
+        "topic": "धान्यक हिम"
+      },
+      {
+        "range": "8",
+        "topic": "धान्यक-धात्री-वासा-द्राक्षा-पर्पट हिम"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1",
+        "coverage": "Dīpikā explains sixfold water, overnight soaking, straining and the relation of dose to phāṇṭa."
+      },
+      {
+        "range": "2-5",
+        "coverage": "Dīpikā explains the individual ingredients and traditional indications; modern labels are kept in commentary only."
+      },
+      {
+        "range": "6-8",
+        "coverage": "Dīpikā gives Hindi explanations for gudūcī, vāsā and dhānyaka-based hima formulations."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-8",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "phanta_hima_distinction_verified": true,
+      "fabricated_missing_verses_avoided": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_diagnostic_equivalence_not_promoted_to_canonical_fact": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "हिम निर्माण में एक पल द्रव्य के लिए कितने पल जल का उल्लेख है?",
+        "answer": "छः पल"
+      },
+      {
+        "type": "short_answer",
+        "question": "हिम और फाण्ट की निर्माण-विधि में मूल अंतर समझाइए।"
+      },
+      {
+        "type": "mcq",
+        "question": "हिम की मात्रा किस कल्पना के समान बताई गई है?",
+        "answer": "फाण्ट"
+      },
+      {
+        "type": "short_answer",
+        "question": "गुडूची हिम, वासा हिम और धान्यक हिम के शास्त्रीय indications का तुलनात्मक सार लिखिए।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "किसी हिम-योग के traditional indication को modern disease diagnosis से जोड़ते समय किन स्रोत-स्तरों को अलग रखना चाहिए?"
+      }
+    ]
+  }
+}

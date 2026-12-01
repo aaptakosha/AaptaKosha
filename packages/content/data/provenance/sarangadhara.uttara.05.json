@@ -1,0 +1,108 @@
+{
+  "content_id": "sarangadhara.uttara.05",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-05-snehabastividhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-51",
+      "primary_online_witness": "1-51",
+      "independent_witness": "1-51",
+      "discrepancy_note": "No numbering discrepancy found in the checked primary and independent witnesses."
+    },
+    "source_reconciliation": {
+      "finding": "The primary online witness presents a continuous 1-51 sequence and the independent E-Bharatisampat witness confirms the closing v46-51 and colophon.",
+      "resolution": "The canonical layer follows the controlled primary witness. Independent witness evidence was used for cross-checking selected readings and the chapter ending.",
+      "commentary_note": "Dīpikā explanations, cross-text references, and modern procedural interpretation remain commentary/learning layers and are not merged into canonical Sanskrit.",
+      "safety_note": "This chapter contains classical basti indications, exclusions, dose terminology, apparatus descriptions, procedural directions and complication management. It is historical/classical BAMS source material, not modern unsupervised treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-5",
+        "topic": "बस्ति के भेद, निरुक्ति और मात्रा-बस्ति"
+      },
+      {
+        "range": "6-15",
+        "topic": "अनुवासन की पात्रता, अयोग्यता, नेत्र तथा बस्तिपुटक"
+      },
+      {
+        "range": "16-21",
+        "topic": "काल, भोजन, मात्रा और सैन्धव-शताह्व प्रक्षेप"
+      },
+      {
+        "range": "22-30",
+        "topic": "विरेचनानन्तर अनुवासन और बस्तिप्रयोग का शास्त्रीय वर्णन"
+      },
+      {
+        "range": "31-40",
+        "topic": "सम्यगनुवासन, प्रत्यागमन, बस्तिसंख्या और स्नेहमात्रा"
+      },
+      {
+        "range": "41-46",
+        "topic": "स्नेहबस्ति की व्याप्ति/अनिःस्रवण की पारंपरिक व्यवस्थाएँ"
+      },
+      {
+        "range": "47-51",
+        "topic": "गुडूच्यादि तैल, बस्तिकर्मव्यापद और पथ्य"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-15",
+        "coverage": "Dīpikā explains bheda, पात्रता, उपकरण और पारंपरिक उद्देश्य."
+      },
+      {
+        "range": "16-30",
+        "coverage": "Dīpikā explains timing, quantity and procedural terminology."
+      },
+      {
+        "range": "31-46",
+        "coverage": "Dīpikā explains signs of proper/improper administration and classical response categories."
+      },
+      {
+        "range": "47-51",
+        "coverage": "Dīpikā explains the oil formulation, complication reference to Suśruta and pathya framework."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-51",
+      "primary_online_extent_verified": "1-51",
+      "independent_witness_extent_verified": "1-51",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled primary online witness 1-51",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "स्नेह से दिए जाने वाले बस्ति को किस नाम से कहा गया है?",
+        "answer": "अनुवासन"
+      },
+      {
+        "type": "short_answer",
+        "question": "अनुवासन और निरूह बस्ति के शास्त्रीय भेद को समझाइए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "मात्राबस्ति और अनुवासन के संदर्भ में मात्रा-विधान का सार लिखिए।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "बस्ति-अध्याय में canonical Sanskrit, Dīpikā commentary और आधुनिक procedural interpretation को अलग रखने की आवश्यकता क्यों है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "अध्याय में वर्णित बस्तिकर्म-व्यापद को आधुनिक clinical protocol के रूप में प्रस्तुत करने के बजाय historical/classical learning layer में कैसे रखा जाना चाहिए?"
+      }
+    ]
+  }
+}

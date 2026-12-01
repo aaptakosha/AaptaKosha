@@ -1,0 +1,112 @@
+{
+  "content_id": "sarangadhara.uttara.09",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-09-dhumapanavidhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-25",
+      "primary_online_witness": "1-25",
+      "independent_witness": "1-25",
+      "discrepancy_note": "No numbering discrepancy found in the checked primary and independent witnesses; chapter closes at v25."
+    },
+    "source_reconciliation": {
+      "finding": "The primary Sanskrit witness presents a continuous Chapter 9 from v1 through v25, followed immediately by the chapter colophon and Chapter 10. TransLiteral independently reproduces the chapter through v25 and the same colophon; BharatKosha's printed Dīpikā witness identifies the ninth chapter and preserves the closing v25.",
+      "resolution": "Canonical layer follows v1-25. No numbering discrepancy or missing verse was found in the checked witnesses.",
+      "commentary_note": "Dīpikā explanations are kept in the commentary/learning layer and are not merged into canonical Sanskrit.",
+      "safety_note": "This chapter contains classical dhūmapāna/dhūpana classifications, exclusions, apparatus descriptions and combustible-material formulations. It is historical/classical BAMS source material, not modern inhalation, smoking, fumigation, or self-treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-2",
+        "topic": "धूम के छह भेद और पर्याय"
+      },
+      {
+        "range": "3-8",
+        "topic": "धूमपान-अनर्ह अवस्थाएँ तथा अकाल/अतियोग के शास्त्रीय संकेत"
+      },
+      {
+        "range": "9-11",
+        "topic": "धूमपान का काल और पारंपरिक गुण-वर्णन"
+      },
+      {
+        "range": "12-14",
+        "topic": "धूमनाड़ी के पारंपरिक निर्माण-विवरण"
+      },
+      {
+        "range": "15-18",
+        "topic": "ईषिका, धूमद्रव्य और धूमपान/व्रणधूपन का शास्त्रीय वर्णन"
+      },
+      {
+        "range": "19-20",
+        "topic": "शमन, मृदु, रेचन, कासघ्न, वामन और व्रणधूम के द्रव्य-वर्ग"
+      },
+      {
+        "range": "21-24",
+        "topic": "गृहधूप और पारंपरिक धूपद्रव्य-सूची"
+      },
+      {
+        "range": "25",
+        "topic": "पथ्य-परिहार और धूमनलिका के पदार्थ"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-8",
+        "coverage": "Dīpikā explains the six classifications, synonyms, contraindicated states and the traditional response language for untimely or excessive use."
+      },
+      {
+        "range": "9-14",
+        "coverage": "Dīpikā explains timing, traditional benefits and the classical dimensions assigned to dhūmanāḍī."
+      },
+      {
+        "range": "15-20",
+        "coverage": "Dīpikā explains the īṣikā preparation, administration sequence and the traditional substance classes associated with each dhūma."
+      },
+      {
+        "range": "21-25",
+        "coverage": "Dīpikā explains household fumigation material, traditional textual claims and the closing pathya/parihāra and tube-material statement."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-25",
+      "primary_online_extent_verified": "1-25",
+      "independent_witness_extent_verified": "1-25",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled online witness 1-25",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "धूम के कितने भेद बताए गए हैं?",
+        "answer": "छः"
+      },
+      {
+        "type": "short_answer",
+        "question": "धूम के छह प्रकारों के नाम लिखिए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "धूमपान के लिए अनर्ह अवस्थाओं को अध्याय की भाषा के आधार पर वर्गीकृत कीजिए।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "धूमनाड़ी के माप और धूमद्रव्य के वर्णन को canonical text और Dīpikā commentary की अलग layers में रखना क्यों आवश्यक है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "गृहधूप तथा रोगशमन के ग्रंथगत दावों को आधुनिक clinical efficacy claim मानने से पहले source-critical सावधानी क्यों आवश्यक है?"
+      }
+    ]
+  }
+}

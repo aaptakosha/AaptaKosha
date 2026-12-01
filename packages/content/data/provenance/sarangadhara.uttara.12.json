@@ -1,0 +1,112 @@
+{
+  "content_id": "sarangadhara.uttara.12",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-12-shonitasravavidhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-45",
+      "primary_online_witness": "1-45",
+      "printed_dipika_witness": "1-45",
+      "discrepancy_note": "No numbering discrepancy found; the primary witness closes at v45 followed by the Chapter 12 colophon, and Chapter 13 begins immediately afterward."
+    },
+    "source_reconciliation": {
+      "finding": "Wikisource gives a continuous v1-45 chapter sequence and immediately follows it with the Chapter 12 colophon; Chapter 13 begins at once afterward. BharatKosha independently confirms the closing v44-45 sequence and colophon.",
+      "resolution": "Extent accepted as 1-45 with no numbering discrepancy. Canonical Sanskrit follows the primary witness, with obvious web OCR spacing normalized only where the reading is unambiguous; no substantive verse has been silently invented.",
+      "commentary_note": "Dīpikā commentary and modern interpretations remain separate from canonical Sanskrit.",
+      "safety_note": "This chapter contains classical bloodletting/raktamokṣaṇa descriptions, contraindication lists, quantities, instruments and cautery-related material. It is historical/classical BAMS source material, not modern procedural or self-treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-4",
+        "topic": "शोणितस्राव की मात्रा, समय और रक्त के स्वाभाविक गुण"
+      },
+      {
+        "range": "5-13",
+        "topic": "दुष्टरक्त, रक्तवृद्धि, रक्तक्षय तथा वात-पित्त-कफ-विषदूषित रक्त के लक्षण"
+      },
+      {
+        "range": "14-18",
+        "topic": "रक्तस्राव के पारंपरिक indications और शास्त्रीय साधन"
+      },
+      {
+        "range": "19-26",
+        "topic": "रक्तमोक्षण के अयोग्य व्यक्ति, विषदूषित रक्त और शृङ्ग-जालौका-अलाबु/शिरामोक्ष की व्यवस्था"
+      },
+      {
+        "range": "27-33",
+        "topic": "रक्तप्रवृत्ति की बाधाएँ, समय, अतिस्राव और पारंपरिक प्रतिकार"
+      },
+      {
+        "range": "34-37",
+        "topic": "अग्निदाह सम्बन्धी पारंपरिक निर्देश"
+      },
+      {
+        "range": "38-43",
+        "topic": "अतिस्राव की हानियाँ, रक्त का महत्त्व, पश्चात् व्यवस्था और सम्यक्स्राव के लक्षण"
+      },
+      {
+        "range": "44-45",
+        "topic": "रक्तस्राव के बाद त्याज्य आहार-विहार"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-13",
+        "coverage": "Dīpikā explains blood quantity, season, normal/abnormal characteristics and doṣa-oriented descriptions."
+      },
+      {
+        "range": "14-26",
+        "coverage": "Dīpikā explains the traditional indications, exclusions and instruments associated with raktamokṣaṇa."
+      },
+      {
+        "range": "27-37",
+        "coverage": "Dīpikā explains circumstances of difficult/excessive bleeding and the classical cautery-related passages."
+      },
+      {
+        "range": "38-45",
+        "coverage": "Dīpikā explains the warnings about excessive loss, post-procedure diet/lifestyle and signs of proper bloodletting."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-45",
+      "primary_online_extent_verified": "1-45",
+      "printed_dipika_extent_verified": "1-45",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled primary witness 1-45",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "अध्याय के अनुसार रक्तमोक्षण के प्रमुख पारंपरिक साधनों में कौन-से नाम आते हैं?",
+        "answer": "शृङ्ग, जलौका, अलाबु तथा शिरामोक्ष।"
+      },
+      {
+        "type": "short_answer",
+        "question": "दुष्टरक्त और शुद्धरक्त के शास्त्रीय वर्णनात्मक लक्षणों को अलग-अलग लिखिए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "रक्तमोक्षण के लिए किन प्रमुख contraindication समूहों का उल्लेख अध्याय में है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "शास्त्रीय रक्तमोक्षण-विधि को आधुनिक phlebotomy या bloodletting protocol के समान मानना क्यों उचित नहीं है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "क्यों इस अध्याय के procedural passages को historical source layer में रखना आवश्यक है?"
+      }
+    ]
+  }
+}

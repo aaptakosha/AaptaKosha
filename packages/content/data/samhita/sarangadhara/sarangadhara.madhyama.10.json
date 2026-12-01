@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.madhyama.10",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "madhyama",
+  "section_title_hi": "मध्यखण्ड",
+  "chapter_no": 10,
+  "title_hi": "आसवारिष्टादिसन्धानकल्पना",
+  "title_sa": "आसवारिष्टादिसन्धानकल्पना",
+  "title_en": "Āsavāriṣṭādisaṃdhānakalpanā",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Madhyama Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/मध्यखण्डम्",
+      "role": "primary online Sanskrit witness; chapter sequence 1-92 and colophon"
+    },
+    {
+      "name": "BharatKosha — Dīpikā Hindi commentary",
+      "url": "https://bharatkosha.org/granth/sharangadhara-samhita-hindi/adhyay/आसवारिष्टकल्पना",
+      "role": "printed Chaukhamba Surbharati witness; chapter pages 200-208 with Sanskrit, Hindi explanation and Dīpikā notes"
+    },
+    {
+      "name": "Parul University scanned Madhyama PDF",
+      "url": "https://www.paruluniversity.ac.in/parul-institute-of-ayurved/pdf/PIA-Institute/E%20Shamhita/Sharangadhara%20Samita/02sharngadhara_samhita_madhya.pdf",
+      "role": "independent scanned witness for printed Sanskrit sequence"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "सन्धान और आसव-अरिष्ट की मूल संज्ञाएँ",
+      "range": "1-12",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.1",
+        "sarangadhara.madhyama.10.2",
+        "sarangadhara.madhyama.10.3",
+        "sarangadhara.madhyama.10.4",
+        "sarangadhara.madhyama.10.5",
+        "sarangadhara.madhyama.10.6",
+        "sarangadhara.madhyama.10.7",
+        "sarangadhara.madhyama.10.8",
+        "sarangadhara.madhyama.10.9",
+        "sarangadhara.madhyama.10.10",
+        "sarangadhara.madhyama.10.11",
+        "sarangadhara.madhyama.10.12"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "उशीरासव और कुमार्यासव",
+      "range": "13-27",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.13",
+        "sarangadhara.madhyama.10.14",
+        "sarangadhara.madhyama.10.15",
+        "sarangadhara.madhyama.10.16",
+        "sarangadhara.madhyama.10.17",
+        "sarangadhara.madhyama.10.18",
+        "sarangadhara.madhyama.10.19",
+        "sarangadhara.madhyama.10.20",
+        "sarangadhara.madhyama.10.21",
+        "sarangadhara.madhyama.10.22",
+        "sarangadhara.madhyama.10.23",
+        "sarangadhara.madhyama.10.24",
+        "sarangadhara.madhyama.10.25",
+        "sarangadhara.madhyama.10.26",
+        "sarangadhara.madhyama.10.27"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "पिप्पल्याद्यासव और लोहासव",
+      "range": "28-38",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.28",
+        "sarangadhara.madhyama.10.29",
+        "sarangadhara.madhyama.10.30",
+        "sarangadhara.madhyama.10.31",
+        "sarangadhara.madhyama.10.32",
+        "sarangadhara.madhyama.10.33",
+        "sarangadhara.madhyama.10.34",
+        "sarangadhara.madhyama.10.35",
+        "sarangadhara.madhyama.10.36",
+        "sarangadhara.madhyama.10.37",
+        "sarangadhara.madhyama.10.38"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "मृद्वीक/मृद्विक तथा कुटज-विडङ्गारिष्ट",
+      "range": "39-52",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.39",
+        "sarangadhara.madhyama.10.40",
+        "sarangadhara.madhyama.10.41",
+        "sarangadhara.madhyama.10.42",
+        "sarangadhara.madhyama.10.43",
+        "sarangadhara.madhyama.10.44",
+        "sarangadhara.madhyama.10.45",
+        "sarangadhara.madhyama.10.46",
+        "sarangadhara.madhyama.10.47",
+        "sarangadhara.madhyama.10.48",
+        "sarangadhara.madhyama.10.49",
+        "sarangadhara.madhyama.10.50",
+        "sarangadhara.madhyama.10.51",
+        "sarangadhara.madhyama.10.52"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "देवदार्वाद्य और खदिरारिष्ट",
+      "range": "53-65",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.53",
+        "sarangadhara.madhyama.10.54",
+        "sarangadhara.madhyama.10.55",
+        "sarangadhara.madhyama.10.56",
+        "sarangadhara.madhyama.10.57",
+        "sarangadhara.madhyama.10.58",
+        "sarangadhara.madhyama.10.59",
+        "sarangadhara.madhyama.10.60",
+        "sarangadhara.madhyama.10.61",
+        "sarangadhara.madhyama.10.62",
+        "sarangadhara.madhyama.10.63",
+        "sarangadhara.madhyama.10.64",
+        "sarangadhara.madhyama.10.65"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "बब्बूल, द्राक्ष और रोहितकारिष्ट",
+      "range": "66-76",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.66",
+        "sarangadhara.madhyama.10.67",
+        "sarangadhara.madhyama.10.68",
+        "sarangadhara.madhyama.10.69",
+        "sarangadhara.madhyama.10.70",
+        "sarangadhara.madhyama.10.71",
+        "sarangadhara.madhyama.10.72",
+        "sarangadhara.madhyama.10.73",
+        "sarangadhara.madhyama.10.74",
+        "sarangadhara.madhyama.10.75",
+        "sarangadhara.madhyama.10.76"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.madhyama.10.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "दशमूलारिष्ट और स्रोत-समापन",
+      "range": "77-92",
+      "verse_ids": [
+        "sarangadhara.madhyama.10.77",
+        "sarangadhara.madhyama.10.78",
+        "sarangadhara.madhyama.10.79",
+        "sarangadhara.madhyama.10.80",
+        "sarangadhara.madhyama.10.81",
+        "sarangadhara.madhyama.10.82",
+        "sarangadhara.madhyama.10.83",
+        "sarangadhara.madhyama.10.84",
+        "sarangadhara.madhyama.10.85",
+        "sarangadhara.madhyama.10.86",
+        "sarangadhara.madhyama.10.87",
+        "sarangadhara.madhyama.10.88",
+        "sarangadhara.madhyama.10.89",
+        "sarangadhara.madhyama.10.90",
+        "sarangadhara.madhyama.10.91",
+        "sarangadhara.madhyama.10.92"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.madhyama.10.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "द्रवेषु चिरकालस्थं द्रव्यं यत्संधितं भवेत् । आसावारिष्टभेदैस्तु प्रोच्यते भेषजोचितम् ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "आसवारिष्टयोर्भेदः यदपक्वौषधाम्बुभ्यां सिद्धं मद्यं स आसवः अरिष्टः क्वाथसाध्यः स्यात्तयोर्मानं पलोन्मितम् ॥२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "अनुक्तमानारिष्टेषु जलादिमानव्यवस्था अनुक्तमानारिष्टेषु द्र वद्रो णे तुलां गुडम् क्षौद्रं क्षिपेद् गुडादर्द्धं प्रक्षेपं दशमांशिकम् ॥३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "ज्ञेयः शीतरसःसीधुरपक्वमधुरद्र वैः सिद्धः पक्वरसः सीधुः सम्पक्वमधुरद्र वैः ॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "सुराप्रसन्नादीनां मद्यभेदानां लक्षणानि परिपक्वान्नसन्धानसमुत्पन्नां सुरां जगुः सुरामण्डः प्रसन्ना स्यात्ततः कादम्बरी घना ॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "तदधो जगलो ज्ञेयो मेदको जगलाद्घनः पक्वोऽसौ हृतसारः स्यात्सुराबीजं च किण्वकम् ॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "वारुणीशुक्तयोर्लक्षणे यत्तालखर्जूररसैः संधिता सा हि वारुणी कन्दमूलफलादीनि सस्नेहलवणानि च यत्र द्र वेऽभिषूयन्ते तच्छुक्तमभिधीयते ॥७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "चुक्रलक्षणम् विनष्टमम्लतां यातं मद्यं वा मधुरद्र वः विनष्टः सन्धितो यस्तु तच्च्रुकमभिधीयते ॥८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "गुडशुक्तेक्षुशुक्तद्रा क्षाशुक्तानां लक्षणानि गुडाम्बुना सतैलेन कन्दमूलफलैस्तथा सन्धितं चाम्लतां यातं गुडशुक्तं तदुच्यते ॥९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "एवमेवेक्षुशुक्तं स्यान्मृद्वीकासम्भवं तथा ॥१०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "तुषाम्बुसौवीरयोर्लक्षणे तुषाम्बु सन्धितं ज्ञेयमामैर्विदलितैर्यवैः यवैस्तु निस्तुषैः पक्वैः सौवीरं सन्धितं भवेत् ॥११॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "काञ्जिकसण्डाक्योर्लक्षणे कुल्माषधान्यमण्डादिसन्धितं काञ्जिकं विदुः सण्डाकी सन्धिता ज्ञेया मूलकैः सर्षपादिभिः ॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "अथासवाः तत्रादावुशीरासवो रक्तपित्तादौ उशीरं बालकं पद्मं काश्मरीं नीलमुत्पलम् प्रियङ्गुं पद्मकं लोध्रं मञ्जिष्ठां धन्वयासकम् ॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "पाठां किराततिक्तं च न्यग्रोधोदुम्बरं शटीम् पर्पटं पुण्डरीकं च पटोलं काञ्चनारकम् ॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "जंबूशाल्मलिनिर्यासं प्रत्येकं पलसम्मितान् भागान्सुचूर्णितान्कृत्वा द्रा क्षायाः पलविंशतिम् ॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "धातकीं षोडशपलां जलद्रो णद्वये क्षिपेत् शर्करायास्तुलां दत्त्वा क्षौद्र स्यैकतुलां तथा ॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "मासैकं स्थापयेद्भाण्डे मांसीमरिचधूपिते उशीरासव इत्येष रक्तपित्तविनाशनः पाण्डुकुष्ठप्रमेहार्शः कृमिशोथहरस्तथा ॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "कुमार्यासवः प्रमेहादौ सुपक्वरससंशुद्धं कुमार्याः पत्रमाहरेत् यत्नेन रसमादाय पात्रे पाषाणमृण्मये ॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "द्रो णे गुडतुलां दत्त्वा घृत भाण्डे निधापयेत् माक्षिकं पक्वलोहं च तस्मिन्नर्द्धतुलां क्षिपेत् ॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "कटुत्रिकं लवङ्गं च चातुर्जातकमेव च चित्रकं पिप्पलीमूलं विडङ्गं गजपिप्पली ॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "चविकं हपुषा धान्यं क्रमुकं कटुरोहणी मुस्ता फलत्रिकं रास्ना देवदारु निशाद्वयम् ॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "मूर्वा मधुरसा दन्ती मूलं पुष्करसम्भवम् बला चातिबला चैव कपिकच्छुस्त्रिकण्टकम् ॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "शतपुष्पा हिङ्गुपत्री आकल्लकमुटिङ्गणम् पुनर्नवाद्वयं लोध्रं धातुमाक्षिकमेव च ॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "एषां चार्द्धपलं दत्त्वा धातक्यास्तु पलाष्टकम् पलं चार्द्धपलं चैव पलद्वयमुदाहृतम् ॥२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "वपुर्वयः प्रमाणेन बलवर्णाग्निदीपनम् बृंहणं रोचनं वृष्यं पक्तिशूलनिवारणम् ॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "अष्टावुदरजान्रोगान्क्षयमुग्रं च नाशयेत् विंशतिं मेहजान्रोगानुदावर्त्तमपस्मृतिम् ॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "मूत्रकृच्छ्रमपस्मारं शुक्रदोषं तथाऽश्मरीम् कृमिजं रक्तपित्तं च नाशयेत्तु न संशयः ॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "पिप्पल्याद्यासवः क्षयादौ पिप्पली मरिचं चव्यं हरिद्रा चित्रको घनः ॥२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "विडङ्गं क्रमुको लोध्रः पाठा धात्र्! येलवालुकम् उशीरं चन्दनं कुष्ठं लवंगं तगरं तथा ॥२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "मांसी त्वगेलापत्रं च प्रियङ्गुर्नागकेशरम् एषामर्द्धपलान्भागान्सूक्ष्मचूर्णीकृताञ्छुभान् ॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "जलद्रो णद्वये क्षिप्त्वा दद्याद् गुडतुलात्रयम् पलानि दश धातक्या द्रा क्षा षष्टिपला भवेत् ॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "एतान्येकत्र संयोज्य मृद्भाण्डे च विनिक्षिपेत् ज्ञात्वागतरसं सर्वं पाययेदग्न्यपेक्षया ॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "क्षयं गुल्मोदरं कार्श्यं ग्रहणीं पांडुतां तथा अर्शांसि नाशयेच्छीघ्रं पिप्पल्याद्यासवस्त्वयम् ॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "लोहासवः पाण्ड्वादौ लोहचूर्णं त्रिकटुकं त्रिफलां च यवानिकाम् विडङ्गं मुस्तकं चित्रं चतुःसङ्ख्यापलंपृथक् ॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "धातकीकुसुमानां तु प्रक्षिपेत्पलविंशतिम् चूर्णीकृत्य ततः क्षौद्रं चतुःषष्टिपलं क्षिपेत् ॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "दद्याद् गुडतुलां तत्र जलद्रो णद्वयं तथा घृतभाण्डे विनिक्षिप्य निदध्यान्मासमात्रकम् ॥३६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "लोहासवममुं मत्तर्यः पिबेद्वह्निकरं परम् पाण्डुश्वयथुगुल्मानि जठराण्यर्शसां रुजम् ॥३७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "कुष्ठं प्लीहामयं कण्डूं कासं श्वासं भगन्दरम् अरोचकं च ग्रहणीं हृद्रो गं च विनाशयेत् ॥३८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "अथारिष्टाः तत्रादौ मृदीकारिष्टोऽश प्रभृतिरोगेषु मृद्वीकायाः पलशतं चतुद्रो र्णे!ऽम्भसः पचेत् द्रो णशेषे सुशीते च पूते तस्मिन्प्रदापयेत् ॥३९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "तुले द्वे क्षौद्र खण्डाभ्यां धातक्याः प्रस्थमेव च कङ्कोलकं लवङ्गं च फलं जात्यास्तथैव च ॥४०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "पलांशकं च मरिचत्वगेलापत्रकेसराः पिप्पली चित्रकं चव्यं पिप्पलीमूलरेणुके ॥४१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "घृतभाण्डे विनिक्षिप्य चन्दनागरुधूपिते कर्पूरवासितो ह्येष ग्रहण्या दीपनः परः ॥४२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "अर्शसां नाशने श्रेष्ठ उदावर्त्तस्य गुल्मनुत् जठरकृमिकुष्ठानि व्रणास्तु विविधास्तथा ॥४३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "कुटजारिष्टो ज्वरादौ तुलां कुटजमूलस्य मृद्वीकाऽद्धतुलां तथा मधूकपुष्पकाश्मर्यौ भागान्दशपलोन्मितान् ॥४४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "चतुद्रो र्णे!ऽम्भसः पक्त्वा क्वाथे द्रो णावशेषिते धातक्या विंशतिपलं गुडस्य च तुलां क्षिपेत् ॥४५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "मासमात्रं स्थितो भाण्डे कुटजारिष्टसञ्ज्ञितः ज्वरान्प्रशमयेत्सर्वान्कुर्यात्तीक्ष्णं धनञ्जयम् ॥४६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "विडङ्गारिष्टो विद्र ध्यादौ विडङ्गं ग्रन्थिकं रास्ना कुटजत्वक्फलानि च ॥४७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "पाठैलवालुकं धात्री भागान्पञ्चपलान्पृथक् अष्टद्रो णेऽम्भसः पक्त्वा कुर्याद् द्रो णावशेषितम् ॥४८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "पूते शीते क्षिपेत्तत्र क्षौद्रं पलशतत्रयम् धातकीं विंशतिपलां त्रिजातं द्विपलं तथा ॥४९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "प्रियङ्गुकाञ्चनाराणां सलोध्राणां पलंपलम् व्योषस्य च पलान्यष्टौ चूर्णीकृत्य प्रदापयेत् ॥५०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "घृतभाण्डे विनिक्षिप्य मासमेकं विधारयेत् ततः पिबेद्यथाऽह तु जयेद्विद्र धिमूर्जितम् ॥५१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "ऊरुस्तम्भाश्मरीमेहान्प्रत्यष्ठीलाभगन्दरान् गण्डमालां हनुस्तम्भं विडङ्गारिष्टसञ्ज्ञितः ॥५२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "देवदार्वाद्यरिष्टः प्रमेहादौ तुलाऽद्ध देवदारु स्याद्वासा च पलविंशतिः मज्जिष्ठेन्द्र यवा दन्ती तगरं रजनीद्वयम् ॥५३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "रास्ना कृमिघ्नं मुस्तं च शिरीषं खदिरार्जुनौ भागान्दशपलान्दद्याद्यवान्या वत्सकस्य च ॥५४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "चन्दनस्य गुडूच्याश्च रोहिण्याश्चित्रकस्य च भागानष्टपलानेतानष्टद्रो णेऽम्भसः पचेत् ॥५५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "द्रो णशेषे कषाये च पूते शीते प्रदापयेत् धातक्याः षोडशपलं माक्षिकस्य तुलात्रयम् ॥५६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "व्योषस्य द्विपलं दद्यात् त्रिजातस्य चतुष्पलम् चतुष्पलं प्रियङ्गोश्च द्विपलं नागकेशरम् ॥५७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "सर्वाण्येतानि सञ्चूर्ण्य घृतभाण्डे निधापयेत् मासादूर्ध्वं पिबेदेनं प्रमेहं हन्ति दुर्जयम् ॥५८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "वातरोगान्ग्रहण्यर्शो मूत्रकृच्छ्राणि नाशयेत् देवदार्वादिकोऽरिष्टः कण्डूकुष्ठविनाशनः ॥५९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "खदिरारिष्टः कुष्ठादौ खदिरस्य तुलाऽद्ध तु देवदारु च तत्समम् वाकुची द्वादशपला दार्वी स्यात्पलविंशतिः ॥६०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "त्रिफला विंशतिपला ह्यष्टद्रो णेऽम्भसः पचेत् कषाये द्रो णशेषे च पूते शीते विनिक्षिपेत् ॥६१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.62",
+      "label": "62",
+      "kind": "verse",
+      "sanskrit": "तुलाद्वयं माक्षिकस्य तुलैका शर्करा मता धातक्या विंशतिपलं कङ्कोलं नागकेशरम् ॥६२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.63",
+      "label": "63",
+      "kind": "verse",
+      "sanskrit": "जातीफलं लवङ्गैलात्वक्पत्राणि पृथक्पृथक् पलोन्मितानि कृष्णाया दद्यात्पलचतुष्टयम् ॥६३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.64",
+      "label": "64",
+      "kind": "verse",
+      "sanskrit": "घृतभाण्डे विनिक्षिप्य मासादूर्ध्वं पिबेन्नरः महाकुष्ठानि हृद्रो गं पाण्डुरोगार्बुदे तथा ॥६४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.65",
+      "label": "65",
+      "kind": "verse",
+      "sanskrit": "गुल्मं ग्रन्थिं कृमीन्कासं श्वासं प्लीहोदरं जयेत् एष वै खदिरारिष्टः सर्वकुष्ठनिवारणः ॥६५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.66",
+      "label": "66",
+      "kind": "verse",
+      "sanskrit": "बब्बूलारिष्टः क्षयकासादौ तुलाद्वयं तु बब्बूल्याश्चतुद्रो र्णे! जले पचेत् द्रो णशेषे रसे शीते गुडस्य त्रितुलां क्षिपेत् ॥६६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.67",
+      "label": "67",
+      "kind": "verse",
+      "sanskrit": "धातकीं षोडशपलां कृष्णां च द्विपलां तथा जातीफलानि कङ्कोलमेलात्वक्पत्रकेशरम् ॥६७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.68",
+      "label": "68",
+      "kind": "verse",
+      "sanskrit": "लवङ्गं मरिचं चैव पलिकान्युपकल्पयेत् मासं भाण्डे स्थितस्त्वेष बब्बूलारिष्टको जयेत् क्षयं कुष्ठमतीसारं प्रमेहश्वासकासकम् ॥६८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.69",
+      "label": "69",
+      "kind": "verse",
+      "sanskrit": "द्रा क्षाऽरिष्टः पुष्ट्यादौ द्रा क्षातुलाऽद्ध द्विद्रो णे जलस्य विपचेत् सुधीः पादशेषे कषाये च पूते शीते विनिक्षिपेत् ॥६९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.70",
+      "label": "70",
+      "kind": "verse",
+      "sanskrit": "गुडस्य द्वितुलां तत्र त्वगेलापत्रकेशरम् प्रियङ्गुर्मरिचं कृष्णा विडङ्गं चेति चूर्णयेत् ॥७०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.71",
+      "label": "71",
+      "kind": "verse",
+      "sanskrit": "पृथक्पलोन्मितैर्भागैस्ततो भाण्डे निधापयेत् समन्ततो घट्टयित्वा पिबेञ्जातरसंततः ॥७१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.72",
+      "label": "72",
+      "kind": "verse",
+      "sanskrit": "उरःक्षतं क्षयं हन्ति कासश्वासगलामयान् द्रा क्षाऽरिष्टाह्वयः प्रोक्तो बलकृन्मलशोधनः ॥७२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.73",
+      "label": "73",
+      "kind": "verse",
+      "sanskrit": "रोहितकारिष्टो गुदजग्रहण्यादौ रोहितकतुलामेकां चतुद्रो र्णे! जले पचेत् पादशेषे रसे शीते पूते पलशतद्वयम् ॥७३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.74",
+      "label": "74",
+      "kind": "verse",
+      "sanskrit": "दद्याद् गुडस्य धातक्याः पलषोडशिका मता पञ्चकोलं त्रिजातं च त्रिफलां च विनिक्षिपेत् ॥७४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.75",
+      "label": "75",
+      "kind": "verse",
+      "sanskrit": "चूर्णयित्वापलांशेन ततोभाण्डेनिधापयेत् मासादूर्ध्वं च पिबतां गुदजा यान्ति संक्षयम् ॥७५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.76",
+      "label": "76",
+      "kind": "verse",
+      "sanskrit": "ग्रहणीपाण्डुहृद्रो गप्लीहगुल्मोदराणि च कुष्ठशोफारुचिहरो रोहितारिष्टसञ्ज्ञितः ॥७६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.77",
+      "label": "77",
+      "kind": "verse",
+      "sanskrit": "दशमूलारिष्टो वातादौ पर्ण्यौ बृहत्यौ गोकण्टो बिल्वोऽग्निमन्थकोऽरलुः ॥७७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.78",
+      "label": "78",
+      "kind": "verse",
+      "sanskrit": "पाटला काश्मरी चेति दशमूलमिहोच्यते दशमूलानि कुर्वीत भागैः पञ्चपलैःपृथक् ॥७८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.79",
+      "label": "79",
+      "kind": "verse",
+      "sanskrit": "पञ्चविंशत्पलं कुर्याच्चित्रकं पौष्करं तथा कुर्याद्विंशपलं लोध्रं गुडूची तत्समा भवेत् ॥७९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.80",
+      "label": "80",
+      "kind": "verse",
+      "sanskrit": "पलैः षोडशभिर्धात्री रविसङ्ख्यैर्दुरालभा खदिरो बीजसारश्च पथ्या चेति पृथक्पलैः ॥८०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.81",
+      "label": "81",
+      "kind": "verse",
+      "sanskrit": "अष्टभिर्गणितः कुष्ठं मञ्जिष्ठा देवदारु च विडङ्गं मधुकं भार्ङ्गी कपित्थोऽक्ष पुनर्नवा ॥८१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.82",
+      "label": "82",
+      "kind": "verse",
+      "sanskrit": "चव्यं मांसी प्रियङ्गुश्च सारिवा कृष्णजीरकम् त्रिवृता रेणुकं रास्ना पिप्पली क्रमुकः शटी ॥८२॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.83",
+      "label": "83",
+      "kind": "verse",
+      "sanskrit": "हरिद्रा शतपुष्पा च पद्मकं नागकेशरम् मुस्तमिन्द्र यवः शुण्ठी जीवकर्षभकौ तथा ॥८३॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.84",
+      "label": "84",
+      "kind": "verse",
+      "sanskrit": "मेदा चान्या महामेदा काकोल्यौ ऋद्धिवृद्धिके कुर्यात्पृथग्द्विपलिकान्पचेदष्टगुणे जले ॥८४॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.85",
+      "label": "85",
+      "kind": "verse",
+      "sanskrit": "चतुर्थाशं शृतं नीत्वा मृद्भाण्डे संनिधापयेत् चतुःषष्टिपलां द्रा क्षां पचेन्नीरे चतुर्गुणे ॥८५॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.86",
+      "label": "86",
+      "kind": "verse",
+      "sanskrit": "त्रिपादशेषं शीतं च पूर्वक्वाथे शृतं क्षिपेत् द्वात्रिंशत्पलिकं क्षौद्रं दद्याद् गुणचतुःशतम् ॥८६॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.87",
+      "label": "87",
+      "kind": "verse",
+      "sanskrit": "त्रिंशत्पलानि धातक्याः कङ्कोलं जलचन्दनम् जातीफलं लवङ्गं च त्वगेलापत्रकेशरम् ॥८७॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.88",
+      "label": "88",
+      "kind": "verse",
+      "sanskrit": "पिप्पली चेति संचूर्ण्य भागैर्द्विपलिकः पृथक् शाणमात्रां च कस्तूरीं सर्वमेकत्र निक्षिपेत् ॥८८॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.89",
+      "label": "89",
+      "kind": "verse",
+      "sanskrit": "भूमौ निखातयेद्भाण्डं ततो जातरसं पिबेत् कतकस्य फलं क्षिप्त्वा रसं निर्मलतां नयेत् ॥८९॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.90",
+      "label": "90",
+      "kind": "verse",
+      "sanskrit": "ग्रहणीमरुचिं श्वासं कासं गुल्मं भगन्दरम् वातव्याधिं क्षयं छर्दिं पाण्डुरोगं च कामलाम् ॥९०॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.91",
+      "label": "91",
+      "kind": "verse",
+      "sanskrit": "कुष्ठान्यर्शांसि मेहांश्च मन्दाग्निमुदराणि च शर्करामश्मरीं मूत्रकृच्छ्रं धातुक्षयं जयेत् ॥९१॥"
+    },
+    {
+      "verse_id": "sarangadhara.madhyama.10.92",
+      "label": "92",
+      "kind": "verse",
+      "sanskrit": "कृशानां पुष्टिजननो वन्ध्यानां गर्भदः परः अरिष्टो दशमूलाख्यस्तेजः शुक्रबलप्रदः ॥९२॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-12",
+      "kind": "summary",
+      "text_hi": "अध्याय सन्धान से बनने वाले द्रवों की मूल संकल्पना बताता है। आसव को अपक्व औषध-द्रव से तथा अरिष्ट को क्वाथ-साधित रूप में परिभाषित किया गया है; अनुक्तमान में गुड़, मधु और प्रक्षेप के सामान्य अनुपात भी दिये हैं।"
+    },
+    {
+      "range": "13-38",
+      "kind": "summary",
+      "text_hi": "पहले आसवों का भाग आता है। उशीरासव, कुमार्यासव, पिप्पल्याद्यासव और लोहासव में द्रव्य-संयोजन, सन्धान और पारंपरिक उपयोग वर्णित हैं।"
+    },
+    {
+      "range": "39-52",
+      "kind": "summary",
+      "text_hi": "अरिष्ट भाग में मृद्वीकासव/मृद्विकारिष्ट, कुटजारिष्ट और विडङ्गारिष्ट के क्वाथ-साधित रूपों का वर्णन है।"
+    },
+    {
+      "range": "53-65",
+      "kind": "summary",
+      "text_hi": "देवदार्वाद्यारिष्ट और खदिरारिष्ट में क्वाथ, धातकी तथा अन्य प्रक्षेप द्रव्यों के साथ सन्धान-विधान दिया गया है।"
+    },
+    {
+      "range": "66-76",
+      "kind": "summary",
+      "text_hi": "बब्बूलारिष्ट, द्राक्षारिष्ट और रोहितकारिष्ट के निर्माण तथा उनके पारंपरिक रोग-संदर्भ दिये गये हैं।"
+    },
+    {
+      "range": "77-92",
+      "kind": "summary",
+      "text_hi": "दशमूलारिष्ट सबसे विस्तृत अंतिम योग है। इसमें दशमूल के साथ अनेक सहायक द्रव्य, द्राक्षा, मधु, धातकी और सुगन्धिद्रव्य जोड़े जाते हैं; अंत में पारंपरिक उपयोगों का उल्लेख है।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायां मध्यखण्डे आसवारिष्टादिसन्धानकल्पना नाम दशमोऽध्यायः"
+}

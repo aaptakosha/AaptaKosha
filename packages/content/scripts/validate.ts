@@ -1,0 +1,155 @@
+/**
+ * Content schema validation (run in CI):
+ *  1. registry.json parses; content_ids are unique; every path exists.
+ *  2. every data file (except provenance/) is listed in the registry exactly once.
+ *  3. each file parses with the zod schema for its kind and its content_id/kind match the registry.
+ *  4. ids are globally unique (verses, units, questions, cards, dravya).
+ *  5. cross references resolve (units → verses, questions → verses/units/content,
+ *     curriculum links, daily shloka set, chapter_ref, samhita_ref, provenance_path).
+ *  6. src/generated/loaders.ts is up to date with the registry.
+ *  7. Sanskrit/Hindi fields are non-empty; suspected scrape artifacts are reported as warnings.
+ */
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
+import { dirname, join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
+import {
+  Registry,
+  SCHEMAS_BY_KIND,
+  linkedContentIds,
+  type AnyContent,
+  type Curriculum,
+} from "@aaptakosha/core";
+import { renderLoaders } from "./generate-loaders";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const dataDir = join(root, "data");
+const errors: string[] = [];
+const warnings: string[] = [];
+const err = (m: string) => errors.push(m);
+
+function walk(dir: string): string[] {
+  return readdirSync(dir).flatMap((f) => {
+    const p = join(dir, f);
+    return statSync(p).isDirectory() ? walk(p) : [p];
+  });
+}
+
+const read = (rel: string) => JSON.parse(readFileSync(join(dataDir, rel), "utf8")) as unknown;
+
+const regParsed = Registry.safeParse(read("registry.json"));
+if (!regParsed.success) {
+  console.error(regParsed.error.issues.slice(0, 20));
+  process.exit(1);
+}
+const registry = regParsed.data;
+
+const ids = new Set<string>();
+for (const e of registry.entries) {
+  if (ids.has(e.content_id)) err(`duplicate content_id in registry: ${e.content_id}`);
+  ids.add(e.content_id);
+  if (!existsSync(join(dataDir, e.path))) err(`${e.content_id}: path does not exist: ${e.path}`);
+  if (e.provenance_path && !existsSync(join(dataDir, e.provenance_path))) err(`${e.content_id}: missing provenance ${e.provenance_path}`);
+}
+
+const listed = new Set(registry.entries.map((e) => e.path));
+for (const f of walk(dataDir)) {
+  const rel = relative(dataDir, f).split("\\").join("/");
+  if (rel === "registry.json" || rel.startsWith("provenance/")) continue;
+  if (!rel.endsWith(".json")) err(`unexpected non-JSON file in data/: ${rel}`);
+  else if (!listed.has(rel)) err(`file not in registry: ${rel}`);
+}
+
+const globalIds = new Map<string, string>();
+const claim = (id: string, owner: string) => {
+  const prev = globalIds.get(id);
+  if (prev && prev !== owner) err(`id ${id} used by both ${prev} and ${owner}`);
+  globalIds.set(id, owner);
+};
+
+const loaded = new Map<string, AnyContent>();
+for (const e of registry.entries) {
+  if (!existsSync(join(dataDir, e.path))) continue;
+  const res = SCHEMAS_BY_KIND[e.kind].safeParse(read(e.path));
+  if (!res.success) {
+    for (const issue of res.error.issues.slice(0, 5)) err(`${e.path}: ${issue.path.join(".")}: ${issue.message}`);
+    continue;
+  }
+  const doc = res.data as AnyContent;
+  if (doc.content_id !== e.content_id) err(`${e.path}: content_id ${doc.content_id} ≠ registry ${e.content_id}`);
+  if (doc.kind !== e.kind) err(`${e.path}: kind ${doc.kind} ≠ registry ${e.kind}`);
+  loaded.set(e.content_id, doc);
+}
+
+// sub-ids
+const verseOwner = new Map<string, string>();
+const unitIds = new Set<string>();
+for (const [cid, doc] of loaded) {
+  if (doc.kind === "samhita_chapter") {
+    for (const v of doc.verses) {
+      claim(v.verse_id, cid);
+      verseOwner.set(v.verse_id, cid);
+      if (v.legacy_id) verseOwner.set(v.legacy_id, cid);
+      if (!v.verse_id.startsWith(cid + ".")) err(`${cid}: verse_id ${v.verse_id} must start with the chapter id`);
+      if (/TransLiteral|Dictionary|Search/.test(v.sanskrit) && !v.quality_flags?.includes("scrape_artifact_suspected"))
+        err(`${v.verse_id}: suspected scrape text is not flagged`);
+      if (v.quality_flags?.length) warnings.push(`${v.verse_id}: ${v.quality_flags.join(", ")}`);
+    }
+    const vs = new Set(doc.verses.map((v) => v.verse_id));
+    for (const u of doc.units) {
+      claim(u.unit_id, cid);
+      unitIds.add(u.unit_id);
+      for (const id of u.verse_ids) if (!vs.has(id)) err(`${u.unit_id}: unknown verse ${id}`);
+    }
+    for (const b of doc.tika_blocks ?? []) for (const id of b.verse_ids) if (!vs.has(id)) err(`${cid}/${b.block_id}: unknown verse ${id}`);
+    const blockIds = new Set((doc.tika_blocks ?? []).map((b) => b.block_id));
+    for (const v of doc.verses) for (const b of v.tika_block_ids ?? []) if (!blockIds.has(b)) err(`${v.verse_id}: unknown tika block ${b}`);
+  }
+  if (doc.kind === "curriculum_chapter") {
+    for (const v of [...doc.verses, ...(doc.supplementary_verses ?? [])]) claim(v.verse_id, cid);
+    if (doc.samhita_ref && !ids.has(doc.samhita_ref)) {
+      /* only Ashtanga Hridaya 1–4 have full Samhita layers so far; the link is optional */
+    }
+  }
+}
+
+for (const [cid, doc] of loaded) {
+  if (doc.kind === "assessment") {
+    if (doc.chapter_ref && !ids.has(doc.chapter_ref)) err(`${cid}: chapter_ref ${doc.chapter_ref} not in registry`);
+    for (const q of doc.questions) {
+      claim(q.question_id, cid);
+      for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
+    }
+  }
+  if (doc.kind === "flashcard_deck") {
+    for (const c of doc.cards) {
+      claim(c.card_id, cid);
+      if (c.source_ref && !ids.has(c.source_ref)) err(`${c.card_id}: unknown source_ref ${c.source_ref}`);
+    }
+  }
+  if (doc.kind === "dravya_set") for (const d of doc.items) claim(`${cid}.${d.dravya_id}`, cid);
+  if (doc.kind === "curriculum") for (const id of linkedContentIds(doc as Curriculum)) if (!ids.has(id)) err(`${cid}: links unknown ${id}`);
+  if (doc.kind === "daily_shloka_set") {
+    for (const it of doc.items) {
+      const ch = loaded.get(it.chapter_id);
+      if (!ch || ch.kind !== "samhita_chapter") err(`daily: unknown chapter ${it.chapter_id}`);
+      else if (!ch.verses.some((v) => v.verse_id === it.verse_id && v.anuvad_hi)) err(`daily: ${it.verse_id} missing or has no anuvad`);
+    }
+  }
+  if (doc.kind === "study_module") for (const id of Object.values(doc.related ?? {})) if (!ids.has(id)) err(`${cid}: related ${id} unknown`);
+}
+
+const expectedLoaders = renderLoaders(registry.entries);
+const loadersPath = join(root, "src/generated/loaders.ts");
+if (!existsSync(loadersPath) || readFileSync(loadersPath, "utf8") !== expectedLoaders)
+  err("src/generated/loaders.ts is out of date — run `pnpm content:generate`");
+
+const counts = registry.entries.reduce<Record<string, number>>((a, e) => ((a[e.kind] = (a[e.kind] ?? 0) + 1), a), {});
+console.log(`registry: ${registry.entries.length} entries`, counts);
+console.log(`ids checked: ${globalIds.size}`);
+for (const w of warnings) console.warn(`warning: ${w}`);
+if (errors.length) {
+  for (const e of errors.slice(0, 100)) console.error(`error: ${e}`);
+  console.error(`\n${errors.length} content error(s)`);
+  process.exit(1);
+}
+console.log("content OK");

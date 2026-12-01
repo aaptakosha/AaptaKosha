@@ -1,0 +1,97 @@
+{
+  "content_id": "sarangadhara.madhyama.01",
+  "legacy_path": "content/samhita/sarangadhara/madhyama/chapter-01-swarasakalpana/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "verified_online_sanskrit_witness",
+    "verse_extent": {
+      "verified": "1-42"
+    },
+    "source_critical_note": "Wikisource Madhyama Khaṇḍa chapter 1 directly supplies verses 30-37 in the continuous online witness; these records were transcribed from that witness and no longer remain placeholder text. Printed-source reconciliation should still be retained as a separate editorial step where witness differences appear.",
+    "topic_map": [
+      {
+        "range": "1-6",
+        "topic": "पञ्च कषाय कल्पनाएँ, स्वरस की परिभाषा, विकल्प, मात्रा और अनुपान/प्रक्षेप द्रव्य"
+      },
+      {
+        "range": "7-20",
+        "topic": "रोगानुसार स्वरस प्रयोग — प्रमेह, रक्तपित्त, कामला, विषमज्वर, अतिसार, श्वास-कास, शूल, प्लीहा, अपची, शिरोरोग, उन्माद तथा व्रण"
+      },
+      {
+        "range": "21-23",
+        "topic": "पुटपाक की आवश्यकता, मात्रा और मूल विधि"
+      },
+      {
+        "range": "24-29",
+        "topic": "कुटज, शुण्ठी, सूरण और मृगशृङ्ग आधारित पुटपाक प्रयोग"
+      },
+      {
+        "range": "30-37",
+        "topic": "पुटपाक-प्रयोगों का मध्य भाग — न्यग्रोधादि, दाडिम, बीजपूरादि, वृषपत्र, कण्टकारी और बिभीतक पुटपाक."
+      },
+      {
+        "range": "38-42",
+        "topic": "पुटपाक प्रयोगों का समापन — आमातीसार, आमवात, अर्श और हृच्छूल"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-6",
+        "coverage": "Dīpikā/Gūḍhārthadīpikā: kashāya hierarchy, swarasa definition, dose and anupāna/auxiliary substances."
+      },
+      {
+        "range": "7-20",
+        "coverage": "Verse-specific commentary explains individual single-drug applications and terminology; modern disease equivalences must remain attributed rather than canonical."
+      },
+      {
+        "range": "21-29",
+        "coverage": "Commentary explains putapāka rationale, wrapping materials, heating and therapeutic examples."
+      },
+      {
+        "range": "30-42",
+        "coverage": "Verse-specific commentary remains to be attached after controlled printed-source reconciliation; canonical Sanskrit for verses 30-37 is now transcribed from the verified online witness."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-42",
+      "colophon_verified": true,
+      "online_sanskrit_witness_cross_checked": true,
+      "transliteral_cross_checked": true,
+      "fabricated_missing_verses_avoided": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_diagnostic_equivalence_not_promoted_to_canonical_fact": true,
+      "full_verse_transcription": "verified online Sanskrit witness complete for verses 1-42; printed-source reconciliation remains a separate gate",
+      "one_chapter_one_commit": true,
+      "verses_30_37_online_witness_transcribed": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "शार्ङ्गधर के अनुसार पञ्च कषाय कौन-कौन से हैं?",
+        "answer": "स्वरस, कल्क, क्वाथ, हिम और फाण्ट"
+      },
+      {
+        "type": "short_answer",
+        "question": "स्वरस की मुख्य परिभाषा और ताजे द्रव्य से उसके निष्कर्षण की प्रक्रिया समझाइए।"
+      },
+      {
+        "type": "mcq",
+        "question": "स्वरस की मात्रा निर्धारित करते समय ग्रन्थ किन विशेषताओं में से एक को प्रमुख कारण बताता है?",
+        "answer": "स्वरस का गुरुत्व"
+      },
+      {
+        "type": "short_answer",
+        "question": "स्वरस में मधु, घृत, तैल, लवण आदि प्रक्षेप द्रव्यों के उल्लेख का अध्ययनात्मक महत्व समझाइए।"
+      },
+      {
+        "type": "application",
+        "question": "पुटपाक विधि में द्रव्य-वेष्टन, लेप की मोटाई और अग्नि-नियमन क्यों अलग से निर्दिष्ट किए गए होंगे? शास्त्रीय प्रक्रिया के आधार पर उत्तर दें।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "किसी स्वरस-योग को आधुनिक रोग के साथ समान मानने से पहले canonical Sanskrit, Dīpikā commentary और modern interpretation को अलग-अलग कैसे प्रस्तुत करेंगे?"
+      }
+    ]
+  }
+}

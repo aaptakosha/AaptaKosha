@@ -1,0 +1,72 @@
+{
+  "content_id": "sarangadhara.purva.02",
+  "legacy_path": "content/samhita/sarangadhara/purva/chapter-02-bhaishajyakhyanaka/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "canonical_sanskrit_sequence_locked_printed_witness",
+    "chapter_extent": {
+      "printed_dipika": "1-50",
+      "wikisource_online_witness": "1-36 with omitted/shifted material"
+    },
+    "source_reconciliation": {
+      "status": "printed_verse_sequence_reconciled",
+      "finding": "Printed Dīpikā witness on pages 54-62 was checked verse-by-verse for the chapter sequence 1-50. The incomplete/shifted online witnesses remain secondary cross-checks; they are not used to fill or renumber the printed sequence.",
+      "critical_rule": "Printed Dīpikā numbering is preserved. Online witnesses are used only for independent cross-checking; no missing material is reconstructed by inference.",
+      "confirmed_printed_end": "Verse 50 is the kapha-prakopa/prashama conclusion, followed by the Bhaiṣajyākhyānaka colophon.",
+      "commentary_author": "Dr. Brahmānanda Tripāṭhī, Dīpikā commentary and special explanatory notes in the BharatKosha/Chaukhamba witness."
+    },
+    "verified_topic_map": [
+      {
+        "printed_range": "1-12",
+        "topic": "औषध-सेवन के पाँच काल; प्रातः, भोजनपूर्व, भोजनमध्य, भोजनान्त/सायं, मुहुर्मुहुः और रात्रि-सेवन के चिकित्सकीय संदर्भ"
+      },
+      {
+        "printed_range": "13-23",
+        "topic": "द्रव्य के रस, गुण, वीर्य, विपाक, शक्ति/प्रभाव तथा रस-गुण-वीर्य-विपाक की मूल परिभाषाएँ"
+      },
+      {
+        "printed_range": "24-38",
+        "topic": "द्रव्य-प्रधानता, पञ्चमहाभूत-गुण, वीर्य के भेद/लक्षण, विपाक-परिभाषा, प्रभाव और प्रभाव की विशिष्टता"
+      },
+      {
+        "printed_range": "39-43",
+        "topic": "ऋतु-षट्क, राशिक्रम और वात-पित्त-कफ के ऋतु-अनुसार संचय-प्रकोप-प्रशमन"
+      },
+      {
+        "printed_range": "44",
+        "topic": "यमदंष्ट्रा काल"
+      },
+      {
+        "printed_range": "45-47",
+        "topic": "आहार-विहार से दोषों के संचय-प्रकोप-प्रशमन तथा वात-प्रकोप/प्रशमन कारण"
+      },
+      {
+        "printed_range": "48",
+        "topic": "पित्त-प्रकोप और प्रशमन कारण"
+      },
+      {
+        "printed_range": "49-50",
+        "topic": "कफ-प्रकोप और प्रशमन कारण; अध्याय-समापन"
+      }
+    ],
+    "canonical_source_policy": {
+      "printed_edition_priority": "Canonical verse records follow the verified printed Dīpikā sequence 1-50; source discrepancies are retained in provenance metadata.",
+      "translation": "AaptaKosha Hindi translation will be authored only after the canonical Sanskrit sequence is locked.",
+      "commentary": "Use Dīpikā as source-attributed commentary; do not reproduce published commentary verbatim.",
+      "modern_interpretation": "Keep educational explanations and modern biomedical comparisons separate from the canonical layer."
+    },
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "printed_chapter_end_verified": "50",
+      "colophon_verified": true,
+      "commentary_source_verified": true,
+      "online_witness_discrepancy_recorded": true,
+      "unverified_missing_verses_not_invented": true,
+      "final_canonical_verse_import_blocked_until_printed_sequence_reconciled": false,
+      "one_chapter_one_commit": true,
+      "canonical_sanskrit_sequence_locked": true,
+      "canonical_verse_count_verified": 50
+    },
+    "next_gate": "Add verse-specific Hindi meanings and concise source-attributed Dīpikā study notes from the reconciled Sanskrit layer, then run chapter reader and assessment regression.",
+    "sanskrit_layer_used": "canonical_sanskrit"
+  }
+}

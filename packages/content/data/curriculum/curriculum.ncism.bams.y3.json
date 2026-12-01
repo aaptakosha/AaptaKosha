@@ -1,0 +1,3126 @@
+{
+  "schema_version": 1,
+  "content_id": "curriculum.ncism.bams.y3",
+  "kind": "curriculum",
+  "curriculum_id": "bams_ncism_3",
+  "version": "2021-22",
+  "year": 3,
+  "title_hi": "तृतीय व्यावसायिक बी.ए.एम.एस.",
+  "title_en": "Third Professional BAMS",
+  "source": {
+    "name": "NCISM BAMS curriculum (structure as recorded in the legacy AaptaKosha migrations)",
+    "url": "https://ncismindia.org/"
+  },
+  "subjects": [
+    {
+      "subject_id": "AyUG-KC",
+      "name_en": "Kayachikitsa",
+      "name_hi": "कायचिकित्सा",
+      "nodes": [
+        {
+          "node_id": "y3-kc-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-kc1-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Kaya, Chikitsa and Kayachikitsa - Nirukti, Paribhasha, Paryaya and Bheda",
+              "marks": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Clinical ethics in the practice of Kayachikitsa",
+              "marks": 7.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Samprapti vighatana, Chikitsa sutra, Chikitsa, Aushadha yoga and Pathyaapathya of Jvara",
+              "marks": 22.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Anuktaroga treatment principles based on Doshadushyadi vivechana",
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Chikitsa of Sankramika jvara",
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Chikitsa of Rasa pradoshaja vikara",
+              "marks": 18.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-7",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Chikitsa of Rakta pradoshaja vikara",
+              "marks": 24.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-8",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Chikitsa of Kshudra roga",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-9",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Chikitsa of Mamsapradoshaja and Medopradoshaja vikara",
+              "marks": 16.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-kc1-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Shuddha-Ashuddha chikitsa, Chikitsajanita vikara",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            }
+          ]
+        },
+        {
+          "node_id": "y3-kc-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper II",
+          "children": [
+            {
+              "node_id": "y3-kc2-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Chikitsa of Vatavyadhi",
+              "marks": 24.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper II"
+            },
+            {
+              "node_id": "y3-kc2-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Chikitsa of Asthi-Majja pradoshaja vikara",
+              "marks": 14.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper II"
+            },
+            {
+              "node_id": "y3-kc2-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Chikitsa of Pranavaha Srotodushti Vikara",
+              "marks": 24.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper II"
+            },
+            {
+              "node_id": "y3-kc2-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Chikitsa of Udakavaha srotodushti vikara",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper II"
+            },
+            {
+              "node_id": "y3-kc2-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "Chikitsa of Mootravaha srotodushti vikara",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper II"
+            },
+            {
+              "node_id": "y3-kc2-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Chikitsa of Purishavaha srotodushti vikara",
+              "marks": 16.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper II"
+            }
+          ]
+        },
+        {
+          "node_id": "y3-kc-paper3",
+          "node_type": "paper",
+          "code": "III",
+          "name": "Paper III",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper III",
+          "children": [
+            {
+              "node_id": "y3-kc3-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Chikitsa of Annavaha srotodushti vikara",
+              "marks": 16.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-18",
+              "node_type": "topic",
+              "code": "18",
+              "name": "Chikitsa of Manovaha srotas dushti vikara",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Chikitsa of Antahsravi Granthi vyadhi",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Chikitsa of Vyadhikshamatva vikara",
+              "marks": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "Chikitsa of Rasayana",
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-22",
+              "node_type": "topic",
+              "code": "22",
+              "name": "Chikitsa of Vajikarana",
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-23",
+              "node_type": "topic",
+              "code": "23",
+              "name": "Chikitsa of Apunarbhava",
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-24",
+              "node_type": "topic",
+              "code": "24",
+              "name": "Rasayana",
+              "marks": 20.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            },
+            {
+              "node_id": "y3-kc3-25",
+              "node_type": "topic",
+              "code": "25",
+              "name": "Chikitsa of Jarajanya vikara and Indriyapradoshaja vikara",
+              "marks": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper III"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-PK",
+      "name_en": "Panchakarma & Upakarma",
+      "name_hi": "पञ्चकर्म एवं उपकर्म",
+      "nodes": [
+        {
+          "node_id": "y3-pk-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-pk-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Fundamentals of Panchakarma",
+              "marks": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Snehana Karma",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Swedana Karma",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Special Procedures: Sankara Sweda, Ksheeradhooma, Pizhichil, Dhanyamladhara, Takradhara, Thalam, Thalapothichil and Annalepa",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Physiotherapy",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Vamana Karma",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-7",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Virechana Karma",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-8",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Basti Karma",
+              "marks": 18.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-9",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Nasya Karma",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            },
+            {
+              "node_id": "y3-pk-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Emergency management and Research updates in Panchakarma and Upakarma",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F Paper I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-ST",
+      "name_en": "Shalya Tantra",
+      "name_hi": "शल्य तन्त्र",
+      "nodes": [
+        {
+          "node_id": "y3-st-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "lecture_hours": 60.0,
+          "non_lecture_hours": 120.0,
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-st-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Introduction to Shalya Tantra (Introduction to development of surgery)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Yantra and Shastra (Blunt and sharp instruments)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Nirjantukarana (Sterilization)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Sangyaharana (Anaesthesia)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Trividha Karma (Pre, Operative and Post Operative care)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Shastra Karma (Operative procedure)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-7",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Yogya (Experimental Surgical Training)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-8",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Marma (Vital points)",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-9",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Kshara Karma",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Agnikarma",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Raktamokshana",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Bandha Vidhi",
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Pranashta Shalya",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Fluid, Electrolyte, Acid Base Balance and Nutrition in surgical practice",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "Rakta",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Life Saving and Emergency Medicines in surgical practice (Prana Rakshaka and Atyayika Dravya)",
+              "marks": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Naidanik Vidhi (Diagnostic techniques)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-18",
+              "node_type": "topic",
+              "code": "18",
+              "name": "Shat Kriyakala in surgical practice",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Samanya Vyadhi Parichaya",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Vrana",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "Kshudra Roga",
+              "marks": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-22",
+              "node_type": "topic",
+              "code": "22",
+              "name": "Manya Vikara",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-23",
+              "node_type": "topic",
+              "code": "23",
+              "name": "Sira Vikara (Venous Disorders)",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-24",
+              "node_type": "topic",
+              "code": "24",
+              "name": "Dhamani Vikara (Arterial disorders)",
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-25",
+              "node_type": "topic",
+              "code": "25",
+              "name": "Snayu Vikara (Diseases of tendons and ligaments)",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            },
+            {
+              "node_id": "y3-st-26",
+              "node_type": "topic",
+              "code": "26",
+              "name": "AIDS - HIV and Hepatitis (B and C)",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 1"
+            }
+          ]
+        },
+        {
+          "node_id": "y3-st-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "lecture_hours": 65.0,
+          "non_lecture_hours": 130.0,
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper II",
+          "children": [
+            {
+              "node_id": "y3-st-27",
+              "node_type": "topic",
+              "code": "27",
+              "name": "Bhagna (Skeletal Injuries)",
+              "marks": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-28",
+              "node_type": "topic",
+              "code": "28",
+              "name": "Asthi Sandhi Vikara (Diseases of Bone and Joints)",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-29",
+              "node_type": "topic",
+              "code": "29",
+              "name": "Shirobhighata (Cranio-cerebral Injurie/ Disorders)",
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-30",
+              "node_type": "topic",
+              "code": "30",
+              "name": "Kasheruka Vikara (Diseases of Spine)",
+              "marks": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-31",
+              "node_type": "topic",
+              "code": "31",
+              "name": "Stana Roga (Diseases of Breast)",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-32",
+              "node_type": "topic",
+              "code": "32",
+              "name": "Urah Vikara (Diseases of Chest)",
+              "marks": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-33",
+              "node_type": "topic",
+              "code": "33",
+              "name": "Anna Nalika Vikara (Diseases of Oesophagus)",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-34",
+              "node_type": "topic",
+              "code": "34",
+              "name": "Gulma Roga",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-35",
+              "node_type": "topic",
+              "code": "35",
+              "name": "Shoola Vyadhi",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-36",
+              "node_type": "topic",
+              "code": "36",
+              "name": "Udara Roga",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-37",
+              "node_type": "topic",
+              "code": "37",
+              "name": "Aamashaya Evam Adho-Aamashaya Vikara (Diseases of Stomach and Duodenum)",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-38",
+              "node_type": "topic",
+              "code": "38",
+              "name": "Kshudrantra Vikara (Diseases of Small Intestine)",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-39",
+              "node_type": "topic",
+              "code": "39",
+              "name": "Brihadantra Vikara (Diseases of Large Intestine)",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-40",
+              "node_type": "topic",
+              "code": "40",
+              "name": "Guda Vikara (Diseases of Rectum and Anal Canal)",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-41",
+              "node_type": "topic",
+              "code": "41",
+              "name": "Udarabhighata (Abdominal Injuries)",
+              "marks": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-42",
+              "node_type": "topic",
+              "code": "42",
+              "name": "Yakrit Vikara (Diseases of Liver)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-43",
+              "node_type": "topic",
+              "code": "43",
+              "name": "Pittashaya Vikara (Diseases of Gall Bladder)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-44",
+              "node_type": "topic",
+              "code": "44",
+              "name": "Agnyashaya Vikara (Diseases of Pancreas)",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-45",
+              "node_type": "topic",
+              "code": "45",
+              "name": "Pleeha Vikara (Diseases of Spleen)",
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-46",
+              "node_type": "topic",
+              "code": "46",
+              "name": "Vrikka Evam Mutravahini Vikara (Diseases of Kidney and Ureters)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-47",
+              "node_type": "topic",
+              "code": "47",
+              "name": "Mutrashaya Vikara (Diseases of Urinary bladder)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-48",
+              "node_type": "topic",
+              "code": "48",
+              "name": "Mutraghata and Mutrakrichra",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-49",
+              "node_type": "topic",
+              "code": "49",
+              "name": "Paurusha Granthi Vikara (Diseases of Prostate)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-50",
+              "node_type": "topic",
+              "code": "50",
+              "name": "Mutramarga Vikara (Diseases of Urethra)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-51",
+              "node_type": "topic",
+              "code": "51",
+              "name": "Medhra Vikara (Diseases of Penis)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-52",
+              "node_type": "topic",
+              "code": "52",
+              "name": "Mushka Evum Vrishan Vikara (Diseases of Scrotum and Testis)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-53",
+              "node_type": "topic",
+              "code": "53",
+              "name": "Vriddhi Roga",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            },
+            {
+              "node_id": "y3-st-54",
+              "node_type": "topic",
+              "code": "54",
+              "name": "Antravriddhi (Hernia)",
+              "marks": 15.0,
+              "status": "structure_ready",
+              "source_locator": "Table 6F: Distribution of theory examination, Paper 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-SL",
+      "name_en": "Shalakya Tantra",
+      "name_hi": "शालाक्य तन्त्र",
+      "nodes": [
+        {
+          "node_id": "y3-sl-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "lecture_hours": 50.0,
+          "non_lecture_hours": 100.0,
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-sl-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Shareera, Nidaana Panchaka of Netraroga",
+              "term": 1,
+              "marks": 30.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Samanya Chikitsa and Kriyakalpa",
+              "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Panchakarma and Netraroga",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Sanjnaharana in Netraroga",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Sandhigata Roga -1",
+              "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Sandhigata Roga -2",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-7",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Sandhigata Roga -3",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-8",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Vartmagata Roga-1",
+              "term": 1,
+              "marks": 34.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 7.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-9",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Vartmagata Roga-2",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Vartmagata Roga -3",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Bhedana Karma",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Lekhana Karma",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Shuklagata Roga -1",
+              "term": 2,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Shuklagata Roga -2",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "Chhedana Karma",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Agnikarma and Ksharakarma",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Krishnagata Roga -1",
+              "term": 2,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-18",
+              "node_type": "topic",
+              "code": "18",
+              "name": "Krishnagata Roga -2",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Dravyas Used In Netrachikitsa-1",
+              "term": 2,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Eye Donation",
+              "term": 2,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "Sarvagata Roga -1",
+              "term": 2,
+              "lecture_hours": 18.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-22",
+              "node_type": "topic",
+              "code": "22",
+              "name": "Sarvagata Roga -2",
+              "term": 3,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-23",
+              "node_type": "topic",
+              "code": "23",
+              "name": "Glaucoma",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-24",
+              "node_type": "topic",
+              "code": "24",
+              "name": "Drishtigata Roga-1",
+              "term": 3,
+              "marks": 18.0,
+              "lecture_hours": 7.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-25",
+              "node_type": "topic",
+              "code": "25",
+              "name": "Nayanabhighata",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-26",
+              "node_type": "topic",
+              "code": "26",
+              "name": "Drishtigata Roga-2",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-27",
+              "node_type": "topic",
+              "code": "27",
+              "name": "Drishtigata Roga-3",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-28",
+              "node_type": "topic",
+              "code": "28",
+              "name": "Dravyas used in Netra Chikitsa-2",
+              "term": 3,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-sl-29",
+              "node_type": "topic",
+              "code": "29",
+              "name": "Dravyas used in Netra Chikitsa-3, Swasthavritta, Kuposhanajanya Netravikara, Community Ophthalmology",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 11.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            }
+          ]
+        },
+        {
+          "node_id": "y3-sl-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "lecture_hours": 50.0,
+          "non_lecture_hours": 100.0,
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper II",
+          "children": [
+            {
+              "node_id": "y3-sl-30",
+              "node_type": "topic",
+              "code": "30",
+              "name": "Enumeration, Nidana Panchaka and Sadhya-asadhyata of Shiroroga",
+              "term": 1,
+              "marks": 10.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-31",
+              "node_type": "topic",
+              "code": "31",
+              "name": "Samanya Chikitsa of Shiroroga",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-32",
+              "node_type": "topic",
+              "code": "32",
+              "name": "Karna Rachana Shareera, Nidana Panchaka and Samanya Chikitsa of Karnaroga",
+              "term": 1,
+              "marks": 25.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-33",
+              "node_type": "topic",
+              "code": "33",
+              "name": "Karnaroga 1",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-34",
+              "node_type": "topic",
+              "code": "34",
+              "name": "Nasa Shareera, Ghranendriya and Nidana Panchaka of Nasaroga",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-35",
+              "node_type": "topic",
+              "code": "35",
+              "name": "Pratishyaya",
+              "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-36",
+              "node_type": "topic",
+              "code": "36",
+              "name": "Mukha Shareera and Nidana Panchaka of Mukharoga",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-37",
+              "node_type": "topic",
+              "code": "37",
+              "name": "Oshtharoga",
+              "term": 1,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-38",
+              "node_type": "topic",
+              "code": "38",
+              "name": "Sarvasara Mukharoga",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-39",
+              "node_type": "topic",
+              "code": "39",
+              "name": "National Oral Health Programme",
+              "term": 1,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-40",
+              "node_type": "topic",
+              "code": "40",
+              "name": "Kapalagata Roga",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-41",
+              "node_type": "topic",
+              "code": "41",
+              "name": "Karna Kriya Shareera and Shravanendriya",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-42",
+              "node_type": "topic",
+              "code": "42",
+              "name": "Karna Badhirya, Karna Naada and Kshweda",
+              "term": 2,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 13.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-43",
+              "node_type": "topic",
+              "code": "43",
+              "name": "Karna Srava and Putikarna",
+              "term": 2,
+              "marks": 5.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-44",
+              "node_type": "topic",
+              "code": "44",
+              "name": "Karnakandu, Karnaguthaka, Karnapratinaha, Krumikarna, Karnavidradhi, Karnapaka",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-45",
+              "node_type": "topic",
+              "code": "45",
+              "name": "Rhinitis",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-46",
+              "node_type": "topic",
+              "code": "46",
+              "name": "Deeptadi Nasaroga",
+              "term": 2,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-47",
+              "node_type": "topic",
+              "code": "47",
+              "name": "Nasavamsha-kutilatwa (Deviated Nasal Septum)",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-48",
+              "node_type": "topic",
+              "code": "48",
+              "name": "Dantamulagata roga",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-49",
+              "node_type": "topic",
+              "code": "49",
+              "name": "Jihvagata Roga",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-50",
+              "node_type": "topic",
+              "code": "50",
+              "name": "Krimidantaka and Dantaharsha",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-51",
+              "node_type": "topic",
+              "code": "51",
+              "name": "Dravyas used in Karna Nasa Mukha Roga Chikitsa-1",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-52",
+              "node_type": "topic",
+              "code": "52",
+              "name": "Karnarsha and Karnarbuda",
+              "term": 3,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-53",
+              "node_type": "topic",
+              "code": "53",
+              "name": "Karnasandhana",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-54",
+              "node_type": "topic",
+              "code": "54",
+              "name": "Bhraamara (Vertigo)",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-55",
+              "node_type": "topic",
+              "code": "55",
+              "name": "Agantuja Shalya in Karna",
+              "term": 3,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-56",
+              "node_type": "topic",
+              "code": "56",
+              "name": "Nasarsha",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-57",
+              "node_type": "topic",
+              "code": "57",
+              "name": "Nasagata Raktasrava",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-58",
+              "node_type": "topic",
+              "code": "58",
+              "name": "Nasarbuda",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-59",
+              "node_type": "topic",
+              "code": "59",
+              "name": "Agantuja Shalya in Nasa",
+              "term": 3,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-60",
+              "node_type": "topic",
+              "code": "60",
+              "name": "Nasa-abhighata, Nasasandhana",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-61",
+              "node_type": "topic",
+              "code": "61",
+              "name": "Talugata Roga",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-62",
+              "node_type": "topic",
+              "code": "62",
+              "name": "Kantharoga",
+              "term": 3,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-sl-63",
+              "node_type": "topic",
+              "code": "63",
+              "name": "Dravyas used in Karna Nasa Mukha Roga Chikitsa-2",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-PS",
+      "name_en": "Prasuti Tantra evam Stree Roga",
+      "name_hi": "प्रसूति तन्त्र एवं स्त्री रोग",
+      "nodes": [
+        {
+          "node_id": "y3-ps-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-ps1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Stree Vishishta Shareera Vigyana - Anatomy of Female Reproductive System",
+              "term": 1,
+              "marks": 30.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Rutuchakra - Menstrual Cycle",
+              "term": 1,
+              "marks": 4.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Garbha Vigyana - Embryology & Fetal Development",
+              "term": 1,
+              "marks": 4.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Garbhini Vigyana - Physiology of Pregnancy & Antenatal Care",
+              "term": 1,
+              "marks": 3.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Garbha Vyapad - Fetal Pathologies",
+              "term": 2,
+              "marks": 40.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Garbhini Vyapad - Minor Ailments and Major Disorders of Pregnancy",
+              "term": 2,
+              "marks": 6.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Prasava Vigyana - Labour",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 17.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Prasava Vyapad - Labour Complications & Obstetric Emergencies",
+              "term": 3,
+              "marks": 30.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Moodhagarbha - Obstructed Labour",
+              "term": 3,
+              "marks": 8.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Sootika Vigyana - Puerperium",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-ps1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Stanya Vigyana - Lactation",
+              "term": 3,
+              "marks": 2.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            }
+          ]
+        },
+        {
+          "node_id": "y3-ps-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Paper II",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper II",
+          "children": [
+            {
+              "node_id": "y3-ps2-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Stree Prajanananga Nirmana and Vikruti - Development of Female Reproductive System with Anomalies",
+              "term": 1,
+              "marks": 30.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Yantra evam Shastra - Instruments",
+              "term": 1,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Stree Rugna Parikshana - Gynaecological Examination",
+              "term": 1,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Artava Vyapad - Menstrual Disorders",
+              "term": 1,
+              "marks": 6.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Rajonivritti - Menopause",
+              "term": 1,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Yoni Vyapad - Disorders of Female Reproductive System",
+              "term": 2,
+              "marks": 40.0,
+              "lecture_hours": 13.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Vandhyatwa - Infertility",
+              "term": 2,
+              "marks": 4.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Vyadhi Vinischaya Upaya - Diagnostic Tools and Techniques",
+              "term": 2,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "Sthanika Upakrama - In situ Treatment Modalities",
+              "term": 2,
+              "marks": 1.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Stree Janananga Granthi Evam Arbuda - Benign & Malignant lesions of Female Reproductive System",
+              "term": 3,
+              "marks": 30.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Guhya Roga - Sexually Transmitted Diseases",
+              "term": 3,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-23",
+              "node_type": "unit",
+              "code": "23",
+              "name": "Yoni srava - Vaginal Discharge",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-24",
+              "node_type": "unit",
+              "code": "24",
+              "name": "Stana Roga - Breast Disorders",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-25",
+              "node_type": "unit",
+              "code": "25",
+              "name": "Shastra Karma in Stree Roga - Surgical Procedures in Gynaecology",
+              "term": 3,
+              "marks": 4.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-26",
+              "node_type": "unit",
+              "code": "26",
+              "name": "Stree Roga Sambandhi Aushadhi - Classical Formulations",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-27",
+              "node_type": "unit",
+              "code": "27",
+              "name": "National Maternal Health Programs",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            },
+            {
+              "node_id": "y3-ps2-28",
+              "node_type": "unit",
+              "code": "28",
+              "name": "Medical ethics, Record keeping and Audit in Obstetrics and Gynaecology",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-KB",
+      "name_en": "Kaumarabhritya",
+      "name_hi": "कौमारभृत्य",
+      "nodes": [
+        {
+          "node_id": "y3-kb-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-kb1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Introduction to Kaumarabhritya",
+              "term": 1,
+              "marks": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Bala Samvardhana (Growth and Development)",
+              "term": 1,
+              "marks": 7.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Navajata Vijnana (Neonatology)",
+              "term": 1,
+              "marks": 11.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Stanya Vijnana (Breast Milk)",
+              "term": 1,
+              "marks": 11.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Bala Poshana (Child Nutrition) & Vyadhikshamatva (Immunity)",
+              "term": 1,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Kuposhana Rogas (Nutritional disorders)",
+              "term": 2,
+              "marks": 7.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Balaroga Pariksha Vidhi & Chikitsa Siddhantha",
+              "term": 2,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Kulaja and Sahaja Rogas (Genetic and Congenital Disorders)",
+              "term": 2,
+              "marks": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Graha Rogas and Aupasargika Rogas (Infectious Diseases)",
+              "term": 2,
+              "marks": 7.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2 Paper 1"
+            },
+            {
+              "node_id": "y3-kb-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Swasana Rogas [Disorders of Respiratory system]",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 10.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Mahasrota Roga [Gastro Intestinal Disorders]",
+              "term": 2,
+              "marks": 6.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 9.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Rasa Rakta Rogas [Disorders of blood and cardiovascular system]",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 9.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Antahsravee Granthi Rogas (Disorders of Endocrine System)",
+              "term": 2,
+              "marks": 3.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Mutravaha Sroto Rogas (Disorders of Genito urinary system)",
+              "term": 3,
+              "marks": 5.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "Sandhi Rogas (Rheumatological Disorders)",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Twak Rogas (Dermatological Disorders)",
+              "term": 3,
+              "marks": 13.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Sira Snayu Rogas (Nervous system disorders)",
+              "term": 3,
+              "marks": 7.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 12.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-18",
+              "node_type": "topic",
+              "code": "18",
+              "name": "Unmada Rogas (Behavioral and Neurobehavioral disorders)",
+              "term": 3,
+              "marks": 3.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 9.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Atyayika Rogas (Emergency Paediatrics)",
+              "term": 3,
+              "marks": 12.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 5.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Bala Panchakarma",
+              "term": 3,
+              "marks": 5.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "Kishora Swasthya (Adolescent Health)",
+              "term": 3,
+              "marks": 2.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-kb-22",
+              "node_type": "topic",
+              "code": "22",
+              "name": "Anya Rogas (Miscellaneous Diseases)",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-SA3",
+      "name_en": "Samhita Adhyayan-3",
+      "name_hi": "संहिता अध्ययन-३",
+      "nodes": [
+        {
+          "node_id": "y3-sa3-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-sa3-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Cha.Chi.1.Rasayana Adhyaya",
+              "term": 1,
+              "marks": 40.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Cha.Chi.2.Vajikarana Adhyaya",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Cha.Chi.3.Jwara Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Cha.Chi.4.Raktapitta Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Cha.Chi.5.Gulma Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Cha.Chi.6.Prameha Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-7",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Cha.Chi.7.Kushtha Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-8",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Cha.Chi.8.Rajayakshma Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-9",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Cha.Chi.9.Unmada Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Cha.Chi.10.Apasmar Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Cha.Chi.11.Kshataksheena Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Cha.Chi.12.Shwayathu Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Cha.Chi.13.Udara Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Cha.Chi.14.Arsha Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "Cha.Chi.15.Grahani dosha Chikitsitam",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Cha.Chi.16.Panduroga Chikitsitam",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Cha.Chi.17.Hikka Shwasa Chikitsitam",
+              "term": 2,
+              "marks": 30.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Cha.Chi.18.Kasa Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Cha.Chi.19.Atisara Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "Cha.Chi.20.Chhardi Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-22",
+              "node_type": "topic",
+              "code": "22",
+              "name": "Cha.Chi.21.Visarpa Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-23",
+              "node_type": "topic",
+              "code": "23",
+              "name": "Cha.Chi.22.Trishna Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-24",
+              "node_type": "topic",
+              "code": "24",
+              "name": "Cha.Chi.23.Visha Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-25",
+              "node_type": "topic",
+              "code": "25",
+              "name": "Cha.Chi.24.Madatyaya Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-26",
+              "node_type": "topic",
+              "code": "26",
+              "name": "Cha.Chi.25.Dwivraniya Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-27",
+              "node_type": "topic",
+              "code": "27",
+              "name": "Cha.Chi.26.Trimarmiya Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-28",
+              "node_type": "topic",
+              "code": "28",
+              "name": "Cha.Chi.27.Urusthambha Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-29",
+              "node_type": "topic",
+              "code": "29",
+              "name": "Cha.Chi.28.Vatavyadhi Chikitsitam",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-30",
+              "node_type": "topic",
+              "code": "30",
+              "name": "Cha.Chi.29.Vatashonita Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-31",
+              "node_type": "topic",
+              "code": "31",
+              "name": "Cha.Chi.30.Yonivyapad Chikitsitam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-32",
+              "node_type": "topic",
+              "code": "32",
+              "name": "Cha.Ka.1 Madanakalpam",
+              "term": 2,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-33",
+              "node_type": "topic",
+              "code": "33",
+              "name": "Cha.Ka.2 to 6",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-34",
+              "node_type": "topic",
+              "code": "34",
+              "name": "Cha.Ka.7.Shyamatrivrutta Kalpam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-35",
+              "node_type": "topic",
+              "code": "35",
+              "name": "Cha.Ka.8 to 11",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-36",
+              "node_type": "topic",
+              "code": "36",
+              "name": "Cha.Ka.12.Dantidravanti Kalpam",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-38",
+              "node_type": "topic",
+              "code": "38",
+              "name": "Cha.Si.1.Kalpana Siddhi",
+              "term": 3,
+              "marks": 20.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-39",
+              "node_type": "topic",
+              "code": "39",
+              "name": "Cha.Si.2.Panchakarmiya Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-40",
+              "node_type": "topic",
+              "code": "40",
+              "name": "Cha.Si.3.Bastisutriyam Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-41",
+              "node_type": "topic",
+              "code": "41",
+              "name": "Cha.Si.4.Snehavyapat Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-42",
+              "node_type": "topic",
+              "code": "42",
+              "name": "Cha.Si.5.Netrabastivyapat Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-43",
+              "node_type": "topic",
+              "code": "43",
+              "name": "Cha.Si.6.Vamana Virechana Vyapat Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-44",
+              "node_type": "topic",
+              "code": "44",
+              "name": "Cha.Si.7.Bastivyapat Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-45",
+              "node_type": "topic",
+              "code": "45",
+              "name": "Cha.Si.8.Prasrita Yogiyam Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-46",
+              "node_type": "topic",
+              "code": "46",
+              "name": "Cha.Si.9.Trimarmiya Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-47",
+              "node_type": "topic",
+              "code": "47",
+              "name": "Cha.Si.10.Basti Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-48",
+              "node_type": "topic",
+              "code": "48",
+              "name": "Cha.Si.11.Phalamatra Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-sa3-49",
+              "node_type": "topic",
+              "code": "49",
+              "name": "Cha.Si.12.Uttara Basti Siddhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-EM",
+      "name_en": "Atyaikachikitsa / Emergency Medicine",
+      "name_hi": "आत्ययिक चिकित्सा",
+      "nodes": [
+        {
+          "node_id": "y3-em-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-em-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Atyayika Chikitsa: emergency assessment and management",
+              "status": "structure_ready",
+              "source_locator": "Official curriculum Paper I"
+            },
+            {
+              "node_id": "y3-em-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Murcha (Syncope)",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Official curriculum Paper I"
+            },
+            {
+              "node_id": "y3-em-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Akshepaka, Apasmara Vega (Convulsions, Status epilepticus)",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Official curriculum Paper I"
+            },
+            {
+              "node_id": "y3-em-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Prameha Upadrava: DKA, HHS, hypoglycaemia and hyperglycaemia",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Official curriculum Paper I"
+            },
+            {
+              "node_id": "y3-em-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Teevra Shwasa Vega: acute respiratory failure, status asthmaticus, ARDS and choking",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Official curriculum Paper I"
+            },
+            {
+              "node_id": "y3-em-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Teevra Hikka",
+              "marks": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Official curriculum Paper I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject_id": "AyUG-RM",
+      "name_en": "Research Methodology and Medical Statistics",
+      "name_hi": "अनुसन्धान पद्धति एवं चिकित्सा सांख्यिकी",
+      "nodes": [
+        {
+          "node_id": "y3-rm-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Paper I",
+          "lecture_hours": 25.0,
+          "non_lecture_hours": 50.0,
+          "status": "structure_ready",
+          "source_locator": "Course summary: Paper I",
+          "children": [
+            {
+              "node_id": "y3-rm-1",
+              "node_type": "topic",
+              "code": "1",
+              "name": "Introduction to Research",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 30.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-2",
+              "node_type": "topic",
+              "code": "2",
+              "name": "Historical developments in research",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-3",
+              "node_type": "topic",
+              "code": "3",
+              "name": "Research Types",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-4",
+              "node_type": "topic",
+              "code": "4",
+              "name": "Research Ethics",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-5",
+              "node_type": "topic",
+              "code": "5",
+              "name": "Research Designs and terminologies",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 8.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-6",
+              "node_type": "topic",
+              "code": "6",
+              "name": "Research process",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 6.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-7",
+              "node_type": "topic",
+              "code": "7",
+              "name": "Different Database, portals and Artificial Intelligence",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-8",
+              "node_type": "topic",
+              "code": "8",
+              "name": "Different Guidelines to report research",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-9",
+              "node_type": "topic",
+              "code": "9",
+              "name": "Intellectual Property Right (IPR)/Patent/TKDL",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-10",
+              "node_type": "topic",
+              "code": "10",
+              "name": "Research Critiquing",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-11",
+              "node_type": "topic",
+              "code": "11",
+              "name": "Introduction to Medical statistics",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 20.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-12",
+              "node_type": "topic",
+              "code": "12",
+              "name": "Data",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-13",
+              "node_type": "topic",
+              "code": "13",
+              "name": "Basic statistical terms",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-14",
+              "node_type": "topic",
+              "code": "14",
+              "name": "Collection and Presentation of Data",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-15",
+              "node_type": "topic",
+              "code": "15",
+              "name": "Measures of Central Tendency",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-16",
+              "node_type": "topic",
+              "code": "16",
+              "name": "Measures of Deviation/Dispersion/Variability",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-17",
+              "node_type": "topic",
+              "code": "17",
+              "name": "Probability",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-18",
+              "node_type": "topic",
+              "code": "18",
+              "name": "Hypothesis and Test of Significance",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-19",
+              "node_type": "topic",
+              "code": "19",
+              "name": "Parametric and non-parametric tests",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-20",
+              "node_type": "topic",
+              "code": "20",
+              "name": "Concept of Co-relation and Regression",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            },
+            {
+              "node_id": "y3-rm-21",
+              "node_type": "topic",
+              "code": "21",
+              "name": "Commonly used Statistically software",
+              "term": 2,
+              "marks": 2.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 2.0,
+              "status": "structure_ready",
+              "source_locator": "Table 2: Contents of Course, Paper 1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

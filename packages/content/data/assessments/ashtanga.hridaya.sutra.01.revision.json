@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.hridaya.sutra.01.revision",
+  "kind": "assessment",
+  "title_hi": "अष्टाङ्गहृदय सूत्रस्थान १ — आयुष्कामीय पुनरावृत्ति",
+  "subject_id": "AyUG-SA1",
+  "chapter_ref": "ashtanga.hridaya.sutra.01",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "questions": [
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q01",
+      "prompt_hi": "आयुष्कामीय अध्याय का मुख्य प्रयोजन क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दीर्घ एवं हितकारी आयु के लिए आयुर्वेद का आदरपूर्वक अध्ययन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल औषध-संग्रह"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल शल्यकर्म"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल नाड़ी परीक्षा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.02"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q02",
+      "prompt_hi": "अष्टाङ्गहृदय को किस प्रकार का ग्रन्थ बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "न अत्यधिक संक्षिप्त न अत्यधिक विस्तृत"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अत्यन्त विस्तृत"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल सूत्र-संग्रह"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल चिकित्सा-ग्रन्थ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.05"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q03",
+      "prompt_hi": "शारीरिक दोष कितने हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तीन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दो"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चार"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "छः"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.07"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q04",
+      "prompt_hi": "नाभि के नीचे मुख्य दोषस्थान किसका बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वात"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पित्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कफ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रजस्"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.08"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q05",
+      "prompt_hi": "वातप्रधानता से कौन-सी अग्नि मानी गई है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "विषम"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मन्द"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "तीक्ष्ण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सम"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.08"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q06",
+      "prompt_hi": "समधातु प्रकृति का क्या स्थान है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्रेष्ठ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "निन्द्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मध्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल द्विदोषज"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q07",
+      "prompt_hi": "वात के प्रमुख गुणों में कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रूक्ष"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्निग्ध"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गुरु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्थिर"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.11"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q08",
+      "prompt_hi": "सात धातुओं में कौन शामिल है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मज्जा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मूत्र"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्वेद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शकृत"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.13"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q09",
+      "prompt_hi": "कौन-से रस वात को शमित करते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मधुर-अम्ल-लवण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तिक्त-कटु-कषाय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल तिक्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल कषाय"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.15"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q10",
+      "prompt_hi": "द्रव्य के तीन प्रकार कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शमन, कोपन, स्वस्थहित"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शोधन, स्वेदन, बस्ति"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मधुर, अम्ल, लवण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "निज, आगन्तु, मानस"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.16"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q11",
+      "prompt_hi": "वीर्य कितने प्रकार का बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दो"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तीन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छः"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बीस"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.17"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q12",
+      "prompt_hi": "रोग का प्रमुख कारण क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दोषवैषम्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल ऋतु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल देश"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल आयु"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.20"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q13",
+      "prompt_hi": "मन के दो दोष कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रजस्-तमस्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वात-पित्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रक्त-मांस"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मेद-मज्जा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.21"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q14",
+      "prompt_hi": "रोगी की त्रिविध परीक्षा क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दर्शन-स्पर्शन-प्रश्न"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रस-वीर्य-विपाक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "देश-काल-प्रकृति"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शोधन-शमन-बृंहण"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.22"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q15",
+      "prompt_hi": "जाङ्गल देश में किस दोष की प्रधानता बताई गई है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वात"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कफ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पित्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रजस्"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.23"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q16",
+      "prompt_hi": "शोधन और शमन किसके दो प्रमुख भेद हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "औषध"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "देश"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रोगाधिष्ठान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्रकृति"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.25"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q17",
+      "prompt_hi": "चिकित्सा के चार पाद कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भिषक्-द्रव्य-उपस्थाता-रोगी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वात-पित्त-कफ-रक्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दर्शन-स्पर्शन-प्रश्न-देश"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रस-गुण-वीर्य-विपाक"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.27"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q18",
+      "prompt_hi": "सुखसाध्य रोग में कौन-सा लक्षण अपेक्षित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नवीन और एकदोषमार्ग"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सर्वमार्गगत"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अरिष्टदर्शन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गतायुषता"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.31"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q19",
+      "prompt_hi": "याप्य रोग किससे नियंत्रित रह सकता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पथ्याभ्यास से"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल शस्त्र से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "किसी उपाय से नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल निद्रा से"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.32"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ashtanga.hridaya.sutra.01.q20",
+      "prompt_hi": "सूत्रस्थान में कुल कितने अध्यायों का संग्रह बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "30"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "20"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "24"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "40"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "refs": [
+        "ashtanga.hridaya.sutra.01.39"
+      ],
+      "points": 1
+    }
+  ]
+}

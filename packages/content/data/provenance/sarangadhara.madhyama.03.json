@@ -1,0 +1,117 @@
+{
+  "content_id": "sarangadhara.madhyama.03",
+  "legacy_path": "content/samhita/sarangadhara/madhyama/chapter-03-phantadikalpana/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "verified",
+    "verse_extent": {
+      "verified": "1-12"
+    },
+    "source_critical_note": "Primary Sanskrit witness is continuous for verses 1-12 in the Wikisource Madhyama Khaṇḍa page. Verses 4-7 are now promoted from pending controlled transcription to verified primary-witness transcription; no reconstruction from commentary was used. BharatKosha Dīpikā and independent witnesses remain source-reconciliation layers.",
+    "key_distinctions": [
+      {
+        "topic": "फाण्ट",
+        "summary": "One pala of coarsely broken drug is treated with hot water in a clay vessel, strained through cloth, and the resulting liquid is taken in two-pala quantity; sugar, honey or jaggery may be added as prescribed."
+      },
+      {
+        "topic": "मन्थ",
+        "summary": "The commentary explicitly distinguishes phāṇṭa from mantha: phāṇṭa uses hot water, while mantha is churned/processed with cold water."
+      },
+      {
+        "topic": "मात्रा",
+        "summary": "The printed commentary explains a two-pala drinking quantity and contrasts water proportions for phāṇṭa, mantha and hima."
+      }
+    ],
+    "formulation_examples": [
+      {
+        "verse": 8,
+        "name": "द्राक्षाफाण्ट",
+        "uses": "तृष्णा, पित्त, दाह, मूर्च्छा और भ्रम के लिए classical indication"
+      },
+      {
+        "verse": 10,
+        "name": "खर्जूरादिमन्थ",
+        "uses": "मद्य-विकारों के लिए classical indication"
+      },
+      {
+        "verse": 11,
+        "name": "मसूरसक्तुमन्थ",
+        "uses": "दोषत्रयजन्य छर्दि के लिए classical indication"
+      },
+      {
+        "verse": 12,
+        "name": "यवसक्तुमन्थ",
+        "uses": "तृष्णा, दाह और रक्तपित्त के लिए classical indication"
+      }
+    ],
+    "topic_map": [
+      {
+        "range": "1-2",
+        "topic": "फाण्ट निर्माण-विधि, मात्रा और प्रक्षेप"
+      },
+      {
+        "range": "3-8",
+        "topic": "फाण्ट के विशिष्ट योग; बृहन्मधूकादि और द्राक्षाफाण्ट"
+      },
+      {
+        "range": "9",
+        "topic": "मन्थ की परिभाषा, विधि और मात्रा"
+      },
+      {
+        "range": "10-12",
+        "topic": "खर्जूरादि, मसूरसक्तु और यवसक्तु मन्थ"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-2",
+        "coverage": "Dīpikā explains hot-water preparation, vessel, filtration and dose."
+      },
+      {
+        "range": "3-8",
+        "coverage": "Dīpikā explains ingredient identity and traditional indications; modern disease equivalents remain attributed commentary."
+      },
+      {
+        "range": "9-12",
+        "coverage": "Dīpikā explicitly distinguishes phāṇṭa and mantha and explains satū preparation in the closing note."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-12",
+      "opening_verses_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_diagnostic_equivalence_not_promoted_to_canonical_fact": true,
+      "one_chapter_one_commit": true,
+      "canonical_full_verse_transcription": "full; controlled primary-witness transcription for verses 1-12",
+      "no_fabricated_missing_verses": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "फाण्ट में जल का स्वरूप कैसा बताया गया है?",
+        "answer": "उष्ण जल"
+      },
+      {
+        "type": "short_answer",
+        "question": "फाण्ट निर्माण की मूल प्रक्रिया और मात्रा समझाइए।"
+      },
+      {
+        "type": "mcq",
+        "question": "मन्थ को अध्याय में किसका भेद कहा गया है?",
+        "answer": "फाण्ट का"
+      },
+      {
+        "type": "short_answer",
+        "question": "फाण्ट और मन्थ में जल के तापमान/प्रक्रिया का मुख्य अंतर लिखिए।"
+      },
+      {
+        "type": "application",
+        "question": "किसी classical formulation के लिए source text, commentary और modern interpretation को अलग-अलग रखने का कारण समझाइए।"
+      }
+    ]
+  }
+}

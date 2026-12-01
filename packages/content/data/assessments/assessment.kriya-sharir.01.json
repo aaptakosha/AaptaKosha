@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "content_id": "assessment.kriya-sharir.01",
+  "kind": "assessment",
+  "title_hi": "क्रियाशरीर — शरीर: अभ्यास प्रश्न",
+  "subject_id": "AyUG-KS",
+  "chapter_ref": "module.kriya-sharir.01",
+  "mode": "chapter_revision",
+  "status": "published",
+  "questions": [
+    {
+      "question_id": "assessment.kriya-sharir.01.q01",
+      "prompt_hi": "निम्नलिखित में कौन शारीरदोष है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सत्त्व"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रजस्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वात"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "तमस्"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "वात शारीरदोष है; सत्त्व, रजस् और तमस् त्रिगुण के अन्तर्गत आते हैं।",
+      "refs": [
+        "module.kriya-sharir.01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "assessment.kriya-sharir.01.q02",
+      "prompt_hi": "प्रधान मानसदोष कौन से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वात-पित्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रजस्-तमस्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सत्त्व-रजस्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पित्त-कफ"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "आयुर्वेद में रजस् और तमस् को प्रधान मानसदोष माना जाता है।",
+      "refs": [
+        "module.kriya-sharir.01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "assessment.kriya-sharir.01.q03",
+      "prompt_hi": "वात का महाभूत-सम्बन्ध कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्नि + जल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जल + पृथ्वी"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आकाश + वायु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पृथ्वी + अग्नि"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "आकाश और वायु के संयोग से वात का सम्बन्ध बताया जाता है।",
+      "refs": [
+        "module.kriya-sharir.01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "assessment.kriya-sharir.01.q04",
+      "prompt_hi": "पञ्चमहाभूतों में कौन सम्मिलित नहीं है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आकाश"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वायु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पृथ्वी"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "मन पञ्चमहाभूतों में नहीं है।",
+      "refs": [
+        "module.kriya-sharir.01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "assessment.kriya-sharir.01.q05",
+      "prompt_hi": "निम्न में सही कथन कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रजस् = पित्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तमस् = कफ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "त्रिगुण और त्रिदोष एक ही वर्गीकरण हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पञ्चमहाभूत आधुनिक रासायनिक तत्व हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "त्रिगुण और त्रिदोष भिन्न किन्तु परस्पर सम्बन्धित आयुर्वेदीय वर्गीकरण हैं।",
+      "refs": [
+        "module.kriya-sharir.01"
+      ],
+      "points": 1
+    }
+  ]
+}

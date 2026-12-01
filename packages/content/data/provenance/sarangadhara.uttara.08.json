@@ -1,0 +1,116 @@
+{
+  "content_id": "sarangadhara.uttara.08",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-08-nasyavidhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-63",
+      "primary_online_witness": "1-63",
+      "independent_witness": "1-63",
+      "discrepancy_note": "No numbering discrepancy found in the checked primary and independent witnesses; chapter closes at v63."
+    },
+    "source_reconciliation": {
+      "finding": "The controlled Sanskrit witness presents a continuous Chapter 8 from v1 through v63, followed immediately by the colophon and Chapter 9. Sanskrit Wikisource independently confirms the same chapter identity and closing extent.",
+      "resolution": "Canonical layer follows the controlled witness v1-63. No numbering gap was found in the checked witnesses.",
+      "commentary_note": "Dīpikā explanations and interpretive cross-references remain in the commentary/learning layer and are not merged into canonical Sanskrit.",
+      "safety_note": "This chapter contains classical nasal-administration descriptions, quantities, formulations, indications, contraindications and procedural details. It is historical/classical BAMS source material, not modern procedural or self-treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-6",
+        "topic": "नस्य की निरुक्ति, भेद, काल और अर्ह-अनर्ह अवस्थाएँ"
+      },
+      {
+        "range": "7-17",
+        "topic": "विरेचन नस्य, मात्रा, अवपीड एवं प्रधमन तथा उनकी पात्रता"
+      },
+      {
+        "range": "18-23",
+        "topic": "अवपीड-प्रधमन के चयनित पारंपरिक योग"
+      },
+      {
+        "range": "24-37",
+        "topic": "बृंहण नस्य, मर्श, मात्रा, उपयोग और स्नेह-व्यवस्था"
+      },
+      {
+        "range": "38-46",
+        "topic": "प्रतिमर्श नस्य, बिन्दुमात्रा, चौदह समय और पारंपरिक उपयोग"
+      },
+      {
+        "range": "47-56",
+        "topic": "नस्यग्रहण की शास्त्रीय व्यवस्था, धारण और पश्चात्कर्म"
+      },
+      {
+        "range": "57-62",
+        "topic": "सम्यक्, हीन, अति-शुद्धि तथा अतिस्निग्धता के लक्षण और शास्त्रीय उपाय"
+      },
+      {
+        "range": "63",
+        "topic": "पञ्चकर्म के नाम"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-17",
+        "coverage": "Dīpikā explains terminology, timing, dose language, contraindication wording and the classical distinctions among virecana, avapīḍa and pradhamana nasya."
+      },
+      {
+        "range": "18-37",
+        "coverage": "Dīpikā explains named formulations, bṛṃhaṇa-nasya, marśa/ pratimarśa terminology and traditional dose interpretation."
+      },
+      {
+        "range": "38-46",
+        "coverage": "Dīpikā explains bindu-based dose terminology and the traditional fourteen times for pratimarśa."
+      },
+      {
+        "range": "47-56",
+        "coverage": "Dīpikā explains the classical setting, administration sequence, retention and post-nasya regimen."
+      },
+      {
+        "range": "57-63",
+        "coverage": "Dīpikā explains the three outcome categories, their signs, traditional responses and the concluding pañcakarma enumeration."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-63",
+      "primary_online_extent_verified": "1-63",
+      "independent_witness_extent_verified": "1-63",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled online witness 1-63",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "नस्य के दो मुख्य भेद कौन-से बताए गए हैं?",
+        "answer": "रेचन और स्नेहन"
+      },
+      {
+        "type": "short_answer",
+        "question": "अवपीड और प्रधमन नस्य के स्वरूप का शास्त्रीय अंतर लिखिए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "मर्श और प्रतिमर्श नस्य में मात्रा तथा प्रयोग-समय के संदर्भ में क्या भेद बताया गया है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "नस्य के पारंपरिक procedural वर्णन को canonical Sanskrit और Dīpikā commentary की अलग layers में रखना क्यों आवश्यक है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "इस अध्याय की मात्रा और प्रशासन-विधि को आधुनिक self-treatment protocol में बदलना शैक्षिक रूप से क्यों अनुचित होगा?"
+      }
+    ]
+  }
+}

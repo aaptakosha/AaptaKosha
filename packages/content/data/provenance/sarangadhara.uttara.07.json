@@ -1,0 +1,100 @@
+{
+  "content_id": "sarangadhara.uttara.07",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-07-uttarabastividhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "source_reconciled",
+    "verse_extent": {
+      "verified": "1-15",
+      "primary_online_witness": "1-15",
+      "independent_witness": "1-15",
+      "discrepancy_note": "No numbering discrepancy found in the checked primary and independent witnesses; chapter closes at v15."
+    },
+    "source_reconciliation": {
+      "finding": "The controlled online Sanskrit witness gives a continuous 15-verse Chapter 7 and its colophon; BharatKosha identifies the printed chapter as सप्तमोऽध्यायः उत्तरवस्तिविधिः and shows its close immediately before Chapter 8 Nasyavidhi. The independent online witness likewise ends with the Chapter 7 colophon.",
+      "resolution": "Canonical layer follows v1-15. No numbering discrepancy or missing verse was found in the checked witnesses.",
+      "commentary_note": "Dīpikā explanations are kept in the commentary/learning layer and are not merged into canonical Sanskrit.",
+      "safety_note": "This chapter contains classical descriptions of uttarabasti, including anatomical-route terminology, apparatus dimensions, quantities and traditional indications. It is historical/classical BAMS source material, not modern procedural or self-treatment guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-2",
+        "topic": "उत्तरबस्ति का स्वरूप, नेत्र और पारंपरिक स्नेहमात्रा"
+      },
+      {
+        "range": "3-5",
+        "topic": "पुरुषों में उत्तरबस्ति का शास्त्रीय वर्णन"
+      },
+      {
+        "range": "6-9",
+        "topic": "स्त्रियों और बालों के लिए पारंपरिक नेत्र तथा मात्राविधान"
+      },
+      {
+        "range": "10-12",
+        "topic": "स्त्री-उत्तरबस्ति, पुनर्बस्ति/शोधन और फलवर्त्ति का वर्णन"
+      },
+      {
+        "range": "13-14",
+        "topic": "पारंपरिक फल और उत्तरबस्ति के सम्यग्योग-व्यापद का संकेत"
+      },
+      {
+        "range": "15",
+        "topic": "फलवर्त्ति का स्वरूप"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-5",
+        "coverage": "Dīpikā explains the term uttarabasti, the classical instrument description, quantity terminology and the textual sequence for the male route."
+      },
+      {
+        "range": "6-12",
+        "coverage": "Dīpikā explains the traditional female/paediatric route descriptions, quantities, and associated textual options."
+      },
+      {
+        "range": "13-15",
+        "coverage": "Dīpikā explains the traditional indications, contraindication wording, and the definition of phalavartti."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-15",
+      "primary_online_extent_verified": "1-15",
+      "independent_witness_extent_verified": "1-15",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "numbering_gaps_preserved": true,
+      "canonical_full_verse_transcription": "complete for controlled online witness 1-15",
+      "no_fabricated_missing_verses": true,
+      "commentary_separated_from_canonical_layer": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "उत्तरबस्ति-अध्याय कितने श्लोकों पर समाप्त होता है?",
+        "answer": "15"
+      },
+      {
+        "type": "short_answer",
+        "question": "उत्तरबस्ति के पारंपरिक नेत्र और स्नेहमात्रा का शास्त्रीय वर्णन संक्षेप में लिखिए।"
+      },
+      {
+        "type": "short_answer",
+        "question": "अध्याय में स्त्री एवं बाल उत्तरबस्ति के लिए किन अलग-अलग मापों का वर्णन मिलता है?"
+      },
+      {
+        "type": "source_criticism",
+        "question": "उत्तरबस्ति के canonical Sanskrit और Dīpikā की व्याख्या को अलग-अलग layers में रखने का महत्व समझाइए।"
+      },
+      {
+        "type": "source_criticism",
+        "question": "अध्याय की procedural सामग्री को आधुनिक self-treatment instruction में बदलना शैक्षिक रूप से क्यों अनुचित होगा?"
+      }
+    ]
+  }
+}

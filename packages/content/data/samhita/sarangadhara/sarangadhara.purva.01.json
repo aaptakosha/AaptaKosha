@@ -1,0 +1,567 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.purva.01",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "purva",
+  "section_title_hi": "पूर्वखण्ड",
+  "chapter_no": 1,
+  "title_hi": "परिभाषाकथनम्",
+  "title_sa": "परिभाषाकथनम्",
+  "title_en": "Paribhāṣākathanam",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
+      "role": "canonical Sanskrit sequence"
+    },
+    {
+      "name": "BharatKosha, Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary, pp. 37–53",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/adhyay/४-शार्ङ्गधरसंहिता-पूर्वखण्डे",
+      "role": "printed Sanskrit and published Hindi commentary context"
+    },
+    {
+      "name": "TransLiteral",
+      "url": "https://www.transliteral.org/pages/z210314210333/view",
+      "role": "secondary sequence cross-check"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.purva.01.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "ग्रन्थ-परिचय एवं संरचना",
+      "range": "1-13",
+      "verse_ids": [
+        "sarangadhara.purva.01.1",
+        "sarangadhara.purva.01.2",
+        "sarangadhara.purva.01.3",
+        "sarangadhara.purva.01.4",
+        "sarangadhara.purva.01.5",
+        "sarangadhara.purva.01.6",
+        "sarangadhara.purva.01.7",
+        "sarangadhara.purva.01.8",
+        "sarangadhara.purva.01.9",
+        "sarangadhara.purva.01.10",
+        "sarangadhara.purva.01.11",
+        "sarangadhara.purva.01.12",
+        "sarangadhara.purva.01.13"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.01.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "मान-परिभाषा एवं मान-क्रम",
+      "range": "14-35",
+      "verse_ids": [
+        "sarangadhara.purva.01.14",
+        "sarangadhara.purva.01.15",
+        "sarangadhara.purva.01.16",
+        "sarangadhara.purva.01.17",
+        "sarangadhara.purva.01.18",
+        "sarangadhara.purva.01.19",
+        "sarangadhara.purva.01.20",
+        "sarangadhara.purva.01.21",
+        "sarangadhara.purva.01.22",
+        "sarangadhara.purva.01.23",
+        "sarangadhara.purva.01.24",
+        "sarangadhara.purva.01.25",
+        "sarangadhara.purva.01.26",
+        "sarangadhara.purva.01.27",
+        "sarangadhara.purva.01.28",
+        "sarangadhara.purva.01.29",
+        "sarangadhara.purva.01.30",
+        "sarangadhara.purva.01.31",
+        "sarangadhara.purva.01.32",
+        "sarangadhara.purva.01.33",
+        "sarangadhara.purva.01.34",
+        "sarangadhara.purva.01.35"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.01.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "योग, मात्रा एवं कालिङ्ग-मागध मान",
+      "range": "36-43",
+      "verse_ids": [
+        "sarangadhara.purva.01.36",
+        "sarangadhara.purva.01.37",
+        "sarangadhara.purva.01.38",
+        "sarangadhara.purva.01.39",
+        "sarangadhara.purva.01.40",
+        "sarangadhara.purva.01.41",
+        "sarangadhara.purva.01.42",
+        "sarangadhara.purva.01.43"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.01.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "औषध-प्रयोग, अनुक्तावस्था एवं काल-नियम",
+      "range": "44-53",
+      "verse_ids": [
+        "sarangadhara.purva.01.44",
+        "sarangadhara.purva.01.45",
+        "sarangadhara.purva.01.46",
+        "sarangadhara.purva.01.47",
+        "sarangadhara.purva.01.48",
+        "sarangadhara.purva.01.49",
+        "sarangadhara.purva.01.50",
+        "sarangadhara.purva.01.51",
+        "sarangadhara.purva.01.52",
+        "sarangadhara.purva.01.53"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.01.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "युक्तायुक्त द्रव्य, संग्रह-विधि एवं ग्राह्य अवयव",
+      "range": "54-61",
+      "verse_ids": [
+        "sarangadhara.purva.01.54",
+        "sarangadhara.purva.01.55",
+        "sarangadhara.purva.01.56",
+        "sarangadhara.purva.01.57",
+        "sarangadhara.purva.01.58",
+        "sarangadhara.purva.01.59",
+        "sarangadhara.purva.01.60",
+        "sarangadhara.purva.01.61"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.purva.01.h1",
+      "label": "",
+      "kind": "prose",
+      "sanskrit": "पूर्वखण्डे प्रथमोऽध्यायः"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "मङ्गलाचरणम्\nश्रियं स दद्याद्भवतां पुरारिर्यदङ्गतेजःप्रसरे भवानी । विराजते निर्मलचन्द्रिकायां महौषधीव ज्वलिता हिमाद्रौ ॥ १ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "प्रसिद्धयोगा मुनिभिः प्रयुक्ताश्चिकित्सकैर्ये बहुशोऽनुभूताः । विधीयते शार्ङ्गधरेण तेषां सुसंग्रहः सज्जनरञ्जनाय ॥ २ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "हेत्वादिरूपाकृतिसात्म्यजातिभेदैः समीक्ष्यातुरसर्वरोगान् । चिकित्सितं कर्षणबृंहणाख्यं कुर्वीत वैद्यो विधिवत्सुयोगः ॥ ३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "दिव्यौषधीनां बहवः प्रभेदा वृन्दारकाणामिव विस्फुरन्ति । ज्ञात्वेति संदेहमपास्य धीरैः संभावनीया विविधप्रभावाः ॥ ४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "स्वाभाविकागन्तुककायिकान्तरा रोगा भवेयुः किल कर्मदोषजाः । तच्छेदनार्थं दुरितापहारिणः श्रेयोमयान्योगवरान्नियोजयेत् ॥ ५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "प्रयोगानागमात्सिद्धान्प्रत्यक्षादनुमानतः । सर्वलोकहितार्थाय वक्ष्याम्यनतिविस्तरात् ॥ ६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "प्रथमं परिभाषा स्याद्भैषज्याख्यानकं तथा । नाडीपरीक्षाऽदिविधिस्ततोदीपनपाचनम् ॥ ७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "ततः कलाऽदिकाख्यानमाहारादिगतिस्तथा । रोगाणां गणना चैव पूर्वखण्डोऽयमीरितः ॥ ८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "स्वरसः क्वाथफाण्टौ च हिमः कल्कश्च चूर्णकम् । तथैव गुटिकालेहौ स्नेहाः संधानमेव च ॥ ९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "स्नेहपानं स्वेदविधिर्वमनं च विरेचनम् । ततस्तु स्नेहबस्तिः स्यात्ततश्चापि निरूहणम् ॥ १० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "ततश्चाप्युत्तरो बस्तिस्ततो नस्यविधिर्मतः । धूमपानविधिश्चैव गण्डूषादिविधिस्तथा ॥ ११ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "लेपादीनां विधिः ख्यातस्तथा शोणितविस्रुतिः । नेत्रकर्मप्रकारश्च खण्डः स्यादुत्तरस्त्वयम् ॥ १२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "द्वात्रिंशत्संमिताध्याययुक्तेयं संहिता स्मृता । षड्विंशतिशतान्यत्र श्लोकानां गणितानि च ॥ १३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "न मानेन विना युक्तिर्द्रव्याणां जायते क्वचित् । अतः प्रयोगकार्यार्थं मानमत्रोच्यते मया ॥ १४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "त्रसरेणुर्बुधैः प्रोक्तस्त्रिंशता परमाणुभिः । त्रसरेणुस्तु पर्यायनाम्ना वंशी निगद्यते ॥ १५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "जालान्तरगते भानौ यत्सूक्ष्मं दृश्यते रजः । तस्य त्रिंशत्तमो भागः परमाणुः स कथ्यते ॥ १६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "जालान्तरगतैः सूर्यकरेर्वंशी विलोक्यते ॥ १७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "षड्वंशीभिर्मरीचिः स्यात्ताभिः षड्भिस्तु राजिका । तिसृभी राजिकाभिश्च सर्षपः प्रोच्यते बुधैः ॥ १८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "यवोऽष्टसर्षपैः प्रोक्तो गुञ्जा स्यात्तच्चतुष्टयम् । षड्भिस्तु रक्तिकाभिः स्यान्माषको हेमधान्यकौ ॥ १९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "माषैश्चतुर्भिः शाणः स्याद्धरणः स निगद्यते । टङ्कः स एव कथितस्तद्द्वयं कोल उच्यते । क्षुद्रको वटकश्चैव द्रङ्क्षणः स निगद्यते ॥ २० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "कोलद्वयं च कर्षः स्यात्स प्रोक्तः पाणिमानिका ॥ २१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "अक्षं पिचुः पाणितलं किञ्चित्पाणिश्च तिन्दुकम् । विडालपदकं चैव तथा षोडशिका मता ॥ २२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "करमध्यो हंसपदं सुवर्णं कवलग्रहः । उदुम्बरं च पर्यायैः कर्ष एव निगद्यते ॥ २३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "स्यात्कर्षाभ्यामर्द्धपलं शुक्तिरष्टमिका तथा । शुक्तिभ्यां च पलं ज्ञेयं मुष्टिराम्रं चतुर्थिका । प्रकुञ्चः षोडशी बिल्वं पलमेवात्र कीर्त्यते ॥ २४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "पलाभ्यां प्रसृतिर्ज्ञेया प्रसृतिश्च निगद्यते । प्रसृतिभ्यामञ्जलिः स्यात्कुडवोऽर्द्धशरावकः ॥ २५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "अष्टमानं च स ज्ञेयः कुडवाभ्यां च मानिका । शरावोऽष्टपलं तद्वज्ज्ञेयमत्र विचक्षणैः ॥ २६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "शरावाभ्यां भवेत्प्रस्थश्चतुः प्रस्थैस्तथाऽढकम् । भाजनं कंसपात्रं च चतुःषष्टिपलं च तत् ॥ २७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "चतुर्भिराढकैर्द्रोणः कलशो नल्वणार्मणौ । उन्मानश्च घटो राशिर्द्रोणपर्यायसंज्ञकाः ॥ २८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "द्रोणाभ्यां शूर्पकुम्भौ च चतुःषष्टिशरावकः । शूर्पाभ्यां च भवेद् द्रोणी वाही गोणी च सा स्मृता ॥ २९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "द्रोणीचतुष्टयं खारी कथिता सूक्ष्मबुद्धिभिः । चतुःसहस्रपलिका षण्णवत्यधिका च सा ॥ ३० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "पलानां द्विसहस्त्रं च भार एकः प्रकीर्त्तितः । तुला पलशतं ज्ञेया सर्वत्रैवैष निश्चयः ॥ ३१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "माषटङ्काक्षबिल्वानि कुडवः प्रस्थमाढकम् । राशिर्गोणीः खारिकेति यथोत्तरचतुर्गुणाः ॥ ३२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "गुज्जाऽदिमानमारभ्य यावत्स्यात्कुडवस्थितिः । द्रवार्द्रशुष्कद्रव्याणां तावन्मानं समं मतम् ॥ ३३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "प्रस्थादिमानमारभ्य द्विगुणं तद्द्रवार्द्रयोः । मानं तथा तुलायास्तु द्विगुणं न क्वचित्स्मृतम् ॥ ३४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "मृद्वृक्षवेणुलोहादेर्भाण्डं यच्चतुरङ्गुलम् । विस्तीर्णं च तथोच्चं च तन्मानं कुडवं वदेत् ॥ ३५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "यदौषधं तु प्रथमं यस्य योगस्य कथ्यते । तन्नाम्नैव स योगो हि कथ्यतेऽत्र विनिश्चयः ॥ ३६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.37",
+      "label": "37",
+      "kind": "verse",
+      "sanskrit": "स्थितिर्नास्त्येव मात्रायाः कालमग्निं वयो बलम् । प्रकृतिं दोषदेशौ च दृष्ट्वा मात्रां प्रकल्पयेत् ॥ ३७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.38",
+      "label": "38",
+      "kind": "verse",
+      "sanskrit": "यतो मन्दाग्नयो ह्रस्वा हीनसत्त्वा नराः कलौ । अतस्तु मात्रा तद्योग्या प्रोच्यते सुज्ञसंमता ॥ ३८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.39",
+      "label": "39",
+      "kind": "verse",
+      "sanskrit": "यवो द्वादशभिर्गौरसर्षपैः प्रोच्यते बुधैः ॥ ३९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.40",
+      "label": "40",
+      "kind": "verse",
+      "sanskrit": "यवद्वयेन गुञ्जा स्यात्त्रिगुञ्जो वल्ल उच्यते । माषो गुञ्जाभिरष्टाभिः सप्तभिर्वा भवेत्क्वचित् ॥ ४० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.41",
+      "label": "41",
+      "kind": "verse",
+      "sanskrit": "स्याच्चतुर्माषकः शाणः स निष्कष्टङ्क एव च । गद्याणो माषकैः षड्भिः कर्षः स्याद्दशमाषकः ॥ ४१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.42",
+      "label": "42",
+      "kind": "verse",
+      "sanskrit": "चतुःकर्षैः पलं प्रोक्तं दशशाणमितं बुधैः । चतुष्पलैश्च कुडवं प्रस्थाद्याः पूर्ववन्मताः ॥ ४२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.43",
+      "label": "43",
+      "kind": "verse",
+      "sanskrit": "कालिङ्गं मागधं चैव द्विविधं मानमुच्यते । कालिङ्गान्मागधं श्रेष्ठं मानं मानविदो विदुः ॥ ४३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.44",
+      "label": "44",
+      "kind": "verse",
+      "sanskrit": "नवान्येव हि योज्यानि द्रव्याण्यखिलकर्मसु । विना विडङ्गकृष्णाभ्यां गुडधान्याज्यमाक्षिकैः ॥ ४४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.45",
+      "label": "45",
+      "kind": "verse",
+      "sanskrit": "गुडूची कुटजो वासा कूष्माण्डश्च शतावरी । अश्वगन्धा सहचरी शतपुष्पा प्रसारिणी ॥ ४५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.46",
+      "label": "46",
+      "kind": "verse",
+      "sanskrit": "प्रयोक्तव्या सदैवार्द्रा द्विगुणा नैव कारयेत् ॥ ४६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.47",
+      "label": "47",
+      "kind": "verse",
+      "sanskrit": "शुष्कं नवीनं यद् द्रव्यं योज्यं सकलकर्मसु । आर्द्रं च द्विगुणं युंज्यादेष सर्वत्र निश्चयः ॥ ४७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.48",
+      "label": "48",
+      "kind": "verse",
+      "sanskrit": "कालेऽनुक्ते प्रभातं स्यादङ्गेऽनुक्ते जटा भवेत् । भागेऽनुक्ते तु साम्यं स्यात्पात्रेऽनुक्ते च मृण्मयम् । द्रवेऽनुक्ते जलं ग्राह्यं तैलेऽनुक्ते तिलोद्भवम् ॥ ४८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.49",
+      "label": "49",
+      "kind": "verse",
+      "sanskrit": "एकमप्यौषधं योगे यस्मिन्यत्पुनरुच्यते । मानतो द्विगुणं प्रोक्तं तद् द्रव्यं तत्त्वदर्शिभिः ॥ ४९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.50",
+      "label": "50",
+      "kind": "verse",
+      "sanskrit": "चूर्णस्नेहासवा लेहाः प्रायशश्चन्दनान्विताः । कषायलेपयोः प्रायो युज्यते रक्तचन्दनम् ॥ ५० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.51",
+      "label": "51",
+      "kind": "verse",
+      "sanskrit": "गुणहीनं भवेद्वर्षादूर्ध्वं तद्रूपमौषधम् । मासद्वयात्तथा चूर्णं हीनवीर्यत्वमाप्नुयात् ॥ ५१ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.52",
+      "label": "52",
+      "kind": "verse",
+      "sanskrit": "हीनत्वं गुटिकालेहौ लभेते वत्सरात्परम् । हीनाः स्युर्घृततैलाद्याश्चतुर्मासाधिकात्तथा ॥ ५२ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.53",
+      "label": "53",
+      "kind": "verse",
+      "sanskrit": "ओषध्यो लघुपाकाः स्युर्निर्वीर्या वत्सरात्परम् । पुराणाः स्युर्गुणैर्युक्ता आसवा धातवो रसाः ॥ ५३ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.54",
+      "label": "54",
+      "kind": "verse",
+      "sanskrit": "व्याधेरयुक्तं यद् द्रव्यं गणोक्तमपि तत्त्यजेत् । अनुक्तमपि यद्युक्तं योजयेत्तत्र तद् बुधः ॥ ५४ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.55",
+      "label": "55",
+      "kind": "verse",
+      "sanskrit": "आग्नेया विन्ध्यशैलाद्याः सौम्यो हिमगिरिर्मतः । अतस्तदौषधानि स्युरनुरूपाणि हेतुभिः । अन्येष्वपि प्ररोहन्ति वनेषूपवनेषु च ॥ ५५ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.56",
+      "label": "56",
+      "kind": "verse",
+      "sanskrit": "गृह्णीयात्तानि सुमनाः शुचिः प्रातः सुवासरे ॥ ५६ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.57",
+      "label": "57",
+      "kind": "verse",
+      "sanskrit": "आदित्यसंमुखो मौनी नमस्कृत्य शिवं हृदि । साधारणधराद्रव्यं गृह्णीयादुत्तराश्रितम् ॥ ५७ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.58",
+      "label": "58",
+      "kind": "verse",
+      "sanskrit": "वल्मीककुत्सितानूपश्मशानोषरमार्गजाः । जन्तुवह्निहिमव्याप्ता नौषध्यः कार्यसिद्धिदाः ॥ ५८ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.59",
+      "label": "59",
+      "kind": "verse",
+      "sanskrit": "शरद्यखिलकार्यार्थं ग्राह्यं सरसमौषधम् । विरेकवमनार्थं च वसन्तान्ते समाहरेत् ॥ ५९ ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.60",
+      "label": "60",
+      "kind": "verse",
+      "sanskrit": "अतिस्थूलजटा याः स्युस्तासां ग्राह्यास्त्वचो बुधैः । गृह्णीयात्सूक्ष्ममूलानि सकलान्यपि बुद्धिमान् ॥ ६० ॥"
+    },
+    {
+      "verse_id": "sarangadhara.purva.01.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "न्यग्रोधादेस्त्वचो ग्राह्याः सारः स्याद्वीजकादितः । तालीसादेश्च पत्राणि फलं स्यात्त्रिफलादितः । धातक्यादेश्च पुष्पाणि स्नुह्यादेः क्षीरमाहरेत् ॥ ६१ ॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-6",
+      "kind": "anuvad",
+      "text_hi": "मंगलाचरण के बाद ग्रन्थकार पूर्वप्रसिद्ध और चिकित्सकों द्वारा अनुभूत योगों को व्यवस्थित करने तथा लोकहित के लिए शास्त्रीय ज्ञान प्रस्तुत करने का उद्देश्य बताते हैं। रोगों के परीक्षण के बाद उचित चिकित्सा करने का निर्देश भी आरम्भ में दिया गया है।"
+    },
+    {
+      "range": "7-13",
+      "kind": "anuvad",
+      "text_hi": "पूर्वखण्ड, मध्यमखण्ड और उत्तरखण्ड के अध्यायों का क्रम बताया गया है। संहिता में 32 अध्याय बताए गए हैं और पाठ 2600 श्लोकों की परम्परागत संख्या देता है।"
+    },
+    {
+      "range": "14-18",
+      "kind": "anuvad",
+      "text_hi": "औषध-प्रयोग में मान के आवश्यक होने का प्रतिपादन करते हुए परमाणु से त्रसरेणु/वंशी, मरीचि, राजिका और सर्षप तक सूक्ष्म मानों का क्रम दिया गया है।"
+    },
+    {
+      "range": "19-32",
+      "kind": "anuvad",
+      "text_hi": "यव, गुंजा, माष, शाण, टंक, कोल, कर्ष, पल, प्रसृति, अंजलि, कुडव, मानिका, शराव, प्रस्थ, आढक, द्रोण, द्रोणी, खारी, भार और तुला आदि मानों की क्रमिक परिभाषाएँ दी गई हैं।"
+    },
+    {
+      "range": "33-35",
+      "kind": "anuvad",
+      "text_hi": "जहाँ मान स्पष्ट न हो वहाँ द्रव, आर्द्र और शुष्क द्रव्य के लिए मान-नियम तथा कुछ मानों में आर्द्र/द्रव द्रव्य के द्विगुण ग्रहण का नियम बताया गया है। कुडव पात्र की परिभाषा भी दी गई है।"
+    },
+    {
+      "range": "36-43",
+      "kind": "anuvad",
+      "text_hi": "योग-नामकरण और मात्रा-निर्धारण की परिभाषाएँ दी गई हैं। मात्रा को काल, अग्नि, आयु, बल, प्रकृति, दोष और देश के अनुसार निर्धारित करना है। कालिङ्ग और मागध मान का भेद भी बताया गया है।"
+    },
+    {
+      "range": "44-47",
+      "kind": "anuvad",
+      "text_hi": "सामान्यतः नवीन द्रव्यों के प्रयोग और कुछ निर्दिष्ट अपवादों का वर्णन है। कुछ द्रव्यों के आर्द्र रूप तथा आर्द्र द्रव्य के द्विगुण ग्रहण के नियम दिए गए हैं।"
+    },
+    {
+      "range": "48-50",
+      "kind": "anuvad",
+      "text_hi": "समय, अंग, भाग, पात्र, द्रव और तैल के अनुक्त रहने पर सामान्य विकल्प बताए गए हैं। योग में किसी द्रव्य के पुनरुल्लेख पर मात्रा-द्विगुण का नियम तथा चन्दन के प्रयोग का भेद दिया गया है।"
+    },
+    {
+      "range": "51-53",
+      "kind": "anuvad",
+      "text_hi": "विभिन्न औषध-रूपों में समय के साथ गुण या वीर्य के क्षय का वर्णन है; आसव, धातु और रस के पुराने होने के संबंध में अलग परम्परागत नियम भी दिया गया है।"
+    },
+    {
+      "range": "54-58",
+      "kind": "anuvad",
+      "text_hi": "द्रव्य-चयन रोगानुकूल होना चाहिए। देश के अनुसार द्रव्य-गुण में भेद माना गया है। संग्रह के समय स्वच्छता, उचित समय और दूषित/अनुपयुक्त स्थानों से द्रव्य त्यागने का निर्देश है।"
+    },
+    {
+      "range": "59-61",
+      "kind": "anuvad",
+      "text_hi": "विभिन्न चिकित्सकीय कार्यों के अनुसार ऋतु-विशेष में औषध-संग्रह बताया गया है। अनुक्त अवयव की स्थिति में जड़, त्वचा, सार, पत्र, फल, पुष्प और क्षीर आदि के सामान्य ग्रहण-नियम दिए गए हैं।"
+    }
+  ],
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायां पूर्वखण्डे परिभाषाकथनं नाम प्रथमोऽध्यायः"
+}

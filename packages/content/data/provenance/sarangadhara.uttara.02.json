@@ -1,0 +1,123 @@
+{
+  "content_id": "sarangadhara.uttara.02",
+  "legacy_path": "content/samhita/sarangadhara/uttara/chapter-02-svedavidhi/chapter.json",
+  "legacy_fields": {
+    "canonical_status": "verified",
+    "verse_extent": {
+      "verified": "1-35",
+      "primary_online_witness": "1-35",
+      "printed_dipika_witness": "1-35"
+    },
+    "source_reconciliation": {
+      "finding": "Wikisource presents a continuous 35-verse Svedavidhi chapter followed by the colophon. BharatKosha's Dīpikā page confirms the same chapter and explains its opening classification, indications and procedural distinctions.",
+      "key_points": [
+        "Four principal sweda classes: tāpa, ūṣma, upanāha and drava.",
+        "Swedana intensity is described in relation to patient strength, disease strength and season.",
+        "The chapter distinguishes persons to be swedana-treated before, both before and after, and after specified procedures.",
+        "It describes contraindications, mild swedana areas, signs of excessive swedana, and the four named modalities.",
+        "The chapter closes with signs for stopping swedana and post-swedana regimen."
+      ],
+      "commentary_note": "Dīpikā explanations and modern educational interpretation remain separate from the canonical Sanskrit layer.",
+      "safety_note": "This chapter contains classical therapeutic procedures, heating methods and treatment-selection rules. It is preserved for historical/classical BAMS education and should not be treated as modern unsupervised procedural guidance."
+    },
+    "topic_map": [
+      {
+        "range": "1-5",
+        "topic": "स्वेद के चार भेद, दोषानुसार प्रयोग और स्वेद की तीव्रता"
+      },
+      {
+        "range": "6-11",
+        "topic": "पूर्व/उभयतः/पश्चात् स्वेद्य, स्वेदकाल, फल और सुरक्षा"
+      },
+      {
+        "range": "12-15",
+        "topic": "स्वेदानर्ह व्यक्ति, मृदुस्वेद और अतिस्वेद के लक्षण"
+      },
+      {
+        "range": "16-21",
+        "topic": "ताप एवं ऊष्म स्वेद के पारंपरिक प्रकार"
+      },
+      {
+        "range": "22-27",
+        "topic": "उपनाह तथा महाशाल्वण स्वेद"
+      },
+      {
+        "range": "28-33",
+        "topic": "द्रवस्वेद, अवगाहन और स्नेहावगाहन"
+      },
+      {
+        "range": "34-35",
+        "topic": "स्वेदन रोकने के लक्षण और स्वेदनानन्तर आचार"
+      }
+    ],
+    "commentary_mapping": [
+      {
+        "range": "1-5",
+        "coverage": "Dīpikā explains the four sweda categories, dosha-oriented use and strength-based intensity."
+      },
+      {
+        "range": "6-11",
+        "coverage": "Dīpikā explains sequencing around nasya, basti, śodhana and surgical contexts and the protective measures."
+      },
+      {
+        "range": "12-15",
+        "coverage": "Dīpikā explains the traditional contraindications, mild-swedana areas and complications of excessive swedana."
+      },
+      {
+        "range": "16-21",
+        "coverage": "Dīpikā gives explanatory context for tāpa and ūṣma procedures."
+      },
+      {
+        "range": "22-27",
+        "coverage": "Dīpikā explains upanāha and the Mahāśālvaṇa ingredient group."
+      },
+      {
+        "range": "28-33",
+        "coverage": "Dīpikā explains drava-swedana, avagāhana and the traditional rationale for snehā-svedana."
+      },
+      {
+        "range": "34-35",
+        "coverage": "Dīpikā explains stopping criteria and post-swedana care."
+      }
+    ],
+    "quality_gates": {
+      "chapter_identity_verified": true,
+      "verse_extent_verified": "1-35",
+      "opening_verse_verified": true,
+      "closing_verse_verified": true,
+      "colophon_verified": true,
+      "cross_source_checked": true,
+      "canonical_full_verse_transcription": "complete for primary online witness 1-35",
+      "commentary_separated_from_canonical_layer": true,
+      "no_fabricated_missing_verses": true,
+      "modern_procedural_equivalence_not_promoted_to_canonical_fact": true,
+      "safety_note_present": true,
+      "one_chapter_one_commit": true
+    },
+    "sanskrit_layer_used": "canonical_sanskrit",
+    "legacy_assessments": [
+      {
+        "type": "mcq",
+        "question": "स्वेद के चार मुख्य भेद कौन-से बताए गए हैं?",
+        "answer": "ताप, ऊष्म, उपनाह और द्रव"
+      },
+      {
+        "type": "short_answer",
+        "question": "रोगी-बल, रोग-बल और ऋतु के आधार पर स्वेदन की तीव्रता कैसे निर्धारित की गई है?"
+      },
+      {
+        "type": "short_answer",
+        "question": "स्वेदानर्ह अवस्थाओं और मृदुस्वेद की आवश्यकता वाले क्षेत्रों का सार लिखिए।"
+      },
+      {
+        "type": "mcq",
+        "question": "स्वेद के अत्यधिक प्रयोग से कौन-से लक्षण उत्पन्न होने का वर्णन है?",
+        "answer": "सन्धिपीड़ा, दाह, तृष्णा, क्लम, भ्रम तथा पित्त/रक्त सम्बन्धी विकार"
+      },
+      {
+        "type": "source_criticism",
+        "question": "स्वेदविधि के शास्त्रीय procedural descriptions को आधुनिक clinical procedure के रूप में प्रस्तुत करते समय canonical text और commentary/modern safety layer को कैसे अलग रखना चाहिए?"
+      }
+    ]
+  }
+}

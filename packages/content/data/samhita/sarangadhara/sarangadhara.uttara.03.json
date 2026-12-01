@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "content_id": "sarangadhara.uttara.03",
+  "kind": "samhita_chapter",
+  "text_id": "sarangadhara",
+  "text_title_hi": "शार्ङ्गधरसंहिता",
+  "section_id": "uttara",
+  "section_title_hi": "उत्तरखण्ड",
+  "chapter_no": 3,
+  "title_hi": "वमनविधि",
+  "title_sa": "वमनविधि",
+  "title_en": "Vamanavidhi",
+  "completeness": "partial",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — Uttara Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/उत्तरखण्डम्",
+      "role": "primary online Sanskrit witness; chapter opening, verified displayed verses 1-25 and 30-33, chapter colophon"
+    },
+    {
+      "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā",
+      "url": "https://bharatkosha.org/granth/sharangadhara-samhita-hindi/257",
+      "role": "printed witness and Dīpikā; pages 257-260; confirms printed chapter through v36 and closing verse before colophon"
+    },
+    {
+      "name": "BharatKosha page 260",
+      "url": "https://bharatkosha.org/hi/granth/sharangadhara-samhita-hindi/260",
+      "role": "explicit printed closing witness: v36 and colophon"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-01",
+      "legacy_id": "LU1",
+      "title_hi": "वमन का काल और पात्रता",
+      "range": "1-5",
+      "verse_ids": [
+        "sarangadhara.uttara.03.1",
+        "sarangadhara.uttara.03.2",
+        "sarangadhara.uttara.03.3",
+        "sarangadhara.uttara.03.4",
+        "sarangadhara.uttara.03.5"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-02",
+      "legacy_id": "LU2",
+      "title_hi": "वमनानर्हता और पूर्वकर्म",
+      "range": "6-11",
+      "verse_ids": [
+        "sarangadhara.uttara.03.6",
+        "sarangadhara.uttara.03.7",
+        "sarangadhara.uttara.03.8",
+        "sarangadhara.uttara.03.9",
+        "sarangadhara.uttara.03.10",
+        "sarangadhara.uttara.03.11"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-03",
+      "legacy_id": "LU3",
+      "title_hi": "वामक द्रव्य, मात्रा और वेग",
+      "range": "12-17",
+      "verse_ids": [
+        "sarangadhara.uttara.03.12",
+        "sarangadhara.uttara.03.13",
+        "sarangadhara.uttara.03.14",
+        "sarangadhara.uttara.03.15",
+        "sarangadhara.uttara.03.16",
+        "sarangadhara.uttara.03.17"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-04",
+      "legacy_id": "LU4",
+      "title_hi": "दोषानुसार वमनद्रव्य",
+      "range": "18-20",
+      "verse_ids": [
+        "sarangadhara.uttara.03.18",
+        "sarangadhara.uttara.03.19",
+        "sarangadhara.uttara.03.20"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-05",
+      "legacy_id": "LU5",
+      "title_hi": "वमनविधि और अतियोग",
+      "range": "21-25",
+      "verse_ids": [
+        "sarangadhara.uttara.03.21",
+        "sarangadhara.uttara.03.22",
+        "sarangadhara.uttara.03.23",
+        "sarangadhara.uttara.03.24",
+        "sarangadhara.uttara.03.25"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-06",
+      "legacy_id": "LU6",
+      "title_hi": "सम्यग्वमन और पश्चात्कर्म",
+      "range": "30-33",
+      "verse_ids": [
+        "sarangadhara.uttara.03.30",
+        "sarangadhara.uttara.03.31",
+        "sarangadhara.uttara.03.32",
+        "sarangadhara.uttara.03.33"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.uttara.03.unit-07",
+      "legacy_id": "LU7",
+      "title_hi": "Source-critical missing segments",
+      "range": "26-29,34-36",
+      "verse_ids": [
+        "sarangadhara.uttara.03.26",
+        "sarangadhara.uttara.03.27",
+        "sarangadhara.uttara.03.28",
+        "sarangadhara.uttara.03.29"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.uttara.03.1",
+      "label": "1",
+      "kind": "verse",
+      "sanskrit": "शरत्काले वसन्ते च प्रावृट्काले च देहिनाम् । वमनं रेचनं चैव कारयेत्कुशलो भिषक् ॥१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "वमनार्हा जनाः बलवन्तं कफव्याप्तं हृल्लासार्त्तिनिपीडितम् तथा वमनसात्म्यं च धीरचित्तं च वामयेत् ॥२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "विषदोषे स्तन्यरोगे मन्देऽग्नौ श्लीपदेऽबुदे । हृद्रोगकुष्ठवीसर्पमेहाजीर्णभ्रमेषु च ॥३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "विदारिकाऽपचीकासश्वासपीनसवृद्धिषु अपस्मारे ज्वरोन्मादे तथा रक्तातिसारिषु ॥४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "नासाताल्वोष्ठपाकेषु कर्णस्रावे द्विजिह्वके गलशुण्ड्यामतीसारे पित्तश्लेष्मगदे तथा मेदोगदेऽरुचौ चैव वमनं कारयेद्भिषक् ॥५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.6",
+      "label": "6",
+      "kind": "verse",
+      "sanskrit": "वमनानर्हा जनाः न वामनीयस्तिमिरी न गुल्मी नोदरी कृशः ॥६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.7",
+      "label": "7",
+      "kind": "verse",
+      "sanskrit": "नातिवृद्धो गर्भिणी च न स्थूलो न क्षतातुरः मदार्त्तो बालको रूक्षः क्षुधितश्च निरूहितः ॥७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "उदावत्तर्यूर्ध्वरक्ती च दुश्छर्दिः केवलानिली पाण्डुरोगी कृमिव्याप्तः पठनात्स्वरघातकः ॥८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "वमनानर्हाणामपि वमनव्यवस्था एतेऽप्यजीर्णव्यथिता वाम्या ये विषपीडिताः कफव्याप्ताश्च ते वाम्या मधुकक्वाथपानतः ॥९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.10",
+      "label": "10",
+      "kind": "verse",
+      "sanskrit": "सुकुमारं कृशं बालं वृद्धं भीरुं न वामयेत् पीत्वा यवागूमाकण्ठं क्षीरतक्रदधीनि वा ॥१०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.11",
+      "label": "11",
+      "kind": "verse",
+      "sanskrit": "असात्म्यैः श्लेष्मलैर्भोज्यैर्दोषानुत्क्लिश्य देहिनः स्निग्धस्विन्नाय वमनं दत्तं सम्यक्प्रवर्त्तते ॥११॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "क्रमेण वमनविरेचनयोर्हितकरपदार्थाः वमनेषु च सर्वेषु सैन्धवं मधु वा हितम् बीभत्सं वमनं दद्याद्विपरीतं विरेचनम् ॥१२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.13",
+      "label": "13",
+      "kind": "verse",
+      "sanskrit": "वमनार्थकक्वाथनिर्माणविधिः क्वाथ्यद्र व्यस्य कुडवं श्रपयित्वा जलाढके अर्धभागावशिष्टं च वमनेष्ववचारयेत् ॥१३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "भेडमतेन वामकक्वाथपानमात्रा क्वाथपाने नवप्रस्था ज्येष्ठा मात्रा प्रकीर्त्तिता मध्यमा षण्मिता प्रोक्ता त्रिप्रस्था च कनीयसी ॥१४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.15",
+      "label": "15",
+      "kind": "verse",
+      "sanskrit": "वामककल्कादिमात्रा कल्कचूर्णावलेहानां त्रिपलं श्रेष्ठमात्रया मध्यमं द्विपलं विद्यात्कनीयस्तु पलं भवेत् ॥१५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.16",
+      "label": "16",
+      "kind": "verse",
+      "sanskrit": "उत्तमादिभेदेन वमनवेगसंख्याभेदाः वमने चापि वेगाः स्युरष्टौ पित्तान्तमुत्तमाः षड्वेगा मध्यमा वेगाश्चत्वारस्त्ववरे मताः ॥१६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "वमनादौ प्रस्थमानम् वमने च विरेके च तथा शोणितमोक्षणे सार्धत्रयोदशपलं प्रस्थमाहुर्मनीषिणः ॥१७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.18",
+      "label": "18",
+      "kind": "verse",
+      "sanskrit": "दोषविशेषेण वामकद्र व्यविशेषनिर्देशः कफं कटुकतीक्ष्णोष्णैः पित्तं स्वादु हिमैर्जयेत् सुस्वादुलवणाम्लोष्णैः संसृष्टं वायुना कफम् ॥१८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.19",
+      "label": "19",
+      "kind": "verse",
+      "sanskrit": "कृष्णा राठफलं सिन्धु कफे कोष्णजलैः पिबेत् पटोलवासानिम्बैश्च पित्ते शीतजलं पिबेत् ॥१९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "सश्लेष्मवातपीडायां सक्षीरं मदनं पिबेत् अजीर्णे कोष्णपानीयैः सिन्धु पीत्वा वमेत्सुधीः ॥२०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "वमनस्य प्रशस्तविधिः वमनं पाययित्वा च जानुमात्रासने स्थितम् कण्ठमेरण्डनालेन स्पृशन्तं वामयेद्भिषक् ललाटं वमतः पुंसः पार्श्वे द्वे च प्रदापयेत् ॥२१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "दुर्वान्तस्य लक्षणम् प्रसेको हृद्ग्रहः कोठः कण्डूर्दुश्छर्दिताद्भवेत् ॥२२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.23",
+      "label": "23",
+      "kind": "verse",
+      "sanskrit": "अतिवान्तस्य लक्षणम् अतिवान्ते भवेत्तृष्णा हिक्कोद्गारौ विसंज्ञता जिह्वानिःसर्पणं चाक्ष्णोर्व्यावृत्तिर्हनुसंहतिः रक्तच्छर्दिः ष्ठीवनं च कण्ठे पीडा च जायते ॥२३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.24",
+      "label": "24",
+      "kind": "verse",
+      "sanskrit": "अतिवमनोत्पन्नरोगचिकित्सा वमनस्यातियोगी तु मृदु कुर्याद्विरेचनम् ॥२४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.25",
+      "label": "25",
+      "kind": "verse",
+      "sanskrit": "वमनान्तः प्रविष्टायां जिह्वायां कवलग्रहः स्निग्धाम्ललवणैर्हृद्यैर्घृतक्षीररसैर्हितः ॥२५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "फलान्यम्लानि खादेयुस्तस्य चान्येऽग्रतो नराः निःसृतां तु तिलद्रा क्षाकल्कं लिप्त्वा प्रवेशयेत् ॥२६॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.27",
+      "label": "27",
+      "kind": "verse",
+      "sanskrit": "व्यावृत्तेऽक्ष्णि घृताभ्यक्ते पीडयेच्च शनैः शनैः हनुमोक्षे स्मृतः स्वेदो नस्यं च श्लेष्मवातहृत् ॥२७॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.28",
+      "label": "28",
+      "kind": "verse",
+      "sanskrit": "रक्तपित्तविधानेन रक्तच्छर्दिमुपाचरेत् धात्रीरसाञ्जनोशीरलाजाचन्दनवारिभिः ॥२८॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.29",
+      "label": "29",
+      "kind": "verse",
+      "sanskrit": "मन्थं कृत्वा पाययेच्च सघृतक्षौद्र शर्करम् शाम्यन्त्यनेन तृष्णाद्याः पीडाश्छर्दिसमुद्भवाः ॥२९॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.30",
+      "label": "30",
+      "kind": "verse",
+      "sanskrit": "सम्यग्वान्तस्य लक्षणम् हृकत्कण्ठशिरसां शुद्धिर्दीप्ताग्नित्वं च लाघवम् कफपित्तविनाशश्च सम्यग्वान्तस्य चेष्टितम् ॥३०॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.31",
+      "label": "31",
+      "kind": "verse",
+      "sanskrit": "वान्तस्य पथ्यानि ततोऽपराह्णे दीप्ताग्निं मुद्गषष्टिकशालिभिः हृद्यैश्च जाङ्गलरसैः कृत्वा यूषं च भोजयेत् ॥३१॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "सुवान्ते फलम् तन्द्रा निद्रा स्यदौर्गन्ध्यं कण्डूश्च ग्रहणी विषम् सुवान्तस्य न पीडायै भवन्त्येते कदाचन ॥३२॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.33",
+      "label": "33",
+      "kind": "verse",
+      "sanskrit": "वमने कुपथ्यम् अजीर्णं शीतपानीयं व्यायामं मैथुनं तथा स्नेहाभ्यङ्गं प्रकोपं च दिनैकं वर्जयेत्सुधीः ॥३३॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.34",
+      "label": "34",
+      "kind": "verse",
+      "sanskrit": "तन्द्रा निद्रा स्यदौर्गन्ध्यं कण्डूश्च ग्रहणी विषम् । सुवान्तस्य न पीडायै भवन्त्येते कदाचन ॥३४॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "अजीर्णं शीतपानीयं व्यायामं मैथुनं तथा । स्नेहाभ्यङ्गं प्रकोपं च दिनैकं वर्जयेत्सुधीः ॥३५॥"
+    },
+    {
+      "verse_id": "sarangadhara.uttara.03.36",
+      "label": "36",
+      "kind": "verse",
+      "sanskrit": "स्नेहस्वेदावकृत्वाऽग्रे यस्तु संशोधनं पिबेत् । दारुशुष्कमिवानामे देहस्तस्य विशीर्यते ॥३६॥"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-5",
+      "kind": "summary",
+      "text_hi": "अध्याय वमन-विरेचन के पारंपरिक काल, वमन के योग्य व्यक्तियों और वमनसाध्य रोगों का वर्णन करता है।"
+    },
+    {
+      "range": "6-11",
+      "kind": "summary",
+      "text_hi": "वमन के लिए अनुपयुक्त अवस्थाएँ, कुछ अपवाद और वमन से पहले स्नेहन-स्वेदन की आवश्यकता बताई गई है।"
+    },
+    {
+      "range": "12-17",
+      "kind": "summary",
+      "text_hi": "वमन में प्रयुक्त सहायक द्रव्य, क्वाथ तथा कल्क आदि की पारंपरिक मात्रा और वमनवेगों का वर्णन है।"
+    },
+    {
+      "range": "18-20",
+      "kind": "summary",
+      "text_hi": "कफ, पित्त तथा मिश्रित दोषावस्थाओं के लिए पारंपरिक वामक द्रव्य/अनुपान का वर्णन मिलता है।"
+    },
+    {
+      "range": "21-25",
+      "kind": "summary",
+      "text_hi": "वमन के पारंपरिक procedural वर्णन, दुर्वमन/अतिवमन के संकेत और संबंधित शास्त्रीय प्रबंधन दिया गया है।"
+    },
+    {
+      "range": "30-33",
+      "kind": "summary",
+      "text_hi": "सम्यग्वमन, पश्चात् आहार तथा वमन के बाद कुछ वर्जनीय आचारों का वर्णन है।"
+    },
+    {
+      "range": "26-29,34-36",
+      "kind": "summary",
+      "text_hi": "इन numbered segments में online witness अपूर्ण है; केवल नियंत्रित printed-source सामग्री ही canonical layer में जोड़ी जाएगी।"
+    }
+  ],
+  "colophon": "इति श्रीदामोदर सूनुना शार्ङ्गधरेण विरचितायां शार्ङ्गधरसंहितायामुत्तरखण्डे वमनविधिः तृतीयोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "वमनार्ह और वमनानर्ह व्यक्ति के शास्त्रीय वर्गीकरण को समझाइए।"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "वमन से पहले स्नेहन और स्वेदन के महत्व को v11 तथा v36 के संदर्भ में समझाइए।"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "इस अध्याय में online witness के v25 से v30 के बीच gap होने पर AaptaKosha को क्या करना चाहिए?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "Printed v36 उपलब्ध होने पर उसे online 1-33 sequence के साथ कैसे प्रदर्शित करना चाहिए?"
+    }
+  ]
+}

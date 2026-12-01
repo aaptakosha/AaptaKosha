@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "content_id": "charaka.sutra.12.revision",
+  "kind": "assessment",
+  "title_hi": "वातकलाकलीय अध्याय — पुनरावृत्ति परीक्षा",
+  "subject_id": "AyUG-SA1",
+  "chapter_ref": "charaka.sutra.12",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "questions": [
+    {
+      "question_id": "charaka.sutra.12.q01",
+      "prompt_hi": "वात के छह गुण कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रूक्ष, लघु, शीत, दारुण, खर, विशद"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्निग्ध, गुरु, उष्ण, मृदु, पिच्छिल, घन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मधुर, अम्ल, लवण, कटु, तिक्त, कषाय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्थिर, मन्द, शीत, स्निग्ध, गुरु, मृदु"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.004"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q02",
+      "prompt_hi": "समान गुणों का अभ्यास किसका कारण बताया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "धातुओं की वृद्धि"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "धातुओं का क्षय"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल वर्ण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.005"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q03",
+      "prompt_hi": "वात के प्रकोपक के विपरीत क्या माना गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वातप्रशमन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वातवृद्धि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल उपवास"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल व्यायाम"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.006"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q04",
+      "prompt_hi": "वातप्रकोपक शरीरगत गुणों में कौन-सा समूह आता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रूक्ष, लघु, शीत, दारुण, खर, विशद"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्निग्ध, गुरु, उष्ण, मृदु, पिच्छिल, घन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मधुर, अम्ल, लवण, गुरु, स्निग्ध, मन्द"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्थिर, शीत, मृदु, गुरु, स्निग्ध, पिच्छिल"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.007"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q05",
+      "prompt_hi": "वातप्रशमन के लिए कौन-सा विपरीत गुणसमूह दिया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "स्निग्ध, गुरु, उष्ण, श्लक्ष्ण, मृदु, पिच्छिल, घन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रूक्ष, लघु, शीत, खर, विशद, दारुण"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "कटु, तिक्त, कषाय, लघु, रूक्ष, शीत"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल शीत और लघु"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.007"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q06",
+      "prompt_hi": "अकुपित वायु के शरीरगत कार्यों में कौन-सा शामिल है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "प्राणादि प्रवर्तन और धातुव्यूहकरण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल पाचन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल वर्ण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.008"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q07",
+      "prompt_hi": "वायु को मन के संदर्भ में क्या कहा गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "नियन्ता और प्रणेता"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल ज्ञाता"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल भर्ता"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल दर्शक"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.008"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q08",
+      "prompt_hi": "वायु को वाणी के संदर्भ में क्या माना गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "प्रवर्तक"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "निरोधक"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल साक्षी"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल कारण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.008"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q09",
+      "prompt_hi": "मरीचि ने पित्तान्तर्गत किस तत्व को प्रमुख बताया?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "अग्नि"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सोम"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "आकाश"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.011"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q10",
+      "prompt_hi": "काप्य ने श्लेष्मान्तर्गत किसे प्रमुख बताया?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "सोम"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "अग्नि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "वायु"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "तेज"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.012"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q11",
+      "prompt_hi": "आत्रेय के अनुसार प्रकृतिस्थ वात-पित्त-कफ क्या करते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "बल, वर्ण, सुख और आयु की उचित अवस्था में सहायता करते हैं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सदैव रोग उत्पन्न करते हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल निद्रा बढ़ाते हैं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल पाचन रोकते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.013"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q12",
+      "prompt_hi": "विकृत दोषों के विषय में आत्रेय का निष्कर्ष क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वे विपरीत/अशुभ परिणाम उत्पन्न करते हैं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वे हमेशा स्वास्थ्य बढ़ाते हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उनका शरीर से कोई संबंध नहीं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वे केवल बाह्य जगत में कार्य करते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.013"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q13",
+      "prompt_hi": "अध्याय के अनुसार ऋतुओं के विकृत होने पर क्या प्रभाव बताया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "लोक को अशुभ से उपघात का कारण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल बलवृद्धि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कोई प्रभाव नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.013"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q14",
+      "prompt_hi": "12.15ab का आशय क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आत्रेय के वचन को सभी ने स्वीकार किया"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सभी ने आत्रेय के वचन को अस्वीकार किया"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल एक ऋषि ने स्वीकार किया"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल देवताओं ने स्वीकार किया"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.015ab"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q15",
+      "prompt_hi": "12.15cd में ऋषियों के अभिनन्दन की तुलना किससे की गई है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "देवताओं द्वारा इन्द्र के वचन के अभिनन्दन से"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "राजा द्वारा सैनिकों से"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुरु द्वारा शिष्यों से"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वैद्य द्वारा रोगी से"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.015cd"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q16",
+      "prompt_hi": "12.16ab में कितने वातगुणों का सार दिया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "छः"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "तीन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "चार"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "आठ"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.016ab"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q17",
+      "prompt_hi": "12.16cd के अनुसार वायु के कर्म कितने प्रकार के बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "चार"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दो"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "छः"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "आठ"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.016cd"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q18",
+      "prompt_hi": "12.17ab में किन दो मतों का उल्लेख है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "महर्षियों का मत और पुनर्वसु का मत"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल काप्य का मत"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल मरीचि का मत"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल वार्योविद का मत"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.017ab"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q19",
+      "prompt_hi": "वातकलाकलीय अध्याय का मुख्य विषय क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वात के गुण, कारण, कर्म और उससे संबंधित चिकित्सकीय विवेचन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल शल्यकर्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल आहार-विहार"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.016cd"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "charaka.sutra.12.q20",
+      "prompt_hi": "अध्याय के स्रोत के अनुसार 12.1–12.14 का स्वरूप क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गद्य/प्रोज़"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल verse-half"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल editorial notes"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल टीका"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "refs": [
+        "charaka.sutra.12.014"
+      ],
+      "points": 1
+    }
+  ]
+}
