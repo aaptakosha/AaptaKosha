@@ -1,0 +1,44 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { subjectName } from "@aaptakosha/core";
+import { T } from "@/components/providers";
+import { content, titleOf } from "@/lib/content";
+
+export const metadata: Metadata = { title: "MCQ practice" };
+
+export default function PracticePage() {
+  const assessments = content.list("assessment");
+  const subjects = content.practiceSubjects();
+  return (
+    <div className="stack">
+      <h1><T k="practice_title" /></h1>
+      <section className="grid-2">
+        <Link href="/mock" className="card tile-big">
+          <span className="tile-icon" aria-hidden>⏱</span>
+          <b><T k="mock_test" /></b>
+          <span className="muted small">{assessments.reduce((a, e) => a + (e.question_count ?? 0), 0)} <T k="questions" /></span>
+        </Link>
+        <div className="card">
+          <h2 className="section-title"><T k="practice_by_subject" /></h2>
+          <ul className="list">
+            {subjects.map((s) => (
+              <li key={s}>
+                <Link href={`/practice/subject/${s}`}>{subjectName(s, "hi")} <span className="muted small">· {subjectName(s, "en")}</span></Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+      <section className="card">
+        <h2 className="section-title">Chapter tests</h2>
+        <ul className="list">
+          {assessments.map((a) => (
+            <li key={a.content_id}>
+              <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· {a.question_count} <T k="questions" /></span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  );
+}

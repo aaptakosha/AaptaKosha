@@ -1,0 +1,36 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { questionPool, subjectName } from "@aaptakosha/core";
+import { T } from "@/components/providers";
+import { Quiz } from "@/components/quiz";
+import { content } from "@/lib/content";
+import { hintsFor } from "@/lib/quiz-data";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return content.practiceSubjects().map((subject) => ({ subject }));
+}
+
+type Params = { params: Promise<{ subject: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { subject } = await params;
+  return { title: subjectName(subject, "en") };
+}
+
+export default async function SubjectPractice({ params }: Params) {
+  const { subject } = await params;
+  const assessments = await content.assessments([subject]);
+  if (!assessments.length) notFound();
+  const questions = questionPool(assessments);
+  return (
+    <div className="stack">
+      <nav className="crumbs"><Link href="/practice"><T k="practice_title" /></Link></nav>
+      <h1>{subjectName(subject, "hi")} <span className="muted">· {subjectName(subject, "en")}</span></h1>
+      <p className="muted">{questions.length} <T k="questions" /></p>
+      <Quiz questions={questions} hints={await hintsFor(questions)} mode="practice" subjectIds={[subject]} />
+    </div>
+  );
+}

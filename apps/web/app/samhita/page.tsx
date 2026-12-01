@@ -1,0 +1,33 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { T } from "@/components/providers";
+import { content, titleOf } from "@/lib/content";
+
+export const metadata: Metadata = { title: "Samhita library" };
+
+export default function SamhitaLibrary() {
+  const library = content.samhitaLibrary();
+  return (
+    <div className="stack">
+      <h1><T k="samhita_library" /></h1>
+      {library.map((group) => (
+        <section key={group.text_id} className="card">
+          <h2 className="text-title">{group.title.hi} <span className="muted">· {group.title.en}</span></h2>
+          <p className="muted small">{group.chapters.length} <T k="chapters" /></p>
+          <ul className="chapter-list">
+            {group.chapters.map((c) => (
+              <li key={c.content_id}>
+                <Link href={`/samhita/${c.content_id}`} className="chapter-link">
+                  <span className="chapter-no">{c.chapter_no}</span>
+                  <span className="chapter-name">{titleOf(c)}{c.title_en && <span className="muted small"> · {c.title_en}</span>}</span>
+                  <span className={`badge badge-${c.completeness}`} title={c.completeness}>{c.completeness === "full" ? "●" : c.completeness === "partial" ? "◐" : "○"}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      <p className="muted small">● <T k="completeness_full" /> · ◐ <T k="completeness_partial" /> · ○ <T k="completeness_outline" /></p>
+    </div>
+  );
+}
