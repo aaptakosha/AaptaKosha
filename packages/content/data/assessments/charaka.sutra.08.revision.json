@@ -49,7 +49,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अतीन्द्रिय"
+          "text_hi": "केवल बाह्य"
         },
         {
           "option_id": "b",
@@ -57,7 +57,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल बाह्य"
+          "text_hi": "अतीन्द्रिय"
         },
         {
           "option_id": "d",
@@ -65,7 +65,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.08.004"
@@ -79,7 +79,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मन"
+          "text_hi": "मल"
         },
         {
           "option_id": "b",
@@ -87,15 +87,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "मल"
+          "text_hi": "रस"
         },
         {
           "option_id": "d",
-          "text_hi": "रस"
+          "text_hi": "मन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.08.007"
@@ -109,11 +109,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चक्षु"
+          "text_hi": "श्रोत्र"
         },
         {
           "option_id": "b",
-          "text_hi": "श्रोत्र"
+          "text_hi": "मन"
         },
         {
           "option_id": "c",
@@ -121,11 +121,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "मन"
+          "text_hi": "चक्षु"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "refs": [
         "charaka.sutra.08.008"
@@ -139,7 +139,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "गन्ध"
+          "text_hi": "आत्मा"
         },
         {
           "option_id": "b",
@@ -147,7 +147,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "आत्मा"
+          "text_hi": "गन्ध"
         },
         {
           "option_id": "d",
@@ -155,7 +155,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.08.011"
@@ -169,7 +169,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "इन्द्रिय, इन्द्रियार्थ, सत्त्व और आत्मा"
+          "text_hi": "केवल अग्नि और मल"
         },
         {
           "option_id": "b",
@@ -177,15 +177,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल अग्नि और मल"
+          "text_hi": "केवल मन और आहार"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल मन और आहार"
+          "text_hi": "इन्द्रिय, इन्द्रियार्थ, सत्त्व और आत्मा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.08.012"
@@ -199,23 +199,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "तीन—अति, अयोग और मिथ्यायोग"
+          "text_hi": "पाँच"
         },
         {
           "option_id": "b",
-          "text_hi": "दो"
+          "text_hi": "तीन—अति, अयोग और मिथ्यायोग"
         },
         {
           "option_id": "c",
-          "text_hi": "चार"
+          "text_hi": "दो"
         },
         {
           "option_id": "d",
-          "text_hi": "पाँच"
+          "text_hi": "चार"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.08.015"
@@ -263,11 +263,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "सदैव अतियोग"
+          "text_hi": "सदैव अयोग"
         },
         {
           "option_id": "c",
-          "text_hi": "सदैव अयोग"
+          "text_hi": "सदैव अतियोग"
         },
         {
           "option_id": "d",
@@ -289,7 +289,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आरोग्य और इन्द्रियविजय"
+          "text_hi": "केवल निद्रा और तृष्णा"
         },
         {
           "option_id": "b",
@@ -297,7 +297,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल निद्रा और तृष्णा"
+          "text_hi": "आरोग्य और इन्द्रियविजय"
         },
         {
           "option_id": "d",
@@ -305,7 +305,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.08.018"
@@ -319,23 +319,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रात्रि में दधि न खाएँ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "हर समय दधि खाएँ"
-        },
-        {
-          "option_id": "c",
           "text_hi": "भोजन की विधि का कोई महत्व नहीं"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "रात्रि में दधि न खाएँ"
+        },
+        {
+          "option_id": "c",
           "text_hi": "अशुचि अवस्था में भोजन करें"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हर समय दधि खाएँ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.08.020"
@@ -349,23 +349,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "देश, काल, अवस्था और शुचिता आदि"
+          "text_hi": "केवल निद्रा"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल ऋतु"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल भोजन"
         },
         {
+          "option_id": "c",
+          "text_hi": "केवल ऋतु"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल निद्रा"
+          "text_hi": "देश, काल, अवस्था और शुचिता आदि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.08.022"
@@ -383,15 +383,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल ऊँचा स्वर"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल तीव्र गति"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल मौन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल ऊँचा स्वर"
         }
       ],
       "correct_option_ids": [
@@ -409,7 +409,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अति-विश्वास और अति-संदेह दोनों से"
+          "text_hi": "सभी सामाजिक संबंधों से"
         },
         {
           "option_id": "b",
@@ -417,15 +417,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "हर व्यक्ति पर बिना विवेक विश्वास से ही"
+          "text_hi": "अति-विश्वास और अति-संदेह दोनों से"
         },
         {
           "option_id": "d",
-          "text_hi": "सभी सामाजिक संबंधों से"
+          "text_hi": "हर व्यक्ति पर बिना विवेक विश्वास से ही"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.08.026"
@@ -439,23 +439,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सिद्धि पर उत्सेक और असिद्धि पर दैन्य से बचना"
+          "text_hi": "दोनों में उदासीनता"
         },
         {
           "option_id": "b",
-          "text_hi": "सिद्धि पर अहंकार बढ़ाना"
+          "text_hi": "सिद्धि पर उत्सेक और असिद्धि पर दैन्य से बचना"
         },
         {
           "option_id": "c",
-          "text_hi": "असिद्धि पर प्रयत्न छोड़ना"
+          "text_hi": "सिद्धि पर अहंकार बढ़ाना"
         },
         {
           "option_id": "d",
-          "text_hi": "दोनों में उदासीनता"
+          "text_hi": "असिद्धि पर प्रयत्न छोड़ना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.08.027"
@@ -469,23 +469,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पञ्चपञ्चक, मन और सद्वृत्त"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल निदान"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल रसायन"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल शल्यकर्म"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पञ्चपञ्चक, मन और सद्वृत्त"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.08.030ab",
@@ -500,23 +500,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आदर्श दीर्घायु और रोगरहितता"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल धन"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल निद्रा"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "आदर्श दीर्घायु और रोगरहितता"
+        },
+        {
+          "option_id": "c",
           "text_hi": "केवल बल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल धन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.08.031ab",
@@ -531,23 +531,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वृत्त के निरंतर पालन में"
+          "text_hi": "केवल व्यायाम में"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल भोजन में"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल अध्ययन में"
         },
         {
+          "option_id": "c",
+          "text_hi": "केवल भोजन में"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल व्यायाम में"
+          "text_hi": "वृत्त के निरंतर पालन में"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.08.033cd"
@@ -561,23 +561,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आत्रेय उसे भी अनुमोदित करते हैं"
-        },
-        {
-          "option_id": "b",
           "text_hi": "उसे निषिद्ध किया गया है"
         },
         {
+          "option_id": "b",
+          "text_hi": "उसका कोई स्थान नहीं"
+        },
+        {
           "option_id": "c",
-          "text_hi": "उसे केवल रोगी के लिए माना गया है"
+          "text_hi": "आत्रेय उसे भी अनुमोदित करते हैं"
         },
         {
           "option_id": "d",
-          "text_hi": "उसका कोई स्थान नहीं"
+          "text_hi": "उसे केवल रोगी के लिए माना गया है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.08.034ab",
@@ -596,15 +596,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल इन्द्रिय-विषयों का त्याग"
+          "text_hi": "केवल धार्मिक अनुष्ठान"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल औषध सेवन"
+          "text_hi": "केवल इन्द्रिय-विषयों का त्याग"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल धार्मिक अनुष्ठान"
+          "text_hi": "केवल औषध सेवन"
         }
       ],
       "correct_option_ids": [

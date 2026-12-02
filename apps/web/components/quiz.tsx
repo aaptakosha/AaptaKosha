@@ -4,9 +4,11 @@ import {
   buildMockTest,
   formatClock,
   newId,
+  optionLetter,
   recordAttempt,
   remainingSeconds,
   scoreQuiz,
+  withShuffledOptions,
   type PoolQuestion,
   type QuizScore,
 } from "@aaptakosha/core";
@@ -42,11 +44,17 @@ export function Quiz({ questions: all, hints, mode, assessmentId, subjectIds, mo
   const [now, setNow] = useState(() => Date.now());
   const saved = useRef(false);
 
+  // Each attempt gets its own seed (set after mount, so server and client HTML agree):
+  // options are shuffled once per attempt and stay put on re-render and in the review.
+  useEffect(() => {
+    if (mode === "practice") setSeed(newId());
+  }, [mode]);
   const test = useMemo(() => {
     if (mode !== "mock" || !mock || !seed) return null;
     return buildMockTest(all, { count: mock.count, secondsPerQuestion: mock.secondsPerQuestion, seed });
   }, [mode, mock, all, seed]);
-  const questions = test ? test.questions : all;
+  const practice = useMemo(() => (mode === "practice" && seed ? withShuffledOptions(all, seed) : null), [mode, all, seed]);
+  const questions = test ? test.questions : (practice ?? []);
   const q = questions[index];
   const left = test ? remainingSeconds(startedAt, test.duration_seconds, now) : 0;
 
@@ -94,7 +102,7 @@ export function Quiz({ questions: all, hints, mode, assessmentId, subjectIds, mo
     setIndex(0);
     setStartedAt(Date.now());
     setNow(Date.now());
-    if (mode === "mock") setSeed(String(Date.now()));
+    setSeed(newId());
   };
 
   if (mode === "mock" && !started) {
@@ -103,7 +111,7 @@ export function Quiz({ questions: all, hints, mode, assessmentId, subjectIds, mo
         <p className="lead">
           {Math.min(mock?.count ?? 0, all.length)} {t("questions")} · {formatClock(Math.min(mock?.count ?? 0, all.length) * (mock?.secondsPerQuestion ?? 60))}
         </p>
-        <button type="button" className="btn" onClick={() => { setSeed(String(Date.now())); setStarted(true); setStartedAt(Date.now()); setNow(Date.now()); }}>
+        <button type="button" className="btn" onClick={() => { setSeed(newId()); setStarted(true); setStartedAt(Date.now()); setNow(Date.now()); }}>
           {t("start")}
         </button>
       </div>
@@ -181,7 +189,7 @@ function QuestionView({
     <div className="card question">
       <p className="question-prompt"><span className="q-num">{n}.</span> {q.prompt_hi}</p>
       <div className="options" role="radiogroup">
-        {q.options.map((o) => {
+        {q.options.map((o, i) => {
           const correct = q.correct_option_ids.includes(o.option_id);
           const cls = ["option", selected === o.option_id ? "selected" : "", revealed && correct ? "correct" : "", revealed && selected === o.option_id && !correct ? "wrong" : ""].join(" ");
           return (
@@ -194,7 +202,7 @@ function QuestionView({
               disabled={!onSelect}
               onClick={() => onSelect?.(o.option_id)}
             >
-              <span className="option-key">{o.option_id.toUpperCase()}</span> {o.text_hi}
+              <span className="option-key">{optionLetter(i)}</span> {o.text_hi}
             </button>
           );
         })}

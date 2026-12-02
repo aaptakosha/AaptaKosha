@@ -21,7 +21,7 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "आहार, निद्रा, ब्रह्मचर्य"
+          "text_hi": "शाखा, कोष्ठ, मर्म"
         },
         {
           "option_id": "o3",
@@ -29,7 +29,7 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "शाखा, कोष्ठ, मर्म"
+          "text_hi": "आहार, निद्रा, ब्रह्मचर्य"
         }
       ],
       "correct_option_ids": [
@@ -46,23 +46,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "प्राणैषणा"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "धनैषणा"
         },
         {
-          "option_id": "o3",
+          "option_id": "o2",
           "text_hi": "परलोकैषणा"
         },
         {
-          "option_id": "o4",
+          "option_id": "o3",
           "text_hi": "यशैषणा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "प्राणैषणा"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.11.004"
@@ -75,11 +75,11 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "कृषि"
+          "text_hi": "केवल युद्ध"
         },
         {
           "option_id": "o2",
-          "text_hi": "केवल युद्ध"
+          "text_hi": "कृषि"
         },
         {
           "option_id": "o3",
@@ -91,7 +91,7 @@
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.11.005"
@@ -104,7 +104,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "प्रत्यक्ष की अपनी सीमाएँ हैं और आगम-अनुमान-युक्ति भी ज्ञान के साधन हैं"
+          "text_hi": "केवल स्वप्न प्रमाण है"
         },
         {
           "option_id": "o2",
@@ -112,7 +112,7 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल स्वप्न प्रमाण है"
+          "text_hi": "प्रत्यक्ष की अपनी सीमाएँ हैं और आगम-अनुमान-युक्ति भी ज्ञान के साधन हैं"
         },
         {
           "option_id": "o4",
@@ -120,7 +120,7 @@
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.11.007"
@@ -133,23 +133,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "आप्तोपदेश, प्रत्यक्ष, अनुमान, युक्ति"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "शब्द, स्पर्श, रूप, रस"
         },
         {
+          "option_id": "o2",
+          "text_hi": "आप्तोपदेश, प्रत्यक्ष, अनुमान, युक्ति"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "आहार, स्वप्न, ब्रह्मचर्य, बल"
+          "text_hi": "दोष, धातु, मल, अग्नि"
         },
         {
           "option_id": "o4",
-          "text_hi": "दोष, धातु, मल, अग्नि"
+          "text_hi": "आहार, स्वप्न, ब्रह्मचर्य, बल"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.11.017"
@@ -162,7 +162,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "आत्मा, इन्द्रिय, मन और अर्थ का सन्निकर्ष"
+          "text_hi": "केवल कर्म"
         },
         {
           "option_id": "o2",
@@ -174,11 +174,11 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल कर्म"
+          "text_hi": "आत्मा, इन्द्रिय, मन और अर्थ का सन्निकर्ष"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.11.020ab"
@@ -195,7 +195,7 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "केवल जल से"
+          "text_hi": "केवल मन से"
         },
         {
           "option_id": "o3",
@@ -203,7 +203,7 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल मन से"
+          "text_hi": "केवल जल से"
         }
       ],
       "correct_option_ids": [
@@ -220,7 +220,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "आहार, स्वप्न, ब्रह्मचर्य"
+          "text_hi": "दैव, युक्ति, सत्त्व"
         },
         {
           "option_id": "o2",
@@ -228,15 +228,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "शाखा, मर्म, कोष्ठ"
+          "text_hi": "आहार, स्वप्न, ब्रह्मचर्य"
         },
         {
           "option_id": "o4",
-          "text_hi": "दैव, युक्ति, सत्त्व"
+          "text_hi": "शाखा, मर्म, कोष्ठ"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.11.035"
@@ -249,23 +249,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "सहज, कालज, युक्तिकृत"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "निज, आगन्तु, मानस"
         },
         {
+          "option_id": "o2",
+          "text_hi": "शस्त्र, औषध, आहार"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "बाह्य, मध्यम, आभ्यन्तर"
+          "text_hi": "सहज, कालज, युक्तिकृत"
         },
         {
           "option_id": "o4",
-          "text_hi": "शस्त्र, औषध, आहार"
+          "text_hi": "बाह्य, मध्यम, आभ्यन्तर"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.11.036"
@@ -278,23 +278,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "अतियोग, अयोग, मिथ्यायोग"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "सत्त्व, रजस्, तमस्"
         },
         {
+          "option_id": "o2",
+          "text_hi": "अतियोग, अयोग, मिथ्यायोग"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "शाखा, कोष्ठ, मर्म"
+          "text_hi": "पूर्व, वर्तमान, भविष्य"
         },
         {
           "option_id": "o4",
-          "text_hi": "पूर्व, वर्तमान, भविष्य"
+          "text_hi": "शाखा, कोष्ठ, मर्म"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.11.037"
@@ -311,11 +311,11 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "केवल आहार के साथ"
+          "text_hi": "केवल ऋतु के साथ"
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल ऋतु के साथ"
+          "text_hi": "केवल आहार के साथ"
         },
         {
           "option_id": "o4",
@@ -336,23 +336,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "असात्म्येन्द्रियार्थसंयोग, प्रज्ञापराध, परिणाम"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "आहार, निद्रा, व्यायाम"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "वात, पित्त, कफ"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
           "text_hi": "रस, रक्त, मांस"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "आहार, निद्रा, व्यायाम"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "असात्म्येन्द्रियार्थसंयोग, प्रज्ञापराध, परिणाम"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.11.043"
@@ -365,7 +365,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "निज, आगन्तु, मानस"
+          "text_hi": "शाखा, मध्यम, कोष्ठ"
         },
         {
           "option_id": "o2",
@@ -373,7 +373,7 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "शाखा, मध्यम, कोष्ठ"
+          "text_hi": "निज, आगन्तु, मानस"
         },
         {
           "option_id": "o4",
@@ -381,7 +381,7 @@
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.11.045"
@@ -394,7 +394,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "शाखा, मर्मास्थिसन्धि, कोष्ठ"
+          "text_hi": "निज, आगन्तु, मानस"
         },
         {
           "option_id": "o2",
@@ -406,11 +406,11 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "निज, आगन्तु, मानस"
+          "text_hi": "शाखा, मर्मास्थिसन्धि, कोष्ठ"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.11.048"
@@ -427,11 +427,11 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "तीन दोषों का"
+          "text_hi": "तीन धातुओं का"
         },
         {
           "option_id": "o3",
-          "text_hi": "तीन धातुओं का"
+          "text_hi": "तीन दोषों का"
         },
         {
           "option_id": "o4",
@@ -452,23 +452,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "अहितकर विषयों से मन का निग्रह"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "केवल शल्यकर्म"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "केवल मन्त्र प्रयोग"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
+          "text_hi": "अहितकर विषयों से मन का निग्रह"
+        },
+        {
+          "option_id": "o3",
           "text_hi": "केवल आहार परिवर्तन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल शल्यकर्म"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.11.054"
@@ -485,15 +485,15 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "आहार, स्वप्न, ब्रह्मचर्य"
+          "text_hi": "प्रत्यक्ष, अनुमान, युक्ति"
         },
         {
           "option_id": "o3",
-          "text_hi": "आगन्तु, निज, मानस"
+          "text_hi": "आहार, स्वप्न, ब्रह्मचर्य"
         },
         {
           "option_id": "o4",
-          "text_hi": "प्रत्यक्ष, अनुमान, युक्ति"
+          "text_hi": "आगन्तु, निज, मानस"
         }
       ],
       "correct_option_ids": [
@@ -510,23 +510,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "रोग के आरम्भिक/तरुण चरण में समय रहते प्रतिकर्म करना"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "रोग की उपेक्षा करना"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "केवल रोग बढ़ने पर उपचार करना"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
           "text_hi": "केवल शल्यकर्म करना"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रोग के आरम्भिक/तरुण चरण में समय रहते प्रतिकर्म करना"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रोग की उपेक्षा करना"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.11.063cd"
@@ -539,7 +539,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "एषणाएँ, उपस्तम्भ, बल, कारण, रोगमार्ग, भिषक् और भेषज"
+          "text_hi": "केवल औषधियाँ"
         },
         {
           "option_id": "o2",
@@ -551,11 +551,11 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल औषधियाँ"
+          "text_hi": "एषणाएँ, उपस्तम्भ, बल, कारण, रोगमार्ग, भिषक् और भेषज"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.11.064ab"
@@ -568,23 +568,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "प्रत्यक्ष, अनुमान और युक्ति"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "केवल उपमान"
         },
         {
+          "option_id": "o2",
+          "text_hi": "प्रत्यक्ष, अनुमान और युक्ति"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "केवल अर्थापत्ति"
+          "text_hi": "केवल अनुपलब्धि"
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल अनुपलब्धि"
+          "text_hi": "केवल अर्थापत्ति"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.11.017"

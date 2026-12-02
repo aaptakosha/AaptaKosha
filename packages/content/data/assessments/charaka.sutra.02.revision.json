@@ -25,11 +25,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "भिषक् के गुण"
+          "text_hi": "अध्याय का समापन"
         },
         {
           "option_id": "d",
-          "text_hi": "अध्याय का समापन"
+          "text_hi": "भिषक् के गुण"
         }
       ],
       "correct_option_ids": [
@@ -47,23 +47,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वमन"
-        },
-        {
-          "option_id": "b",
           "text_hi": "विरेचन"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "आस्थापन"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "शिरोविरेचन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वमन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.02.007",
@@ -77,23 +77,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विरेचन"
-        },
-        {
-          "option_id": "b",
           "text_hi": "वमन"
         },
         {
+          "option_id": "b",
+          "text_hi": "विरेचन"
+        },
+        {
           "option_id": "c",
-          "text_hi": "आस्थापन"
+          "text_hi": "शिरोविरेचन"
         },
         {
           "option_id": "d",
-          "text_hi": "शिरोविरेचन"
+          "text_hi": "आस्थापन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.02.009",
@@ -107,23 +107,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आस्थापन द्रव्य, पंचकर्म-संग्रह और युक्ति"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल शिरोविरेचन"
         },
         {
+          "option_id": "b",
+          "text_hi": "केवल भिषक्-गुण"
+        },
+        {
           "option_id": "c",
-          "text_hi": "केवल यवागू"
+          "text_hi": "आस्थापन द्रव्य, पंचकर्म-संग्रह और युक्ति"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल भिषक्-गुण"
+          "text_hi": "केवल यवागू"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.02.011",
@@ -137,15 +137,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मात्रा और काल"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल नाम"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल स्वाद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मात्रा और काल"
         },
         {
           "option_id": "d",
@@ -153,7 +153,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.02.015",
@@ -171,11 +171,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल स्मरण"
+          "text_hi": "केवल पाठ"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल पाठ"
+          "text_hi": "केवल स्मरण"
         },
         {
           "option_id": "d",
@@ -197,7 +197,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "28"
+          "text_hi": "36"
         },
         {
           "option_id": "b",
@@ -205,15 +205,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "36"
+          "text_hi": "8"
         },
         {
           "option_id": "d",
-          "text_hi": "8"
+          "text_hi": "28"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.02.034",
@@ -227,15 +227,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "यवागू को द्रव्य-संयोजन और पाठ में बताए उद्देश्य से map करना"
+          "text_hi": "केवल Latin names याद करना"
         },
         {
           "option_id": "b",
-          "text_hi": "हर formula को self-medication recipe मानना"
+          "text_hi": "यवागू को द्रव्य-संयोजन और पाठ में बताए उद्देश्य से map करना"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल Latin names याद करना"
+          "text_hi": "हर formula को self-medication recipe मानना"
         },
         {
           "option_id": "d",
@@ -243,7 +243,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.02.017",
@@ -257,11 +257,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "28 यवागू और पंचकर्म-आश्रित भैषज्य-संग्रह"
+          "text_hi": "केवल शिरोविरेचन"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल शिरोविरेचन"
+          "text_hi": "केवल अध्याय-परिचय"
         },
         {
           "option_id": "c",
@@ -269,11 +269,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल अध्याय-परिचय"
+          "text_hi": "28 यवागू और पंचकर्म-आश्रित भैषज्य-संग्रह"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.02.034",
@@ -287,23 +287,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "औषध-वर्णन को पंचकर्म के आश्रय-ज्ञान से जोड़ा गया है"
+          "text_hi": "केवल निदान का वर्णन है"
         },
         {
           "option_id": "b",
-          "text_hi": "28 यवागू समाप्त हो गईं"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल मात्रा का वर्णन है"
         },
         {
+          "option_id": "c",
+          "text_hi": "औषध-वर्णन को पंचकर्म के आश्रय-ज्ञान से जोड़ा गया है"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल निदान का वर्णन है"
+          "text_hi": "28 यवागू समाप्त हो गईं"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.02.035",
@@ -321,11 +321,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल धन और प्रसिद्धि"
+          "text_hi": "केवल शारीरिक बल"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल शारीरिक बल"
+          "text_hi": "केवल धन और प्रसिद्धि"
         },
         {
           "option_id": "d",
@@ -347,11 +347,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शिरोविरेचन, वमन, विरेचन, आस्थापन"
+          "text_hi": "रस, गुण, कर्म, समवाय"
         },
         {
           "option_id": "b",
-          "text_hi": "रस, गुण, कर्म, समवाय"
+          "text_hi": "शिरोविरेचन, वमन, विरेचन, आस्थापन"
         },
         {
           "option_id": "c",
@@ -363,7 +363,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.02.003",

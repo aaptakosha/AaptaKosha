@@ -88,11 +88,32 @@ export function questionPool(assessments: readonly Assessment[], subjectIds?: re
     );
 }
 
+/**
+ * Options in a stable random order for one attempt. The same (seed, question)
+ * pair always gives the same order, so a page reload or the answer review
+ * shows what the learner saw; a new attempt (new seed) reshuffles.
+ * Option ids are untouched, so answers and scoring keep working.
+ */
+export function shuffledOptions<Q extends Question>(question: Q, seed: string | number): Q {
+  const rand = seededRandom(`${seed}:${question.question_id}`);
+  return { ...question, options: shuffle(question.options, rand) };
+}
+
+export function withShuffledOptions<Q extends Question>(questions: readonly Q[], seed: string | number): Q[] {
+  return questions.map((q) => shuffledOptions(q, seed));
+}
+
+/** Letter shown next to an option, by its displayed position (never its stored id). */
+export function optionLetter(index: number): string {
+  return String.fromCharCode(65 + index);
+}
+
 export type MockTestOptions = {
   count: number;
   /** seconds per question used to size the timer (default 60) */
   secondsPerQuestion?: number;
   seed?: string | number;
+  /** default true: options are shuffled per question with the test seed */
   shuffleOptions?: boolean;
 };
 
@@ -126,9 +147,7 @@ export function buildMockTest(pool: readonly PoolQuestion[], opts: MockTestOptio
       if (picked.length >= target) break;
     }
   }
-  const questions = opts.shuffleOptions
-    ? picked.map((q) => ({ ...q, options: shuffle(q.options, rand) }))
-    : picked;
+  const questions = opts.shuffleOptions === false ? picked : withShuffledOptions(picked, seed);
   return { seed, duration_seconds: target * (opts.secondsPerQuestion ?? 60), questions };
 }
 

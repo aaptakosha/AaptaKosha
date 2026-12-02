@@ -115,8 +115,21 @@ for (const [cid, doc] of loaded) {
 for (const [cid, doc] of loaded) {
   if (doc.kind === "assessment") {
     if (doc.chapter_ref && !ids.has(doc.chapter_ref)) err(`${cid}: chapter_ref ${doc.chapter_ref} not in registry`);
+    // Answer-key balance: the correct option must not sit in one position for most questions.
+    if (doc.questions.length >= 8) {
+      const pos = new Map<number, number>();
+      for (const q of doc.questions)
+        for (const c of q.correct_option_ids) {
+          const i = q.options.findIndex((o) => o.option_id === c);
+          pos.set(i, (pos.get(i) ?? 0) + 1);
+        }
+      const top = Math.max(...pos.values());
+      if (top > 0.5 * doc.questions.length) err(`${cid}: ${top}/${doc.questions.length} answers in one option position — run scripts/rebalance_answers.py`);
+    }
     for (const q of doc.questions) {
       claim(q.question_id, cid);
+      if (!q.correct_option_ids.length) err(`${q.question_id}: no correct option`);
+      for (const c of q.correct_option_ids) if (!q.options.some((o) => o.option_id === c)) err(`${q.question_id}: correct option ${c} is not an option`);
       for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
     }
   }

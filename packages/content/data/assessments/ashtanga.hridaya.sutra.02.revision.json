@@ -20,23 +20,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आयु की रक्षा"
+          "text_hi": "केवल अध्ययन"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल व्यायाम"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल भोजन"
         },
         {
+          "option_id": "c",
+          "text_hi": "आयु की रक्षा"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल अध्ययन"
+          "text_hi": "केवल व्यायाम"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.1"
@@ -50,23 +50,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बहुत कठोर"
-        },
-        {
-          "option_id": "b",
           "text_hi": "कोमल अग्रभाग वाला और लगभग 12 अंगुल"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "बहुत छोटा"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "टेढ़ा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बहुत कठोर"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.3"
@@ -80,23 +80,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अजीर्ण आदि रोगावस्थाओं में"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल स्वस्थ व्यक्ति में"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल बालों में"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "अजीर्ण आदि रोगावस्थाओं में"
+        },
+        {
+          "option_id": "c",
           "text_hi": "केवल वृद्धों में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल स्वस्थ व्यक्ति में"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.4"
@@ -110,23 +110,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शिर, श्रवण और पाद"
+          "text_hi": "केवल पृष्ठ"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल उदर"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल हस्त"
         },
         {
+          "option_id": "c",
+          "text_hi": "केवल उदर"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल पृष्ठ"
+          "text_hi": "शिर, श्रवण और पाद"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.9"
@@ -140,23 +140,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "लाघव और कर्मसामर्थ्य"
-        },
-        {
-          "option_id": "b",
           "text_hi": "अजीर्ण"
         },
         {
+          "option_id": "b",
+          "text_hi": "लाघव और कर्मसामर्थ्य"
+        },
+        {
           "option_id": "c",
-          "text_hi": "तन्द्रा"
+          "text_hi": "कफवृद्धि"
         },
         {
           "option_id": "d",
-          "text_hi": "कफवृद्धि"
+          "text_hi": "तन्द्रा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.10"
@@ -174,11 +174,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल बलवान"
+          "text_hi": "केवल युवा"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल युवा"
+          "text_hi": "केवल बलवान"
         },
         {
           "option_id": "d",
@@ -200,23 +200,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कास और ज्वर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल लाघव"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल पुष्टि"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कास और ज्वर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल लाघव"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.13"
@@ -230,11 +230,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कफहर और मेदविलयन"
+          "text_hi": "कफवर्धन"
         },
         {
           "option_id": "b",
-          "text_hi": "कफवर्धन"
+          "text_hi": "निद्रानाश"
         },
         {
           "option_id": "c",
@@ -242,11 +242,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "निद्रानाश"
+          "text_hi": "कफहर और मेदविलयन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.15"
@@ -260,11 +260,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बलावह"
+          "text_hi": "बलहृत"
         },
         {
           "option_id": "b",
-          "text_hi": "बलहृत"
+          "text_hi": "बलावह"
         },
         {
           "option_id": "c",
@@ -276,7 +276,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.17"
@@ -290,23 +290,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अर्दित, नेत्र/कर्णरोग, अतिसार, अजीर्ण आदि"
+          "text_hi": "केवल भोजन से पहले"
         },
         {
           "option_id": "b",
-          "text_hi": "सभी स्वस्थों में"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल दिन में"
         },
         {
+          "option_id": "c",
+          "text_hi": "सभी स्वस्थों में"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल भोजन से पहले"
+          "text_hi": "अर्दित, नेत्र/कर्णरोग, अतिसार, अजीर्ण आदि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.18"
@@ -350,7 +350,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "धर्म के बिना सुख नहीं"
+          "text_hi": "सुख केवल निद्रा से है"
         },
         {
           "option_id": "b",
@@ -358,15 +358,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "सुख केवल धन से है"
+          "text_hi": "धर्म के बिना सुख नहीं"
         },
         {
           "option_id": "d",
-          "text_hi": "सुख केवल निद्रा से है"
+          "text_hi": "सुख केवल धन से है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.20"
@@ -380,11 +380,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कल्याणमित्रों की"
+          "text_hi": "सर्वथा किसी की नहीं"
         },
         {
           "option_id": "b",
-          "text_hi": "सर्वथा किसी की नहीं"
+          "text_hi": "केवल अजनबियों की"
         },
         {
           "option_id": "c",
@@ -392,11 +392,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल अजनबियों की"
+          "text_hi": "कल्याणमित्रों की"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.21"
@@ -418,11 +418,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल वाणी"
+          "text_hi": "केवल विचार"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल विचार"
+          "text_hi": "केवल वाणी"
         }
       ],
       "correct_option_ids": [
@@ -440,23 +440,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शक्ति अनुसार सहायता"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "उपेक्षा"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अपमान"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "दण्ड"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शक्ति अनुसार सहायता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उपेक्षा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.23"
@@ -470,23 +470,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हित, मित, कालोचित और पेशल बोलना"
+          "text_hi": "कभी न बोलना"
         },
         {
           "option_id": "b",
-          "text_hi": "हमेशा कठोर बोलना"
+          "text_hi": "हित, मित, कालोचित और पेशल बोलना"
         },
         {
           "option_id": "c",
-          "text_hi": "बहुत बोलना"
+          "text_hi": "हमेशा कठोर बोलना"
         },
         {
           "option_id": "d",
-          "text_hi": "कभी न बोलना"
+          "text_hi": "बहुत बोलना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.26"
@@ -500,23 +500,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सभी धर्मों में मध्यम मार्ग"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अति"
-        },
-        {
-          "option_id": "c",
           "text_hi": "पूर्ण निषेध"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "सभी धर्मों में मध्यम मार्ग"
+        },
+        {
+          "option_id": "c",
           "text_hi": "अविचारित अनुकरण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अति"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.30"
@@ -534,15 +534,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "तेज दौड़ना"
+          "text_hi": "अग्नि के पास जाना"
         },
         {
           "option_id": "c",
-          "text_hi": "सिर पर भारी भार रखना"
+          "text_hi": "तेज दौड़ना"
         },
         {
           "option_id": "d",
-          "text_hi": "अग्नि के पास जाना"
+          "text_hi": "सिर पर भारी भार रखना"
         }
       ],
       "correct_option_ids": [
@@ -560,7 +560,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "लोक"
+          "text_hi": "केवल धन"
         },
         {
           "option_id": "b",
@@ -568,15 +568,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल धन"
+          "text_hi": "केवल शत्रु"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल शत्रु"
+          "text_hi": "लोक"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.45"
@@ -590,23 +590,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "काय-वाक्-चित्त संयम और परार्थबुद्धि"
+          "text_hi": "असंयम"
         },
         {
           "option_id": "b",
-          "text_hi": "अतिभोग"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अतिनिद्रा"
         },
         {
+          "option_id": "c",
+          "text_hi": "काय-वाक्-चित्त संयम और परार्थबुद्धि"
+        },
+        {
           "option_id": "d",
-          "text_hi": "असंयम"
+          "text_hi": "अतिभोग"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.02.46"

@@ -18,23 +18,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चार पाद और सोलह गुण/कलाएँ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल एक औषधि"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल रोगी और चिकित्सक"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल आहार और निद्रा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल एक औषधि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चार पाद और सोलह गुण/कलाएँ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.10.003"
@@ -48,7 +48,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "समान साधनों के बावजूद रोगियों के परिणाम अलग दिखते हैं"
+          "text_hi": "काल का कोई प्रभाव नहीं है"
         },
         {
           "option_id": "b",
@@ -56,15 +56,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "रोगी की कोई भूमिका नहीं है"
+          "text_hi": "समान साधनों के बावजूद रोगियों के परिणाम अलग दिखते हैं"
         },
         {
           "option_id": "d",
-          "text_hi": "काल का कोई प्रभाव नहीं है"
+          "text_hi": "रोगी की कोई भूमिका नहीं है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.10.004"
@@ -78,23 +78,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "क्योंकि सभी व्याधियाँ उपाय-साध्य नहीं होतीं"
+          "text_hi": "क्योंकि सभी रोग एक ही दोष से होते हैं"
         },
         {
           "option_id": "b",
-          "text_hi": "क्योंकि औषधि हमेशा निष्फल है"
+          "text_hi": "क्योंकि सभी व्याधियाँ उपाय-साध्य नहीं होतीं"
         },
         {
           "option_id": "c",
-          "text_hi": "क्योंकि चिकित्सक की आवश्यकता नहीं"
+          "text_hi": "क्योंकि औषधि हमेशा निष्फल है"
         },
         {
           "option_id": "d",
-          "text_hi": "क्योंकि सभी रोग एक ही दोष से होते हैं"
+          "text_hi": "क्योंकि चिकित्सक की आवश्यकता नहीं"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.10.005"
@@ -143,15 +143,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "हर रोग में एक ही औषधि"
+          "text_hi": "केवल शल्यकर्म"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल उपवास"
+          "text_hi": "हर रोग में एक ही औषधि"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल शल्यकर्म"
+          "text_hi": "केवल उपवास"
         }
       ],
       "correct_option_ids": [
@@ -169,7 +169,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सुखसाध्य और कृच्छ्रसाध्य"
+          "text_hi": "नवीन और जीर्ण"
         },
         {
           "option_id": "b",
@@ -177,15 +177,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "द्विदोषज और त्रिदोषज"
+          "text_hi": "सुखसाध्य और कृच्छ्रसाध्य"
         },
         {
           "option_id": "d",
-          "text_hi": "नवीन और जीर्ण"
+          "text_hi": "द्विदोषज और त्रिदोषज"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.10.009ab"
@@ -199,23 +199,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "याप्य और अनुपक्रम"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सुखसाध्य और कृच्छ्रसाध्य"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अल्प और मध्यम"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "एकपथ और द्विपथ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुखसाध्य और कृच्छ्रसाध्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "याप्य और अनुपक्रम"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.10.009cd"
@@ -229,23 +229,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "तीन—अल्प, मध्यम और उत्कृष्ट"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "दो—याप्य और अनुपक्रम"
-        },
-        {
-          "option_id": "c",
           "text_hi": "चार—दोषों के अनुसार"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "तीन—अल्प, मध्यम और उत्कृष्ट"
+        },
+        {
+          "option_id": "c",
           "text_hi": "एक ही"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दो—याप्य और अनुपक्रम"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.10.010ab"
@@ -263,11 +263,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "रोग सर्वमार्गानुसारिण हो"
+          "text_hi": "रोग बहुधातुस्थ हो"
         },
         {
           "option_id": "c",
-          "text_hi": "रोग बहुधातुस्थ हो"
+          "text_hi": "रोग सर्वमार्गानुसारिण हो"
         },
         {
           "option_id": "d",
@@ -289,23 +289,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "एक दोष की उत्पत्ति और चतुष्पाद की उपपत्ति"
+          "text_hi": "इन्द्रियनाश होना"
         },
         {
           "option_id": "b",
-          "text_hi": "त्रिदोषज होना"
+          "text_hi": "एक दोष की उत्पत्ति और चतुष्पाद की उपपत्ति"
         },
         {
           "option_id": "c",
-          "text_hi": "सर्वमार्गानुसारिण होना"
+          "text_hi": "त्रिदोषज होना"
         },
         {
           "option_id": "d",
-          "text_hi": "इन्द्रियनाश होना"
+          "text_hi": "सर्वमार्गानुसारिण होना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.10.013ab",
@@ -320,7 +320,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "द्विपथ या द्विदोषज रोग"
+          "text_hi": "चतुष्पाद की पूर्ण उपपत्ति"
         },
         {
           "option_id": "b",
@@ -328,15 +328,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "सदा नवीन और उपद्रवरहित रोग"
+          "text_hi": "द्विपथ या द्विदोषज रोग"
         },
         {
           "option_id": "d",
-          "text_hi": "चतुष्पाद की पूर्ण उपपत्ति"
+          "text_hi": "सदा नवीन और उपद्रवरहित रोग"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.10.016cd"
@@ -350,23 +350,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पथ्य-सेवन से नियंत्रित होने वाला असाध्य रोग"
+          "text_hi": "सिर्फ एक दिन रहने वाला रोग"
         },
         {
           "option_id": "b",
-          "text_hi": "तुरन्त पूर्णतः नष्ट होने वाला रोग"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल शल्य से ठीक होने वाला रोग"
         },
         {
+          "option_id": "c",
+          "text_hi": "तुरन्त पूर्णतः नष्ट होने वाला रोग"
+        },
+        {
           "option_id": "d",
-          "text_hi": "सिर्फ एक दिन रहने वाला रोग"
+          "text_hi": "पथ्य-सेवन से नियंत्रित होने वाला असाध्य रोग"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.10.017ab"
@@ -380,7 +380,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "गम्भीर, बहुधातुस्थ और मर्म-सन्धि-समाश्रित रोग"
+          "text_hi": "चतुष्पादोपपन्न रोग"
         },
         {
           "option_id": "b",
@@ -392,11 +392,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "चतुष्पादोपपन्न रोग"
+          "text_hi": "गम्भीर, बहुधातुस्थ और मर्म-सन्धि-समाश्रित रोग"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.10.018ab"
@@ -410,11 +410,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्रत्याख्येय/असाध्य दिशा में"
+          "text_hi": "केवल याप्य"
         },
         {
           "option_id": "b",
-          "text_hi": "सुखसाध्य"
+          "text_hi": "प्रत्याख्येय/असाध्य दिशा में"
         },
         {
           "option_id": "c",
@@ -422,11 +422,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल याप्य"
+          "text_hi": "सुखसाध्य"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.10.019ab"
@@ -444,11 +444,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "नवीनता"
+          "text_hi": "एकपथता"
         },
         {
           "option_id": "c",
-          "text_hi": "एकपथता"
+          "text_hi": "नवीनता"
         },
         {
           "option_id": "d",
@@ -470,15 +470,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विकार के स्वलक्षणों की परीक्षा के बाद"
-        },
-        {
-          "option_id": "b",
           "text_hi": "परीक्षा से पहले"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल रोगी के आग्रह पर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विकार के स्वलक्षणों की परीक्षा के बाद"
         },
         {
           "option_id": "d",
@@ -486,7 +486,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.10.021ab",
@@ -501,7 +501,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मैत्रेय जैसी मिथ्या बुद्धि से"
+          "text_hi": "रोगी की स्मृति से"
         },
         {
           "option_id": "b",
@@ -509,7 +509,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "रोगी की स्मृति से"
+          "text_hi": "मैत्रेय जैसी मिथ्या बुद्धि से"
         },
         {
           "option_id": "d",
@@ -517,7 +517,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.10.022ab",
@@ -532,11 +532,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मतिद्वैविध्य का निश्चय"
+          "text_hi": "केवल द्रव्य-संग्रह"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल द्रव्य-संग्रह"
+          "text_hi": "मतिद्वैविध्य का निश्चय"
         },
         {
           "option_id": "c",
@@ -548,7 +548,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.10.023ab",
@@ -567,11 +567,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "दो"
+          "text_hi": "तीन"
         },
         {
           "option_id": "c",
-          "text_hi": "तीन"
+          "text_hi": "दो"
         },
         {
           "option_id": "d",
@@ -593,23 +593,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "महाचतुष्पाद में बताए गए चिकित्सकीय आधारों पर"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल औषधि के नाम पर"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल रोगी के बल पर"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल देश पर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "महाचतुष्पाद में बताए गए चिकित्सकीय आधारों पर"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.10.024cd"

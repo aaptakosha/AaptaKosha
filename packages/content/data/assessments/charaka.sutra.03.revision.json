@@ -17,7 +17,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बाह्य चूर्ण/प्रदेह/लेप आदि"
+          "text_hi": "केवल पंचकर्म मात्रा"
         },
         {
           "option_id": "b",
@@ -29,11 +29,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल पंचकर्म मात्रा"
+          "text_hi": "बाह्य चूर्ण/प्रदेह/लेप आदि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.03.001",
@@ -47,7 +47,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्रथम छह बाह्य योग और उनके संकेत"
+          "text_hi": "दैनिक आहार"
         },
         {
           "option_id": "b",
@@ -55,15 +55,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "छः विरेचन आश्रय"
+          "text_hi": "प्रथम छह बाह्य योग और उनके संकेत"
         },
         {
           "option_id": "d",
-          "text_hi": "दैनिक आहार"
+          "text_hi": "छः विरेचन आश्रय"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.03.003",
@@ -107,11 +107,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अवचूर्णन"
+          "text_hi": "स्वेदन"
         },
         {
           "option_id": "b",
-          "text_hi": "आहार सेवन"
+          "text_hi": "अवचूर्णन"
         },
         {
           "option_id": "c",
@@ -119,11 +119,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "स्वेदन"
+          "text_hi": "आहार सेवन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.03.010",
@@ -167,7 +167,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वात और वातरक्त सम्बन्धी प्रदेह"
+          "text_hi": "केवल ज्वर"
         },
         {
           "option_id": "b",
@@ -175,7 +175,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल ज्वर"
+          "text_hi": "वात और वातरक्त सम्बन्धी प्रदेह"
         },
         {
           "option_id": "d",
@@ -183,7 +183,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.03.018",
@@ -197,11 +197,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शिरोरुजा और पार्श्वरुजा"
+          "text_hi": "केवल कुष्ठ"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल कुष्ठ"
+          "text_hi": "केवल कास"
         },
         {
           "option_id": "c",
@@ -209,11 +209,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल कास"
+          "text_hi": "शिरोरुजा और पार्श्वरुजा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.03.023",
@@ -227,23 +227,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "निर्वापण, शीत/विष और त्वचा-संबंधी बाह्य प्रयोग"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "28 यवागू"
-        },
-        {
-          "option_id": "c",
           "text_hi": "पंचकर्म मात्रा"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "निर्वापण, शीत/विष और त्वचा-संबंधी बाह्य प्रयोग"
+        },
+        {
+          "option_id": "c",
           "text_hi": "आहारमात्रा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "28 यवागू"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.03.026",
@@ -257,23 +257,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "32"
+          "text_hi": "600"
         },
         {
           "option_id": "b",
-          "text_hi": "28"
-        },
-        {
-          "option_id": "c",
           "text_hi": "50"
         },
         {
+          "option_id": "c",
+          "text_hi": "28"
+        },
+        {
           "option_id": "d",
-          "text_hi": "600"
+          "text_hi": "32"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.03.030",
@@ -291,11 +291,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल आंतरिक औषध"
+          "text_hi": "केवल निदान"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल निदान"
+          "text_hi": "केवल आंतरिक औषध"
         },
         {
           "option_id": "d",
@@ -317,23 +317,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्रलেপ, प्रदेह, आलेप"
+          "text_hi": "हेतु, लिङ्ग, औषध"
         },
         {
           "option_id": "b",
-          "text_hi": "वमन, विरेचन, बस्ति"
+          "text_hi": "प्रलেপ, प्रदेह, आलेप"
         },
         {
           "option_id": "c",
-          "text_hi": "रस, गुण, कर्म"
+          "text_hi": "वमन, विरेचन, बस्ति"
         },
         {
           "option_id": "d",
-          "text_hi": "हेतु, लिङ्ग, औषध"
+          "text_hi": "रस, गुण, कर्म"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.03.003",
@@ -347,23 +347,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अध्याय में वर्णित 32 चूर्ण-प्रदेहों का सार देना"
+          "text_hi": "ऋतुचक्र बताना"
         },
         {
           "option_id": "b",
-          "text_hi": "नई औषध सूची शुरू करना"
-        },
-        {
-          "option_id": "c",
           "text_hi": "दोषों की नई परिभाषा देना"
         },
         {
+          "option_id": "c",
+          "text_hi": "अध्याय में वर्णित 32 चूर्ण-प्रदेहों का सार देना"
+        },
+        {
           "option_id": "d",
-          "text_hi": "ऋतुचक्र बताना"
+          "text_hi": "नई औषध सूची शुरू करना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.03.030",
@@ -377,23 +377,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अध्याय 2 आंतरिक/पंचकर्म औषधों के बाद अध्याय 3 बाह्य applications पर आता है"
+          "text_hi": "अध्याय 3 पहले आता है"
         },
         {
           "option_id": "b",
-          "text_hi": "दोनों केवल आहार अध्याय हैं"
+          "text_hi": "अध्याय 2 आंतरिक/पंचकर्म औषधों के बाद अध्याय 3 बाह्य applications पर आता है"
         },
         {
           "option_id": "c",
-          "text_hi": "दोनों केवल ज्वर अध्याय हैं"
+          "text_hi": "दोनों केवल आहार अध्याय हैं"
         },
         {
           "option_id": "d",
-          "text_hi": "अध्याय 3 पहले आता है"
+          "text_hi": "दोनों केवल ज्वर अध्याय हैं"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.03.001",
@@ -407,23 +407,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्राचीन बाह्य औषध-योगों की तैयारी/प्रयोग विधियाँ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अध्याय का नाम"
-        },
-        {
-          "option_id": "c",
           "text_hi": "श्लोक संख्या"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "अध्याय-सार"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्राचीन बाह्य औषध-योगों की तैयारी/प्रयोग विधियाँ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अध्याय का नाम"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.03.003",
@@ -441,11 +441,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "charaka.sutra.01"
+          "text_hi": "charaka.nidana.03"
         },
         {
           "option_id": "c",
-          "text_hi": "charaka.nidana.03"
+          "text_hi": "charaka.sutra.01"
         },
         {
           "option_id": "d",

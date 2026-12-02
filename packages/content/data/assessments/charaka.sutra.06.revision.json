@@ -18,23 +18,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "ऋतुचर्या और ऋतुसात्म्य"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल निदान"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल शल्यकर्म"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "ऋतुचर्या और ऋतुसात्म्य"
+        },
+        {
+          "option_id": "c",
           "text_hi": "केवल औषधनिर्माण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल निदान"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.06.001"
@@ -82,7 +82,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "आदान"
+          "text_hi": "ओकःसात्म्य"
         },
         {
           "option_id": "c",
@@ -90,11 +90,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "ओकःसात्म्य"
+          "text_hi": "आदान"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "refs": [
         "charaka.sutra.06.004"
@@ -108,15 +108,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आदान"
-        },
-        {
-          "option_id": "b",
           "text_hi": "विसर्ग"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल शिशिर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आदान"
         },
         {
           "option_id": "d",
@@ -124,7 +124,7 @@
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "refs": [
         "charaka.sutra.06.007"
@@ -138,23 +138,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मधुर-लवण-अम्ल"
-        },
-        {
-          "option_id": "b",
           "text_hi": "तिक्त-कषाय-कटु"
         },
         {
+          "option_id": "b",
+          "text_hi": "मधुर-लवण-अम्ल"
+        },
+        {
           "option_id": "c",
-          "text_hi": "कटु-मधुर-लवण"
+          "text_hi": "अम्ल-मधुर-तिक्त"
         },
         {
           "option_id": "d",
-          "text_hi": "अम्ल-मधुर-तिक्त"
+          "text_hi": "कटु-मधुर-लवण"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "refs": [
         "charaka.sutra.06.006"
@@ -168,23 +168,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अत्यन्त दुर्बल"
+          "text_hi": "अनिश्चित"
         },
         {
           "option_id": "b",
-          "text_hi": "बलिनां बली"
+          "text_hi": "अत्यन्त दुर्बल"
         },
         {
           "option_id": "c",
-          "text_hi": "सदा मंद"
+          "text_hi": "बलिनां बली"
         },
         {
           "option_id": "d",
-          "text_hi": "अनिश्चित"
+          "text_hi": "सदा मंद"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
       "refs": [
         "charaka.sutra.06.009"
@@ -198,23 +198,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वातल, लघु, प्रवात और प्रमिताहार"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "स्निग्ध और उष्ण"
-        },
-        {
-          "option_id": "c",
           "text_hi": "गुरु और उष्ण"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "उष्ण जल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्निग्ध और उष्ण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वातल, लघु, प्रवात और प्रमिताहार"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.06.018"
@@ -228,15 +228,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हैमन्तिक विधि"
+          "text_hi": "शरद् विधि"
         },
         {
           "option_id": "b",
-          "text_hi": "ग्रीष्म विधि"
+          "text_hi": "हैमन्तिक विधि"
         },
         {
           "option_id": "c",
-          "text_hi": "शरद् विधि"
+          "text_hi": "ग्रीष्म विधि"
         },
         {
           "option_id": "d",
@@ -244,7 +244,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.06.020"
@@ -258,7 +258,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कायाग्नि"
+          "text_hi": "केवल दृष्टि"
         },
         {
           "option_id": "b",
@@ -266,7 +266,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल दृष्टि"
+          "text_hi": "कायाग्नि"
         },
         {
           "option_id": "d",
@@ -274,7 +274,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.06.022"
@@ -288,23 +288,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्वादु, शीत, द्रव, स्निग्ध"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कटु, उष्ण, रूक्ष"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल लवण"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "स्वादु, शीत, द्रव, स्निग्ध"
+        },
+        {
+          "option_id": "c",
           "text_hi": "केवल अम्ल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कटु, उष्ण, रूक्ष"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.06.027"
@@ -348,11 +348,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वर्षाकालीन पर्यावरणीय परिस्थितियाँ"
+          "text_hi": "केवल निद्रा"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल निद्रा"
+          "text_hi": "केवल शीत"
         },
         {
           "option_id": "c",
@@ -360,11 +360,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल शीत"
+          "text_hi": "वर्षाकालीन पर्यावरणीय परिस्थितियाँ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.06.033",
@@ -379,23 +379,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पुराण"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल नव"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल कच्चे"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल तिक्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पुराण"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.06.038"
@@ -409,23 +409,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पित्त"
-        },
-        {
-          "option_id": "b",
           "text_hi": "वात"
         },
         {
+          "option_id": "b",
+          "text_hi": "त्रिदोष समान"
+        },
+        {
           "option_id": "c",
-          "text_hi": "कफ"
+          "text_hi": "पित्त"
         },
         {
           "option_id": "d",
-          "text_hi": "त्रिदोष समान"
+          "text_hi": "कफ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.06.041"
@@ -447,11 +447,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल अम्ल"
+          "text_hi": "केवल लवण"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल लवण"
+          "text_hi": "केवल अम्ल"
         }
       ],
       "correct_option_ids": [
@@ -469,23 +469,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शरद्"
+          "text_hi": "शिशिर"
         },
         {
           "option_id": "b",
-          "text_hi": "ग्रीष्म"
+          "text_hi": "शरद्"
         },
         {
           "option_id": "c",
-          "text_hi": "वसन्त"
+          "text_hi": "ग्रीष्म"
         },
         {
           "option_id": "d",
-          "text_hi": "शिशिर"
+          "text_hi": "वसन्त"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.06.046",
@@ -500,11 +500,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अभ्यास से सुखकर बन जाने वाली अनुकूलता"
+          "text_hi": "केवल रोग"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल ऋतु"
+          "text_hi": "अभ्यास से सुखकर बन जाने वाली अनुकूलता"
         },
         {
           "option_id": "c",
@@ -512,11 +512,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल रोग"
+          "text_hi": "केवल ऋतु"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.06.049"
@@ -530,23 +530,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विपरीतगुण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सदैव समानगुण"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल मधुरगुण"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल शीतगुण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विपरीतगुण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सदैव समानगुण"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.06.050"
@@ -560,23 +560,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आहार और चेष्टा"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल औषध"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल निदान"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल शल्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल औषध"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आहार और चेष्टा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.06.003"
@@ -594,15 +594,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल हेमन्त"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल वर्षा"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल शरद्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल हेमन्त"
         }
       ],
       "correct_option_ids": [

@@ -18,23 +18,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अग्निबल"
-        },
-        {
-          "option_id": "b",
           "text_hi": "ऋतु मात्र"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल आयु"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल देश"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अग्निबल"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.05.003",
@@ -49,7 +49,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अर्ध या त्रिभाग सौहित्य का विचार"
+          "text_hi": "केवल उपवास"
         },
         {
           "option_id": "b",
@@ -57,7 +57,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल उपवास"
+          "text_hi": "अर्ध या त्रिभाग सौहित्य का विचार"
         },
         {
           "option_id": "d",
@@ -65,7 +65,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.05.007",
@@ -111,15 +111,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "षष्टिक, शालि, मुद्ग आदि"
+          "text_hi": "केवल दधि"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल माष"
+          "text_hi": "षष्टिक, शालि, मुद्ग आदि"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल दधि"
+          "text_hi": "केवल माष"
         },
         {
           "option_id": "d",
@@ -127,7 +127,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.05.012",
@@ -142,23 +142,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सौवीरमञ्जन"
-        },
-        {
-          "option_id": "b",
           "text_hi": "रसाञ्जन"
         },
         {
+          "option_id": "b",
+          "text_hi": "हरिताल"
+        },
+        {
           "option_id": "c",
-          "text_hi": "मनःशिला"
+          "text_hi": "सौवीरमञ्जन"
         },
         {
           "option_id": "d",
-          "text_hi": "हरिताल"
+          "text_hi": "मनःशिला"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.05.015",
@@ -173,7 +173,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विरेक से दुर्बल दृष्टि सूर्य के प्रकाश में क्लान्त होती है"
+          "text_hi": "क्योंकि प्यास लगती है"
         },
         {
           "option_id": "b",
@@ -185,11 +185,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "क्योंकि प्यास लगती है"
+          "text_hi": "विरेक से दुर्बल दृष्टि सूर्य के प्रकाश में क्लान्त होती है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.05.017",
@@ -204,23 +204,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "द्रव्यों को पीसकर वर्ति बनाना"
+          "text_hi": "केवल लेप करना"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल जल में उबालना"
+          "text_hi": "द्रव्यों को पीसकर वर्ति बनाना"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल चूर्ण सेवन"
+          "text_hi": "केवल जल में उबालना"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल लेप करना"
+          "text_hi": "केवल चूर्ण सेवन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.05.023",
@@ -239,15 +239,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल शीत और उष्ण"
+          "text_hi": "केवल दिवा और रात्रि"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल गुरु और लघु"
+          "text_hi": "केवल शीत और उष्ण"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल दिवा और रात्रि"
+          "text_hi": "केवल गुरु और लघु"
         }
       ],
       "correct_option_ids": [
@@ -266,11 +266,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "श्लोक 33"
+          "text_hi": "श्लोक 23"
         },
         {
           "option_id": "b",
-          "text_hi": "श्लोक 23"
+          "text_hi": "श्लोक 33"
         },
         {
           "option_id": "c",
@@ -282,7 +282,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.05.033",
@@ -301,15 +301,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "तीव्र तृष्णा"
+          "text_hi": "रक्तस्राव"
         },
         {
           "option_id": "c",
-          "text_hi": "मूर्च्छा"
+          "text_hi": "तीव्र तृष्णा"
         },
         {
           "option_id": "d",
-          "text_hi": "रक्तस्राव"
+          "text_hi": "मूर्च्छा"
         }
       ],
       "correct_option_ids": [
@@ -328,7 +328,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "श्लोक 41 से आगे"
+          "text_hi": "श्लोक 71 से"
         },
         {
           "option_id": "b",
@@ -336,7 +336,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "श्लोक 71 से"
+          "text_hi": "श्लोक 41 से आगे"
         },
         {
           "option_id": "d",
@@ -344,7 +344,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.05.041",
@@ -359,23 +359,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चतुर्विंशति तथा अन्य निर्दिष्ट अंगुल-माप"
+          "text_hi": "कोई माप नहीं"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल एक अंगुल"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल हस्त-माप"
         },
         {
+          "option_id": "c",
+          "text_hi": "केवल एक अंगुल"
+        },
+        {
           "option_id": "d",
-          "text_hi": "कोई माप नहीं"
+          "text_hi": "चतुर्विंशति तथा अन्य निर्दिष्ट अंगुल-माप"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.05.049",
@@ -390,23 +390,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "श्लोक 52"
-        },
-        {
-          "option_id": "b",
           "text_hi": "श्लोक 42"
         },
         {
+          "option_id": "b",
+          "text_hi": "श्लोक 72"
+        },
+        {
           "option_id": "c",
-          "text_hi": "श्लोक 62"
+          "text_hi": "श्लोक 52"
         },
         {
           "option_id": "d",
-          "text_hi": "श्लोक 72"
+          "text_hi": "श्लोक 62"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.05.052",
@@ -421,23 +421,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्रावृट्, शरद् और वसन्त"
-        },
-        {
-          "option_id": "b",
           "text_hi": "हेमन्त और शिशिर בלבד"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल ग्रीष्म"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल वर्षा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्रावृट्, शरद् और वसन्त"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.05.057",
@@ -456,7 +456,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "श्लोक 58"
+          "text_hi": "श्लोक 88"
         },
         {
           "option_id": "c",
@@ -464,7 +464,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "श्लोक 88"
+          "text_hi": "श्लोक 58"
         }
       ],
       "correct_option_ids": [
@@ -483,15 +483,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "गन्ध, वैरस्य और जिह्वा-दन्त-मुख के मल का निवारण"
+          "text_hi": "केवल स्वेद"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल निद्रा"
+          "text_hi": "गन्ध, वैरस्य और जिह्वा-दन्त-मुख के मल का निवारण"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल स्वेद"
+          "text_hi": "केवल निद्रा"
         },
         {
           "option_id": "d",
@@ -499,7 +499,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.05.072",
@@ -518,15 +518,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "अत्यन्त तीक्ष्ण"
+          "text_hi": "केवल काष्ठ का"
         },
         {
           "option_id": "c",
-          "text_hi": "टेढ़ा और धारदार"
+          "text_hi": "अत्यन्त तीक्ष्ण"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल काष्ठ का"
+          "text_hi": "टेढ़ा और धारदार"
         }
       ],
       "correct_option_ids": [
@@ -545,7 +545,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दन्तों की सहनशीलता और मुख-स्वास्थ्य से सम्बन्धित लाभ"
+          "text_hi": "केवल निद्रा"
         },
         {
           "option_id": "b",
@@ -553,7 +553,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल निद्रा"
+          "text_hi": "दन्तों की सहनशीलता और मुख-स्वास्थ्य से सम्बन्धित लाभ"
         },
         {
           "option_id": "d",
@@ -561,7 +561,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.05.080",
@@ -576,11 +576,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शरीर को दृढ़ और त्वचा को सुस्थिर बनाने वाला"
+          "text_hi": "केवल पाचन रोकना"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल पाचन रोकना"
+          "text_hi": "केवल तृष्णा"
         },
         {
           "option_id": "c",
@@ -588,11 +588,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल तृष्णा"
+          "text_hi": "शरीर को दृढ़ और त्वचा को सुस्थिर बनाने वाला"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.05.086",
@@ -607,23 +607,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "90–92"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "70–72"
-        },
-        {
-          "option_id": "c",
           "text_hi": "100–102"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "90–92"
+        },
+        {
+          "option_id": "c",
           "text_hi": "10–12"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "70–72"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.05.090",

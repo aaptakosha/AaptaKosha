@@ -17,23 +17,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दीर्घ एवं हितकारी आयु के लिए आयुर्वेद का आदरपूर्वक अध्ययन"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल औषध-संग्रह"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल शल्यकर्म"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल नाड़ी परीक्षा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल औषध-संग्रह"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दीर्घ एवं हितकारी आयु के लिए आयुर्वेद का आदरपूर्वक अध्ययन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.02"
@@ -46,15 +46,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "न अत्यधिक संक्षिप्त न अत्यधिक विस्तृत"
-        },
-        {
-          "option_id": "b",
           "text_hi": "अत्यन्त विस्तृत"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल सूत्र-संग्रह"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "न अत्यधिक संक्षिप्त न अत्यधिक विस्तृत"
         },
         {
           "option_id": "d",
@@ -62,7 +62,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.05"
@@ -75,11 +75,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "तीन"
+          "text_hi": "दो"
         },
         {
           "option_id": "b",
-          "text_hi": "दो"
+          "text_hi": "तीन"
         },
         {
           "option_id": "c",
@@ -91,7 +91,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.07"
@@ -133,23 +133,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विषम"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "मन्द"
-        },
-        {
-          "option_id": "c",
           "text_hi": "तीक्ष्ण"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "सम"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विषम"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मन्द"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.08"
@@ -191,7 +191,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रूक्ष"
+          "text_hi": "गुरु"
         },
         {
           "option_id": "b",
@@ -199,15 +199,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "गुरु"
+          "text_hi": "स्थिर"
         },
         {
           "option_id": "d",
-          "text_hi": "स्थिर"
+          "text_hi": "रूक्ष"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.11"
@@ -220,11 +220,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मज्जा"
+          "text_hi": "शकृत"
         },
         {
           "option_id": "b",
-          "text_hi": "मूत्र"
+          "text_hi": "मज्जा"
         },
         {
           "option_id": "c",
@@ -232,11 +232,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "शकृत"
+          "text_hi": "मूत्र"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.13"
@@ -249,15 +249,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मधुर-अम्ल-लवण"
-        },
-        {
-          "option_id": "b",
           "text_hi": "तिक्त-कटु-कषाय"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल तिक्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मधुर-अम्ल-लवण"
         },
         {
           "option_id": "d",
@@ -265,7 +265,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.15"
@@ -278,23 +278,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शमन, कोपन, स्वस्थहित"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शोधन, स्वेदन, बस्ति"
-        },
-        {
-          "option_id": "c",
           "text_hi": "मधुर, अम्ल, लवण"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "शमन, कोपन, स्वस्थहित"
+        },
+        {
+          "option_id": "c",
           "text_hi": "निज, आगन्तु, मानस"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शोधन, स्वेदन, बस्ति"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.16"
@@ -307,11 +307,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दो"
+          "text_hi": "तीन"
         },
         {
           "option_id": "b",
-          "text_hi": "तीन"
+          "text_hi": "बीस"
         },
         {
           "option_id": "c",
@@ -319,11 +319,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "बीस"
+          "text_hi": "दो"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.17"
@@ -340,7 +340,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल ऋतु"
+          "text_hi": "केवल आयु"
         },
         {
           "option_id": "c",
@@ -348,7 +348,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल आयु"
+          "text_hi": "केवल ऋतु"
         }
       ],
       "correct_option_ids": [
@@ -365,23 +365,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रजस्-तमस्"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "वात-पित्त"
-        },
-        {
-          "option_id": "c",
           "text_hi": "रक्त-मांस"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "मेद-मज्जा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रजस्-तमस्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वात-पित्त"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.21"
@@ -402,11 +402,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "देश-काल-प्रकृति"
+          "text_hi": "शोधन-शमन-बृंहण"
         },
         {
           "option_id": "d",
-          "text_hi": "शोधन-शमन-बृंहण"
+          "text_hi": "देश-काल-प्रकृति"
         }
       ],
       "correct_option_ids": [
@@ -423,11 +423,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वात"
+          "text_hi": "कफ"
         },
         {
           "option_id": "b",
-          "text_hi": "कफ"
+          "text_hi": "रजस्"
         },
         {
           "option_id": "c",
@@ -435,11 +435,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "रजस्"
+          "text_hi": "वात"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.23"
@@ -452,11 +452,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "औषध"
+          "text_hi": "प्रकृति"
         },
         {
           "option_id": "b",
-          "text_hi": "देश"
+          "text_hi": "औषध"
         },
         {
           "option_id": "c",
@@ -464,11 +464,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "प्रकृति"
+          "text_hi": "देश"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.25"
@@ -481,23 +481,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "भिषक्-द्रव्य-उपस्थाता-रोगी"
-        },
-        {
-          "option_id": "b",
           "text_hi": "वात-पित्त-कफ-रक्त"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "दर्शन-स्पर्शन-प्रश्न-देश"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "रस-गुण-वीर्य-विपाक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भिषक्-द्रव्य-उपस्थाता-रोगी"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.27"
@@ -514,11 +514,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "सर्वमार्गगत"
+          "text_hi": "अरिष्टदर्शन"
         },
         {
           "option_id": "c",
-          "text_hi": "अरिष्टदर्शन"
+          "text_hi": "सर्वमार्गगत"
         },
         {
           "option_id": "d",
@@ -539,11 +539,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पथ्याभ्यास से"
+          "text_hi": "केवल शस्त्र से"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल शस्त्र से"
+          "text_hi": "पथ्याभ्यास से"
         },
         {
           "option_id": "c",
@@ -555,7 +555,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.32"
@@ -568,23 +568,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "30"
+          "text_hi": "40"
         },
         {
           "option_id": "b",
-          "text_hi": "20"
-        },
-        {
-          "option_id": "c",
           "text_hi": "24"
         },
         {
+          "option_id": "c",
+          "text_hi": "30"
+        },
+        {
           "option_id": "d",
-          "text_hi": "40"
+          "text_hi": "20"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.01.39"

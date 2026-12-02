@@ -17,7 +17,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "रूक्ष, लघु, शीत, दारुण, खर, विशद"
+          "text_hi": "मधुर, अम्ल, लवण, कटु, तिक्त, कषाय"
         },
         {
           "option_id": "o2",
@@ -25,15 +25,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "मधुर, अम्ल, लवण, कटु, तिक्त, कषाय"
+          "text_hi": "स्थिर, मन्द, शीत, स्निग्ध, गुरु, मृदु"
         },
         {
           "option_id": "o4",
-          "text_hi": "स्थिर, मन्द, शीत, स्निग्ध, गुरु, मृदु"
+          "text_hi": "रूक्ष, लघु, शीत, दारुण, खर, विशद"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.12.004"
@@ -50,7 +50,7 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "धातुओं का क्षय"
+          "text_hi": "केवल वर्ण"
         },
         {
           "option_id": "o3",
@@ -58,7 +58,7 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल वर्ण"
+          "text_hi": "धातुओं का क्षय"
         }
       ],
       "correct_option_ids": [
@@ -75,23 +75,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "वातप्रशमन"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "वातवृद्धि"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "केवल उपवास"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
           "text_hi": "केवल व्यायाम"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "वातप्रशमन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वातवृद्धि"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.12.006"
@@ -104,23 +104,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "रूक्ष, लघु, शीत, दारुण, खर, विशद"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "स्निग्ध, गुरु, उष्ण, मृदु, पिच्छिल, घन"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "मधुर, अम्ल, लवण, गुरु, स्निग्ध, मन्द"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
+          "text_hi": "रूक्ष, लघु, शीत, दारुण, खर, विशद"
+        },
+        {
+          "option_id": "o3",
           "text_hi": "स्थिर, शीत, मृदु, गुरु, स्निग्ध, पिच्छिल"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्निग्ध, गुरु, उष्ण, मृदु, पिच्छिल, घन"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.12.007"
@@ -137,11 +137,11 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "रूक्ष, लघु, शीत, खर, विशद, दारुण"
+          "text_hi": "कटु, तिक्त, कषाय, लघु, रूक्ष, शीत"
         },
         {
           "option_id": "o3",
-          "text_hi": "कटु, तिक्त, कषाय, लघु, रूक्ष, शीत"
+          "text_hi": "रूक्ष, लघु, शीत, खर, विशद, दारुण"
         },
         {
           "option_id": "o4",
@@ -162,7 +162,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "प्राणादि प्रवर्तन और धातुव्यूहकरण"
+          "text_hi": "केवल निद्रा"
         },
         {
           "option_id": "o2",
@@ -170,7 +170,7 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल निद्रा"
+          "text_hi": "प्राणादि प्रवर्तन और धातुव्यूहकरण"
         },
         {
           "option_id": "o4",
@@ -178,7 +178,7 @@
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.12.008"
@@ -191,7 +191,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "नियन्ता और प्रणेता"
+          "text_hi": "केवल भर्ता"
         },
         {
           "option_id": "o2",
@@ -199,15 +199,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल भर्ता"
+          "text_hi": "केवल दर्शक"
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल दर्शक"
+          "text_hi": "नियन्ता और प्रणेता"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.12.008"
@@ -220,23 +220,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "प्रवर्तक"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "निरोधक"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "केवल साक्षी"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
+          "text_hi": "प्रवर्तक"
+        },
+        {
+          "option_id": "o3",
           "text_hi": "केवल कारण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "निरोधक"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.12.008"
@@ -253,7 +253,7 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "सोम"
+          "text_hi": "आकाश"
         },
         {
           "option_id": "o3",
@@ -261,7 +261,7 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "आकाश"
+          "text_hi": "सोम"
         }
       ],
       "correct_option_ids": [
@@ -278,23 +278,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "सोम"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "अग्नि"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "वायु"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
+          "text_hi": "सोम"
+        },
+        {
+          "option_id": "o3",
           "text_hi": "तेज"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "अग्नि"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.12.012"
@@ -307,7 +307,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "बल, वर्ण, सुख और आयु की उचित अवस्था में सहायता करते हैं"
+          "text_hi": "केवल पाचन रोकते हैं"
         },
         {
           "option_id": "o2",
@@ -315,15 +315,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल निद्रा बढ़ाते हैं"
+          "text_hi": "बल, वर्ण, सुख और आयु की उचित अवस्था में सहायता करते हैं"
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल पाचन रोकते हैं"
+          "text_hi": "केवल निद्रा बढ़ाते हैं"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.12.013"
@@ -336,7 +336,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "वे विपरीत/अशुभ परिणाम उत्पन्न करते हैं"
+          "text_hi": "उनका शरीर से कोई संबंध नहीं"
         },
         {
           "option_id": "o2",
@@ -344,15 +344,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "उनका शरीर से कोई संबंध नहीं"
+          "text_hi": "वे केवल बाह्य जगत में कार्य करते हैं"
         },
         {
           "option_id": "o4",
-          "text_hi": "वे केवल बाह्य जगत में कार्य करते हैं"
+          "text_hi": "वे विपरीत/अशुभ परिणाम उत्पन्न करते हैं"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.12.013"
@@ -365,7 +365,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "लोक को अशुभ से उपघात का कारण"
+          "text_hi": "कोई प्रभाव नहीं"
         },
         {
           "option_id": "o2",
@@ -377,11 +377,11 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "कोई प्रभाव नहीं"
+          "text_hi": "लोक को अशुभ से उपघात का कारण"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.12.013"
@@ -398,7 +398,7 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "सभी ने आत्रेय के वचन को अस्वीकार किया"
+          "text_hi": "केवल देवताओं ने स्वीकार किया"
         },
         {
           "option_id": "o3",
@@ -406,7 +406,7 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल देवताओं ने स्वीकार किया"
+          "text_hi": "सभी ने आत्रेय के वचन को अस्वीकार किया"
         }
       ],
       "correct_option_ids": [
@@ -423,23 +423,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "देवताओं द्वारा इन्द्र के वचन के अभिनन्दन से"
+          "text_hi": "वैद्य द्वारा रोगी से"
         },
         {
           "option_id": "o2",
-          "text_hi": "राजा द्वारा सैनिकों से"
+          "text_hi": "देवताओं द्वारा इन्द्र के वचन के अभिनन्दन से"
         },
         {
           "option_id": "o3",
-          "text_hi": "गुरु द्वारा शिष्यों से"
+          "text_hi": "राजा द्वारा सैनिकों से"
         },
         {
           "option_id": "o4",
-          "text_hi": "वैद्य द्वारा रोगी से"
+          "text_hi": "गुरु द्वारा शिष्यों से"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.12.015cd"
@@ -452,7 +452,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "छः"
+          "text_hi": "आठ"
         },
         {
           "option_id": "o2",
@@ -460,15 +460,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "चार"
+          "text_hi": "छः"
         },
         {
           "option_id": "o4",
-          "text_hi": "आठ"
+          "text_hi": "चार"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.12.016ab"
@@ -481,23 +481,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "चार"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "दो"
         },
         {
+          "option_id": "o2",
+          "text_hi": "चार"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "छः"
+          "text_hi": "आठ"
         },
         {
           "option_id": "o4",
-          "text_hi": "आठ"
+          "text_hi": "छः"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "refs": [
         "charaka.sutra.12.016cd"
@@ -510,7 +510,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "महर्षियों का मत और पुनर्वसु का मत"
+          "text_hi": "केवल वार्योविद का मत"
         },
         {
           "option_id": "o2",
@@ -518,15 +518,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल मरीचि का मत"
+          "text_hi": "महर्षियों का मत और पुनर्वसु का मत"
         },
         {
           "option_id": "o4",
-          "text_hi": "केवल वार्योविद का मत"
+          "text_hi": "केवल मरीचि का मत"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "refs": [
         "charaka.sutra.12.017ab"
@@ -539,23 +539,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "वात के गुण, कारण, कर्म और उससे संबंधित चिकित्सकीय विवेचन"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "केवल शल्यकर्म"
         },
         {
-          "option_id": "o3",
+          "option_id": "o2",
           "text_hi": "केवल निद्रा"
         },
         {
-          "option_id": "o4",
+          "option_id": "o3",
           "text_hi": "केवल आहार-विहार"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वात के गुण, कारण, कर्म और उससे संबंधित चिकित्सकीय विवेचन"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "refs": [
         "charaka.sutra.12.016cd"

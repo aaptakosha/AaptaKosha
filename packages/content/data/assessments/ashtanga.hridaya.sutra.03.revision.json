@@ -19,7 +19,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "ऋतुचक्र और अयन का विभाजन"
+          "text_hi": "केवल नक्षत्र"
         },
         {
           "option_id": "b",
@@ -27,7 +27,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल नक्षत्र"
+          "text_hi": "ऋतुचक्र और अयन का विभाजन"
         },
         {
           "option_id": "d",
@@ -35,7 +35,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.01"
@@ -53,7 +53,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "बल निरन्तर बढ़ता है"
+          "text_hi": "केवल रात्रि में बढ़ता है"
         },
         {
           "option_id": "c",
@@ -61,7 +61,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल रात्रि में बढ़ता है"
+          "text_hi": "बल निरन्तर बढ़ता है"
         }
       ],
       "correct_option_ids": [
@@ -79,23 +79,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सौम्यता और बल की पुनः वृद्धि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अत्यधिक रूक्षता"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल उष्णता"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल कषायता"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अत्यधिक रूक्षता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सौम्यता और बल की पुनः वृद्धि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.05"
@@ -109,11 +109,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्रबल"
+          "text_hi": "केवल रात्रि में मन्द"
         },
         {
           "option_id": "b",
-          "text_hi": "अत्यन्त मन्द"
+          "text_hi": "प्रबल"
         },
         {
           "option_id": "c",
@@ -121,11 +121,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल रात्रि में मन्द"
+          "text_hi": "अत्यन्त मन्द"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.08"
@@ -139,23 +139,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बल और प्रबल अग्नि के अनुरूप पौष्टिक एवं उष्ण"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल लघु और शीत"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल उपवास"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल फलाहार"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बल और प्रबल अग्नि के अनुरूप पौष्टिक एवं उष्ण"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.10"
@@ -177,11 +177,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल पित्तक्षय"
+          "text_hi": "बल की अचानक वृद्धि"
         },
         {
           "option_id": "d",
-          "text_hi": "बल की अचानक वृद्धि"
+          "text_hi": "केवल पित्तक्षय"
         }
       ],
       "correct_option_ids": [
@@ -199,7 +199,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वमन, नस्य, धूम और व्यायाम आदि"
+          "text_hi": "केवल दुग्धपान"
         },
         {
           "option_id": "b",
@@ -207,7 +207,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल दुग्धपान"
+          "text_hi": "वमन, नस्य, धूम और व्यायाम आदि"
         },
         {
           "option_id": "d",
@@ -215,7 +215,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.20"
@@ -229,15 +229,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अत्यधिक व्यायाम और तीक्ष्ण/उष्ण आहार"
+          "text_hi": "हल्का भोजन"
         },
         {
           "option_id": "b",
-          "text_hi": "शीतल जल"
+          "text_hi": "अत्यधिक व्यायाम और तीक्ष्ण/उष्ण आहार"
         },
         {
           "option_id": "c",
-          "text_hi": "हल्का भोजन"
+          "text_hi": "शीतल जल"
         },
         {
           "option_id": "d",
@@ -245,7 +245,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.27"
@@ -289,7 +289,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मन्द होने की प्रवृत्ति"
+          "text_hi": "केवल ग्रीष्म जैसी"
         },
         {
           "option_id": "b",
@@ -301,11 +301,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल ग्रीष्म जैसी"
+          "text_hi": "मन्द होने की प्रवृत्ति"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.43"
@@ -319,11 +319,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हल्का, उष्ण और पाचन-सहायक"
+          "text_hi": "अत्यधिक गुरु और शीत"
         },
         {
           "option_id": "b",
-          "text_hi": "अत्यधिक गुरु और शीत"
+          "text_hi": "हल्का, उष्ण और पाचन-सहायक"
         },
         {
           "option_id": "c",
@@ -335,7 +335,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.46"
@@ -349,7 +349,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विरेचन और रक्तमोक्षण आदि"
+          "text_hi": "केवल अतिभोजन"
         },
         {
           "option_id": "b",
@@ -357,7 +357,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल अतिभोजन"
+          "text_hi": "विरेचन और रक्तमोक्षण आदि"
         },
         {
           "option_id": "d",
@@ -365,7 +365,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.50"
@@ -379,23 +379,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अगस्त्य के उदय से विशुद्ध हुआ जल, हितकर माना गया"
+          "text_hi": "केवल उष्ण जल"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल वर्षाजल"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अत्यन्त दूषित जल"
         },
         {
+          "option_id": "c",
+          "text_hi": "केवल वर्षाजल"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल उष्ण जल"
+          "text_hi": "अगस्त्य के उदय से विशुद्ध हुआ जल, हितकर माना गया"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.52"
@@ -409,7 +409,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अत्यधिक क्षार, दधि, तैल, दिवास्वप्न आदि"
+          "text_hi": "केवल जल"
         },
         {
           "option_id": "b",
@@ -417,15 +417,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "सभी मधुर पदार्थ"
+          "text_hi": "अत्यधिक क्षार, दधि, तैल, दिवास्वप्न आदि"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल जल"
+          "text_hi": "सभी मधुर पदार्थ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.55"
@@ -469,23 +469,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पुरानी चर्या धीरे-धीरे छोड़कर नई चर्या क्रमशः अपनानी चाहिए"
+          "text_hi": "सिर्फ उपवास करें"
         },
         {
           "option_id": "b",
-          "text_hi": "एक दिन में पूर्ण परिवर्तन"
+          "text_hi": "पुरानी चर्या धीरे-धीरे छोड़कर नई चर्या क्रमशः अपनानी चाहिए"
         },
         {
           "option_id": "c",
-          "text_hi": "नई चर्या कभी न अपनाएँ"
+          "text_hi": "एक दिन में पूर्ण परिवर्तन"
         },
         {
           "option_id": "d",
-          "text_hi": "सिर्फ उपवास करें"
+          "text_hi": "नई चर्या कभी न अपनाएँ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "ashtanga.hridaya.sutra.03.58"

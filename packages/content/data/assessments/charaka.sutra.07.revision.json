@@ -22,7 +22,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "उत्पन्न प्राकृतिक वेगों को न रोकना"
+          "text_hi": "केवल क्षुधा रोकना"
         },
         {
           "option_id": "c",
@@ -30,11 +30,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल क्षुधा रोकना"
+          "text_hi": "उत्पन्न प्राकृतिक वेगों को न रोकना"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "refs": [
         "charaka.sutra.07.003"
@@ -48,11 +48,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मूत्रकृच्छ्र"
+          "text_hi": "अतिनिद्रा"
         },
         {
           "option_id": "b",
-          "text_hi": "कामला"
+          "text_hi": "मूत्रकृच्छ्र"
         },
         {
           "option_id": "c",
@@ -60,11 +60,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "अतिनिद्रा"
+          "text_hi": "कामला"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.07.006"
@@ -78,23 +78,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बस्तिकर्म"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल उपवास"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल धूम"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "केवल निद्रा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "बस्तिकर्म"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल उपवास"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.07.009"
@@ -138,15 +138,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विण्मूत्रवात"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल शुक्र"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल अश्रु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विण्मूत्रवात"
         },
         {
           "option_id": "d",
@@ -154,7 +154,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.07.012"
@@ -168,7 +168,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रक्तमोक्षण"
+          "text_hi": "केवल तर्पण"
         },
         {
           "option_id": "b",
@@ -180,11 +180,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल तर्पण"
+          "text_hi": "रक्तमोक्षण"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.07.015"
@@ -198,23 +198,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "इन्द्रिय-दौर्बल्य"
+          "text_hi": "अतिनिद्रा"
         },
         {
           "option_id": "b",
-          "text_hi": "कामला"
+          "text_hi": "इन्द्रिय-दौर्बल्य"
         },
         {
           "option_id": "c",
-          "text_hi": "कुष्ठ"
+          "text_hi": "कामला"
         },
         {
           "option_id": "d",
-          "text_hi": "अतिनिद्रा"
+          "text_hi": "कुष्ठ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.07.016"
@@ -232,15 +232,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "अत्यन्त रूक्ष"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल शीत"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल अम्ल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अत्यन्त रूक्ष"
         }
       ],
       "correct_option_ids": [
@@ -258,11 +258,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शीत तर्पण"
+          "text_hi": "अतिव्यायाम"
         },
         {
           "option_id": "b",
-          "text_hi": "अतिव्यायाम"
+          "text_hi": "शीत तर्पण"
         },
         {
           "option_id": "c",
@@ -274,7 +274,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.07.021"
@@ -288,23 +288,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्वप्न और संवाहन"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "विरेचन"
-        },
-        {
-          "option_id": "c",
           "text_hi": "धूम"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "रक्तमोक्षण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्वप्न और संवाहन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "विरेचन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.07.023"
@@ -322,11 +322,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "मूत्र-पुरीष"
+          "text_hi": "क्षुधा-पिपासा"
         },
         {
           "option_id": "c",
-          "text_hi": "क्षुधा-पिपासा"
+          "text_hi": "मूत्र-पुरीष"
         },
         {
           "option_id": "d",
@@ -348,7 +348,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "उसे धारण करे"
+          "text_hi": "उसे निद्रा से जोड़े"
         },
         {
           "option_id": "b",
@@ -360,11 +360,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "उसे निद्रा से जोड़े"
+          "text_hi": "उसे धारण करे"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.07.028"
@@ -382,15 +382,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "अग्निमान्द्य"
+          "text_hi": "अतिनिद्रा"
         },
         {
           "option_id": "c",
-          "text_hi": "दुर्बलता"
+          "text_hi": "अग्निमान्द्य"
         },
         {
           "option_id": "d",
-          "text_hi": "अतिनिद्रा"
+          "text_hi": "दुर्बलता"
         }
       ],
       "correct_option_ids": [
@@ -408,15 +408,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कास"
+          "text_hi": "केवल बलवृद्धि"
         },
         {
           "option_id": "b",
-          "text_hi": "केवल लाघव"
+          "text_hi": "कास"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल बलवृद्धि"
+          "text_hi": "केवल लाघव"
         },
         {
           "option_id": "d",
@@ -424,7 +424,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.07.033"
@@ -438,15 +438,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "क्रमशः"
-        },
-        {
-          "option_id": "b",
           "text_hi": "अचानक"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "बिना मात्रा-विचार"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "क्रमशः"
         },
         {
           "option_id": "d",
@@ -454,7 +454,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.07.036"
@@ -468,23 +468,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दोषानुशयिता"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल आयु"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "केवल देश"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल ऋतु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोषानुशयिता"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.07.040"
@@ -498,23 +498,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "ईर्ष्या और क्रोध"
-        },
-        {
-          "option_id": "b",
           "text_hi": "केवल निद्रा"
         },
         {
+          "option_id": "b",
+          "text_hi": "ईर्ष्या और क्रोध"
+        },
+        {
           "option_id": "c",
-          "text_hi": "केवल तृष्णा"
+          "text_hi": "केवल क्षुधा"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल क्षुधा"
+          "text_hi": "केवल तृष्णा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.07.052"
@@ -532,15 +532,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "अतिव्यायाम"
+          "text_hi": "अहितसेवन"
         },
         {
           "option_id": "c",
-          "text_hi": "वेगधारण"
+          "text_hi": "अतिव्यायाम"
         },
         {
           "option_id": "d",
-          "text_hi": "अहितसेवन"
+          "text_hi": "वेगधारण"
         }
       ],
       "correct_option_ids": [
@@ -558,7 +558,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आहार, आचार और चेष्टा"
+          "text_hi": "केवल निद्रा"
         },
         {
           "option_id": "b",
@@ -566,15 +566,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल निद्रा"
+          "text_hi": "केवल व्यायाम"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल व्यायाम"
+          "text_hi": "आहार, आचार और चेष्टा"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.07.060"
@@ -588,7 +588,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दधि"
+          "text_hi": "मुद्ग"
         },
         {
           "option_id": "b",
@@ -596,15 +596,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "घृत"
+          "text_hi": "दधि"
         },
         {
           "option_id": "d",
-          "text_hi": "मुद्ग"
+          "text_hi": "घृत"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.07.061"

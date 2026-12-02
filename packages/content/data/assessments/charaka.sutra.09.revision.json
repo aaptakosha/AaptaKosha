@@ -18,23 +18,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "भिषक्, द्रव्य, उपस्थाता और रोगी"
+          "text_hi": "निदान, चिकित्सा, पथ्य और अपथ्य"
         },
         {
           "option_id": "b",
-          "text_hi": "दोष, धातु, मल और अग्नि"
+          "text_hi": "भिषक्, द्रव्य, उपस्थाता और रोगी"
         },
         {
           "option_id": "c",
-          "text_hi": "रस, रक्त, मांस और मेद"
+          "text_hi": "दोष, धातु, मल और अग्नि"
         },
         {
           "option_id": "d",
-          "text_hi": "निदान, चिकित्सा, पथ्य और अपथ्य"
+          "text_hi": "रस, रक्त, मांस और मेद"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.09.003ab"
@@ -48,7 +48,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "धातुसाम्य"
+          "text_hi": "केवल इन्द्रियसुख"
         },
         {
           "option_id": "b",
@@ -56,15 +56,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल बलवृद्धि"
+          "text_hi": "धातुसाम्य"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल इन्द्रियसुख"
+          "text_hi": "केवल बलवृद्धि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.09.005cd"
@@ -78,7 +78,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शौच"
+          "text_hi": "अविवेक"
         },
         {
           "option_id": "b",
@@ -86,15 +86,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "अविवेक"
+          "text_hi": "अनभ्यास"
         },
         {
           "option_id": "d",
-          "text_hi": "अनभ्यास"
+          "text_hi": "शौच"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.09.006cd"
@@ -139,7 +139,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "उपचारज्ञता"
+          "text_hi": "अशुचिता"
         },
         {
           "option_id": "b",
@@ -147,15 +147,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "अशुचिता"
+          "text_hi": "भयप्रवणता"
         },
         {
           "option_id": "d",
-          "text_hi": "भयप्रवणता"
+          "text_hi": "उपचारज्ञता"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.09.008ab"
@@ -169,11 +169,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अपने रोग की सूचना देने की क्षमता"
+          "text_hi": "चिकित्सकीय निर्देश छिपाना"
         },
         {
           "option_id": "b",
-          "text_hi": "चिकित्सकीय निर्देश छिपाना"
+          "text_hi": "अपने रोग की सूचना देने की क्षमता"
         },
         {
           "option_id": "c",
@@ -185,7 +185,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.09.009ab",
@@ -204,15 +204,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "8"
+          "text_hi": "20"
         },
         {
           "option_id": "c",
-          "text_hi": "12"
+          "text_hi": "8"
         },
         {
           "option_id": "d",
-          "text_hi": "20"
+          "text_hi": "12"
         }
       ],
       "correct_option_ids": [
@@ -230,7 +230,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वह ज्ञाता, निर्देशक और योजक है"
+          "text_hi": "क्योंकि केवल द्रव्य ही उपचार करता है"
         },
         {
           "option_id": "b",
@@ -238,7 +238,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "क्योंकि केवल द्रव्य ही उपचार करता है"
+          "text_hi": "वह ज्ञाता, निर्देशक और योजक है"
         },
         {
           "option_id": "d",
@@ -246,7 +246,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.09.010cd",
@@ -261,7 +261,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कुशल कर्ता के बिना साधन अपना गुण पूर्ण नहीं दिखाते"
+          "text_hi": "केवल रोगी पर्याप्त है"
         },
         {
           "option_id": "b",
@@ -269,7 +269,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "केवल रोगी पर्याप्त है"
+          "text_hi": "कुशल कर्ता के बिना साधन अपना गुण पूर्ण नहीं दिखाते"
         },
         {
           "option_id": "d",
@@ -277,7 +277,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.09.013ab",
@@ -292,23 +292,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अज्ञानपूर्ण चिकित्सा गंभीर हानि कर सकती है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अज्ञान पर्याप्त है"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अनुभव की आवश्यकता नहीं"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "शास्त्र का अध्ययन बाधक है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अज्ञान पर्याप्त है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अज्ञानपूर्ण चिकित्सा गंभीर हानि कर सकती है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.09.015cd",
@@ -323,23 +323,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शास्त्र, अर्थविज्ञान, प्रवृत्ति और कर्मदर्शन"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल धन, यश, पद और वाक्पटुता"
-        },
-        {
-          "option_id": "c",
           "text_hi": "केवल आहार और निद्रा"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "शास्त्र, अर्थविज्ञान, प्रवृत्ति और कर्मदर्शन"
+        },
+        {
+          "option_id": "c",
           "text_hi": "केवल औषधि-संग्रह"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल धन, यश, पद और वाक्पटुता"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.09.018ab",
@@ -362,11 +362,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "शब्द, स्पर्श, रूप और रस"
+          "text_hi": "दिन, रात्रि, ऋतु और देश"
         },
         {
           "option_id": "d",
-          "text_hi": "दिन, रात्रि, ऋतु और देश"
+          "text_hi": "शब्द, स्पर्श, रूप और रस"
         }
       ],
       "correct_option_ids": [
@@ -385,23 +385,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पात्र के अनुसार"
-        },
-        {
-          "option_id": "b",
           "text_hi": "सभी रोगियों के लिए एक ही प्रकार से"
         },
         {
+          "option_id": "b",
+          "text_hi": "केवल ऋतु के अनुसार"
+        },
+        {
           "option_id": "c",
-          "text_hi": "केवल औषधि के नाम के अनुसार"
+          "text_hi": "पात्र के अनुसार"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल ऋतु के अनुसार"
+          "text_hi": "केवल औषधि के नाम के अनुसार"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.09.020cd"
@@ -415,11 +415,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विद्या"
+          "text_hi": "निर्णय-विमुखता"
         },
         {
           "option_id": "b",
-          "text_hi": "अवधानहीनता"
+          "text_hi": "विद्या"
         },
         {
           "option_id": "c",
@@ -427,11 +427,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "निर्णय-विमुखता"
+          "text_hi": "अवधानहीनता"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.09.021ab"
@@ -445,7 +445,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विद्या, मति, कर्मदृष्टि, अभ्यास, सिद्धि और आश्रय"
+          "text_hi": "केवल वाक्पटुता और प्रसिद्धि"
         },
         {
           "option_id": "b",
@@ -457,11 +457,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल वाक्पटुता और प्रसिद्धि"
+          "text_hi": "विद्या, मति, कर्मदृष्टि, अभ्यास, सिद्धि और आश्रय"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.09.022ab"
@@ -479,7 +479,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "शास्त्र की आवश्यकता समाप्त करना"
+          "text_hi": "केवल औषधि की मात्रा तय करना"
         },
         {
           "option_id": "c",
@@ -487,7 +487,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल औषधि की मात्रा तय करना"
+          "text_hi": "शास्त्र की आवश्यकता समाप्त करना"
         }
       ],
       "correct_option_ids": [
@@ -506,7 +506,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्वगुण-संपदा के विकास में प्रयत्न करना"
+          "text_hi": "केवल दूसरों पर निर्भर रहना"
         },
         {
           "option_id": "b",
@@ -518,11 +518,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल दूसरों पर निर्भर रहना"
+          "text_hi": "स्वगुण-संपदा के विकास में प्रयत्न करना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "refs": [
         "charaka.sutra.09.025cd"
@@ -536,11 +536,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मैत्री, कारुण्य, प्रीति और उपेक्षा"
+          "text_hi": "अहंकार, स्पर्धा, दम्भ और ईर्ष्या"
         },
         {
           "option_id": "b",
-          "text_hi": "क्रोध, द्वेष, भय और लोभ"
+          "text_hi": "मैत्री, कारुण्य, प्रीति और उपेक्षा"
         },
         {
           "option_id": "c",
@@ -548,11 +548,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "अहंकार, स्पर्धा, दम्भ और ईर्ष्या"
+          "text_hi": "क्रोध, द्वेष, भय और लोभ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "refs": [
         "charaka.sutra.09.026ab",
@@ -567,23 +567,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चार पाद और प्रत्येक के चार गुण"
-        },
-        {
-          "option_id": "b",
           "text_hi": "दो पाद और आठ गुण"
         },
         {
+          "option_id": "b",
+          "text_hi": "आठ पाद और दो गुण"
+        },
+        {
           "option_id": "c",
-          "text_hi": "एक पाद और चार गुण"
+          "text_hi": "चार पाद और प्रत्येक के चार गुण"
         },
         {
           "option_id": "d",
-          "text_hi": "आठ पाद और दो गुण"
+          "text_hi": "एक पाद और चार गुण"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "refs": [
         "charaka.sutra.09.027ab"

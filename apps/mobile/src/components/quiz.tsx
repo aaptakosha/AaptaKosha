@@ -5,9 +5,11 @@ import {
   chapterIdOfVerse,
   formatClock,
   newId,
+  optionLetter,
   recordAttempt,
   remainingSeconds,
   scoreQuiz,
+  withShuffledOptions,
   type PoolQuestion,
   type QuizScore,
   type Verse,
@@ -46,7 +48,8 @@ function useSourceVerse(q: PoolQuestion | undefined, show: boolean): Verse | und
 
 export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: Props) {
   const { t, update } = useApp();
-  const [seed, setSeed] = useState<string | null>(null);
+  // One seed per attempt: options are shuffled once and stay stable for that attempt.
+  const [seed, setSeed] = useState<string>(() => newId());
   const [started, setStarted] = useState(mode === "practice");
   const [startedAt, setStartedAt] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
@@ -57,10 +60,11 @@ export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: P
   const saved = useRef(false);
 
   const test = useMemo(
-    () => (mode === "mock" && mock && seed ? buildMockTest(all, { count: mock.count, secondsPerQuestion: mock.secondsPerQuestion, seed }) : null),
-    [mode, mock, all, seed],
+    () => (mode === "mock" && mock && started ? buildMockTest(all, { count: mock.count, secondsPerQuestion: mock.secondsPerQuestion, seed }) : null),
+    [mode, mock, all, seed, started],
   );
-  const questions = test ? test.questions : all;
+  const practice = useMemo(() => (mode === "practice" ? withShuffledOptions(all, seed) : null), [mode, all, seed]);
+  const questions = test ? test.questions : (practice ?? []);
   const q = questions[index];
   const left = test ? remainingSeconds(startedAt, test.duration_seconds, now) : 0;
   const isRevealed = mode === "practice" && !!q && !!revealed[q.question_id];
@@ -108,7 +112,7 @@ export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: P
     setIndex(0);
     setStartedAt(Date.now());
     setNow(Date.now());
-    if (mode === "mock") setSeed(String(Date.now()));
+    setSeed(newId());
   };
 
   if (mode === "mock" && !started) {
@@ -116,7 +120,7 @@ export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: P
     return (
       <Card style={{ alignItems: "center" }}>
         <P>{n} {t("questions")} · {formatClock(n * (mock?.secondsPerQuestion ?? 60))}</P>
-        <Button title={t("start")} onPress={() => { setSeed(String(Date.now())); setStarted(true); setStartedAt(Date.now()); setNow(Date.now()); }} />
+        <Button title={t("start")} onPress={() => { setSeed(newId()); setStarted(true); setStartedAt(Date.now()); setNow(Date.now()); }} />
       </Card>
     );
   }
@@ -169,7 +173,7 @@ function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion;
     <Card>
       <Text style={st.prompt}><Text style={{ color: colors.turmeric }}>{n}. </Text>{q.prompt_hi}</Text>
       <View style={{ gap: 8 }} accessibilityRole="radiogroup">
-        {q.options.map((o) => {
+        {q.options.map((o, i) => {
           const correct = q.correct_option_ids.includes(o.option_id);
           const isSel = selected === o.option_id;
           return (
@@ -181,7 +185,7 @@ function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion;
               onPress={() => onSelect?.(o.option_id)}
               style={[st.option, isSel && st.optSel, revealed && correct && st.optOk, revealed && isSel && !correct && st.optBad]}
             >
-              <Text style={st.optKey}>{o.option_id.toUpperCase()}</Text>
+              <Text style={st.optKey}>{optionLetter(i)}</Text>
               <Text style={st.optText}>{o.text_hi}</Text>
             </Pressable>
           );

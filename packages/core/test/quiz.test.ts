@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Assessment, Question } from "../src/schema";
-import { buildMockTest, formatClock, questionPool, remainingSeconds, scoreQuiz } from "../src/quiz";
+import { buildMockTest, formatClock, optionLetter, questionPool, remainingSeconds, scoreQuiz, withShuffledOptions } from "../src/quiz";
 
 const q = (id: string, correct: string, points = 1): Question => ({
   question_id: id,
@@ -60,5 +60,33 @@ describe("mock test", () => {
     expect(remainingSeconds(0, 60, 15_500)).toBe(45);
     expect(remainingSeconds(0, 60, 120_000)).toBe(0);
     expect(formatClock(605)).toBe("10:05");
+  });
+});
+
+describe("option shuffle", () => {
+  const base = Array.from({ length: 40 }, (_, i) => q(`s.q${i}`, "a"));
+  it("is stable for the same attempt seed and keeps option ids", () => {
+    const a = withShuffledOptions(base, "attempt-1");
+    const b = withShuffledOptions(base, "attempt-1");
+    expect(a.map((x) => x.options.map((o) => o.option_id))).toEqual(b.map((x) => x.options.map((o) => o.option_id)));
+    for (const x of a) expect([...x.options.map((o) => o.option_id)].sort()).toEqual(["a", "b", "c", "d"]);
+    expect(scoreQuiz(a, Object.fromEntries(a.map((x) => [x.question_id, "a"]))).correct).toBe(40);
+  });
+  it("spreads the correct answer across positions and changes with the seed", () => {
+    const a = withShuffledOptions(base, "attempt-1");
+    const pos = new Set(a.map((x) => x.options.findIndex((o) => o.option_id === "a")));
+    expect(pos.size).toBe(4);
+    const c = withShuffledOptions(base, "attempt-2");
+    expect(c.map((x) => x.options[0]!.option_id)).not.toEqual(a.map((x) => x.options[0]!.option_id));
+  });
+  it("shuffles mock tests by default", () => {
+    const pool = questionPool([{ schema_version: 1, content_id: "c", kind: "assessment", title_hi: "c", subject_id: "S", mode: "x", status: "p", questions: base }]);
+    const t = buildMockTest(pool, { count: 40, seed: "m" });
+    expect(new Set(t.questions.map((x) => x.options.findIndex((o) => o.option_id === "a"))).size).toBe(4);
+    const plain = buildMockTest(pool, { count: 40, seed: "m", shuffleOptions: false });
+    expect(plain.questions.every((x) => x.options[0]!.option_id === "a")).toBe(true);
+  });
+  it("labels options by position", () => {
+    expect([0, 1, 2, 3].map(optionLetter).join("")).toBe("ABCD");
   });
 });
