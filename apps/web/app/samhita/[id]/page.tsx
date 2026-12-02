@@ -38,6 +38,9 @@ function VerseBlock({ v, index, chapterId }: { v: Verse; index: number; chapterI
       {v.vyakhya_hi && (
         <div className="layer"><p className="layer-label"><T k="vyakhya" /></p><p lang="hi">{v.vyakhya_hi}</p></div>
       )}
+      {v.vyakhya_en && (
+        <div className="layer"><p className="layer-label"><T k="vyakhya" /> (English)</p><p lang="en">{v.vyakhya_en}</p></div>
+      )}
       {v.tika?.map((tk) => (
         <details key={tk.commentary_id} className="layer tika">
           <summary className="layer-label">{tk.commentary_id === "tika" ? <T k="tika" /> : <><T k="tika" /> — {tk.label_hi}</>}</summary>

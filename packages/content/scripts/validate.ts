@@ -7,7 +7,7 @@
  *  5. cross references resolve (units → verses, questions → verses/units/content,
  *     curriculum links, daily shloka set, chapter_ref, samhita_ref, provenance_path).
  *  6. src/generated/loaders.ts is up to date with the registry.
- *  7. Sanskrit/Hindi fields are non-empty; suspected scrape artifacts are reported as warnings.
+ *  7. Sanskrit/Hindi fields are non-empty; scraped web text and English-in-Hindi fields are errors.
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
@@ -90,8 +90,12 @@ for (const [cid, doc] of loaded) {
       verseOwner.set(v.verse_id, cid);
       if (v.legacy_id) verseOwner.set(v.legacy_id, cid);
       if (!v.verse_id.startsWith(cid + ".")) err(`${cid}: verse_id ${v.verse_id} must start with the chapter id`);
-      if (/TransLiteral|Dictionary|Search/.test(v.sanskrit) && !v.quality_flags?.includes("scrape_artifact_suspected"))
-        err(`${v.verse_id}: suspected scrape text is not flagged`);
+      // Scraped web-page text must never ship to readers (flagging it is not enough).
+      for (const [field, text] of Object.entries({ sanskrit: v.sanskrit, anuvad_hi: v.anuvad_hi, vyakhya_hi: v.vyakhya_hi }))
+        if (text && /TransLiteral|Nonprofit Public Service|Tags :|Dictionary|Prashna Search/.test(text)) err(`${v.verse_id}: scraped web text in ${field}`);
+      if (v.quality_flags?.includes("scrape_artifact_suspected")) err(`${v.verse_id}: flagged scrape_artifact_suspected — clean the text before shipping`);
+      if (v.vyakhya_hi && /[A-Za-z]/.test(v.vyakhya_hi) && (v.vyakhya_hi.match(/[A-Za-z]/g)?.length ?? 0) > (v.vyakhya_hi.match(/[\u0900-\u097f]/g)?.length ?? 0))
+        err(`${v.verse_id}: vyakhya_hi is mostly Latin script — use vyakhya_en`);
       if (v.quality_flags?.length) warnings.push(`${v.verse_id}: ${v.quality_flags.join(", ")}`);
     }
     // The same Sanskrit twice in one chapter means a mis-split (e.g. Charaka Su 1.14/1.15 before Dec 2026).

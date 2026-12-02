@@ -27,30 +27,42 @@
   "units": [
     {
       "unit_id": "sarangadhara.purva.06.unit-01",
-      "legacy_id": "LU1",
-      "title_hi": "आहार-परिचय और पाचन का प्रारम्भ",
-      "range": "1-5",
+      "title_hi": "आहार का पाक-क्रम, सार और मल",
+      "range": "1-7",
       "verse_ids": [
         "sarangadhara.purva.06.1",
         "sarangadhara.purva.06.2",
         "sarangadhara.purva.06.3",
         "sarangadhara.purva.06.4",
-        "sarangadhara.purva.06.5"
+        "sarangadhara.purva.06.5",
+        "sarangadhara.purva.06.6",
+        "sarangadhara.purva.06.7"
       ]
     },
     {
       "unit_id": "sarangadhara.purva.06.unit-02",
-      "legacy_id": "LU2",
-      "title_hi": "ग्रहणी, अग्नि और धातुपोषण",
-      "range": "6-18",
+      "title_hi": "रस से रक्त और धातुओं का पाक-क्रम",
+      "range": "8-10",
       "verse_ids": [
-        "sarangadhara.purva.06.6",
-        "sarangadhara.purva.06.7",
         "sarangadhara.purva.06.8",
         "sarangadhara.purva.06.9",
-        "sarangadhara.purva.06.10",
+        "sarangadhara.purva.06.10"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.06.unit-03",
+      "title_hi": "गर्भोत्पत्ति",
+      "range": "11-12",
+      "verse_ids": [
         "sarangadhara.purva.06.11",
-        "sarangadhara.purva.06.12",
+        "sarangadhara.purva.06.12"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.06.unit-04",
+      "title_hi": "बालक की औषध-मात्रा और वयोनुसार कर्म",
+      "range": "13-18",
+      "verse_ids": [
         "sarangadhara.purva.06.13",
         "sarangadhara.purva.06.14",
         "sarangadhara.purva.06.15",
@@ -60,50 +72,35 @@
       ]
     },
     {
-      "unit_id": "sarangadhara.purva.06.unit-03",
-      "legacy_id": "LU3",
-      "title_hi": "रस, मल और धातु-परिणाम",
-      "range": "19-29",
+      "unit_id": "sarangadhara.purva.06.unit-05",
+      "title_hi": "बाल्य आदि का दशक-क्रम से ह्रास",
+      "range": "19",
       "verse_ids": [
-        "sarangadhara.purva.06.19",
+        "sarangadhara.purva.06.19"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.06.unit-06",
+      "title_hi": "प्रकृति-लक्षण",
+      "range": "20-23",
+      "verse_ids": [
         "sarangadhara.purva.06.20",
         "sarangadhara.purva.06.21",
         "sarangadhara.purva.06.22",
-        "sarangadhara.purva.06.23",
+        "sarangadhara.purva.06.23"
+      ]
+    },
+    {
+      "unit_id": "sarangadhara.purva.06.unit-07",
+      "title_hi": "निद्रा, मूर्च्छा, ग्लानि, जृम्भा, क्षुत और उद्गार",
+      "range": "24-28",
+      "verse_ids": [
         "sarangadhara.purva.06.24",
         "sarangadhara.purva.06.25",
         "sarangadhara.purva.06.26",
         "sarangadhara.purva.06.27",
         "sarangadhara.purva.06.28"
       ]
-    },
-    {
-      "unit_id": "sarangadhara.purva.06.unit-04",
-      "legacy_id": "LU4",
-      "title_hi": "स्त्री-प्रसूति परिचर्या और नाल-छेदन",
-      "range": "30-44",
-      "verse_ids": []
-    },
-    {
-      "unit_id": "sarangadhara.purva.06.unit-05",
-      "legacy_id": "LU5",
-      "title_hi": "अन्नप्राशन और बालकोचित उपचार",
-      "range": "45-54",
-      "verse_ids": []
-    },
-    {
-      "unit_id": "sarangadhara.purva.06.unit-06",
-      "legacy_id": "LU6",
-      "title_hi": "धातु-परिणाम और आहारजन्य अवस्थाएँ",
-      "range": "55-74",
-      "verse_ids": []
-    },
-    {
-      "unit_id": "sarangadhara.purva.06.unit-07",
-      "legacy_id": "LU7",
-      "title_hi": "क्लम, उत्क्लेश, ग्लानि और गौरव",
-      "range": "75-78",
-      "verse_ids": []
     }
   ],
   "verses": [
@@ -111,18 +108,16 @@
       "verse_id": "sarangadhara.purva.06.1",
       "label": "1",
       "kind": "verse",
-      "sanskrit": "पूर्वखण्डम् - षष्ठोऽध्यायः - TransLiteral Foundations TransLiteral A Nonprofit Public Service Initiative. Literature Ancestry Dictionary Prashna Search संस्कृत सूची | संस्कृत स्तोत्र साहित्य | संहिता | शार्ङ्गधर संहिता | पूर्वखण्डम् | षष्ठोऽध्यायः पूर्वखण्डम् प्रथमोऽध्यायः द्वितीयोऽध्यायः तृतीयोऽध्यायः चतुर्थोऽध्यायः पञ्चमोऽध्यायः षष्ठोऽध्यायः सप्तमोऽध्यायः पूर्वखण्डम् - षष्ठोऽध्यायः संहिता हिन्दू धर्मातील पवित्र आणि सर्वोच्च धर्मग्रन्थ वेदांतील मन्त्रांचे खण्ड होत. Tags : Ayurved samhita sanskrit sharangdhar samhita आयुर्वेद शार्ङ्गधर संहिता संस्कृत संहिता आहारादिगतिकथनम् Translation - भाषांतर तत्र आहारादिगतिकथनम् आहारस्य पाकक्रमनिर्देशः यात्यामाशयमाहारः पूर्वं प्राणानिलेरितः माधुर्यं फेनभावं च षड्रसोऽपि लभेत सः ॥१॥",
-      "vyakhya_hi": "आहार तृप्ति, तत्काल बल, शरीरधारण तथा आयु, तेज, उत्साह, स्मृति, ओज और अग्नि की वृद्धि से सम्बद्ध बताया गया है।",
-      "quality_flags": [
-        "scrape_artifact_suspected"
-      ]
+      "sanskrit": "तत्र आहारादिगतिकथनम् आहारस्य पाकक्रमनिर्देशः यात्यामाशयमाहारः पूर्वं प्राणानिलेरितः माधुर्यं फेनभावं च षड्रसोऽपि लभेत सः ॥१॥",
+      "verification_status": "scrape_text_removed_2026_12",
+      "vyakhya_hi": "आहार प्राणवायु से प्रेरित होकर प्रारम्भ में आमाशय की ओर जाता है।"
     },
     {
       "verse_id": "sarangadhara.purva.06.2",
       "label": "2",
       "kind": "verse",
       "sanskrit": "आहारस्याम्लभाव ग्रहणीनयन कटुभावानां निर्देशः अथ पाचकपित्तेन विदग्धश्चाम्लतां व्रजेत् ततः समानमरुता ग्रहणीमभिनीयते ग्रहण्यां पच्यते कोष्ठवह्विना जायते कटुः ॥२॥",
-      "vyakhya_hi": "आहार के छह प्रकार—भोज्य, भक्ष्य, चर्व्य, लेह्य, चोष्य और पेय—बताये गये हैं।"
+      "vyakhya_hi": "पाचन-क्रम में आहार की अवस्थाओं का वर्णन किया गया है।"
     },
     {
       "verse_id": "sarangadhara.purva.06.3",
@@ -134,22 +129,19 @@
       "verse_id": "sarangadhara.purva.06.4",
       "label": "4",
       "kind": "verse",
-      "sanskrit": "परिपक्वस्य रसस्य कार्याणि वह्नेर्बलेन माधुर्यं स्निग्धतां याति तद्र सः पुष्णाति धातूनखिलान्सम्यक्पक्वोऽमृतोपमः ॥४॥",
-      "vyakhya_hi": "आहार प्राणवायु से प्रेरित होकर प्रारम्भ में आमाशय की ओर जाता है।"
+      "sanskrit": "परिपक्वस्य रसस्य कार्याणि वह्नेर्बलेन माधुर्यं स्निग्धतां याति तद्र सः पुष्णाति धातूनखिलान्सम्यक्पक्वोऽमृतोपमः ॥४॥"
     },
     {
       "verse_id": "sarangadhara.purva.06.5",
       "label": "5",
       "kind": "verse",
-      "sanskrit": "आमरसस्य कार्याणि मन्दबह्निविदग्धश्च कटुश्चाम्लो भवेद्र सः विषभावं व्रजेद्वाऽपि कुर्याद्वा रोगसंकरम् ॥५॥",
-      "vyakhya_hi": "पाचन-क्रम में आहार की अवस्थाओं का वर्णन किया गया है।"
+      "sanskrit": "आमरसस्य कार्याणि मन्दबह्निविदग्धश्च कटुश्चाम्लो भवेद्र सः विषभावं व्रजेद्वाऽपि कुर्याद्वा रोगसंकरम् ॥५॥"
     },
     {
       "verse_id": "sarangadhara.purva.06.6",
       "label": "6",
       "kind": "verse",
-      "sanskrit": "आहारस्य सारमलपदार्थयोर्निर्देशादिकम् आहारस्य रसः सारः सारहीनो मलद्र वः शिराभिस्तज्जलं नीतं वस्तौ मूत्रत्वमाप्नुयात् ॥६॥",
-      "vyakhya_hi": "ग्रहणी को छठी पित्तधरा कला तथा आमाशय-पक्वाशय के मध्य स्थित बताया गया है।"
+      "sanskrit": "आहारस्य सारमलपदार्थयोर्निर्देशादिकम् आहारस्य रसः सारः सारहीनो मलद्र वः शिराभिस्तज्जलं नीतं वस्तौ मूत्रत्वमाप्नुयात् ॥६॥"
     },
     {
       "verse_id": "sarangadhara.purva.06.7",
@@ -301,5 +293,8 @@
       "topic": "लक्षण",
       "prompt_hi": "क्लम, उत्क्लेश, ग्लानि और गौरव के लक्षणों में मुख्य अंतर लिखिए।"
     }
+  ],
+  "editorial_notes": [
+    "Dec 2026: units rebuilt from the verse headings present in this witness (vv 1-28); misaligned vyakhya notes removed except two re-placed by hand (v1, v2); scraped page text removed from v1."
   ]
 }

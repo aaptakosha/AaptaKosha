@@ -57,6 +57,8 @@ export const Verse = z.strictObject({
   anuvad_hi: Str.optional(),
   /** व्याख्या */
   vyakhya_hi: Str.optional(),
+  /** explanation written in English (shown with lang="en") */
+  vyakhya_en: Str.optional(),
   /** टीका layers, in source order */
   tika: z.array(Tika).optional(),
   tika_block_ids: z.array(Str).optional(),
