@@ -1,18 +1,25 @@
 /**
  * Language, Supabase session and learner data for the mobile app.
- * Learner data lives in AsyncStorage first (works offline) and syncs to
- * Supabase whenever the learner is signed in and online.
+ * Learner data lives in AsyncStorage first (works offline), one key per
+ * account (see core local-store.ts), and syncs to Supabase whenever the
+ * learner is signed in and online.
  */
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import type { Session } from "@supabase/supabase-js";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   DEFAULT_LOCALE,
+  clearLocalData,
   emptyUserData,
   isLocale,
-  parseUserData,
+  mergeUserData,
+  openLocalData,
+  parseSyncCursor,
+  saveLocalData,
+  syncCursorKey,
   syncUserData,
   t as translate,
+  type KeyValueStore,
   type Locale,
   type MessageKey,
   type SupabaseLike,
@@ -21,7 +28,8 @@ import {
 import { supabase } from "./supabase";
 
 const LOCALE_KEY = "aaptakosha:locale";
-const DATA_KEY = "aaptakosha:userdata:v1";
+const SYNC_DELAY_MS = 4000;
+const store: KeyValueStore = AsyncStorage;
 
 type SyncState = "idle" | "syncing" | "synced" | "error";
 type Ctx = {
@@ -29,8 +37,10 @@ type Ctx = {
   setLocale: (l: Locale) => void;
   t: (k: MessageKey) => string;
   data: UserData;
+  ready: boolean;
   update: (fn: (d: UserData) => UserData) => void;
   session: Session | null;
+  authReady: boolean;
   configured: boolean;
   sync: SyncState;
   syncNow: () => Promise<void>;
@@ -39,60 +49,92 @@ type Ctx = {
 
 const AppContext = createContext<Ctx | null>(null);
 
+/** Data is always held with the account it belongs to, so it is never saved under another account's key. */
+type Owned = { owner: string | null; data: UserData; ready: boolean };
+
 export function AppProviders({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>(DEFAULT_LOCALE);
-  const [data, setData] = useState<UserData>(emptyUserData);
-  const [loaded, setLoaded] = useState(false);
+  const [owned, setOwned] = useState<Owned>({ owner: null, data: emptyUserData(), ready: false });
   const [session, setSession] = useState<Session | null>(null);
+  const [authReady, setAuthReady] = useState(!supabase);
   const [sync, setSync] = useState<SyncState>("idle");
-  const dataRef = useRef(data);
+  const ownedRef = useRef(owned);
   useEffect(() => {
-    dataRef.current = data;
-  }, [data]);
+    ownedRef.current = owned;
+  }, [owned]);
+  const uid = session?.user.id ?? null;
 
   useEffect(() => {
-    void (async () => {
-      const [l, d] = await Promise.all([AsyncStorage.getItem(LOCALE_KEY), AsyncStorage.getItem(DATA_KEY)]);
+    void AsyncStorage.getItem(LOCALE_KEY).then((l) => {
       if (isLocale(l)) setLocaleState(l);
-      setData(parseUserData(d));
-      setLoaded(true);
-    })();
+    });
   }, []);
 
   useEffect(() => {
-    if (loaded) void AsyncStorage.setItem(DATA_KEY, JSON.stringify(data));
-  }, [data, loaded]);
-
-  useEffect(() => {
     if (!supabase) return;
-    supabase.auth.getSession().then(({ data: s }) => setSession(s.session));
+    supabase.auth.getSession().then(({ data: s }) => {
+      setSession(s.session);
+      setAuthReady(true);
+    });
     const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
     return () => sub.subscription.unsubscribe();
   }, []);
 
-  const syncNow = useCallback(async () => {
-    if (!supabase || !session) return;
-    setSync("syncing");
-    try {
-      const merged = await syncUserData(supabase as unknown as SupabaseLike, session.user.id, dataRef.current);
-      setData(merged);
-      setSync("synced");
-    } catch (e) {
-      console.warn("sync failed", e);
-      setSync("error");
-    }
-  }, [session]);
+  useEffect(() => {
+    if (!authReady) return;
+    let alive = true;
+    void openLocalData(store, uid).then((data) => {
+      if (alive) setOwned({ owner: uid, data, ready: true });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [uid, authReady]);
 
   useEffect(() => {
-    if (session && loaded) void syncNow();
-  }, [session, loaded, syncNow]);
+    if (owned.ready) void saveLocalData(store, owned.owner, owned.data);
+  }, [owned]);
 
+  const inFlight = useRef<Promise<void> | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const syncNow = useCallback(async () => {
+    if (!supabase || !uid) return;
+    if (inFlight.current) return inFlight.current;
+    const client = supabase;
+    const run = (async () => {
+      const current = ownedRef.current;
+      if (!current.ready || current.owner !== uid) return;
+      setSync("syncing");
+      try {
+        const key = syncCursorKey(uid);
+        const res = await syncUserData(client as unknown as SupabaseLike, uid, current.data, parseSyncCursor(await AsyncStorage.getItem(key)));
+        if (ownedRef.current.owner !== uid) return;
+        await AsyncStorage.setItem(key, JSON.stringify(res.cursor));
+        setOwned((o) => (o.owner === uid ? { ...o, data: mergeUserData(res.data, o.data) } : o));
+        setSync("synced");
+      } catch (e) {
+        console.warn("sync failed", e);
+        setSync("error");
+      }
+    })();
+    inFlight.current = run;
+    try {
+      await run;
+    } finally {
+      inFlight.current = null;
+    }
+  }, [uid]);
+
+  useEffect(() => {
+    if (uid && owned.ready && owned.owner === uid) void syncNow();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [uid, owned.ready, owned.owner]);
+
   const update = useCallback(
     (fn: (d: UserData) => UserData) => {
-      setData((d) => fn(d));
+      setOwned((o) => ({ ...o, data: fn(o.data) }));
       if (timer.current) clearTimeout(timer.current);
-      timer.current = setTimeout(() => void syncNow(), 4000);
+      timer.current = setTimeout(() => void syncNow(), SYNC_DELAY_MS);
     },
     [syncNow],
   );
@@ -103,14 +145,23 @@ export function AppProviders({ children }: { children: ReactNode }) {
   }, []);
 
   const signOut = useCallback(async () => {
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = null;
+    if (uid) await syncNow().catch(() => undefined);
+    const prev = ownedRef.current.owner;
     await supabase?.auth.signOut();
+    const fresh = await clearLocalData(store, prev);
+    setOwned({ owner: null, data: fresh, ready: true });
     setSession(null);
     setSync("idle");
-  }, []);
+  }, [uid, syncNow]);
 
   const value = useMemo<Ctx>(
-    () => ({ locale, setLocale, t: (k) => translate(locale, k), data, update, session, configured: !!supabase, sync, syncNow, signOut }),
-    [locale, setLocale, data, update, session, sync, syncNow, signOut],
+    () => ({
+      locale, setLocale, t: (k) => translate(locale, k), data: owned.data, ready: owned.ready, update, session, authReady,
+      configured: !!supabase, sync, syncNow, signOut,
+    }),
+    [locale, setLocale, owned, update, session, authReady, sync, syncNow, signOut],
   );
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
 }

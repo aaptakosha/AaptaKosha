@@ -14,3 +14,4 @@ export * from "./markdown";
 export * from "./i18n";
 export * from "./userdata";
 export * from "./sync";
+export * from "./local-store";

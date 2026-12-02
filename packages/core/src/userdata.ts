@@ -189,7 +189,26 @@ function mergeMap<T extends Stamped>(a: Record<string, T>, b: Record<string, T>)
   return out;
 }
 
-/** Last-write-wins merge, record by record. Commutative for distinct timestamps. */
+/** Study days from two devices: keep the larger counts so activity isn't lost to last-write-wins. */
+function mergeDays(a: Record<string, StudyDay>, b: Record<string, StudyDay>): Record<string, StudyDay> {
+  const out: Record<string, StudyDay> = { ...a };
+  for (const [k, v] of Object.entries(b)) {
+    const cur = out[k];
+    if (!cur) out[k] = v;
+    else if (cur.minutes >= v.minutes && cur.activities >= v.activities && cur.updated_at >= v.updated_at) continue;
+    else if (v.minutes >= cur.minutes && v.activities >= cur.activities && v.updated_at >= cur.updated_at) out[k] = v;
+    else
+      out[k] = {
+        day: k,
+        minutes: Math.max(cur.minutes, v.minutes),
+        activities: Math.max(cur.activities, v.activities),
+        updated_at: cur.updated_at > v.updated_at ? cur.updated_at : v.updated_at,
+      };
+  }
+  return out;
+}
+
+/** Last-write-wins merge, record by record (study days: max per field). Commutative for distinct timestamps. */
 export function mergeUserData(a: UserData, b: UserData): UserData {
   return {
     version: 1,
@@ -198,7 +217,7 @@ export function mergeUserData(a: UserData, b: UserData): UserData {
     progress: mergeMap(a.progress, b.progress),
     cards: mergeMap(a.cards, b.cards),
     attempts: mergeMap(a.attempts, b.attempts),
-    study_days: mergeMap(a.study_days, b.study_days),
+    study_days: mergeDays(a.study_days, b.study_days),
   };
 }
 

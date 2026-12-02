@@ -1,16 +1,24 @@
 "use client";
 /**
  * App-wide client state: UI language, Supabase session, and the learner's
- * data (local-first in localStorage, synced to Supabase when signed in).
+ * data. Learner data is local-first (localStorage, one key per account; see
+ * core local-store.ts) and synced to Supabase when signed in.
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
 import {
   DEFAULT_LOCALE,
+  clearLocalData,
+  emptyUserData,
   isLocale,
-  parseUserData,
+  mergeUserData,
+  openLocalData,
+  parseSyncCursor,
+  saveLocalData,
+  syncCursorKey,
   syncUserData,
   t as translate,
+  type KeyValueStore,
   type Locale,
   type MessageKey,
   type SupabaseLike,
@@ -19,7 +27,13 @@ import {
 import { getSupabase } from "@/lib/supabase";
 
 const LOCALE_KEY = "aaptakosha:locale";
-const DATA_KEY = "aaptakosha:userdata:v1";
+const SYNC_DELAY_MS = 4000;
+
+const browserStore: KeyValueStore = {
+  getItem: (k) => localStorage.getItem(k),
+  setItem: (k, v) => localStorage.setItem(k, v),
+  removeItem: (k) => localStorage.removeItem(k),
+};
 
 type LocaleCtx = { locale: Locale; setLocale: (l: Locale) => void; t: (k: MessageKey) => string };
 const LocaleContext = createContext<LocaleCtx | null>(null);
@@ -27,6 +41,8 @@ const LocaleContext = createContext<LocaleCtx | null>(null);
 type SyncState = "idle" | "syncing" | "synced" | "error" | "offline";
 type DataCtx = {
   data: UserData;
+  /** true once the data for the current account (or guest) has been read from the device */
+  ready: boolean;
   update: (fn: (d: UserData) => UserData) => void;
   session: Session | null;
   authReady: boolean;
@@ -37,33 +53,30 @@ type DataCtx = {
 };
 const DataContext = createContext<DataCtx | null>(null);
 
+/** Data is always held together with the account it belongs to, so it can never be saved under another key. */
+type Owned = { owner: string | null; data: UserData; ready: boolean };
+
 export function Providers({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>(DEFAULT_LOCALE);
-  const [data, setData] = useState<UserData>(() => parseUserData(null));
-  const [loaded, setLoaded] = useState(false);
+  const [owned, setOwned] = useState<Owned>({ owner: null, data: emptyUserData(), ready: false });
   const [session, setSession] = useState<Session | null>(null);
   const [authReady, setAuthReady] = useState(false);
   const [sync, setSync] = useState<SyncState>("idle");
-  const dataRef = useRef(data);
+  const ownedRef = useRef(owned);
   useEffect(() => {
-    dataRef.current = data;
-  }, [data]);
+    ownedRef.current = owned;
+  }, [owned]);
   const supabase = getSupabase();
+  const uid = session?.user.id ?? null;
 
   useEffect(() => {
     const stored = localStorage.getItem(LOCALE_KEY);
     if (isLocale(stored)) setLocaleState(stored);
-    setData(parseUserData(localStorage.getItem(DATA_KEY)));
-    setLoaded(true);
   }, []);
 
   useEffect(() => {
     document.documentElement.lang = locale;
   }, [locale]);
-
-  useEffect(() => {
-    if (loaded) localStorage.setItem(DATA_KEY, JSON.stringify(data));
-  }, [data, loaded]);
 
   useEffect(() => {
     if (!supabase) {
@@ -78,42 +91,83 @@ export function Providers({ children }: { children: ReactNode }) {
     return () => sub.subscription.unsubscribe();
   }, [supabase]);
 
+  // Load the current account's data whenever the account changes.
+  useEffect(() => {
+    if (!authReady) return;
+    let alive = true;
+    void openLocalData(browserStore, uid).then((data) => {
+      if (alive) setOwned({ owner: uid, data, ready: true });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [uid, authReady]);
+
+  useEffect(() => {
+    if (owned.ready) void saveLocalData(browserStore, owned.owner, owned.data);
+  }, [owned]);
+
+  const inFlight = useRef<Promise<void> | null>(null);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const syncNow = useCallback(async () => {
-    if (!supabase || !session) return;
+    if (!supabase || !uid) return;
     if (typeof navigator !== "undefined" && !navigator.onLine) {
       setSync("offline");
       return;
     }
-    setSync("syncing");
+    if (inFlight.current) return inFlight.current;
+    const run = (async () => {
+      const current = ownedRef.current;
+      if (!current.ready || current.owner !== uid) return;
+      setSync("syncing");
+      try {
+        const key = syncCursorKey(uid);
+        const res = await syncUserData(supabase as unknown as SupabaseLike, uid, current.data, parseSyncCursor(localStorage.getItem(key)));
+        // Ignore the result if the account changed while syncing (e.g. signed out).
+        if (ownedRef.current.owner !== uid) return;
+        localStorage.setItem(key, JSON.stringify(res.cursor));
+        setOwned((o) => (o.owner === uid ? { ...o, data: mergeUserData(res.data, o.data) } : o));
+        setSync("synced");
+      } catch (e) {
+        console.warn("sync failed", e);
+        setSync("error");
+      }
+    })();
+    inFlight.current = run;
     try {
-      const merged = await syncUserData(supabase as unknown as SupabaseLike, session.user.id, dataRef.current);
-      setData(merged);
-      setSync("synced");
-    } catch (e) {
-      console.warn("sync failed", e);
-      setSync("error");
+      await run;
+    } finally {
+      inFlight.current = null;
     }
-  }, [supabase, session]);
+  }, [supabase, uid]);
 
-  // Sync on sign-in, then shortly after local changes.
+  // Sync once the signed-in account's data is loaded, then shortly after local changes.
   useEffect(() => {
-    if (session && loaded) void syncNow();
-  }, [session, loaded, syncNow]);
-  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    if (uid && owned.ready && owned.owner === uid) void syncNow();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [uid, owned.ready, owned.owner]);
+
   const update = useCallback(
     (fn: (d: UserData) => UserData) => {
-      setData((d) => fn(d));
+      setOwned((o) => ({ ...o, data: fn(o.data) }));
       if (timer.current) clearTimeout(timer.current);
-      timer.current = setTimeout(() => void syncNow(), 4000);
+      timer.current = setTimeout(() => void syncNow(), SYNC_DELAY_MS);
     },
     [syncNow],
   );
 
   const signOut = useCallback(async () => {
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = null;
+    // Push anything not yet synced, then remove this account's data from the device.
+    if (uid) await syncNow().catch(() => undefined);
+    const prev = ownedRef.current.owner;
     await supabase?.auth.signOut();
+    const fresh = await clearLocalData(browserStore, prev);
+    setOwned({ owner: null, data: fresh, ready: true });
     setSession(null);
     setSync("idle");
-  }, [supabase]);
+  }, [supabase, uid, syncNow]);
 
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l);
@@ -122,8 +176,8 @@ export function Providers({ children }: { children: ReactNode }) {
 
   const localeValue = useMemo<LocaleCtx>(() => ({ locale, setLocale, t: (k) => translate(locale, k) }), [locale, setLocale]);
   const dataValue = useMemo<DataCtx>(
-    () => ({ data, update, session, authReady, configured: !!supabase, sync, syncNow, signOut }),
-    [data, update, session, authReady, supabase, sync, syncNow, signOut],
+    () => ({ data: owned.data, ready: owned.ready, update, session, authReady, configured: !!supabase, sync, syncNow, signOut }),
+    [owned, update, session, authReady, supabase, sync, syncNow, signOut],
   );
 
   return (
