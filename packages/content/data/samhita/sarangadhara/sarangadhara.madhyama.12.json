@@ -2210,5 +2210,23 @@
       "text_hi": "अनुक्तसंग्रह, जयपालशोधन और विषशोधन से अध्याय का समापन होता है; online और printed witnesses की numbering अलग रखी गई है।"
     }
   ],
-  "colophon": "इति श्रीशार्ङ्गधरसंहितायां मध्यखण्डे रसादिशोधनमारणकल्पना नाम द्वादशोऽध्यायः"
+  "colophon": "इति श्रीशार्ङ्गधरसंहितायां मध्यखण्डे रसादिशोधनमारणकल्पना नाम द्वादशोऽध्यायः",
+  "study_prompts": [
+    {
+      "type": "short_answer",
+      "prompt_hi": "शोधन, मारण, भावना और पुट की पारंपरिक अवधारणाओं को अध्याय के संदर्भ में अलग-अलग समझाइए।"
+    },
+    {
+      "type": "short_answer",
+      "prompt_hi": "भस्म-परीक्षा और सिद्धिलक्षण को canonical text और commentary layers में कैसे पढ़ना चाहिए?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "रसद्रव्यों की classical पहचान और modern chemical identification को अलग क्यों रखना चाहिए?"
+    },
+    {
+      "type": "source_criticism",
+      "prompt_hi": "पारद, गन्धक और arsenical/mineral substances से जुड़े classical procedures को आधुनिक preparation advice में सीधे बदलना क्यों अनुचित है?"
+    }
+  ]
 }

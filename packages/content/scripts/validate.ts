@@ -124,6 +124,9 @@ for (const [cid, doc] of loaded) {
 for (const [cid, doc] of loaded) {
   if (doc.kind === "assessment") {
     if (doc.chapter_ref && !ids.has(doc.chapter_ref)) err(`${cid}: chapter_ref ${doc.chapter_ref} not in registry`);
+    const regA = registry.entries.find((x) => x.content_id === cid);
+    if (regA?.question_count != null && regA.question_count !== doc.questions.length)
+      err(`${cid}: registry question_count ${regA.question_count} ≠ ${doc.questions.length} questions`);
     // Answer-key balance: the correct option must not sit in one position for most questions.
     if (doc.questions.length >= 8) {
       const pos = new Map<number, number>();
@@ -143,8 +146,12 @@ for (const [cid, doc] of loaded) {
     }
   }
   if (doc.kind === "flashcard_deck") {
+    const reg = registry.entries.find((x) => x.content_id === cid);
+    if (reg?.card_count != null && reg.card_count !== doc.cards.length) err(`${cid}: registry card_count ${reg.card_count} ≠ ${doc.cards.length} cards`);
     for (const c of doc.cards) {
       claim(c.card_id, cid);
+      // A bare snake_case label ("short_answer") on the front means a mis-migrated prompt, not a card.
+      if (/^[a-z_]+$/.test(c.front.trim())) err(`${c.card_id}: front is a type label (${c.front}), not a question`);
       if (c.source_ref && !ids.has(c.source_ref)) err(`${c.card_id}: unknown source_ref ${c.source_ref}`);
     }
   }

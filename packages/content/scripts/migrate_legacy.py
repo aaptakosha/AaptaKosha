@@ -545,7 +545,17 @@ def migrate_sarangadhara(old: str, path: str, order: int, decks: dict[str, list]
     prompts = []
     for j, q in enumerate(d.get("assessments") or d.get("assessment") or [], start=1):
         if isinstance(q, list):
-            q = {"type": q[0], "question": q[1], "answer": q[2]} if len(q) >= 3 else {"question": q[0], "answer": q[-1]} if len(q) == 2 else {}
+            # Legacy shapes: [type, question, answer], [type, question] (unanswered prompt),
+            # or [question, answer]. A 2-item list whose first item is a type label
+            # (short_answer, source_criticism, ...) has no answer: keep it as a study prompt.
+            if len(q) >= 3:
+                q = {"type": q[0], "question": q[1], "answer": q[2]}
+            elif len(q) == 2 and re.fullmatch(r"[a-z_]+", str(q[0])):
+                q = {"type": q[0], "question": q[1]}
+            elif len(q) == 2:
+                q = {"question": q[0], "answer": q[1]}
+            else:
+                q = {}
         if q.get("question") and q.get("answer"):
             decks.setdefault(khand, []).append({
                 "card_id": f"deck.sarangadhara.{khand}.{no:02d}-{j:02d}",
