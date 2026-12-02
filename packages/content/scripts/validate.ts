@@ -94,6 +94,15 @@ for (const [cid, doc] of loaded) {
         err(`${v.verse_id}: suspected scrape text is not flagged`);
       if (v.quality_flags?.length) warnings.push(`${v.verse_id}: ${v.quality_flags.join(", ")}`);
     }
+    // The same Sanskrit twice in one chapter means a mis-split (e.g. Charaka Su 1.14/1.15 before Dec 2026).
+    const seenText = new Map<string, string>();
+    for (const v of doc.verses) {
+      const key = v.sanskrit.split(/\s+/).join(" ");
+      if (key.length < 16) continue;
+      const prev = seenText.get(key);
+      if (prev) err(`${v.verse_id}: duplicates the Sanskrit of ${prev}`);
+      else seenText.set(key, v.verse_id);
+    }
     const vs = new Set(doc.verses.map((v) => v.verse_id));
     for (const u of doc.units) {
       claim(u.unit_id, cid);
