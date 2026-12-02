@@ -54,7 +54,7 @@ function VerseCard({ v, chapterId }: { v: Verse; chapterId: string }) {
       {v.vyakhya_hi ? (<><Text style={s.layerLabel}>{t("vyakhya")}</Text><P>{v.vyakhya_hi}</P></>) : null}
       {v.vyakhya_en ? (<><Text style={s.layerLabel}>{t("vyakhya")} (English)</Text><P>{v.vyakhya_en}</P></>) : null}
       {v.tika?.map((tk) => (
-        <Collapsible key={tk.commentary_id} title={tk.commentary_id === "tika" ? t("tika") : `${t("tika")} — ${tk.label_hi}`}>
+        <Collapsible key={tk.commentary_id} title={tk.author ? `${tk.label_hi} · ${tk.author}` : tk.label_hi}>
           <P>{tk.text_hi}</P>
         </Collapsible>
       ))}

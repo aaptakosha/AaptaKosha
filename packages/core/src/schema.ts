@@ -39,6 +39,10 @@ export const SourceRef = z.strictObject({
 export const Tika = z.strictObject({
   commentary_id: Str,
   label_hi: Str,
+  /** who wrote it, e.g. "Chakrapāṇidatta" or "AaptaKosha editorial" — shown with the layer */
+  author: Str.optional(),
+  /** edition / source the text is taken from */
+  edition: Str.optional(),
   text_hi: Str,
 });
 

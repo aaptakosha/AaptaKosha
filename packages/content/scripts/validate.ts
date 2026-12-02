@@ -107,6 +107,23 @@ for (const [cid, doc] of loaded) {
       if (prev) err(`${v.verse_id}: duplicates the Sanskrit of ${prev}`);
       else seenText.set(key, v.verse_id);
     }
+    // Template text must not pose as translation or commentary (see scripts/fixes/2026-12-remove-template-layers.py).
+    const skeleton = (text: string, v: { anuvad_hi?: string; vyakhya_hi?: string }) => {
+      let x = text;
+      for (const a of [v.anuvad_hi, v.vyakhya_hi]) if (a && a !== x && x.includes(a)) x = x.split(a).join("<A>");
+      return x.replace(/[0-9०-९]+[a-z]*(\.[0-9]+[a-z]*)?/g, "#").trim();
+    };
+    const tikaSkeletons = new Map<string, number>();
+    for (const v of doc.verses) for (const tk of v.tika ?? []) { const k = skeleton(tk.text_hi, v); tikaSkeletons.set(k, (tikaSkeletons.get(k) ?? 0) + 1); }
+    for (const v of doc.verses) {
+      if (v.anuvad_hi && /^श्लोक \S+ का हिन्दी अध्ययन-अर्थ:/.test(v.anuvad_hi)) err(`${v.verse_id}: placeholder anuvad`);
+      if (v.vyakhya_hi && /^इस श्लोक को .{1,80}? के (संदर्भ|क्रम) में पढ़ें/.test(v.vyakhya_hi)) err(`${v.verse_id}: placeholder vyakhya`);
+      for (const tk of v.tika ?? []) {
+        const k = skeleton(tk.text_hi, v);
+        if ((tikaSkeletons.get(k) ?? 0) >= 4 || k === "<A>" || k.endsWith(": <A>")) err(`${v.verse_id}: template text in ${tk.commentary_id}`);
+        if (tk.commentary_id === "tika" && !tk.author) err(`${v.verse_id}: unattributed "टीका" — name the commentary/author or label it as an editorial note`);
+      }
+    }
     const vs = new Set(doc.verses.map((v) => v.verse_id));
     for (const u of doc.units) {
       claim(u.unit_id, cid);
