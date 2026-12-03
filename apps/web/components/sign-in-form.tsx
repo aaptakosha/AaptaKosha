@@ -14,6 +14,7 @@ export function SignInForm() {
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const supabase = getSupabase();
+  const googleEnabled = process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true";
 
   useEffect(() => {
     if (session) router.replace("/progress");
@@ -43,10 +44,14 @@ export function SignInForm() {
 
   return (
     <div className="card auth-card">
-      <button type="button" className="btn btn-google" onClick={() => void google()}>
-        <span aria-hidden>G</span> {t("continue_with_google")}
-      </button>
-      <div className="divider"><span>or</span></div>
+      {googleEnabled && (
+        <>
+          <button type="button" className="btn btn-google" onClick={() => void google()}>
+            <span aria-hidden>G</span> {t("continue_with_google")}
+          </button>
+          <div className="divider"><span>or</span></div>
+        </>
+      )}
       <form onSubmit={(e) => void submit(e)} className="stack">
         <label>
           {t("email")}
