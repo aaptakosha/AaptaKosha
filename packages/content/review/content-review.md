@@ -54,3 +54,113 @@ nothing new was written in its place. The reader hides a layer that is absent.
   (Āyurveda-Dīpikā) for Charaka; Dalhaṇa for Suśruta; Aruṇadatta / Hemādri for AH;
   Madhukośa for Mādhava Nidāna; Āḍhamalla's Dīpikā / Kāśīrāma's Gūḍhārthadīpikā for
   Śārṅgadhara — subject to reuse terms (see CONTENT_NOTICE.md).
+
+## Śārṅgadhara Saṃhitā — Sanskrit left after the Dec 2026 normalisation
+
+`packages/content/scripts/fixes/2026-12-sarangadhara-normalise.py` fixed the unambiguous
+legacy-font artifacts (glued vowel signs, split conjuncts, stray "!"). The 100 tokens
+below are ambiguous (a "!" left, or a द्रा/द्रे/द्रो/द्रै split that may be a real word
+boundary) and need a reader to check them against a printed edition.
+
+| verse_id | token |
+|---|---|
+| sarangadhara.madhyama.02.10 | `क्षुद्रा दिक्वाथः` |
+| sarangadhara.madhyama.02.10 | `क्षुद्रा किराततिक्तं` |
+| sarangadhara.madhyama.02.13 | `काश्मरीसारिवाद्रा क्षात्रायमाणाऽमृताभवः` |
+| sarangadhara.madhyama.02.23 | `लघुक्षुद्रा दिक्वाथः` |
+| sarangadhara.madhyama.02.23 | `क्षुद्रा शुण्ठीगुडूचीनां` |
+| sarangadhara.madhyama.02.33 | `हृत्कण्ठग्रहपार्श्वार्त्तितन्द्रा मस्तकशूलहृत्` |
+| sarangadhara.madhyama.02.36 | `प्रलापश्वासतन्द्रा घ्नं` |
+| sarangadhara.madhyama.02.44 | `कासश्वासवमीहिक्कातन्द्रा हृद्ग्रहनाशनः` |
+| sarangadhara.madhyama.02.52 | `बृहत्क्षुद्रा दिक्वाथः` |
+| sarangadhara.madhyama.02.52 | `क्षुद्रा धान्यकशुण्ठीभिर्गुडूचीमुस्तपद्मकैः` |
+| sarangadhara.madhyama.02.53 | `कटुकेन्द्रा यवारिष्टभार्ङ्गीपर्पटकैः` |
+| sarangadhara.madhyama.02.54 | `मुस्ताक्षुद्रा मृताशुण्ठीधात्रीक्वाथः` |
+| sarangadhara.madhyama.02.57 | `पटोलत्रिफलानिम्बद्रा क्षाशम्याकवासकैः` |
+| sarangadhara.madhyama.02.80 | `वासाद्रा क्षाऽभयाक्वाथः` |
+| sarangadhara.madhyama.02.82 | `क्षुद्रा शृतस्तथा` |
+| sarangadhara.madhyama.02.83 | `क्षुद्रा दिक्वाथः` |
+| sarangadhara.madhyama.02.83 | `क्षुद्रा कुलत्थवासाभिर्नागरेण` |
+| sarangadhara.madhyama.02.104 | `गुन्द्रा बकपुष्पोऽग्निमन्थकः` |
+| sarangadhara.madhyama.02.139 | `भार्ङ्गीक्षुद्रा वचानिम्बनिशाद्वयफलत्रिकैः` |
+| sarangadhara.madhyama.03.6 | `सक्षौद्रो ज्वरनाशनः` |
+| sarangadhara.madhyama.06.42 | `आर्द्रकस्वरसक्षौद्रै र्लिह्यात्कफविनाशनम्` |
+| sarangadhara.madhyama.06.65 | `इ!पिप्पली` |
+| sarangadhara.madhyama.06.66 | `इ!पिप्पली` |
+| sarangadhara.madhyama.06.66 | `हितमि!` |
+| sarangadhara.madhyama.06.78 | `भद्रै ला` |
+| sarangadhara.madhyama.06.148 | `व्यिआ!घ्रीजीरकधात्रीणां` |
+| sarangadhara.madhyama.08.3 | `मुद्रा गन्धवर्णरसोद्भवः` |
+| sarangadhara.madhyama.09.72 | `हरिद्रे स्थिरा` |
+| sarangadhara.madhyama.09.88 | `हरिद्रे द्वे` |
+| sarangadhara.madhyama.09.99 | `हरिद्रे द्वे` |
+| sarangadhara.madhyama.09.125 | `क्षुद्रा मर्कटी` |
+| sarangadhara.madhyama.09.148 | `हरिद्रा कल्कसंयुतम्` |
+| sarangadhara.madhyama.09.183 | `कुष्ठंबिल्वकणाशुण्ठीद्रा क्षाकल्ककषायवत्` |
+| sarangadhara.madhyama.09.192 | `हरिद्रा सारिवा` |
+| sarangadhara.madhyama.09.195 | `हरिद्रे द्वे` |
+| sarangadhara.madhyama.09.202 | `हरिद्रे द्वे` |
+| sarangadhara.madhyama.10.9 | `गुडशुक्तेक्षुशुक्तद्रा क्षाशुक्तानां` |
+| sarangadhara.madhyama.10.28 | `हरिद्रा चित्रको` |
+| sarangadhara.madhyama.10.83 | `हरिद्रा शतपुष्पा` |
+| sarangadhara.madhyama.11.102 | `धारयेद्रा त्रौ` |
+| sarangadhara.madhyama.12.26 | `भस्ममुद्रा प्रदापयेत्` |
+| sarangadhara.madhyama.12.31 | `मुद्रा दत्त्वा` |
+| sarangadhara.madhyama.12.36 | `मुद्रा प्रदीयते` |
+| sarangadhara.madhyama.12.37 | `मुद्रा दत्त्वा` |
+| sarangadhara.madhyama.12.70 | `त्यजेदयुक्तनिद्रा च` |
+| sarangadhara.madhyama.12.71 | `लोकनाथेऽस्तुऐ!` |
+| sarangadhara.madhyama.12.77 | `निद्रा नाशेऽतिसारे` |
+| sarangadhara.madhyama.12.85 | `मण्डलाद्रा जयक्ष्मनुत्` |
+| sarangadhara.madhyama.12.122 | `उद्घाटयेन्मुद्रा मुपरिस्थां` |
+| sarangadhara.madhyama.12.130 | `धूर्त्तजद्रा वैर्दिनमेकं` |
+| sarangadhara.madhyama.12.144 | `हरिद्रा वारिणा` |
+| sarangadhara.madhyama.12.151 | `दशपिप्पलिकाक्षौद्रै रेकोनत्रिंशदूषणैः` |
+| sarangadhara.madhyama.12.156 | `भावयेत्कन्यकाद्रा वैः` |
+| sarangadhara.madhyama.12.157 | `पृथग्द्रा वैर्भाव्यं` |
+| sarangadhara.madhyama.12.161 | `लेहयेत्क्षौद्रै र्भक्ष्यं` |
+| sarangadhara.madhyama.12.167 | `मुण्डीद्रा वैर्दिनैकं` |
+| sarangadhara.madhyama.12.213 | `भक्षयेत्क्षौद्रै र्गुल्मप्लीहादिकं` |
+| sarangadhara.madhyama.12.215 | `दिनैकमार्द्रकद्रा वैर्मर्द्यं` |
+| sarangadhara.madhyama.12.227 | `तिक्तकोशातकीद्रा वैर्दिनैकं` |
+| sarangadhara.madhyama.12.228 | `लिहेत्क्षौद्रै रसं` |
+| sarangadhara.madhyama.12.231 | `माषैकमार्द्रकद्रा वैर्लेहयेद्वातनाशनम्` |
+| sarangadhara.madhyama.12.237 | `जयेद्रो गहरो` |
+| sarangadhara.madhyama.12.245 | `बीजपूरार्द्रकद्रा वैर्मरिचैः` |
+| sarangadhara.madhyama.12.253 | `जयन्तीजम्बीरभृङ्गद्रा वैर्विमर्दयेत्` |
+| sarangadhara.madhyama.12.255 | `कपित्थविजयाद्रा वैर्भावयेत्सप्तधा` |
+| sarangadhara.madhyama.12.260 | `कन्यकाद्रा वैर्न्यसेत्काचमये` |
+| sarangadhara.madhyama.12.281 | `पलाशकदलीद्रा वैर्बीजकस्य` |
+| sarangadhara.madhyama.12.282 | `नीलिकाऽलम्बुषाद्रा वैर्बब्बूलफलिकारसैः` |
+| sarangadhara.purva.01.46 | `सदैवार्द्रा द्विगुणा` |
+| sarangadhara.purva.06.24 | `निद्रा मूर्च्छाभ्रान्तितन्द्रा` |
+| sarangadhara.purva.06.24 | `निद्रा स्यान्मूर्च्छा` |
+| sarangadhara.purva.06.24 | `पित्तानिलैर्भ्रान्तिस्तन्द्रा श्लेष्मतमोऽनिलैः` |
+| sarangadhara.purva.07.31 | `मूर्च्छाभ्रमनिद्रा तन्द्रा` |
+| sarangadhara.purva.07.32 | `निद्रा तन्द्रा` |
+| sarangadhara.purva.07.46 | `निद्रा घातात्तृतीयः` |
+| sarangadhara.purva.07.61 | `हरिद्रा ख्यो` |
+| sarangadhara.purva.07.62 | `हरिद्रा ख्यो` |
+| sarangadhara.purva.07.112 | `निद्रा नाशः` |
+| sarangadhara.uttara.01.7 | `शोफार्शस्तन्द्रा निद्रा` |
+| sarangadhara.uttara.03.26 | `तिलद्रा क्षाकल्कं` |
+| sarangadhara.uttara.03.32 | `तन्द्रा निद्रा` |
+| sarangadhara.uttara.03.34 | `तन्द्रा निद्रा` |
+| sarangadhara.uttara.09.18 | `छिद्रे नेत्रं` |
+| sarangadhara.uttara.10.9 | `सक्षौद्रो हनुवक्त्रस्थो` |
+| sarangadhara.uttara.11.2 | `आर्द्रो व्याधिहरः` |
+| sarangadhara.uttara.11.13 | `अर्कक्षीरहरिद्रा भ्यां` |
+| sarangadhara.uttara.11.72 | `आर्द्रो घनस्तथोष्णः` |
+| sarangadhara.uttara.11.116 | `योनिद्रा वकरो` |
+| sarangadhara.uttara.11.116 | `तल्लिप्तलिङ्गसंयोगाद्योनिद्रा वोऽभिजायते` |
+| sarangadhara.uttara.12.6 | `निद्रा मदो` |
+| sarangadhara.uttara.12.27 | `मूर्च्छाऽतिनिद्रा भीतिमदश्रमैः` |
+| sarangadhara.uttara.13.34 | `वचाहरिद्रा निम्बैर्वा` |
+| sarangadhara.uttara.13.75 | `चन्द्रो दया` |
+| sarangadhara.uttara.13.77 | `वर्त्तिश्चन्द्रो दया` |
+| sarangadhara.uttara.13.81 | `तन्द्रा नाशिनी` |
+| sarangadhara.uttara.13.85 | `हरिद्रे द्वे` |
+| sarangadhara.uttara.13.90 | `अतिनिद्रा हरमञ्जनम्` |
+| sarangadhara.uttara.13.90 | `क्षौद्रा श्वलालासंघृष्टैर्मरिचैर्नेत्रमञ्जयेत्` |
+| sarangadhara.uttara.13.90 | `अतिनिद्रा शमं` |
+| sarangadhara.uttara.13.91 | `तन्द्रा घ्नमञ्जनम्` |
