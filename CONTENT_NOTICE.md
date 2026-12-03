@@ -20,4 +20,4 @@ Source and edition details are recorded per item where known (see
 `packages/content/review/content-review.md`.
 
 If you hold rights in any material here and want it credited differently or
-removed, contact aaptakosha@gmail.com or open an issue.
+removed, please open an issue on this repository.
