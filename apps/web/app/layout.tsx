@@ -1,13 +1,51 @@
 import type { Metadata, Viewport } from "next";
 import { Nav } from "@/components/nav";
 import { Providers } from "@/components/providers";
+import { SocialLinks } from "@/components/social-links";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, socialLinks } from "@/lib/site";
 import "./globals.css";
 
+const DEFAULT_TITLE = "AaptaKosha — BAMS study companion";
+
 export const metadata: Metadata = {
-  title: { default: "AaptaKosha — BAMS study companion", template: "%s · AaptaKosha" },
-  description:
-    "Samhita reader (shloka, Hindi anuvad, vyakhya), NCISM BAMS curriculum, MCQ practice, flashcards with spaced repetition, and dravya cards.",
+  metadataBase: new URL(SITE_URL),
+  title: { default: DEFAULT_TITLE, template: "%s · AaptaKosha" },
+  description: SITE_DESCRIPTION,
   icons: { icon: "/icon.svg" },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    title: DEFAULT_TITLE,
+    description: SITE_DESCRIPTION,
+    url: SITE_URL,
+    locale: "hi_IN",
+    alternateLocale: ["en_IN"],
+  },
+  twitter: { card: "summary", title: DEFAULT_TITLE, description: SITE_DESCRIPTION },
+};
+
+const sameAs = socialLinks.map((s) => s.href);
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: `${SITE_URL}/icon.svg`,
+      sameAs,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      inLanguage: ["hi", "en"],
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      sameAs,
+    },
+  ],
 };
 
 export const viewport: Viewport = { themeColor: "#1f5a43", width: "device-width", initialScale: 1 };
@@ -16,10 +54,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="hi">
       <body>
+        <script
+          type="application/ld+json"
+          // Static, trusted object; escape "<" so the JSON can never close the script tag.
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
         <Providers>
           <Nav />
           <main className="container">{children}</main>
           <footer className="footer">
+            <SocialLinks />
             <p>
               AaptaKosha · NCISM-aligned study material for BAMS students. Classical formulations are for academic study only —
               not medical advice or self-treatment instructions.

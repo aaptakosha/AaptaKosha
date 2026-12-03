@@ -118,6 +118,8 @@ const en = {
   range_notes: "Section summaries",
   sources: "Sources",
   not_configured: "Sign-in is not configured for this build (Supabase keys missing). Everything else works offline.",
+  follow_us: "Follow AaptaKosha",
+  opens_new_tab: "opens in a new tab",
 } as const;
 
 export type MessageKey = keyof typeof en;
@@ -237,6 +239,8 @@ const hi: Record<MessageKey, string> = {
   range_notes: "खण्ड-सार",
   sources: "स्रोत",
   not_configured: "इस बिल्ड में साइन-इन सक्रिय नहीं है (Supabase कुंजियाँ नहीं)। बाकी सब ऑफ़लाइन चलता है।",
+  follow_us: "आप्तकोश को फ़ॉलो करें",
+  opens_new_tab: "नए टैब में खुलता है",
 };
 
 export const MESSAGES: Record<Locale, Record<MessageKey, string>> = { en, hi };
