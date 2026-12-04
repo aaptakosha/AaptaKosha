@@ -1,9 +1,10 @@
 "use client";
 import { useState } from "react";
 import { deleteNote, isBookmarked, liveNotes, toggleBookmark, upsertNote } from "@aaptakosha/core";
+import { ReportMistake } from "./feedback";
 import { useLocale, useUserData } from "./providers";
 
-/** Bookmark + note controls shown under each shloka. */
+/** Bookmark + note controls (and "Report a mistake") shown under each shloka. */
 export function VerseActions({ contentId, verseId, label }: { contentId: string; verseId?: string; label?: string }) {
   const { t } = useLocale();
   const { data, update } = useUserData();
@@ -35,6 +36,7 @@ export function VerseActions({ contentId, verseId, label }: { contentId: string;
         <button type="button" className="icon-btn" onClick={() => { setEditing("new"); setDraft(""); }}>
           ✎ {t("add_note")}
         </button>
+        <ReportMistake contentRef={verseId ? `${contentId}#${verseId}` : contentId} />
       </div>
       {notes.map((n) =>
         editing === n.id ? null : (

@@ -214,3 +214,29 @@ details.tika summary { cursor: pointer; }
   .bar-row { grid-template-columns: 110px 1fr 44px; }
   .grade-row { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* feedback dialog, toast */
+.modal { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; width: min(520px, calc(100vw - 32px)); max-height: calc(100vh - 32px); background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
+.modal::backdrop { background: rgba(31, 42, 36, 0.45); }
+.modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.modal-head h2 { margin: 0; font-size: 1.15rem; color: var(--forest); }
+.modal textarea, .modal input[type="email"] { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.rating { border: 0; padding: 0; margin: 0; display: flex; gap: 2px; align-items: center; flex-wrap: wrap; }
+.rating legend { font-weight: 600; padding: 0; margin-bottom: 4px; }
+.star { background: none; border: 0; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--muted); padding: 2px; }
+.star.on { color: var(--turmeric-text); }
+.report-link { color: var(--muted); font-size: 0.8rem; }
+.toast-region { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 50; pointer-events: none; }
+.toast { background: var(--forest); color: #fff; padding: 10px 18px; border-radius: 999px; box-shadow: var(--shadow); font-weight: 600; }
+.auth-wide { width: 100%; justify-content: center; }
+
+/* search */
+.nav-search { display: flex; align-items: center; gap: 2px; }
+.nav-search input { width: 140px; font: inherit; font-size: 0.85rem; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+.search-input { width: 100%; font: inherit; font-size: 1.05rem; padding: 12px 16px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+.search-result { display: grid; gap: 2px; padding: 6px 4px; text-decoration: none; color: var(--ink); border-radius: 10px; }
+.search-result:hover { background: var(--forest-soft); }
+.search-result .pill { justify-self: start; }
+.search-result-title { font-weight: 600; color: var(--forest); }
+.search-snippet { margin: 0; }
+.feedback-item .note-body { margin: 8px 0; }

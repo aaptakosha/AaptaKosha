@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { FeedbackButton, FeedbackProvider } from "@/components/feedback";
 import { Nav } from "@/components/nav";
 import { Providers } from "@/components/providers";
 import { SocialLinks } from "@/components/social-links";
@@ -61,15 +62,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
         />
         <Providers>
-          <Nav />
-          <main className="container">{children}</main>
-          <footer className="footer">
-            <SocialLinks />
-            <p>
-              AaptaKosha · NCISM-aligned study material for BAMS students. Classical formulations are for academic study only —
-              not medical advice or self-treatment instructions.
-            </p>
-          </footer>
+          <FeedbackProvider>
+            <Nav />
+            <main className="container">{children}</main>
+            <footer className="footer">
+              <SocialLinks />
+              <p>
+                <FeedbackButton />
+              </p>
+              <p>
+                AaptaKosha · NCISM-aligned study material for BAMS students. Classical formulations are for academic study only —
+                not medical advice or self-treatment instructions.
+              </p>
+            </footer>
+          </FeedbackProvider>
         </Providers>
       </body>
     </html>
