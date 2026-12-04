@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { FeedbackButton, FeedbackProvider } from "@/components/feedback";
@@ -69,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <footer className="footer">
               <SocialLinks />
               <p>
-                <FeedbackButton />
+                <FeedbackButton /> · <Link href="/privacy">Privacy</Link>
               </p>
               <p>
                 AaptaKosha · NCISM-aligned study material for BAMS students. Classical formulations are for academic study only —
