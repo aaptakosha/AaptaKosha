@@ -16,7 +16,8 @@ export function SignInForm() {
   const [busy, setBusy] = useState(false);
   const emailRef = useRef<HTMLInputElement>(null);
   const supabase = getSupabase();
-  const googleEnabled = process.env.NEXT_PUBLIC_GOOGLE_AUTH_ENABLED === "true";
+  // Google provider is enabled in Supabase (Dec 2026); set NEXT_PUBLIC_GOOGLE_AUTH_DISABLED="true" to hide the button.
+  const googleEnabled = process.env.NEXT_PUBLIC_GOOGLE_AUTH_DISABLED !== "true";
 
   useEffect(() => {
     if (session) router.replace("/progress");

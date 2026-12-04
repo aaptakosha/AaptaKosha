@@ -48,7 +48,7 @@ Listed in `.env.example` (root) and `apps/web/.env.example`. All are public, cli
 |---|---|
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon / publishable key (never the service_role key) |
-| `NEXT_PUBLIC_GOOGLE_AUTH_ENABLED` | `"true"` to show "Continue with Google" (enable the Google provider in Supabase first) |
+| `NEXT_PUBLIC_GOOGLE_AUTH_DISABLED` | `"true"` to hide "Continue with Google" (shown by default; the Google provider is enabled in Supabase) |
 | `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_ANON_KEY` | same values for the mobile app |
 
 Without the Supabase variables the site still builds and runs offline-only (no accounts or sync).
