@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "content_id": "madhava.nidana.04",
+  "kind": "samhita_chapter",
+  "text_id": "madhava-nidana",
+  "text_title_hi": "माधवनिदान",
+  "section_id": "nidanasthana",
+  "section_title_hi": "निदानस्थान",
+  "chapter_no": 4,
+  "title_hi": "ग्रहणीरोगनिदानम्",
+  "title_en": "Grahaṇīroganidānam",
+  "completeness": "partial",
+  "curriculum_refs": [
+    "AyUG-RN"
+  ],
+  "sources": [
+    {
+      "name": "Wikisource — माधवनिदानम् (revision 75848, 2016-08-12)",
+      "url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%B5%E0%A4%A8%E0%A4%BF%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D&oldid=75848",
+      "role": "primary Sanskrit transcription (CC BY-SA 4.0 transcription of the public-domain text)"
+    }
+  ],
+  "editorial_notes": [
+    "मूल संस्कृत Wikisource (rev 75848) से लिया गया है; केवल यान्त्रिक OCR-सुधार किए गए हैं (जैसे \"द्र \" के बीच का रिक्त स्थान, \"!\" चिह्न, ॄ→ृ) और प्रत्येक श्लोक के अन्त में स्रोत की श्लोक-संख्या ॥ ॥ में दी गई है। मुद्रित संस्करण से मिलान (collation) अभी शेष है।",
+    "श्लोक-संख्या Wikisource के अनुसार है; जहाँ स्रोत में संख्या दोबारा 1 से आरम्भ होती है या \"17-1\" जैसी उप-संख्या है, वहाँ label \"मुख्य श्लोक-उपक्रम\" (जैसे 24-1) रखा गया है। ये प्रायः प्रक्षिप्त/उद्धृत अंश हैं।",
+    "इकाई-शीर्षक, सार और खण्ड-सार (range notes) AaptaKosha editorial हैं — विशेषज्ञ समीक्षा शेष। यह किसी शास्त्रीय टीका (मधुकोश, आतङ्कदर्पण) का अनुवाद नहीं है। प्रति-श्लोक हिन्दी अनुवाद अभी नहीं जोड़ा गया है।"
+  ],
+  "units": [
+    {
+      "unit_id": "madhava.nidana.04.unit-01",
+      "title_hi": "ग्रहणी रोग की उत्पत्ति, भेद और पूर्वरूप",
+      "summary_hi": "अतिसार के बाद मन्दाग्नि से ग्रहणी दोष, चार भेद और पूर्वरूप।",
+      "range": "1-4",
+      "verse_ids": [
+        "madhava.nidana.04.01",
+        "madhava.nidana.04.02",
+        "madhava.nidana.04.03",
+        "madhava.nidana.04.04"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.04.unit-02",
+      "title_hi": "वातज ग्रहणी",
+      "summary_hi": "वातज ग्रहणी के निदान और लक्षण।",
+      "range": "5-10",
+      "verse_ids": [
+        "madhava.nidana.04.05",
+        "madhava.nidana.04.06",
+        "madhava.nidana.04.07",
+        "madhava.nidana.04.08",
+        "madhava.nidana.04.09",
+        "madhava.nidana.04.10"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.04.unit-03",
+      "title_hi": "पित्तज ग्रहणी",
+      "summary_hi": "पित्तज ग्रहणी के निदान और लक्षण।",
+      "range": "11-12",
+      "verse_ids": [
+        "madhava.nidana.04.11",
+        "madhava.nidana.04.12"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.04.unit-04",
+      "title_hi": "कफज ग्रहणी",
+      "summary_hi": "कफज ग्रहणी के निदान और लक्षण।",
+      "range": "13-15",
+      "verse_ids": [
+        "madhava.nidana.04.13",
+        "madhava.nidana.04.14",
+        "madhava.nidana.04.15"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.04.unit-05",
+      "title_hi": "सन्निपातज ग्रहणी, संग्रहग्रहणी और घटीयन्त्र",
+      "summary_hi": "त्रिदोषज ग्रहणी, आमवात-जन्य संग्रहग्रहणी और असाध्य घटीयन्त्र ग्रहणी।",
+      "range": "16-17",
+      "verse_ids": [
+        "madhava.nidana.04.16",
+        "madhava.nidana.04.17",
+        "madhava.nidana.04.18",
+        "madhava.nidana.04.19",
+        "madhava.nidana.04.20",
+        "madhava.nidana.04.21"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.04.unit-06",
+      "title_hi": "साम-निराम अवस्था और साध्यासाध्यता",
+      "summary_hi": "ग्रहणी में आम-निराम विचार, असाध्य लक्षण और आयु अनुसार साध्यता।",
+      "range": "18-19",
+      "verse_ids": [
+        "madhava.nidana.04.22",
+        "madhava.nidana.04.23",
+        "madhava.nidana.04.24"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "madhava.nidana.04.01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "अतीसारे निवृत्तेऽपि मन्दाग्नेरहिताशिनः\nभूयं संदूषितो वह्निर्ग्रहणीमभिदूषयेत् ॥ १ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "एकैकशः सर्वशश्च दोषैरत्यर्थमूर्च्छितैः\nसा दुष्टा बहुशो भुक्तमाममेव विमुञ्चति ॥ २ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 2 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "पक्वं वा सरुजं पूति मुहुर्बद्धं मुहुर्द्रवम्\nग्रहणीरोगमाहुस्तमायुर्वेदविदो जनाः ॥ ३ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 3 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "पूर्वरूपं तु तस्येदं तृष्णाऽलस्यं बलक्षयः\nविदाहोऽन्नस्य पाकश्च चिरात् कायस्य गौरवम् ॥ ४ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 4 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "कटुतिक्तकषायाति रूक्षसंदुष्टभोजनैः\nप्रमितानशनात्यध्ववेगनिग्रहमैथुनैः ॥ ५ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 5 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "मारुतः कुपितो वह्निं सञ्छाद्य कुरुते गदान्\nतस्यान्नं पच्यते दुःखं शुक्तपाकं खराङ्गता ॥ ६ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 6 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "कण्ठास्यशोषः क्षुत्तृष्णा तिमिरं कर्णयोः स्वनः\nपार्श्वोरुवङ्क्षणग्रीवारुगभीक्ष्णं विसूचिका ॥ ७ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 7 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "हृत्पीडाकार्श्यदौर्बल्यं वैरस्यं परिकर्तिका\nगृद्धिः सर्वरसानां च मनसः सदनं तथा ॥ ८ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 8 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "जीर्णे जीर्यति चाध्मानं भुक्ते स्वास्थ्यमुपैति च\nस वातगुल्महृद्रो गप्लीहाशङ्की च मानवः ॥ ९ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 9 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "चिराद् दुःखं द्रवं शुष्कं तन्वामं शब्दफेनवत्\nपुनः पुनः सृजेद्वर्चः कासश्वासार्दितोऽनिलात् ॥ १० ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 10 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "कट्वजीर्णविदाह्यम्लक्षाराद्यैः पित्तमुल्बणम्\nआप्लावयद्धन्त्यनलं जलं तप्तमिवानलम् ॥ ११ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 11 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "सोऽजीर्णं नीलपीताभं पीताभः सार्यते द्रवम्\nपूत्यम्लोद्गारहृत्कण्ठदाहारुचितृडर्दितः ॥ १२ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 12 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "गुर्वतिस्निग्धशीतादिभोजनादतिभोजनात्\nभुक्तमात्रस्य च स्नप्नाद्धन्त्यग्निं कुपितः कफः ॥ १३ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 13 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "तस्यान्नं पच्यते दुःखं हृल्लासच्छर्द्यरोचकाः\nआस्योपदेहमाधुर्यं कासष्ठीवनपीनसाः ॥ १४ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 14 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "हृदयं मन्यते स्त्यानमुदरं स्तिमितं गुरु\nदुष्टोमधुर उद्गारः सदनं स्त्रीष्वहर्षणम् ॥ १५ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 15 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "भिन्नामश्लेष्मसंसृष्टगुरुवर्चःप्रवर्तनम्\nअकृशस्यापि दौर्बल्यमालस्यं च कफात्मके ॥ १६ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 16 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.17",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "पृथग्वातादिनिर्दिष्टहेतुलिङ्गसमागमे\nत्रिदोषं निर्दिशेदेवं तेषां वक्ष्यामि भेषजम् ॥ १७ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 17 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.18",
+      "label": "17-1",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "अन्त्रकूजनमालस्यं दौर्बल्यं सदनं तथा\nद्रवं शीतं घनं स्निग्धं सकटीवेदनं शकृत् ॥ १७-१ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 17-1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.19",
+      "label": "17-2",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "आमं बहु सपैच्छिल्यं सशब्दं मन्दवेदनम्\nपक्षान्मासाद्दशाहाद्वा नित्यं वाऽप्यथ मुञ्चति ॥ १७-२ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 17-2 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.20",
+      "label": "17-3",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "दिवा प्रकोपो भवति रात्रौ शान्तिं व्रजेच्च या\nदुर्विज्ञेया दुश्चिकित्स्या चिरकालानुबन्धिनी ॥ १७-३ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 17-3 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.21",
+      "label": "17-4",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "सा भवेदामवातेन संग्रहग्रहणी मता\nस्वपतः पार्श्वयोः शूलं गलज्जलघटीध्वनिः\nतं वदन्ति घटीयन्त्रमसाध्यं ग्रहणीगदम् ॥ १७-४ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 17-4 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.22",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "दोषं सामं निरामं च विद्यादत्रातिसारवत् ॥ १८ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 18 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.23",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "लिङ्गैरसाध्यो ग्रहणीविकारो यैस्तैरतीसारगदो न सिध्येत्\nवृद्धस्य नूनं ग्रहणीविकारो हत्वा तनुं नैव निवर्तते च ॥ १९ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 19 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.04.24",
+      "label": "19-1",
+      "kind": "verse",
+      "section_hi": "ग्रहणीरोगनिदानम्",
+      "sanskrit": "बालके ग्रहणी साध्या यूनि कृच्छ्रा समीरिता\nवृद्धे त्वसाध्या विज्ञेया मतं धन्वन्तरेरिदम् ॥ १९-१ ॥",
+      "source_locator": "ग्रहणीरोगनिदानम्, श्लोक 19-1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-4",
+      "kind": "summary",
+      "text_hi": "अतिसार निवृत्त होने पर भी मन्दाग्नि वाला व्यक्ति अहित आहार ले तो अग्नि दूषित होकर ग्रहणी को दूषित करती है। यह वात, पित्त, कफ और सन्निपात से चार प्रकार की है। लक्षण: कभी पक्व, कभी आम, सरुज, दुर्गन्धयुक्त, बार-बार बँधा या पतला मल। पूर्वरूप में तृष्णा, आलस्य, बलनाश, विदाह, अन्न का देर से पचना और शरीर का भारीपन होते हैं।"
+    },
+    {
+      "range": "5-10",
+      "kind": "summary",
+      "text_hi": "कटु, तिक्त, कषाय, अति रूक्ष आहार, विषम भोजन, अनशन, वेगधारण से कुपित वात अग्नि को आवृत करता है। कण्ठ-आस्य शोष, क्षुधा-तृष्णा, तिमिर, कर्णनाद, पार्श्व-ऊरु-वङ्क्षण पीड़ा, हृत्पीडा, कार्श्य, दौर्बल्य, जीर्ण होने पर आध्मान और भोजन से शान्ति, देर से कष्ट के साथ द्रव-शुष्क-आम-फेनिल मल।"
+    },
+    {
+      "range": "11-12",
+      "kind": "summary",
+      "text_hi": "कटु, अजीर्ण, विदाही, अम्ल, क्षार आहार से पित्त अग्नि को बुझा देता है। नील-पीत आभा युक्त अजीर्ण द्रव मल, पीत वर्ण, पूतिअम्ल उद्गार, हृत्-कण्ठ दाह, अरुचि और तृष्णा।"
+    },
+    {
+      "range": "13-15",
+      "kind": "summary",
+      "text_hi": "गुरु, अति स्निग्ध, शीत भोजन, अतिभोजन और भोजन के बाद सोने से कफ अग्नि को मन्द करता है। अन्न कष्ट से पचता है, हृल्लास, छर्दि, अरुचि, आस्य उपदेह, कास, पीनस, हृदय का स्त्यान (भारी) लगना, आम-कफ युक्त भारी मल, दौर्बल्य और आलस्य।"
+    },
+    {
+      "range": "16-17",
+      "kind": "summary",
+      "text_hi": "पृथक् दोषों के लक्षण एक साथ होने पर सन्निपातज ग्रहणी। उपविभाग (17-1 से 17-4) में संग्रहग्रहणी: आन्त्रकूजन, आलस्य, दौर्बल्य, द्रव-शीत-घन-स्निग्ध कटिवेदना युक्त आम मल, दिन में प्रकोप और रात में शान्ति; दुर्विज्ञेय, दुश्चिकित्स्य और चिरकालानुबन्धी। सोते समय पार्श्वशूल और जल से भरे घड़े जैसी ध्वनि वाली घटीयन्त्र ग्रहणी असाध्य है।"
+    },
+    {
+      "range": "18-19",
+      "kind": "summary",
+      "text_hi": "ग्रहणी में साम-निराम दोष का विचार अतिसार की तरह करना चाहिए। जिन लक्षणों से अतिसार असाध्य होता है उन्हीं से ग्रहणी भी। वृद्ध में ग्रहणी शरीर को नष्ट किए बिना नहीं जाती। (उपविभाग 19-1) बालक में साध्य, युवा में कृच्छ्र, वृद्ध में असाध्य: धन्वन्तरि का मत।"
+    }
+  ]
+}

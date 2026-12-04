@@ -1,0 +1,26 @@
+{
+  "content_id": "madhava.nidana.07",
+  "source": {
+    "name": "Wikisource माधवनिदानम्",
+    "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
+    "revision_id": 75848,
+    "revision_timestamp": "2016-08-12T04:07:00Z",
+    "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+    "section_heading": "क्रिमिनिदानम्"
+  },
+  "normalisation": [
+    "stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
+    "joined OCR splits after द्र / द्रि / द्रा+conjunct",
+    "removed stray \"!\"",
+    "ॄ → ृ",
+    "line-initial OCR fixes: सिप्तमे→सप्तमे, त्रियः→त्रयः, रिसरक्ताश्रितः→रसरक्ताश्रितः, स्विपतः→स्वपतः",
+    "appended ॥ verse-number ॥ from the source numbering"
+  ],
+  "verse_count": 16,
+  "labels_non_sequential": [],
+  "layers": {
+    "sanskrit": "Wikisource",
+    "units_and_range_notes": "AaptaKosha editorial (Dec 2026), needs expert review",
+    "anuvad_hi": "not yet written"
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "content_id": "madhava.nidana.11",
+  "kind": "samhita_chapter",
+  "text_id": "madhava-nidana",
+  "text_title_hi": "माधवनिदान",
+  "section_id": "nidanasthana",
+  "section_title_hi": "निदानस्थान",
+  "chapter_no": 11,
+  "title_hi": "कासनिदानम्",
+  "title_en": "Kāsanidānam",
+  "completeness": "partial",
+  "curriculum_refs": [
+    "AyUG-RN"
+  ],
+  "sources": [
+    {
+      "name": "Wikisource — माधवनिदानम् (revision 75848, 2016-08-12)",
+      "url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%B5%E0%A4%A8%E0%A4%BF%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D&oldid=75848",
+      "role": "primary Sanskrit transcription (CC BY-SA 4.0 transcription of the public-domain text)"
+    }
+  ],
+  "editorial_notes": [
+    "मूल संस्कृत Wikisource (rev 75848) से लिया गया है; केवल यान्त्रिक OCR-सुधार किए गए हैं (जैसे \"द्र \" के बीच का रिक्त स्थान, \"!\" चिह्न, ॄ→ृ) और प्रत्येक श्लोक के अन्त में स्रोत की श्लोक-संख्या ॥ ॥ में दी गई है। मुद्रित संस्करण से मिलान (collation) अभी शेष है।",
+    "श्लोक-संख्या Wikisource के अनुसार है; जहाँ स्रोत में संख्या दोबारा 1 से आरम्भ होती है या \"17-1\" जैसी उप-संख्या है, वहाँ label \"मुख्य श्लोक-उपक्रम\" (जैसे 24-1) रखा गया है। ये प्रायः प्रक्षिप्त/उद्धृत अंश हैं।",
+    "इकाई-शीर्षक, सार और खण्ड-सार (range notes) AaptaKosha editorial हैं — विशेषज्ञ समीक्षा शेष। यह किसी शास्त्रीय टीका (मधुकोश, आतङ्कदर्पण) का अनुवाद नहीं है। प्रति-श्लोक हिन्दी अनुवाद अभी नहीं जोड़ा गया है।"
+  ],
+  "units": [
+    {
+      "unit_id": "madhava.nidana.11.unit-01",
+      "title_hi": "कास के निदान और सम्प्राप्ति",
+      "summary_hi": "धूम, रज, व्यायाम, रूक्ष अन्न, वेगधारण से प्राण-उदान दुष्टि; 'कास' नाम का कारण।",
+      "range": "1-2",
+      "verse_ids": [
+        "madhava.nidana.11.01",
+        "madhava.nidana.11.02"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.11.unit-02",
+      "title_hi": "कास के भेद और पूर्वरूप",
+      "summary_hi": "पाँच प्रकार के कास और उनका पूर्वरूप।",
+      "range": "3-4",
+      "verse_ids": [
+        "madhava.nidana.11.03",
+        "madhava.nidana.11.04"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.11.unit-03",
+      "title_hi": "वातज, पित्तज और कफज कास",
+      "summary_hi": "एकदोषज कास के लक्षण।",
+      "range": "5-7",
+      "verse_ids": [
+        "madhava.nidana.11.05",
+        "madhava.nidana.11.06",
+        "madhava.nidana.11.07"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.11.unit-04",
+      "title_hi": "क्षतज कास",
+      "summary_hi": "अति व्यवाय, भार, अध्व, युद्ध आदि से उर में क्षत होकर होने वाला कास।",
+      "range": "8-11",
+      "verse_ids": [
+        "madhava.nidana.11.08",
+        "madhava.nidana.11.09",
+        "madhava.nidana.11.10",
+        "madhava.nidana.11.11"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.11.unit-05",
+      "title_hi": "क्षयज कास",
+      "summary_hi": "विषम-असात्म्य भोजन, अति व्यवाय, वेगनिग्रह, शोक से धातुक्षय और क्षयज कास।",
+      "range": "12-14",
+      "verse_ids": [
+        "madhava.nidana.11.12",
+        "madhava.nidana.11.13",
+        "madhava.nidana.11.14"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.11.unit-06",
+      "title_hi": "साध्यासाध्यता",
+      "summary_hi": "नव क्षतज-क्षयज कास की सम्भावित साध्यता, वृद्धों का जराकास याप्य।",
+      "range": "15-15",
+      "verse_ids": [
+        "madhava.nidana.11.15"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "madhava.nidana.11.01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "धूमोपघाताद्रसतस्तथैव व्यायामरूक्षान्ननिषेवणाच्च\nविमार्गगत्वाच्च हि भोजनस्य वेगावरोधात् क्षवथोस्तथैव ॥ १ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "प्राणो ह्युदानानुगतः प्रदुष्टः स भिन्नकांस्यस्वनतुल्यघोषः\nनिरेति वक्त्रात्सहसा सदोषो मनीषिभिः कास इति प्रदिष्टः ॥ २ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 2 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "पञ्च कासाः स्मृता वातपित्तश्लेष्मक्षतक्षयैः\nक्षयायोपेक्षिताः सर्वे बलिनश्चोत्तरोत्तरम् ॥ ३ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 3 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "पूर्वरूपं भवेत्तेषां शूकपूर्णगलास्यता\nकण्ठे कण्डूश्च भोज्यानामवरोधश्च जायते ॥ ४ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 4 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "हृच्छङ्खमूर्धोदरपार्श्वशूली क्षामाननः क्षीणबलस्वरौजाः\nप्रसक्तवेगस्तु समीरणेन भिन्नस्वरः कासति शुष्कमेव ॥ ५ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 5 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "उरोविदाहज्वरवक्त्रशोषैरभ्यर्दितस्तिक्तमुखस्तृषार्तः\nपित्तेन पीतानि वमेत्कटूनि कासेत्स पाण्डुः परिदह्यमानः ॥ ६ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 6 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "प्रलिप्यमानेन मुखेन सीदञ् शिरोरुजार्तः कफपूर्ण देहः\nअभक्तरुग्गौरवकण्डुयुक्तः कासेद् भृशं सान्द्रकफः कफेन ॥ ७ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 7 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "अतिव्यवायभाराध्व युद्धाश्वगजविग्रहैः\nरूक्षस्योरःक्षतं वायुर्गृहीत्वा कासमाचरेत् ॥ ८ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 8 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "स पूर्वं कासते शुष्कं ततः ष्ठीवेत्सशोणितम्\nकण्ठेन रुजताऽत्यर्थं विरुग्णेनेव चोरसा ॥ ९ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 9 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "सूचीभिरिव तीक्ष्णाभिस्तुद्यमानेन शूलिना\nदुःखस्पर्शेन शूलेन भेदपीडाभितापिना ॥ १० ॥",
+      "source_locator": "कासनिदानम्, श्लोक 10 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "पर्वभेदज्वरश्वास तृष्णावैस्वर्यपीडितः\nपारावत इवाकूजन् कासवेगात् क्षतोद्भवात् ॥ ११ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 11 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "विषमासात्म्यभोज्या तिव्यवायाद्वेगनिग्रहात्\nघृणिनां शोचतां नृणां व्यापन्नेऽग्नौ त्रयो मलाः\nकुपिताः क्षयजं कासं कुर्युर्देहक्षयप्रदम् ॥ १२ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 12 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "स गात्रशूलज्वरदाहमोहान् प्राणक्षयं चोपलभेत कासी\nशुष्यन्विनिष्ठीवति दुर्बलस्तु प्रक्षीणमांसो रुधिरं सपूयम्\nतं सर्वलिङ्गं भृशदुश्चिकित्स्यं चिकित्सितज्ञाः क्षयजं वदन्ति ॥ १३ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 13 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "इत्येष क्षयजः कासः क्षीणानां देहनाशनः\nसाध्यो बलवतां वा स्याद्याप्यस्त्वेवं क्षतोत्थितः ॥ १४ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 14 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.11.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "कासनिदानम्",
+      "sanskrit": "नवौ कदाचित्सिध्येतामपि पादगुणान्वितौ\nस्थविराणां जराकासः सर्वो याप्यः प्रकीर्तितः\nत्रीन् पूर्वान्साधयेत्साध्यान्पथ्यैर्याप्यांस्तु यापयेत् ॥ १५ ॥",
+      "source_locator": "कासनिदानम्, श्लोक 15 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-2",
+      "kind": "summary",
+      "text_hi": "धूमोपघात, रज, व्यायाम, रूक्ष अन्न, विमार्गगत आहार और क्षवथु के वेगधारण से प्राण वायु उदान का अनुगामी होकर दुष्ट होता है, फूटे काँसे के पात्र जैसी ध्वनि के साथ दोष-युक्त होकर सहसा मुख से निकलता है; इसलिए विद्वान इसे कास कहते हैं।"
+    },
+    {
+      "range": "3-4",
+      "kind": "summary",
+      "text_hi": "कास पाँच हैं: वातज, पित्तज, कफज, क्षतज और क्षयज; ये उत्तरोत्तर बलवान हैं। पूर्वरूप: कण्ठ में शूक भरे होने जैसा अनुभव, कण्डू और भोजन का अवरोध।"
+    },
+    {
+      "range": "5-7",
+      "kind": "summary",
+      "text_hi": "वातज: हृदय, शङ्ख, मूर्धा, उदर, पार्श्व में शूल, क्षाम मुख, क्षीण बल-स्वर-ओज, शुष्क कास, स्वरभेद। पित्तज: उरो-विदाह, ज्वर, मुख-शोष, तिक्तास्यता, तृष्णा, पीत-कटु वमन, पाण्डुता, दाह। कफज: कफ से लिप्त मुख, शिरो-रुजा, गौरव, अरुचि, कण्डू, घन कफ का निष्कासन।"
+    },
+    {
+      "range": "8-11",
+      "kind": "summary",
+      "text_hi": "अति व्यवाय, भार उठाने, अध्व, युद्ध, घोड़े-हाथी को रोकने से रूक्ष व्यक्ति के उर में क्षत होकर वायु कास करता है। पहले शुष्क कास, फिर रक्त-युक्त ष्ठीवन; कण्ठ में अति पीड़ा, उर का सुइयों से छिदने जैसा अनुभव, पर्वभेद, ज्वर, श्वास, तृष्णा, स्वरभेद, कबूतर जैसी कूजन।"
+    },
+    {
+      "range": "12-14",
+      "kind": "summary",
+      "text_hi": "विषम, असात्म्य भोजन, अति व्यवाय, वेगनिग्रह, घृणा और शोक से अग्नि नष्ट होकर तीनों दोष कुपित होते हैं और क्षयज कास करते हैं जो शरीर को क्षीण करता है। गात्रशूल, ज्वर, दाह, मोह, प्राणहानि, शुष्कता, पूय-रक्त युक्त कफ। क्षयज कास क्षीण व्यक्ति का देहनाशक है; बलवान में साध्य हो सकता है, और क्षतज भी इसी प्रकार याप्य है।"
+    },
+    {
+      "range": "15-15",
+      "kind": "summary",
+      "text_hi": "नवोत्पन्न क्षतज और क्षयज कास चिकित्सा-चतुष्पाद के गुणों से युक्त होने पर कभी-कभी सिद्ध हो सकते हैं। वृद्धों का जराकास याप्य है। पहले तीन (वातज, पित्तज, कफज) साध्य कास पथ्य से साधें और याप्य को यापन करें।"
+    }
+  ]
+}

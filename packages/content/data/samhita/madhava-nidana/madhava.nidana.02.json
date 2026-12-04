@@ -1,0 +1,984 @@
+{
+  "schema_version": 1,
+  "content_id": "madhava.nidana.02",
+  "kind": "samhita_chapter",
+  "text_id": "madhava-nidana",
+  "text_title_hi": "माधवनिदान",
+  "section_id": "nidanasthana",
+  "section_title_hi": "निदानस्थान",
+  "chapter_no": 2,
+  "title_hi": "ज्वरनिदानम्",
+  "title_en": "Jvaranidānam",
+  "completeness": "partial",
+  "curriculum_refs": [
+    "AyUG-RN"
+  ],
+  "sources": [
+    {
+      "name": "Wikisource — माधवनिदानम् (revision 75848, 2016-08-12)",
+      "url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%B5%E0%A4%A8%E0%A4%BF%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D&oldid=75848",
+      "role": "primary Sanskrit transcription (CC BY-SA 4.0 transcription of the public-domain text)"
+    }
+  ],
+  "editorial_notes": [
+    "मूल संस्कृत Wikisource (rev 75848) से लिया गया है; केवल यान्त्रिक OCR-सुधार किए गए हैं (जैसे \"द्र \" के बीच का रिक्त स्थान, \"!\" चिह्न, ॄ→ृ) और प्रत्येक श्लोक के अन्त में स्रोत की श्लोक-संख्या ॥ ॥ में दी गई है। मुद्रित संस्करण से मिलान (collation) अभी शेष है।",
+    "श्लोक-संख्या Wikisource के अनुसार है; जहाँ स्रोत में संख्या दोबारा 1 से आरम्भ होती है या \"17-1\" जैसी उप-संख्या है, वहाँ label \"मुख्य श्लोक-उपक्रम\" (जैसे 24-1) रखा गया है। ये प्रायः प्रक्षिप्त/उद्धृत अंश हैं।",
+    "इकाई-शीर्षक, सार और खण्ड-सार (range notes) AaptaKosha editorial हैं — विशेषज्ञ समीक्षा शेष। यह किसी शास्त्रीय टीका (मधुकोश, आतङ्कदर्पण) का अनुवाद नहीं है। प्रति-श्लोक हिन्दी अनुवाद अभी नहीं जोड़ा गया है।"
+  ],
+  "units": [
+    {
+      "unit_id": "madhava.nidana.02.unit-01",
+      "title_hi": "ज्वर की उत्पत्ति, भेद, सम्प्राप्ति और पूर्वरूप",
+      "summary_hi": "ज्वर के आठ भेद, आमाशय-आश्रित सम्प्राप्ति, सामान्य लक्षण और पूर्वरूप।",
+      "range": "1-7",
+      "verse_ids": [
+        "madhava.nidana.02.01",
+        "madhava.nidana.02.02",
+        "madhava.nidana.02.03",
+        "madhava.nidana.02.04",
+        "madhava.nidana.02.05",
+        "madhava.nidana.02.06",
+        "madhava.nidana.02.07"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-02",
+      "title_hi": "वातज, पित्तज और कफज ज्वर",
+      "summary_hi": "एकदोषज ज्वरों के विशिष्ट लक्षण।",
+      "range": "8-13",
+      "verse_ids": [
+        "madhava.nidana.02.08",
+        "madhava.nidana.02.09",
+        "madhava.nidana.02.10",
+        "madhava.nidana.02.11",
+        "madhava.nidana.02.12",
+        "madhava.nidana.02.13"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-03",
+      "title_hi": "द्वन्द्वज ज्वर",
+      "summary_hi": "वातपित्त, वातकफ और कफपित्त ज्वर के संयुक्त लक्षण।",
+      "range": "14-17",
+      "verse_ids": [
+        "madhava.nidana.02.14",
+        "madhava.nidana.02.15",
+        "madhava.nidana.02.16",
+        "madhava.nidana.02.17"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-04",
+      "title_hi": "सन्निपात ज्वर और अभिन्यास",
+      "summary_hi": "सन्निपातज ज्वर के लक्षण, अवधि, कर्णमूल शोथ और अभिन्यास ज्वर।",
+      "range": "18-25",
+      "verse_ids": [
+        "madhava.nidana.02.18",
+        "madhava.nidana.02.19",
+        "madhava.nidana.02.20",
+        "madhava.nidana.02.21",
+        "madhava.nidana.02.22",
+        "madhava.nidana.02.23",
+        "madhava.nidana.02.24",
+        "madhava.nidana.02.25",
+        "madhava.nidana.02.26",
+        "madhava.nidana.02.27",
+        "madhava.nidana.02.28",
+        "madhava.nidana.02.29",
+        "madhava.nidana.02.30",
+        "madhava.nidana.02.31",
+        "madhava.nidana.02.32"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-05",
+      "title_hi": "आगन्तुज ज्वर",
+      "summary_hi": "अभिघात, अभिचार, अभिशाप, अभिषङ्ग आदि से होने वाले ज्वर और उनके लक्षण।",
+      "range": "26-31",
+      "verse_ids": [
+        "madhava.nidana.02.33",
+        "madhava.nidana.02.34",
+        "madhava.nidana.02.35",
+        "madhava.nidana.02.36",
+        "madhava.nidana.02.37",
+        "madhava.nidana.02.38"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-06",
+      "title_hi": "विषम ज्वर",
+      "summary_hi": "विषम ज्वर की सम्प्राप्ति, सन्तत-सतत-अन्येद्युष्क-तृतीयक-चतुर्थक भेद और शीतपूर्व-दाहपूर्व ज्वर।",
+      "range": "32-47",
+      "verse_ids": [
+        "madhava.nidana.02.39",
+        "madhava.nidana.02.40",
+        "madhava.nidana.02.41",
+        "madhava.nidana.02.42",
+        "madhava.nidana.02.43",
+        "madhava.nidana.02.44",
+        "madhava.nidana.02.45",
+        "madhava.nidana.02.46",
+        "madhava.nidana.02.47",
+        "madhava.nidana.02.48",
+        "madhava.nidana.02.49",
+        "madhava.nidana.02.50",
+        "madhava.nidana.02.51",
+        "madhava.nidana.02.52",
+        "madhava.nidana.02.53"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-07",
+      "title_hi": "धातुगत ज्वर",
+      "summary_hi": "रस से शुक्र तक धातुगत ज्वर के लक्षण और साध्यासाध्यता।",
+      "range": "48-54",
+      "verse_ids": [
+        "madhava.nidana.02.54",
+        "madhava.nidana.02.55",
+        "madhava.nidana.02.56",
+        "madhava.nidana.02.57",
+        "madhava.nidana.02.58",
+        "madhava.nidana.02.59",
+        "madhava.nidana.02.60",
+        "madhava.nidana.02.61"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-08",
+      "title_hi": "प्राकृत और वैकृत ज्वर",
+      "summary_hi": "ऋतु के अनुसार प्राकृत ज्वर, वैकृत ज्वर और उनकी साध्यता।",
+      "range": "55-58",
+      "verse_ids": [
+        "madhava.nidana.02.62",
+        "madhava.nidana.02.63",
+        "madhava.nidana.02.64",
+        "madhava.nidana.02.65"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-09",
+      "title_hi": "अन्तर्वेग-बहिर्वेग और आम-पच्यमान-निराम ज्वर",
+      "summary_hi": "वेग के अनुसार ज्वर, आम ज्वर के लक्षण और औषध-निषेध, निराम ज्वर के लक्षण।",
+      "range": "59-65",
+      "verse_ids": [
+        "madhava.nidana.02.66",
+        "madhava.nidana.02.67",
+        "madhava.nidana.02.68",
+        "madhava.nidana.02.69",
+        "madhava.nidana.02.70",
+        "madhava.nidana.02.71",
+        "madhava.nidana.02.72"
+      ]
+    },
+    {
+      "unit_id": "madhava.nidana.02.unit-10",
+      "title_hi": "साध्यासाध्यता, अरिष्ट और ज्वरमुक्त लक्षण",
+      "summary_hi": "साध्य और असाध्य ज्वर, मारक लक्षण तथा ज्वर-मुक्ति के लक्षण।",
+      "range": "66-75",
+      "verse_ids": [
+        "madhava.nidana.02.73",
+        "madhava.nidana.02.74",
+        "madhava.nidana.02.75",
+        "madhava.nidana.02.76",
+        "madhava.nidana.02.77",
+        "madhava.nidana.02.78",
+        "madhava.nidana.02.79",
+        "madhava.nidana.02.80",
+        "madhava.nidana.02.81",
+        "madhava.nidana.02.82"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "madhava.nidana.02.01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "दक्षापमानसंक्रुद्धरुद्रनिः श्वाससंभवः\nज्वरोऽष्टधा पृथग्द्वन्द्वसंघातागन्तुजः स्मृतः ॥ १ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "मिथ्याहारविहाराभ्यां दोषा ह्यामाशयाश्रयाः\nबहिर्निरस्य कोष्ठाग्निं ज्वरदाः स्यू रसानुगाः ॥ २ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 2 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "स्वेदावरोधः सन्तापः सर्वाङ्गग्रहणं तथा\nयुगपद्यत्र रोगे च स ज्वरो व्यपदिश्यते ॥ ३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 3 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "श्रमोऽरतिर्विवर्णत्वं वैरस्यं नयनप्लवः\nइच्छाद्वेषौ मुहुश्चापि शीतवातातपादिषु ॥ ४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 4 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "जम्भाऽङ्गमर्दो गुरुता रोमहर्षोऽरुचिस्तमः\nअप्रहर्षश्च शीतं च भवत्युत्पत्स्यति ज्वरे ॥ ५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 5 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "सामान्यतो विशेषात्तु जृम्भाऽत्यर्थं समीरणात्\nपित्तान्नयनयोर्दाहः कफादन्नारुचिर्भवेत् ॥ ६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 6 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "रूपैरन्यतराभ्यां तु संसृष्टैर्द्वन्द्वजं विदुः\nसर्वलिङ्गसमवायः सर्वदोषप्रकोपजे ॥ ७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 7 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "वेपथुर्विषमो वेगः कण्ठौष्ठपरिशोषणम्\nनिद्रा नाशः क्षवस्तम्भो गात्राणां रौक्ष्यमेव च ॥ ८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 8 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "शिरोहृद्गात्ररुग्वक्त्रवैरस्यं गाढविट्कता\nशूलाध्माने जृम्भणं च भवन्त्यनिलजे ज्वरे ॥ ९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 9 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "वेगस्तीक्ष्णोऽतिसारश्च निद्राल्पत्वं तथा वमिः\nकण्ठौष्ठमुखनासानां पाकः स्वदेश्च जायते ॥ १० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 10 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "प्रलापो वक्त्रकटुता मूर्च्छा दाहो मदस्तृषा\nपीतविण्मूत्रनेत्रत्वं पैत्तिके भ्रम एव च ॥ ११ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 11 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "स्तैमित्यं स्तिमितो वेग आलस्यं मधुरास्यता\nशुक्लमूत्रपुरीषत्वं स्तम्भस्तृप्तिरथापि च ॥ १२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 12 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "गौरवं शीतमुत्क्लेदो रोमहर्षोऽतिनिद्रता\nस्रोतोरोधो रुगल्पत्वं प्रसेको लवणास्यता\nनात्युष्णगात्रताच्छर्दिर्लालास्रावोऽविपाकता\nप्रतिश्यायोऽरुचिः कासः कफजेऽक्ष्णोश्च शुक्लता ॥ १३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 13 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "तृष्णा मूर्च्छा भ्रमो दाहः स्वप्ननाशः शिरोरुजा\nकण्ठास्यशोषो वमथू रोमहर्षोऽरुचिस्तमः ॥ १४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 14 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "पूर्वभेदश्च जृम्भा च वातपित्तज्वराकृतिः\nस्तैमित्यं पर्वणां भेदो निद्रा गौरवमेव च ॥ १५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 15 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "शिरोग्रहः प्रतिश्यायः कासः स्वेदाप्रवर्तनम्\nसन्तापो मध्यवेगश्च वातश्लेष्मज्वराकृतिः ॥ १६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 16 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.17",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "लिप्ततिक्तास्यता तन्द्रा मोहः कासोऽरुचिस्तृषा\nमुहुर्दाहो मुहुः शीतं श्लेष्मपित्तज्वराकृतिः ॥ १७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 17 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.18",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "क्षणे दाहः क्षणे शीतमस्थिसन्धिशिरोरुजा\nसास्रावे कलुषे रक्ते निर्भुग्ने चापि लोचने ॥ १८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 18 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.19",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "सस्वनौ सरुजौ कर्णौ कण्ठः शूकैरिवावृतः\nतन्द्रा मोहः प्रलापश्च कासः श्वासोऽरुचिर्भ्रमः ॥ १९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 19 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.20",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "परिदग्धा खरस्पर्शा जिह्वा स्रस्ताङ्गता परम्\nष्ठीवनं रक्तपित्तस्य कफेनोन्मिश्रितस्य च ॥ २० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 20 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.21",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "शिरसो लोठनं तृष्णा निद्रा नाशो हृदि व्यथा\nस्वेदमूत्रपुरीषाणां चिराद्दर्शनमल्पशः ॥ २१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 21 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.22",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "कृशत्वं नातिगात्राणां प्रततं कण्ठकूजनम्\nकोठानां श्यावरक्तानां मण्डलानां च दर्शनम् ॥ २२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 22 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.23",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "मूकत्वं स्रोतसां पाको गुरुत्वमुदरस्य च\nचिरात् पाकश्च दोषाणां सन्निपातज्वराकृतिः ॥ २३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 23 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.24",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "दोषे विबद्धे नष्टेऽग्नौ सर्वसम्पूर्णलक्षणः\nसन्निपातज्वरोऽसाध्यैः कृच्छ्रसाध्यस्ततोऽन्यथा ॥ २४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 24 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.25",
+      "label": "24-1",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "सप्तमे दिवसे प्राप्ते दशमे द्वादशेऽपि वा\nपुनर्घोरतरो भूत्वा प्रशमं याति हन्ति वा ॥ २४-१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 24-1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.26",
+      "label": "24-2",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "सप्तमी द्विगुणा चैव नवम्येकादशी तथा\nएषा त्रिदोषमयार्दा मोक्षाय च वधाय च ॥ २४-२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 24-2 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.27",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "सन्निपातज्वरस्यान्ते कर्णमूले सुदारुणः\nशोथः सञ्जायते तेन कश्चिदेव प्रमुच्यते ॥ २५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 25 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.28",
+      "label": "25-1",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "त्रयः प्रकुपिता दोषा उरःस्रोतोऽनुगामिनः\nआमाभिवृद्ध्या ग्रथिता बुद्धीन्द्रियमनोगताः ॥ २५-१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 25-1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.29",
+      "label": "25-2",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "जनयन्ति महाघोरमभिन्यासं ज्वरं दृढम्\nश्रुतौ नेत्रे प्रसुप्तिः स्यान्न चेष्टां काञ्चिदीहते ॥ २५-२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 25-2 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.30",
+      "label": "25-3",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "न च दृष्टिर्भवेत्तस्य समर्था रूपदर्शने\nन घ्राणं न च संस्पर्शं शब्दं वा नैव बुध्यते ॥ २५-३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 25-3 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.31",
+      "label": "25-4",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "शिरो लोठयतेऽभीक्ष्णमाहारं नाभिनन्दति\nकूजति तुद्यते चैव परिवर्तनमीहते ॥ २५-४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 25-4 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.32",
+      "label": "25-5",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "अल्पं प्रभाषते किञ्चिदभिन्यासः स उच्यते\nप्रत्याख्यातः स भूयिष्ठः कश्चिदेवात्र सिद्ध्यति ॥ २५-५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 25-5 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.33",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "अभिघाताभिचाराभ्यामभि शापाभिषङ्गतः\nआगन्तुर्जायते दोषैर्यथास्वं तं विभावयेत् ॥ २६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 26 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.34",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "श्यावास्यता विषकृते तथाऽतीसार एव च\nभक्तारुचिः पिपासा च तोदश्च सह मूर्च्छया ॥ २७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 27 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.35",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "ओषधिगन्धजे मूर्च्छा शिरोरुग्वमथुः क्षवः\nकामजे चित्तविभ्रंशस्तन्द्राऽलस्यमभोजनम् ॥ २८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 28 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.36",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "हृदये वेदना चास्य गात्रंच परिशुष्यति\nभयात् प्रलापः शोकाच्च भवेत् कोपाच्च वेपथुः\nअभिचाराभिशापाभ्यां मोहस्तृष्णा च जायते ॥ २९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 29 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.37",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "भूताभिषङ्गादुद्वेगो हास्यरोदनकम्पनम्\nकामशोकभयाद्वायुः क्रोधात्पित्तं त्रयो मलाः ॥ ३० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 30 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.38",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "भूताभिषङ्गात् कुप्यन्ति भूतसामान्यलक्षणाः\nदोषोऽल्पोऽहितसंभूतो ज्वरोत्सृष्टस्य वा पुनः ॥ ३१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 31 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.39",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "धातुमन्यमतं प्राप्य करोति विषमज्वरम्\nसन्ततं रसरक्तस्थः सोऽन्येद्युः पिशिताश्रितः ॥ ३२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 32 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.40",
+      "label": "33-34",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "मेदोगतस्तृतीयेऽह्नि त्वस्थिमज्जगतः पुनः\nकुर्याच्चतुर्थकं घोरमन्तकं रोगसंकरम्\nसप्ताहं वा दशाहं वा द्वादशाहमथापि वा\nसन्तत्यायोऽविसर्गीस्यात् सन्ततः स निगद्यते ॥ ३३-३४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 33-34 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.41",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "अहोरात्रे सततको द्वौ कालावनुवर्तते\nअन्येद्युष्कस्त्वहोरात्र एककालं प्रवर्तते ॥ ३५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 35 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.42",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "तृतीयकस्तृतीयेऽह्नि चतुर्थेऽह्नि चतुर्थकः\nकेचिद्भूताभिषङ्गोत्थं ब्रुवते विषमज्वरम् ॥ ३६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 36 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.43",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "कफपित्तात्त्रिकग्राही पृष्ठाद्वातकफात्मकः\nवातपित्ताच्छिरोग्राही त्रिविधः स्यात्तृतीयकः ॥ ३७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 37 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.44",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "चतुर्थको दर्शयति प्रभावं द्विविधं ज्वरः\nजङ्घाभ्यां श्लैष्मिकः पूर्वं शिरस्तोऽनिलसंभवः ॥ ३८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 38 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.45",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "विषमज्वर एवान्यश्चतुर्थकविपर्ययः\nस मध्ये ज्वरयत्यह्नी आदावन्ते च मुञ्चति ॥ ३९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 39 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.46",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "नित्यं मन्दज्वरो रूक्षः शूनकस्तेन सीदति\nस्तब्धाङ्गः श्लेष्मभूयिष्ठा नरो वातबलासकी ॥ ४० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 40 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.47",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "प्रलिम्पन्निव गात्राणि घर्मेण गौरवेण च\nमन्दज्वरविलेपी च सशातः स्यात् प्रलेपकः ॥ ४१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 41 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.48",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "विदग्धेऽन्नरसे देहे श्लेष्मपित्ते व्यवस्थिते\nतेनार्धं शीतलं देहमर्धमुष्णं प्रजायते ॥ ४२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 42 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.49",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "काये दुष्टं यदा पित्तं श्लेष्मा चान्ते व्यवस्थितः\nतेनोष्णत्वं शरीरस्य शीतत्वं हस्तपादयोः ॥ ४३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 43 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.50",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "काये श्लेष्मा यदा दुष्टः पित्तं चान्ते व्यवस्थितम्\nशीतत्वं तेन गात्राणामुष्णत्वं हस्तपादयोः ॥ ४४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 44 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.51",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "त्वक्स्थौ श्लेष्मानिलौ शीतमादौ जनयतो ज्वरे\nतयोः प्रशान्तयोः पित्तमन्ते दाहं करोति च ॥ ४५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 45 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.52",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "करोत्यादौ तथा पित्तं त्वक्स्थं दाहमतीव च\nतस्मिन् प्रशान्ते त्वितरौ कुरुतः शीतमन्ततः ॥ ४६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 46 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.53",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "द्वावेतौ दाहशीतादिज्वरौ संसर्गजौ स्मृतौ\nदाहपूर्वस्तयोः कष्टः कृच्छ्रसाध्यतमश्च सः ॥ ४७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 47 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.54",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "गुरुता हृदयोत्क्लेशः सदनं छर्द्यरोचकौ\nरसस्थे तु ज्वरे लिङ्गं दैन्यं चास्योपजायते ॥ ४८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 48 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.55",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "रक्तनिष्ठीवनं दाहो मोहच्छदनविभ्रमौ\nप्रलापः पिडका तृष्णा रक्तप्राप्ते ज्वरे नृणाम् ॥ ४९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 49 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.56",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "पिण्डिकोद्वेष्टनं तृष्णा सृष्टमूत्रपुरीषता\nऊष्माऽन्तर्दाहविक्षेपौ ग्लानिः स्यान्मांसगे ज्वरे ॥ ५० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 50 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.57",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "भृशं स्वेदस्तृषा मूर्च्छा प्रलापश्छर्दिरेव च\nदौर्गन्ध्यारोचकौ ग्लानिर्मेदःस्थे चासहिष्णुता ॥ ५१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 51 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.58",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "भेदोऽस्थ्ना कूजनं श्वासो विरेकश्छर्दिरेव च\nविक्षेपणं च गात्राणामेतदस्थिगते ज्वरे ॥ ५२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 52 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.59",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "तमःप्रवेशनं हिक्का कासः शैत्यं वमिस्तथा\nअन्तर्दाहो महाश्वासौ मर्मच्छेदश्च मञ्जगे ॥ ५३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 53 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.60",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "मरणं प्राप्नुयात्तत्र शुक्रस्थानगते ज्वरे\nशेफसः स्तब्धता मोक्षः शुक्रस्य तु विशेषतः ॥ ५४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 54 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.61",
+      "label": "54-1",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "रसरक्ताश्रितः साध्यो मांसमेदोगतश्च यः\nअस्थिमञ्जगतः कृच्छ्रः शुक्रस्थस्तु न सिध्यति ॥ ५४-१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 54-1 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.62",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "वर्षाशरद्वसन्तेषु वाताद्यैः प्राकृतः क्रमात्\nवैकृतोऽन्य स दुःसाध्यः प्राकृतश्चानिलोद्भवः ॥ ५५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 55 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.63",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "वर्षाषु मारुतो दुष्टः पित्तश्लेष्मान्वितो ज्वरम्\nकुर्यात् पित्तं च शरदि तस्य चानुबलः कफः ॥ ५६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 56 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.64",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "तत्प्रकृत्या विसर्गाच्च तत्र नानशनाद्भयम्\nकफो वसन्ते तमपि वातपित्तं भवेदनु ॥ ५७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 57 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.65",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "काले यथास्वं सर्वेषां प्रवृत्तिर्वृद्धिरेव वा\nनिदानोक्तानुपशयो विपरीतोपशायिता ॥ ५८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 58 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.66",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "अन्तर्दाहोऽधिकस्तृष्णा प्रलापः श्वसनं भ्रमः\nसन्ध्यस्थिशूलमस्वेदो दोषवर्चोविनिग्रहः ॥ ५९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 59 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.67",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "अन्तर्वेगस्य लिङ्गानि ज्वरस्यैतानि लक्षयेत्\nसन्तापो ह्यधिको बाह्यस्तृष्णादीनां च मार्दवम् ॥ ६० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 60 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.68",
+      "label": "61",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "बहिर्वेगस्य लिङ्गानि सुखसाध्यत्वमेव च\nलालाप्रसेको हृल्लासहृदयाशुद्ध्यरोचकाः ॥ ६१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 61 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.69",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "तन्द्रा लस्याविपाकास्यवैरस्यं गुरुगात्रता\nक्षुन्नाशो बहुमूत्रत्वं स्तब्धता बलवाञ्ज्वरः ॥ ६२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 62 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.70",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "आमज्वरस्य लिङ्गानि न दद्यात्तत्र भेषजम्\nभेषजं ह्यामदोषस्य भूयो ज्वलयति ज्वरम् ॥ ६३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 63 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.71",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "शोधनं शमनीयं च करोति विषमज्वरम्\nज्वरवेगोऽधिकस्तृष्णा प्रलापः श्वसनं भ्रमः\nमलप्रवृत्तिरुत्क्लेशः पच्यमानस्य लक्षणम् ॥ ६४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 64 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.72",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "क्षुत् क्षामता लघुत्वं च गात्राणां ज्वरमार्दवम्\nदोषप्रवृत्तिरष्टाहो निरामज्वरलक्षणम् ॥ ६५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 65 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.73",
+      "label": "66",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "बलवत्स्वल्पदोषेषु ज्वरः साध्योऽनुपद्रवः\nहेतुभिर्बहुभिर्जातो बलिभिर्बहुलक्षणः ॥ ६६ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 66 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.74",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "ज्वरः प्राणान्तकृद्यश्च शीघ्रमिन्द्रियनाशनः\nज्वरः क्षीणस्य शूनस्य गम्भीरो दैर्घरात्रिकः ॥ ६७ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 67 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.75",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "असाध्यो बलवान् यश्च केशसीमन्तकृज्ज्वरः\nगम्भीरस्तु ज्वरो ज्ञेयो ह्यन्तर्दाहेन तृष्णया ॥ ६८ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 68 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.76",
+      "label": "69",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "आनद्धत्वेन चात्यर्थं श्वासकासोद्गमेन च\nआरम्भाद्विषमो यस्तु यश्च वा दैर्घरात्रिकः ॥ ६९ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 69 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.77",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "क्षीणस्य चातिरूक्षस्य गम्भीरो यस्य हन्ति तम्\nविसंज्ञस्ताम्यते यस्तु शेते निपतितोऽपि वा ॥ ७० ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 70 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.78",
+      "label": "71",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "शीतार्दितोऽन्तरुष्णश्च ज्वरेण म्रियते नरः\nयो हृष्टरोमा रक्ताक्षो हृदि संघातशूलवान् ॥ ७१ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 71 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.79",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "वक्त्रेण चैवोच्छ्वसिति तं ज्वरो हन्ति मानवम्\nहिक्काश्वासतृषायुक्तं मूढं विभ्रान्तलोचनम् ॥ ७२ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 72 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.80",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "सन्ततोच्छ्वासिनं क्षीणं नरं क्षपयति ज्वरः\nहतप्रभेन्द्रियं क्षीणमरोचकनिपीडितम् ॥ ७३ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 73 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.81",
+      "label": "74",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "गम्भीरतीक्ष्णवेगार्तं ज्वरितं परिवर्जयेत्\nदाहः स्वेदो भ्रमस्तृष्णा कम्पविड्भिदसंज्ञता\nकूजनं चास्य वैगन्ध्यमाकृतिर्ज्वरमोक्षणे ॥ ७४ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 74 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    },
+    {
+      "verse_id": "madhava.nidana.02.82",
+      "label": "75",
+      "kind": "verse",
+      "section_hi": "ज्वरनिदानम्",
+      "sanskrit": "स्वेदो लघुत्वं शिरसः कण्डूः पाको मुखस्य च\nक्षवथुश्चान्नलिप्सा ज्वरमुक्तस्य लक्षणम् ॥ ७५ ॥",
+      "source_locator": "ज्वरनिदानम्, श्लोक 75 (Wikisource rev 75848)",
+      "verification_status": "needs_print_collation"
+    }
+  ],
+  "range_notes": [
+    {
+      "range": "1-7",
+      "kind": "summary",
+      "text_hi": "दक्ष के अपमान से क्रुद्ध रुद्र के निःश्वास से ज्वर की उत्पत्ति बताई गई है। ज्वर आठ प्रकार का है: वातज, पित्तज, कफज (3), द्वन्द्वज (3), सन्निपातज और आगन्तुज। मिथ्या आहार-विहार से आमाशयस्थ दोष कोष्ठाग्नि को बाहर फेंककर रस के साथ फैलते हैं (सम्प्राप्ति)। स्वेदावरोध, सन्ताप और सर्वाङ्गग्रहण एक साथ होना ज्वर का लक्षण है। सामान्य पूर्वरूप के बाद वात में जृम्भा, पित्त में नेत्रदाह, कफ में अन्नारुचि विशेष पूर्वरूप हैं।"
+    },
+    {
+      "range": "8-13",
+      "kind": "summary",
+      "text_hi": "वातज: वेपथु, विषम वेग, कण्ठ-ओष्ठ शोष, निद्रानाश, शिरः-हृद्-गात्र रुजा, गाढ विट्। पित्तज: तीक्ष्ण वेग, अतिसार, वमन, मुख-पाक, प्रलाप, दाह, तृषा, पीत विण्मूत्र-नेत्र। कफज: स्तैमित्य, स्तिमित वेग, आलस्य, मधुरास्यता, शुक्ल मूत्र-पुरीष, गौरव, शीत, अतिनिद्रा, प्रसेक, कास, प्रतिश्याय।"
+    },
+    {
+      "range": "14-17",
+      "kind": "summary",
+      "text_hi": "द्वन्द्वज ज्वर में दो दोषों के लक्षण मिलते हैं: वातपित्तज (तृष्णा, मूर्च्छा, भ्रम, दाह, स्वप्ननाश, पर्वभेद, जृम्भा), वातश्लेष्मज (स्तैमित्य, पर्वभेद, शिरोग्रह, प्रतिश्याय, कास, स्वेद का न आना, मध्य वेग), श्लेष्मपित्तज (लिप्त-तिक्त आस्य, तन्द्रा, मोह, बार-बार दाह और शीत)।"
+    },
+    {
+      "range": "18-25",
+      "kind": "summary",
+      "text_hi": "सन्निपातज ज्वर में क्षण में दाह, क्षण में शीत, अस्थि-सन्धि-शिर पीड़ा, लाल-मलिन नेत्र, कर्णनाद, तन्द्रा, प्रलाप, जिह्वा का खर-परिदग्ध होना, कोठ-मण्डल आदि होते हैं। दोष-विबन्ध और अग्निनाश में यह सर्वलक्षणयुक्त असाध्य माना जाता है; सप्तम, दशम, द्वादश दिन निर्णायक बताए गए हैं। अन्त में कर्णमूल में दारुण शोथ हो सकता है। अभिन्यास (उपविभाग) में इन्द्रिय-ज्ञान का लोप प्रमुख है। उपविभाग की संख्या (24-1 आदि) Wikisource की उप-संख्या है।"
+    },
+    {
+      "range": "26-31",
+      "kind": "summary",
+      "text_hi": "आगन्तुज ज्वर अभिघात, अभिचार, अभिशाप और अभिषङ्ग (विष, ओषधिगन्ध, काम, भय, शोक, क्रोध, भूत) से होता है; बाद में दोषों का अनुबन्ध होता है। काम-शोक-भय से वात, क्रोध से पित्त, भूताभिषङ्ग से तीनों दोष कुपित होते हैं।"
+    },
+    {
+      "range": "32-47",
+      "kind": "summary",
+      "text_hi": "अल्प, अहित-जन्य दोष या ज्वरमुक्त व्यक्ति में बचा दोष धातु में आश्रय लेकर विषम ज्वर करता है। धातु-आश्रय: सन्तत (रस-रक्त), अन्येद्युष्क (मांस), तृतीयक (मेद), चतुर्थक (अस्थि-मज्जा)। सतत दिन-रात में दो बार, अन्येद्युष्क एक बार आता है। चतुर्थक विपर्यय, वातबलासक और प्रलेपक भी बताए गए हैं। त्वचा-स्थित दोष के अनुसार शीतपूर्व और दाहपूर्व ज्वर होते हैं; दाहपूर्व अधिक कष्टसाध्य है।"
+    },
+    {
+      "range": "48-54",
+      "kind": "summary",
+      "text_hi": "रसगत: गुरुता, हृदयोत्क्लेश, छर्दि, अरोचक, दैन्य। रक्तगत: रक्त-ष्ठीवन, दाह, पिडका, तृष्णा। मांसगत: पिण्डिकोद्वेष्टन, अन्तर्दाह। मेदगत: अति स्वेद, दौर्गन्ध्य। अस्थिगत: अस्थिभेद, कूजन, श्वास। मज्जागत: तमःप्रवेश, हिक्का, अन्तर्दाह। शुक्रगत: शेफ-स्तब्धता और शुक्रस्राव, मृत्यु। रस-रक्त-मांस-मेद गत साध्य, अस्थि-मज्जा गत कृच्छ्र, शुक्रगत असाध्य।"
+    },
+    {
+      "range": "55-58",
+      "kind": "summary",
+      "text_hi": "वर्षा, शरद, वसन्त में क्रमशः वात, पित्त, कफ से होने वाला ज्वर प्राकृत है; अन्य वैकृत और दुःसाध्य है। प्राकृत ज्वरों में वातज (वर्षा) भी कठिन माना गया है। प्रत्येक ज्वर की प्रवृत्ति और वृद्धि अपने दोष के काल में होती है।"
+    },
+    {
+      "range": "59-65",
+      "kind": "summary",
+      "text_hi": "अन्तर्वेग: अन्तर्दाह, तृष्णा, प्रलाप, श्वास, भ्रम; बहिर्वेग: बाह्य सन्ताप अधिक और सुखसाध्य। आम ज्वर: तन्द्रा, आलस्य, अविपाक, आस्यवैरस्य, गुरुगात्रता; इसमें औषध नहीं देनी चाहिए, क्योंकि आम दोष में दी गई औषध ज्वर को और बढ़ाती है तथा शोधन-शमन विषम ज्वर उत्पन्न करते हैं। ज्वर-वेग की अधिकता, तृष्णा, प्रलाप, श्वास, भ्रम, मल-प्रवृत्ति और उत्क्लेश पच्यमान ज्वर के लक्षण हैं। क्षुधा, क्षामता, लघुता और ज्वर-मार्दव निराम ज्वर के लक्षण हैं।"
+    },
+    {
+      "range": "66-75",
+      "kind": "summary",
+      "text_hi": "बलवान रोगी, अल्प दोष और उपद्रव-रहित ज्वर साध्य है। प्राणान्तक, शीघ्र इन्द्रियनाशक, केशसीमन्तकृत, गम्भीर, तीक्ष्ण वेग वाला, क्षीण-अतिरूक्ष रोगी का ज्वर असाध्य है। स्वेद, शिर की लघुता, कण्डू, मुखपाक, क्षवथु और अन्न की इच्छा ज्वरमुक्त के लक्षण हैं।"
+    }
+  ]
+}
