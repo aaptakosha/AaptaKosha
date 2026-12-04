@@ -18,8 +18,11 @@ await db.exec(`
   create table auth.users (id uuid primary key);
   create function auth.uid() returns uuid language sql stable
     as $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
+  create function auth.jwt() returns jsonb language sql stable
+    as $$ select coalesce(nullif(current_setting('request.jwt.claims', true), ''), '{}')::jsonb $$;
   grant usage on schema auth to anon, authenticated;
   grant execute on function auth.uid() to anon, authenticated;
+  grant execute on function auth.jwt() to anon, authenticated;
   grant usage on schema public to anon, authenticated;
 `);
 for (const f of readdirSync(migrations).filter((f) => f.endsWith(".sql")).sort()) {
@@ -27,8 +30,11 @@ for (const f of readdirSync(migrations).filter((f) => f.endsWith(".sql")).sort()
 }
 
 const one = async (sql) => (await db.query(sql)).rows[0];
-async function as(uid, sql) {
-  await db.exec(`set role authenticated; select set_config('request.jwt.claim.sub', '${uid}', false);`);
+async function as(uid, sql, email = "") {
+  const claims = JSON.stringify({ sub: uid, email });
+  await db.exec(
+    `set role authenticated; select set_config('request.jwt.claim.sub', '${uid}', false); select set_config('request.jwt.claims', '${claims}', false);`,
+  );
   try {
     return await db.query(sql);
   } finally {
@@ -81,5 +87,37 @@ await rejects(async () => {
 
 const streak = (await as(A, "select current_streak, longest_streak from public.streaks")).rows[0];
 assert.deepEqual(streak, { current_streak: 3, longest_streak: 3 }, "streak trigger computes the streak");
+
+// Feedback: anyone can send, only admins can read it or change its status.
+async function asAnon(sql) {
+  await db.exec("set role anon; select set_config('request.jwt.claim.sub', '', false); select set_config('request.jwt.claims', '', false);");
+  try {
+    return await db.query(sql);
+  } finally {
+    await db.exec("reset role");
+  }
+}
+const ADMIN = "33333333-3333-4333-8333-333333333333";
+await db.exec(`insert into auth.users values ('${ADMIN}')`);
+await asAnon(`insert into public.feedback (kind, rating, message, page) values ('general', 5, 'बहुत अच्छा', '/')`);
+await as(A, `insert into public.feedback (user_id, kind, message, content_ref) values ('${A}', 'content_error', 'typo', 'charaka.sutra.01#charaka.sutra.01.015')`);
+await rejects(() => as(B, `insert into public.feedback (user_id, message) values ('${A}', 'spoofed')`), "feedback for another user");
+await rejects(() => asAnon(`insert into public.feedback (user_id, message) values ('${A}', 'spoofed')`), "anonymous feedback with a user_id");
+await rejects(() => asAnon(`insert into public.feedback (message) values (repeat('x', 2001))`), "feedback over 2000 chars");
+await rejects(() => asAnon(`insert into public.feedback (message, rating) values ('x', 6)`), "rating out of range");
+await rejects(() => asAnon(`insert into public.feedback (message, status) values ('x', 'done')`), "setting status on insert");
+await rejects(() => asAnon("select * from public.feedback"), "anonymous feedback read");
+await rejects(() => asAnon("select public.is_admin()"), "anonymous is_admin()");
+assert.equal((await as(A, "select count(*)::int as n from public.feedback")).rows[0].n, 0, "non-admin sees no feedback");
+assert.equal((await as(A, "select public.is_admin() as a")).rows[0].a, false, "non-admin is not admin");
+assert.equal((await as(A, "update public.feedback set status = 'done' returning id")).rows.length, 0, "non-admin cannot update feedback");
+await rejects(() => as(A, "select * from public.admins"), "reading admins");
+await rejects(() => as(A, `insert into public.admins values ('a@example.com')`), "adding an admin");
+const asAdmin = (sql) => as(ADMIN, sql, "AaptaKosha@Gmail.com");
+assert.equal((await asAdmin("select public.is_admin() as a")).rows[0].a, true, "listed email is admin (case-insensitive)");
+assert.equal((await asAdmin("select count(*)::int as n from public.feedback")).rows[0].n, 2, "admin reads all feedback");
+assert.equal((await asAdmin("update public.feedback set status = 'seen' returning id")).rows.length, 2, "admin can mark feedback seen");
+await rejects(() => asAdmin("update public.feedback set message = 'edited'"), "admin editing the message");
+await rejects(() => asAdmin("delete from public.feedback"), "deleting feedback");
 
 console.log("supabase RLS checks passed");
