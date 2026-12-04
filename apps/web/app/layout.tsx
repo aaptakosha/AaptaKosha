@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { FeedbackButton, FeedbackProvider } from "@/components/feedback";
 import { Nav } from "@/components/nav";
 import { Providers } from "@/components/providers";
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </footer>
           </FeedbackProvider>
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
