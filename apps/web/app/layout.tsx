@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title: { default: DEFAULT_TITLE, template: "%s · AaptaKosha" },
   description: SITE_DESCRIPTION,
   icons: { icon: "/icon.svg" },
+  verification: { google: "n8FBjZtxiOoPEbOpMPkzFS_fjJE9_8WmRsmbJJrIwvY" },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
