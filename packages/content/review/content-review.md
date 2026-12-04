@@ -168,7 +168,16 @@ boundary) and need a reader to check them against a printed edition.
 ## Mādhava Nidāna ch. 2, 4-12 and Roga Nidan Paper I notes (added Dec 2026)
 
 Added as `completeness: partial`: Sanskrit mūla + unit titles/summaries + range
-summaries. No per-verse Hindi anuvad yet.
+summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked `full`).
+
+- **Hindi anuvad + अध्ययन-टिप्पणी (Dec 2026):** every verse's `anuvad_hi` and every
+  `aaptakosha-note` tika ("अध्ययन-टिप्पणी · AaptaKosha editorial") in `madhava.nidana.02`,
+  `04`-`12` are **AI-drafted AaptaKosha editorial**, written from the Wikisource mūla —
+  not Madhukośa, Ātaṅkadarpaṇa or any printed translation. Needs expert review for
+  accuracy of terms, lakṣaṇa lists and sādhyāsādhyatā. Verses with doubtful readings were
+  translated in the standard sense and carry `quality_flags: reading_doubtful_see_review`
+  (reader shows a warning pill); the assumed reading is stated in that verse's note.
+  Merge script: `packages/content/scripts/fixes/2026-12-madhava-anuvad.py`.
 
 - **Source:** sa.wikisource `माधवनिदानम्`, revision 75848 (2016-08-12). Only mechanical
   OCR fixes were applied (split `द्र `/`द्रि `, stray `!`, `ॄ`→`ृ`) plus four line-initial
