@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { useState } from "react";
 import type { MessageKey } from "@aaptakosha/core";
 import { useLocale, useUserData } from "./providers";
 
@@ -18,6 +19,14 @@ export function Nav() {
   const { t, locale, setLocale } = useLocale();
   const { session } = useUserData();
   const path = usePathname();
+  const router = useRouter();
+  const [q, setQ] = useState("");
+  const search = (e: React.FormEvent) => {
+    e.preventDefault();
+    const v = q.trim();
+    router.push(v ? `/search?q=${encodeURIComponent(v)}` : "/search");
+    setQ("");
+  };
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
   return (
     <header className="topbar">
@@ -36,6 +45,12 @@ export function Nav() {
           ))}
         </nav>
         <div className="topbar-actions">
+          {path !== "/search" && (
+            <form role="search" action="/search" method="get" className="nav-search" onSubmit={search}>
+              <input type="search" name="q" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("search")} aria-label={t("search")} />
+              <button type="submit" className="chip" aria-label={t("search")}>⌕</button>
+            </form>
+          )}
           <button
             type="button"
             className="chip"

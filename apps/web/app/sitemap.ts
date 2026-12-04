@@ -6,7 +6,7 @@ export const dynamic = "force-static";
 
 const STUDY_KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]);
 
-/** Public, indexable pages only. Signed-in pages (bookmarks, notes, progress) and auth are left out. */
+/** Public, indexable pages only. Signed-in pages (bookmarks, notes, progress), auth and /admin are left out. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const url = (path: string, priority = 0.6): MetadataRoute.Sitemap[number] => ({
@@ -15,7 +15,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority,
   });
 
-  const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock"];
+  const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search"];
   const curricula = await content.getMany("curriculum");
 
   return [
