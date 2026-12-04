@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "content_id": "madhava.nidana.01-02.revision",
+  "kind": "assessment",
+  "title_hi": "माधवनिदान १-२ — पञ्चनिदान और ज्वरनिदान पुनरावृत्ति",
+  "subject_id": "AyUG-RN",
+  "chapter_ref": "madhava.nidana.02",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-RN"
+  ],
+  "questions": [
+    {
+      "question_id": "madhava.nidana.01-02.revision.q01",
+      "prompt_hi": "निदानपञ्चक में कौन-सा अंग सम्मिलित नहीं है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पूर्वरूप"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "उपद्रव"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उपशय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सम्प्राप्ति"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "श्लोक 1.4: निदान, पूर्वरूप, रूप, उपशय और सम्प्राप्ति।",
+      "refs": [
+        "madhava.nidana.01.04"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q02",
+      "prompt_hi": "माधवनिदान के अनुसार उपशय का पर्याय क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "सात्म्य"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "असात्म्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "जाति"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "लिङ्ग"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "श्लोक 1.9: उपशय को सात्म्य कहा गया है, विपरीत अनुपशय है।",
+      "refs": [
+        "madhava.nidana.01.09"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q03",
+      "prompt_hi": "सम्प्राप्ति के पर्याय कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "लिङ्ग और चिह्न"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "निमित्त और हेतु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "सात्म्य और उपशय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "जाति और आगति"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "श्लोक 1.10।",
+      "refs": [
+        "madhava.nidana.01.10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q04",
+      "prompt_hi": "'अष्टौ ज्वराः' सम्प्राप्ति के किस भेद का उदाहरण है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "विकल्प"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "प्राधान्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "संख्या"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "काल"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "श्लोक 1.11।",
+      "refs": [
+        "madhava.nidana.01.11"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q05",
+      "prompt_hi": "प्रतिश्याय से कौन-सा रोग उत्पन्न होना बताया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "शोथ"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "कास"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुल्म"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रक्तपित्त"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "निदानार्थकर रोग, श्लोक 1.18।",
+      "refs": [
+        "madhava.nidana.01.18"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q06",
+      "prompt_hi": "ज्वर की सम्प्राप्ति में दोष किस स्थान के आश्रित बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आमाशय"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "पक्वाशय"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "हृदय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "यकृत्"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "श्लोक 2.2: दोषा ह्यामाशयाश्रयाः।",
+      "refs": [
+        "madhava.nidana.02.02"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q07",
+      "prompt_hi": "ज्वर के वातज विशिष्ट पूर्वरूप के रूप में क्या बताया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "नयन-दाह"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "अन्न-अरुचि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अतिसार"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "अत्यधिक जृम्भा"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "श्लोक 2.6।",
+      "refs": [
+        "madhava.nidana.02.06"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q08",
+      "prompt_hi": "विषम ज्वर में चतुर्थक ज्वर किस धातु के आश्रित होता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रस-रक्त"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मांस"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अस्थि-मज्जा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मेद"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "श्लोक 2.32-34।",
+      "refs": [
+        "madhava.nidana.02.40"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q09",
+      "prompt_hi": "धातुगत ज्वरों में कौन-सा असाध्य बताया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रसगत"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "शुक्रगत"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मांसगत"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मेदोगत"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "श्लोक 2.54-1।",
+      "refs": [
+        "madhava.nidana.02.61"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "madhava.nidana.01-02.revision.q10",
+      "prompt_hi": "आम ज्वर में क्या निषेध बताया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "औषध देना"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "जल पीना"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "विश्राम करना"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "लघु आहार"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "श्लोक 2.63-64।",
+      "refs": [
+        "madhava.nidana.02.70",
+        "madhava.nidana.02.71"
+      ],
+      "points": 1
+    }
+  ]
+}

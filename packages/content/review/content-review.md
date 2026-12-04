@@ -164,3 +164,31 @@ boundary) and need a reader to check them against a printed edition.
 | sarangadhara.uttara.13.90 | `क्षौद्रा श्वलालासंघृष्टैर्मरिचैर्नेत्रमञ्जयेत्` |
 | sarangadhara.uttara.13.90 | `अतिनिद्रा शमं` |
 | sarangadhara.uttara.13.91 | `तन्द्रा घ्नमञ्जनम्` |
+
+## Mādhava Nidāna ch. 2, 4-12 and Roga Nidan Paper I notes (added Dec 2026)
+
+Added as `completeness: partial`: Sanskrit mūla + unit titles/summaries + range
+summaries. No per-verse Hindi anuvad yet.
+
+- **Source:** sa.wikisource `माधवनिदानम्`, revision 75848 (2016-08-12). Only mechanical
+  OCR fixes were applied (split `द्र `/`द्रि `, stray `!`, `ॄ`→`ृ`) plus four line-initial
+  fixes: `सिप्तमे`→`सप्तमे` (2.24-1), `त्रियः`→`त्रयः` (2.25-1), `रिसरक्ताश्रितः`→`रसरक्ताश्रितः`
+  (2.54-1), `स्विपतः`→`स्वपतः` (4.17-4). All verses carry
+  `verification_status: needs_print_collation` — collate with a printed edition
+  (e.g. Chaukhambha Madhukosha edition) before marking verified.
+- Remaining transcription doubts seen while checking (left as transcribed):
+  2.32 `धातुमन्यमतं` (read `धातुमन्यतमं`?), 2.10 `स्वदेश्च` (read `स्वेदश्च`?),
+  5.37 `जायन्तेऽशासि` and `बलिम्` (read `जायन्तेऽर्शांसि`, `वलिम्`?), 2.33-34 `सन्तत्यायोऽविसर्गीस्यात्`.
+- **Numbering:** labels follow the source. Where Wikisource restarts numbering or
+  uses `17-1` style sub-numbers, the label is `<main>-<n>` (e.g. 2.24-1, 2.25-1…5,
+  2.54-1, 4.17-1…4, 4.19-1, 8.23-1, 12.15-1). 2.33-34 is one block in the source. An
+  expert should confirm which of these are prakṣipta/quoted passages.
+- **Editorial layers to review:** all unit titles, `summary_hi` and `range_notes` in
+  `madhava.nidana.02`, `04`-`12` are AaptaKosha editorial, written from the mūla; not
+  Madhukośa or Ātaṅkadarpaṇa.
+- **Roga Nidan Paper I notes** (`note.roga-nidan.01`…`14`, units 1-16, 19, 24, 25, 27):
+  AaptaKosha editorial study notes. Check especially: 62 dosha-bheda breakdown
+  (note 04), rogamārga lists (note 05), dhātu kṣaya/vṛddhi table (note 09), the
+  18 upaśaya examples (note 03) and the arishta classification (note 14).
+- **MCQs:** `madhava.nidana.01-02.revision`, `03-05`, `06-08`, `09-10`, `11-12`
+  (10 questions each, AaptaKosha editorial); every answer cites the verse in `refs`.
