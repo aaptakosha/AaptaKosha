@@ -174,6 +174,20 @@ const en = {
   mark_seen: "Mark seen",
   mark_done: "Mark done",
   admin_empty: "No feedback here.",
+  chapter_tests: "Chapter tests",
+  mock_test_desc: "50 questions · 60 s per question · from all chapters",
+  all_decks: "All decks",
+  deck: "Deck",
+  quick_revision: "Quick revision",
+  active_recall: "Active recall",
+  or: "or",
+  sync_now: "Sync now",
+  signing_in: "Signing you in…",
+  sign_in_failed: "Sign-in could not be completed. The link may have expired, was already used, or was opened on another device.",
+  privacy_policy: "Privacy policy",
+  ncism_curriculum: "NCISM",
+  verse_count: "verses",
+  app_version: "Version",
 } as const;
 
 export type MessageKey = keyof typeof en;
@@ -349,6 +363,20 @@ const hi: Record<MessageKey, string> = {
   mark_seen: "देखी गई चिह्नित करें",
   mark_done: "पूर्ण चिह्नित करें",
   admin_empty: "यहाँ कोई प्रतिक्रिया नहीं।",
+  chapter_tests: "अध्याय परीक्षण",
+  mock_test_desc: "50 प्रश्न · प्रति प्रश्न 60 सेकंड · सभी अध्यायों से",
+  all_decks: "सभी डेक",
+  deck: "डेक",
+  quick_revision: "त्वरित पुनरावृत्ति",
+  active_recall: "सक्रिय स्मरण",
+  or: "या",
+  sync_now: "अभी सिंक करें",
+  signing_in: "साइन इन हो रहा है…",
+  sign_in_failed: "साइन इन पूरा नहीं हो सका। लिंक की अवधि समाप्त हो गई है, पहले ही उपयोग हो चुका है, या किसी अन्य डिवाइस पर खोला गया है।",
+  privacy_policy: "गोपनीयता नीति",
+  ncism_curriculum: "NCISM",
+  verse_count: "श्लोक",
+  app_version: "संस्करण",
 };
 
 export const MESSAGES: Record<Locale, Record<MessageKey, string>> = { en, hi };
