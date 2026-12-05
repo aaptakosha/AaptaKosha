@@ -33,6 +33,11 @@ jobs:
         run: pnpm --filter @aaptakosha/web build
         env:
           NEXT_TELEMETRY_DISABLED: "1"
+      - name: Bundle Android app JS (no Supabase env — must still bundle)
+        run: pnpm --filter @aaptakosha/mobile exec expo export --platform android --output-dir "$RUNNER_TEMP/expo-export"
+        env:
+          CI: "1"
+          EXPO_NO_TELEMETRY: "1"
 
   secrets:
     name: Secret scan (gitleaks, full history)
