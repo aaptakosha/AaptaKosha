@@ -65,8 +65,15 @@
       "typedRoutes": false
     },
     "extra": {
-      "router": {},
-      "eas": {}
-    }
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "223d906e-9427-4c9e-8663-10f0bc6198b4"
+      }
+    },
+    "owner": "aaptakosha-app"
   }
 }
