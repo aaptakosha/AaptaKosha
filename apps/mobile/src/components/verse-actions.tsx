@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { deleteNote, isBookmarked, liveNotes, toggleBookmark, upsertNote } from "@aaptakosha/core";
@@ -5,6 +6,7 @@ import { useApp } from "../providers";
 import { colors } from "../theme";
 import { Button } from "./ui";
 
+/** Bookmark + note controls (and "Report a mistake") shown under each shloka / content item. */
 export function VerseActions({ contentId, verseId, label }: { contentId: string; verseId?: string; label?: string }) {
   const { t, data, update } = useApp();
   const marked = isBookmarked(data, contentId, verseId);
@@ -27,6 +29,13 @@ export function VerseActions({ contentId, verseId, label }: { contentId: string;
         </Pressable>
         <Pressable accessibilityRole="button" style={st.chip} onPress={() => { setEditing("new"); setDraft(""); }}>
           <Text style={st.chipText}>✎ {t("add_note")}</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          style={st.chip}
+          onPress={() => router.push({ pathname: "/feedback", params: { kind: "content_error", ref: verseId ?? contentId } })}
+        >
+          <Text style={st.chipText}>⚑ {t("report_mistake")}</Text>
         </Pressable>
       </View>
       {notes.map((n) =>

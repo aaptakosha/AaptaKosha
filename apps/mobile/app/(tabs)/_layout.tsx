@@ -11,6 +11,7 @@ const icon = (name: Icon) =>
     return <Ionicons name={name} color={color as string} size={size} />;
   };
 
+/** Three tabs: Practice (daily study), Curriculum (Samhita + NCISM), Me (account, progress, saved). */
 export default function TabsLayout() {
   const { t } = useApp();
   return (
@@ -24,10 +25,8 @@ export default function TabsLayout() {
         headerTitleStyle: { fontWeight: "700" },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: t("nav_home"), headerTitle: t("app_name"), tabBarIcon: icon("home-outline") }} />
-      <Tabs.Screen name="samhita" options={{ title: t("nav_samhita"), tabBarIcon: icon("book-outline") }} />
-      <Tabs.Screen name="practice" options={{ title: t("nav_practice"), tabBarIcon: icon("checkmark-circle-outline") }} />
-      <Tabs.Screen name="curriculum" options={{ title: t("nav_curriculum"), tabBarIcon: icon("school-outline") }} />
+      <Tabs.Screen name="index" options={{ title: t("nav_practice"), headerTitle: t("app_name"), tabBarIcon: icon("checkmark-circle-outline") }} />
+      <Tabs.Screen name="curriculum" options={{ title: t("nav_curriculum"), tabBarIcon: icon("book-outline") }} />
       <Tabs.Screen name="me" options={{ title: t("nav_me"), tabBarIcon: icon("person-circle-outline") }} />
     </Tabs>
   );

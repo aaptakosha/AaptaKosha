@@ -1,0 +1,127 @@
+import Constants from "expo-constants";
+import { Link, router } from "expo-router";
+import * as WebBrowser from "expo-web-browser";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import { computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
+import { content } from "@aaptakosha/content";
+import { Button, Card, H2, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
+import { titleOf, WEB_URL } from "../../src/links";
+import { useApp } from "../../src/providers";
+import { colors } from "../../src/theme";
+import { useAsync } from "../../src/use-content";
+
+const chapters = content.list("samhita_chapter");
+
+/** Me tab: account and sync, language, progress and streaks, bookmarks/notes, feedback. */
+export default function MeTab() {
+  const { t, locale, setLocale, data, session, configured, sync, syncNow, signOut } = useApp();
+  const cardIds = useAsync(async () => {
+    const decks = await content.decks();
+    const dravya = await content.getMany("dravya_set");
+    return [...decks.flatMap(deckCards), ...dravya.flatMap(dravyaCards)].map((c) => c.card_id);
+  }, []);
+  const d = computeDashboard(data, chapters, cardIds ?? []);
+  const cont = d.continue_reading ? content.entry(d.continue_reading.content_id) : undefined;
+
+  return (
+    <Screen>
+      <Card>
+        {session ? (
+          <>
+            <P>{t("signed_in_as")} <Text style={{ fontWeight: "700" }}>{session.user.email}</Text></P>
+            <P muted small>{sync === "syncing" ? t("syncing") : sync === "synced" ? t("synced") : sync === "error" ? t("error_generic") : ""}</P>
+            <View style={st.row}>
+              <Button small title={`⟳ ${t("sync_now")}`} onPress={() => void syncNow()} />
+              <Button small variant="ghost" title={t("sign_out")} onPress={() => void signOut()} />
+            </View>
+          </>
+        ) : (
+          <>
+            <P>{configured ? t("sync_hint") : t("not_configured")}</P>
+            {configured ? <Button title={t("sign_in")} onPress={() => router.push("/sign-in")} /> : null}
+          </>
+        )}
+      </Card>
+
+      <Card>
+        <H2>{t("language")}</H2>
+        <View style={st.row} accessibilityRole="radiogroup">
+          {(["hi", "en"] as Locale[]).map((l) => (
+            <Pressable key={l} accessibilityRole="radio" accessibilityState={{ checked: locale === l }} onPress={() => setLocale(l)} style={[st.chip, locale === l && st.chipOn]}>
+              <Text style={[st.chipText, locale === l && { color: colors.forest, fontWeight: "700" }]}>{l === "hi" ? "हिन्दी" : "English"}</Text>
+            </Pressable>
+          ))}
+        </View>
+      </Card>
+
+      <H2>{t("progress_title")}</H2>
+      <View style={st.grid}>
+        <Stat value={`🔥 ${d.streak.current}`} label={t("streak_days")} sub={`${t("longest_streak")}: ${d.streak.longest}`} />
+        <Stat value={`${d.chapters.completed}/${d.chapters.total}`} label={t("chapters_completed")} />
+        <Stat value={`${d.quizzes.average_percent}%`} label={t("quiz_average")} sub={`${d.quizzes.attempts} × · best ${d.quizzes.best_percent}%`} />
+        <Stat value={`${d.cards.mature}`} label={t("cards_learned")} sub={`${d.cards.due_now} ${t("due_today")}`} />
+        <Stat value={`${d.minutes_this_week}`} label={t("minutes_week")} />
+        <Stat value={`${d.bookmarks} · ${d.notes}`} label={`${t("nav_bookmarks")} · ${t("nav_notes")}`} />
+      </View>
+      <Card>
+        <View style={st.heat} accessibilityLabel="Last 14 days">
+          {d.last14.map((x) => <View key={x.day} style={[st.cell, x.studied && { backgroundColor: colors.turmeric }]} />)}
+        </View>
+      </Card>
+      <Card>
+        <H2>{t("samhita_library")}</H2>
+        {d.byText.map((row) => (
+          <View key={row.text_id} style={{ gap: 4 }}>
+            <View style={st.between}>
+              <P small>{TEXT_TITLES[row.text_id]?.[locale] ?? row.text_id}</P>
+              <P small muted>{row.completed}/{row.total}</P>
+            </View>
+            <ProgressBar percent={row.total ? (row.completed / row.total) * 100 : 0} />
+          </View>
+        ))}
+        {d.continue_reading && cont ? (
+          <Link href={{ pathname: "/samhita/[id]", params: { id: cont.content_id } }} asChild>
+            <Pressable accessibilityRole="link"><Text style={st.link}>{t("continue_reading")}: {titleOf(cont)} ({d.continue_reading.percent}%) →</Text></Pressable>
+          </Link>
+        ) : null}
+      </Card>
+
+      <Card style={{ paddingVertical: 4 }}>
+        <LinkRow href="/bookmarks" title={`★ ${t("nav_bookmarks")}`} right={String(d.bookmarks)} />
+        <LinkRow href="/notes" title={`✎ ${t("nav_notes")}`} right={String(d.notes)} />
+        <LinkRow href="/feedback" title={`💬 ${t("feedback")}`} />
+      </Card>
+
+      <Notice>{t("academic_disclaimer")}</Notice>
+      <View style={st.row}>
+        <Text style={st.link} accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync(`${WEB_URL}/privacy`)}>{t("privacy_policy")}</Text>
+        <Text style={st.link} accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync(WEB_URL)}>aaptakosha.vercel.app</Text>
+      </View>
+      <P muted small>{t("app_version")} {Constants.expoConfig?.version ?? ""} · {t("offline_ready")}</P>
+    </Screen>
+  );
+}
+
+function Stat({ value, label, sub }: { value: string; label: string; sub?: string }) {
+  return (
+    <Card style={st.stat}>
+      <Text style={st.statValue}>{value}</Text>
+      <P small>{label}</P>
+      {sub ? <P small muted>{sub}</P> : null}
+    </Card>
+  );
+}
+
+const st = StyleSheet.create({
+  row: { flexDirection: "row", gap: 10, flexWrap: "wrap", alignItems: "center" },
+  between: { flexDirection: "row", justifyContent: "space-between" },
+  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 16, paddingVertical: 8, backgroundColor: "#fff" },
+  chipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
+  chipText: { color: colors.muted, fontSize: 15 },
+  grid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
+  stat: { width: "47%", flexGrow: 1, gap: 2 },
+  statValue: { fontSize: 24, fontWeight: "700", color: colors.forest },
+  heat: { flexDirection: "row", gap: 4, flexWrap: "wrap" },
+  cell: { width: 18, height: 18, borderRadius: 4, backgroundColor: colors.line },
+  link: { color: colors.forest, fontWeight: "700", textDecorationLine: "underline" },
+});

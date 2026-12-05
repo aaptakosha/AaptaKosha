@@ -1,12 +1,12 @@
 import { Link, type Href } from "expo-router";
 import type { ReactNode } from "react";
-import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
+import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, type ScrollViewProps, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
 import { colors, radius, space } from "../theme";
 
-export function Screen({ children, scroll = true }: { children: ReactNode; scroll?: boolean }) {
+export function Screen({ children, scroll = true, scrollProps }: { children: ReactNode; scroll?: boolean; scrollProps?: ScrollViewProps }) {
   if (!scroll) return <View style={s.screen}>{children}</View>;
   return (
-    <ScrollView style={s.screen} contentContainerStyle={s.screenContent} keyboardShouldPersistTaps="handled">
+    <ScrollView style={s.screen} contentContainerStyle={s.screenContent} keyboardShouldPersistTaps="handled" {...scrollProps}>
       {children}
     </ScrollView>
   );

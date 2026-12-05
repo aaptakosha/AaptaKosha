@@ -62,12 +62,38 @@ Without the Supabase variables the site still builds and runs offline-only (no a
    and builds with `pnpm --filter @aaptakosha/web build`.
 2. Add the `NEXT_PUBLIC_*` variables above under Project → Settings → Environment Variables.
 
+**Android app (Expo / EAS)**
+
+The app lives in `apps/mobile` (Expo SDK 58, expo-router). Tabs: Practice, Curriculum, Me. All study
+content is bundled from `packages/content`, so reading, MCQs, flashcards and dravya work offline;
+sign-in and sync use Supabase when the two `EXPO_PUBLIC_*` variables are set at build time.
+
+- Android package `com.aaptakosha.app`, URL scheme `aaptakosha` (auth returns to `aaptakosha://auth/callback`).
+- `eas.json` profiles: `preview` (installable APK) and `production` (Play-ready AAB, versionCode auto-incremented remotely).
+- Local: `cp apps/mobile/.env.example apps/mobile/.env`, fill the two values, then `pnpm dev:mobile`.
+  JS bundle check: `pnpm --filter @aaptakosha/mobile export:android`.
+
+First build (from `apps/mobile`, with an Expo account):
+
+```sh
+npm i -g eas-cli && eas login
+eas init                      # links the project, writes extra.eas.projectId into app.json — commit it
+eas env:create --environment production --name EXPO_PUBLIC_SUPABASE_URL --value <url> --visibility plaintext
+eas env:create --environment production --name EXPO_PUBLIC_SUPABASE_ANON_KEY --value <publishable key> --visibility plaintext
+# (repeat both for --environment preview if you build the APK profile)
+eas build --platform android --profile production
+```
+
+Upload the first AAB by hand in Play Console (Testing → Closed testing). Later builds can use
+`eas submit --platform android --profile production` with a Play service-account JSON saved as
+`apps/mobile/play-store-service-account.json` (git-ignored); it uploads to the closed-testing (`alpha`) track as a draft.
+
 **Database (Supabase)**
 
 1. Apply `supabase/migrations/*.sql` to the project, either with the Supabase CLI
    (`supabase link --project-ref <ref>` then `supabase db push`) or by running the SQL in the dashboard's SQL editor.
 2. In Authentication → URL Configuration, set the Site URL to the deployed domain and add
-   `https://<domain>/auth/callback` to the redirect URLs.
+   `https://<domain>/auth/callback`, `https://<domain>/auth/reset` and `aaptakosha://auth/callback` (Android app) to the redirect URLs.
 
 ## Licence
 

@@ -1,13 +1,19 @@
 import { Link } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { computeStreak, dayKey, pickDailyShloka, recentDays, TEXT_TITLES } from "@aaptakosha/core";
+import { computeStreak, dayKey, pickDailyShloka, recentDays, subjectName, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { Button, Card, Eyebrow, H1, Loading, P, ProgressBar, Sanskrit, Screen } from "../../src/components/ui";
+import { Button, Card, Eyebrow, H2, LinkRow, Loading, P, ProgressBar, Sanskrit, Screen } from "../../src/components/ui";
+import { titleOf } from "../../src/links";
 import { useApp } from "../../src/providers";
 import { colors } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
-export default function Home() {
+const assessments = content.list("assessment");
+const subjects = content.practiceSubjects();
+const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
+
+/** Practice tab: today's shloka, streak, continue reading, and every way to practise. */
+export default function PracticeTab() {
   const { t, data, locale, setLocale } = useApp();
   const today = dayKey();
   const daily = useAsync(async () => {
@@ -24,10 +30,7 @@ export default function Home() {
   return (
     <Screen>
       <View style={st.header}>
-        <View style={{ flex: 1 }}>
-          <H1>{t("app_name")}</H1>
-          <P muted>{t("tagline")}</P>
-        </View>
+        <P muted style={{ flex: 1 }}>{t("tagline")}</P>
         <Button small variant="ghost" title={locale === "hi" ? "English" : "हिन्दी"} onPress={() => setLocale(locale === "hi" ? "en" : "hi")} />
       </View>
 
@@ -38,10 +41,10 @@ export default function Home() {
             <Sanskrit large>{daily.verse.sanskrit}</Sanskrit>
             {daily.verse.anuvad_hi ? <P>{daily.verse.anuvad_hi}</P> : null}
             <P muted small>
-              {(TEXT_TITLES[daily.chapter.text_id]?.hi ?? daily.chapter.text_title_hi)} · {daily.chapter.title_hi} · {daily.verse.label}
+              {TEXT_TITLES[daily.chapter.text_id]?.hi ?? daily.chapter.text_title_hi} · {daily.chapter.title_hi} · {daily.verse.label}
             </P>
             <Link href={{ pathname: "/samhita/[id]", params: { id: daily.chapter.content_id, verse: daily.verse.verse_id } }} asChild>
-              <Pressable><Text style={st.link}>{t("read_chapter")} →</Text></Pressable>
+              <Pressable accessibilityRole="link"><Text style={st.link}>{t("read_chapter")} →</Text></Pressable>
             </Link>
           </>
         ) : (
@@ -60,33 +63,47 @@ export default function Home() {
         <Card style={{ flex: 1 }}>
           <Eyebrow>{t("continue_reading")}</Eyebrow>
           {latest && latestEntry ? (
-            <Link href={{ pathname: "/samhita/[id]", params: { id: latest.content_id, verse: latest.last_verse_id ?? "" } }} asChild>
-              <Pressable style={{ gap: 6 }}>
+            <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
+              <Pressable style={{ gap: 6 }} accessibilityRole="link">
                 <P small>{latestEntry.title_hi}</P>
                 <ProgressBar percent={latest.percent} />
               </Pressable>
             </Link>
           ) : (
-            <Link href="/samhita" asChild><Pressable><Text style={st.link}>{t("samhita_library")} →</Text></Pressable></Link>
+            <Link href="/curriculum" asChild><Pressable accessibilityRole="link"><Text style={st.link}>{t("samhita_library")} →</Text></Pressable></Link>
           )}
         </Card>
       </View>
 
       <View style={st.tiles}>
         {([
-          ["/flashcards", "🃏", t("nav_flashcards")],
-          ["/dravya", "🌿", t("nav_dravya")],
-          ["/mock", "⏱", t("mock_test")],
-          ["/progress", "📈", t("nav_progress")],
-        ] as const).map(([href, ic, label]) => (
+          ["/mock", "⏱", t("mock_test"), `${totalQuestions} ${t("questions")}`],
+          ["/flashcards", "🃏", t("nav_flashcards"), "SM-2"],
+          ["/dravya", "🌿", t("nav_dravya"), ""],
+        ] as const).map(([href, ic, label, sub]) => (
           <Link key={href} href={href} asChild>
             <Pressable style={st.tile} accessibilityRole="link">
               <Text style={{ fontSize: 26 }}>{ic}</Text>
               <Text style={st.tileText}>{label}</Text>
+              {sub ? <Text style={st.tileSub}>{sub}</Text> : null}
             </Pressable>
           </Link>
         ))}
       </View>
+
+      <Card>
+        <H2>{t("practice_by_subject")}</H2>
+        {subjects.map((s) => (
+          <LinkRow key={s} href={{ pathname: "/practice/subject/[subject]", params: { subject: s } }} title={subjectName(s, "hi")} subtitle={subjectName(s, "en")} />
+        ))}
+      </Card>
+
+      <Card>
+        <H2>{t("chapter_tests")}</H2>
+        {assessments.map((a) => (
+          <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? `${a.question_count}` : undefined} />
+        ))}
+      </Card>
       <P muted small>{t("offline_ready")}</P>
     </Screen>
   );
@@ -100,6 +117,7 @@ const st = StyleSheet.create({
   dots: { flexDirection: "row", gap: 5 },
   dot: { width: 12, height: 12, borderRadius: 6, backgroundColor: colors.line },
   tiles: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
-  tile: { width: "47%", flexGrow: 1, backgroundColor: "#fff", borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 16, alignItems: "center", gap: 6 },
-  tileText: { fontWeight: "700", color: colors.ink },
+  tile: { width: "30%", flexGrow: 1, backgroundColor: "#fff", borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 14, alignItems: "center", gap: 4 },
+  tileText: { fontWeight: "700", color: colors.ink, textAlign: "center" },
+  tileSub: { fontSize: 12, color: colors.muted },
 });

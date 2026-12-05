@@ -129,6 +129,23 @@ export default function Reader() {
                   {ch.title_en ? <P muted>{ch.title_en}</P> : null}
                   <P muted small>{ch.verses.length} {t("verses")} · {t(`completeness_${ch.completeness}`)}</P>
                   {ch.academic_only ? <Notice>{t("academic_disclaimer")}</Notice> : null}
+                  {ch.units.length ? (
+                    <Collapsible title={`${t("units")} (${ch.units.length})`}>
+                      {ch.units.map((u) => (
+                        <Text
+                          key={u.unit_id}
+                          style={st.toc}
+                          accessibilityRole="link"
+                          onPress={() => {
+                            const i = rows.findIndex((r) => r.type === "unit" && r.key === u.unit_id);
+                            if (i > 0) listRef.current?.scrollToIndex({ index: i, animated: true });
+                          }}
+                        >
+                          {u.title_hi}{u.range ? ` (${u.range})` : ""}
+                        </Text>
+                      ))}
+                    </Collapsible>
+                  ) : null}
                   {ch.range_notes?.length ? (
                     <Collapsible title={t("range_notes")}>
                       {ch.range_notes.map((r, i) => <P key={i}><Text style={{ fontWeight: "700" }}>{r.range} — </Text>{r.text_hi}</P>)}
@@ -159,9 +176,26 @@ export default function Reader() {
         ListFooterComponent={
           <View style={{ gap: 10, marginTop: 10 }}>
             {ch.colophon ? <Sanskrit>{ch.colophon}</Sanskrit> : null}
+            {ch.study_aids?.map((a) => (
+              <Card key={a.aid_id}>
+                <Text style={s.h2}>{a.title_hi}</Text>
+                {a.columns && a.rows ? (
+                  <View style={st.table}>
+                    {[a.columns, ...a.rows].map((r, i) => (
+                      <View key={i} style={[st.tr, i === 0 && { backgroundColor: colors.forestSoft }]}>
+                        {r.map((c, j) => <Text key={j} style={[st.td, i === 0 && { fontWeight: "700" }]}>{c}</Text>)}
+                      </View>
+                    ))}
+                  </View>
+                ) : null}
+                {a.steps?.map((stp, i) => <P key={i}>{i + 1}. {typeof stp === "string" ? stp : JSON.stringify(stp)}</P>)}
+                {a.note_hi ? <P muted>{a.note_hi}</P> : null}
+              </Card>
+            ))}
             {ch.study_prompts?.length ? (
               <Card><Text style={s.h2}>{t("study_prompts")}</Text>{ch.study_prompts.map((p, i) => <P key={i}>{i + 1}. {p.prompt_hi}</P>)}</Card>
             ) : null}
+            {ch.editorial_notes?.length ? <Card>{ch.editorial_notes.map((n, i) => <P key={i} small muted>{n}</P>)}</Card> : null}
             {ch.sources.length ? (
               <Card><Text style={s.h2}>{t("sources")}</Text>{ch.sources.map((src, i) => <P key={i} small muted>{src.name}{src.role ? ` — ${src.role}` : ""}</P>)}</Card>
             ) : null}
@@ -178,5 +212,9 @@ const st = StyleSheet.create({
   label: { fontWeight: "700", color: colors.turmeric },
   unit: { marginTop: 14, borderBottomWidth: 2, borderBottomColor: colors.turmericSoft, paddingBottom: 4 },
   unitTitle: { fontSize: 18, fontWeight: "700", color: colors.forest },
+  toc: { color: colors.forest, paddingVertical: 4, fontSize: 15 },
+  table: { borderWidth: 1, borderColor: colors.line, borderRadius: 8, overflow: "hidden" },
+  tr: { flexDirection: "row", borderBottomWidth: 1, borderBottomColor: colors.line },
+  td: { flex: 1, padding: 6, fontSize: 14, color: colors.ink },
   block: { backgroundColor: colors.forestSoft, borderRadius: 10, padding: 12 },
 });
