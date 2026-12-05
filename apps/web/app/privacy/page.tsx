@@ -11,7 +11,7 @@ export default function PrivacyPage() {
   return (
     <article className="card">
       <h1>Privacy Policy</h1>
-      <p>Last updated: 4 December 2026</p>
+      <p>Last updated: 5 December 2026</p>
 
       <h2>Who we are</h2>
       <p>
@@ -41,9 +41,19 @@ export default function PrivacyPage() {
       </p>
 
       <h2>Your choices</h2>
+      <p>You can sign out at any time, which clears study data from the device.</p>
+
+      <h2 id="delete">Deleting your account</h2>
       <p>
-        You can sign out at any time, which clears study data from the device. To delete your account and all its data, email
-        aaptakosha@gmail.com from your account&apos;s address and we will delete it within 30 days.
+        You can delete your account and its data yourself, at any time: in the Android app go to <b>Me → Delete account</b>; on the
+        website sign in and open <b>Progress → Delete account</b>. You type DELETE to confirm and the account is removed immediately.
+        Full steps and what is removed: <Link href="/account/delete">Delete your AaptaKosha account</Link>.
+      </p>
+      <p>
+        Deletion removes your sign-in account (email, and name and picture from Google), your profile, progress, bookmarks, notes,
+        flashcard reviews, quiz attempts and streaks. Feedback you sent is kept without your account or email attached, so content
+        corrections are not lost. Copies may remain in the database provider&apos;s routine backups until they expire. If you cannot
+        sign in, email aaptakosha@gmail.com from your account&apos;s address and we will delete it within 30 days.
       </p>
 
       <h2>Children</h2>

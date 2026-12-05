@@ -187,6 +187,14 @@ const en = {
   privacy_policy: "Privacy policy",
   ncism_curriculum: "NCISM",
   verse_count: "verses",
+  delete_account: "Delete account",
+  delete_account_intro: "This permanently deletes your AaptaKosha account and its synced study data: progress, bookmarks, notes, flashcard reviews, quiz attempts and streaks. Feedback you sent is kept without your name or email. This cannot be undone.",
+  delete_account_type: "Type DELETE to confirm",
+  delete_account_confirm: "Delete my account permanently",
+  delete_account_deleting: "Deleting…",
+  delete_account_done: "Your account and its data have been deleted.",
+  delete_account_failed: "Your account could not be deleted. Check your connection and try again, or email aaptakosha@gmail.com.",
+  delete_account_signin: "Sign in to the account you want to delete.",
   app_version: "Version",
 } as const;
 
@@ -376,6 +384,14 @@ const hi: Record<MessageKey, string> = {
   privacy_policy: "गोपनीयता नीति",
   ncism_curriculum: "NCISM",
   verse_count: "श्लोक",
+  delete_account: "खाता हटाएँ",
+  delete_account_intro: "इससे आपका AaptaKosha खाता और उससे सिंक हुआ अध्ययन डेटा — प्रगति, बुकमार्क, नोट्स, फ्लैशकार्ड समीक्षा, क्विज़ प्रयास और स्ट्रीक — स्थायी रूप से हट जाएगा। आपकी भेजी प्रतिक्रिया आपके नाम या ईमेल के बिना रखी जाएगी। इसे वापस नहीं किया जा सकता।",
+  delete_account_type: "पुष्टि के लिए DELETE लिखें",
+  delete_account_confirm: "मेरा खाता स्थायी रूप से हटाएँ",
+  delete_account_deleting: "हटाया जा रहा है…",
+  delete_account_done: "आपका खाता और उसका डेटा हटा दिया गया है।",
+  delete_account_failed: "खाता नहीं हटाया जा सका। अपना इंटरनेट कनेक्शन जाँचकर फिर कोशिश करें, या aaptakosha@gmail.com पर ईमेल करें।",
+  delete_account_signin: "जिस खाते को हटाना है, उसमें साइन इन करें।",
   app_version: "संस्करण",
 };
 

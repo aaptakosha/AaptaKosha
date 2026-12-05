@@ -92,6 +92,12 @@ export default function MeTab() {
         <LinkRow href="/feedback" title={`💬 ${t("feedback")}`} />
       </Card>
 
+      {session ? (
+        <Card style={{ paddingVertical: 4 }}>
+          <LinkRow href="/delete-account" title={t("delete_account")} />
+        </Card>
+      ) : null}
+
       <Notice>{t("academic_disclaimer")}</Notice>
       <View style={st.row}>
         <Text style={st.link} accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync(`${WEB_URL}/privacy`)}>{t("privacy_policy")}</Text>

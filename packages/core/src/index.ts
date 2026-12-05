@@ -16,3 +16,4 @@ export * from "./userdata";
 export * from "./sync";
 export * from "./local-store";
 export * from "./auth-url";
+export * from "./account";

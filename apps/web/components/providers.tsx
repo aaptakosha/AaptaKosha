@@ -9,6 +9,7 @@ import type { Session } from "@supabase/supabase-js";
 import {
   DEFAULT_LOCALE,
   clearLocalData,
+  deleteMyAccount,
   emptyUserData,
   isLocale,
   mergeUserData,
@@ -50,6 +51,8 @@ type DataCtx = {
   sync: SyncState;
   syncNow: () => Promise<void>;
   signOut: () => Promise<void>;
+  /** Permanently delete the signed-in account on the server, then sign out and clear this device. Throws on failure. */
+  deleteAccount: () => Promise<void>;
 };
 const DataContext = createContext<DataCtx | null>(null);
 
@@ -169,6 +172,21 @@ export function Providers({ children }: { children: ReactNode }) {
     setSync("idle");
   }, [supabase, uid, syncNow]);
 
+  const deleteAccount = useCallback(async () => {
+    if (!supabase || !uid) throw new Error("not signed in");
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = null;
+    // No final sync: everything for this account is about to be removed.
+    await deleteMyAccount(supabase);
+    const prev = ownedRef.current.owner;
+    // The server session is gone with the user, so only clear the local one.
+    await supabase.auth.signOut({ scope: "local" }).catch(() => undefined);
+    const fresh = await clearLocalData(browserStore, prev);
+    setOwned({ owner: null, data: fresh, ready: true });
+    setSession(null);
+    setSync("idle");
+  }, [supabase, uid]);
+
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l);
     localStorage.setItem(LOCALE_KEY, l);
@@ -176,8 +194,8 @@ export function Providers({ children }: { children: ReactNode }) {
 
   const localeValue = useMemo<LocaleCtx>(() => ({ locale, setLocale, t: (k) => translate(locale, k) }), [locale, setLocale]);
   const dataValue = useMemo<DataCtx>(
-    () => ({ data: owned.data, ready: owned.ready, update, session, authReady, configured: !!supabase, sync, syncNow, signOut }),
-    [owned, update, session, authReady, supabase, sync, syncNow, signOut],
+    () => ({ data: owned.data, ready: owned.ready, update, session, authReady, configured: !!supabase, sync, syncNow, signOut, deleteAccount }),
+    [owned, update, session, authReady, supabase, sync, syncNow, signOut, deleteAccount],
   );
 
   return (

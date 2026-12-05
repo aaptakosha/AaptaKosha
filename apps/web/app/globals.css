@@ -240,3 +240,8 @@ details.tika summary { cursor: pointer; }
 .search-result-title { font-weight: 600; color: var(--forest); }
 .search-snippet { margin: 0; }
 .feedback-item .note-body { margin: 8px 0; }
+
+/* account deletion */
+.btn-danger { background: var(--bad); color: #fff; }
+.danger-zone { border-color: var(--bad); }
+.danger-zone input[type="text"] { width: 100%; max-width: 320px; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }

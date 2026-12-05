@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { computeDashboard, TEXT_TITLES, type RegistryEntry } from "@aaptakosha/core";
+import { DeleteAccount } from "./delete-account";
 import { useLocale, useUserData } from "./providers";
 
 export function DashboardView({ chapters, cardIds, titles }: { chapters: RegistryEntry[]; cardIds: string[]; titles: Record<string, string> }) {
@@ -56,6 +57,11 @@ export function DashboardView({ chapters, cardIds, titles }: { chapters: Registr
         <Link className="btn btn-ghost" href="/bookmarks">★ {t("nav_bookmarks")}</Link>
         <Link className="btn btn-ghost" href="/notes">✎ {t("nav_notes")}</Link>
       </section>
+      {session && (
+        <section>
+          <DeleteAccount />
+        </section>
+      )}
     </div>
   );
 }

@@ -24,6 +24,7 @@ function RootStack() {
       <Stack.Screen name="sign-in" options={{ title: t("sign_in") }} />
       <Stack.Screen name="reset-password" options={{ title: t("reset_title") }} />
       <Stack.Screen name="auth/callback" options={{ title: t("sign_in") }} />
+      <Stack.Screen name="delete-account" options={{ title: t("delete_account") }} />
       <Stack.Screen name="feedback" options={{ title: t("feedback_title"), presentation: "modal" }} />
     </Stack>
   );

@@ -10,6 +10,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import {
   DEFAULT_LOCALE,
   clearLocalData,
+  deleteMyAccount,
   emptyUserData,
   isLocale,
   mergeUserData,
@@ -45,6 +46,8 @@ type Ctx = {
   sync: SyncState;
   syncNow: () => Promise<void>;
   signOut: () => Promise<void>;
+  /** Permanently delete the signed-in account on the server, then sign out and clear this device. Throws on failure. */
+  deleteAccount: () => Promise<void>;
 };
 
 const AppContext = createContext<Ctx | null>(null);
@@ -156,12 +159,28 @@ export function AppProviders({ children }: { children: ReactNode }) {
     setSync("idle");
   }, [uid, syncNow]);
 
+  const deleteAccount = useCallback(async () => {
+    if (!supabase || !uid) throw new Error("not signed in");
+    const client = supabase;
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = null;
+    // No final sync: everything for this account is about to be removed.
+    await deleteMyAccount(client);
+    const prev = ownedRef.current.owner;
+    // The server session is gone with the user, so only clear the local one.
+    await client.auth.signOut({ scope: "local" }).catch(() => undefined);
+    const fresh = await clearLocalData(store, prev);
+    setOwned({ owner: null, data: fresh, ready: true });
+    setSession(null);
+    setSync("idle");
+  }, [uid]);
+
   const value = useMemo<Ctx>(
     () => ({
       locale, setLocale, t: (k) => translate(locale, k), data: owned.data, ready: owned.ready, update, session, authReady,
-      configured: !!supabase, sync, syncNow, signOut,
+      configured: !!supabase, sync, syncNow, signOut, deleteAccount,
     }),
-    [locale, setLocale, owned, update, session, authReady, sync, syncNow, signOut],
+    [locale, setLocale, owned, update, session, authReady, sync, syncNow, signOut, deleteAccount],
   );
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
 }

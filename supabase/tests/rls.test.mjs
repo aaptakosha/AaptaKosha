@@ -120,4 +120,19 @@ assert.equal((await asAdmin("update public.feedback set status = 'seen' returnin
 await rejects(() => asAdmin("update public.feedback set message = 'edited'"), "admin editing the message");
 await rejects(() => asAdmin("delete from public.feedback"), "deleting feedback");
 
+// Account deletion: only the signed-in caller's own data goes; feedback is anonymised.
+await as(B, `insert into public.notes (content_id, body) values ('charaka.sutra.01', 'B note')`);
+await as(A, `insert into public.feedback (user_id, message, email) values ('${A}', 'reply to me', 'a@example.com')`);
+await rejects(() => asAnon("select public.delete_my_account()"), "anonymous delete_my_account()");
+await as(A, "select public.delete_my_account()");
+for (const t of ["notes", "bookmarks", "progress", "flashcard_reviews", "quiz_attempts", "study_days", "streaks"]) {
+  assert.equal((await one(`select count(*)::int as n from public.${t} where user_id = '${A}'`)).n, 0, `${t}: deleted with the account`);
+}
+assert.equal((await one(`select count(*)::int as n from public.profiles where id = '${A}'`)).n, 0, "profile deleted");
+assert.equal((await one(`select count(*)::int as n from auth.users where id = '${A}'`)).n, 0, "auth user deleted");
+assert.equal((await one(`select count(*)::int as n from auth.users where id = '${B}'`)).n, 1, "other users untouched");
+assert.equal((await one(`select count(*)::int as n from public.notes where user_id = '${B}'`)).n, 1, "other users' data untouched");
+assert.equal((await one("select count(*)::int as n from public.feedback where message in ('typo', 'reply to me') and user_id is null and email is null")).n, 2, "feedback kept but anonymised");
+assert.equal((await one("select count(*)::int as n from public.admins")).n, 1, "non-admin deletion leaves admins alone");
+
 console.log("supabase RLS checks passed");
