@@ -6,9 +6,11 @@ import assert from "node:assert/strict";
 const PORT = 3123;
 const base = `http://127.0.0.1:${PORT}`;
 const pages = [
-  ["/", "AaptaKosha"],
+  ["/", "हर दिन एक श्लोक"],
+  ["/roadmap", "Android"],
   ["/samhita", "चरक"],
   ["/samhita/charaka.sutra.06", "अनुवाद"],
+  ["/samhita/charaka.sutra.06", "reader-toolbar"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/flashcards", ""],

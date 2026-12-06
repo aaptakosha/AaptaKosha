@@ -3,9 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { buildReaderGroups, type Verse } from "@aaptakosha/core";
 import { T } from "@/components/providers";
+import { ReaderControls } from "@/components/reader-controls";
 import { ReadingTracker } from "@/components/reading-tracker";
 import { VerseActions } from "@/components/verse-actions";
 import { content } from "@/lib/content";
+import { DEFAULTS, READER_BOOT } from "@/lib/reader-settings";
+import { accentClass } from "@/lib/samhita-style";
 
 export const dynamicParams = false;
 
@@ -22,32 +25,39 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 function VerseBlock({ v, index, chapterId }: { v: Verse; index: number; chapterId: string }) {
+  const hasHead = v.section_hi || v.recitation || v.quality_flags?.length;
   return (
     <article id={v.verse_id} className={`verse verse-${v.kind}`} data-verse-index={index}>
-      <header className="verse-head">
-        <span className="verse-label">{v.label || "•"}</span>
-        {v.section_hi && <span className="muted small">{v.section_hi}</span>}
-        {v.recitation && <span className="pill"><T k="recitation" /></span>}
-        {v.quality_flags?.length ? <span className="pill warn">⚠ source text needs editorial check</span> : null}
-      </header>
-      {/* Fixed study order: श्लोक → हिन्दी अनुवाद → व्याख्या → टीका */}
-      <p className="sanskrit" lang="sa">{v.sanskrit}</p>
-      {v.anuvad_hi && (
-        <div className="layer"><p className="layer-label"><T k="anuvad" /></p><p lang="hi">{v.anuvad_hi}</p></div>
-      )}
-      {v.vyakhya_hi && (
-        <div className="layer"><p className="layer-label"><T k="vyakhya" /></p><p lang="hi">{v.vyakhya_hi}</p></div>
-      )}
-      {v.vyakhya_en && (
-        <div className="layer"><p className="layer-label"><T k="vyakhya" /> (English)</p><p lang="en">{v.vyakhya_en}</p></div>
-      )}
-      {v.tika?.map((tk) => (
-        <details key={tk.commentary_id} className="layer tika">
-          <summary className="layer-label">{tk.label_hi}{tk.author && <span className="muted"> · {tk.author}</span>}</summary>
-          <p lang="hi">{tk.text_hi}</p>
-        </details>
-      ))}
-      <VerseActions contentId={chapterId} verseId={v.verse_id} label={v.label} />
+      <div className="verse-margin">
+        <a href={`#${v.verse_id}`} className="verse-label">{v.label || "•"}</a>
+      </div>
+      <div className="verse-body">
+        {hasHead ? (
+          <header className="verse-head">
+            {v.section_hi && <span className="muted small">{v.section_hi}</span>}
+            {v.recitation && <span className="pill"><T k="recitation" /></span>}
+            {v.quality_flags?.length ? <span className="pill warn">⚠ source text needs editorial check</span> : null}
+          </header>
+        ) : null}
+        {/* Fixed study order: श्लोक → हिन्दी अनुवाद → व्याख्या → टीका */}
+        <p className="sanskrit" lang="sa">{v.sanskrit}</p>
+        {v.anuvad_hi && (
+          <div className="layer layer-anuvad"><p className="layer-label"><T k="anuvad" /></p><p lang="hi">{v.anuvad_hi}</p></div>
+        )}
+        {v.vyakhya_hi && (
+          <div className="layer layer-vyakhya"><p className="layer-label"><T k="vyakhya" /></p><p lang="hi">{v.vyakhya_hi}</p></div>
+        )}
+        {v.vyakhya_en && (
+          <div className="layer layer-vyakhya"><p className="layer-label"><T k="vyakhya" /> (English)</p><p lang="en">{v.vyakhya_en}</p></div>
+        )}
+        {v.tika?.map((tk) => (
+          <div key={tk.commentary_id} className="layer layer-tika tika">
+            <p className="layer-label">{tk.label_hi}{tk.author && <span className="muted"> · {tk.author}</span>}</p>
+            <p lang="hi">{tk.text_hi}</p>
+          </div>
+        ))}
+        <VerseActions contentId={chapterId} verseId={v.verse_id} label={v.label} />
+      </div>
     </article>
   );
 }
@@ -57,8 +67,16 @@ export default async function ReaderPage({ params }: Params) {
   if (!content.has(id)) notFound();
   const ch = await content.get(id, "samhita_chapter");
   const groups = buildReaderGroups(ch);
+  const available = {
+    shloka: true,
+    anuvad: ch.verses.some((v) => v.anuvad_hi),
+    vyakhya: ch.verses.some((v) => v.vyakhya_hi || v.vyakhya_en),
+    tika: ch.verses.some((v) => v.tika?.length) || groups.some((g) => g.items.some((i) => i.type !== "verse")),
+  };
   return (
-    <div className="reader">
+    <div id="reader" className={`reader ${accentClass(ch.text_id)}`} data-layer={DEFAULTS.layer} data-tint={DEFAULTS.tint} suppressHydrationWarning>
+      {/* Applies saved reading settings before first paint (static, trusted string). */}
+      <script dangerouslySetInnerHTML={{ __html: READER_BOOT }} />
       <nav className="crumbs"><Link href="/samhita"><T k="samhita_library" /></Link> › {ch.text_title_hi} › {ch.section_title_hi}</nav>
       <header className="reader-head">
         <p className="eyebrow">{ch.text_title_hi} · {ch.section_title_hi} · {ch.chapter_no}</p>
@@ -68,6 +86,7 @@ export default async function ReaderPage({ params }: Params) {
         {ch.academic_only && <p className="notice"><T k="academic_disclaimer" /></p>}
         <VerseActions contentId={ch.content_id} label={ch.title_hi} />
       </header>
+      <ReaderControls available={available} />
 
       {ch.units.length > 0 && (
         <details className="card toc">
@@ -87,6 +106,7 @@ export default async function ReaderPage({ params }: Params) {
         </details>
       ) : null}
 
+      <div className="ms-column">
       {groups.map((g, gi) => (
         <section key={g.unit?.unit_id ?? `g${gi}`} className="unit">
           {g.unit && (
@@ -99,16 +119,17 @@ export default async function ReaderPage({ params }: Params) {
             item.type === "verse" ? (
               <VerseBlock key={item.verse.verse_id} v={item.verse} index={item.index} chapterId={ch.content_id} />
             ) : (
-              <details key={item.block.block_id} className="layer tika tika-block">
-                <summary className="layer-label"><T k="tika" />{item.block.range ? ` (${item.block.range})` : ""}{item.block.title_hi ? ` — ${item.block.title_hi}` : ""}</summary>
-                {item.block.entries.map((e) => <p key={e.commentary_id}><b>{e.label_hi}:</b> {e.text_hi}</p>)}
-              </details>
+              <div key={item.block.block_id} className="layer layer-tika tika-block">
+                <p className="layer-label"><T k="tika" />{item.block.range ? ` (${item.block.range})` : ""}{item.block.title_hi ? ` — ${item.block.title_hi}` : ""}</p>
+                {item.block.entries.map((e) => <p key={e.commentary_id} lang="hi"><b>{e.label_hi}:</b> {e.text_hi}</p>)}
+              </div>
             ),
           )}
         </section>
       ))}
 
-      {ch.colophon && <p className="sanskrit colophon">{ch.colophon}</p>}
+      {ch.colophon && <p className="sanskrit colophon" lang="sa">{ch.colophon}</p>}
+      </div>
 
       {ch.study_aids?.map((a) => (
         <section key={a.aid_id} className="card">
