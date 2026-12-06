@@ -212,3 +212,8 @@ summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked 
 - 5.77: six lines, "तथा तथा" repeated — possibly two verses merged or a variant reading.
 - 5.108 `भक्षयेदन्तपवनं` reads as दन्तपवनं.
 - 5.111 `पादत्रच्छरधारणे` — likely पादत्रच्छत्रधारणे (translated as छत्र).
+
+## Roga Nidan Paper I — units 17, 18, 20-23, 26, 28 (Dec 2026)
+- `note.roga-nidan.15`…`22` (8 notes: Ashtanindita, Janapadodhwamsa, Vyadhikshamatva, Rogi bala pareeksha, Dhatu paka, Infection & nutritional disorders, Vyadhi bala pareeksha, Digital health & AI) are AaptaKosha editorial, AI-drafted, Hindi-first — expert review pending. No Sanskrit quoted.
+- Check especially: endocrine correlations of the eight nindita (note 15, editorial, not classical); dhatu-paka lakshana list and its source (note 19); 20 krimi grouping (note 20); NAMASTE / ICD-11 TM2 / ABDM facts current (note 22).
+- MCQ `roga-nidan.paper1.units-17-28.revision` (10 Q, AaptaKosha editorial, AI-drafted); refs point to the notes.
