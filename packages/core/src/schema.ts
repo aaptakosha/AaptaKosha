@@ -254,6 +254,8 @@ export const Question = z
     explanation_hi: Str.optional(),
     /** verse_ids / unit_ids / content_ids the question is based on */
     refs: z.array(Str).optional(),
+    /** filter tags, e.g. subject ("Kayachikitsa") or source text ("Charaka Samhita") */
+    tags: z.array(Str).optional(),
     points: z.number().positive(),
   })
   .refine((q) => q.correct_option_ids.every((c) => q.options.some((o) => o.option_id === c)), {
@@ -274,6 +276,10 @@ export const Assessment = z.strictObject({
   mode: Str,
   status: Str,
   curriculum_refs: z.array(Str).optional(),
+  /** where the questions come from; required for previous-year papers (mode "pyq") */
+  sources: z.array(SourceRef).optional(),
+  /** shown with the set, e.g. how answers were taken from an official key */
+  provenance_note: Str.optional(),
   questions: z.array(Question).min(1),
 });
 export type Assessment = z.infer<typeof Assessment>;

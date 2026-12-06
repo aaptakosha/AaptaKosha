@@ -2,6 +2,8 @@
 // Run `pnpm content:generate` after changing data/registry.json.
 /* eslint-disable */
 export const LOADERS: Record<string, () => Promise<unknown>> = {
+  "aiapget.2024.ayurveda.01": () => import("../../data/assessments/aiapget.2024.ayurveda.01.json"),
+  "aiapget.2024.ayurveda.02": () => import("../../data/assessments/aiapget.2024.ayurveda.02.json"),
   "ashtanga.hridaya.sutra.01": () => import("../../data/samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.01.json"),
   "ashtanga.hridaya.sutra.01.revision": () => import("../../data/assessments/ashtanga.hridaya.sutra.01.revision.json"),
   "ashtanga.hridaya.sutra.02": () => import("../../data/samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.02.json"),

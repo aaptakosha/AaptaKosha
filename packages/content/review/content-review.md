@@ -237,3 +237,27 @@ summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked 
   - 4.16 `मज्जामलानि` split as मज्जा + आमलानि; 4.25/4.26 share one pāda (probably one verse split); 4.28 `तद्विद् रूक्षणम्` → तद्धि रूक्षणम्; 4.34 "जल पर तेल की भाँति" is normally the āśukārī lakṣaṇa.
   - 6.2 `कोष्ठवह्विना` → कोष्ठवह्निना; 6.5 `मन्दबह्नि` → मन्दवह्नि।
 - Modern unit equivalents in notes (e.g. karṣa ≈ 12 g) are indicative only; confirm against the Ayurvedic Pharmacopoeia of India.
+
+## AIAPGET PYQ — 2024 Ayurveda (added Dec 2026)
+Files: `assessments/aiapget.2024.ayurveda.01.json` (34 Q, paper Q1–60) and
+`assessments/aiapget.2024.ayurveda.02.json` (40 Q, paper Q61–120); provenance in
+`provenance/aiapget.2024.ayurveda.0{1,2}.json`.
+- Source: NTA AIAPGET 2024 Ayurveda question paper (06 Jul 2024, shift 1), final
+  answer key (Ayurveda page). Questions transcribed from the paper's English-medium
+  question images (two OCR passes that had to agree); answers mapped by NTA
+  Question Id. No question text or answer was written by AaptaKosha.
+- 74 of 120 included. Left out (46): 3 dropped by NTA (Q17, Q67, Q68); 43 not
+  extracted reliably — match-the-list / roman-numeral options, Devanagari quotes
+  inside English text, tables, OCR disagreement (Q2, 5, 6, 12, 14, 15, 19, 20, 21,
+  22, 23, 24, 28, 32, 33, 34, 35, 36, 38, 39, 51, 53, 55, 56, 59, 65, 66, 69, 71,
+  73, 79, 84, 85, 86, 88, 89, 90, 91, 95, 96, 97, 106, 107).
+- Q8 and Q37 have two accepted answers in the NTA key (1,4 and 2,3).
+- To check: proofread question text against the paper (OCR transcription, typos
+  in the original such as "Graghani", "fasle", "Klinfelter" are kept as printed).
+- AaptaKosha editorial: the subject tags on each question (Kayachikitsa,
+  Shalakya Tantra, …) and source tags (Charaka Samhita, …). No explanations added.
+- Not added: 2025 and 2023 papers. Only low-resolution, watermarked page scans
+  were reachable; a trial OCR showed recurring errors in Sanskrit terms
+  (e.g. "Vaatavyadni", "Sarnudbhoota"), so nothing was added rather than guess.
+  NTA final keys for both years were found (2025: homeopathy360 copy of the NTA
+  key; 2023: nta.ac.in Notice_20230823175324.pdf).

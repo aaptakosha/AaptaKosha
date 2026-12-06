@@ -12,6 +12,8 @@ const en = {
   nav_practice: "Practice",
   nav_flashcards: "Flashcards",
   nav_dravya: "Dravya",
+  aiapget_pyq: "AIAPGET PYQ",
+  aiapget_pyq_note: "Previous-year questions from the official NTA AIAPGET Ayurveda papers, answered from NTA's final answer keys.",
   nav_progress: "Progress",
   nav_me: "Me",
   nav_bookmarks: "Bookmarks",
@@ -210,6 +212,8 @@ const hi: Record<MessageKey, string> = {
   nav_practice: "अभ्यास",
   nav_flashcards: "फ्लैशकार्ड",
   nav_dravya: "द्रव्य",
+  aiapget_pyq: "AIAPGET PYQ",
+  aiapget_pyq_note: "NTA के आधिकारिक AIAPGET आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
   nav_progress: "प्रगति",
   nav_me: "मैं",
   nav_bookmarks: "बुकमार्क",
@@ -414,6 +418,12 @@ const SUBJECT_NAMES: Record<string, { en: string; hi: string }> = {
   "AyUG-RS": { en: "Rachana Sharira", hi: "रचना शारीर" },
   "AyUG-KS": { en: "Kriya Sharira", hi: "क्रिया शारीर" },
   "AyUG-DG": { en: "Dravyaguna Vijnana", hi: "द्रव्यगुण विज्ञान" },
+  "AyUG-RB": { en: "Rasashastra evam Bhaishajyakalpana", hi: "रसशास्त्र एवं भैषज्यकल्पना" },
+  "AyUG-AT": { en: "Agada Tantra evam Vidhi Vaidyaka", hi: "अगद तन्त्र एवं विधि वैद्यक" },
+  "AyUG-SA2": { en: "Samhita Adhyayan-2", hi: "संहिता अध्ययन-२" },
+  "AyUG-RN": { en: "Roga Nidan evam Vikriti Vijnana", hi: "रोग निदान एवं विकृति विज्ञान" },
+  "AyUG-SW": { en: "Swasthavritta evam Yoga", hi: "स्वस्थवृत्त एवं योग" },
+  AIAPGET: { en: "AIAPGET PYQ (Ayurveda)", hi: "AIAPGET पिछले वर्षों के प्रश्न (आयुर्वेद)" },
 };
 
 export function subjectName(subjectId: string, locale: Locale): string {

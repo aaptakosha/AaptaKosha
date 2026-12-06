@@ -25,6 +25,7 @@ const MORE: { title: { hi: string; en: string }; items: Item[] }[] = [
       { href: "/curriculum", hi: "पाठ्यक्रम", en: "Curriculum" },
       { href: "/dravya", hi: "द्रव्य कार्ड", en: "Dravya cards" },
       { href: "/mock", hi: "मॉक टेस्ट", en: "Mock test" },
+      { href: "/practice#aiapget-pyq", hi: "AIAPGET PYQ", en: "AIAPGET PYQ" },
       { href: "/search", hi: "खोजें", en: "Search" },
     ],
   },

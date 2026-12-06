@@ -32,6 +32,20 @@ export default async function AssessmentPage({ params }: Params) {
       {a.chapter_ref && content.has(a.chapter_ref) && (
         <p><Link href={content.entry(a.chapter_ref)?.kind === "samhita_chapter" ? `/samhita/${a.chapter_ref}` : `/study/${a.chapter_ref}`}>📜 {titleOf(content.entry(a.chapter_ref))}</Link></p>
       )}
+      {a.sources && a.sources.length > 0 && (
+        <div className="notice small">
+          {a.provenance_note && <p>{a.provenance_note}</p>}
+          <p>
+            <b>Source:</b>{" "}
+            {a.sources.map((s, i) => (
+              <span key={s.name}>
+                {i > 0 && " · "}
+                {s.url ? <a href={s.url} rel="noopener noreferrer" target="_blank">{s.name}</a> : s.name}
+              </span>
+            ))}
+          </p>
+        </div>
+      )}
       <Quiz questions={questions} hints={await hintsFor(questions)} mode="practice" assessmentId={a.content_id} subjectIds={[a.subject_id]} />
     </div>
   );

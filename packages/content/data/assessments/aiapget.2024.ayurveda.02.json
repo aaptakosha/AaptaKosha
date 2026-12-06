@@ -1,0 +1,1208 @@
+{
+  "schema_version": 1,
+  "content_id": "aiapget.2024.ayurveda.02",
+  "kind": "assessment",
+  "title_hi": "AIAPGET 2024 Ayurveda PYQ — Set 2 (Q61–120)",
+  "subject_id": "AIAPGET",
+  "mode": "pyq",
+  "status": "published",
+  "sources": [
+    {
+      "name": "NTA AIAPGET 2024 Ayurveda question paper (06 July 2024, Shift 1)",
+      "url": "https://content.findmycollege.com/Question-Answer/aiapget_2024_ayurveda_question_paper.pdf",
+      "role": "question text (English medium)"
+    },
+    {
+      "name": "NTA AIAPGET 2024 final answer key (Ayurveda)",
+      "url": "https://img.freejobalert.com/uploads/2024/08/Final-Answer-key-AIAPGET-2024.pdf",
+      "role": "answers"
+    },
+    {
+      "name": "NTA AIAPGET official site",
+      "url": "https://exams.nta.ac.in/AIAPGET/",
+      "role": "publisher"
+    }
+  ],
+  "provenance_note": "NTA AIAPGET 2024 Ayurveda question paper, final answer key. Question text transcribed from the official paper images (English medium); answers from the NTA final answer key. Question numbers are the paper's own. Image-based, match-list and unclear questions were left out, as were questions NTA dropped. Subject tags are AaptaKosha editorial.",
+  "questions": [
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q061",
+      "prompt_hi": "According to Kashyapa, Kshiralasaka vyadhi is caused by which one of the following factor in child?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Tridosha vitiated breast milk"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Affliction of Revatigraha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Hereditary factor"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Erruption of Teeth"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Kaumarabhritya",
+        "Kashyapa Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q062",
+      "prompt_hi": "Arikeelaka is the contribution of which one of the following Samhita Grantha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kashyap Samhita"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Bhav Prakasha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ashtanga Hridaya"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Harita Samhita"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Kaumarabhritya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q063",
+      "prompt_hi": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Regular medicine should not be used in children less than 12 years.\nReasons (R): Prana, Dosha, Dhatu, Bala and Ojus are in balanced state in their body.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is correct but (R) is not correct"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is not correct but (R) is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Kaumarabhritya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q064",
+      "prompt_hi": "Given below are two statements : According to Gopalan's Hypothesis, choose correct statement regarding Protein Energy Malnutrition.\nStatement I : Nutritional Marasmus may be the result of extreme degree of dysadaptation and Kwashiorkor is the result of adaptation.\nStatement II : Kwashiorkor results from overproduction of free radicals and breakdown of protective mechanism.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "tags": [
+        "Swasthavritta & Yoga"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q070",
+      "prompt_hi": "According to Vagbhata, \"Bavishyatah Kusthasamam\" is the Lakshana of which of the following?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Arbud"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Apachi"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Visarpa"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vatarakta"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "tags": [
+        "Kayachikitsa",
+        "Ashtanga Hridaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q072",
+      "prompt_hi": "According to Chakradutta, Takra is used in Grahanidosha chikitsa due to following qualities.\n(A) Kashaya, Ushna, Vikashi, Rooksha\n(B) Deepana, Grahi, Laghu, Madhura paki\n(C) Swadu, Amla, Sandra, Avidahi\n(D) Kashaya, Sheeta, Vyavayi, Snighdha\nChoose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "(A) and (B) only"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "(B) only"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A), (B) and (C) only"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(B) and (D) only"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Kayachikitsa",
+        "Chakradatta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q074",
+      "prompt_hi": "'Mahagadam Mahavegamagnivachhighrakari' is described by Charaka for in which of the following context.",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Gulma"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Visarpa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Rakta pitta"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Apasmara"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Kayachikitsa",
+        "Charaka Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q075",
+      "prompt_hi": "According to Charaka, which of the following is a type of Pittaja Prameha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vasa Meha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shukra Meha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kala Meha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Ikshu Meha"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Kayachikitsa",
+        "Charaka Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q076",
+      "prompt_hi": "According to Sushruta, \"Shad dharana yoga\" is indicated for ______",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Amashaya gata vata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pakvashaya gata vata"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Basti gata vata"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shukra gata vata"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Panchakarma",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q077",
+      "prompt_hi": "In case of Insufficiency of Vit. D3 the levels in blood will be in the range of (ng/ml)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "> 30"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "21-29"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "10 - 20"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "<10"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Kriya Sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q078",
+      "prompt_hi": "In which of the following disease \"Tail panchaka\" is indicated by charaka?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Grahani Roga"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Gulma Roga"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Atisara"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Arsha"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Kayachikitsa"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q080",
+      "prompt_hi": "According to Ashtanga Hridaya, 'ARDITA' is caused due to Dharana of ______",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Nidra Vega"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Kshavathu Vega"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Trishna Vega"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Chhardi Vega"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Swasthavritta & Yoga",
+        "Ashtanga Hridaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q081",
+      "prompt_hi": "Number of Panchakarmasraya Yavagu according to charaka is ______",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "24"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "26"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "28"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "32"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Panchakarma"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q082",
+      "prompt_hi": "According to Charaka, Sukranashana is the lakshana of ______",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Madhura Vipaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Katu Vipaka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Amla Vipaka"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Nishta Paka"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Dravyaguna",
+        "Charaka Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q083",
+      "prompt_hi": "According to Vagbhata which of the following is the synonym of \"Ekayama\"?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Apatanaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Apatantraka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ardita"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pakshaghata"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Kayachikitsa",
+        "Ashtanga Hridaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q087",
+      "prompt_hi": "According to Charaka, Which of the following is not true in the context of Atiyoga of Shirovirechana?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Akshi Arti"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Nasa Arti"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Shankha Arti"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shravana Arti"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Panchakarma",
+        "Charaka Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q092",
+      "prompt_hi": "According to 'Sushrut Samhita', which of the following 'Snehapaka' is indicated for 'Karnapurana''?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mridu Paka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Madhyama Paka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Khara Paka"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Chikkana Paka"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Shalakya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q093",
+      "prompt_hi": "According to Sushruta, which one of the following is not the Purva Rupa of Ashmari?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Basti Pida"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Arochaka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Mutrakricchra"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Mutraghata"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "tags": [
+        "Shalya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q094",
+      "prompt_hi": "Which one of the following is not the cause of Gynecomastia?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Teratoma of testis"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Leprosy"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Cirrhosis of liver"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pulmonary tuberculosis"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "tags": [
+        "Shalya Tantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q098",
+      "prompt_hi": "\"Grey Tuner's sign\", is the feature of —",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Severe Acute Pancreatitis"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Severe Acute Cholecystitis"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Acute Cholangitis"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Acute Hepatitis"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Shalya Tantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q099",
+      "prompt_hi": "According to Sushruta, \"Nimnamadhya\" is the feature of which of the following?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vidarika Prameha Pidaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Jalini Prameha Pidaka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sharavika Prameha Pidaka"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Putrini Prameha Pidaka"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Shalya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q100",
+      "prompt_hi": "According to Sushruta, if blood is accumulated in stomach, it should be treated by —",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Virechana"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vamana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Nasya"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shirovirechana"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Shalya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q101",
+      "prompt_hi": "The commonest site for carcinoma of stomach is—",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pylorus"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Proximal part"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Antrum"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Shalya Tantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q102",
+      "prompt_hi": "How many Ashastrakrita Netra rogas are explained by Sushruta?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "09"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "10"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "12"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "14"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Shalakya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q103",
+      "prompt_hi": "In which of the following disease 'Pushpa Kasisa Anjana' is specially mentioned by Acharya Vagbhata?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Lagana"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pakshmashata"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Savrana Sukra"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Ajakajata"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Shalakya Tantra",
+        "Ashtanga Hridaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q104",
+      "prompt_hi": "According to Sushruta, 'Shishirabhinandan' is the lakshana of which of the following type of Abhishyanda?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Pittaja"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vataja"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kaphaja"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Raktaja"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Shalakya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q105",
+      "prompt_hi": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Middle ear infections are more common in the children.\nReasons (R): Due to short, horizontal and wider Eustachian tube.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is correct but (R) is not correct"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is not correct but (R) is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Shalakya Tantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q108",
+      "prompt_hi": "According to Acharya Sushruta, which doshas are vitiated in 'Alasa'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kapha and Vata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Kapha and Rakta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kapha and Pitta"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vata and Pitta"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Shalakya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q109",
+      "prompt_hi": "According to Sushruta, \"Bala Taila\" is indicated in which of the following disease?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Nasanaha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Nasarbuda"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Nasapaka"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Nasasrava"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Shalakya Tantra",
+        "Sushruta Samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q110",
+      "prompt_hi": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Difficulty in reading and close work, often persistantly increasing, is experienced by most of patients suffering from primary open angle glaucoma. These patients usually complain of frequent changes in presbyopic glasses.\nReasons (R): In patients of open angle glaucoma, the above problem is due to increasing accomodative failure as a result of constant pressure on the ciliary muscle and its nerve supply.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is correct but (R) is not correct"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is not correct but (R) is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Shalakya Tantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q111",
+      "prompt_hi": "Which of the following are not under ''measures of central tendency''?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mean"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Median"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Mode"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Probability"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "tags": [
+        "Research Methodology"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q112",
+      "prompt_hi": "Which of the following is a non parametric test?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Student 't' test"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "F test"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Wilcoxon Signed rank test"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "ANOVA"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Research Methodology"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q113",
+      "prompt_hi": "Which of the following comes under observational study?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Cross Sectional Study"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Randomised Controlled trial"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Cross Over Design Study"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Black Box Design Study"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Research Methodology"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q114",
+      "prompt_hi": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Parametric tests are used to test the significance of Quantitative data.\nReasons (R): Because the Quantitative data are obtained by Ranking method.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is true but (R) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is false but (R) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Research Methodology"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q115",
+      "prompt_hi": "Given below are two statements :\nStatement I : Fabrication means when the data obtained in the study is altered, distorted or tampered with.\nStatement II : Falsification means, the results that entirely depect or even partly include non-existent imaginary or cooked up data.\nIn the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is true but Statement II is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is false but Statement II is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Research Methodology"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q116",
+      "prompt_hi": "The National Ayush Mission (NAM) \"SUPRAJA\"\" stands for what?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Healthy life style through Ayush for school children."
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Healthy life style through Ayush for maternal and Neonatal Intervention."
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Healthy life style through Ayush for geriatric problems."
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Healthy life style through Ayush for all age groups."
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Ayush GK"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q117",
+      "prompt_hi": "'Journal of Ayurveda' is published from",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "All India Institute of Ayurveda, New Delhi"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Institute of Teaching and Research in Ayurveda, Jamnagar, Gujarat"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "National Institute of Ayurveda, Jaipur, Rajasthan"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Banaras Hindu University, Varanasi, Uttar Pradesh."
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Ayush GK"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q118",
+      "prompt_hi": "National Institute of Homoepathy is located at ______",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kolkata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Bengaluru"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "New Delhi"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Chennai"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "tags": [
+        "Ayush GK"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q119",
+      "prompt_hi": "\"\"AYURSWASTHYA Yojana\" launched by Ministry of AYUSH contains which of the following components?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ayurveda Ahara and health insurance."
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "AYUSH & Public Health and Centre of Excellence."
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ayurveda wellness and Medical value travel."
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Central Sector Scheme for Promotion of Information, Education and Communication (IEC) in AYUSH and Ayurveda Wellness."
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "tags": [
+        "Ayush GK"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q120",
+      "prompt_hi": "National Commission of Indian System of Medicine in collaboration with which of the following Institutions has launched 'SMART' (Scope for Mainstreaming Ayurveda Research in Teaching Professionals) program aimed to boost scientific research in priority healthcare research areas through Ayurveda colleges and hospitals.",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Indian Council of Medical Research"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "All India Institute of Medical Sciences, Rishikesh"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Central Council of Research in Ayurvedic Sciences"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "National Medicinal Plants Board"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "tags": [
+        "Ayush GK"
+      ],
+      "points": 1
+    }
+  ]
+}

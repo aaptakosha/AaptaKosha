@@ -172,6 +172,7 @@ function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion;
   return (
     <Card>
       <Text style={st.prompt}><Text style={{ color: colors.turmeric }}>{n}. </Text>{q.prompt_hi}</Text>
+      {q.tags?.length ? <Text style={{ color: colors.muted, fontSize: 12 }}>{q.tags.join(" · ")}</Text> : null}
       <View style={{ gap: 8 }} accessibilityRole="radiogroup">
         {q.options.map((o, i) => {
           const correct = q.correct_option_ids.includes(o.option_id);

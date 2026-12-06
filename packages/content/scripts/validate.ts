@@ -159,6 +159,11 @@ for (const [cid, doc] of loaded) {
       const top = Math.max(...pos.values());
       if (top > 0.5 * doc.questions.length) err(`${cid}: ${top}/${doc.questions.length} answers in one option position — run scripts/rebalance_answers.py`);
     }
+    // Previous-year papers must say where every question and answer came from.
+    if (doc.mode === "pyq") {
+      if (!doc.sources?.some((s) => s.url)) err(`${cid}: pyq set needs sources with a url (paper and answer key)`);
+      if (!regA?.provenance_path) err(`${cid}: pyq set needs a provenance_path in the registry`);
+    }
     for (const q of doc.questions) {
       claim(q.question_id, cid);
       if (!q.correct_option_ids.length) err(`${q.question_id}: no correct option`);

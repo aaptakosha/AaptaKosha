@@ -20,6 +20,8 @@ export default function AssessmentScreen() {
       <Stack.Screen options={{ title: a.title_hi }} />
       <H1>{a.title_hi}</H1>
       {chapterHref && a.chapter_ref ? <Button small variant="ghost" title={`📜 ${titleOf(content.entry(a.chapter_ref))}`} onPress={() => router.push(chapterHref)} /> : null}
+      {a.provenance_note ? <P muted small>{a.provenance_note}</P> : null}
+      {a.sources?.length ? <P muted small>Source: {a.sources.map((s) => s.name).join(" · ")}</P> : null}
       <Quiz questions={questionPool([a])} mode="practice" assessmentId={a.content_id} subjectIds={[a.subject_id]} />
     </Screen>
   );

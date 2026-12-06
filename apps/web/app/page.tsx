@@ -25,7 +25,7 @@ const FEATURES: { icon: IconName; tone: string; title: Duo; text: Duo; href: str
     icon: "practice",
     tone: "tone-nila",
     title: { hi: "अभ्यास करें", en: "Practise" },
-    text: { hi: "विषयवार MCQ और समयबद्ध मॉक टेस्ट, हर उत्तर की व्याख्या के साथ।", en: "Subject-wise MCQs and a timed mock test, with an explanation for every answer." },
+    text: { hi: "विषयवार MCQ, AIAPGET के पिछले वर्षों के प्रश्न (NTA उत्तर-कुंजी सहित) और समयबद्ध मॉक टेस्ट।", en: "Subject-wise MCQs, AIAPGET previous-year questions with NTA's answer keys, and a timed mock test." },
     href: "/practice",
     cta: { hi: "MCQ शुरू करें", en: "Start MCQs" },
   },

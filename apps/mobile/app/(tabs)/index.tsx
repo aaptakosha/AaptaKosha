@@ -1,6 +1,6 @@
 import { Link } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { computeStreak, dayKey, pickDailyShloka, recentDays, subjectName, TEXT_TITLES } from "@aaptakosha/core";
+import { computeStreak, dayKey, isPyqEntry, pickDailyShloka, recentDays, subjectName, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Eyebrow, H2, LinkRow, Loading, P, ProgressBar, Sanskrit, Screen } from "../../src/components/ui";
 import { titleOf } from "../../src/links";
@@ -11,6 +11,8 @@ import { useAsync } from "../../src/use-content";
 const assessments = content.list("assessment");
 const subjects = content.practiceSubjects();
 const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
+const pyqSets = assessments.filter(isPyqEntry);
+const chapterTests = assessments.filter((a) => !isPyqEntry(a));
 
 /** Practice tab: today's shloka, streak, continue reading, and every way to practise. */
 export default function PracticeTab() {
@@ -98,9 +100,19 @@ export default function PracticeTab() {
         ))}
       </Card>
 
+      {pyqSets.length > 0 ? (
+        <Card>
+          <H2>{t("aiapget_pyq")}</H2>
+          <P muted small>{t("aiapget_pyq_note")}</P>
+          {pyqSets.map((a) => (
+            <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? `${a.question_count}` : undefined} />
+          ))}
+        </Card>
+      ) : null}
+
       <Card>
         <H2>{t("chapter_tests")}</H2>
-        {assessments.map((a) => (
+        {chapterTests.map((a) => (
           <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? `${a.question_count}` : undefined} />
         ))}
       </Card>

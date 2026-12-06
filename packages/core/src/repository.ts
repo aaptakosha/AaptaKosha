@@ -123,6 +123,12 @@ export class ContentRepository {
   }
 }
 
+/** Previous-year exam sets (AIAPGET PYQ) are listed apart from chapter tests. */
+export const PYQ_SUBJECT_ID = "AIAPGET";
+export function isPyqEntry(e: { subject_ids?: string[] }): boolean {
+  return e.subject_ids?.includes(PYQ_SUBJECT_ID) ?? false;
+}
+
 /** Chapter id a verse id belongs to (verse ids are "<chapter_id>.<suffix>"). */
 export function chapterIdOfVerse(verseId: string, knownChapterIds: Iterable<string>): string | undefined {
   let best: string | undefined;

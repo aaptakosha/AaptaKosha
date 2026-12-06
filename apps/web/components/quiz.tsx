@@ -188,6 +188,7 @@ function QuestionView({
   return (
     <div className="card question">
       <p className="question-prompt"><span className="q-num">{n}.</span> {q.prompt_hi}</p>
+      {q.tags && q.tags.length > 0 && <p className="muted small">{q.tags.join(" · ")}</p>}
       <div className="options" role="radiogroup">
         {q.options.map((o, i) => {
           const correct = q.correct_option_ids.includes(o.option_id);
