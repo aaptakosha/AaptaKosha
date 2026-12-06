@@ -34,8 +34,21 @@ export default async function DravyaPage() {
                   <div><dt><T k="virya" /></dt><dd>{d.virya}</dd></div>
                   <div><dt><T k="vipaka" /></dt><dd>{d.vipaka}</dd></div>
                   <div><dt><T k="karma" /></dt><dd>{d.karma.join(", ")}</dd></div>
-                  {d.useful_part && <div><dt>प्रयोज्याङ्ग</dt><dd>{d.useful_part.join(", ")}</dd></div>}
+                  <div><dt><T k="dosha_karma" /></dt><dd>{d.dosha_karma}</dd></div>
+                  {d.useful_part && <div><dt><T k="useful_part" /></dt><dd>{d.useful_part.join(", ")}</dd></div>}
+                  <div><dt><T k="paryaya" /></dt><dd>{d.paryaya.join(", ")}</dd></div>
+                  {d.gana && (
+                    <div><dt><T k="gana" /></dt><dd>
+                      {d.gana.charaka && <span>Charaka: {d.gana.charaka.join(", ")}</span>}
+                      {d.gana.charaka && d.gana.sushruta && <br />}
+                      {d.gana.sushruta && <span>Sushruta: {d.gana.sushruta.join(", ")}</span>}
+                    </dd></div>
+                  )}
+                  <div><dt><T k="amayika_prayoga" /></dt><dd>{d.amayika_prayoga.join(", ")}</dd></div>
+                  <div><dt><T k="matra" /></dt><dd>{d.matra.join("; ")}</dd></div>
+                  <div><dt><T k="kalpa" /></dt><dd>{d.kalpa.join(", ")}</dd></div>
                 </dl>
+                <p className="muted small"><T k="source" />: {d.source}</p>
                 {d.review_status === "needs_expert_review" && <span className="pill warn"><T k="needs_review" /></span>}
                 <VerseActions contentId={set.content_id} verseId={`${set.content_id}.${d.dravya_id}`} label={d.name_sa} />
               </article>

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { Assessment, isPyqEntry } from "../src";
+import { Assessment, DravyaSet, dravyaCards, isPyqEntry } from "../src";
 
 const pyq = {
   schema_version: 1,
@@ -38,5 +38,58 @@ describe("assessment schema (PYQ)", () => {
     expect(isPyqEntry({ subject_ids: ["AIAPGET"] })).toBe(true);
     expect(isPyqEntry({ subject_ids: ["AyUG-RN"] })).toBe(false);
     expect(isPyqEntry({})).toBe(false);
+  });
+});
+
+
+const guduchi = {
+  dravya_id: "guduchi",
+  name_sa: "गुडूची",
+  name_hi: "गिलोय",
+  name_en: "Heart-leaved moonseed",
+  botanical_name: "Tinospora cordifolia (Willd.) Miers",
+  family: "Menispermaceae",
+  paryaya: ["अमृता", "छिन्नोद्भवा"],
+  rasa: ["तिक्त", "कषाय"],
+  guna: ["लघु"],
+  virya: "उष्ण",
+  vipaka: "मधुर",
+  karma: ["रसायन", "ज्वरघ्न"],
+  dosha_karma: "त्रिदोषशामक",
+  useful_part: ["काण्ड"],
+  gana: { charaka: ["वयःस्थापन"], sushruta: ["गुडूच्यादि"] },
+  amayika_prayoga: ["Jvara", "Kamala"],
+  matra: ["Churna: 3–6 g"],
+  kalpa: ["Guduci Sattva"],
+  source: "API Part I Vol I — Guduci (stem)",
+  review_status: "needs_expert_review",
+};
+const set = {
+  schema_version: 1,
+  content_id: "dravya.starter",
+  kind: "dravya_set",
+  title_en: "Dravya cards",
+  title_hi: "द्रव्य कार्ड",
+  review_status: "needs_expert_review",
+  disclaimer_en: "Academic study only.",
+  disclaimer_hi: "केवल शैक्षणिक अध्ययन हेतु।",
+  items: [guduchi],
+};
+
+describe("dravya schema", () => {
+  it("accepts a complete card", () => {
+    expect(DravyaSet.safeParse(set).success).toBe(true);
+  });
+  it("requires paryaya, dose, kalpa, indications and source", () => {
+    for (const k of ["paryaya", "matra", "kalpa", "amayika_prayoga", "source", "dosha_karma"] as const) {
+      const { [k]: _omit, ...rest } = guduchi;
+      void _omit;
+      expect(DravyaSet.safeParse({ ...set, items: [rest] }).success, k).toBe(false);
+    }
+  });
+  it("makes recall cards for paryaya and dose/kalpa", () => {
+    const cards = dravyaCards(DravyaSet.parse(set));
+    expect(cards.map((c) => c.card_id)).toContain("deck.dravya.starter.guduchi.paryaya");
+    expect(cards.find((c) => c.card_id.endsWith(".matra-kalpa"))?.back).toContain("Guduci Sattva");
   });
 });

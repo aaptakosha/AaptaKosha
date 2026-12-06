@@ -8,7 +8,7 @@ import { useApp } from "../src/providers";
 import { colors } from "../src/theme";
 import { useAsync } from "../src/use-content";
 
-/** Dravya cards: rasa, guna, virya, vipaka, karma (starter data, flagged until expert review). */
+/** Dravya cards: paryaya, rasa-panchaka, dosha karma, indications, dose, kalpa (compiled from API / Bhavaprakasha; flagged until expert review). */
 export default function DravyaScreen() {
   const { t } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
@@ -36,7 +36,14 @@ export default function DravyaScreen() {
               <Prop k={t("virya")} v={d.virya} />
               <Prop k={t("vipaka")} v={d.vipaka} />
               <Prop k={t("karma")} v={d.karma.join(", ")} />
-              {d.useful_part ? <Prop k="प्रयोज्याङ्ग" v={d.useful_part.join(", ")} /> : null}
+              <Prop k={t("dosha_karma")} v={d.dosha_karma} />
+              {d.useful_part ? <Prop k={t("useful_part")} v={d.useful_part.join(", ")} /> : null}
+              <Prop k={t("paryaya")} v={d.paryaya.join(", ")} />
+              {d.gana ? <Prop k={t("gana")} v={[d.gana.charaka ? `Charaka: ${d.gana.charaka.join(", ")}` : "", d.gana.sushruta ? `Sushruta: ${d.gana.sushruta.join(", ")}` : ""].filter(Boolean).join("\n")} /> : null}
+              <Prop k={t("amayika_prayoga")} v={d.amayika_prayoga.join(", ")} />
+              <Prop k={t("matra")} v={d.matra.join("; ")} />
+              <Prop k={t("kalpa")} v={d.kalpa.join(", ")} />
+              <P muted small>{t("source")}: {d.source}</P>
               {d.review_status === "needs_expert_review" ? <Pill warn text={t("needs_review")} /> : null}
               <VerseActions contentId={set.content_id} verseId={`${set.content_id}.${d.dravya_id}`} label={d.name_sa} />
             </Card>
@@ -59,6 +66,6 @@ function Prop({ k, v }: { k: string; v: string }) {
 const st = StyleSheet.create({
   name: { fontSize: 22, fontWeight: "700", color: colors.forest },
   prop: { flexDirection: "row", gap: 8, borderBottomWidth: 1, borderBottomColor: colors.line, paddingVertical: 4 },
-  k: { width: 90, fontWeight: "700", color: colors.muted },
+  k: { width: 110, fontWeight: "700", color: colors.muted },
   v: { flex: 1, color: colors.ink, fontSize: 15 },
 });

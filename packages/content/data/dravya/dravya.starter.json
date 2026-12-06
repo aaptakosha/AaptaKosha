@@ -2,11 +2,11 @@
   "schema_version": 1,
   "content_id": "dravya.starter",
   "kind": "dravya_set",
-  "title_en": "Dravya cards — starter set",
-  "title_hi": "द्रव्य कार्ड — प्रारम्भिक संग्रह",
+  "title_en": "Dravya cards — NCISM Dravyaguna set",
+  "title_hi": "द्रव्य कार्ड — NCISM द्रव्यगुण संग्रह",
   "review_status": "needs_expert_review",
-  "disclaimer_en": "Starter dataset drafted for the first app version and NOT yet reviewed by a Dravyaguna faculty member. Verify every property against your prescribed textbook (e.g. Bhavaprakasha Nighantu / API) before relying on it. For academic study only — not a guide to self-treatment.",
-  "disclaimer_hi": "यह प्रारम्भिक संग्रह अभी द्रव्यगुण विशेषज्ञ द्वारा सत्यापित नहीं है। प्रत्येक गुणधर्म को अपनी निर्धारित पाठ्यपुस्तक से मिलाएँ। केवल शैक्षणिक अध्ययन हेतु — स्व-चिकित्सा हेतु नहीं।",
+  "disclaimer_en": "AaptaKosha editorial compilation from the Ayurvedic Pharmacopoeia of India (API, Part I, Govt of India) and Bhavaprakasha Nighantu; the source is named on each card. NOT yet reviewed by a Dravyaguna faculty member — verify every property against your prescribed textbook before relying on it. Where API and Bhavaprakasha differ, the card says so. Doses are the API adult dose for study only. For academic study only — not a guide to self-treatment.",
+  "disclaimer_hi": "यह संग्रह आयुर्वेदिक फार्माकोपिया ऑफ इण्डिया (API, भाग I, भारत सरकार) और भावप्रकाश निघण्टु से AaptaKosha द्वारा संकलित है; हर कार्ड पर स्रोत दिया है। अभी द्रव्यगुण विशेषज्ञ द्वारा सत्यापित नहीं है — प्रत्येक गुणधर्म अपनी निर्धारित पाठ्यपुस्तक से मिलाएँ। मात्रा केवल अध्ययन हेतु है। केवल शैक्षणिक अध्ययन हेतु — स्व-चिकित्सा हेतु नहीं।",
   "items": [
     {
       "dravya_id": "amalaki",
@@ -15,12 +15,62 @@
       "name_en": "Indian gooseberry",
       "botanical_name": "Phyllanthus emblica L.",
       "family": "Phyllanthaceae",
-      "rasa": ["अम्ल (प्रधान)", "मधुर", "तिक्त", "कटु", "कषाय"],
-      "guna": ["गुरु", "रूक्ष", "शीत"],
+      "paryaya": [
+        "धात्री",
+        "तिष्यफला",
+        "अमृता",
+        "वयस्था"
+      ],
+      "rasa": [
+        "अम्ल (प्रधान)",
+        "कषाय",
+        "मधुर",
+        "तिक्त",
+        "कटु"
+      ],
+      "guna": [
+        "रूक्ष",
+        "लघु"
+      ],
       "virya": "शीत",
       "vipaka": "मधुर",
-      "karma": ["त्रिदोषशामक", "रसायन", "चक्षुष्य", "वृष्य"],
-      "useful_part": ["फल"],
+      "karma": [
+        "त्रिदोषजित्",
+        "वृष्य",
+        "रसायन",
+        "चक्षुष्य"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "कुष्ठघ्न",
+          "विरेचनोपग",
+          "कासहर",
+          "ज्वरहर"
+        ],
+        "sushruta": [
+          "त्रिफला"
+        ]
+      },
+      "amayika_prayoga": [
+        "Raktapitta",
+        "Amlapitta",
+        "Prameha",
+        "Daha"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Cyavanaprasa",
+        "Dhatri Lauha",
+        "Dhatryadi Ghrta",
+        "Triphala Curna"
+      ],
+      "source": "API Part I Vol I — Amalaki (dried fruit); API name Emblica officinalis Gaertn.; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -30,12 +80,73 @@
       "name_en": "Chebulic myrobalan",
       "botanical_name": "Terminalia chebula Retz.",
       "family": "Combretaceae",
-      "rasa": ["कषाय (प्रधान)", "मधुर", "अम्ल", "कटु", "तिक्त"],
-      "guna": ["लघु", "रूक्ष"],
+      "paryaya": [
+        "अभया",
+        "पथ्या",
+        "शिवा",
+        "कायस्था",
+        "विजया"
+      ],
+      "rasa": [
+        "कषाय (प्रधान)",
+        "मधुर",
+        "अम्ल",
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
       "virya": "उष्ण",
       "vipaka": "मधुर",
-      "karma": ["त्रिदोषशामक", "अनुलोमन", "रसायन", "दीपन"],
-      "useful_part": ["फल"],
+      "karma": [
+        "सर्वदोषप्रशमन",
+        "रसायन",
+        "चक्षुष्य",
+        "दीपन",
+        "अनुलोमन",
+        "हृद्य",
+        "मेध्य"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "अर्शोघ्न",
+          "कुष्ठघ्न",
+          "हिक्कानिग्रहण",
+          "कासहर",
+          "ज्वरहर"
+        ],
+        "sushruta": [
+          "त्रिफला"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vibandha",
+        "Aruci",
+        "Gulma",
+        "Udararoga",
+        "Arsa",
+        "Pandu",
+        "Sotha",
+        "Kasa",
+        "Hrdroga"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Abhayarista",
+        "Agastya Haritaki Rasayana",
+        "Danti Haritaki",
+        "Dasamula Haritaki",
+        "Triphala Curna"
+      ],
+      "source": "API Part I Vol I — Haritaki (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -45,12 +156,57 @@
       "name_en": "Belleric myrobalan",
       "botanical_name": "Terminalia bellirica (Gaertn.) Roxb.",
       "family": "Combretaceae",
-      "rasa": ["कषाय"],
-      "guna": ["रूक्ष", "लघु"],
+      "paryaya": [
+        "विभीतक",
+        "अक्ष",
+        "अक्षक"
+      ],
+      "rasa": [
+        "कषाय"
+      ],
+      "guna": [
+        "रूक्ष",
+        "लघु"
+      ],
       "virya": "उष्ण",
       "vipaka": "मधुर",
-      "karma": ["कफपित्तशामक", "चक्षुष्य", "केश्य", "कासहर"],
-      "useful_part": ["फल"],
+      "karma": [
+        "कफपित्तजित्",
+        "भेदक",
+        "कृमिनाशन",
+        "चक्षुष्य",
+        "केश्य",
+        "कासहर"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "विरेचनोपग"
+        ],
+        "sushruta": [
+          "त्रिफला"
+        ]
+      },
+      "amayika_prayoga": [
+        "Svarabheda",
+        "Netraroga",
+        "Kasa",
+        "Chardi",
+        "Krmiroga",
+        "Vibandha"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Triphala Curna",
+        "Triphaladi Taila",
+        "Lavangadi Vati"
+      ],
+      "source": "API Part I Vol I — Bibhitaka (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -60,12 +216,68 @@
       "name_en": "Heart-leaved moonseed",
       "botanical_name": "Tinospora cordifolia (Willd.) Miers",
       "family": "Menispermaceae",
-      "rasa": ["तिक्त", "कषाय"],
-      "guna": ["गुरु", "स्निग्ध"],
+      "paryaya": [
+        "अमृता",
+        "अमृतवल्ली",
+        "मधुपर्णी",
+        "गुडूचिका",
+        "छिन्नोद्भवा"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु"
+      ],
       "virya": "उष्ण",
       "vipaka": "मधुर",
-      "karma": ["त्रिदोषशामक", "रसायन", "ज्वरघ्न", "दीपन"],
-      "useful_part": ["काण्ड"],
+      "karma": [
+        "त्रिदोषशामक",
+        "संग्राही",
+        "बल्य",
+        "दीपन",
+        "रसायन",
+        "रक्तशोधक",
+        "ज्वरघ्न"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "काण्ड"
+      ],
+      "gana": {
+        "charaka": [
+          "तृप्तिघ्न",
+          "स्तन्यशोधन",
+          "तृष्णानिग्रहण",
+          "दाहप्रशमन",
+          "वयःस्थापन"
+        ],
+        "sushruta": [
+          "वल्ली पञ्चमूल",
+          "गुडूच्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kustha",
+        "Vatarakta",
+        "Jvara",
+        "Kamala",
+        "Pandu",
+        "Prameha"
+      ],
+      "matra": [
+        "Churna: 3–6 g",
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Amrtarista",
+        "Guduci Taila",
+        "Guducyadi Curna",
+        "Guduci Sattva",
+        "Chinnodbhavadi Kvatha Curna"
+      ],
+      "source": "API Part I Vol I — Guduci (stem); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -75,12 +287,51 @@
       "name_en": "Winter cherry",
       "botanical_name": "Withania somnifera (L.) Dunal",
       "family": "Solanaceae",
-      "rasa": ["तिक्त", "कषाय", "मधुर"],
-      "guna": ["लघु", "स्निग्ध"],
+      "paryaya": [
+        "हयगन्धा",
+        "वाजिगन्धा"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु"
+      ],
       "virya": "उष्ण",
       "vipaka": "मधुर",
-      "karma": ["वातकफशामक", "बल्य", "रसायन", "वृष्य"],
-      "useful_part": ["मूल"],
+      "karma": [
+        "वातकफापह",
+        "बल्य",
+        "रसायन",
+        "वाजीकरण"
+      ],
+      "dosha_karma": "वातकफशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "बृंहणीय",
+          "बल्य"
+        ]
+      },
+      "amayika_prayoga": [
+        "Ksaya",
+        "Daurbalya",
+        "Vataroga",
+        "Sotha",
+        "Klaibya"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Asvagandhadyarista",
+        "Asvagandhadi Lehya",
+        "Balasvagandhalaksadi Taila"
+      ],
+      "source": "API Part I Vol I — Asvagandha (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
       "review_status": "needs_expert_review"
     },
     {
@@ -90,12 +341,65 @@
       "name_en": "Dry ginger",
       "botanical_name": "Zingiber officinale Roscoe",
       "family": "Zingiberaceae",
-      "rasa": ["कटु"],
-      "guna": ["लघु", "स्निग्ध"],
+      "paryaya": [
+        "विश्व",
+        "विश्वौषध",
+        "नागर",
+        "महौषध",
+        "शृङ्गवेर"
+      ],
+      "rasa": [
+        "कटु"
+      ],
+      "guna": [
+        "लघु",
+        "स्निग्ध"
+      ],
       "virya": "उष्ण",
       "vipaka": "मधुर",
-      "karma": ["दीपन", "पाचन", "वातकफशामक", "आमपाचन"],
-      "useful_part": ["कन्द"],
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "अनुलोमन",
+        "आमदोषहर",
+        "वातकफापह",
+        "हृद्य"
+      ],
+      "dosha_karma": "वातकफशामक",
+      "useful_part": [
+        "कन्द"
+      ],
+      "gana": {
+        "charaka": [
+          "दीपनीय",
+          "तृप्तिघ्न",
+          "अर्शोघ्न",
+          "स्तन्यशोधन",
+          "तृष्णानिग्रहण",
+          "शीतप्रशमन",
+          "शूलप्रशमन"
+        ],
+        "sushruta": [
+          "त्रिकटु"
+        ]
+      },
+      "amayika_prayoga": [
+        "Agnimandya",
+        "Adhmana",
+        "Pandu",
+        "Svasa",
+        "Udararoga",
+        "Amavata"
+      ],
+      "matra": [
+        "Churna: 1–2 g"
+      ],
+      "kalpa": [
+        "Saubhagya Sunthi",
+        "Trikatu Curna",
+        "Vaisvanara Curna"
+      ],
+      "source": "API Part I Vol I — Sunthi (rhizome); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -105,12 +409,74 @@
       "name_en": "Long pepper",
       "botanical_name": "Piper longum L.",
       "family": "Piperaceae",
-      "rasa": ["कटु"],
-      "guna": ["लघु", "स्निग्ध", "तीक्ष्ण"],
+      "paryaya": [
+        "कणा",
+        "मागधी",
+        "कृष्णा",
+        "शौण्डी"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त",
+        "मधुर"
+      ],
+      "guna": [
+        "स्निग्ध",
+        "लघु"
+      ],
       "virya": "अनुष्णशीत",
       "vipaka": "मधुर",
-      "karma": ["दीपन", "रसायन", "कासश्वासहर", "वातकफशामक"],
-      "useful_part": ["फल", "मूल"],
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "दीपन",
+        "रुच्य",
+        "रसायन",
+        "हृद्य",
+        "वृष्य",
+        "रेचन"
+      ],
+      "dosha_karma": "वातकफशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "दीपनीय",
+          "कण्ठ्य",
+          "तृप्तिघ्न",
+          "आस्थापनोपग",
+          "शिरोविरेचनोपग",
+          "हिक्कानिग्रहण",
+          "कासहर",
+          "शीतप्रशमन",
+          "शूलप्रशमन"
+        ],
+        "sushruta": [
+          "त्रिकटु",
+          "पिप्पल्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Svasa",
+        "Kasa",
+        "Plihoroga",
+        "Gulma",
+        "Jvara",
+        "Arsa",
+        "Hikka",
+        "Amavata"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Guda Pippali",
+        "Cyavanaprasa Avaleha",
+        "Siva Gutika",
+        "Kaisora Guggulu"
+      ],
+      "source": "API Part I Vol IV — Pippali (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -120,12 +486,62 @@
       "name_en": "Turmeric",
       "botanical_name": "Curcuma longa L.",
       "family": "Zingiberaceae",
-      "rasa": ["तिक्त", "कटु"],
-      "guna": ["रूक्ष", "लघु"],
+      "paryaya": [
+        "रजनी",
+        "निशा",
+        "रात्रि",
+        "क्षणदा",
+        "दोषा"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु"
+      ],
+      "guna": [
+        "रूक्ष"
+      ],
       "virya": "उष्ण",
       "vipaka": "कटु",
-      "karma": ["कफपित्तशामक", "वर्ण्य", "विषघ्न", "प्रमेहघ्न"],
-      "useful_part": ["कन्द"],
+      "karma": [
+        "कफपित्तनुत्",
+        "विषघ्न",
+        "वर्ण्य",
+        "कुष्ठघ्न",
+        "कृमिघ्न",
+        "प्रमेहनाशक"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "कन्द"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "कुष्ठघ्न",
+          "विषघ्न"
+        ],
+        "sushruta": [
+          "वल्ली पञ्चमूल",
+          "हरिद्रादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Visavikara",
+        "Kustha",
+        "Vrana",
+        "Tvagroga",
+        "Prameha",
+        "Pandu",
+        "Sitapitta",
+        "Pinasa"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Haridra Khanda"
+      ],
+      "source": "API Part I Vol I — Haridra (rhizome); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -135,12 +551,69 @@
       "name_en": "Liquorice",
       "botanical_name": "Glycyrrhiza glabra L.",
       "family": "Fabaceae",
-      "rasa": ["मधुर"],
-      "guna": ["गुरु", "स्निग्ध"],
+      "paryaya": [
+        "मधुक",
+        "यष्टीमधुक",
+        "क्लीतक",
+        "मधुयष्टि"
+      ],
+      "rasa": [
+        "मधुर"
+      ],
+      "guna": [
+        "गुरु",
+        "स्निग्ध"
+      ],
       "virya": "शीत",
       "vipaka": "मधुर",
-      "karma": ["वातपित्तशामक", "कण्ठ्य", "वर्ण्य", "बल्य"],
-      "useful_part": ["मूल"],
+      "karma": [
+        "वातपित्तजित्",
+        "रक्तप्रसादन",
+        "बल्य",
+        "वर्ण्य",
+        "वृष्य",
+        "चक्षुष्य"
+      ],
+      "dosha_karma": "वातपित्तशामक",
+      "useful_part": [
+        "मूल",
+        "भूस्तारी (stolon)"
+      ],
+      "gana": {
+        "charaka": [
+          "जीवनीय",
+          "सन्धानीय",
+          "वर्ण्य",
+          "कण्ठ्य",
+          "कण्डूघ्न",
+          "स्नेहोपग",
+          "वमनोपग",
+          "आस्थापनोपग",
+          "मूत्रविरजनीय",
+          "अङ्गमर्दप्रशमन",
+          "शोणितस्थापन"
+        ],
+        "sushruta": [
+          "हरिद्रादि",
+          "बृहत्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kasa",
+        "Svarabheda",
+        "Ksaya",
+        "Vrana",
+        "Vatarakta"
+      ],
+      "matra": [
+        "Churna: 2–4 g"
+      ],
+      "kalpa": [
+        "Eladi Gutika",
+        "Yastimadhuka Taila",
+        "Madhuyastyadi Taila"
+      ],
+      "source": "API Part I Vol I — Yasti (stolon and root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -150,12 +623,58 @@
       "name_en": "Water hyssop",
       "botanical_name": "Bacopa monnieri (L.) Wettst.",
       "family": "Plantaginaceae",
-      "rasa": ["तिक्त", "कषाय", "मधुर"],
-      "guna": ["लघु", "सर"],
+      "paryaya": [
+        "सरस्वती",
+        "कपोतवङ्का"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय",
+        "मधुर"
+      ],
+      "guna": [
+        "लघु",
+        "सर"
+      ],
       "virya": "शीत",
       "vipaka": "मधुर",
-      "karma": ["मेध्य", "रसायन", "कफवातशामक"],
-      "useful_part": ["पञ्चाङ्ग"],
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "रसायन",
+        "आयुष्य",
+        "मेध्य",
+        "स्वर्य",
+        "विषहर"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "gana": {
+        "charaka": [
+          "प्रजास्थापन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Manasavikara",
+        "Kustha",
+        "Jvara",
+        "Sopha",
+        "Pandu",
+        "Prameha"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Sarasvatarista",
+        "Brahmi Ghrta",
+        "Brahmi Vati",
+        "Sarasvata Curna",
+        "Smrtisagara Rasa"
+      ],
+      "source": "API Part I Vol II — Brahmi (whole plant); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
       "review_status": "needs_expert_review"
     },
     {
@@ -165,12 +684,60 @@
       "name_en": "Neem",
       "botanical_name": "Azadirachta indica A. Juss.",
       "family": "Meliaceae",
-      "rasa": ["तिक्त", "कषाय"],
-      "guna": ["लघु", "रूक्ष"],
+      "paryaya": [
+        "अरिष्ट",
+        "पिचुमर्द"
+      ],
+      "rasa": [
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
       "virya": "शीत",
       "vipaka": "कटु",
-      "karma": ["कफपित्तशामक", "कण्डूघ्न", "कृमिघ्न", "कुष्ठघ्न"],
-      "useful_part": ["पत्र", "त्वक्", "बीज"],
+      "karma": [
+        "कफहर",
+        "पित्तहर",
+        "विषघ्न",
+        "कण्डूघ्न",
+        "व्रणशोधन"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "त्वक्",
+        "पत्र",
+        "बीज"
+      ],
+      "gana": {
+        "charaka": [
+          "कण्डूघ्न"
+        ],
+        "sushruta": [
+          "गुडूच्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vrana",
+        "Kustha",
+        "Prameha",
+        "Kandu",
+        "Krmiroga",
+        "Jvara",
+        "Daha",
+        "Raktapitta"
+      ],
+      "matra": [
+        "Stem-bark churna: 2–4 g (decoction for external use)"
+      ],
+      "kalpa": [
+        "Nimbadi Curna",
+        "Pancanimba Curna",
+        "Pancatikta Guggulu Ghrta",
+        "Sudarsana Curna"
+      ],
+      "source": "API Part I Vol II — Nimba (stem bark); also leaf (Vol II), flower, fruit, root bark (Vol V); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
       "review_status": "needs_expert_review"
     },
     {
@@ -180,12 +747,3263 @@
       "name_en": "Arjun tree",
       "botanical_name": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
       "family": "Combretaceae",
-      "rasa": ["कषाय"],
-      "guna": ["लघु", "रूक्ष"],
+      "paryaya": [
+        "ककुभ",
+        "पार्थ",
+        "नदीसर्ज",
+        "धनञ्जय"
+      ],
+      "rasa": [
+        "कषाय"
+      ],
+      "guna": [
+        "रूक्ष"
+      ],
       "virya": "शीत",
       "vipaka": "कटु",
-      "karma": ["हृद्य", "कफपित्तशामक", "सन्धानीय"],
-      "useful_part": ["त्वक्"],
+      "karma": [
+        "कफहर",
+        "पित्तहर",
+        "हृद्य",
+        "व्रणनाशन",
+        "भग्नसन्धानकर"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "त्वक्"
+      ],
+      "gana": {
+        "charaka": [
+          "उदर्दप्रशमन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Hrdroga",
+        "Ksataksaya",
+        "Medoroga",
+        "Prameha",
+        "Vrana",
+        "Vyanga"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Parthadyarista (Arjunarista)",
+        "Nagarjunabhra Rasa",
+        "Arjuna Ghrta"
+      ],
+      "source": "API Part I Vol II — Arjuna (stem bark); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "shatavari",
+      "name_sa": "शतावरी",
+      "name_hi": "शतावर",
+      "name_en": "Asparagus root",
+      "botanical_name": "Asparagus racemosus Willd.",
+      "family": "Asparagaceae",
+      "paryaya": [
+        "नारायणी",
+        "वरी",
+        "अभीरु",
+        "अतिरसा",
+        "शतमूली"
+      ],
+      "rasa": [
+        "मधुर",
+        "तिक्त"
+      ],
+      "guna": [
+        "स्निग्ध",
+        "गुरु"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "वृष्य",
+        "शुक्रल",
+        "बल्य",
+        "मेध्य",
+        "रसायन",
+        "स्तन्यकर",
+        "हृद्य",
+        "नेत्र्य"
+      ],
+      "dosha_karma": "वातपित्तशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "बल्य",
+          "वयःस्थापन"
+        ],
+        "sushruta": [
+          "कण्टक पञ्चमूल",
+          "जीवन पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Sotha",
+        "Ksaya",
+        "Parinama Sula",
+        "Gulma",
+        "Amlapitta",
+        "Raktapitta",
+        "Vatarakta",
+        "Svarabheda"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Satavari Guda",
+        "Satavari Ghrta",
+        "Brahma Rasayana",
+        "Maha Narayana Taila"
+      ],
+      "source": "API Part I Vol IV — Satavari (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "maricha",
+      "name_sa": "मरिच",
+      "name_hi": "काली मिर्च",
+      "name_en": "Black pepper",
+      "botanical_name": "Piper nigrum L.",
+      "family": "Piperaceae",
+      "paryaya": [
+        "ऊषण",
+        "वेल्लज",
+        "कृष्ण",
+        "धर्मपत्तन"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "श्लेष्महर",
+        "पित्तकर",
+        "छेदन",
+        "दीपन",
+        "रुच्य",
+        "जन्तुनाशन",
+        "मेदोहर"
+      ],
+      "dosha_karma": "कफवातशामक, पित्तवर्धक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "दीपनीय",
+          "क्रिमिघ्न",
+          "शिरोविरेचनोपग",
+          "शूलप्रशमन"
+        ],
+        "sushruta": [
+          "त्रिकटु"
+        ]
+      },
+      "amayika_prayoga": [
+        "Svasa",
+        "Sula",
+        "Krmiroga",
+        "Tvagroga"
+      ],
+      "matra": [
+        "Churna: 250 mg – 1 g"
+      ],
+      "kalpa": [
+        "Maricadi Gutika",
+        "Maricadi Taila",
+        "Trikatu Curna"
+      ],
+      "source": "API Part I Vol III — Marica (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "kutaja",
+      "name_sa": "कुटज",
+      "name_hi": "कुड़ा",
+      "name_en": "Kurchi / Conessi bark",
+      "botanical_name": "Holarrhena pubescens Wall. ex G.Don",
+      "family": "Apocynaceae",
+      "paryaya": [
+        "कलिङ्ग",
+        "शक्र",
+        "वत्सक"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "दीपन",
+        "संग्राही",
+        "कफपित्तशामक"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "त्वक्"
+      ],
+      "gana": {
+        "charaka": [
+          "अर्शोघ्न",
+          "कण्डूघ्न"
+        ],
+        "sushruta": [
+          "हरिद्रादि",
+          "बृहत्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Pravahika",
+        "Atisara",
+        "Jvaratisara",
+        "Arsa",
+        "Kustha",
+        "Trsna"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Kutajarista",
+        "Kutajavaleha",
+        "Kutajaghana Vati"
+      ],
+      "source": "API Part I Vol I — Kutaja (stem bark); API name Holarrhena antidysenterica (Roth) A.DC.; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "shankhapushpi",
+      "name_sa": "शङ्खपुष्पी",
+      "name_hi": "शंखपुष्पी",
+      "name_en": "Shankhapushpi",
+      "botanical_name": "Convolvulus prostratus Forssk.",
+      "family": "Convolvulaceae",
+      "paryaya": [
+        "शङ्खपुष्पा",
+        "शङ्खाह्वा"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु",
+        "कषाय"
+      ],
+      "guna": [
+        "सर"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "पित्तहर",
+        "कफहर",
+        "रसायन",
+        "मेध्य",
+        "बल्य",
+        "मोहनाशक",
+        "आयुष्य"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "amayika_prayoga": [
+        "Manasaroga",
+        "Apasmara"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Agastya Haritaki Rasayana",
+        "Brahma Rasayana",
+        "Brahmi Ghrta",
+        "Manasamitra Vataka"
+      ],
+      "source": "API Part I Vol II — Sankhapuspi (whole plant); API name Convolvulus pluricaulis Choisy; paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "vacha",
+      "name_sa": "वचा",
+      "name_hi": "बच",
+      "name_en": "Sweet flag",
+      "botanical_name": "Acorus calamus L.",
+      "family": "Acoraceae",
+      "paryaya": [
+        "उग्रगन्धा",
+        "षड्ग्रन्था",
+        "गोलोमी",
+        "शतपर्विका"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "मलमूत्रविशोधनी",
+        "दीपनी",
+        "कण्ठ्य",
+        "कृमिहर",
+        "वामक",
+        "मेध्य"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "कन्द"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "तृप्तिघ्न",
+          "अर्शोघ्न",
+          "आस्थापनोपग",
+          "शीतप्रशमन",
+          "संज्ञास्थापन"
+        ],
+        "sushruta": [
+          "वचादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Apasmara",
+        "Unmada",
+        "Smrtidaurbalya",
+        "Vibandha",
+        "Adhmana",
+        "Sula",
+        "Kasa",
+        "Svasa"
+      ],
+      "matra": [
+        "Churna: 60–120 mg",
+        "For vamana: 1–2 g"
+      ],
+      "kalpa": [
+        "Vacadi Taila",
+        "Sarasvata Curna",
+        "Sarasvatarista",
+        "Manasamitra Vataka",
+        "Hinguvacadi Curna"
+      ],
+      "source": "API Part I Vol II — Vaca (rhizome); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "punarnava",
+      "name_sa": "पुनर्नवा",
+      "name_hi": "गदहपूरना",
+      "name_en": "Hogweed",
+      "botanical_name": "Boerhavia diffusa L.",
+      "family": "Nyctaginaceae",
+      "paryaya": [
+        "वर्षाभू",
+        "शोथघ्नी",
+        "कठिल्ल"
+      ],
+      "rasa": [
+        "मधुर",
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "रूक्ष"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "मधुर",
+      "karma": [
+        "वातश्लेष्महर",
+        "मूत्रल",
+        "शोथहर",
+        "अनुलोमन"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पञ्चाङ्ग",
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "स्वेदोपग",
+          "अनुवासनोपग",
+          "कासहर",
+          "वयःस्थापन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Sotha",
+        "Pandu"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Punarnavastaka Kvatha Curna",
+        "Punarnavasava",
+        "Punarnavadi Mandura",
+        "Sothaghna Lepa"
+      ],
+      "source": "API Part I Vol I — Punarnava (Rakta) (whole plant); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "gokshura",
+      "name_sa": "गोक्षुर",
+      "name_hi": "गोखरू",
+      "name_en": "Puncture vine",
+      "botanical_name": "Tribulus terrestris L.",
+      "family": "Zygophyllaceae",
+      "paryaya": [
+        "श्वदंष्ट्रा",
+        "गोक्षुरक",
+        "त्रिकण्टक"
+      ],
+      "rasa": [
+        "मधुर"
+      ],
+      "guna": [
+        "गुरु",
+        "स्निग्ध"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "वातनुत्",
+        "वृष्य",
+        "बृंहण",
+        "अश्मरीहर",
+        "बस्तिशोधन"
+      ],
+      "dosha_karma": "वातपित्तशामक",
+      "useful_part": [
+        "फल",
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "शोथहर"
+        ],
+        "sushruta": [
+          "कनीयस् (लघु) पञ्चमूल",
+          "कण्टक पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Asmari",
+        "Mutrakrcchra",
+        "Prameha",
+        "Kasa",
+        "Svasa",
+        "Daurbalya"
+      ],
+      "matra": [
+        "Churna: 3–6 g",
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Goksuradi Guggulu",
+        "Traikantaka Ghrta",
+        "Draksadi Curna"
+      ],
+      "source": "API Part I Vol I — Goksura (fruit); root also in Vol I; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "chitraka",
+      "name_sa": "चित्रक",
+      "name_hi": "चीता",
+      "name_en": "Ceylon leadwort",
+      "botanical_name": "Plumbago zeylanica L.",
+      "family": "Plumbaginaceae",
+      "paryaya": [
+        "अग्नि",
+        "वह्नि",
+        "दहन",
+        "पाठी"
+      ],
+      "rasa": [
+        "कटु"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "ग्राही",
+        "कफवातहर",
+        "अर्शोहर",
+        "शूलहर",
+        "शोथहर"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "भेदनीय",
+          "दीपनीय",
+          "तृप्तिघ्न",
+          "अर्शोघ्न",
+          "शूलप्रशमन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Agnimandya",
+        "Grahaniroga",
+        "Arsa",
+        "Udarasula"
+      ],
+      "matra": [
+        "Churna: 1–2 g (after sodhana)"
+      ],
+      "kalpa": [
+        "Citrakadi Vati",
+        "Citraka Haritaki",
+        "Citrakadi Curna"
+      ],
+      "source": "API Part I Vol I — Citraka (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "musta",
+      "name_sa": "मुस्ता",
+      "name_hi": "नागरमोथा",
+      "name_en": "Nut grass",
+      "botanical_name": "Cyperus rotundus L.",
+      "family": "Cyperaceae",
+      "paryaya": [
+        "मुस्तक",
+        "वारिद"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "पित्तकफहर",
+        "दीपन",
+        "पाचन",
+        "ग्राही",
+        "तृष्णानिग्रहण",
+        "कृमिघ्न",
+        "ज्वरघ्न"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "कन्द"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "तृप्तिघ्न",
+          "कण्डूघ्न",
+          "स्तन्यशोधन",
+          "तृष्णानिग्रहण"
+        ],
+        "sushruta": [
+          "मुस्तादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Agnimandya",
+        "Ajirna",
+        "Trsna",
+        "Jvara",
+        "Samgrahani",
+        "Atisara",
+        "Krmiroga",
+        "Stanyavikara"
+      ],
+      "matra": [
+        "Churna: 3–6 g",
+        "Kvatha: 20–30 ml"
+      ],
+      "kalpa": [
+        "Mustakarista",
+        "Mustakadi Kvatha",
+        "Sadangapaniya"
+      ],
+      "source": "API Part I Vol III — Musta (rhizome); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "daruharidra",
+      "name_sa": "दारुहरिद्रा",
+      "name_hi": "दारुहल्दी",
+      "name_en": "Indian barberry",
+      "botanical_name": "Berberis aristata DC.",
+      "family": "Berberidaceae",
+      "paryaya": [
+        "दार्वी",
+        "कटंकटेरी"
+      ],
+      "rasa": [
+        "तिक्त"
+      ],
+      "guna": [
+        "रूक्ष"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "स्तन्यशोधन",
+        "दोषपाचन"
+      ],
+      "dosha_karma": "कफपित्तशामक (Bhavaprakasha)",
+      "useful_part": [
+        "काण्ड"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "अर्शोघ्न",
+          "कण्डूघ्न"
+        ],
+        "sushruta": [
+          "हरिद्रादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Netraroga",
+        "Mukharoga",
+        "Karnaroga",
+        "Kandu",
+        "Vrana",
+        "Meha",
+        "Medoroga",
+        "Amatisara"
+      ],
+      "matra": [
+        "Kvatha: 5–10 ml"
+      ],
+      "kalpa": [
+        "Khadiradi Gutika",
+        "Jatyadi Taila",
+        "Triphala Ghrta",
+        "Asvagandhadyarista"
+      ],
+      "source": "API Part I Vol II — Daruharidra (stem); vipaka not legible in the API text, taken from Bhavaprakasha; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "manjishtha",
+      "name_sa": "मञ्जिष्ठा",
+      "name_hi": "मजीठ",
+      "name_en": "Indian madder",
+      "botanical_name": "Rubia cordifolia L.",
+      "family": "Rubiaceae",
+      "paryaya": [
+        "योजनवल्ली",
+        "वस्त्ररञ्जिनी",
+        "समङ्गा"
+      ],
+      "rasa": [
+        "कषाय",
+        "तिक्त",
+        "मधुर"
+      ],
+      "guna": [
+        "गुरु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "कफपित्तशामक",
+        "वर्ण्य",
+        "स्वर्य",
+        "विषघ्न",
+        "कुष्ठघ्न",
+        "शोणितस्थापन",
+        "रसायन"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "काण्ड",
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "वर्ण्य",
+          "विषघ्न",
+          "ज्वरहर"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kustha",
+        "Visarpa",
+        "Prameha",
+        "Vyanga",
+        "Raktatisara",
+        "Yoniroga",
+        "Bhagna"
+      ],
+      "matra": [
+        "Churna: 2–4 g"
+      ],
+      "kalpa": [
+        "Brhanmanjisthadi Kvatha",
+        "Manjisthadi Taila",
+        "Candanasava",
+        "Usirasava"
+      ],
+      "source": "API Part I Vol III — Manjistha (stem); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "kumari",
+      "name_sa": "कुमारी",
+      "name_hi": "घीकुआँर",
+      "name_en": "Aloe",
+      "botanical_name": "Aloe vera (L.) Burm.f.",
+      "family": "Asphodelaceae",
+      "paryaya": [
+        "कन्या",
+        "गृहकन्या",
+        "घृतकुमारी",
+        "स्थूलदला"
+      ],
+      "rasa": [
+        "तिक्त",
+        "मधुर"
+      ],
+      "guna": [
+        "गुरु",
+        "स्निग्ध",
+        "पिच्छिल"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "भेदनी",
+        "रसायनी",
+        "नेत्र्या",
+        "बृंहणी",
+        "बल्या",
+        "वृष्या"
+      ],
+      "dosha_karma": "वातपित्तशामक (Bhavaprakasha)",
+      "useful_part": [
+        "पत्रस्वरस",
+        "पत्रमज्जा"
+      ],
+      "amayika_prayoga": [
+        "Udararoga",
+        "Kastartava",
+        "Jvara",
+        "Yakrdvikara (API, for Kanyasara)"
+      ],
+      "matra": [
+        "Kanyasara (dried juice): 125–500 mg",
+        "Fresh juice (svarasa): 10–20 ml (textbook dose; not in API text)"
+      ],
+      "kalpa": [
+        "Rajahpravartini Vati",
+        "Cukkumtippalyadi Gutika",
+        "Kumaryasava (AFI)"
+      ],
+      "source": "API Part I Vol I — Kanyasara (dried leaf juice); properties of fresh Kumari from Bhavaprakasha Nighantu, Guduchyadi varga; paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "tulasi",
+      "name_sa": "तुलसी",
+      "name_hi": "तुलसी",
+      "name_en": "Holy basil",
+      "botanical_name": "Ocimum tenuiflorum L.",
+      "family": "Lamiaceae",
+      "paryaya": [
+        "सुरसा",
+        "ग्राम्या",
+        "बहुमञ्जरी"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "दीपनी",
+        "हृद्य",
+        "कृमिघ्न"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पत्र"
+      ],
+      "gana": {
+        "charaka": [
+          "श्वासहर"
+        ],
+        "sushruta": [
+          "सुरसादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Svasa",
+        "Kasa",
+        "Pratisyaya",
+        "Parsvasula",
+        "Aruci",
+        "Hikka",
+        "Krmiroga",
+        "Kustha"
+      ],
+      "matra": [
+        "Leaf churna: 2–3 g"
+      ],
+      "kalpa": [
+        "Manasamitra Vataka",
+        "Tribhuvana Kirti Rasa",
+        "Mahajvarankusa Rasa"
+      ],
+      "source": "API Part I Vol II — Tulasi (leaf); API name Ocimum sanctum L.; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "bilva",
+      "name_sa": "बिल्व",
+      "name_hi": "बेल",
+      "name_en": "Bael",
+      "botanical_name": "Aegle marmelos (L.) Corrêa",
+      "family": "Rutaceae",
+      "paryaya": [
+        "श्रीफल",
+        "शाण्डिल्य",
+        "शैलूष",
+        "मालूर"
+      ],
+      "rasa": [
+        "मधुर"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "मूत्रल",
+        "त्रिदोषघ्न"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "मूल",
+        "फलमज्जा"
+      ],
+      "gana": {
+        "charaka": [
+          "अर्शोघ्न",
+          "आस्थापनोपग",
+          "अनुवासनोपग",
+          "शोथहर"
+        ],
+        "sushruta": [
+          "महत् (बृहत्) पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vatavyadhi",
+        "Sotha",
+        "Sula",
+        "Agnimandya",
+        "Chardi",
+        "Mutrakrcchra",
+        "Amavata"
+      ],
+      "matra": [
+        "Root churna: 2–6 g"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Kvatha Curna",
+        "Bilvadi Leha",
+        "Agastya Haritaki Rasayana"
+      ],
+      "source": "API Part I Vol III — Bilva (root); fruit pulp in Vol I; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "agnimantha",
+      "name_sa": "अग्निमन्थ",
+      "name_hi": "अरणी",
+      "name_en": "Agnimantha",
+      "botanical_name": "Clerodendrum phlomidis L.f.",
+      "family": "Lamiaceae",
+      "paryaya": [
+        "गणिकारिका",
+        "जयन्ती",
+        "जया"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "श्वयथुहर"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "अनुवासनोपग",
+          "शोथहर",
+          "शीतप्रशमन"
+        ],
+        "sushruta": [
+          "महत् (बृहत्) पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Sotha",
+        "Pandu",
+        "Arsa",
+        "Vibandha",
+        "Agnimandya",
+        "Adhmana",
+        "Gulma",
+        "Mutrakrcchra"
+      ],
+      "matra": [
+        "Kvatha: 12–24 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Kvatha Curna",
+        "Narayana Taila"
+      ],
+      "source": "API Part I Vol III — Agnimantha (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "shyonaka",
+      "name_sa": "श्योनाक",
+      "name_hi": "सोनापाठा",
+      "name_en": "Indian trumpet tree",
+      "botanical_name": "Oroxylum indicum (L.) Kurz",
+      "family": "Bignoniaceae",
+      "paryaya": [
+        "दीर्घवृन्त",
+        "कट्वङ्ग",
+        "पृथुशिम्ब",
+        "टुण्टुक"
+      ],
+      "rasa": [
+        "कषाय",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "कफपित्तशामक",
+        "दीपन",
+        "ग्राही"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "मूल",
+        "मूलत्वक्"
+      ],
+      "gana": {
+        "charaka": [
+          "अनुवासनोपग",
+          "शोथहर",
+          "शीतप्रशमन"
+        ],
+        "sushruta": [
+          "महत् (बृहत्) पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vatatisara",
+        "Kasa",
+        "Aruci",
+        "Amavata",
+        "Udararoga",
+        "Vatavyadhi",
+        "Sotha"
+      ],
+      "matra": [
+        "Churna: 5–10 g",
+        "Kvatha: 25–50 g"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Kvatha Curna",
+        "Cyavanaprasa Avaleha",
+        "Brahma Rasayana"
+      ],
+      "source": "API Part I Vol III — Syonaka (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "patala",
+      "name_sa": "पाटला",
+      "name_hi": "पाढ़ल",
+      "name_en": "Trumpet flower tree",
+      "botanical_name": "Stereospermum suaveolens (Roxb.) DC.",
+      "family": "Bignoniaceae",
+      "paryaya": [
+        "पाटलि",
+        "अमोघा",
+        "कुम्भिका",
+        "ताम्रपुष्पी"
+      ],
+      "rasa": [
+        "कषाय",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "अनुष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "त्रिदोषहर",
+        "रुच्य"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "मूल",
+        "त्वक्"
+      ],
+      "gana": {
+        "charaka": [
+          "शोथहर"
+        ],
+        "sushruta": [
+          "महत् (बृहत्) पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Svasa",
+        "Sotha",
+        "Arsa",
+        "Chardi",
+        "Hikka",
+        "Trsna",
+        "Amlapitta",
+        "Agnidagdha"
+      ],
+      "matra": [
+        "Churna: 5–10 g",
+        "Kvatha: 25–50 ml"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Kvatha Curna",
+        "Dhanvantara Taila",
+        "Bharngi Guda"
+      ],
+      "source": "API Part I Vol III — Patala (root); stem bark in Vol IV; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "gambhari",
+      "name_sa": "गम्भारी",
+      "name_hi": "गम्भार",
+      "name_en": "Gmelina / white teak",
+      "botanical_name": "Gmelina arborea Roxb.",
+      "family": "Lamiaceae",
+      "paryaya": [
+        "काश्मरी",
+        "श्रीपर्णी",
+        "भद्रपर्णी",
+        "मधुपर्णिका"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "गुरु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "भेदन",
+        "मेध्य",
+        "त्रिदोषजित्",
+        "शोथहर",
+        "विषघ्न",
+        "ज्वरहर"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "मूल",
+        "मूलत्वक्",
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "विरेचनोपग",
+          "शोथहर",
+          "दाहप्रशमन"
+        ],
+        "sushruta": [
+          "महत् (बृहत्) पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Trsna",
+        "Daha",
+        "Arsa",
+        "Sotha"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Haritaki",
+        "Dasamula Ghrta"
+      ],
+      "source": "API Part I Vol I — Gambhari (root and root bark); fruit Vol II; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "kantakari",
+      "name_sa": "कण्टकारी",
+      "name_hi": "भटकटैया",
+      "name_en": "Yellow-berried nightshade",
+      "botanical_name": "Solanum virginianum L.",
+      "family": "Solanaceae",
+      "paryaya": [
+        "दुःस्पर्शा",
+        "व्याघ्री",
+        "निदिग्धिका",
+        "क्षुद्रा"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "आमदोषनाशक",
+        "कण्ठ्य",
+        "शोथहर"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "gana": {
+        "charaka": [
+          "कण्ठ्य",
+          "हिक्कानिग्रहण",
+          "कासहर",
+          "शोथहर",
+          "शीतप्रशमन"
+        ],
+        "sushruta": [
+          "कनीयस् (लघु) पञ्चमूल",
+          "बृहत्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Svasa",
+        "Kasa",
+        "Jvara",
+        "Aruci",
+        "Pinasa",
+        "Parsvasula",
+        "Svarabheda"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Kantakaryavaleha",
+        "Vyaghri Haritaki",
+        "Pancatiktaka Ghrta"
+      ],
+      "source": "API Part I Vol I — Kantakari (whole plant); API name Solanum surattense Burm.f.; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "brihati",
+      "name_sa": "बृहती",
+      "name_hi": "बड़ी कटेरी",
+      "name_en": "Indian nightshade",
+      "botanical_name": "Solanum indicum L.",
+      "family": "Solanaceae",
+      "paryaya": [
+        "सिंही",
+        "महती",
+        "राष्ट्रिका",
+        "कुली"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "दीपन",
+        "पाचन",
+        "हृद्य",
+        "ग्राही"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "कण्ठ्य",
+          "हिक्कानिग्रहण",
+          "शोथहर",
+          "अङ्गमर्दप्रशमन"
+        ],
+        "sushruta": [
+          "कनीयस् (लघु) पञ्चमूल",
+          "बृहत्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Hrdroga",
+        "Jvara",
+        "Svasa",
+        "Sula",
+        "Agnimandya"
+      ],
+      "matra": [
+        "Kvatha: 10–20 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Dasamula Ghrta",
+        "Dasamularista"
+      ],
+      "source": "API Part I Vol II — Brhati (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "shalaparni",
+      "name_sa": "शालपर्णी",
+      "name_hi": "सरिवन",
+      "name_en": "Desmodium",
+      "botanical_name": "Desmodium gangeticum (L.) DC.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "स्थिरा",
+        "विदारिगन्धा",
+        "अंशुमती"
+      ],
+      "rasa": [
+        "तिक्त",
+        "मधुर"
+      ],
+      "guna": [
+        "गुरु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "मधुर",
+      "karma": [
+        "त्रिदोषहर",
+        "बल्य",
+        "अङ्गमर्दप्रशमन",
+        "वृष्य",
+        "रसायनी",
+        "विषहर"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "मूल",
+        "पञ्चाङ्ग"
+      ],
+      "gana": {
+        "charaka": [
+          "स्नेहोपग",
+          "शोथहर"
+        ],
+        "sushruta": [
+          "कनीयस् (लघु) पञ्चमूल",
+          "विदारिगन्धादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Svasa",
+        "Kasa",
+        "Chardi",
+        "Arsa",
+        "Sopha",
+        "Rajayaksma",
+        "Hrdroga"
+      ],
+      "matra": [
+        "Churna: 5–10 g",
+        "Kvatha: 10–20 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Satpalaka Ghrta",
+        "Narayana Taila",
+        "Dhanvantara Taila"
+      ],
+      "source": "API Part I Vol III — Salaparni (root); whole plant Vol VI; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "prishniparni",
+      "name_sa": "पृश्निपर्णी",
+      "name_hi": "पिठवन",
+      "name_en": "Uraria",
+      "botanical_name": "Uraria picta (Jacq.) Desv. ex DC.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "पृथक्पर्णी",
+        "चित्रपर्णी",
+        "कलशी",
+        "सिंहपुच्छी"
+      ],
+      "rasa": [
+        "मधुर",
+        "कटु",
+        "अम्ल",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "सर"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "मधुर",
+      "karma": [
+        "त्रिदोषहर",
+        "वृष्य",
+        "दीपन",
+        "संग्राही",
+        "शोथहर",
+        "अङ्गमर्दप्रशमन",
+        "सन्धानीय"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "gana": {
+        "charaka": [
+          "सन्धानीय",
+          "शोथहर",
+          "अङ्गमर्दप्रशमन"
+        ],
+        "sushruta": [
+          "कनीयस् (लघु) पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Daha",
+        "Svasa",
+        "Kasa",
+        "Atisara",
+        "Raktatisara",
+        "Vatarakta",
+        "Vrana"
+      ],
+      "matra": [
+        "Kvatha: 20–50 g powder for decoction"
+      ],
+      "kalpa": [
+        "Dasamularista",
+        "Dasamula Taila",
+        "Amrtarista",
+        "Madhyama Narayana Taila"
+      ],
+      "source": "API Part I Vol IV — Prsniparni (whole plant); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "eranda",
+      "name_sa": "एरण्ड",
+      "name_hi": "अरण्डी",
+      "name_en": "Castor",
+      "botanical_name": "Ricinus communis L.",
+      "family": "Euphorbiaceae",
+      "paryaya": [
+        "पञ्चाङ्गुल",
+        "वर्धमान",
+        "चित्रबीज",
+        "गन्धर्वहस्त",
+        "आमण्ड"
+      ],
+      "rasa": [
+        "मधुर"
+      ],
+      "guna": [
+        "गुरु",
+        "स्निग्ध"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "मधुर",
+      "karma": [
+        "वृष्य",
+        "वातहर",
+        "आमपाचन"
+      ],
+      "dosha_karma": "वातशामक",
+      "useful_part": [
+        "मूल",
+        "बीज",
+        "पत्र"
+      ],
+      "gana": {
+        "charaka": [
+          "स्वेदोपग",
+          "अङ्गमर्दप्रशमन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Amavata",
+        "Sotha",
+        "Vastisula",
+        "Katisula",
+        "Udararoga",
+        "Jvara"
+      ],
+      "matra": [
+        "Root kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Gandharvahastadi Kvatha Curna",
+        "Gandharvahasta Taila",
+        "Vatari Guggulu"
+      ],
+      "source": "API Part I Vol I — Eranda (root); leaf and seed in Vol III; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "trivrit",
+      "name_sa": "त्रिवृत्",
+      "name_hi": "निसोथ",
+      "name_en": "Turpeth",
+      "botanical_name": "Operculina turpethum (L.) Silva Manso",
+      "family": "Convolvulaceae",
+      "paryaya": [
+        "त्रिवृता",
+        "त्रिभण्डी",
+        "सर्वानुभूति",
+        "सुवहा"
+      ],
+      "rasa": [
+        "मधुर",
+        "कटु",
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "रूक्ष",
+        "लघु",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "सुखविरेचक",
+        "विरेचन",
+        "कफपित्तहर",
+        "ज्वरहर",
+        "वातल"
+      ],
+      "dosha_karma": "कफपित्तशामक, वातवर्धक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "sushruta": [
+          "श्यामादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Malabandha",
+        "Gulma",
+        "Udararoga",
+        "Jvara",
+        "Sopha",
+        "Pandu",
+        "Pliha",
+        "Krmi"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Avipattikara Curna",
+        "Manibhadra Guda",
+        "Hrdyavirecana Leha"
+      ],
+      "source": "API Part I Vol III — Trivrt (root); paryaya per Bhavaprakasha Nighantu / API; Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "danti",
+      "name_sa": "दन्ती",
+      "name_hi": "दन्ती",
+      "name_en": "Wild croton",
+      "botanical_name": "Baliospermum solanifolium (Burm.) Suresh",
+      "family": "Euphorbiaceae",
+      "paryaya": [
+        "उदुम्बरपर्णी",
+        "निकुम्भ",
+        "मकूलक"
+      ],
+      "rasa": [
+        "कटु"
+      ],
+      "guna": [
+        "तीक्ष्ण",
+        "सर",
+        "लघु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "कफहर",
+        "रक्तदोषहर",
+        "दीपन",
+        "शोधक",
+        "विकासी"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "sushruta": [
+          "श्यामादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Udararoga",
+        "Sotha",
+        "Arsa",
+        "Asmari",
+        "Gulma",
+        "Plihavrddhi",
+        "Kamala",
+        "Kustha"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Dantyadyarista",
+        "Danti Haritaki",
+        "Kankayana Gutika",
+        "Kalyanaka Ksara"
+      ],
+      "source": "API Part I Vol III — Danti (root); API name Baliospermum montanum Muell.-Arg.; paryaya per Bhavaprakasha Nighantu / API; Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "katuki",
+      "name_sa": "कटुकी",
+      "name_hi": "कुटकी",
+      "name_en": "Picrorhiza",
+      "botanical_name": "Picrorhiza kurroa Royle ex Benth.",
+      "family": "Plantaginaceae",
+      "paryaya": [
+        "कटुरोहिणी",
+        "तिक्ता",
+        "सुतिक्तक",
+        "रोहिणी"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "पित्तहर",
+        "दीपनी",
+        "भेदिनी",
+        "हृद्य",
+        "ज्वरहर"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "कन्द",
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "स्तन्यशोधन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kamala",
+        "Jvara",
+        "Visamajvara",
+        "Svasa",
+        "Daha",
+        "Kustha",
+        "Arocaka"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Arogyavardhini Gutika",
+        "Tiktaka Ghrta",
+        "Mahatiktaka Ghrta"
+      ],
+      "source": "API Part I Vol II — Katuka (rhizome); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "kiratatikta",
+      "name_sa": "किराततिक्त",
+      "name_hi": "चिरायता",
+      "name_en": "Chiretta",
+      "botanical_name": "Swertia chirayita (Roxb.) H.Karst.",
+      "family": "Gentianaceae",
+      "paryaya": [
+        "किरात",
+        "किरातक",
+        "भूनिम्ब"
+      ],
+      "rasa": [
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "ज्वरघ्न",
+        "व्रणशोधन",
+        "सारक",
+        "तृष्णापह",
+        "रक्तशोधक",
+        "कफपित्तहर"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "gana": {
+        "charaka": [
+          "स्तन्यशोधन",
+          "तृष्णानिग्रहण"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Trsna",
+        "Daha",
+        "Sotha",
+        "Kustha",
+        "Vrana",
+        "Krmiroga",
+        "Meha"
+      ],
+      "matra": [
+        "Churna: 1–3 g",
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Sudarsana Curna",
+        "Chinnodbhavadi Kvatha Curna"
+      ],
+      "source": "API Part I Vol I — Kiratatikta (whole plant); API name Swertia chirata Buch.-Ham.; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "vasa",
+      "name_sa": "वासा",
+      "name_hi": "अडूसा",
+      "name_en": "Malabar nut",
+      "botanical_name": "Justicia adhatoda L.",
+      "family": "Acanthaceae",
+      "paryaya": [
+        "वासक",
+        "आटरूषक",
+        "सिंहास्य",
+        "वाजिदन्त"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "कफपित्तहर",
+        "रक्तसंग्राहक",
+        "कासघ्न",
+        "हृद्य"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "पत्र",
+        "मूल"
+      ],
+      "amayika_prayoga": [
+        "Kasa",
+        "Svasa",
+        "Ksaya",
+        "Raktapitta",
+        "Prameha",
+        "Kamala",
+        "Kustha"
+      ],
+      "matra": [
+        "Fresh leaf svarasa: 10–20 ml",
+        "Kvatha: 10–20 g of dried drug for decoction"
+      ],
+      "kalpa": [
+        "Vasakasava",
+        "Vasavaleha"
+      ],
+      "source": "API Part I Vol I — Vasa (leaf); API name Adhatoda vasica Nees; root in Vol IV; paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "bhallataka",
+      "name_sa": "भल्लातक",
+      "name_hi": "भिलावा",
+      "name_en": "Marking nut",
+      "botanical_name": "Semecarpus anacardium L.f.",
+      "family": "Anacardiaceae",
+      "paryaya": [
+        "अरुष्कर",
+        "अग्निमुख",
+        "वीरवृक्ष",
+        "शैलबीज"
+      ],
+      "rasa": [
+        "मधुर",
+        "कटु",
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "तीक्ष्ण",
+        "स्निग्ध"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "मधुर",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "दीपन",
+        "पाचन",
+        "छेदी",
+        "भेदी",
+        "मेध्य"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "दीपनीय",
+          "मूत्रसंग्रहणीय"
+        ]
+      },
+      "amayika_prayoga": [
+        "Arsa",
+        "Grahani",
+        "Gulma",
+        "Anaha",
+        "Krmi",
+        "Kustha"
+      ],
+      "matra": [
+        "1–2 g in ksirapaka form, only after sodhana"
+      ],
+      "kalpa": [
+        "Bhallataka Rasayana",
+        "Amrta Bhallataka Leha",
+        "Sanjivani Vati"
+      ],
+      "source": "API Part I Vol II — Bhallataka (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "vidanga",
+      "name_sa": "विडङ्ग",
+      "name_hi": "वायविडंग",
+      "name_en": "False black pepper",
+      "botanical_name": "Embelia ribes Burm.f.",
+      "family": "Primulaceae",
+      "paryaya": [
+        "कृमिघ्न",
+        "जन्तुघ्न",
+        "अमोघा",
+        "चित्रतण्डुल"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "रूक्ष",
+        "लघु",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "कृमिनाशन",
+        "दीपन",
+        "अनुलोमन",
+        "वातकफापह"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "तृप्तिघ्न",
+          "कुष्ठघ्न",
+          "क्रिमिघ्न",
+          "शिरोविरेचनोपग"
+        ]
+      },
+      "amayika_prayoga": [
+        "Krmiroga",
+        "Adhmana",
+        "Sula",
+        "Udararoga"
+      ],
+      "matra": [
+        "Churna: 5–10 g"
+      ],
+      "kalpa": [
+        "Vidangarista",
+        "Vidanga Lauha",
+        "Vidangadi Lauha"
+      ],
+      "source": "API Part I Vol I — Vidanga (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "jatamansi",
+      "name_sa": "जटामांसी",
+      "name_hi": "बालछड़",
+      "name_en": "Spikenard",
+      "botanical_name": "Nardostachys jatamansi (D.Don) DC.",
+      "family": "Caprifoliaceae",
+      "paryaya": [
+        "मांसी",
+        "जटा",
+        "जटिला"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "त्रिदोषनुत्",
+        "मेध्य",
+        "वर्ण्य",
+        "निद्राजनन",
+        "कुष्ठघ्न"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "कन्द"
+      ],
+      "amayika_prayoga": [
+        "Manasaroga",
+        "Anidra",
+        "Kustha",
+        "Daha",
+        "Visarpa"
+      ],
+      "matra": [
+        "Churna: 2–3 g",
+        "Kvatha: 5–10 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Jatamamsyarka"
+      ],
+      "source": "API Part I Vol I — Jatamamsi (rhizome); paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "sarpagandha",
+      "name_sa": "सर्पगन्धा",
+      "name_hi": "सर्पगन्धा",
+      "name_en": "Indian snakeroot",
+      "botanical_name": "Rauvolfia serpentina (L.) Benth. ex Kurz",
+      "family": "Apocynaceae",
+      "paryaya": [
+        "नकुली",
+        "चन्द्रिका"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु"
+      ],
+      "guna": [
+        "रूक्ष",
+        "लघु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "मूत्रल",
+        "दीपन",
+        "निद्राप्रद",
+        "विषघ्न",
+        "हृदयावसादक"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "amayika_prayoga": [
+        "Anidra",
+        "Unmada",
+        "Apasmara",
+        "Bhrama",
+        "Raktavata (hypertension)",
+        "Manasaroga",
+        "Krmiroga"
+      ],
+      "matra": [
+        "Churna: 1–2 g"
+      ],
+      "kalpa": [
+        "Sarpagandhadi Curna",
+        "Sarpagandha Vati",
+        "Sarpagandha Ghana Vati"
+      ],
+      "source": "API Part I Vol V — Sarpagandha (root); paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "guggulu",
+      "name_sa": "गुग्गुलु",
+      "name_hi": "गुग्गुल",
+      "name_en": "Indian bdellium",
+      "botanical_name": "Commiphora wightii (Arn.) Bhandari",
+      "family": "Burseraceae",
+      "paryaya": [
+        "पुर",
+        "कौशिक",
+        "महिषाक्ष",
+        "पलङ्कषा"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "सर",
+        "विशद"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातबलासजित्",
+        "रसायन",
+        "वर्ण्य",
+        "बल्य",
+        "भग्नसन्धानकृत्",
+        "मेदोहर"
+      ],
+      "dosha_karma": "वातकफशामक",
+      "useful_part": [
+        "निर्यास"
+      ],
+      "amayika_prayoga": [
+        "Vatavyadhi",
+        "Amavata",
+        "Medoroga",
+        "Prameha",
+        "Granthi",
+        "Gandamala",
+        "Sopha",
+        "Kustha"
+      ],
+      "matra": [
+        "2–4 g (after sodhana)"
+      ],
+      "kalpa": [
+        "Yogaraja Guggulu",
+        "Kaisora Guggulu",
+        "Simhanada Guggulu",
+        "Candraprabha Vati"
+      ],
+      "source": "API Part I Vol I — Guggulu (exudate); paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "ashoka",
+      "name_sa": "अशोक",
+      "name_hi": "अशोक",
+      "name_en": "Ashoka tree",
+      "botanical_name": "Saraca asoca (Roxb.) Willd.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "कङ्केलि",
+        "हेमपुष्प",
+        "ताम्रपल्लव"
+      ],
+      "rasa": [
+        "कषाय",
+        "तिक्त"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "ग्राही",
+        "वर्ण्य",
+        "हृद्य",
+        "शोथहर",
+        "विषघ्न"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "त्वक्"
+      ],
+      "gana": {
+        "charaka": [
+          "वेदनास्थापन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Asrgdara",
+        "Apaci",
+        "Daha",
+        "Raktadosa",
+        "Sotha"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Asokarista",
+        "Asoka Ghrta"
+      ],
+      "source": "API Part I Vol I — Asoka (stem bark); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "lodhra",
+      "name_sa": "लोध्र",
+      "name_hi": "लोध",
+      "name_en": "Symplocos bark",
+      "botanical_name": "Symplocos racemosa Roxb.",
+      "family": "Symplocaceae",
+      "paryaya": [
+        "रोध्र",
+        "तिरीट",
+        "शाबरलोध्र"
+      ],
+      "rasa": [
+        "कषाय"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "कफपित्तनुत्",
+        "ग्राही",
+        "चक्षुष्य"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "त्वक्"
+      ],
+      "gana": {
+        "charaka": [
+          "सन्धानीय",
+          "पुरीषसंग्रहणीय",
+          "शोणितस्थापन"
+        ],
+        "sushruta": [
+          "लोध्रादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Raktapitta",
+        "Atisara",
+        "Sotha",
+        "Pradara",
+        "Netraroga"
+      ],
+      "matra": [
+        "Churna: 3–5 g",
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Lodhrasava",
+        "Pusyanuga Curna",
+        "Brhat Gangadhara Curna"
+      ],
+      "source": "API Part I Vol I — Lodhra (stem bark); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "ativisha",
+      "name_sa": "अतिविषा",
+      "name_hi": "अतीस",
+      "name_en": "Indian atees",
+      "botanical_name": "Aconitum heterophyllum Wall. ex Royle",
+      "family": "Ranunculaceae",
+      "paryaya": [
+        "अरुणा",
+        "घुणप्रिया",
+        "विषा"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "संग्राहिक",
+        "कफपित्तहर"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "कन्द (मूल)"
+      ],
+      "gana": {
+        "charaka": [
+          "लेखनीय",
+          "अर्शोघ्न"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Kasa",
+        "Chardi",
+        "Amatisara",
+        "Krmiroga"
+      ],
+      "matra": [
+        "Churna: 0.6–2 g"
+      ],
+      "kalpa": [
+        "Balacaturbhadrika Curna",
+        "Siva Gutika",
+        "Sudarsana Curna"
+      ],
+      "source": "API Part I Vol I — Ativisa (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "jyotishmati",
+      "name_sa": "ज्योतिष्मती",
+      "name_hi": "मालकंगनी",
+      "name_en": "Black oil plant",
+      "botanical_name": "Celastrus paniculatus Willd.",
+      "family": "Celastraceae",
+      "paryaya": [
+        "कटभी",
+        "पारावतपदी",
+        "पीततैला",
+        "कङ्गुनी"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "सर",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "वामक",
+        "विरेचक",
+        "शिरोविरेचनोपग",
+        "दीपन",
+        "मेध्य (प्रभाव)"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "बीज",
+        "तैल"
+      ],
+      "gana": {
+        "charaka": [
+          "शिरोविरेचनोपग"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vatavyadhi",
+        "Smrtidaurbalya",
+        "Svitra"
+      ],
+      "matra": [
+        "Seed: 1–2 g",
+        "Oil: 5–15 drops"
+      ],
+      "kalpa": [
+        "Jyotismati Taila",
+        "Smrtisagara Rasa"
+      ],
+      "source": "API Part I Vol II — Jyotismati (seed); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "mandukaparni",
+      "name_sa": "मण्डूकपर्णी",
+      "name_hi": "ब्राह्मी बूटी (गोटू कोला)",
+      "name_en": "Gotu kola",
+      "botanical_name": "Centella asiatica (L.) Urb.",
+      "family": "Apiaceae",
+      "paryaya": [
+        "मण्डूकी",
+        "त्वाष्ट्री",
+        "दिव्या",
+        "महौषधी"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय",
+        "मधुर",
+        "कटु"
+      ],
+      "guna": [
+        "लघु",
+        "सर"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "कफपित्तहर",
+        "हृद्य",
+        "मेध्य",
+        "स्वर्य",
+        "रसायन",
+        "वर्ण्य",
+        "स्मृतिप्रद"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "gana": {
+        "charaka": [
+          "वयःस्थापन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kustha",
+        "Raktapitta",
+        "Meha",
+        "Jvara",
+        "Svasa",
+        "Kasa",
+        "Pandu",
+        "Sotha"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Brahma Rasayana"
+      ],
+      "source": "API Part I Vol IV — Mandukaparni (whole plant); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "bhringaraja",
+      "name_sa": "भृङ्गराज",
+      "name_hi": "भांगरा",
+      "name_en": "False daisy",
+      "botanical_name": "Eclipta prostrata (L.) L.",
+      "family": "Asteraceae",
+      "paryaya": [
+        "मार्कव",
+        "केशराज",
+        "भृङ्ग"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "रूक्ष",
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "वातहर",
+        "कफहर",
+        "आमहर",
+        "बल्य",
+        "रसायन",
+        "केश्य",
+        "त्वच्य",
+        "दन्त्य",
+        "चक्षुष्य"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पञ्चाङ्ग"
+      ],
+      "amayika_prayoga": [
+        "Yakrdroga",
+        "Krmiroga",
+        "Sotha",
+        "Pandu",
+        "Svasa",
+        "Kasa",
+        "Sirahsula"
+      ],
+      "matra": [
+        "Svarasa: 3–6 ml",
+        "Kvatha: 12–36 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Bhrngaraja Taila",
+        "Bhrngamalakadi Taila",
+        "Bhrngarajasava"
+      ],
+      "source": "API Part I Vol II — Bhrngaraja (whole plant); API name Eclipta alba Hassk.; paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "ushira",
+      "name_sa": "उशीर",
+      "name_hi": "खस",
+      "name_en": "Vetiver",
+      "botanical_name": "Chrysopogon zizanioides (L.) Roberty",
+      "family": "Poaceae",
+      "paryaya": [
+        "वीरण",
+        "सेव्य",
+        "समगन्धक"
+      ],
+      "rasa": [
+        "तिक्त",
+        "मधुर"
+      ],
+      "guna": [
+        "लघु",
+        "स्निग्ध"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "वातघ्न",
+        "पित्तघ्न",
+        "देहक्लान्तिहर",
+        "पाचन",
+        "स्तम्भन"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "वर्ण्य",
+          "शुक्रशोधन",
+          "छर्दिनिग्रहण",
+          "दाहप्रशमन",
+          "अङ्गमर्दप्रशमन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Trsna",
+        "Mutrakrcchra",
+        "Vrana"
+      ],
+      "matra": [
+        "Churna: 3–6 g (for infusion)"
+      ],
+      "kalpa": [
+        "Usirasava",
+        "Sadanga Kvatha Curna"
+      ],
+      "source": "API Part I Vol III — Usira (root); API name Vetiveria zizanioides (L.) Nash; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "dhanyaka",
+      "name_sa": "धान्यक",
+      "name_hi": "धनिया",
+      "name_en": "Coriander",
+      "botanical_name": "Coriandrum sativum L.",
+      "family": "Apiaceae",
+      "paryaya": [
+        "धान्य",
+        "कुस्तुम्बुरु",
+        "छत्रधान्य",
+        "वितुन्नक"
+      ],
+      "rasa": [
+        "कटु",
+        "मधुर",
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "स्निग्ध"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "मधुर",
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "ग्राही",
+        "त्रिदोषनुत्",
+        "मूत्रल",
+        "चक्षुष्य",
+        "हृद्य"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "फल"
+      ],
+      "gana": {
+        "charaka": [
+          "तृष्णानिग्रहण",
+          "शीतप्रशमन"
+        ],
+        "sushruta": [
+          "गुडूच्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Jvara",
+        "Trsna",
+        "Chardi",
+        "Daha",
+        "Ajirna",
+        "Atisara"
+      ],
+      "matra": [
+        "Churna: 1–3 g"
+      ],
+      "kalpa": [
+        "Dhanyapancaka Kvatha Curna"
+      ],
+      "source": "API Part I Vol I — Dhanyaka (fruit); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "aragvadha",
+      "name_sa": "आरग्वध",
+      "name_hi": "अमलतास",
+      "name_en": "Golden shower",
+      "botanical_name": "Cassia fistula L.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "राजवृक्ष",
+        "शम्याक",
+        "चतुरङ्गुल",
+        "कृतमाल",
+        "व्याधिघात"
+      ],
+      "rasa": [
+        "मधुर",
+        "तिक्त"
+      ],
+      "guna": [
+        "गुरु"
+      ],
+      "virya": "शीत (भावप्रकाश) · उष्ण (API)",
+      "vipaka": "मधुर",
+      "karma": [
+        "रेचन (मृदुविरेचन)"
+      ],
+      "dosha_karma": "वातपित्तशामक (Bhavaprakasha)",
+      "useful_part": [
+        "फलमज्जा"
+      ],
+      "gana": {
+        "charaka": [
+          "कुष्ठघ्न"
+        ],
+        "sushruta": [
+          "आरग्वधादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vibandha",
+        "Udavarta",
+        "Gulma",
+        "Sula",
+        "Udararoga",
+        "Hrdroga",
+        "Prameha"
+      ],
+      "matra": [
+        "Fruit-pulp churna: 5–10 g"
+      ],
+      "kalpa": [
+        "Aragvadhadi Kvatha Curna"
+      ],
+      "source": "API Part I Vol I — Aragvadha (fruit pulp); stem bark Vol V; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "karanja",
+      "name_sa": "करञ्ज",
+      "name_hi": "करंज",
+      "name_en": "Indian beech",
+      "botanical_name": "Pongamia pinnata (L.) Pierre",
+      "family": "Fabaceae",
+      "paryaya": [
+        "नक्तमाल",
+        "करज",
+        "चिरबिल्व"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "कफवातघ्न",
+        "कृमिजित्",
+        "कुष्ठघ्न",
+        "व्रणशोधन"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "बीज",
+        "त्वक्",
+        "पत्र"
+      ],
+      "gana": {
+        "charaka": [
+          "कण्डूघ्न"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vrana",
+        "Krmi",
+        "Kustha"
+      ],
+      "matra": [
+        "Seed churna: 0.25 g",
+        "Kvatha: 5–10 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Aragvadhadi Kvatha Curna",
+        "Pathyadi Lepa"
+      ],
+      "source": "API Part I Vol I — Karanja (seed); bark, root, leaf in Vol II; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "apamarga",
+      "name_sa": "अपामार्ग",
+      "name_hi": "चिरचिटा",
+      "name_en": "Prickly chaff flower",
+      "botanical_name": "Achyranthes aspera L.",
+      "family": "Amaranthaceae",
+      "paryaya": [
+        "मयूरक",
+        "प्रत्यक्पुष्पा",
+        "खरमञ्जरी",
+        "शिखरी"
+      ],
+      "rasa": [
+        "कटु",
+        "तिक्त"
+      ],
+      "guna": [
+        "तीक्ष्ण",
+        "सर"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "कफहर",
+        "वातहर",
+        "मेदोहर",
+        "छेदन",
+        "दीपन",
+        "पाचन",
+        "वामक",
+        "शिरोविरेचन"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पञ्चाङ्ग",
+        "मूल",
+        "बीज"
+      ],
+      "gana": {
+        "charaka": [
+          "शिरोविरेचनोपग"
+        ]
+      },
+      "amayika_prayoga": [
+        "Sula",
+        "Udararoga",
+        "Apaci",
+        "Arsa",
+        "Kandu",
+        "Medoroga"
+      ],
+      "matra": [
+        "Kvatha: 20–50 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Apamarga Ksara",
+        "Apamarga Ksara Taila",
+        "Abhaya Lavana"
+      ],
+      "source": "API Part I Vol II — Apamarga (whole plant); root Vol III; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "rasna",
+      "name_sa": "रास्ना",
+      "name_hi": "रास्ना",
+      "name_en": "Rasna",
+      "botanical_name": "Pluchea lanceolata (DC.) C.B.Clarke",
+      "family": "Asteraceae",
+      "paryaya": [
+        "सुवहा",
+        "सुगन्धा",
+        "युक्ता"
+      ],
+      "rasa": [
+        "तिक्त"
+      ],
+      "guna": [
+        "गुरु"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "कफवातहर",
+        "आमपाचन"
+      ],
+      "dosha_karma": "कफवातशामक",
+      "useful_part": [
+        "पत्र"
+      ],
+      "gana": {
+        "charaka": [
+          "अनुवासनोपग"
+        ]
+      },
+      "amayika_prayoga": [
+        "Vatavyadhi",
+        "Amavata",
+        "Vatarakta",
+        "Sotha",
+        "Svasa",
+        "Kasa",
+        "Jvara"
+      ],
+      "matra": [
+        "Kvatha: 25–50 g"
+      ],
+      "kalpa": [
+        "Rasnadi Kvatha Curna",
+        "Rasnairandadi Kvatha Curna",
+        "Dasamularista"
+      ],
+      "source": "API Part I Vol III — Rasna (leaf), Pluchea lanceolata; Alpinia galanga is the southern source; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "vidari",
+      "name_sa": "विदारी",
+      "name_hi": "बिदारीकन्द",
+      "name_en": "Indian kudzu",
+      "botanical_name": "Pueraria tuberosa (Willd.) DC.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "विदारिका",
+        "भूमिकूष्माण्ड",
+        "स्वादुकन्दा"
+      ],
+      "rasa": [
+        "मधुर"
+      ],
+      "guna": [
+        "स्निग्ध",
+        "गुरु"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "वातहर",
+        "पित्तहर",
+        "स्तन्यद",
+        "शुक्रल",
+        "मूत्रल",
+        "जीवनीय",
+        "बृंहणीय",
+        "बल्य"
+      ],
+      "dosha_karma": "वातपित्तशामक",
+      "useful_part": [
+        "कन्द"
+      ],
+      "gana": {
+        "charaka": [
+          "कण्ठ्य",
+          "स्नेहोपग"
+        ],
+        "sushruta": [
+          "वल्ली पञ्चमूल"
+        ]
+      },
+      "amayika_prayoga": [
+        "Daha",
+        "Raktapitta",
+        "Angamarda",
+        "Daurbalya",
+        "Sosa"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Vidaryadi Kvatha Curna",
+        "Vidaryadi Ghrta"
+      ],
+      "source": "API Part I Vol II — Vidari (tuberous root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "chandana",
+      "name_sa": "श्वेतचन्दन",
+      "name_hi": "चन्दन",
+      "name_en": "Sandalwood",
+      "botanical_name": "Santalum album L.",
+      "family": "Santalaceae",
+      "paryaya": [
+        "श्रीखण्ड",
+        "मलयज",
+        "भद्रश्री"
+      ],
+      "rasa": [
+        "तिक्त",
+        "मधुर"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "पित्तहर",
+        "कफहर",
+        "दाहप्रशमन",
+        "वर्ण्य",
+        "हृद्य",
+        "तृष्णाहर",
+        "विषघ्न"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "सारकाष्ठ"
+      ],
+      "gana": {
+        "charaka": [
+          "वर्ण्य",
+          "कण्डूघ्न",
+          "विषघ्न",
+          "तृष्णानिग्रहण",
+          "दाहप्रशमन",
+          "अङ्गमर्दप्रशमन"
+        ],
+        "sushruta": [
+          "गुडूच्यादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Daha",
+        "Raktapitta",
+        "Trsna",
+        "Pradara",
+        "Raktatisara",
+        "Mutraghata",
+        "Bhrama"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Candanasava",
+        "Candanadi Curna",
+        "Candanadi Taila",
+        "Arimedadi Taila"
+      ],
+      "source": "API Part I Vol III — Svetacandana (heartwood); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "hingu",
+      "name_sa": "हिङ्गु",
+      "name_hi": "हींग",
+      "name_en": "Asafoetida",
+      "botanical_name": "Ferula assa-foetida L.",
+      "family": "Apiaceae",
+      "paryaya": [
+        "रामठ",
+        "सहस्रवेधी",
+        "जतुक",
+        "बाह्लीक"
+      ],
+      "rasa": [
+        "कटु"
+      ],
+      "guna": [
+        "तीक्ष्ण"
+      ],
+      "virya": "उष्ण",
+      "vipaka": "कटु",
+      "karma": [
+        "रुच्य",
+        "दीपन",
+        "पाचन",
+        "अनुलोमन",
+        "कृमिघ्न",
+        "हृद्य"
+      ],
+      "dosha_karma": "वातकफशामक",
+      "useful_part": [
+        "निर्यास"
+      ],
+      "gana": {
+        "charaka": [
+          "दीपनीय",
+          "संज्ञास्थापन"
+        ]
+      },
+      "amayika_prayoga": [
+        "Agnimandya",
+        "Adhmana",
+        "Anaha",
+        "Gulma",
+        "Sula",
+        "Udararoga",
+        "Krmiroga"
+      ],
+      "matra": [
+        "125–500 mg (after sodhana)"
+      ],
+      "kalpa": [
+        "Hingvastaka Curna",
+        "Hingvadi Curna",
+        "Hinguvacadi Curna"
+      ],
+      "source": "API Part I Vol I — Hingu (oleo-gum-resin); API name Ferula foetida Regel; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya)",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "ela",
+      "name_sa": "एला (सूक्ष्मैला)",
+      "name_hi": "छोटी इलायची",
+      "name_en": "Cardamom",
+      "botanical_name": "Elettaria cardamomum (L.) Maton",
+      "family": "Zingiberaceae",
+      "paryaya": [
+        "त्रुटि",
+        "सूक्ष्मैला",
+        "बहुला"
+      ],
+      "rasa": [
+        "कटु",
+        "मधुर"
+      ],
+      "guna": [
+        "लघु"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "रोचन",
+        "दीपन",
+        "अनुलोमन",
+        "हृद्य",
+        "मूत्रल"
+      ],
+      "dosha_karma": "वातकफशामक",
+      "useful_part": [
+        "बीज"
+      ],
+      "gana": {
+        "charaka": [
+          "विषघ्न",
+          "श्वासहर",
+          "अङ्गमर्दप्रशमन"
+        ],
+        "sushruta": [
+          "एलादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kasa",
+        "Svasa",
+        "Aruci",
+        "Chardi",
+        "Mutrakrcchra"
+      ],
+      "matra": [
+        "Churna: 250–500 mg"
+      ],
+      "kalpa": [
+        "Eladi Curna",
+        "Eladi Modaka",
+        "Sitopaladi Curna"
+      ],
+      "source": "API Part I Vol I — Suksmaila (seed); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "lavanga",
+      "name_sa": "लवङ्ग",
+      "name_hi": "लौंग",
+      "name_en": "Clove",
+      "botanical_name": "Syzygium aromaticum (L.) Merr. & L.M.Perry",
+      "family": "Myrtaceae",
+      "paryaya": [
+        "देवकुसुम",
+        "श्रीसंज्ञ",
+        "श्रीप्रसून"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कटु"
+      ],
+      "guna": [
+        "लघु",
+        "तीक्ष्ण"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "दीपन",
+        "पाचन",
+        "रुच्य",
+        "कफपित्तशामक",
+        "शूलहर",
+        "कासहर"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "पुष्पकलिका"
+      ],
+      "amayika_prayoga": [
+        "Kasa",
+        "Svasa",
+        "Hikka",
+        "Ksaya",
+        "Adhmana",
+        "Trsna",
+        "Chardi",
+        "Amlapitta"
+      ],
+      "matra": [
+        "Churna: 0.5–2 g"
+      ],
+      "kalpa": [
+        "Lavangadi Vati",
+        "Lavangadi Curna"
+      ],
+      "source": "API Part I Vol I — Lavanga (flower bud); paryaya per Bhavaprakasha Nighantu / API",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "khadira",
+      "name_sa": "खदिर",
+      "name_hi": "कत्था / खैर",
+      "name_en": "Cutch tree",
+      "botanical_name": "Senegalia catechu (L.f.) P.J.H.Hurter & Mabb.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "गायत्री",
+        "बालपत्र",
+        "रक्तसार",
+        "दन्तधावन"
+      ],
+      "rasa": [
+        "तिक्त",
+        "कषाय"
+      ],
+      "guna": [
+        "लघु",
+        "रूक्ष"
+      ],
+      "virya": "शीत",
+      "vipaka": "कटु",
+      "karma": [
+        "कफपित्तहर",
+        "रक्तशोधक",
+        "कुष्ठघ्न",
+        "मेदोहर",
+        "कृमिघ्न",
+        "दन्त्य"
+      ],
+      "dosha_karma": "कफपित्तशामक",
+      "useful_part": [
+        "सारकाष्ठ"
+      ],
+      "gana": {
+        "charaka": [
+          "कुष्ठघ्न",
+          "उदर्दप्रशमन"
+        ],
+        "sushruta": [
+          "सालसारादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Kustha",
+        "Vrana",
+        "Sotha",
+        "Prameha"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Khadirarista",
+        "Khadiradi Gutika",
+        "Arimedadi Taila"
+      ],
+      "source": "API Part I Vol I — Khadira (heartwood); API name Acacia catechu (L.f.) Willd.; paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "sariva",
+      "name_sa": "सारिवा (श्वेत)",
+      "name_hi": "अनन्तमूल",
+      "name_en": "Indian sarsaparilla",
+      "botanical_name": "Hemidesmus indicus (L.) R.Br. ex Schult.",
+      "family": "Apocynaceae",
+      "paryaya": [
+        "अनन्ता",
+        "गोपसुता",
+        "गोपी"
+      ],
+      "rasa": [
+        "मधुर"
+      ],
+      "guna": [
+        "स्निग्ध",
+        "गुरु"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "त्रिदोषनाशन",
+        "दीपन",
+        "रक्तशोधक",
+        "आमनाशन",
+        "विषघ्न",
+        "ज्वरहर"
+      ],
+      "dosha_karma": "त्रिदोषशामक",
+      "useful_part": [
+        "मूल"
+      ],
+      "gana": {
+        "charaka": [
+          "वर्ण्य",
+          "स्तन्यशोधन",
+          "ज्वरहर",
+          "दाहप्रशमन"
+        ],
+        "sushruta": [
+          "वल्ली पञ्चमूल",
+          "सारिवादि"
+        ]
+      },
+      "amayika_prayoga": [
+        "Raktavikara",
+        "Kustha",
+        "Kandu",
+        "Jvara",
+        "Aruci",
+        "Agnimandya",
+        "Atisara",
+        "Kasa"
+      ],
+      "matra": [
+        "Kvatha: 20–30 g of drug for decoction"
+      ],
+      "kalpa": [
+        "Sarivadyasava"
+      ],
+      "source": "API Part I Vol I — Sveta Sariva (root); paryaya per Bhavaprakasha Nighantu / API; Charaka gana from Ch. Su. 4 (mahakashaya); Sushruta gana from Su. Su. 38",
+      "review_status": "needs_expert_review"
+    },
+    {
+      "dravya_id": "kapikacchu",
+      "name_sa": "कपिकच्छु",
+      "name_hi": "कौंच",
+      "name_en": "Velvet bean",
+      "botanical_name": "Mucuna pruriens (L.) DC.",
+      "family": "Fabaceae",
+      "paryaya": [
+        "आत्मगुप्ता",
+        "मर्कटी",
+        "कण्डुरा"
+      ],
+      "rasa": [
+        "मधुर",
+        "तिक्त"
+      ],
+      "guna": [
+        "गुरु",
+        "स्निग्ध"
+      ],
+      "virya": "शीत",
+      "vipaka": "मधुर",
+      "karma": [
+        "वातशमन",
+        "वृष्य",
+        "बृंहण",
+        "बल्य"
+      ],
+      "dosha_karma": "वातपित्तशामक",
+      "useful_part": [
+        "बीज",
+        "मूल"
+      ],
+      "amayika_prayoga": [
+        "Vatavyadhi",
+        "Kampavata",
+        "Klaibya",
+        "Daurbalya",
+        "Raktapitta"
+      ],
+      "matra": [
+        "Churna: 3–6 g"
+      ],
+      "kalpa": [
+        "Brhat Masa Taila"
+      ],
+      "source": "API Part I Vol III — Atmagupta (seed); API name Mucuna prurita Hook.; paryaya per Bhavaprakasha Nighantu / API",
       "review_status": "needs_expert_review"
     }
   ]

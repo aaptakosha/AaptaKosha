@@ -407,7 +407,7 @@ th { background: var(--neem-soft); }
 .dravya-name { color: var(--forest); font-family: var(--font-text); margin: 0; }
 .botanical { margin: 0 0 8px; }
 .props { display: grid; gap: 4px; margin: 0 0 8px; }
-.props div { display: grid; grid-template-columns: 80px 1fr; gap: 8px; }
+.props div { display: grid; grid-template-columns: 110px 1fr; gap: 8px; }
 .props dt { font-weight: 700; color: var(--turmeric-text); } .props dd { margin: 0; }
 
 /* dashboard */

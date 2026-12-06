@@ -347,6 +347,20 @@ export const Dravya = z.strictObject({
   vipaka: Str,
   karma: z.array(Str).min(1),
   useful_part: z.array(Str).optional(),
+  /** पर्याय (Sanskrit synonyms) */
+  paryaya: z.array(Str).min(1),
+  /** classical gana membership, e.g. Charaka mahakashaya (Ch. Su. 4) and Sushruta gana (Su. Su. 38) */
+  gana: z.strictObject({ charaka: z.array(Str).min(1).optional(), sushruta: z.array(Str).min(1).optional() }).optional(),
+  /** दोषकर्म, e.g. "कफपित्तशामक" */
+  dosha_karma: Str,
+  /** आमयिक प्रयोग (main indications) */
+  amayika_prayoga: z.array(Str).min(1),
+  /** मात्रा by form, e.g. "Churna: 3–6 g" */
+  matra: z.array(Str).min(1),
+  /** important kalpa / yoga */
+  kalpa: z.array(Str).min(1),
+  /** reference the card was compiled from, e.g. "API Part I Vol I — Guduci (stem)" */
+  source: Str,
   review_status: ReviewStatus,
   reviewed_by: Str.optional(),
 });

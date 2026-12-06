@@ -181,7 +181,13 @@ for (const [cid, doc] of loaded) {
       if (c.source_ref && !ids.has(c.source_ref)) err(`${c.card_id}: unknown source_ref ${c.source_ref}`);
     }
   }
-  if (doc.kind === "dravya_set") for (const d of doc.items) claim(`${cid}.${d.dravya_id}`, cid);
+  if (doc.kind === "dravya_set")
+    for (const d of doc.items) {
+      claim(`${cid}.${d.dravya_id}`, cid);
+      // Every card names the reference it was compiled from; unreviewed sets must not mark cards reviewed.
+      if (!/API|Bhavaprakasha|Pharmacopoeia/.test(d.source)) err(`${cid}.${d.dravya_id}: source must cite API / Bhavaprakasha Nighantu`);
+      if (doc.review_status === "needs_expert_review" && d.review_status === "reviewed" && !d.reviewed_by) err(`${cid}.${d.dravya_id}: reviewed without reviewed_by`);
+    }
   if (doc.kind === "curriculum") for (const id of linkedContentIds(doc as Curriculum)) if (!ids.has(id)) err(`${cid}: links unknown ${id}`);
   if (doc.kind === "daily_shloka_set") {
     for (const it of doc.items) {

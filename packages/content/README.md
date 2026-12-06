@@ -13,7 +13,7 @@ Every entry has a `content_id`, a `kind` and a `path`.
 | `flashcard_deck` | `data/flashcards/` | Question/answer cards (Kriya Sharir, Sharangadhara study prompts). |
 | `study_note` | `data/notes/` | Markdown notes (Padartha Vijnanam, Sanskrit, Kriya Sharir…) kept byte-for-byte in `body_md`. |
 | `study_module` | `data/modules/` | Structured Kriya Sharir chapter (tables, quick revision, exam zone). |
-| `dravya_set` | `data/dravya/` | **Starter** herb cards — `review_status: needs_expert_review`. |
+| `dravya_set` | `data/dravya/` | 65 dravya cards (paryaya, rasa-panchaka, dosha karma, gana, indications, dose, kalpa) compiled from API Part I + Bhavaprakasha Nighantu — `review_status: needs_expert_review`. |
 | `daily_shloka_set` | `data/daily/` | Rotation used for "shloka of the day". |
 
 `data/provenance/` keeps legacy fields that are not shown in the apps (quality
