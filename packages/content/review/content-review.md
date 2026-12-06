@@ -226,3 +226,14 @@ summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked 
 ## Kriya Sharir notes (Dec 2026)
 - `note.kriya-sharir.02`…`09` (8 notes: Tridosha; Vata-Pitta-Kapha five types; Dosha vriddhi-kshaya + Kriyakala; Prakriti; Ahara + Agni; Sapta dhatu; Ojas; Mala) are AaptaKosha editorial, AI-drafted, Hindi-first — expert review pending. No Sanskrit verses quoted; read the verses in the source texts.
 - Check especially: dosha guna lists and subtype seats (ranjaka pitta seat differs by text), vriddhi-kshaya lakshana (note 04), dhatu upadhatu/mala table (note 07), ojas quantity (para 8 bindu / apara ardha anjali per Chakrapani) and the three ojas-vikriti stages (note 08), all modern correlations (editorial, not classical).
+
+## Sarangadhara Purva Khanda — Hindi anuvad (Dec 2026)
+- Per-verse Hindi anuvad added for Purva 1 (62 incl. heading), 2 (50), 4 (35) and 6 (28 = all verses in the file) — 175 verses; plus 75 "अध्ययन-टिप्पणी". All AaptaKosha editorial, AI-drafted from the Sanskrit — expert review pending. Not Āḍhamalla's Dīpikā, Kāśīrāma's Gūḍhārthadīpikā or any other classical ṭīkā.
+- Completeness set to `full` for Purva 1, 2, 4 (every verse has anuvad; colophon/printed ending confirmed by the listed witnesses). Purva 6 stays `partial` (witness has only vv 1-28 of ~78).
+- Purva 3 and 5 have no Sanskrit in the data (outline only) — no anuvad possible until the mūla is sourced.
+- Doubtful readings, translated in the standard sense and flagged `reading_doubtful_see_review`:
+  - 1.31 `द्विसहस्त्रं` → द्विसहस्रं; 1.33 `गुज्जाऽदिमान` → गुञ्जादिमान।
+  - 2.23 rasa-bhūta line garbled (`धराम्बुक्ष्मानलजलज्वलनैनाकाशमारुतैः। वावग्नि…`) — translated per the standard pairs; 2.43 `च्चयमेव` unclear (स्वयमेव?) and the praśama seasons need checking; 2.48 `जीर्यत्यत्रे` → जीर्यत्यन्ने। Note 2.25-27 lack the snigdha/rūkṣa lines.
+  - 4.16 `मज्जामलानि` split as मज्जा + आमलानि; 4.25/4.26 share one pāda (probably one verse split); 4.28 `तद्विद् रूक्षणम्` → तद्धि रूक्षणम्; 4.34 "जल पर तेल की भाँति" is normally the āśukārī lakṣaṇa.
+  - 6.2 `कोष्ठवह्विना` → कोष्ठवह्निना; 6.5 `मन्दबह्नि` → मन्दवह्नि।
+- Modern unit equivalents in notes (e.g. karṣa ≈ 12 g) are indicative only; confirm against the Ayurvedic Pharmacopoeia of India.
