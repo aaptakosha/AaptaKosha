@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Duo } from "@/components/bi";
 import { notFound } from "next/navigation";
 import { questionPool, subjectName } from "@aaptakosha/core";
 import { T } from "@/components/providers";
@@ -28,7 +29,7 @@ export default async function SubjectPractice({ params }: Params) {
   return (
     <div className="stack">
       <nav className="crumbs"><Link href="/practice"><T k="practice_title" /></Link></nav>
-      <h1>{subjectName(subject, "hi")} <span className="muted">· {subjectName(subject, "en")}</span></h1>
+      <h1><Duo hi={subjectName(subject, "hi")} en={subjectName(subject, "en")} /></h1>
       <p className="muted">{questions.length} <T k="questions" /></p>
       <Quiz questions={questions} hints={await hintsFor(questions)} mode="practice" subjectIds={[subject]} />
     </div>

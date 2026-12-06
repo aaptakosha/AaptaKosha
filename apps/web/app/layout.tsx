@@ -29,8 +29,8 @@ export const metadata: Metadata = {
     title: DEFAULT_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
-    locale: "hi_IN",
-    alternateLocale: ["en_IN"],
+    locale: "en_IN",
+    alternateLocale: ["hi_IN"],
   },
   twitter: { card: "summary_large_image", title: DEFAULT_TITLE, description: SITE_DESCRIPTION },
 };
@@ -52,18 +52,25 @@ const jsonLd = {
       "@id": `${SITE_URL}/#website`,
       name: SITE_NAME,
       url: SITE_URL,
-      inLanguage: ["hi", "en"],
+      inLanguage: ["en", "hi"],
       publisher: { "@id": `${SITE_URL}/#organization` },
       sameAs,
     },
   ],
 };
 
+// Runs before first paint: if the visitor chose Hindi earlier, mark <html> so the English
+// server HTML stays hidden until React applies Hindi (CSS reveals it anyway after 1.5s).
+const LOCALE_BOOT = `try{if(localStorage.getItem("aaptakosha:locale")==="hi"){var d=document.documentElement;d.lang="hi";d.classList.add("locale-pending")}}catch(e){}`;
+
 export const viewport: Viewport = { themeColor: "#1F5A43", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="hi" className={`${mukta.variable} ${notoSerif.variable} ${tiro.variable}`}>
+    <html lang="en" className={`${mukta.variable} ${notoSerif.variable} ${tiro.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: LOCALE_BOOT }} />
+      </head>
       <body>
         <script
           type="application/ld+json"

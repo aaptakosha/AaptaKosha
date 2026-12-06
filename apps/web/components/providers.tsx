@@ -4,10 +4,9 @@
  * data. Learner data is local-first (localStorage, one key per account; see
  * core local-store.ts) and synced to Supabase when signed in.
  */
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
 import {
-  DEFAULT_LOCALE,
   clearLocalData,
   deleteMyAccount,
   emptyUserData,
@@ -27,7 +26,20 @@ import {
 } from "@aaptakosha/core";
 import { getSupabase } from "@/lib/supabase";
 
-const LOCALE_KEY = "aaptakosha:locale";
+/** Shared with the inline script in layout.tsx that hides the page until a saved Hindi choice is applied. */
+export const LOCALE_KEY = "aaptakosha:locale";
+/** The website opens in English for first-time visitors; Hindi only after they switch (saved per device). */
+export const WEB_DEFAULT_LOCALE: Locale = "en";
+const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
+function readStoredLocale(): Locale | null {
+  try {
+    const v = localStorage.getItem(LOCALE_KEY);
+    return isLocale(v) ? v : null;
+  } catch {
+    return null;
+  }
+}
 const SYNC_DELAY_MS = 4000;
 
 const browserStore: KeyValueStore = {
@@ -60,7 +72,9 @@ const DataContext = createContext<DataCtx | null>(null);
 type Owned = { owner: string | null; data: UserData; ready: boolean };
 
 export function Providers({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(DEFAULT_LOCALE);
+  // Server HTML is always English; a saved choice is applied before the first paint after hydration.
+  const [locale, setLocaleState] = useState<Locale>(WEB_DEFAULT_LOCALE);
+  const [localeReady, setLocaleReady] = useState(false);
   const [owned, setOwned] = useState<Owned>({ owner: null, data: emptyUserData(), ready: false });
   const [session, setSession] = useState<Session | null>(null);
   const [authReady, setAuthReady] = useState(false);
@@ -72,14 +86,17 @@ export function Providers({ children }: { children: ReactNode }) {
   const supabase = getSupabase();
   const uid = session?.user.id ?? null;
 
-  useEffect(() => {
-    const stored = localStorage.getItem(LOCALE_KEY);
-    if (isLocale(stored)) setLocaleState(stored);
+  useIsoLayoutEffect(() => {
+    const stored = readStoredLocale();
+    if (stored) setLocaleState(stored);
+    setLocaleReady(true);
   }, []);
 
-  useEffect(() => {
+  useIsoLayoutEffect(() => {
+    if (!localeReady) return;
     document.documentElement.lang = locale;
-  }, [locale]);
+    document.documentElement.classList.remove("locale-pending");
+  }, [locale, localeReady]);
 
   useEffect(() => {
     if (!supabase) {
@@ -189,7 +206,11 @@ export function Providers({ children }: { children: ReactNode }) {
 
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l);
-    localStorage.setItem(LOCALE_KEY, l);
+    try {
+      localStorage.setItem(LOCALE_KEY, l);
+    } catch {
+      /* private mode: the choice lasts for this visit only */
+    }
   }, []);
 
   const localeValue = useMemo<LocaleCtx>(() => ({ locale, setLocale, t: (k) => translate(locale, k) }), [locale, setLocale]);

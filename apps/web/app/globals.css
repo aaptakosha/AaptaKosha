@@ -536,3 +536,7 @@ th { background: var(--neem-soft); }
   .leaf::before, .leaf::after { display: none; }
   .seg-btn.on { outline: 2px solid; }
 }
+
+/* Saved Hindi choice: hide the English server HTML until React applies Hindi; reveal anyway after 1.5s. */
+html.locale-pending body { visibility: hidden; animation: locale-reveal 0s linear 1.5s forwards; }
+@keyframes locale-reveal { to { visibility: visible; } }

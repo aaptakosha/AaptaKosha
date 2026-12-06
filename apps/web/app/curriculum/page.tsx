@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
 import { subjectStats } from "@aaptakosha/core";
 import { T } from "@/components/providers";
@@ -13,7 +14,7 @@ export default async function CurriculumPage() {
       <h1><T k="curriculum_title" /></h1>
       {curricula.map((c) => (
         <section key={c.content_id} id={`year-${c.year}`} className="card year-section">
-          <h2>{c.title_hi} <span className="muted">· {c.title_en}</span></h2>
+          <h2><Duo hi={c.title_hi} en={c.title_en} /></h2>
           <p className="muted small">NCISM {c.version}</p>
           <ul className="subject-list">
             {c.subjects.map((s) => {
@@ -22,8 +23,8 @@ export default async function CurriculumPage() {
                 <li key={s.subject_id}>
                   <Link href={`/curriculum/${c.year}/${s.subject_id}`} className="subject-link">
                     <span>
-                      <b>{s.name_hi ?? s.name_en}</b>
-                      <span className="muted small"> · {s.name_en} · {s.subject_id}</span>
+                      <b><Bi hi={s.name_hi ?? s.name_en} en={s.name_en} /></b>
+                      <span className="muted small">{s.name_hi && <> · <Bi hi={s.name_en} en={s.name_hi} /></>} · {s.subject_id}</span>
                     </span>
                     <span className="muted small">
                       {st.topics} <T k="topics" />{st.linked ? <> · {st.linked} <T k="linked_content" /></> : null}

@@ -16,7 +16,7 @@ export default function RoadmapPage() {
   return (
     <div className="stack roadmap-page">
       <header className="page-head">
-        <p className="eyebrow">Roadmap</p>
+        <p className="eyebrow"><Bi hi="रोडमैप" en="Roadmap" /></p>
         <h1><Bi hi="आगामी सुविधाएँ" en="What's coming" /></h1>
         <p className="lead muted">
           <Bi

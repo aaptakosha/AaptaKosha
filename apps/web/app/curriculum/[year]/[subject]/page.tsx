@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Bi } from "@/components/bi";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { CurriculumNode } from "@aaptakosha/core";
@@ -52,8 +53,8 @@ export default async function SubjectPage({ params }: Params) {
   return (
     <div className="stack">
       <nav className="crumbs"><Link href="/curriculum"><T k="curriculum_title" /></Link> › {c.title_en}</nav>
-      <h1>{s.name_hi ?? s.name_en}</h1>
-      <p className="muted">{s.name_en} · {s.subject_id}</p>
+      <h1><Bi hi={s.name_hi ?? s.name_en} en={s.name_en} /></h1>
+      <p className="muted">{s.name_hi && <><Bi hi={s.name_en} en={s.name_hi} /> · </>}{s.subject_id}</p>
       <section className="card">
         <ul className="tree">{s.nodes.map((n) => <Node key={n.node_id} n={n} />)}</ul>
         {s.nodes.length === 0 && <p className="muted"><T k="no_content_yet" /></p>}

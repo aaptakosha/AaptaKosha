@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
 import { subjectName } from "@aaptakosha/core";
 import { T } from "@/components/providers";
@@ -23,14 +24,14 @@ export default function PracticePage() {
           <ul className="list">
             {subjects.map((s) => (
               <li key={s}>
-                <Link href={`/practice/subject/${s}`}>{subjectName(s, "hi")} <span className="muted small">· {subjectName(s, "en")}</span></Link>
+                <Link href={`/practice/subject/${s}`}><Duo hi={subjectName(s, "hi")} en={subjectName(s, "en")} subClassName="muted small" /></Link>
               </li>
             ))}
           </ul>
         </div>
       </section>
       <section className="card">
-        <h2 className="section-title">Chapter tests</h2>
+        <h2 className="section-title"><Bi hi="अध्याय टेस्ट" en="Chapter tests" /></h2>
         <ul className="list">
           {assessments.map((a) => (
             <li key={a.content_id}>

@@ -107,8 +107,13 @@ export default async function HomePage() {
       <section className="hero-split">
         <div className="hero-copy">
           <p className="eyebrow"><Bi hi="बी.ए.एम.एस. विद्यार्थियों के लिए" en="For BAMS students" /></p>
-          <h1 className="hero-title" lang="hi">हर दिन एक श्लोक। <span className="hero-accent">हर श्लोक याद।</span></h1>
-          <p className="hero-en" lang="en">One shloka a day. Remembered for good.</p>
+          <h1 className="hero-title">
+            <Bi
+              hi={<>हर दिन एक श्लोक। <span className="hero-accent">हर श्लोक याद।</span></>}
+              en={<>One shloka a day. <span className="hero-accent">Remembered for good.</span></>}
+            />
+          </h1>
+          <p className="hero-en"><Bi hi="One shloka a day. Remembered for good." en="हर दिन एक श्लोक। हर श्लोक याद।" /></p>
           <p className="hero-sub">
             <Bi
               hi="चरक से शार्ङ्गधर तक — हिन्दी अनुवाद, MCQ और स्मार्ट पुनरावृत्ति के साथ, NCISM बी.ए.एम.एस. पाठ्यक्रम पर आधारित। निःशुल्क।"
@@ -125,7 +130,7 @@ export default async function HomePage() {
       </section>
 
       <section className="band" aria-labelledby="h-features">
-        <h2 id="h-features" className="band-title"><span lang="sa">पठन · अभ्यास · स्मरण</span> <span className="band-sub">Read · Practise · Remember</span></h2>
+        <h2 id="h-features" className="band-title"><Bi hi="पठन · अभ्यास · स्मरण" en="Read · Practise · Remember" /> <span className="band-sub"><Bi hi="Read · Practise · Remember" en="पठन · अभ्यास · स्मरण" /></span></h2>
         <ul className="feature-strip">
           {FEATURES.map((f) => (
             <li key={f.href} className={`feature ${f.tone}`}>
@@ -151,8 +156,8 @@ export default async function HomePage() {
             <li key={c.content_id}>
               <Link href={`/curriculum#year-${c.year}`} className={`year-card year-${c.year}`}>
                 <span className="year-no" aria-hidden>{c.year}</span>
-                <span className="year-name" lang="hi">{c.title_hi}</span>
-                <span className="year-en" lang="en">{c.title_en}</span>
+                <span className="year-name"><Bi hi={c.title_hi} en={c.title_en} /></span>
+                <span className="year-en"><Bi hi={c.title_en} en={c.title_hi} /></span>
                 <span className="year-subjects">{c.subjects.length} <Bi hi="विषय" en="subjects" /></span>
               </Link>
             </li>
