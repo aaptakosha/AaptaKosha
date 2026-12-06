@@ -123,6 +123,7 @@ await rejects(() => asAdmin("delete from public.feedback"), "deleting feedback")
 // Account deletion: only the signed-in caller's own data goes; feedback is anonymised.
 await as(B, `insert into public.notes (content_id, body) values ('charaka.sutra.01', 'B note')`);
 await as(A, `insert into public.feedback (user_id, message, email) values ('${A}', 'reply to me', 'a@example.com')`);
+await as(A, `insert into public.app_errors (user_id, platform, message) values ('${A}', 'android', 'boom')`);
 await rejects(() => asAnon("select public.delete_my_account()"), "anonymous delete_my_account()");
 await as(A, "select public.delete_my_account()");
 for (const t of ["notes", "bookmarks", "progress", "flashcard_reviews", "quiz_attempts", "study_days", "streaks"]) {
@@ -134,5 +135,29 @@ assert.equal((await one(`select count(*)::int as n from auth.users where id = '$
 assert.equal((await one(`select count(*)::int as n from public.notes where user_id = '${B}'`)).n, 1, "other users' data untouched");
 assert.equal((await one("select count(*)::int as n from public.feedback where message in ('typo', 'reply to me') and user_id is null and email is null")).n, 2, "feedback kept but anonymised");
 assert.equal((await one("select count(*)::int as n from public.admins")).n, 1, "non-admin deletion leaves admins alone");
+
+assert.equal((await one("select count(*)::int as n from public.app_errors where message = 'boom' and user_id is null")).n, 1, "error reports kept but anonymised");
+
+// Error reports: anyone can send a bounded row; only admins read them.
+await asAnon(`insert into public.app_errors (platform, message, stack, page) values ('web', 'TypeError: x', 'at y', '/samhita')`);
+await rejects(() => asAnon(`insert into public.app_errors (platform, message) values ('ios', 'x')`), "unknown platform");
+await rejects(() => asAnon(`insert into public.app_errors (platform, message) values ('web', repeat('x', 1001))`), "error message over 1000 chars");
+await rejects(() => asAnon(`insert into public.app_errors (user_id, platform, message) values ('${B}', 'web', 'spoofed')`), "anonymous error with a user_id");
+await rejects(() => asAnon("select * from public.app_errors"), "anonymous error read");
+assert.equal((await as(B, "select count(*)::int as n from public.app_errors")).rows[0].n, 0, "non-admin sees no error reports");
+assert.equal((await asAdmin("select count(*)::int as n from public.app_errors")).rows[0].n, 2, "admin reads error reports");
+
+// Rate limits: 5 feedback per signed-in user per 10 minutes, 30 signed-out overall.
+for (let i = 0; i < 5; i++) await as(B, `insert into public.feedback (user_id, message) values ('${B}', 'msg ${i}')`);
+await rejects(() => as(B, `insert into public.feedback (user_id, message) values ('${B}', 'one too many')`), "6th feedback in 10 minutes");
+const anonSoFar = (await one("select count(*)::int as n from public.feedback where user_id is null and created_at > now() - interval '10 minutes'")).n;
+for (let i = anonSoFar; i < 30; i++) await asAnon(`insert into public.feedback (message) values ('anon ${i}')`);
+await rejects(() => asAnon(`insert into public.feedback (message) values ('flood')`), "signed-out feedback flood");
+await rejects(() => asAnon("select public.enforce_insert_rate_limit()"), "calling the limiter directly");
+
+// Security-definer functions pin an empty search_path.
+const loose = await db.query(`select p.proname from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+  where n.nspname = 'public' and p.prosecdef and not coalesce(p.proconfig @> array['search_path=""'], false)`);
+assert.deepEqual(loose.rows, [], "security-definer functions must set search_path = ''");
 
 console.log("supabase RLS checks passed");

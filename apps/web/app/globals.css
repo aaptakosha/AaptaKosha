@@ -245,3 +245,12 @@ details.tika summary { cursor: pointer; }
 .btn-danger { background: var(--bad); color: #fff; }
 .danger-zone { border-color: var(--bad); }
 .danger-zone input[type="text"] { width: 100%; max-width: 320px; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+
+/* Feedback honeypot: off-screen, never shown to people. */
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

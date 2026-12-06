@@ -62,6 +62,8 @@ function FeedbackDialog({ options, onClose, onSent }: { options: FeedbackOptions
   const [email, setEmail] = useState(session?.user.email ?? "");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // Honeypot: hidden from people (and screen readers); bots that fill every field get a fake success.
+  const [trap, setTrap] = useState("");
 
   useEffect(() => {
     const d = ref.current;
@@ -72,6 +74,11 @@ function FeedbackDialog({ options, onClose, onSent }: { options: FeedbackOptions
     e.preventDefault();
     const body = message.trim();
     if (!body) return;
+    if (trap) {
+      onSent(t("feedback_thanks"));
+      onClose();
+      return;
+    }
     const supabase = getSupabase();
     if (!supabase) {
       setError(t("not_configured"));
@@ -92,7 +99,7 @@ function FeedbackDialog({ options, onClose, onSent }: { options: FeedbackOptions
     setBusy(false);
     if (err) {
       console.warn("feedback failed", err);
-      setError(t("error_generic"));
+      setError(err.message.includes("rate limit") ? t("rate_limited") : t("error_generic"));
       return;
     }
     onSent(t("feedback_thanks"));
@@ -145,6 +152,16 @@ function FeedbackDialog({ options, onClose, onSent }: { options: FeedbackOptions
           {t("feedback_email_optional")}
           <input type="email" maxLength={254} autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
         </label>
+        <input
+          type="text"
+          name="website"
+          className="hp-field"
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          value={trap}
+          onChange={(e) => setTrap(e.target.value)}
+        />
         {error && <p className="feedback bad" role="alert">{error}</p>}
         <div className="verse-actions-row">
           <button type="submit" className="btn" disabled={busy || !message.trim() || !configured}>

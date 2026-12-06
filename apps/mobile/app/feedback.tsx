@@ -55,7 +55,7 @@ export default function FeedbackScreen() {
     setBusy(false);
     if (err) {
       console.warn("feedback failed", err);
-      setError(t("error_generic"));
+      setError(err.message.includes("rate limit") ? t("rate_limited") : t("error_generic"));
       return;
     }
     setSent(true);
