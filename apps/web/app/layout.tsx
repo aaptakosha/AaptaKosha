@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { FeedbackButton, FeedbackProvider } from "@/components/feedback";
+import { ErrorReporter } from "@/components/error-reporter";
 import { Nav } from "@/components/nav";
 import { Providers } from "@/components/providers";
 import { SocialLinks } from "@/components/social-links";
@@ -14,7 +15,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: DEFAULT_TITLE, template: "%s · AaptaKosha" },
   description: SITE_DESCRIPTION,
-  icons: { icon: "/icon.svg" },
+  icons: { icon: "/icon.svg", apple: "/apple-touch-icon.png" },
+  appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
   verification: { google: "n8FBjZtxiOoPEbOpMPkzFS_fjJE9_8WmRsmbJJrIwvY" },
   openGraph: {
     type: "website",
@@ -25,7 +27,7 @@ export const metadata: Metadata = {
     locale: "hi_IN",
     alternateLocale: ["en_IN"],
   },
-  twitter: { card: "summary", title: DEFAULT_TITLE, description: SITE_DESCRIPTION },
+  twitter: { card: "summary_large_image", title: DEFAULT_TITLE, description: SITE_DESCRIPTION },
 };
 
 const sameAs = socialLinks.map((s) => s.href);
@@ -79,6 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </footer>
           </FeedbackProvider>
         </Providers>
+        <ErrorReporter />
         <Analytics />
       </body>
     </html>

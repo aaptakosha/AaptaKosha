@@ -1,0 +1,51 @@
+// Page smoke test: starts the built site and checks key pages render.
+// Run after `next build`: pnpm --filter @aaptakosha/web smoke
+import { spawn } from "node:child_process";
+import assert from "node:assert/strict";
+
+const PORT = 3123;
+const base = `http://127.0.0.1:${PORT}`;
+const pages = [
+  ["/", "AaptaKosha"],
+  ["/samhita", "चरक"],
+  ["/samhita/charaka.sutra.06", "अनुवाद"],
+  ["/curriculum", "AyUG"],
+  ["/practice", "MCQ"],
+  ["/flashcards", ""],
+  ["/dravya", ""],
+  ["/search", ""],
+  ["/privacy", "Privacy"],
+  ["/account/delete", ""],
+  ["/sitemap.xml", "<urlset"],
+  ["/robots.txt", "Sitemap"],
+  ["/manifest.webmanifest", "\"short_name\""],
+  ["/opengraph-image", ""],
+];
+
+const server = spawn("pnpm", ["exec", "next", "start", "-p", String(PORT)], { stdio: "inherit", env: process.env });
+const stop = () => server.kill("SIGTERM");
+try {
+  for (let i = 0; ; i++) {
+    try {
+      await fetch(base);
+      break;
+    } catch {
+      if (i > 60) throw new Error("server did not start");
+      await new Promise((r) => setTimeout(r, 500));
+    }
+  }
+  const failures = [];
+  for (const [path, needle] of pages) {
+    const res = await fetch(base + path);
+    const body = path === "/opengraph-image" ? "" : await res.text();
+    if (res.status !== 200) failures.push(`${path}: HTTP ${res.status}`);
+    else if (needle && !body.includes(needle)) failures.push(`${path}: missing "${needle}"`);
+    else console.log(`ok ${path}`);
+  }
+  const missing = await fetch(base + "/no-such-page-xyz");
+  if (missing.status !== 404) failures.push(`404 page returned ${missing.status}`);
+  assert.deepEqual(failures, [], "smoke test failures");
+  console.log("smoke test passed");
+} finally {
+  stop();
+}
