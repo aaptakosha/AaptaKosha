@@ -217,3 +217,8 @@ summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked 
 - `note.roga-nidan.15`…`22` (8 notes: Ashtanindita, Janapadodhwamsa, Vyadhikshamatva, Rogi bala pareeksha, Dhatu paka, Infection & nutritional disorders, Vyadhi bala pareeksha, Digital health & AI) are AaptaKosha editorial, AI-drafted, Hindi-first — expert review pending. No Sanskrit quoted.
 - Check especially: endocrine correlations of the eight nindita (note 15, editorial, not classical); dhatu-paka lakshana list and its source (note 19); 20 krimi grouping (note 20); NAMASTE / ICD-11 TM2 / ABDM facts current (note 22).
 - MCQ `roga-nidan.paper1.units-17-28.revision` (10 Q, AaptaKosha editorial, AI-drafted); refs point to the notes.
+
+## Sushruta Samhita, Sutrasthana 1 (Dec 2026)
+- Hindi anuvad for all 10 passages in the file (1-10) and 7 "अध्ययन-टिप्पणी" are AaptaKosha editorial (AI-drafted from the Sanskrit) — expert review pending. Not Dalhana.
+- Doubtful readings, translated in the standard sense and flagged `reading_doubtful_see_review`: 1.6 `अनुत्पाद्यैवपरजाः` (read `अनुत्पाद्यैव प्रजाः`), `अल्पमेध स्त्वं` (read `अल्पमेधस्त्वं`); 1.8 `लोहलोष्टासथि` (read `लोहलोष्टास्थि`).
+- Completeness stays `partial`: the file holds only passages 1-10; the rest of the chapter is not yet transcribed.
