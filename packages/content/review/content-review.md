@@ -201,3 +201,14 @@ summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked 
   18 upaśaya examples (note 03) and the arishta classification (note 14).
 - **MCQs:** `madhava.nidana.01-02.revision`, `03-05`, `06-08`, `09-10`, `11-12`
   (10 questions each, AaptaKosha editorial); every answer cites the verse in `refs`.
+
+## Charaka Samhita, Sutrasthana 6 and 7 (Dec 2026)
+- Per-verse Hindi anuvad for Su 6 (all 51) and Su 7 vv 1, 2, 33.1, 35.1, 35.2, plus 16 "अध्ययन-टिप्पणी", are AaptaKosha editorial (AI-drafted from the Sanskrit) — expert review pending.
+- 7.35.2 `बालवृद्धप्रवाताश्च`: "प्रवाताः" unclear; translated as वात-प्रधान. Confirm against a print.
+- 7.33.1, 7.35.1, 7.35.2 are bracketed/later additions in some editions.
+
+## Charaka Samhita, Sutrasthana 5 (Dec 2026)
+- Per-verse Hindi anuvad (all 111) and 37 "अध्ययन-टिप्पणी" are AaptaKosha editorial (AI-drafted from the Sanskrit) — expert review pending.
+- 5.77: six lines, "तथा तथा" repeated — possibly two verses merged or a variant reading.
+- 5.108 `भक्षयेदन्तपवनं` reads as दन्तपवनं.
+- 5.111 `पादत्रच्छरधारणे` — likely पादत्रच्छत्रधारणे (translated as छत्र).
