@@ -1,7 +1,9 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { T } from "@/components/providers";
+import { SamhitaShelf } from "@/components/samhita-shelf";
 import { content, titleOf } from "@/lib/content";
+import { accentClass } from "@/lib/samhita-style";
 
 export const metadata: Metadata = { title: "Samhita library" };
 
@@ -10,8 +12,9 @@ export default function SamhitaLibrary() {
   return (
     <div className="stack">
       <h1><T k="samhita_library" /></h1>
+      <SamhitaShelf />
       {library.map((group) => (
-        <section key={group.text_id} className="card">
+        <section key={group.text_id} id={group.text_id} className={`card shelf-card ${accentClass(group.text_id)}`}>
           <h2 className="text-title">{group.title.hi} <span className="muted">· {group.title.en}</span></h2>
           <p className="muted small">{group.chapters.length} <T k="chapters" /></p>
           <ul className="chapter-list">

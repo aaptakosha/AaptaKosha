@@ -12,7 +12,7 @@ export default async function CurriculumPage() {
     <div className="stack">
       <h1><T k="curriculum_title" /></h1>
       {curricula.map((c) => (
-        <section key={c.content_id} className="card">
+        <section key={c.content_id} id={`year-${c.year}`} className="card year-section">
           <h2>{c.title_hi} <span className="muted">· {c.title_en}</span></h2>
           <p className="muted small">NCISM {c.version}</p>
           <ul className="subject-list">

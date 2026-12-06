@@ -1,13 +1,18 @@
-import Link from "next/link";
 import type { Metadata, Viewport } from "next";
+import { Mukta, Noto_Serif_Devanagari, Tiro_Devanagari_Sanskrit } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import { FeedbackButton, FeedbackProvider } from "@/components/feedback";
+import { FeedbackProvider } from "@/components/feedback";
 import { ErrorReporter } from "@/components/error-reporter";
-import { Nav } from "@/components/nav";
+import { Nav, TabBar } from "@/components/nav";
 import { Providers } from "@/components/providers";
-import { SocialLinks } from "@/components/social-links";
+import { SiteFooter } from "@/components/site-footer";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, socialLinks } from "@/lib/site";
 import "./globals.css";
+
+// Self-hosted at build time by next/font (no request to Google from the visitor's browser).
+const mukta = Mukta({ weight: ["400", "600", "700"], subsets: ["devanagari", "latin"], display: "swap", variable: "--font-mukta" });
+const notoSerif = Noto_Serif_Devanagari({ weight: ["400", "500", "600"], subsets: ["devanagari", "latin"], display: "swap", variable: "--font-noto-serif", preload: false });
+const tiro = Tiro_Devanagari_Sanskrit({ weight: "400", subsets: ["devanagari", "latin"], display: "swap", variable: "--font-tiro", preload: false });
 
 const DEFAULT_TITLE = "AaptaKosha — BAMS study companion";
 
@@ -54,11 +59,11 @@ const jsonLd = {
   ],
 };
 
-export const viewport: Viewport = { themeColor: "#1f5a43", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#1F5A43", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="hi">
+    <html lang="hi" className={`${mukta.variable} ${notoSerif.variable} ${tiro.variable}`}>
       <body>
         <script
           type="application/ld+json"
@@ -68,17 +73,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Providers>
           <FeedbackProvider>
             <Nav />
-            <main className="container">{children}</main>
-            <footer className="footer">
-              <SocialLinks />
-              <p>
-                <FeedbackButton /> · <Link href="/privacy">Privacy</Link>
-              </p>
-              <p>
-                AaptaKosha · NCISM-aligned study material for BAMS students. Classical formulations are for academic study only —
-                not medical advice or self-treatment instructions.
-              </p>
-            </footer>
+            <main id="main" className="container">{children}</main>
+            <SiteFooter />
+            <TabBar />
           </FeedbackProvider>
         </Providers>
         <ErrorReporter />
