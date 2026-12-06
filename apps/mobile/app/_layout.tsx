@@ -1,8 +1,27 @@
-import { Stack } from "expo-router";
+import { useEffect } from "react";
+import { Pressable, Text, View } from "react-native";
+import { Stack, type ErrorBoundaryProps } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { AppProviders, useApp } from "../src/providers";
+import { installGlobalErrorHandler, reportError } from "../src/report-error";
 import { colors } from "../src/theme";
+
+installGlobalErrorHandler();
+
+/** Screen-level crash fallback (expo-router): report, then offer a retry. */
+export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
+  useEffect(() => reportError(error, { fatal: true }), [error]);
+  return (
+    <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24, backgroundColor: colors.paper }}>
+      <Text style={{ fontSize: 18, fontWeight: "700", color: colors.forest, textAlign: "center" }}>कुछ गड़बड़ हुई · Something went wrong</Text>
+      <Text style={{ marginTop: 8, textAlign: "center" }}>This error has been reported automatically.</Text>
+      <Pressable onPress={() => void retry()} accessibilityRole="button" style={{ marginTop: 16, paddingVertical: 10, paddingHorizontal: 20, borderRadius: 8, backgroundColor: colors.forest }}>
+        <Text style={{ color: colors.paper, fontWeight: "700" }}>फिर प्रयास करें · Try again</Text>
+      </Pressable>
+    </View>
+  );
+}
 
 function RootStack() {
   const { t } = useApp();
