@@ -13,8 +13,12 @@ const pages = [
   ["/samhita/charaka.sutra.06", "reader-toolbar"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
+  ["/practice", "AIAPGET PYQ"],
+  ["/practice/aiapget.2024.ayurveda.01", "NTA AIAPGET 2024 Ayurveda question paper"],
+  ["/practice/aiapget.2024.ayurveda.02", "Pancreatitis"],
   ["/flashcards", ""],
-  ["/dravya", ""],
+  ["/dravya", "Tinospora cordifolia"],
+  ["/dravya", "Gmelina arborea"],
   ["/search", ""],
   ["/privacy", "Privacy"],
   ["/account/delete", ""],
@@ -44,6 +48,8 @@ try {
     else if (needle && !body.includes(needle)) failures.push(`${path}: missing "${needle}"`);
     else console.log(`ok ${path}`);
   }
+  const csp = (await fetch(base + "/")).headers.get("content-security-policy") ?? "";
+  if (!csp.includes("frame-ancestors 'none'") || !csp.includes("supabase.co")) failures.push(`CSP header missing or incomplete: ${csp}`);
   const missing = await fetch(base + "/no-such-page-xyz");
   if (missing.status !== 404) failures.push(`404 page returned ${missing.status}`);
   assert.deepEqual(failures, [], "smoke test failures");
