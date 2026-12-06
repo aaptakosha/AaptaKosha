@@ -222,3 +222,7 @@ summaries. Per-verse Hindi anuvad added later in Dec 2026 (chapters then marked 
 - Hindi anuvad for all 10 passages in the file (1-10) and 7 "अध्ययन-टिप्पणी" are AaptaKosha editorial (AI-drafted from the Sanskrit) — expert review pending. Not Dalhana.
 - Doubtful readings, translated in the standard sense and flagged `reading_doubtful_see_review`: 1.6 `अनुत्पाद्यैवपरजाः` (read `अनुत्पाद्यैव प्रजाः`), `अल्पमेध स्त्वं` (read `अल्पमेधस्त्वं`); 1.8 `लोहलोष्टासथि` (read `लोहलोष्टास्थि`).
 - Completeness stays `partial`: the file holds only passages 1-10; the rest of the chapter is not yet transcribed.
+
+## Kriya Sharir notes (Dec 2026)
+- `note.kriya-sharir.02`…`09` (8 notes: Tridosha; Vata-Pitta-Kapha five types; Dosha vriddhi-kshaya + Kriyakala; Prakriti; Ahara + Agni; Sapta dhatu; Ojas; Mala) are AaptaKosha editorial, AI-drafted, Hindi-first — expert review pending. No Sanskrit verses quoted; read the verses in the source texts.
+- Check especially: dosha guna lists and subtype seats (ranjaka pitta seat differs by text), vriddhi-kshaya lakshana (note 04), dhatu upadhatu/mala table (note 07), ojas quantity (para 8 bindu / apara ardha anjali per Chakrapani) and the three ojas-vikriti stages (note 08), all modern correlations (editorial, not classical).
