@@ -13,6 +13,8 @@ const pages = [
   ["/samhita", "चरक"],
   ["/samhita/charaka.sutra.06", "अनुवाद"],
   ["/samhita/charaka.sutra.06", "reader-toolbar"],
+  ["/samhita/sarangadhara.madhyama.01", "पदच्छेद · अन्वय"],
+  ["/study/note.rb.02-panchavidha-kashaya-swarasa", "SHLOKA"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],
