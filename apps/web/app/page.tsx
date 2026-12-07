@@ -3,54 +3,16 @@ import { Bi } from "@/components/bi";
 import { DailyShloka, type DailyItem } from "@/components/daily-shloka";
 import { HomeGate } from "@/components/home-gate";
 import { HomeStatus } from "@/components/home-status";
+import { ExploreGrid, LandingStory, StoryCta, type ExploreCounts, type StoryMcq, type StoryShelf, type StoryVerse } from "@/components/landing-story";
 import { Icon, type IconName } from "@/components/icons";
 import { T } from "@/components/providers";
-import { RoadmapCards } from "@/components/roadmap-cards";
 import { SamhitaShelf } from "@/components/samhita-shelf";
 import { content, registry, titleOf } from "@/lib/content";
-import { ROADMAP } from "@/lib/roadmap";
+import { isPyqEntry } from "@aaptakosha/core";
 
 type Duo = { hi: string; en: string };
 
-const FEATURES: { icon: IconName; tone: string; title: Duo; text: Duo; href: string; cta: Duo }[] = [
-  {
-    icon: "samhita",
-    tone: "tone-neem",
-    title: { hi: "पढ़ें", en: "Read" },
-    text: { hi: "श्लोक, हिन्दी अनुवाद, व्याख्या और टीका — एक ताड़पत्र-जैसे पाठक में, अपनी गहराई चुनकर।", en: "Shloka, Hindi anuvad, vyakhya and tika in a manuscript-style reader. Pick your depth once." },
-    href: "/samhita",
-    cta: { hi: "संहिता खोलें", en: "Open the Samhitas" },
-  },
-  {
-    icon: "practice",
-    tone: "tone-nila",
-    title: { hi: "अभ्यास करें", en: "Practise" },
-    text: { hi: "विषयवार MCQ, AIAPGET के पिछले वर्षों के प्रश्न (NTA उत्तर-कुंजी सहित) और समयबद्ध मॉक टेस्ट।", en: "Subject-wise MCQs, AIAPGET previous-year questions with NTA's answer keys, and a timed mock test." },
-    href: "/practice",
-    cta: { hi: "MCQ शुरू करें", en: "Start MCQs" },
-  },
-  {
-    icon: "revise",
-    tone: "tone-haridra",
-    title: { hi: "याद रखें", en: "Remember" },
-    text: { hi: "स्पेस्ड-रिपीटिशन फ्लैशकार्ड — सही समय पर दोहराएँ, ताकि श्लोक परीक्षा तक याद रहें।", en: "Spaced-repetition flashcards bring each card back just before you'd forget it." },
-    href: "/flashcards",
-    cta: { hi: "दोहराना शुरू करें", en: "Start revising" },
-  },
-];
-
-const WHY: { icon: IconName; title: Duo; text: Duo }[] = [
-  { icon: "heart", title: { hi: "निःशुल्क", en: "Free" }, text: { hi: "कोई सिक्के, वॉलेट या पेवॉल नहीं। पढ़ना और अभ्यास — सब मुफ़्त।", en: "No coins, wallets or paywalls. Reading and practice are free." } },
-  { icon: "leaf", title: { hi: "विज्ञापन-रहित", en: "Ad-free" }, text: { hi: "श्लोक के बीच कोई विज्ञापन नहीं। सिर्फ़ आप और पाठ।", en: "No ads between verses. Just you and the text." } },
-  { icon: "offline", title: { hi: "कमज़ोर नेटवर्क पर भी", en: "Works offline-first" }, text: { hi: "प्रगति पहले आपके डिवाइस पर सहेजी जाती है; पूरे स्थान के ऑफ़लाइन डाउनलोड आ रहे हैं।", en: "Progress is saved on your device first; full Sthana downloads are on the way." } },
-  { icon: "translate", title: { hi: "हिन्दी अनुवाद", en: "Hindi anuvad" }, text: { hi: "हर श्लोक के साथ सरल हिन्दी अनुवाद और व्याख्या — हिन्दी या English इंटरफ़ेस।", en: "Plain Hindi anuvad and vyakhya with each shloka, in a Hindi or English interface." } },
-];
-
 const FAQ: { q: Duo; a: Duo }[] = [
-  {
-    q: { hi: "क्या आप्तकोश सच में मुफ़्त है?", en: "Is AaptaKosha really free?" },
-    a: { hi: "हाँ। पढ़ना, MCQ, फ्लैशकार्ड और प्रगति — सब मुफ़्त और विज्ञापन-रहित है।", en: "Yes. Reading, MCQs, flashcards and progress are free and ad-free." },
-  },
   {
     q: { hi: "क्या खाता बनाना ज़रूरी है?", en: "Do I need an account?" },
     a: { hi: "नहीं। बिना साइन-इन पढ़ें और अभ्यास करें; प्रगति इसी डिवाइस पर रहती है। साइन-इन करने पर यह फ़ोन और वेब में सिंक होती है।", en: "No. Read and practise without signing in; progress stays on this device. Sign in to sync it across phone and web." },
@@ -95,11 +57,71 @@ async function dailyItems(): Promise<DailyItem[]> {
   return items;
 }
 
+/** The verse the landing story builds layer by layer, and the chapter test that asks about it. Text is used as stored. */
+const STORY_CHAPTER = "madhava.nidana.01";
+const STORY_VERSE = "madhava.nidana.01.04";
+const STORY_TEST = "madhava.nidana.01-02.revision";
+
+async function storyData(years: { year: number; title_hi: string; title_en: string; subjects: unknown[] }[]): Promise<{
+  verse?: StoryVerse;
+  mcq?: StoryMcq;
+  shelf: StoryShelf;
+  counts: ExploreCounts;
+}> {
+  const found = await content.verse(STORY_CHAPTER, STORY_VERSE);
+  const verse: StoryVerse | undefined = found && {
+    chapter_id: found.chapter.content_id,
+    verse_id: found.verse.verse_id,
+    label: found.verse.label,
+    chapter_no: found.chapter.chapter_no,
+    text_title_hi: found.chapter.text_title_hi,
+    chapter_title_hi: found.chapter.title_hi,
+    chapter_title_en: found.chapter.title_en,
+    sanskrit: found.verse.sanskrit,
+    anuvad_hi: found.verse.anuvad_hi,
+    vyakhya_hi: found.verse.vyakhya_hi,
+    tika: (found.verse.tika ?? []).map((t) => ({ label_hi: t.label_hi, author: t.author, text_hi: t.text_hi })),
+  };
+  let mcq: StoryMcq | undefined;
+  if (content.has(STORY_TEST)) {
+    const test = await content.get(STORY_TEST, "assessment");
+    const q = test.questions.find((x) => x.refs?.includes(STORY_VERSE));
+    if (q) {
+      mcq = {
+        href: `/practice/${test.content_id}`,
+        prompt_hi: q.prompt_hi,
+        options: q.options.map((o) => ({ id: o.option_id, text_hi: o.text_hi })),
+        correct: q.correct_option_ids,
+        explanation_hi: q.explanation_hi,
+      };
+    }
+  }
+  const library = content.samhitaLibrary();
+  const assessments = content.list("assessment");
+  const sum = (xs: { question_count?: number; card_count?: number }[], k: "question_count" | "card_count") => xs.reduce((a, e) => a + (e[k] ?? 0), 0);
+  const dravyaSets = await content.getMany("dravya_set");
+  return {
+    verse,
+    mcq,
+    shelf: library.map((g) => ({ text_id: g.text_id, title: g.title, chapters: g.chapters.length })),
+    counts: {
+      texts: library.length,
+      chapters: library.reduce((a, g) => a + g.chapters.length, 0),
+      years: years.map((y) => ({ year: y.year, hi: y.title_hi, en: y.title_en, subjects: y.subjects.length })),
+      questions: sum(assessments, "question_count"),
+      pyqQuestions: sum(assessments.filter(isPyqEntry), "question_count"),
+      cards: sum(content.list("flashcard_deck"), "card_count"),
+      dravya: dravyaSets.reduce((a, s) => a + s.items.length, 0),
+    },
+  };
+}
+
 export default async function HomePage() {
   const items = await dailyItems();
   const curricula = await content.getMany("curriculum");
   const titles = Object.fromEntries(registry.entries.filter((e) => e.kind === "samhita_chapter").map((e) => [e.content_id, titleOf(e)]));
   const years = [...curricula].sort((a, b) => a.year - b.year);
+  const story = await storyData(years);
   const shloka = <DailyShloka items={items} />;
 
   const landing = (
@@ -116,75 +138,25 @@ export default async function HomePage() {
           <p className="hero-en"><Bi hi="One shloka a day. Remembered for good." en="हर दिन एक श्लोक। हर श्लोक याद।" /></p>
           <p className="hero-sub">
             <Bi
-              hi="चरक से शार्ङ्गधर तक — हिन्दी अनुवाद, MCQ और स्मार्ट पुनरावृत्ति के साथ, NCISM बी.ए.एम.एस. पाठ्यक्रम पर आधारित। निःशुल्क।"
-              en="Charaka to Sharangadhara, with Hindi anuvad, MCQs and smart revision, built on the NCISM BAMS syllabus. Free."
+              hi="चरक से शार्ङ्गधर तक — हिन्दी अनुवाद, MCQ और स्मार्ट पुनरावृत्ति के साथ, NCISM बी.ए.एम.एस. पाठ्यक्रम पर आधारित।"
+              en="Charaka to Sharangadhara, with Hindi anuvad, MCQs and smart revision, built on the NCISM BAMS syllabus."
             />
           </p>
           <div className="cta-row">
             <Link href="/samhita" className="btn btn-large"><Bi hi="पढ़ना शुरू करें" en="Start reading" /></Link>
             <Link href="/practice" className="btn btn-large btn-ghost"><Bi hi="MCQ आज़माएँ" en="Try MCQs" /></Link>
           </div>
-          <p className="muted small"><Bi hi="साइन-इन ज़रूरी नहीं · विज्ञापन-रहित" en="No sign-in needed · Ad-free" /></p>
+          <p className="muted small"><Bi hi="साइन-इन ज़रूरी नहीं" en="No sign-in needed" /></p>
+          <a href="#h-story" className="scroll-cue"><Bi hi="देखें, एक श्लोक आपका कैसे बनता है" en="See how a shloka becomes yours" /> <span aria-hidden>↓</span></a>
         </div>
         <div className="hero-leaf">{shloka}</div>
       </section>
 
-      <section className="band" aria-labelledby="h-features">
-        <h2 id="h-features" className="band-title"><Bi hi="पठन · अभ्यास · स्मरण" en="Read · Practise · Remember" /> <span className="band-sub"><Bi hi="Read · Practise · Remember" en="पठन · अभ्यास · स्मरण" /></span></h2>
-        <ul className="feature-strip">
-          {FEATURES.map((f) => (
-            <li key={f.href} className={`feature ${f.tone}`}>
-              <span className="feature-icon"><Icon name={f.icon} size={26} /></span>
-              <h3><Bi hi={f.title.hi} en={f.title.en} /></h3>
-              <p><Bi hi={f.text.hi} en={f.text.en} /></p>
-              <Link href={f.href} className="feature-link"><Bi hi={f.cta.hi} en={f.cta.en} /> →</Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <LandingStory verse={story.verse} mcq={story.mcq} shelf={story.shelf} />
 
-      <section className="band" aria-labelledby="h-shelf">
-        <h2 id="h-shelf" className="band-title"><Bi hi="संहिता शेल्फ़" en="The Samhita shelf" /></h2>
-        <p className="muted"><Bi hi="हर संहिता का अपना रंग — पुस्तकालय, पाठक और प्रगति में एक जैसा।" en="Each Samhita has its own colour, the same in the library, the reader and your progress." /></p>
-        <SamhitaShelf />
-      </section>
+      <ExploreGrid counts={story.counts} />
 
-      <section className="band" aria-labelledby="h-year">
-        <h2 id="h-year" className="band-title"><Bi hi="आप किस वर्ष में हैं?" en="Which year are you in?" /></h2>
-        <ul className="year-grid">
-          {years.map((c) => (
-            <li key={c.content_id}>
-              <Link href={`/curriculum#year-${c.year}`} className={`year-card year-${c.year}`}>
-                <span className="year-no" aria-hidden>{c.year}</span>
-                <span className="year-name"><Bi hi={c.title_hi} en={c.title_en} /></span>
-                <span className="year-en"><Bi hi={c.title_en} en={c.title_hi} /></span>
-                <span className="year-subjects">{c.subjects.length} <Bi hi="विषय" en="subjects" /></span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="band" aria-labelledby="h-why">
-        <h2 id="h-why" className="band-title"><Bi hi="आप्तकोश क्यों?" en="Why AaptaKosha?" /></h2>
-        <ul className="why-grid">
-          {WHY.map((w) => (
-            <li key={w.title.en} className="why">
-              <span className="why-icon"><Icon name={w.icon} size={22} /></span>
-              <h3><Bi hi={w.title.hi} en={w.title.en} /></h3>
-              <p><Bi hi={w.text.hi} en={w.text.en} /></p>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="band" aria-labelledby="h-roadmap">
-        <div className="band-head">
-          <h2 id="h-roadmap" className="band-title"><Bi hi="जल्द आ रहा है" en="Coming soon" /></h2>
-          <Link href="/roadmap" className="feature-link"><Bi hi="पूरा रोडमैप" en="Full roadmap" /> →</Link>
-        </div>
-        <RoadmapCards items={ROADMAP.filter((r) => r.status !== "planned")} />
-      </section>
+      <StoryCta />
 
       <section className="band" aria-labelledby="h-faq">
         <h2 id="h-faq" className="band-title"><Bi hi="अक्सर पूछे जाने वाले प्रश्न" en="Frequently asked questions" /></h2>

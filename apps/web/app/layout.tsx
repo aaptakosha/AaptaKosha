@@ -61,7 +61,8 @@ const jsonLd = {
 
 // Runs before first paint: if the visitor chose Hindi earlier, mark <html> so the English
 // server HTML stays hidden until React applies Hindi (CSS reveals it anyway after 1.5s).
-const LOCALE_BOOT = `try{if(localStorage.getItem("aaptakosha:locale")==="hi"){var d=document.documentElement;d.lang="hi";d.classList.add("locale-pending")}}catch(e){}`;
+// On "/", a saved Supabase session marks auth-hint so the landing page doesn't flash before the Today view.
+const LOCALE_BOOT = `try{var d=document.documentElement;if(localStorage.getItem("aaptakosha:locale")==="hi"){d.lang="hi";d.classList.add("locale-pending")}if(location.pathname==="/"){for(var i=0;i<localStorage.length;i++){if(/^sb-.+-auth-token$/.test(localStorage.key(i)||"")){d.classList.add("auth-hint");break}}}}catch(e){}`;
 
 export const viewport: Viewport = { themeColor: "#1F5A43", width: "device-width", initialScale: 1 };
 

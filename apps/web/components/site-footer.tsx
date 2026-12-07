@@ -45,8 +45,8 @@ export function SiteFooter() {
           </p>
           <p className="muted small">
             <Bi
-              hi="बी.ए.एम.एस. विद्यार्थियों के लिए निःशुल्क, विज्ञापन-रहित अध्ययन-साथी — संहिता, अनुवाद, MCQ और पुनरावृत्ति।"
-              en="A free, ad-free study companion for BAMS students: Samhita, Hindi anuvad, MCQs and revision."
+              hi="बी.ए.एम.एस. विद्यार्थियों के लिए अध्ययन-साथी — संहिता, अनुवाद, MCQ और पुनरावृत्ति।"
+              en="A study companion for BAMS students: Samhita, Hindi anuvad, MCQs and revision."
             />
           </p>
           <SocialLinks />
