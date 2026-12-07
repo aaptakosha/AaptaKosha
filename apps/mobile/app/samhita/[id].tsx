@@ -50,9 +50,19 @@ function VerseCard({ v, chapterId }: { v: Verse; chapterId: string }) {
         {v.section_hi ? <Text style={[s.small, s.muted]}>{v.section_hi}</Text> : null}
         {v.recitation ? <Pill text={t("recitation")} /> : null}
         {v.quality_flags?.length ? <Pill warn text="⚠ source check" /> : null}
+        {v.tier === "important" ? <Pill text="★ महत्त्वपूर्ण" /> : null}
+        {v.verification_status?.startsWith("ai_drafted") ? <Pill text="AI-drafted" /> : null}
       </View>
       {/* Study order: श्लोक → हिन्दी अनुवाद → व्याख्या → टीका */}
       <Sanskrit>{v.sanskrit}</Sanskrit>
+      {v.padaccheda_sa || v.anvaya_sa || v.shabdartha?.length ? (
+        <Collapsible title="पदच्छेद · अन्वय · शब्दार्थ">
+          {v.padaccheda_sa ? <P>{`पदच्छेद: ${v.padaccheda_sa}`}</P> : null}
+          {v.anvaya_sa ? <P>{`अन्वय: ${v.anvaya_sa}`}</P> : null}
+          {v.shabdartha?.length ? <P>{v.shabdartha.map((w) => `${w.pada} — ${w.artha_hi}`).join(" · ")}</P> : null}
+        </Collapsible>
+      ) : null}
+      {v.bhavartha_hi ? (<><Text style={s.layerLabel}>भावार्थ</Text><P>{v.bhavartha_hi}</P></>) : null}
       {v.anuvad_hi ? (<><Text style={s.layerLabel}>{t("anuvad")}</Text><P>{v.anuvad_hi}</P></>) : null}
       {v.vyakhya_hi ? (<><Text style={s.layerLabel}>{t("vyakhya")}</Text><P>{v.vyakhya_hi}</P></>) : null}
       {v.vyakhya_en ? (<><Text style={s.layerLabel}>{t("vyakhya")} (English)</Text><P>{v.vyakhya_en}</P></>) : null}

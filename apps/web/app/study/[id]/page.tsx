@@ -34,6 +34,12 @@ export default async function StudyPage({ params }: Params) {
       <div className="reader">
         <VerseActions contentId={id} label={doc.title} />
         <Markdown source={doc.body_md} />
+        {doc.related && (
+          <section className="verse-actions-row">
+            {doc.related.samhita && <Link className="btn" href={`/samhita/${doc.related.samhita}`}>📜 {titleOf(content.entry(doc.related.samhita)) || doc.related.samhita}</Link>}
+            {doc.related.assessment && <Link className="btn" href={`/practice/${doc.related.assessment}`}>✅ <T k="nav_practice" /></Link>}
+          </section>
+        )}
         <ReadingTracker contentId={id} verseIds={[]} />
       </div>
     );

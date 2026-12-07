@@ -70,8 +70,41 @@ export const Verse = z.strictObject({
   source_locator: Str.optional(),
   verification_status: Str.optional(),
   quality_flags: z.array(Str).optional(),
+  /** Content rules §5: important (PYQ / NCISM-weighted) or unimportant shloka. */
+  tier: z.enum(["important", "unimportant"]).optional(),
+  /** पदच्छेद — sandhi-split words (Devanagari only). */
+  padaccheda_sa: Str.optional(),
+  /** अन्वय — prose order (Devanagari only). */
+  anvaya_sa: Str.optional(),
+  /** शब्दार्थ — word-by-word meaning. */
+  shabdartha: z.array(z.strictObject({ pada: Str, artha_hi: Str })).optional(),
+  /** भावार्थ — one-line Hindi gist, shown before the full अनुवाद. */
+  bhavartha_hi: Str.optional(),
 });
 export type Verse = z.infer<typeof Verse>;
+
+const LATIN = /[A-Za-z]/;
+
+/**
+ * Content-rule checks for one verse (rules §5, §9): an important shloka needs
+ * पदच्छेद, अन्वय, शब्दार्थ, भावार्थ and अनुवाद; an unimportant one needs अनुवाद;
+ * the Sanskrit layers must not carry transliteration.
+ */
+export function verseTierIssues(v: Verse): string[] {
+  const out: string[] = [];
+  if (v.tier === "important") {
+    if (!v.padaccheda_sa) out.push("important shloka missing padaccheda_sa");
+    if (!v.anvaya_sa) out.push("important shloka missing anvaya_sa");
+    if (!v.shabdartha?.length) out.push("important shloka missing shabdartha");
+    if (!v.bhavartha_hi) out.push("important shloka missing bhavartha_hi");
+    if (!v.anuvad_hi) out.push("important shloka missing anuvad_hi");
+  } else if (v.tier === "unimportant" && !v.anuvad_hi) out.push("unimportant shloka missing anuvad_hi");
+  if (!v.tier && (v.padaccheda_sa || v.anvaya_sa || v.shabdartha || v.bhavartha_hi)) out.push("padaccheda/anvaya/shabdartha/bhavartha need a tier");
+  if (v.padaccheda_sa && LATIN.test(v.padaccheda_sa)) out.push("transliteration in padaccheda_sa");
+  if (v.anvaya_sa && LATIN.test(v.anvaya_sa)) out.push("transliteration in anvaya_sa");
+  for (const w of v.shabdartha ?? []) if (LATIN.test(w.pada)) out.push(`transliteration in shabdartha pada "${w.pada}"`);
+  return out;
+}
 
 export const Unit = z.strictObject({
   unit_id: ContentId,
@@ -308,6 +341,8 @@ export const StudyNote = z.strictObject({
   title: Str,
   body_md: Str,
   legacy_path: Str.optional(),
+  /** Linked content shown as buttons under the note: samhita (chapter), assessment (practice set). */
+  related: z.record(z.string(), ContentId).optional(),
 });
 export type StudyNote = z.infer<typeof StudyNote>;
 

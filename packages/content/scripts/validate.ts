@@ -16,6 +16,7 @@ import {
   Registry,
   SCHEMAS_BY_KIND,
   linkedContentIds,
+  verseTierIssues,
   type AnyContent,
   type Curriculum,
 } from "@aaptakosha/core";
@@ -96,6 +97,7 @@ for (const [cid, doc] of loaded) {
       if (v.quality_flags?.includes("scrape_artifact_suspected")) err(`${v.verse_id}: flagged scrape_artifact_suspected — clean the text before shipping`);
       if (v.vyakhya_hi && /[A-Za-z]/.test(v.vyakhya_hi) && (v.vyakhya_hi.match(/[A-Za-z]/g)?.length ?? 0) > (v.vyakhya_hi.match(/[\u0900-\u097f]/g)?.length ?? 0))
         err(`${v.verse_id}: vyakhya_hi is mostly Latin script — use vyakhya_en`);
+      for (const issue of verseTierIssues(v)) err(`${v.verse_id}: ${issue}`);
       if (v.quality_flags?.length) warnings.push(`${v.verse_id}: ${v.quality_flags.join(", ")}`);
     }
     // The same Sanskrit twice in one chapter means a mis-split (e.g. Charaka Su 1.14/1.15 before Dec 2026).
@@ -196,7 +198,7 @@ for (const [cid, doc] of loaded) {
       else if (!ch.verses.some((v) => v.verse_id === it.verse_id && v.anuvad_hi)) err(`daily: ${it.verse_id} missing or has no anuvad`);
     }
   }
-  if (doc.kind === "study_module") for (const id of Object.values(doc.related ?? {})) if (!ids.has(id)) err(`${cid}: related ${id} unknown`);
+  if (doc.kind === "study_module" || doc.kind === "study_note") for (const id of Object.values(doc.related ?? {})) if (!ids.has(id)) err(`${cid}: related ${id} unknown`);
 }
 
 const expectedLoaders = renderLoaders(registry.entries);

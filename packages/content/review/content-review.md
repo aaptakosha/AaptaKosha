@@ -27,3 +27,12 @@
 - Not added: Bala (Sida cordifolia) — no legible API monograph in the text used.
 - Botanical names are current accepted names; the API's older name is noted in
   `source` where it differs. Families follow APG IV.
+
+## Sharangadhara Madhyama 1, 3, 4, 5 — Hindi anuvad + important-shloka layers (Dec 2026)
+
+AaptaKosha editorial, AI-drafted from the Sanskrit already in the repo (sa.wikisource witness). Please check:
+- 17 shlokas tagged ★ important (Ma. 1/1–6, 21–23; 3/1, 2, 9; 4/1; 5/1–4) with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ. Tier chosen from NCISM AyUG-RB weight and common exam questions; please confirm the selection.
+- Ma. 1/2 आहतात् — glossed as "लाए गए (ताज़े) द्रव्य से"; some editions read it as "कूटे गए". Confirm against Adhamalla.
+- Ma. 1/26 reads ततोद्धृत्य तच्चूर्णं ग्राह्यं — the witness text of v. 25 also looks short (पुटपाकेन विपचेन्मन्दवह्निना lacks a word). Translated as "[रस/चूर्ण]"; check the printed reading.
+- Ma. 1/38–42 repeat 1/25–29 in the Wikisource witness (flagged `repeat_of_verses_25_29_in_witness`); decide whether to drop them or keep as a witness duplicate.
+- Unimportant shlokas have Hindi meaning only; no classical टीका translation yet (Adhamalla / Kashiram not in the repo).

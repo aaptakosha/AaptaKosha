@@ -25,7 +25,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 function VerseBlock({ v, index, chapterId }: { v: Verse; index: number; chapterId: string }) {
-  const hasHead = v.section_hi || v.recitation || v.quality_flags?.length;
+  const aiDrafted = v.verification_status?.startsWith("ai_drafted");
+  const hasHead = v.section_hi || v.recitation || v.quality_flags?.length || v.tier === "important" || aiDrafted;
   return (
     <article id={v.verse_id} className={`verse verse-${v.kind}`} data-verse-index={index}>
       <div className="verse-margin">
@@ -37,10 +38,29 @@ function VerseBlock({ v, index, chapterId }: { v: Verse; index: number; chapterI
             {v.section_hi && <span className="muted small">{v.section_hi}</span>}
             {v.recitation && <span className="pill"><T k="recitation" /></span>}
             {v.quality_flags?.length ? <span className="pill warn">⚠ source text needs editorial check</span> : null}
+            {v.tier === "important" && <span className="pill">★ महत्त्वपूर्ण श्लोक</span>}
+            {aiDrafted && <span className="pill">AaptaKosha editorial · AI-drafted</span>}
           </header>
         ) : null}
         {/* Fixed study order: श्लोक → हिन्दी अनुवाद → व्याख्या → टीका */}
         <p className="sanskrit" lang="sa">{v.sanskrit}</p>
+        {(v.padaccheda_sa || v.anvaya_sa || v.shabdartha?.length) && (
+          <details className="layer layer-anuvad study-layers">
+            <summary className="layer-label">पदच्छेद · अन्वय · शब्दार्थ</summary>
+            {v.padaccheda_sa && <p><b>पदच्छेद:</b> <span lang="sa">{v.padaccheda_sa}</span></p>}
+            {v.anvaya_sa && <p><b>अन्वय:</b> <span lang="sa">{v.anvaya_sa}</span></p>}
+            {v.shabdartha?.length ? (
+              <dl className="shabdartha">
+                {v.shabdartha.map((w, i) => (
+                  <div key={i}><dt lang="sa">{w.pada}</dt><dd lang="hi">{w.artha_hi}</dd></div>
+                ))}
+              </dl>
+            ) : null}
+          </details>
+        )}
+        {v.bhavartha_hi && (
+          <div className="layer layer-anuvad"><p className="layer-label">भावार्थ</p><p lang="hi"><b>{v.bhavartha_hi}</b></p></div>
+        )}
         {v.anuvad_hi && (
           <div className="layer layer-anuvad"><p className="layer-label"><T k="anuvad" /></p><p lang="hi">{v.anuvad_hi}</p></div>
         )}
