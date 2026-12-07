@@ -10,65 +10,710 @@
   "title_hi": "कलादिकाख्यानम्",
   "title_sa": "कलादिकाख्यानम्",
   "title_en": "Kalādikākhyānam",
-  "completeness": "outline",
+  "completeness": "partial",
   "academic_only": true,
   "sources": [
+    {
+      "name": "Sanskrit Wikisource — Pūrva Khaṇḍa",
+      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
+      "role": "Sanskrit text of this chapter (72 numbered verses; the witness is shorter than the printed edition)"
+    },
     {
       "name": "BharatKosha — Śārṅgadhara Saṃhitā with Dīpikā Hindi commentary",
       "url": "https://bharatkosha.org/granth/sharangadhara-samhita-hindi/42-%E0%A4%B6%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%A7%E0%A4%B0%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1%E0%A5%87",
       "role": "primary printed/annotated witness; pages 74-88; explicitly reaches verse 122 and colophon"
-    },
-    {
-      "name": "Sanskrit Wikisource — Pūrva Khaṇḍa",
-      "url": "https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम्",
-      "role": "independent Sanskrit witness; useful for sequence and selected verses but web extraction compresses large sections"
     }
+  ],
+  "editorial_notes": [
+    "संस्कृत पाठ sa.wikisource से (दिसम्बर 2026), केवल अक्षर-विभाजन (रिक्त स्थान) सुधार के साथ; खण्ड-शीर्षक स्रोत के सम्पादकीय शीर्षक हैं। यह स्रोत मुद्रित संस्करण से छोटा है — कई श्लोक इसमें नहीं हैं, इसलिए श्लोक-संख्या मुद्रित संस्करण से मेल नहीं खाती।"
   ],
   "units": [
     {
       "unit_id": "sarangadhara.purva.05.unit-01",
       "legacy_id": "LU1",
       "title_hi": "शरीर की संख्यात्मक संरचना",
-      "range": "1-8",
-      "verse_ids": []
+      "range": "1-5",
+      "verse_ids": [
+        "sarangadhara.purva.05.1",
+        "sarangadhara.purva.05.2",
+        "sarangadhara.purva.05.3",
+        "sarangadhara.purva.05.4",
+        "sarangadhara.purva.05.5"
+      ]
     },
     {
       "unit_id": "sarangadhara.purva.05.unit-02",
       "legacy_id": "LU2",
-      "title_hi": "कला, आशय, धातु और उपधातु",
-      "range": "9-29",
-      "verse_ids": []
+      "title_hi": "कला, आशय, धातु, मल, उपधातु, ओज",
+      "range": "6-18",
+      "verse_ids": [
+        "sarangadhara.purva.05.6",
+        "sarangadhara.purva.05.7",
+        "sarangadhara.purva.05.8",
+        "sarangadhara.purva.05.9",
+        "sarangadhara.purva.05.10",
+        "sarangadhara.purva.05.11",
+        "sarangadhara.purva.05.12",
+        "sarangadhara.purva.05.13",
+        "sarangadhara.purva.05.14",
+        "sarangadhara.purva.05.15",
+        "sarangadhara.purva.05.16",
+        "sarangadhara.purva.05.17",
+        "sarangadhara.purva.05.18"
+      ]
     },
     {
       "unit_id": "sarangadhara.purva.05.unit-03",
       "legacy_id": "LU3",
-      "title_hi": "त्वचा और मर्म",
-      "range": "30-55",
-      "verse_ids": []
+      "title_hi": "त्वचा और दोष",
+      "range": "19-35",
+      "verse_ids": [
+        "sarangadhara.purva.05.19",
+        "sarangadhara.purva.05.20",
+        "sarangadhara.purva.05.21",
+        "sarangadhara.purva.05.22",
+        "sarangadhara.purva.05.23",
+        "sarangadhara.purva.05.24",
+        "sarangadhara.purva.05.25",
+        "sarangadhara.purva.05.26",
+        "sarangadhara.purva.05.27",
+        "sarangadhara.purva.05.28",
+        "sarangadhara.purva.05.29",
+        "sarangadhara.purva.05.30",
+        "sarangadhara.purva.05.32",
+        "sarangadhara.purva.05.33",
+        "sarangadhara.purva.05.34",
+        "sarangadhara.purva.05.35"
+      ]
     },
     {
       "unit_id": "sarangadhara.purva.05.unit-04",
       "legacy_id": "LU4",
-      "title_hi": "शिरा, धमनी, स्नायु, अस्थि और सन्धि",
-      "range": "56-90",
-      "verse_ids": []
+      "title_hi": "स्नायु, सन्धि, अस्थि, मर्म, शिरा, धमनी, अङ्ग",
+      "range": "36-52",
+      "verse_ids": [
+        "sarangadhara.purva.05.36",
+        "sarangadhara.purva.05.37",
+        "sarangadhara.purva.05.38",
+        "sarangadhara.purva.05.39",
+        "sarangadhara.purva.05.40",
+        "sarangadhara.purva.05.41",
+        "sarangadhara.purva.05.42",
+        "sarangadhara.purva.05.43",
+        "sarangadhara.purva.05.44",
+        "sarangadhara.purva.05.45",
+        "sarangadhara.purva.05.46",
+        "sarangadhara.purva.05.47",
+        "sarangadhara.purva.05.48",
+        "sarangadhara.purva.05.49",
+        "sarangadhara.purva.05.50",
+        "sarangadhara.purva.05.51",
+        "sarangadhara.purva.05.52"
+      ]
     },
     {
       "unit_id": "sarangadhara.purva.05.unit-05",
       "legacy_id": "LU5",
-      "title_hi": "मांसपेशी, देह और मनोवैचारिक आयाम",
-      "range": "91-119",
-      "verse_ids": []
+      "title_hi": "आयु, रोग-निवारण और सृष्टिक्रम",
+      "range": "53-69",
+      "verse_ids": [
+        "sarangadhara.purva.05.53",
+        "sarangadhara.purva.05.54",
+        "sarangadhara.purva.05.55",
+        "sarangadhara.purva.05.56",
+        "sarangadhara.purva.05.57",
+        "sarangadhara.purva.05.58",
+        "sarangadhara.purva.05.59",
+        "sarangadhara.purva.05.60",
+        "sarangadhara.purva.05.61",
+        "sarangadhara.purva.05.62",
+        "sarangadhara.purva.05.63",
+        "sarangadhara.purva.05.64",
+        "sarangadhara.purva.05.65",
+        "sarangadhara.purva.05.66",
+        "sarangadhara.purva.05.67",
+        "sarangadhara.purva.05.68",
+        "sarangadhara.purva.05.69"
+      ]
     },
     {
       "unit_id": "sarangadhara.purva.05.unit-06",
       "legacy_id": "LU6",
-      "title_hi": "क्रोध, लोभ, बन्धन-मोक्ष, व्याधि और आरोग्य",
-      "range": "120-122",
-      "verse_ids": []
+      "title_hi": "जीव, बन्धन-मोक्ष, व्याधि और आरोग्य",
+      "range": "70-73",
+      "verse_ids": [
+        "sarangadhara.purva.05.70",
+        "sarangadhara.purva.05.71",
+        "sarangadhara.purva.05.72",
+        "sarangadhara.purva.05.73"
+      ]
     }
   ],
-  "verses": [],
+  "verses": [
+    {
+      "verse_id": "sarangadhara.purva.05.1",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "कलादिकाख्यानम्",
+      "sanskrit": "कलाः सप्ताशयाः सप्त धातवःसप्त तन्मलाः\nसप्तोपधातवः सप्त त्वचः सप्त प्रकीर्त्तिताः १",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.2",
+      "label": "2",
+      "kind": "verse",
+      "sanskrit": "त्रयो दोषा नवशतं स्नायूनां सन्धयस्तथा\nदशाधिकं च द्विशतमस्थ्नां च त्रिशतं तथा २",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.3",
+      "label": "3",
+      "kind": "verse",
+      "sanskrit": "सप्तोत्तरं मर्मशतं शिराः सप्तशतं तथा\nचतुर्विंशतिराख्याता धमन्यो रसवाहिकाः ३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.4",
+      "label": "4",
+      "kind": "verse",
+      "sanskrit": "मांसपेश्यः समाख्याता नृणां पञ्चशतं बुधैः\nस्त्रीणां च विंशत्यधिकाः कण्डराश्चैव षोडश ४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.5",
+      "label": "5",
+      "kind": "verse",
+      "sanskrit": "नृदेहे दश रन्ध्राणि नारीदेहे त्रयोदश\nएतत्समासतः प्रोक्तं विस्तरेणाधुनोच्यते ५",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.6",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "अथ सप्त कलाः",
+      "sanskrit": "मांसासृङ्मेदसां तिस्रो यकृत्प्लीह्नोश्चतुर्थिका\nपञ्चमी च तथाऽन्त्राणां षष्ठी चाग्निधरा मता\nरेतोधरा सप्तमी स्यादिति सप्त कलाः स्मृताः ६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.7",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "अथ सप्ताशयाः",
+      "sanskrit": "श्लेष्माशयः स्यादुरसि तस्मादामाशयस्त्वधः ७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.8",
+      "label": "8",
+      "kind": "verse",
+      "sanskrit": "ऊर्ध्वमग्न्याशयो नाभेर्वामभागे व्यवस्थितः\nतस्योपरि तिलं ज्ञेयं तदधः पवनाशयः ८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.9",
+      "label": "9",
+      "kind": "verse",
+      "sanskrit": "मलाशयस्त्वधस्तस्माद् बस्तिर्मूत्राशयस्त्वधः\nजीवरक्ताशयमुरो ज्ञेयाः सप्ताशयस्त्वमी ९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "नारीणां विशेषाशयाः",
+      "sanskrit": "पुरुषेभ्योऽधिकाश्चान्ये नारीणामाशयास्त्रयः\nधरा गर्भाशयः प्रोक्तः स्तनौ स्तन्याशयौ मतौ १०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "अथ सप्तधातूनां नामानि तदुत्पत्तिक्रमश्च",
+      "sanskrit": "रसासृङ्मांसमेदोऽस्थिमज्जाशुक्राणि धातवः\nजायन्तेऽन्योऽन्यतः सर्वे पाचिताः पित्ततेजसा ११",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.12",
+      "label": "12",
+      "kind": "verse",
+      "sanskrit": "रसाद्रक्तं ततो मांसं मांसान्मेदः प्रजायते\nमेदसोऽस्थि ततो मज्जा मज्जायाः शुक्रसंभवः १२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "अथ सप्तधातूनां मलास्तदुत्पत्तिक्रमश्च",
+      "sanskrit": "जिह्वानेत्रकपोलानां जलं पित्तं च रञ्जकम्\nकर्णविड्रसनादन्तकक्षामेढ्रादिजं मलम् १३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.14",
+      "label": "14",
+      "kind": "verse",
+      "sanskrit": "नखनेत्रमलं वक्त्रे स्निग्धत्वं पिटिकास्तथा\nजायन्ते सप्तधातूनां मलान्येतान्यनुक्रमात् १४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "मतान्तरेण धातुमलाः",
+      "sanskrit": "कफः पित्तं मलं खेषु प्रस्वेदो नखरोम च\nनेत्रविट् त्वक्षु च स्नेहो धातूनां क्रमशो मलाः १५",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "अथोपधातवः",
+      "sanskrit": "स्तन्यं रजश्च नारीणां काले भवति गच्छति\nशुद्धमांसभवः स्नेहः सा वसा परिकीर्त्तिता १६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.17",
+      "label": "17",
+      "kind": "verse",
+      "sanskrit": "स्वेदो दन्तास्तथा केशास्तथैवौजश्च सप्तमम्\nइति धातुभवा ज्ञेया एते सप्तोपधातवः १७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.18",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "अथौजोलक्षणम्",
+      "sanskrit": "ओजः सर्वशरीरस्थं शीतं स्निग्धं स्थिरं मतम्\nसोमात्मकं शरीरस्य बलपुष्टिकरं मतम् १८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.19",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "अथ सप्त त्वचः",
+      "sanskrit": "ज्ञेयाऽवभासिनी पूर्वं सिध्मस्थानं च सा मता\nद्वितीया लोहिता ज्ञेया तिलकालकजन्मभूः १९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.20",
+      "label": "20",
+      "kind": "verse",
+      "sanskrit": "श्वेता तृतीया संख्याता स्थानं चर्मदलस्य सा\nताम्रा चतुर्थी विज्ञेया किलासश्वित्रभूमिका २०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.21",
+      "label": "21",
+      "kind": "verse",
+      "sanskrit": "पञ्चमी वेदनी ख्याता सर्वकुष्ठोद्भवस्ततः\nविख्याता रोहिणी षष्ठी ग्रन्थिगण्डापचीस्थितिः २१",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.22",
+      "label": "22",
+      "kind": "verse",
+      "sanskrit": "स्थूला त्वक्सप्तमी ख्याता विद्रध्यादेः स्थितिश्च सा\nइति सप्त त्वचः प्रोक्ताः स्थूला व्रीहिद्विमात्रया २२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.23",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "अथ दोषास्तन्नामानि च",
+      "sanskrit": "वायुः पित्तं कफो दोषा धातवश्च मलास्तथा\nतत्रापि पञ्चधा ख्याताः प्रत्येकं देहधारणात् २३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.24",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "दोषाणां नामान्तरे कारणनिर्देशः",
+      "sanskrit": "शरीरदूषणाद्दोषा धातवो देहधारणात्\nवातपित्तकफा ज्ञेया मलिनीकरणान्मलाः २४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.25",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "तत्र वायोः प्राधान्यं तत्कार्यवर्णनञ्च",
+      "sanskrit": "पित्तं पङ्गु कफः पङ्गुः पङ्गवो मलधातवः\nवायुना यत्र नीयन्ते तत्र गच्छन्ति मेघवत् २५",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.26",
+      "label": "26",
+      "kind": "verse",
+      "sanskrit": "पवनस्तेषु बलवान्विभागकरणान्मतः\nरजोगुणमयः सूक्ष्मः शीतो रूक्षो लघुश्चलः २६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.27",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "कार्यभेदेन वायोः पञ्चविधत्वम्",
+      "sanskrit": "मलाशये चरेत्कोष्ठे वह्निस्थाने तथा हृदि\nकण्ठे सर्वाङ्गदेशेषु वायुः पञ्चप्रकारतः २७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.28",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "वायोः पञ्च नामानि",
+      "sanskrit": "अपानः स्यात्समानश्च प्राणोदानौ तथैव च\nव्यानश्चेति समीरस्य नामान्युक्तान्यनुक्रमात् २८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.29",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "पित्तस्य विवरणम्",
+      "sanskrit": "पित्तमुष्णं द्रवं पीतं नीलं सत्त्वगुणोत्तरम्\nकटु तिक्तरसं ज्ञेयं विदग्धं चाम्लतां व्रजेत् २९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.30",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "तस्य स्थानानि कार्याणि नामानि च",
+      "sanskrit": "अग्न्याशये भवेत्पित्तमग्निरूपं तिलोन्मितम्\nत्वचि कान्तिकरं ज्ञेयं लेपाभ्यङ्गादिपाचकम् ३०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.32",
+      "label": "32",
+      "kind": "verse",
+      "sanskrit": "दृश्यं यकृति यत्पित्तं तद्रसं शोणितं नयेत्\nयत्पित्तं नेत्रयुगले रूपदर्शनकारि तत्\nयत्पित्तं हृदये तिष्ठेन्मेधाप्रज्ञाकरं च तत्\nपाचकं भ्राजकं चैव रञ्जकालोचके तथा\nसाधकं चेति पञ्चैव पित्तनामान्यनुक्रमात् ३२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)",
+      "quality_flags": [
+        "verse_31_merged_in_witness"
+      ]
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.33",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "कफस्य विवरणं कर्माणि च",
+      "sanskrit": "कफः स्निग्धो गुरुः श्वेतः पिच्छिलः शीतलस्तथा\nतमोगुणाधिकः स्वादुर्विदग्धो लवणो भवेत् ३३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.34",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "कफस्य स्थाननामकथनम्",
+      "sanskrit": "कफश्चामाशये मूर्ध्नि कण्ठे हृदि च संधिषु\nतिष्ठन्करोति देहस्य स्थैर्यं सर्वाङ्गपाटवम् ३४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.35",
+      "label": "35",
+      "kind": "verse",
+      "sanskrit": "क्लेदनः स्नेहनश्चैव रसनश्चावलम्बनः\nश्लेष्मकश्चेति नामानि कफस्योक्तान्यनुक्रमात् ३५",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.36",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "स्नायोर्विवरणम्",
+      "sanskrit": "स्नायवो बन्धनं प्रोक्ता देहे मांसास्थिमेदसाम् ३६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.37",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "सन्धेर्विवरणम्",
+      "sanskrit": "सन्धयश्चाङ्गसन्धानाद्देहे प्रोक्ताः कफान्विताः ३७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.38",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "अस्थ्नो विवरणम्",
+      "sanskrit": "आधारश्च तथा सारः कायेऽस्थीनि बुधा विदुः ३८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.39",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "मर्मणो विवरणम्",
+      "sanskrit": "मर्माणि जीवाधाराणि प्रायेण मुनयो जगुः ३९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.40",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "शिराविवरणम्",
+      "sanskrit": "सन्धिबन्धनकारिण्यो दोषधातुवहाः शिराः ४०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.41",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "धमनीविवरणम्",
+      "sanskrit": "धमन्यो रसवाहिन्यो धमन्ति पवनं तनौ ४१",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.42",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "मांसपेशीविवरणम्",
+      "sanskrit": "मांसपेश्यो बलाय स्युरवष्टम्भाय देहिनाम् ४२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.43",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "कण्डराविवरणम्",
+      "sanskrit": "प्रसारणाकुञ्चनयोरङ्गानां कण्डरा मताः ४३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.44",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "रन्ध्रविवरणम्",
+      "sanskrit": "नासानयनकर्णानां द्वे द्वे रन्ध्रे प्रकीर्त्तिते\nमेहनापानवक्त्राणामेकैकं रन्ध्रमुच्यते\nदशमं मस्तके प्रोक्तं रन्ध्राणीति नृणां विदुः\nस्त्रीणां त्रीण्यधिकानि स्युः स्तनयोर्गर्भवर्त्मनः\nसूक्ष्मच्छिद्राणि चान्यानि मतानि त्वचि जन्मिनाम् ४४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.45",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "फुफ्फुसप्लीहयकृतां विवरणम्",
+      "sanskrit": "तद्वामे फुफ्फुसं प्लीहा दक्षिणे च यकृन्मतम्\nउदानवायोराधारः फुफ्फुसं प्रोच्यते बुधैः\nरक्तवाहिशिरामूलं प्लीहा ख्याता महर्षिभिः\nयकृद्रञ्जकपित्तस्य स्थानं रक्तस्य संश्रयः ४५",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.46",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "तिलवर्णनम्",
+      "sanskrit": "जलवाहिशिरामूलं तृष्णाऽच्छादनकं तिलम् ४६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.47",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "वृक्कवर्णनम्",
+      "sanskrit": "वृक्कौ तुष्टिकरौ प्रोक्तौ जठरस्थस्य मेदसः ४७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.48",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "वृषणलिङ्गयोर्वर्णनम्",
+      "sanskrit": "वीर्यवाहिशिराधारौ वृषणौ पौरुषावहौ\nगर्भाधानकरं लिङ्गमयनं वीर्यमूत्रयोः ४८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.49",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "हृदयवर्णनम्",
+      "sanskrit": "हृदयं चेतनास्थानमोजसश्चाश्रयो मतम् ४९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.50",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "शरीरपोषणव्यापारनिर्देशः",
+      "sanskrit": "शिरा धमन्यो नाभिस्थाः सर्वा व्याप्य स्थितास्तनुम्\nपुष्णन्ति चानिशं वायोः संयोगात्सर्वधातुभिः ५०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.51",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "प्राणवायोः शरीरव्यापारनिर्देशः",
+      "sanskrit": "नाभिस्थः प्राणपवनः स्पृष्ट्वा हृत्कमलान्तरम्\nकण्ठाद्बहिर्विनिर्याति पातुं विष्णुपदामृतम्\nपीत्वा चाम्बरपीयूषं पुनरायाति वेगतः\nप्रीणयन्देहमखिलं जीवयञ्जठरानलम् ५१",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.52",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "आयुषो मृत्योश्च स्वरूपम्",
+      "sanskrit": "शरीरप्राणयोरेवं संयोगादायुरुच्यते\nकालेन तद्वियोगाच्च पञ्चत्वं कथ्यते बुधैः ५२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.53",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "तत्र वैद्यानां कृते कर्त्तव्यकर्मोपदेशः",
+      "sanskrit": "न जन्तुः कश्चिदमरः पृथिव्यां जायते क्वचित्\nअतो मृत्युरवार्यः स्यात्किन्तु रोगान्निवारयेत् ५३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.54",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "रोगनिवारणे साध्यादिभेदनिर्देशः",
+      "sanskrit": "याप्यत्वं याति साध्यस्तु याप्यो गच्छत्यसाध्यताम्\nजीवितं हन्त्यसाध्यस्तु नरस्याप्रतिकारिणः ५४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.55",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "धर्मादिसाधनतनो रक्षानिर्देशः",
+      "sanskrit": "धर्मार्थकाममोक्षाणां शरीरं साधनं यतः\nअतो रुग्भ्यस्तनुं रक्षेन्नरः कर्मविपाकवित्",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)",
+      "quality_flags": [
+        "verse_number_missing_in_witness"
+      ]
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.56",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "दोषाणां साम्यस्य वैषम्यस्य च फलम्",
+      "sanskrit": "धातवस्तन्मला दोषा नाशयन्त्यसमास्तनुम्\nसमाः सुखाय विज्ञेया बलायोपचयाय च ५६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.57",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "सृष्टिक्रमः",
+      "sanskrit": "जगद्योनेरनिच्छस्य चिदानन्दैकरूपिणः\nपुंसोऽस्ति प्रकृतिर्नित्या प्रतिच्छायेव भास्वतः ५७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.58",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "प्रकृतिपुरुषयोगेन सृष्ट्युत्पत्तिनिर्देशः",
+      "sanskrit": "अचेतनाऽपि चैतन्ययोगेन परमात्मनः\nअकरोद्विश्वमखिलमनित्यं नाटकाकृति ५८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.59",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "बुद्धिसत्त्वाहङ्कारयोरुत्पत्तिनिर्देशः",
+      "sanskrit": "प्रकृतिर्विश्वजननी पूर्वं बुद्धिमजीजनत्\nइच्छामयीं महद्रूपामहङ्कारस्ततोऽभवत्\nत्रिविधः सोऽपि सञ्जातो रजः सत्त्वतमोगुणैः ५९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.60",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "त्रिगुणात्मकाहङ्कारस्य कार्याणि",
+      "sanskrit": "तस्मात्सत्त्वरजोयुक्तादिन्द्रियाणि दशाभवन्\nमनश्च जातं तान्याहुः श्रोत्रत्वङ्नयनं तथा ६०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.61",
+      "label": "61",
+      "kind": "verse",
+      "sanskrit": "जिह्वाघ्राणवचोहस्तपादोपस्थगुदानि च\nपञ्च बुद्धीन्द्रियाण्याहुः प्राक्तनानीतराणि च\nकर्मेन्द्रियाणि पञ्च्व कथ्यन्ते सूक्ष्मबुद्धिभिः ६१",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.62",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "तन्मात्रपञ्चकोत्पत्तिनिर्देशः",
+      "sanskrit": "तमः सत्त्वगुणोत्कृष्टादहङ्कारादथाभवत्\nतन्मात्रपञ्चकं तस्य नामान्युक्तानि सूरिभिः\nशब्दतन्मात्रकं स्पर्शतन्मात्रं रूपमात्रकम्\nरसतन्मात्रकं गन्धतन्मात्रं चेति तद्विदुः ६२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.63",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "भूतपञ्चकस्योत्पत्तिनामनिर्देशः",
+      "sanskrit": "तन्मात्रपञ्चकात्तस्मात्संजातं भूतपञ्चकम्\nव्योमानिलानलजलक्षोणीरूपं च तन्मतम् ६३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.64",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "तन्मात्राणां विशेषाः",
+      "sanskrit": "शब्दः स्पर्शश्च रूपं च रसगन्धावनुक्रमात्\nतन्मात्राणां विशेषाः स्युः स्थूलभावमुपागताः ६४",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.65",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "इन्द्रियाणां विषयाः",
+      "sanskrit": "बुद्धीन्द्रियाणां पञ्चैव शब्दाद्या विषया मताः ६५",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.66",
+      "label": "66",
+      "kind": "verse",
+      "sanskrit": "कर्मेन्द्रियाणां विषया भाषादानविहारिताः\nआनन्दोत्सर्गकौ चैव कथितास्तत्त्वदर्शिभिः ६६",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.67",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "चतुर्विंशतितत्त्ववर्णनम् · तत्र प्रथमतत्त्वस्य प्रकृतेर्नामनिर्देशः",
+      "sanskrit": "प्रधानं प्रकृतिः शक्तिर्नित्या चाविकृतिस्तथा\nएतानि तस्या नामानि शिवमाश्रित्य या स्थिता ६७",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.68",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "प्रकृतिविकृतिसंज्ञकस्य तत्त्वसप्तकस्य निर्देशः",
+      "sanskrit": "महानहङ्कृतिः पञ्चतन्मात्राणि पृथक्पृथक्\nप्रकृतिर्विकृतिश्चैव सप्तैतानि बुधा जगुः ६८",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.69",
+      "label": "69",
+      "kind": "verse",
+      "sanskrit": "दशेन्द्रियाणि चित्तं च महाभूतानि पञ्च च\nविकाराः षोडश ज्ञेयाः सर्वं व्याप्य जगत्स्थिताः ६९",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.70",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "जीवस्वरूपनिर्देशः",
+      "sanskrit": "एवं चतुर्विंशतिभिस्तत्त्वैः सिद्धे वपुर्गृहे\nजीवात्मा नियतो नित्यो वसति स्वान्तदूतवान् ७०",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.71",
+      "label": "71",
+      "kind": "verse",
+      "sanskrit": "स देही कथ्यते पापपुण्यदुःखसुखादिभिः\nव्याप्तो बद्धश्च मनसा कृत्रिमैः कर्मबन्धनैः ७१",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.72",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "देहिनो बन्धनानि",
+      "sanskrit": "कामक्रोधौ लोभमोहावहङ्कारश्च पञ्चमः\nदशेन्द्रियाणि बुद्धिश्च तस्य बन्धाय देहिनः ७२",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    },
+    {
+      "verse_id": "sarangadhara.purva.05.73",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "जीवस्य बन्धमोक्षयोर्दुःखसुखयोर्निर्देशः",
+      "sanskrit": "आप्नोति बन्धमज्ञानादात्मज्ञानाच्च मुच्यते\nतद्दुःखयोगकृद्व्याधिरारोग्यं तत्सुखावहम् ७३",
+      "source_locator": "sa.wikisource शार्ङ्गधरसंहिता/पूर्वखण्डम् (Dec 2026)"
+    }
+  ],
   "colophon": "इति श्रीदामोदरसूनुना शार्ङ्गधरेण विरचितायां शार्ङ्गधरसंहितायां पूर्वखण्डे कलादिकाख्यानं नाम पञ्चमोऽध्यायः।।५।।",
   "study_prompts": [
     {

@@ -45,3 +45,13 @@ AaptaKosha editorial, AI-drafted. Every shloka is copied from the Sharangadhara 
 - Note 11: the अष्टसंस्कार table and Note 12: the भस्म परीक्षा table are textbook summaries with no shloka — verses from रसरत्नसमुच्चय / रसतरङ्गिणी are not yet in the app; add them from a citable edition.
 - Note 10: the general सन्धान method and सिद्धि लक्षण are textbook summaries, not Sharangadhara verses.
 - Modern-correlation boxes mention Rule 161B and Schedule E(1) of the Drugs Rules, 1945 without numbers; a reviewer may add the current figures.
+
+## Sharangadhara Purva 3 and 5 — Sanskrit added from Sanskrit Wikisource (Dec 2026)
+
+Source: https://sa.wikisource.org/wiki/शार्ङ्गधरसंहिता/पूर्वखण्डम् (raw wikitext). Applied by `scripts/fixes/2026-12-sarangadhara-purva-03-05.py`.
+- Only spacing fixes: the witness splits the द्र ligature with a space (रसाद्र क्तं → रसाद्रक्तं, इन्द्रि याणि → इन्द्रियाणि). Witness headings moved to `section_hi`; the garbled heading "तिल क्लिओ!मइ! वर्णनम्" is shown as तिलवर्णनम्, and "शिआ!रीरम्" was dropped.
+- The witness is much shorter than the printed edition (Purva 3: 26 numbered verses vs. 41 printed; Purva 5: 73 vs. 122). Verse numbers follow the witness. Check against a printed edition (e.g. Dīpikā / BharatKosha) and fill the gaps.
+- Purva 3: a stray line यिस्यां प्राणमरुद्वाति सा नाडी जीवसंयुता before v. 13 kept as `purva.03.s1` (flagged); "यिस्यां" looks like a typo for यस्यां.
+- Purva 3/13 says सौम्य शकुन is not good for the messenger and प्रदीप्त is; translated literally — check the reading.
+- Purva 5: v. 31 is merged into v. 32, and v. 55 has no number in the witness (flagged).
+- Purva 3 has Hindi anuvad (AI-drafted) and ★ tier for नाडी verses 1–5; Purva 5 has Sanskrit only — anuvad pending.
