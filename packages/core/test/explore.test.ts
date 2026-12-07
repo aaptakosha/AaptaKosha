@@ -1,0 +1,124 @@
+import { describe, expect, it } from "vitest";
+import {
+  BAMS_YEARS,
+  chapterResources,
+  DAILY_GOAL_ACTIVITIES,
+  EXPLORE_SECTIONS,
+  findNode,
+  greetingKey,
+  pickDailyQuestions,
+  samhitaSthanas,
+  siblingChapters,
+  subjectPapers,
+  todayActivities,
+} from "../src/explore";
+import { DEFAULT_LOCALE, MESSAGES } from "../src/i18n";
+import { emptyUserData, markStudied } from "../src/userdata";
+import type { CurriculumNode, RegistryEntry } from "../src/schema";
+
+const ch = (id: string, text: string, section: string, no: number): RegistryEntry => ({
+  content_id: id,
+  kind: "samhita_chapter",
+  path: `${id}.json`,
+  text_id: text,
+  section_id: section,
+  chapter_no: no,
+  order: no,
+});
+
+describe("explore sections", () => {
+  it("has unique ids and routes, with the requested sections", () => {
+    const ids = EXPLORE_SECTIONS.map((s) => s.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(ids).toEqual(expect.arrayContaining(["samhita", "bams", "exams", "daily-shloka", "revise", "dravya", "tools", "saved", "community", "news"]));
+    for (const s of EXPLORE_SECTIONS) expect(s.route.startsWith("/")).toBe(true);
+  });
+  it("has four BAMS years, final year included", () => {
+    expect(BAMS_YEARS.map((y) => y.year)).toEqual([1, 2, 3, 4]);
+  });
+});
+
+describe("i18n", () => {
+  it("defaults to English and has every key in Hindi", () => {
+    expect(DEFAULT_LOCALE).toBe("en");
+    expect(Object.keys(MESSAGES.hi).sort()).toEqual(Object.keys(MESSAGES.en).sort());
+  });
+});
+
+describe("BAMS tree", () => {
+  const subject = {
+    subject_id: "S",
+    name_en: "S",
+    nodes: [
+      { node_id: "p1", node_type: "paper", code: "I", name: "Paper I", status: "x", children: [
+        { node_id: "c1", node_type: "chapter", code: "1", name: "One", status: "x", content_ids: ["n1", "q1"], children: [
+          { node_id: "c1a", node_type: "topic", code: "1.1", name: "Sub", status: "x", content_ids: ["s1", "n1"] },
+        ] },
+        { node_id: "c2", node_type: "chapter", code: "2", name: "Two", status: "x" },
+      ] },
+      { node_id: "p2", node_type: "paper", code: "II", name: "Paper II", status: "x", children: [] },
+    ] as CurriculumNode[],
+  };
+  const entries: Record<string, RegistryEntry> = {
+    n1: { content_id: "n1", kind: "study_note", path: "n", order: 1 },
+    q1: { content_id: "q1", kind: "assessment", path: "q", order: 1 },
+    s1: ch("s1", "charaka", "sutrasthana", 1),
+  };
+
+  it("splits a subject into numbered papers", () => {
+    const papers = subjectPapers(subject);
+    expect(papers.map((p) => [p.label.en, p.chapters.length])).toEqual([["Paper 1", 2], ["Paper 2", 0]]);
+  });
+  it("treats a subject without paper nodes as one paper", () => {
+    const papers = subjectPapers({ subject_id: "T", name_en: "T", nodes: [{ node_id: "a", node_type: "unit", code: "1", name: "A", status: "x" }] });
+    expect(papers).toHaveLength(1);
+    expect(papers[0]!.chapters).toHaveLength(1);
+  });
+  it("collects linked content per chapter and marks SAQ/LAQ and video as not available", () => {
+    const r = chapterResources(subject.nodes[0]!.children![0]!, (id) => entries[id]);
+    expect(r).toMatchObject({ notes: ["n1"], quizzes: ["q1"], samhita: ["s1"] });
+    expect(r.chips).toEqual({ notes: true, quiz: true, saq_laq: false, video: false });
+    const empty = chapterResources(subject.nodes[0]!.children![1]!, (id) => entries[id]);
+    expect(empty.chips).toEqual({ notes: false, quiz: false, saq_laq: false, video: false });
+  });
+  it("finds nested nodes", () => {
+    expect(findNode(subject.nodes, "c1a")?.name).toBe("Sub");
+    expect(findNode(subject.nodes, "nope")).toBeUndefined();
+  });
+});
+
+describe("Samhita sthanas", () => {
+  const chapters = [ch("c.su.2", "charaka", "sutrasthana", 2), ch("c.su.1", "charaka", "sutrasthana", 1), ch("x", "charaka", "extra", 1)];
+  it("lists canonical sthanas in order, with empty ones as soon, and keeps unknown sections", () => {
+    const s = samhitaSthanas("charaka", chapters);
+    expect(s[0]).toMatchObject({ section_id: "sutrasthana", status: "live" });
+    expect(s[0]!.chapters.map((c) => c.content_id)).toEqual(["c.su.1", "c.su.2"]);
+    expect(s[1]).toMatchObject({ section_id: "nidanasthana", status: "soon" });
+    expect(s.at(-1)).toMatchObject({ section_id: "extra", status: "live" });
+    expect(s).toHaveLength(9);
+  });
+  it("finds previous and next chapters in the same sthana", () => {
+    expect(siblingChapters("c.su.1", chapters)).toEqual({ prev: undefined, next: chapters[0] });
+    expect(siblingChapters("c.su.2", chapters).prev?.content_id).toBe("c.su.1");
+  });
+});
+
+describe("home helpers", () => {
+  it("greets by time of day", () => {
+    expect([greetingKey(6), greetingKey(13), greetingKey(20)]).toEqual(["greeting_morning", "greeting_afternoon", "greeting_evening"]);
+  });
+  it("counts today's activities toward the goal", () => {
+    const now = new Date("2026-12-07T10:00:00");
+    const d = markStudied(markStudied(emptyUserData(), 0, now), 0, now);
+    expect(todayActivities(d, "2026-12-07")).toBe(2);
+    expect(DAILY_GOAL_ACTIVITIES).toBeGreaterThan(0);
+  });
+  it("picks the same daily questions for a day and different ones on another day", () => {
+    const pool = Array.from({ length: 50 }, (_, i) => i);
+    const a = pickDailyQuestions(pool, "2026-12-07");
+    expect(a).toHaveLength(10);
+    expect(pickDailyQuestions(pool, "2026-12-07")).toEqual(a);
+    expect(pickDailyQuestions(pool, "2026-12-08")).not.toEqual(a);
+    expect(new Set(a).size).toBe(10);
+  });
+});

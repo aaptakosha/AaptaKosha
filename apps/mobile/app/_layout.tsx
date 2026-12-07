@@ -31,11 +31,21 @@ function RootStack() {
         headerStyle: { backgroundColor: colors.paper },
         headerTintColor: colors.forest,
         headerTitleStyle: { fontWeight: "700" },
+        headerShadowVisible: false,
         contentStyle: { backgroundColor: colors.paper },
       }}
     >
       <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       <Stack.Screen name="mock" options={{ title: t("mock_test") }} />
+      <Stack.Screen name="daily-quiz" options={{ title: t("daily_quiz") }} />
+      <Stack.Screen name="daily-shloka" options={{ title: t("daily_shloka") }} />
+      <Stack.Screen name="saved" options={{ title: t("saved_title") }} />
+      <Stack.Screen name="exams/index" options={{ title: t("exams_title") }} />
+      <Stack.Screen name="exams/aiapget" options={{ title: t("aiapget_prep") }} />
+      <Stack.Screen name="tools/index" options={{ title: t("tools_title") }} />
+      <Stack.Screen name="community/index" options={{ title: t("community_title") }} />
+      <Stack.Screen name="news/index" options={{ title: t("news_title") }} />
+      <Stack.Screen name="coming-soon" options={{ title: t("coming_soon") }} />
       <Stack.Screen name="flashcards" options={{ title: t("flashcards_title") }} />
       <Stack.Screen name="dravya" options={{ title: t("dravya_title") }} />
       <Stack.Screen name="bookmarks" options={{ title: t("nav_bookmarks") }} />

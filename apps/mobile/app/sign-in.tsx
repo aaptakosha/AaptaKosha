@@ -20,7 +20,7 @@ export default function SignInScreen() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    if (session) router.replace("/me");
+    if (session) router.replace("/profile");
   }, [session]);
 
   if (!configured || !supabase) return <Screen><Notice>{t("not_configured")}</Notice></Screen>;

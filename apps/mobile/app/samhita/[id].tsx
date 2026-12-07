@@ -1,11 +1,14 @@
-import { Stack, useLocalSearchParams } from "expo-router";
+import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
-import { buildReaderGroups, readingPercent, recordProgress, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
-import { Card, Eyebrow, H1, Loading, Notice, P, Pill, Sanskrit, s } from "../../src/components/ui";
+import { buildReaderGroups, readingPercent, recordProgress, siblingChapters, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
+import { content } from "@aaptakosha/content";
+import { Button, Card, H1, Loading, Notice, P, Pill, Sanskrit, s } from "../../src/components/ui";
 import { VerseActions } from "../../src/components/verse-actions";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { colors, samhitaAccent } from "../../src/theme";
+
+const allChapters = content.list("samhita_chapter");
 import { useContent } from "../../src/use-content";
 
 type Row =
@@ -96,9 +99,13 @@ export default function Reader() {
 
   const target = verse ? rows.findIndex((r) => r.type === "verse" && (r.verse.verse_id === verse || r.verse.legacy_id === verse)) : -1;
 
+  const accent = samhitaAccent(ch.text_id);
+  const { prev, next } = siblingChapters(ch.content_id, allChapters);
+  const open = (id: string) => router.replace({ pathname: "/samhita/[id]", params: { id } });
+
   return (
     <>
-      <Stack.Screen options={{ title: ch.title_hi }} />
+      <Stack.Screen options={{ title: ch.title_hi, headerTintColor: accent.ink }} />
       <FlatList
         ref={listRef}
         style={{ backgroundColor: colors.paper }}
@@ -123,8 +130,8 @@ export default function Reader() {
           switch (item.type) {
             case "head":
               return (
-                <View style={{ gap: 6, marginBottom: 6 }}>
-                  <Eyebrow>{ch.text_title_hi} · {ch.section_title_hi} · {ch.chapter_no}</Eyebrow>
+                <View style={{ gap: 6, marginBottom: 6, borderLeftWidth: 4, borderLeftColor: accent.strong, paddingLeft: 12 }}>
+                  <Text style={[st.eyebrow, { color: accent.ink }]}>{ch.text_title_hi} · {ch.section_title_hi} · {ch.chapter_no}</Text>
                   <H1>{ch.title_hi}</H1>
                   {ch.title_en ? <P muted>{ch.title_en}</P> : null}
                   <P muted small>{ch.verses.length} {t("verses")} · {t(`completeness_${ch.completeness}`)}</P>
@@ -175,6 +182,12 @@ export default function Reader() {
         }}
         ListFooterComponent={
           <View style={{ gap: 10, marginTop: 10 }}>
+            {prev || next ? (
+              <View style={st.prevNext}>
+                {prev ? <Button small variant="ghost" style={{ flex: 1 }} title={`‹ ${t("previous_chapter")}`} onPress={() => open(prev.content_id)} /> : <View style={{ flex: 1 }} />}
+                {next ? <Button small style={{ flex: 1, backgroundColor: accent.strong }} title={`${t("next_chapter")} ›`} onPress={() => open(next.content_id)} /> : <View style={{ flex: 1 }} />}
+              </View>
+            ) : null}
             {ch.colophon ? <Sanskrit>{ch.colophon}</Sanskrit> : null}
             {ch.study_aids?.map((a) => (
               <Card key={a.aid_id}>
@@ -217,4 +230,6 @@ const st = StyleSheet.create({
   tr: { flexDirection: "row", borderBottomWidth: 1, borderBottomColor: colors.line },
   td: { flex: 1, padding: 6, fontSize: 14, color: colors.ink },
   block: { backgroundColor: colors.forestSoft, borderRadius: 10, padding: 12 },
+  eyebrow: { fontSize: 12, fontWeight: "700", letterSpacing: 0.6, textTransform: "uppercase" },
+  prevNext: { flexDirection: "row", gap: 10 },
 });

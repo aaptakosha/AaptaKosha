@@ -24,7 +24,7 @@ export default function AuthCallback() {
       clearTimeout(timer);
       if (!r.ok) setError(r.error === "not_configured" ? t("not_configured") : r.error === "missing_code" ? t("sign_in_failed") : r.error);
       else if (r.recovery) router.replace("/reset-password");
-      else router.replace("/me");
+      else router.replace("/profile");
     });
     return () => {
       alive = false;

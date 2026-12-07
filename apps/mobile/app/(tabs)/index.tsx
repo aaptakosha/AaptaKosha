@@ -1,52 +1,95 @@
+import Ionicons from "@expo/vector-icons/Ionicons";
 import { Link } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { computeStreak, dayKey, isPyqEntry, pickDailyShloka, recentDays, subjectName, TEXT_TITLES } from "@aaptakosha/core";
+import {
+  computeStreak,
+  DAILY_GOAL_ACTIVITIES,
+  dayKey,
+  EXPLORE_SECTIONS,
+  greetingKey,
+  pickDailyShloka,
+  recentDays,
+  TEXT_TITLES,
+  todayActivities,
+} from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { Button, Card, Eyebrow, H2, LinkRow, Loading, P, ProgressBar, Sanskrit, Screen } from "../../src/components/ui";
-import { titleOf } from "../../src/links";
+import { Button, Card, Eyebrow, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { colors, palette, samhitaAccent } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
-const assessments = content.list("assessment");
-const subjects = content.practiceSubjects();
-const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
-const pyqSets = assessments.filter(isPyqEntry);
-const chapterTests = assessments.filter((a) => !isPyqEntry(a));
-
-/** Practice tab: today's shloka, streak, continue reading, and every way to practise. */
-export default function PracticeTab() {
+/** Home: greeting, streak and goal, Daily Quiz + Practice, today's shloka, and the Explore grid. */
+export default function HomeTab() {
   const { t, data, locale, setLocale } = useApp();
   const today = dayKey();
+  const days = Object.keys(data.study_days);
+  const streak = computeStreak(days, today);
+  const done = todayActivities(data, today);
+  const goalPct = Math.min(100, Math.round((done / DAILY_GOAL_ACTIVITIES) * 100));
   const daily = useAsync(async () => {
     const pick = pickDailyShloka(await content.dailySet(), today);
     return content.verse(pick.chapter_id, pick.verse_id);
   }, [today]);
-  const days = Object.keys(data.study_days);
-  const streak = computeStreak(days, today);
   const latest = Object.values(data.progress)
     .filter((p) => p.status !== "completed" && content.entry(p.content_id)?.kind === "samhita_chapter")
     .sort((a, b) => b.updated_at.localeCompare(a.updated_at))[0];
   const latestEntry = latest ? content.entry(latest.content_id) : undefined;
+  const accent = samhitaAccent(daily?.chapter.text_id);
 
   return (
     <Screen>
-      <View style={st.header}>
-        <P muted style={{ flex: 1 }}>{t("tagline")}</P>
-        <Button small variant="ghost" title={locale === "hi" ? "English" : "हिन्दी"} onPress={() => setLocale(locale === "hi" ? "en" : "hi")} />
+      <View style={st.hello}>
+        <View style={{ flex: 1 }}>
+          <Text style={st.greet} accessibilityRole="header">{t(greetingKey(new Date().getHours()))} 🙏</Text>
+          <P muted>{t("home_sub")}</P>
+        </View>
+        <Button small variant="ghost" title={locale === "hi" ? "EN" : "हि"} onPress={() => setLocale(locale === "hi" ? "en" : "hi")} />
+      </View>
+      <PaletteBand />
+
+      <View style={st.row2}>
+        <Card style={[st.stat, { backgroundColor: colors.turmericSoft, borderColor: colors.turmeric }]}>
+          <Text style={st.statValue}>🔥 {streak.current}</Text>
+          <P small>{t("streak_days")}</P>
+          <View style={st.dots}>
+            {recentDays(days, 7, today).map((d) => <View key={d.day} style={[st.dot, d.studied && { backgroundColor: colors.turmeric }]} />)}
+          </View>
+        </Card>
+        <Card style={[st.stat, { backgroundColor: colors.forestSoft, borderColor: colors.forest }]}>
+          <Text style={[st.statValue, { color: colors.forest }]}>{Math.min(done, DAILY_GOAL_ACTIVITIES)}/{DAILY_GOAL_ACTIVITIES}</Text>
+          <P small>{done >= DAILY_GOAL_ACTIVITIES ? `✓ ${t("goal_done")}` : `${t("today_goal")} · ${t("goal_activities")}`}</P>
+          <ProgressBar percent={goalPct} />
+        </Card>
       </View>
 
-      <Card style={{ backgroundColor: colors.turmericSoft }}>
+      <SectionTitle>{t("quiz_and_practice")}</SectionTitle>
+      <View style={st.row2}>
+        <BigAction href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} sub={t("daily_quiz_sub")} tone={palette.nila} />
+        <BigAction href="/practice" icon="create-outline" title={t("custom_practice")} sub={t("custom_practice_sub")} tone={palette.sindoor} />
+      </View>
+
+      {latest && latestEntry ? (
+        <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
+          <Pressable accessibilityRole="link">
+            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(latestEntry.text_id).strong }}>
+              <Eyebrow>{t("continue_reading")}</Eyebrow>
+              <P>{latestEntry.title_hi}</P>
+              <ProgressBar percent={latest.percent} />
+            </Card>
+          </Pressable>
+        </Link>
+      ) : null}
+
+      <Card style={{ borderLeftWidth: 4, borderLeftColor: accent.strong }}>
         <Eyebrow>{t("daily_shloka")}</Eyebrow>
         {daily ? (
           <>
-            <Sanskrit large>{daily.verse.sanskrit}</Sanskrit>
-            {daily.verse.anuvad_hi ? <P>{daily.verse.anuvad_hi}</P> : null}
+            <Sanskrit>{daily.verse.sanskrit}</Sanskrit>
             <P muted small>
               {TEXT_TITLES[daily.chapter.text_id]?.hi ?? daily.chapter.text_title_hi} · {daily.chapter.title_hi} · {daily.verse.label}
             </P>
-            <Link href={{ pathname: "/samhita/[id]", params: { id: daily.chapter.content_id, verse: daily.verse.verse_id } }} asChild>
-              <Pressable accessibilityRole="link"><Text style={st.link}>{t("read_chapter")} →</Text></Pressable>
+            <Link href="/daily-shloka" asChild>
+              <Pressable accessibilityRole="link"><Text style={[st.link, { color: accent.ink }]}>{t("read_chapter")} →</Text></Pressable>
             </Link>
           </>
         ) : (
@@ -54,82 +97,53 @@ export default function PracticeTab() {
         )}
       </Card>
 
-      <View style={st.row2}>
-        <Card style={{ flex: 1 }}>
-          <Text style={st.streak}>🔥 {streak.current}</Text>
-          <P small>{t("streak_days")}</P>
-          <View style={st.dots}>
-            {recentDays(days, 7, today).map((d) => <View key={d.day} style={[st.dot, d.studied && { backgroundColor: colors.turmeric }]} />)}
-          </View>
-        </Card>
-        <Card style={{ flex: 1 }}>
-          <Eyebrow>{t("continue_reading")}</Eyebrow>
-          {latest && latestEntry ? (
-            <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
-              <Pressable style={{ gap: 6 }} accessibilityRole="link">
-                <P small>{latestEntry.title_hi}</P>
-                <ProgressBar percent={latest.percent} />
-              </Pressable>
-            </Link>
-          ) : (
-            <Link href="/curriculum" asChild><Pressable accessibilityRole="link"><Text style={st.link}>{t("samhita_library")} →</Text></Pressable></Link>
-          )}
-        </Card>
+      <SectionTitle>{t("explore")}</SectionTitle>
+      <View style={st.grid}>
+        {EXPLORE_SECTIONS.map((sec) => {
+          const tone = palette[sec.color];
+          return (
+            <Tile
+              key={sec.id}
+              href={sec.route}
+              title={sec.title[locale]}
+              subtitle={sec.blurb[locale]}
+              icon={sec.icon as never}
+              strong={tone.strong}
+              soft={tone.soft}
+              ink={tone.ink}
+              badge={sec.status === "soon" ? t("coming_soon") : undefined}
+            />
+          );
+        })}
       </View>
-
-      <View style={st.tiles}>
-        {([
-          ["/mock", "⏱", t("mock_test"), `${totalQuestions} ${t("questions")}`],
-          ["/flashcards", "🃏", t("nav_flashcards"), "SM-2"],
-          ["/dravya", "🌿", t("nav_dravya"), ""],
-        ] as const).map(([href, ic, label, sub]) => (
-          <Link key={href} href={href} asChild>
-            <Pressable style={st.tile} accessibilityRole="link">
-              <Text style={{ fontSize: 26 }}>{ic}</Text>
-              <Text style={st.tileText}>{label}</Text>
-              {sub ? <Text style={st.tileSub}>{sub}</Text> : null}
-            </Pressable>
-          </Link>
-        ))}
-      </View>
-
-      <Card>
-        <H2>{t("practice_by_subject")}</H2>
-        {subjects.map((s) => (
-          <LinkRow key={s} href={{ pathname: "/practice/subject/[subject]", params: { subject: s } }} title={subjectName(s, "hi")} subtitle={subjectName(s, "en")} />
-        ))}
-      </Card>
-
-      {pyqSets.length > 0 ? (
-        <Card>
-          <H2>{t("aiapget_pyq")}</H2>
-          <P muted small>{t("aiapget_pyq_note")}</P>
-          {pyqSets.map((a) => (
-            <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? `${a.question_count}` : undefined} />
-          ))}
-        </Card>
-      ) : null}
-
-      <Card>
-        <H2>{t("chapter_tests")}</H2>
-        {chapterTests.map((a) => (
-          <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? `${a.question_count}` : undefined} />
-        ))}
-      </Card>
       <P muted small>{t("offline_ready")}</P>
     </Screen>
   );
 }
 
+function BigAction({ href, icon, title, sub, tone }: { href: "/daily-quiz" | "/practice"; icon: "flash-outline" | "create-outline"; title: string; sub: string; tone: { strong: string; soft: string; ink: string } }) {
+  return (
+    <Link href={href} asChild>
+      <Pressable accessibilityRole="link" style={({ pressed }) => [st.big, { backgroundColor: tone.strong, opacity: pressed ? 0.9 : 1 }]}>
+        <Ionicons name={icon} size={26} color="#fff" />
+        <Text style={st.bigTitle}>{title}</Text>
+        <Text style={st.bigSub}>{sub}</Text>
+      </Pressable>
+    </Link>
+  );
+}
+
 const st = StyleSheet.create({
-  header: { flexDirection: "row", alignItems: "center", gap: 8 },
-  link: { color: colors.forest, fontWeight: "700", marginTop: 4 },
+  hello: { flexDirection: "row", alignItems: "center", gap: 8 },
+  greet: { fontSize: 24, fontWeight: "700", color: colors.ink },
   row2: { flexDirection: "row", gap: 12 },
-  streak: { fontSize: 30, fontWeight: "700", color: colors.turmeric },
+  stat: { flex: 1, gap: 4 },
+  statValue: { fontSize: 26, fontWeight: "700", color: colors.turmericText },
   dots: { flexDirection: "row", gap: 5 },
-  dot: { width: 12, height: 12, borderRadius: 6, backgroundColor: colors.line },
-  tiles: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
-  tile: { width: "30%", flexGrow: 1, backgroundColor: "#fff", borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 14, alignItems: "center", gap: 4 },
-  tileText: { fontWeight: "700", color: colors.ink, textAlign: "center" },
-  tileSub: { fontSize: 12, color: colors.muted },
+  dot: { width: 11, height: 11, borderRadius: 6, backgroundColor: colors.paperDeep },
+  big: { flex: 1, borderRadius: 16, padding: 14, gap: 4, minHeight: 120 },
+  bigTitle: { color: "#fff", fontSize: 17, fontWeight: "700" },
+  bigSub: { color: "#fff", fontSize: 12.5, lineHeight: 18, opacity: 0.92 },
+  link: { fontWeight: "700", marginTop: 4 },
+  grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
 });

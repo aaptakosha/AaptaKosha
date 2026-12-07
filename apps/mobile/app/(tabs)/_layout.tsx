@@ -1,17 +1,27 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { Tabs } from "expo-router";
 import type { ComponentProps } from "react";
-import type { ColorValue } from "react-native";
+import { Text, View, type ColorValue } from "react-native";
+import { KoshaMark } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
 import { colors } from "../../src/theme";
 
 type Icon = ComponentProps<typeof Ionicons>["name"];
-const icon = (name: Icon) =>
-  function TabIcon({ color, size }: { color: ColorValue; size: number }) {
-    return <Ionicons name={name} color={color as string} size={size} />;
+const icon = (name: Icon, focusedName: Icon) =>
+  function TabIcon({ color, size, focused }: { color: ColorValue; size: number; focused: boolean }) {
+    return <Ionicons name={focused ? focusedName : name} color={color as string} size={size} />;
   };
 
-/** Three tabs: Practice (daily study), Curriculum (Samhita + NCISM), Me (account, progress, saved). */
+function Brand() {
+  return (
+    <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
+      <KoshaMark size={24} />
+      <Text style={{ fontSize: 19, fontWeight: "700", color: colors.forest }}>AaptaKosha</Text>
+    </View>
+  );
+}
+
+/** Five tabs: Home, Samhita, BAMS, Practice, Profile. Everything else opens as a stack screen. */
 export default function TabsLayout() {
   const { t } = useApp();
   return (
@@ -19,15 +29,19 @@ export default function TabsLayout() {
       screenOptions={{
         tabBarActiveTintColor: colors.forest,
         tabBarInactiveTintColor: colors.muted,
-        tabBarStyle: { backgroundColor: "#fff", borderTopColor: colors.line },
+        tabBarStyle: { backgroundColor: colors.card, borderTopColor: colors.line },
+        tabBarLabelStyle: { fontWeight: "600" },
         headerStyle: { backgroundColor: colors.paper },
+        headerShadowVisible: false,
         headerTintColor: colors.forest,
         headerTitleStyle: { fontWeight: "700" },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: t("nav_practice"), headerTitle: t("app_name"), tabBarIcon: icon("checkmark-circle-outline") }} />
-      <Tabs.Screen name="curriculum" options={{ title: t("nav_curriculum"), tabBarIcon: icon("book-outline") }} />
-      <Tabs.Screen name="me" options={{ title: t("nav_me"), tabBarIcon: icon("person-circle-outline") }} />
+      <Tabs.Screen name="index" options={{ title: t("nav_home"), headerTitle: () => <Brand />, tabBarIcon: icon("home-outline", "home") }} />
+      <Tabs.Screen name="samhita" options={{ title: t("nav_samhita"), headerTitle: t("samhita_library"), tabBarIcon: icon("library-outline", "library") }} />
+      <Tabs.Screen name="bams" options={{ title: t("nav_bams"), headerTitle: t("bams_course"), tabBarIcon: icon("school-outline", "school") }} />
+      <Tabs.Screen name="practice" options={{ title: t("nav_practice"), tabBarIcon: icon("checkmark-circle-outline", "checkmark-circle") }} />
+      <Tabs.Screen name="profile" options={{ title: t("nav_profile"), tabBarIcon: icon("person-circle-outline", "person-circle") }} />
     </Tabs>
   );
 }

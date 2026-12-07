@@ -12,8 +12,8 @@ import { useAsync } from "../../src/use-content";
 
 const chapters = content.list("samhita_chapter");
 
-/** Me tab: account and sync, language, progress and streaks, bookmarks/notes, feedback. */
-export default function MeTab() {
+/** Profile tab: account and sync, language, progress and streaks, bookmarks/notes, feedback. */
+export default function ProfileTab() {
   const { t, locale, setLocale, data, session, configured, sync, syncNow, signOut } = useApp();
   const cardIds = useAsync(async () => {
     const decks = await content.decks();
@@ -46,7 +46,7 @@ export default function MeTab() {
       <Card>
         <H2>{t("language")}</H2>
         <View style={st.row} accessibilityRole="radiogroup">
-          {(["hi", "en"] as Locale[]).map((l) => (
+          {(["en", "hi"] as Locale[]).map((l) => (
             <Pressable key={l} accessibilityRole="radio" accessibilityState={{ checked: locale === l }} onPress={() => setLocale(l)} style={[st.chip, locale === l && st.chipOn]}>
               <Text style={[st.chipText, locale === l && { color: colors.forest, fontWeight: "700" }]}>{l === "hi" ? "हिन्दी" : "English"}</Text>
             </Pressable>
@@ -54,7 +54,7 @@ export default function MeTab() {
         </View>
       </Card>
 
-      <H2>{t("progress_title")}</H2>
+      <H2>{t("study_dashboard")}</H2>
       <View style={st.grid}>
         <Stat value={`🔥 ${d.streak.current}`} label={t("streak_days")} sub={`${t("longest_streak")}: ${d.streak.longest}`} />
         <Stat value={`${d.chapters.completed}/${d.chapters.total}`} label={t("chapters_completed")} />

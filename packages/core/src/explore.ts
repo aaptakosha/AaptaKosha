@@ -1,0 +1,238 @@
+/**
+ * App organisation shared by the mobile app (and available to web): the Explore sections,
+ * the BAMS year → subject → paper → chapter tree, and the Sthana structure of each Samhita.
+ *
+ * Only STRUCTURE lives here (names of sections, years, Sthanas). Academic content always comes
+ * from @aaptakosha/content; a section or item with nothing behind it is reported as "soon" so the
+ * app can show a clean "Coming soon" state instead of inventing anything.
+ */
+import type { Curriculum, CurriculumNode, RegistryEntry } from "./schema";
+import { dayKey } from "./dates";
+import { hashString, seededRandom, shuffle } from "./random";
+import type { UserData } from "./userdata";
+
+export type Bi = { en: string; hi: string };
+export type SectionStatus = "live" | "soon";
+
+/** Palette keys shared with the web design tokens (apps/web/app/globals.css). */
+export type PaletteKey = "neem" | "haridra" | "sindoor" | "nila" | "ochre" | "plum" | "sona" | "masi";
+
+export type ExploreSection = {
+  id: string;
+  /** app route the tile opens */
+  route: string;
+  title: Bi;
+  blurb: Bi;
+  /** Ionicons glyph name (mobile); purely decorative */
+  icon: string;
+  color: PaletteKey;
+  status: SectionStatus;
+};
+
+/** The Explore grid on Home, in display order. */
+export const EXPLORE_SECTIONS: readonly ExploreSection[] = [
+  { id: "samhita", route: "/samhita", title: { en: "Samhitas", hi: "संहिता" }, blurb: { en: "Read the classics, Sthana by Sthana", hi: "स्थान-क्रम से मूल ग्रन्थ" }, icon: "library-outline", color: "neem", status: "live" },
+  { id: "bams", route: "/bams", title: { en: "BAMS Course", hi: "बी.ए.एम.एस. पाठ्यक्रम" }, blurb: { en: "Year-wise subjects and chapters", hi: "वर्षवार विषय और अध्याय" }, icon: "school-outline", color: "nila", status: "live" },
+  { id: "exams", route: "/exams", title: { en: "Exams", hi: "परीक्षा" }, blurb: { en: "PYQ, mock tests, AIAPGET", hi: "पिछले प्रश्न, मॉक टेस्ट, AIAPGET" }, icon: "document-text-outline", color: "sindoor", status: "live" },
+  { id: "daily-shloka", route: "/daily-shloka", title: { en: "Daily Shloka", hi: "आज का श्लोक" }, blurb: { en: "One verse a day", hi: "प्रतिदिन एक श्लोक" }, icon: "sunny-outline", color: "haridra", status: "live" },
+  { id: "revise", route: "/flashcards", title: { en: "Flashcards", hi: "फ़्लैशकार्ड" }, blurb: { en: "Revise with spaced repetition", hi: "अन्तराल-पुनरावृत्ति से दोहराएँ" }, icon: "albums-outline", color: "plum", status: "live" },
+  { id: "dravya", route: "/dravya", title: { en: "Dravya cards", hi: "द्रव्य कार्ड" }, blurb: { en: "Rasa, guna, virya, vipaka", hi: "रस, गुण, वीर्य, विपाक" }, icon: "leaf-outline", color: "neem", status: "live" },
+  { id: "tools", route: "/tools", title: { en: "Tools", hi: "उपकरण" }, blurb: { en: "Study and clinical tools", hi: "अध्ययन व चिकित्सा उपकरण" }, icon: "construct-outline", color: "ochre", status: "soon" },
+  { id: "saved", route: "/saved", title: { en: "Bookmarks & Notes", hi: "बुकमार्क व नोट्स" }, blurb: { en: "Everything you saved", hi: "आपका सहेजा हुआ" }, icon: "bookmark-outline", color: "sona", status: "live" },
+  { id: "community", route: "/community", title: { en: "Community", hi: "समुदाय" }, blurb: { en: "Discuss with fellow students", hi: "साथी विद्यार्थियों से चर्चा" }, icon: "people-outline", color: "nila", status: "soon" },
+  { id: "news", route: "/news", title: { en: "News", hi: "समाचार" }, blurb: { en: "NCISM and AYUSH updates", hi: "NCISM व आयुष समाचार" }, icon: "newspaper-outline", color: "masi", status: "soon" },
+];
+
+export function exploreSection(id: string): ExploreSection | undefined {
+  return EXPLORE_SECTIONS.find((s) => s.id === id);
+}
+
+// ------------------------------------------------------------------ BAMS
+
+export type BamsYear = { year: 1 | 2 | 3 | 4; slug: string; title: Bi; short: Bi };
+
+/** NCISM professional years. Final year has no curriculum in the content set yet. */
+export const BAMS_YEARS: readonly BamsYear[] = [
+  { year: 1, slug: "first", title: { en: "First Professional BAMS", hi: "प्रथम व्यावसायिक बी.ए.एम.एस." }, short: { en: "1st Year", hi: "प्रथम वर्ष" } },
+  { year: 2, slug: "second", title: { en: "Second Professional BAMS", hi: "द्वितीय व्यावसायिक बी.ए.एम.एस." }, short: { en: "2nd Year", hi: "द्वितीय वर्ष" } },
+  { year: 3, slug: "third", title: { en: "Third Professional BAMS", hi: "तृतीय व्यावसायिक बी.ए.एम.एस." }, short: { en: "3rd Year", hi: "तृतीय वर्ष" } },
+  { year: 4, slug: "final", title: { en: "Final Professional BAMS", hi: "अन्तिम व्यावसायिक बी.ए.एम.एस." }, short: { en: "Final Year", hi: "अन्तिम वर्ष" } },
+];
+
+export type Paper = { node: CurriculumNode; index: number; label: Bi; chapters: CurriculumNode[] };
+
+const ROMAN = ["I", "II", "III", "IV", "V"];
+const HI_ORD = ["प्रथम", "द्वितीय", "तृतीय", "चतुर्थ", "पञ्चम"];
+
+/** Papers of a subject (top-level "paper" nodes). A subject with no paper level is one implicit paper. */
+export function subjectPapers(subject: Curriculum["subjects"][number]): Paper[] {
+  const papers = subject.nodes.filter((n) => n.node_type === "paper");
+  if (!papers.length)
+    return [{ node: { node_id: `${subject.subject_id}-p1`, node_type: "paper", code: "I", name: "Paper I", status: "implicit", children: subject.nodes }, index: 0, label: { en: "Paper 1", hi: "प्रथम प्रश्नपत्र" }, chapters: subject.nodes }];
+  return papers.map((node, i) => ({
+    node,
+    index: i,
+    label: { en: `Paper ${i + 1}`, hi: `${HI_ORD[i] ?? i + 1} प्रश्नपत्र` },
+    chapters: node.children ?? [],
+  }));
+}
+
+export function paperCode(i: number): string {
+  return ROMAN[i] ?? String(i + 1);
+}
+
+export type ChipKind = "notes" | "quiz" | "saq_laq" | "video";
+export const CHIP_ORDER: readonly ChipKind[] = ["notes", "quiz", "saq_laq", "video"];
+export const CHIP_LABELS: Record<ChipKind, Bi> = {
+  notes: { en: "Notes", hi: "नोट्स" },
+  quiz: { en: "Quiz", hi: "क्विज़" },
+  saq_laq: { en: "SAQ/LAQ", hi: "लघु/दीर्घ प्रश्न" },
+  video: { en: "Video", hi: "वीडियो" },
+};
+
+export type ChapterResources = {
+  /** study notes, modules and NCISM chapter guides */
+  notes: string[];
+  /** Samhita chapters (readable in the reader) */
+  samhita: string[];
+  /** chapter tests */
+  quizzes: string[];
+  /** availability of each chip; SAQ/LAQ and video have no content source yet */
+  chips: Record<ChipKind, boolean>;
+};
+
+/** Content linked from a syllabus node and all of its children, grouped by what the chip opens. */
+export function chapterResources(node: CurriculumNode, entry: (id: string) => RegistryEntry | undefined): ChapterResources {
+  const seen = new Set<string>();
+  const notes: string[] = [];
+  const samhita: string[] = [];
+  const quizzes: string[] = [];
+  const walk = (n: CurriculumNode) => {
+    for (const id of n.content_ids ?? []) {
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const e = entry(id);
+      if (!e) continue;
+      if (e.kind === "study_note" || e.kind === "study_module" || e.kind === "curriculum_chapter") notes.push(id);
+      else if (e.kind === "samhita_chapter") samhita.push(id);
+      else if (e.kind === "assessment") quizzes.push(id);
+    }
+    for (const c of n.children ?? []) walk(c);
+  };
+  walk(node);
+  return {
+    notes,
+    samhita,
+    quizzes,
+    chips: { notes: notes.length + samhita.length > 0, quiz: quizzes.length > 0, saq_laq: false, video: false },
+  };
+}
+
+/** Find a node anywhere in a subject by id. */
+export function findNode(nodes: readonly CurriculumNode[], nodeId: string): CurriculumNode | undefined {
+  for (const n of nodes) {
+    if (n.node_id === nodeId) return n;
+    const hit = findNode(n.children ?? [], nodeId);
+    if (hit) return hit;
+  }
+  return undefined;
+}
+
+// --------------------------------------------------------------- Samhitas
+
+export type SthanaDef = { section_id: string; title: Bi };
+
+/**
+ * Classical divisions (Sthana / Khanda) of each Samhita, in canonical order. Names only: the chapters
+ * come from the content registry, and a division with no chapters yet is shown as "Coming soon".
+ */
+export const SAMHITA_STHANAS: Record<string, readonly SthanaDef[]> = {
+  charaka: [
+    { section_id: "sutrasthana", title: { en: "Sutrasthana", hi: "सूत्रस्थान" } },
+    { section_id: "nidanasthana", title: { en: "Nidanasthana", hi: "निदानस्थान" } },
+    { section_id: "vimanasthana", title: { en: "Vimanasthana", hi: "विमानस्थान" } },
+    { section_id: "sharirasthana", title: { en: "Sharirasthana", hi: "शारीरस्थान" } },
+    { section_id: "indriyasthana", title: { en: "Indriyasthana", hi: "इन्द्रियस्थान" } },
+    { section_id: "chikitsasthana", title: { en: "Chikitsasthana", hi: "चिकित्सास्थान" } },
+    { section_id: "kalpasthana", title: { en: "Kalpasthana", hi: "कल्पस्थान" } },
+    { section_id: "siddhisthana", title: { en: "Siddhisthana", hi: "सिद्धिस्थान" } },
+  ],
+  sushruta: [
+    { section_id: "sutrasthana", title: { en: "Sutrasthana", hi: "सूत्रस्थान" } },
+    { section_id: "nidanasthana", title: { en: "Nidanasthana", hi: "निदानस्थान" } },
+    { section_id: "sharirasthana", title: { en: "Sharirasthana", hi: "शारीरस्थान" } },
+    { section_id: "chikitsasthana", title: { en: "Chikitsasthana", hi: "चिकित्सास्थान" } },
+    { section_id: "kalpasthana", title: { en: "Kalpasthana", hi: "कल्पस्थान" } },
+    { section_id: "uttaratantra", title: { en: "Uttaratantra", hi: "उत्तरतन्त्र" } },
+  ],
+  "ashtanga-hridaya": [
+    { section_id: "sutrasthana", title: { en: "Sutrasthana", hi: "सूत्रस्थान" } },
+    { section_id: "sharirasthana", title: { en: "Sharirasthana", hi: "शारीरस्थान" } },
+    { section_id: "nidanasthana", title: { en: "Nidanasthana", hi: "निदानस्थान" } },
+    { section_id: "chikitsasthana", title: { en: "Chikitsasthana", hi: "चिकित्सास्थान" } },
+    { section_id: "kalpasiddhisthana", title: { en: "Kalpa-Siddhisthana", hi: "कल्पसिद्धिस्थान" } },
+    { section_id: "uttarasthana", title: { en: "Uttarasthana", hi: "उत्तरस्थान" } },
+  ],
+  "madhava-nidana": [{ section_id: "nidanasthana", title: { en: "Nidana", hi: "निदान" } }],
+  sarangadhara: [
+    { section_id: "purva", title: { en: "Purva Khanda", hi: "पूर्वखण्ड" } },
+    { section_id: "madhyama", title: { en: "Madhyama Khanda", hi: "मध्यखण्ड" } },
+    { section_id: "uttara", title: { en: "Uttara Khanda", hi: "उत्तरखण्ड" } },
+  ],
+};
+
+export type Sthana = { section_id: string; title: Bi; chapters: RegistryEntry[]; status: SectionStatus };
+
+/** Sthanas of one Samhita: canonical divisions first, then any extra section the content has. */
+export function samhitaSthanas(textId: string, chapters: readonly RegistryEntry[]): Sthana[] {
+  const own = chapters
+    .filter((c) => c.kind === "samhita_chapter" && c.text_id === textId)
+    .sort((a, b) => (a.chapter_no ?? 0) - (b.chapter_no ?? 0) || a.order - b.order);
+  const defs = SAMHITA_STHANAS[textId] ?? [];
+  const out: Sthana[] = defs.map((d) => {
+    const list = own.filter((c) => c.section_id === d.section_id);
+    return { section_id: d.section_id, title: d.title, chapters: list, status: list.length ? "live" : "soon" };
+  });
+  const known = new Set(defs.map((d) => d.section_id));
+  for (const c of own) {
+    const sid = c.section_id ?? "other";
+    if (known.has(sid)) continue;
+    known.add(sid);
+    const list = own.filter((x) => (x.section_id ?? "other") === sid);
+    out.push({ section_id: sid, title: { en: sid, hi: sid }, chapters: list, status: "live" });
+  }
+  return out;
+}
+
+/** Previous / next chapter within the same Sthana (for reader navigation). */
+export function siblingChapters(chapterId: string, chapters: readonly RegistryEntry[]): { prev?: RegistryEntry; next?: RegistryEntry } {
+  const me = chapters.find((c) => c.content_id === chapterId);
+  if (!me) return {};
+  const list = chapters
+    .filter((c) => c.kind === "samhita_chapter" && c.text_id === me.text_id && c.section_id === me.section_id)
+    .sort((a, b) => (a.chapter_no ?? 0) - (b.chapter_no ?? 0));
+  const i = list.findIndex((c) => c.content_id === chapterId);
+  return { prev: i > 0 ? list[i - 1] : undefined, next: i >= 0 && i < list.length - 1 ? list[i + 1] : undefined };
+}
+
+// ------------------------------------------------------------ Home helpers
+
+/** Study activities (a chapter read, a quiz finished, cards reviewed) that make up a day's goal. */
+export const DAILY_GOAL_ACTIVITIES = 3;
+
+export function todayActivities(data: UserData, day: string = dayKey()): number {
+  return data.study_days[day]?.activities ?? 0;
+}
+
+export type GreetingKey = "greeting_morning" | "greeting_afternoon" | "greeting_evening";
+export function greetingKey(hour: number): GreetingKey {
+  if (hour < 12) return "greeting_morning";
+  if (hour < 17) return "greeting_afternoon";
+  return "greeting_evening";
+}
+
+/** The same set of questions for everyone on a given day, in a stable order. */
+export function pickDailyQuestions<Q>(pool: readonly Q[], day: string = dayKey(), count = 10): Q[] {
+  if (pool.length <= count) return shuffle(pool, seededRandom(`daily-quiz:${day}`));
+  return shuffle(pool, seededRandom(hashString(`daily-quiz:${day}`))).slice(0, count);
+}

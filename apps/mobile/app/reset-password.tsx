@@ -35,7 +35,7 @@ export default function ResetPassword() {
     return (
       <Screen>
         <Notice>✓ {t("password_updated")}</Notice>
-        <Button title={t("nav_me")} onPress={() => router.replace("/me")} />
+        <Button title={t("nav_profile")} onPress={() => router.replace("/profile")} />
       </Screen>
     );
   }
