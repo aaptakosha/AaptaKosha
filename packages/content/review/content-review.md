@@ -36,3 +36,12 @@ AaptaKosha editorial, AI-drafted from the Sanskrit already in the repo (sa.wikis
 - Ma. 1/26 reads ततोद्धृत्य तच्चूर्णं ग्राह्यं — the witness text of v. 25 also looks short (पुटपाकेन विपचेन्मन्दवह्निना lacks a word). Translated as "[रस/चूर्ण]"; check the printed reading.
 - Ma. 1/38–42 repeat 1/25–29 in the Wikisource witness (flagged `repeat_of_verses_25_29_in_witness`); decide whether to drop them or keep as a witness duplicate.
 - Unimportant shlokas have Hindi meaning only; no classical टीका translation yet (Adhamalla / Kashiram not in the repo).
+
+## AyUG-RB study notes `note.rb.01`–`note.rb.12` + MCQ sets `rb.bhaishajya-kalpana.set-1/2` (Dec 2026)
+
+AaptaKosha editorial, AI-drafted. Every shloka is copied from the Sharangadhara files in this repo; the Hindi अनुवाद of Madhyama 2, 6, 7, 9, 10, 11, 12 and Purva 1 verses quoted in the notes is new and unreviewed. Please check:
+- Metric values follow the AFI table (कर्ष 12 g, पल 48 g, कुडव 192 g, प्रस्थ 768 g, आढक 3.072 kg, द्रोण 12.288 kg, तुला 4.8 kg; माष 1 g, रत्ती 125 mg). शाण ≈ 3 g and कोल ≈ 6 g are derived from पू. १/२०–२१, not taken from AFI.
+- Ma. 9/3 reads कठिनेऽष्टगुणं and मध्यमे … अष्टगुणं (both ×8); many textbooks teach मध्यम ×8, कठिन ×16. The note follows the witness.
+- Note 11: the अष्टसंस्कार table and Note 12: the भस्म परीक्षा table are textbook summaries with no shloka — verses from रसरत्नसमुच्चय / रसतरङ्गिणी are not yet in the app; add them from a citable edition.
+- Note 10: the general सन्धान method and सिद्धि लक्षण are textbook summaries, not Sharangadhara verses.
+- Modern-correlation boxes mention Rule 161B and Schedule E(1) of the Drugs Rules, 1945 without numbers; a reviewer may add the current figures.
