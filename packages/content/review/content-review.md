@@ -92,3 +92,17 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sarangadhara
 - 5/32 contains v. 31 (यकृत्, नेत्र, हृदय पित्त) — anuvad covers both and notes it.
 - 5/27–28: पञ्च वायु mapped to the स्थान list in order (अपान–मलाशय, समान–कोष्ठ/अग्नि, प्राण–हृदय, उदान–कण्ठ, व्यान–सर्वाङ्ग); 5/27 lists six places for five वायु (कोष्ठ and वह्निस्थान both for समान) — confirm.
 - 5/51 विष्णुपदामृत / अम्बरपीयूष rendered literally (आकाश का अमृत).
+
+## Charaka Sutrasthana 1 (दीर्घञ्जीवितीय) — anuvad realigned, typos corrected, tiers (8 Dec 2026)
+
+Audit: verses 1–67 carried an anuvad of their own Sanskrit; from 68 to 133 and 136–140 the anuvad was generic filler and the vyakhya was the unit summary pasted on every verse. Applied by `scripts/fixes/2026-12-charaka-su1-anuvad-realign.py` (AaptaKosha editorial, AI-drafted). Please check:
+- 71 verses re-translated (68–133, 136–140) and 11 earlier anuvad tightened (42, 44, 47, 49, 52, 54, 55, 64, 66, 67, 135). Pasted vyakhya removed for 68–140.
+- **Sanskrit corrected to the carakasamhitaonline.com reading** (Deerghanjiviteeya_Adhyaya, fetched 8 Dec 2026) — these were transcription typos in the earlier witness, not rewordings: 6 विघ्नमूता यदारोगाः→विघ्नभूता यदा रोगाः; 25 त्रिस्कन्धाम्→त्रिस्कन्धम्; 37 हर्षाद्भतैः→हर्षाद्भूतैः; 42 संयोगोधारि→संयोगो धारि (spacing); 43 त्स्यायुषः→तस्यायुषः; 47 चेतमं→चेतनं; 74 कलिन्यो→फलिन्यो; 79 बिम्बी च्छर्दने→बिम्बी च च्छर्दने; 81 द्विविदं→द्विविधं; 95 मूत्र→मूत्रं; 96 कुष्टि→कुष्ठि; 100 स्निग्दंपित्ता→स्निग्धं पित्ता; 106 अष्ट्रीणाम्→उष्ट्रीणाम्; 114 त्र्यो→त्रयो; 120 ओषधिर्→ओषधीर्; 128 अपमौषधम्→अतमौषधम्; 133 वुभूषुः→बुभूषुः; 134 श्रेष्टो→श्रेष्ठो; 136 सूत्राण→सूत्रण.
+- **54 second line changed**: the old file read `त्रयाणां सन्निकर्षोऽयं त्रिविधो हेतुसंग्रहः`; carakasamhitaonline (and the standard text) read `द्वयाश्रयाणां व्याधीनां त्रिविधो हेतुसंग्रहः`. Please confirm against a print (NIIMH e-Samhita).
+- Readings left as they are but worth a look: 14 दयमस्य (CS online: द(य)मस्य, i.e. दमस्य with variant); 9 कपिञ्जलः, 10 कौण्डिल्यौ, 31 भेलः, 40 भवाय — CS online prints bracketed variants.
+- 94 `अथोऽरूक्षं`: anuvad gives मूत्र as रूक्ष; some readers take it as अरूक्ष. Confirm with Chakrapani.
+- 40 shlokas ★ important: the 33 NCISM recitation verses (15, 24, 28, 29, 31, 41, 42, 44–67, 134, 135) plus 68, 71, 72 (द्रव्य/औद्भिद भेद), 107 (क्षीर गुण), 123, 124, 126 (भिषगुत्तम, अविज्ञात औषध, योगाद् विषम्). Parallels cited in notes: अ. हृ. सू. १/११, १/१४, १/२१.
+
+## Ashtanga Hridaya Sutrasthana 3 (ऋतुचर्या) — anuvad realigned (8 Dec 2026)
+
+Found by the new alignment check in `validate.ts`: from about verse 19 the anuvad had become a running paraphrase of the season regimen, one or more verses off. Verses 18–58 re-translated verse by verse by `scripts/fixes/2026-12-ah-su3-anuvad-realign.py`; drifted vyakhya removed. Sanskrit untouched. No tiers added yet (chapter still to be tiered). Please check the paraphrase-heavy descriptive verses 21–24 and 33–41 (pleasure-garden imagery) and 56 (घनान्त = शरद्).

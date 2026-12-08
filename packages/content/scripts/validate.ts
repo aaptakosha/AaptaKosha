@@ -109,6 +109,28 @@ for (const [cid, doc] of loaded) {
       if (prev) err(`${v.verse_id}: duplicates the Sanskrit of ${prev}`);
       else seenText.set(key, v.verse_id);
     }
+    // Anuvad must track its own verse (Charaka Su 1 from v68 and AH Su 3 from v19 drifted before 8 Dec 2026).
+    // Heuristic: a translation shares some word stems with its Sanskrit (names, dravya, technical terms).
+    // Five or more consecutive substantial verses with almost no shared stems means the layer has slipped.
+    const stems = (t: string) => new Set((t.match(/[\u0900-\u097f]+/g) ?? []).filter((w) => w.length >= 3).map((w) => w.slice(0, 3)));
+    let drift: string[] = [];
+    const flushDrift = () => {
+      if (drift.length >= 5) err(`${cid}: anuvad_hi of ${drift[0]}…${drift[drift.length - 1]} (${drift.length} verses in a row) shares almost no words with its Sanskrit — misaligned translation?`);
+      drift = [];
+    };
+    for (const v of doc.verses) {
+      if (!v.anuvad_hi || v.sanskrit.length < 40) { flushDrift(); continue; }
+      const s = stems(v.sanskrit), a = stems(v.anuvad_hi);
+      let shared = 0;
+      for (const x of s) if (a.has(x)) shared++;
+      if (shared / Math.max(1, s.size) < 0.08) drift.push(v.label);
+      else flushDrift();
+    }
+    flushDrift();
+    // One व्याख्या pasted onto many verses is a unit summary, not a verse explanation.
+    const vyakhyaCount = new Map<string, number>();
+    for (const v of doc.verses) if (v.vyakhya_hi) vyakhyaCount.set(v.vyakhya_hi, (vyakhyaCount.get(v.vyakhya_hi) ?? 0) + 1);
+    for (const [text, n] of vyakhyaCount) if (n >= 4) err(`${cid}: the same vyakhya_hi is on ${n} verses ("${text.slice(0, 40)}…")`);
     // Template text must not pose as translation or commentary (see scripts/fixes/2026-12-remove-template-layers.py).
     const skeleton = (text: string, v: { anuvad_hi?: string; vyakhya_hi?: string }) => {
       let x = text;
