@@ -19,6 +19,7 @@ const pages = [
   ["/practice/dg.fundamentals.set-1", "द्रव्यगुण"],
   ["/samhita/sarangadhara.madhyama.02", "पदच्छेद · अन्वय"],
   ["/samhita/sarangadhara.madhyama.07", "पदच्छेद · अन्वय"],
+  ["/samhita/sarangadhara.madhyama.06", "पदच्छेद · अन्वय"],
   ["/samhita/charaka.sutra.01", "पदच्छेद · अन्वय"],
   ["/samhita/charaka.sutra.01", "विरेचन में प्रयोग करनी चाहिए"],
   ["/study/note.at.07-sarpa-visha-darvikara-mandali-rajimanta", "च. चि. २३/१२४–१२६"],

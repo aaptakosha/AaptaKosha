@@ -197,3 +197,13 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rn-paper2-ov
 - **Srotas map is a teaching judgement**, not a classical list — especially उदर (उदकवह + स्वेदवह), प्रमेह (मेदोवह + मूत्रवह), खालित्य–पालित्य (अस्थिवह, केश as अस्थि-मल), फिरङ्ग / उपदंश (शुक्रवह by entry route), श्लीपद, हृद्रोग (रसवह vs प्राणवह), गलगण्ड. Also the dushti-type labels: कास as विमार्गगमन of प्राणवह, अतिसार as अतिप्रवृत्ति.
 - Modern correlation pairs (तमक श्वास ↔ asthma/COPD, ग्रहणी ↔ malabsorption/IBS/IBD, परिणाम शूल ↔ duodenal-ulcer pattern, आमवात ↔ RA, वातरक्त ↔ gout) are teaching correlations.
 - माधवनिदान verses quoted still carry `needs_print_collation` in the samhita files (Wikisource rev 75848).
+
+## Sharangadhara Madhyama 6 (चूर्ण कल्पना) — Hindi anuvad + important-shloka layers (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted from the Sanskrit in the repo (sa.wikisource witness); applied by `scripts/fixes/2026-12-sarangadhara-madhyama-06-anuvad.py`. Sanskrit untouched. Chapter marked `full` (witness has all 166 verses through the colophon) — confirm against a print. Please check:
+- 17 shlokas ★ important (Ma. 6/1–6 चूर्ण लक्षण, गुड-शर्करा-हिंगु, लेहन ×२ / पान ×४, अनुपान ३-२-१ पल, तैल-जल उपमा, भावना प्रमाण; 6/9 त्रिफला १:२:४; 6/12 त्रिकटु; 6/13 पञ्चकोल; 6/15 त्रिगन्ध-चतुर्जात; 6/17 जीवनीय गण; 6/20 अष्टवर्ग; 6/22 लवणपञ्चक; 6/25 क्षारद्वय; 6/32 & 6/37 सुदर्शन; 6/136 सितोपलादि). लवणभास्कर (139), हिङ्ग्वादि (121–123), तालीसादि (132) could be promoted.
+- Witness problems in `quality_flags`: 6/9, 6/13, 6/66 repeat the previous verse before their own text; 6/48 opens with the last half-line of 47; 6/158 `सप्तमुष्टिक इत्येष …` looks like a line from another yoga dropped into अश्वगन्धादि चूर्ण, and 6/159 carries 158's phala-shruti plus मुसल्यादि चूर्ण.
+- 6/15 calls त्रिगन्ध `पित्तकृत्` yet ends `पित्तश्लेष्मामयाञ्जयेत्` — contradictory; check the printed reading (वातश्लेष्मा…?).
+- 6/22 fifth salt reads `गुडम्`; 6/23 says the pentad ends with रोमक, so the anuvad gives रोमक as probable.
+- Typos left in the witness Sanskrit (not edited): 6/45 `यिवक्षार`, 6/65 `इ!पिप्पली`, 6/66 `हितमि!`, 6/148 `व्यिआ!घ्री`, 6/22 `सामुद्रि कं`.
+- Plant identities glossed only where standard (विश्वा/विश्वाह्व = शुण्ठी, अरुणा/विषा = अतिविषा, धन्वयासक = दुरालभा, वत्सक = कुटज, सुराष्ट्रजा = सौराष्ट्री, अरलुक = श्योनाक, जलधर = मुस्त, कुस्तुम्बुरु = धान्यक, कृतमाल = आरग्वध, वानरी = कपिकच्छु, आकारकरभ = अकरकरा). 6/74 भङ्गा (cannabis) and 6/164 अहिफेन (opium) are translated literally; both are Schedule E(1)/NDPS-controlled today — academic only.
