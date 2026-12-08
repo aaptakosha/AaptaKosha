@@ -58,6 +58,8 @@ const pages = [
   ["/study/note.kriya-sharir.11-ashraya-ashrayi-bhava", "अ. हृ. सू. ११/२६"],
   ["/study/note.sanskrit.paper-2.part-b.01-ayurveda-itihas", "सु. सू. १/२०–२१"],
   ["/practice/ks.mool-siddhanta-indriya-manas.set-1", "क्रिया शारीर"],
+  ["/study/note.rs.18-marma-sharira-saptottara-shata", "सु. शा. ६/८"],
+  ["/practice/rs.rachana-sharir.set-4", "मर्म"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],
