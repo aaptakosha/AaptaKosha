@@ -75,3 +75,11 @@ AaptaKosha editorial, AI-drafted from the Sanskrit in the repo (sa.wikisource wi
 - 7/7, 7/10 तेजोह्वा and 7/40 चन्द्रप्रभा (= कर्चूर per commentaries) glossed only where certain; 7/19 विष taken as शुद्ध वत्सनाभ (not stated in the verse).
 - 7/81 पुरसेवकः read as "गुग्गुलु-सेवी" (पुर = गुग्गुलु). 7/85 पुटं सप्तपलं read as पुरं (गुग्गुलु) — witness reads पुटं; flag if the printed text differs.
 - Headings printed inside verses 56, 70, 82, 84, 95, 101 are shown as [शीर्षक: …] in the anuvad.
+
+## Sharangadhara Madhyama 2 (क्वाथादि कल्पना) — Hindi anuvad + important-shloka layers (Dec 2026)
+
+AaptaKosha editorial, AI-drafted from the Sanskrit in the repo (sa.wikisource witness); applied by `scripts/fixes/2026-12-sarangadhara-madhyama-02-anuvad.py`. Please check:
+- 10 shlokas ★ important (Ma. 2/1–7 क्वाथ विधि, पर्याय, काल, सिता-मधु, प्रक्षेप, पात्र; 2/152 प्रमथ्या, 2/154 यवागू, 2/156 यूष) with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ. Dashamula (30–31) and the anna-prakriya verses (166–176) could be promoted.
+- 2/4: anuvad takes the अंश (¼, ⅛, 1/16) as sita for वात, पित्त, कफ in that order and मधु reversed; confirm against Adhamalla.
+- Witness problems flagged in `quality_flags`: 2/57 repeats 55–56 before its own ऐकाहिक verse; 2/97 (कृष्णा-त्रिवृत्-खण्ड चूर्ण) and 2/134 (तालीसादि चूर्ण) look misplaced from the चूर्ण chapter; 2/98 and 2/135 each carry two verses (97b+98, 134b+135). Headings printed inside verses are shown as [शीर्षक: …].
+- Plant identities glossed only where standard (अब्द = मुस्त, विश्व = शुण्ठी, गोस्तनी = द्राक्षा, वरा = त्रिफला, कालिङ्ग = इन्द्रयव); others (तुणि, पारिस-पिप्पल, शुकनासा, बृहत् सिंही, श्रेयसी, गुन्द्रा, वृक्षवन्दा) left as in the text.
