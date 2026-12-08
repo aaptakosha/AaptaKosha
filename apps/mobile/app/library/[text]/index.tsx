@@ -16,6 +16,7 @@ export default function SthanaList() {
   if (!text || !title) return <Screen><P>Not found: {text}</P></Screen>;
   const accent = samhitaAccent(text);
   const sthanas = samhitaSthanas(text, chapters);
+  const intro = content.introNote(text);
   const other = locale === "hi" ? "en" : "hi";
   return (
     <Screen>
@@ -24,6 +25,14 @@ export default function SthanaList() {
         <Text style={[st.bannerTitle, { color: accent.ink }]}>{title.hi}</Text>
         <Text style={st.bannerSub}>{title.en} · {sthanas.length} {t("sthanas")}</Text>
       </View>
+      {intro && (
+        <Link href={{ pathname: "/study/[id]", params: { id: intro.content_id } }} asChild>
+          <Pressable accessibilityRole="link" style={({ pressed }) => [st.card, { opacity: pressed ? 0.88 : 1 }]}>
+            <Text style={[st.title, { flex: 1 }]}>📖 {t("samhita_intro")}</Text>
+            <Text style={st.chev}>›</Text>
+          </Pressable>
+        </Link>
+      )}
       {sthanas.map((s, i) => {
         const soon = s.status === "soon";
         return (

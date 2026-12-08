@@ -74,6 +74,17 @@ export class ContentRepository {
     })).filter((g) => g.chapters.length > 0);
   }
 
+  /** The introduction note for a library text: a study_note "note.intro.*" whose registry entry carries that text_id. */
+  introNote(textId: string): RegistryEntry | undefined {
+    return this.registry.entries.find((e) => e.kind === "study_note" && e.text_id === textId && e.content_id.startsWith("note.intro."));
+  }
+
+  /** Introduction notes for classics that have no chapters in the library yet (e.g. Ashtanga Sangraha, Bhela, Kashyapa). */
+  introNotesWithoutChapters(): RegistryEntry[] {
+    const withChapters = new Set(this.list("samhita_chapter").map((c) => c.text_id));
+    return this.list("study_note").filter((e) => e.content_id.startsWith("note.intro.") && e.text_id && !withChapters.has(e.text_id));
+  }
+
   async get<K extends ContentKind>(contentId: string, kind?: K): Promise<ContentByKind[K]> {
     const entry = this.byId.get(contentId);
     if (!entry) throw new Error(`Unknown content_id: ${contentId}`);

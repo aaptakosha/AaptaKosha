@@ -9,6 +9,11 @@ export const metadata: Metadata = { title: "Samhita library" };
 
 export default function SamhitaLibrary() {
   const library = content.samhitaLibrary();
+  const more = content.introNotesWithoutChapters();
+  const intro = (textId: string) => {
+    const e = content.introNote(textId);
+    return e ? <p><Link className="btn btn-small btn-ghost" href={`/study/${e.content_id}`}>📖 <T k="samhita_intro" /></Link></p> : null;
+  };
   return (
     <div className="stack">
       <h1><T k="samhita_library" /></h1>
@@ -17,6 +22,7 @@ export default function SamhitaLibrary() {
         <section key={group.text_id} id={group.text_id} className={`card shelf-card ${accentClass(group.text_id)}`}>
           <h2 className="text-title">{group.title.hi} <span className="muted">· {group.title.en}</span></h2>
           <p className="muted small">{group.chapters.length} <T k="chapters" /></p>
+          {intro(group.text_id)}
           <ul className="chapter-list">
             {group.chapters.map((c) => (
               <li key={c.content_id}>
@@ -30,6 +36,20 @@ export default function SamhitaLibrary() {
           </ul>
         </section>
       ))}
+      {more.length > 0 && (
+        <section className="card">
+          <h2 className="text-title"><T k="samhita_intro_more" /></h2>
+          <ul className="chapter-list">
+            {more.map((e) => (
+              <li key={e.content_id}>
+                <Link href={`/study/${e.content_id}`} className="chapter-link">
+                  <span className="chapter-name">📖 {titleOf(e)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       <p className="muted small">● <T k="completeness_full" /> · ◐ <T k="completeness_partial" /> · ○ <T k="completeness_outline" /></p>
     </div>
   );
