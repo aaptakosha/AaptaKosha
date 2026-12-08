@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "content_id": "sw.swasthavritta.set-3",
+  "kind": "assessment",
+  "title_hi": "स्वस्थवृत्त — अभ्यास सेट 3: MCH, परिवार कल्याण, जराचिकित्सा, WHO, जीवन सांख्यिकी, प्रशासन, कार्यक्रम, नीति (इकाई 18–25; AaptaKosha editorial)",
+  "subject_id": "AyUG-SW",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SW"
+  ],
+  "questions": [
+    {
+      "question_id": "sw.swasthavritta.set-3.q01",
+      "prompt_hi": "UIP में जन्म के समय दिए जाने वाले टीके",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "MR-1, JE-1"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "DPT booster"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Td"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "BCG, OPV-0, Hepatitis B"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "National immunisation schedule.",
+      "refs": [
+        "note.sw.18-mch-immunisation"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q02",
+      "prompt_hi": "सुश्रुत के अनुसार कौमारभृत्य का एक प्रयोजन",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "धात्री-क्षीर दोष संशोधन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "विष चिकित्सा"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "शल्य निष्कासन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "ऊर्ध्वजत्रु रोग"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सु. सू. १/७।",
+      "refs": [
+        "note.sw.18-mch-immunisation"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q03",
+      "prompt_hi": "Pearl index की इकाई",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "प्रतिशत दम्पति"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "प्रति 1000 जीवित जन्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "प्रति 100 woman-years गर्भधारण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "प्रति 1,00,000 महिलाएँ"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Failures × 1200 ÷ months of exposure.",
+      "refs": [
+        "note.sw.19-family-welfare-programme"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q04",
+      "prompt_hi": "चरक के अनुसार जीर्ण (वृद्ध) अवस्था में प्रधान",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पित्त"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वात"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "कफ"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रक्त"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "वायुधातुप्रायं क्रमेण जीर्णमुच्यते — च. वि. ८/१२२।",
+      "refs": [
+        "note.sw.20-preventive-geriatrics"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q05",
+      "prompt_hi": "WHO का South-East Asia क्षेत्रीय कार्यालय",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "नई दिल्ली"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मनीला"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "काहिरा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "जिनेवा"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "SEARO।",
+      "refs": [
+        "note.sw.21-who-international-health-agencies"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q06",
+      "prompt_hi": "MMR का हर (denominator)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "1000 जीवित जन्म"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "1000 जनसंख्या"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "15–49 वर्ष की 1000 महिलाएँ"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "1,00,000 जीवित जन्म"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Maternal mortality ratio.",
+      "refs": [
+        "note.sw.22-vital-statistics"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q07",
+      "prompt_hi": "Multipurpose worker की सिफारिश करने वाली समिति",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Bhore (1946)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Mudaliar (1962)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kartar Singh (1973)"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shrivastav (1975)"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Health committees.",
+      "refs": [
+        "note.sw.23-health-administration"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q08",
+      "prompt_hi": "Multibacillary leprosy में MDT की अवधि",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "6 माह"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "12 माह"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "24 माह"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "3 माह"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "NLEP.",
+      "refs": [
+        "note.sw.24-national-health-programmes"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q09",
+      "prompt_hi": "NHP 2017 के अनुसार 2025 तक सार्वजनिक स्वास्थ्य व्यय का लक्ष्य",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "GDP का 1%"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "GDP का 5%"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "GDP का 2.5%"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "GDP का 8%"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "NHP 2017.",
+      "refs": [
+        "note.sw.25-national-health-policy"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-3.q10",
+      "prompt_hi": "सुश्रुत के अनुसार आयुर्वेद का प्रयोजन",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "केवल शल्यकर्म"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रोगी का व्याधिपरिमोक्ष और स्वस्थ की रक्षा"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल रसायन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल विष चिकित्सा"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "व्याध्युपसृष्टानां व्याधिपरिमोक्षः स्वस्थस्य रक्षणं च — सु. सू. १/१४।",
+      "refs": [
+        "note.sw.25-national-health-policy"
+      ],
+      "points": 1
+    }
+  ]
+}

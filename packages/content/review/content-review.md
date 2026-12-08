@@ -222,3 +222,17 @@ AaptaKosha editorial, AI-drafted from standard histories of Ayurveda (no new San
 - **Madhava originality claims** (first separate आमवात, separate अम्लपित्त chapter) and **Sharangadhara first नाडी परीक्षा** — standard textbook claims, confirm.
 - Exam-weight lines say "follow your university's blueprint"; SA1 unit 1 = 15 lecture hours is from the repo's y1 curriculum JSON.
 - The "traditional sayings" (Charaka best for treatment, Madhava for diagnosis) are given in English only, not quoted in Sanskrit, because no verified source text is saved.
+
+## AyUG-SW study notes `note.sw.01`–`note.sw.25` + MCQ sets `sw.swasthavritta.set-1/2/3` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sw-notes.py`. One note per y2 unit (Paper I 1–10, Paper II 11–25), linked from `y2-sw1-topic-01…10` and `y2-sw2-topic-11…25` together with the matching set (set-1 units 1–8, set-2 9–17, set-3 18–25). Every quoted line is asserted to occur verbatim (spacing and dandas aside) in a saved witness: repo Charaka Sutra 1, 5, 6, 9, 11 and AH Sutra 2–4; carakasamhitaonline.com Charaka Sutra 7, 8, 21, 25, Vimana 1, 3, 8, Chikitsa 1; Sanskrit Wikisource Charaka Sutra 26–28, Sushruta Sutra 1 and 15, Yogasutra 1–3, Hathayogapradipika 2. Please check:
+- **AH Su 2/3** (repo) reads `दन्तमांसान्यवाधयन्` — standard reading is अबाधयन् (व/ब); quoted as found, anuvad follows अबाधयन्.
+- **AH Su 2/9** (repo) has a stray halant: `कफग्रस्तकृतसंशुद्ध्य्जीर्णिभिः` (= °संशुद्ध्यजीर्णिभिः); quoted as found.
+- **AH Su 2/31** (repo) has OCR slips (`निर्मलाङिघ्र मलायनः` for निर्मलाङ्घ्रिमलायनः); the note paraphrases this verse instead of boxing it.
+- **Su Su 15/40** Wikisource witness prints `स्विस्थस्य` (twice) for स्वस्थस्य; not quoted, but the witness should not be used for that line without a print check.
+- **Ch Vi 1/25** carakasamhitaonline witness has `परिह्राससयति` (for परिह्रासयति) in the उष्णमश्नीयात् passage; quoted lines avoid it.
+- **Repo Charaka Sutra 7** has transcription typos, so वेग/व्यायाम shlokas were quoted from carakasamhitaonline.com instead (`sources/charaka.sutra.07.carakasamhitaonline.json`); the repo chapter needs a typo pass like Sutra 1.
+- **Wikisource Charaka Sutra 28** numbers verses sequentially, which can differ by a verse or two from printed editions; references in the āhāra note follow the witness.
+- Sushruta Sutra 1 references (कौमारभृत्य = १/७, प्रयोजन = १/१४) use the Wikisource prose numbering.
+- Paper II notes (11–25) are mostly modern public health written from standard textbook / WHO / MoHFW knowledge; every figure that changes (IPHS norms, UIP additions such as fIPV-3, NTEP/malaria targets, Ni-kshay amounts, ESI ceilings, NHP 2017 progress, current WHO DG) is marked "verify" in the text. A community-medicine reviewer should check the immunisation table (note 18), contraceptive Pearl-index ranges (note 19) and programme regimens (note 24).
+- Classical parallels in Paper II (e.g. चतुष्पाद ↔ PHC team, च. वि. ३/४ ↔ programme preparedness, च. सू. ८/२२ ↔ reproductive hygiene) are teaching correlations, not claims that the texts describe the modern system.

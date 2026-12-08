@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "content_id": "sw.swasthavritta.set-1",
+  "kind": "assessment",
+  "title_hi": "स्वस्थवृत्त — अभ्यास सेट 1: स्वास्थ्य, दिनचर्या, रात्रिचर्या, ऋतुचर्या, वेग, सद्वृत्त, आहार (इकाई 1–8; AaptaKosha editorial)",
+  "subject_id": "AyUG-SW",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SW"
+  ],
+  "questions": [
+    {
+      "question_id": "sw.swasthavritta.set-1.q01",
+      "prompt_hi": "सुश्रुत के स्वस्थ-लक्षण में 'प्रसन्न' होना किनका कहा है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आत्मा, इन्द्रिय और मन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दोष, धातु और मल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अग्नि और ओज"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रस और रक्त"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते — सु. सू. १५/४१।",
+      "refs": [
+        "note.sw.01-swastha-swasthya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q02",
+      "prompt_hi": "Immunisation निवारण के किस स्तर में आता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Primordial"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Primary — specific protection"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Secondary"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Tertiary"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Leavell & Clark के अनुसार।",
+      "refs": [
+        "note.sw.01-swastha-swasthya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q03",
+      "prompt_hi": "अष्टाङ्गहृदय के अनुसार दन्तपवन की लम्बाई",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "८ अंगुल"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "१६ अंगुल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "६ अंगुल"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "१२ अंगुल"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "प्रगुणं द्वादशाङ्गुलम् — अ. हृ. सू. २/३।",
+      "refs": [
+        "note.sw.02-dinacharya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q04",
+      "prompt_hi": "नित्य प्रयोग हेतु अञ्जन",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रसाञ्जन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "पुष्पाञ्जन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "सौवीराञ्जन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "नीलाञ्जन"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "सौवीरमञ्जनं नित्यं हितमक्ष्णोः — च. सू. ५/१५।",
+      "refs": [
+        "note.sw.02-dinacharya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q05",
+      "prompt_hi": "त्रय उपस्तम्भ में सम्मिलित नहीं",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आहार"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्वप्न (निद्रा)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "ब्रह्मचर्य"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "व्यायाम"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "आहारः स्वप्नो ब्रह्मचर्यम् — च. सू. ११/३५।",
+      "refs": [
+        "note.sw.03-ratricharya-nidra-brahmacharya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q06",
+      "prompt_hi": "आदान काल की ऋतुएँ",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "शिशिर, वसन्त, ग्रीष्म"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वर्षा, शरद्, हेमन्त"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "हेमन्त, शिशिर, वसन्त"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "ग्रीष्म, वर्षा, शरद्"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "अ. हृ. सू. ३/२।",
+      "refs": [
+        "note.sw.04-ritucharya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q07",
+      "prompt_hi": "ऋतुसन्धि की कुल अवधि",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "७ दिन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "१४ दिन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "३० दिन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "३ दिन"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "ऋत्वोरन्त्यादिसप्ताहौ ऋतुसन्धिः — अ. हृ. सू. ३/५८।",
+      "refs": [
+        "note.sw.04-ritucharya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q08",
+      "prompt_hi": "चरक के अनुसार अहित आदत छोड़ने का क्रम",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "एकदम त्याग"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "अर्धांशिक"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पादांशिक (चौथाई-चौथाई)"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "द्विगुण"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "क्रमः पादांशिको भवेत् — च. सू. ७/३७।",
+      "refs": [
+        "note.sw.05-roganutpadaniya-vega"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q09",
+      "prompt_hi": "चरक के अनुसार सद्वृत्त-पालन से एक साथ सिद्ध होते हैं",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आरोग्य और इन्द्रियविजय"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "धन और यश"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बल और वर्ण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "पुत्र और कीर्ति"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "अर्थद्वयमारोग्यमिन्द्रियविजयं चेति — च. सू. ८/१८।",
+      "refs": [
+        "note.sw.06-sadvritta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sw.swasthavritta.set-1.q10",
+      "prompt_hi": "आहारविधि-विशेषायतनों की संख्या",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "१२"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "८"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "१०"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "६"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "प्रकृति, करण, संयोग, राशि, देश, काल, उपयोगसंस्था, उपयोक्ता — च. वि. १/२१।",
+      "refs": [
+        "note.sw.07-ahara-poshana"
+      ],
+      "points": 1
+    }
+  ]
+}
