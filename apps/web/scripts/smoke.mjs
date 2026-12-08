@@ -31,6 +31,8 @@ const pages = [
   ["/study/note.sa2.su13-sneha-adhyaya", "च. सू. १३/१३"],
   ["/study/note.sa2.su30-arthedashamahamuliya-adhyaya", "च. सू. ३०/२८"],
   ["/practice/sa2.charaka-sutra.set-2", "सूत्रस्थान २२–३०"],
+  ["/study/note.rb.13-itihasa-rasashala", "र. र. स. ७/३"],
+  ["/practice/rb.rasashastra.set-3", "रसशास्त्र"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],

@@ -124,6 +124,7 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sa2-nidana-v
 - Not quoted from the verse, taught as outline: 18-fold उपशय (चक्रपाणि's expansion, ni01); शोणित गुल्म treated after the tenth month (from च. चि. ५, ni03); seven कुष्ठ feature table paraphrases च. नि. ५/८ (ni05).
 - Modern boxes are teaching correlations (रक्तपित्त ↔ bleeding disorders, कुष्ठ ↔ chronic dermatoses, राजयक्ष्मा ↔ pulmonary TB, उन्माद ↔ psychoses, अपस्मार ↔ epilepsy); a clinician should glance at them. Historical measures in उन्माद चिकित्सा (वध-बन्धन, वित्रासन) are reported as text only.
 - Exam-weight line is generic: per-chapter marks for SA2 not verified.
+
 ## AyUG-SA2 study notes `note.sa2.sha01`–`sha08`, `note.sa2.in01`–`in12` + MCQ sets `sa2.sharirasthana.set-1`, `sa2.indriyasthana.set-1` (8 Dec 2026)
 
 AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sa2-sharira-indriya-notes.py`. Every quoted line is asserted against a saved witness: Charaka Sharirasthana 1–8 (Sanskrit Wikisource rev 332687, `sources/charaka.sharira.sa-wikisource.json` — the page interleaves चक्रपाणि's आयुर्वेददीपिका; only मूल lines are quoted) and Indriyasthana 1–12 (rev 210098, `sources/charaka.indriya.sa-wikisource.json`). Wikisource footnote markers ([६] etc.) are dropped; nothing else changed. Please check:
@@ -144,3 +145,14 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sa2-notes.py
 - च. सू. २९ — the three मर्म of मर्मत्रय (हृदय, बस्ति, शिर) come from the commentary / च. सि. ९, not the verse. २९/९–१२ (quack features and similes) are summarised, not quoted.
 - च. सू. ३०/१२ witness reads `फलन्तीव(ति)` — quoted with the bracketed variant as it stands. ३०/१५, २०–२२, २४–२५, २९–३१ are summarised, not quoted.
 - Modern boxes are teaching parallels (ten प्राणायतन ↔ sites of fatal injury, दश महामूल ↔ great vessels at the heart base, stress ↔ heart disease, quackery ↔ NCISM Act 2020 registration) — a clinician should glance at them. Exam-weight lines are generic; per-chapter marks not verified.
+
+
+## AyUG-RB study notes `note.rb.13`–`note.rb.37` + MCQ sets `rb.rasashastra.set-3`, `rb.aushadhi-prayoga.set-4` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rb-notes-13-37.py` (data in `rb_notes_data_1–4.py`, sets in `rb_notes_sets.py`). Please check:
+- **Rasaratnasamuccaya (RRS) shlokas are machine-transliterated** into Devanagari from GRETIL's IAST e-text (saved as `scripts/fixes/sources/rasaratnasamuccaya.gretil.json`). Verse numbers are GRETIL's and may differ from printed editions; a print collation would let us switch to standard numbers. GRETIL's licence is **CC BY-NC-SA** — fine for this free, non-commercial app with attribution, but must be revisited if the app is ever monetised.
+- RRS 3/120–121 (note 17/19): the line lists nine names for the "eight" साधारण रस, including the doubtful मोदारशृङ्ग (मृद्दारशृङ्ग?); the notes teach the usual textbook eight — confirm.
+- RRS 3/124 गौरीपाषाण (note 22): one line in the e-text is unclear; anuvad is tentative.
+- Repo Sharangadhara Uttara 11/2 reads `त्रिभागोऽधाङ्गुलोन्नतः` (quoted in note 24, लेप thickness) — likely a typo for `त्रिभागोऽर्धाङ्गुल…`; quoted as the witness has it, anuvad follows the probable reading.
+- मित्रपञ्चक: notes give the textbook list (घृत, मधु, गुग्गुलु, गुञ्जा, टङ्कण) and point out that RRS 8/29 uses गुड, गुञ्जा, टङ्कण, मधु, घृत for the अपुनर्भव test (note 12 follows RRS) — decide which list to teach as primary.
+- पुट temperatures, doses and D&C Act / Schedule section and rule numbers (notes 16, 26, 27, 30, 31, 36) are from standard textbooks/AI drafting, not quoted from a source; they need an expert check.
