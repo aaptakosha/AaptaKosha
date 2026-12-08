@@ -31,6 +31,8 @@ const pages = [
   ["/study/note.dg.18-nmpb-ccras-api-gctm-pcimh", "PCIM&amp;H"],
   ["/study/note.roga-nidan.23-paper2-vyadhi-vigyan-overview", "मा. नि. १०/२"],
   ["/study/note.sw.17-primary-health-care", "च. सू. ९/३"],
+  ["/study/note.rs.05-sandhi-sharira", "सु. शा. ५/२७"],
+  ["/practice/rs.rachana-sharir.set-1", "रचना शारीर"],
   ["/study/note.sa2.ni04-prameha-nidana", "च. नि. ४/३८–३९"],
   ["/practice/sa2.charaka-nidana.set-1", "निदानस्थान"],
   ["/study/note.sa2.sha04-mahati-garbhavakranti-masanumasika-vriddhi-sattva", "च. शा. ४/२४"],
