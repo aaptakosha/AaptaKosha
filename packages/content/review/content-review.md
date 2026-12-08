@@ -179,3 +179,13 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-at-notes-2.p
 - **Note 29:** fatal doses / periods given only where standard (aconite root ~1 g); physostigmine for severe dhatura delirium and digoxin-Fab for oleander are standard but should be glanced at by a clinician.
 - **Clinical / forensic numbers** (bruise colours, rigor timings, algor ~1 °C/h, rule of nines, Parkland) are textbook averages; Indian-climate variation noted in text.
 - Box style: legal boxes use `🔑 **KEY — LAW (India, current)**` (no new box type).
+
+## AyUG-DG study notes `note.dg.13`–`note.dg.20` + MCQ set `dg.fundamentals.set-3` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-dg-notes-2.py`. Links y2 AyUG-DG Paper I units 11 (two notes), 16, 18, 19, 20, 21, 22; units 16 and 21 also link `dravya.starter`. Shlokas quoted verbatim from repo samhita files (च. सू. १, शा. सं. म. ख. १) with the repo's realigned anuvad. Please check:
+- **IUCN categories (note 15).** Red List categories are named in general; the category for any individual RET plant is deliberately not fixed in the note (assessments change). If an expert wants plant-wise categories / CITES appendices listed, they need a current Red List check.
+- **Rule 170 (Drugs & Cosmetics Rules, ASU advertisement) — notes 17/18.** Status has been litigated (omitted by notification, stayed, reinstated); the note only says "verify current position". Needs a current-status line from someone tracking it.
+- **PCIM&H (note 18).** Set up 2010; merger with PLIM and HPL given as "2020–21" — confirm exact notification date. PvPI launch year (2010) and NCC at IPC Ghaziabad are standard.
+- **Guduchi liver injury (note 17).** Stated as reported in a small number of patients (2020–21), "debated", with autoimmune predisposition — Ministry of Ayush disputed attribution. A clinician should check the wording is balanced.
+- Notes 13–14 (general/systemic pharmacology) are modern-pharmacology outlines with classical parallels (e.g. hepatoprotective, प्रमेहघ्न dravya) — teaching maps, not equivalences.
+- Infographics are text placeholders (drawn version pending).
