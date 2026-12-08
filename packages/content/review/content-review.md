@@ -115,3 +115,12 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-at-notes.py`
 - Textbook statements not quoted from a verse (marked as outline): गर विष लक्षण list (note 9); अन्नपान-रक्षा tests (सु. क. १); the 16 जङ्गम आश्रय list is from सु. क. ३/४ (checked in the witness).
 - Modern boxes: snake correlations (दर्वीकर ≈ cobra, मण्डली ≈ Russell's viper, राजिमान् ≈ krait) are teaching maps; first-aid statements follow WHO and India's National Snakebite Management Protocol (immobilise, no incision/suction/tight tourniquet). Antidote list in note 12 is standard; a clinician should glance at it.
 - No new tiers on Charaka Chikitsa 23 or Sushruta Kalpa — those chapters are not yet in the samhita reader.
+
+## AyUG-SA2 study notes `note.sa2.ni01`–`note.sa2.ni08` (Charaka Nidanasthana 1–8) + MCQ set `sa2.charaka-nidana.set-1` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sa2-nidana-vimana-notes.py`. Every quoted line is asserted against the saved carakasamhitaonline.com witness `scripts/fixes/sources/charaka.nidana.0N.carakasamhitaonline.json` (Devanagari lines from the page source, fetched 8 Dec 2026). Verse numbers are the site's. Please check:
+- **Spacing restored** where the site prints whole verses without spaces (प्रमेह निदान, शोष निदान, `ज्वरस्त्वेकएवसन्तापलक्षणः` in च. नि. १/३२). Word splits are ours; please confirm.
+- च. नि. ७/१२ witness reads `राक्षस्त्वात्मगन्धमाघ्रापयन्तः` (probably राक्षसास्त्वात्म°) and `दर्शयन्त:` with a Latin colon — quoted as found; anuvad follows the obvious sense.
+- Not quoted from the verse, taught as outline: 18-fold उपशय (चक्रपाणि's expansion, ni01); शोणित गुल्म treated after the tenth month (from च. चि. ५, ni03); seven कुष्ठ feature table paraphrases च. नि. ५/८ (ni05).
+- Modern boxes are teaching correlations (रक्तपित्त ↔ bleeding disorders, कुष्ठ ↔ chronic dermatoses, राजयक्ष्मा ↔ pulmonary TB, उन्माद ↔ psychoses, अपस्मार ↔ epilepsy); a clinician should glance at them. Historical measures in उन्माद चिकित्सा (वध-बन्धन, वित्रासन) are reported as text only.
+- Exam-weight line is generic: per-chapter marks for SA2 not verified.

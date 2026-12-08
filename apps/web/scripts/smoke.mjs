@@ -23,6 +23,8 @@ const pages = [
   ["/samhita/charaka.sutra.01", "विरेचन में प्रयोग करनी चाहिए"],
   ["/study/note.at.07-sarpa-visha-darvikara-mandali-rajimanta", "च. चि. २३/१२४–१२६"],
   ["/practice/at.agada-tantra.set-1", "अगद तन्त्र"],
+  ["/study/note.sa2.ni04-prameha-nidana", "च. नि. ४/३८–३९"],
+  ["/practice/sa2.charaka-nidana.set-1", "निदानस्थान"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],
