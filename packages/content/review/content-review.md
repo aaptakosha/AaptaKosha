@@ -156,3 +156,15 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rb-notes-13-
 - Repo Sharangadhara Uttara 11/2 reads `त्रिभागोऽधाङ्गुलोन्नतः` (quoted in note 24, लेप thickness) — likely a typo for `त्रिभागोऽर्धाङ्गुल…`; quoted as the witness has it, anuvad follows the probable reading.
 - मित्रपञ्चक: notes give the textbook list (घृत, मधु, गुग्गुलु, गुञ्जा, टङ्कण) and point out that RRS 8/29 uses गुड, गुञ्जा, टङ्कण, मधु, घृत for the अपुनर्भव test (note 12 follows RRS) — decide which list to teach as primary.
 - पुट temperatures, doses and D&C Act / Schedule section and rule numbers (notes 16, 26, 27, 30, 31, 36) are from standard textbooks/AI drafting, not quoted from a source; they need an expert check.
+
+
+
+## AyUG-SA2 study notes `note.sa2.vi01`–`note.sa2.vi08` (Charaka Vimanasthana 1–8) + MCQ set `sa2.charaka-vimana.set-1` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; same script `scripts/fixes/2026-12-sa2-nidana-vimana-notes.py`. Every quoted line is asserted against the saved witness `scripts/fixes/sources/charaka.vimana.0N.carakasamhitaonline.json` (fetched 8 Dec 2026; verse numbers are the site's). Linked from y2 AyUG-SA2 units 27–34 (Cha.Vi.01–08). Please check:
+- **Garbled source text, deliberately not quoted**: च. वि. २/१३ (आमप्रदोष चिकित्सा — clauses out of order on the site) and च. वि. ३/१२–१४ (verse १२ truncated to `कालान्तेषु यदा नराः`, १३–१४ run together). Both are taught as paraphrase only (vi02 §4.5, vi03 §4.3); please compare with a printed edition before quoting. च. वि. ३/२० also has dropped syllables on the site (`देवो र्षति`, `तिर्व्यापद्यते`, `लिलान्युपशुष्यन्ति`) — only its clean first sentence is quoted.
+- **Spacing restored** throughout च. वि. ८ (the site prints most of the chapter with no spaces). Word splits are ours.
+- Witness typos left out of quotes: च. वि. १/६ `एनच्छ्मयन्ति` (only the first clause is quoted, rest given as a table); च. वि. ३/१८ `त्येतद्भेषजं`.
+- Taught as outline, not quoted: मात्रावत् आहार signs (वि. २/६), signs of vitiated वायु-जल-देश-काल (वि. ३/७), axle simile (वि. ३/३८), क्रिमि tables (वि. ७/१०–१३, names as on the site), क्रिमि treatment sequence (वि. ७/१६–२६), शास्त्र/आचार्य/शिष्य qualities and the 44 वादमार्ग पद list (वि. ८/३–२७), दशविध आतुर परीक्षा table (वि. ८/९५–१२२).
+- Judgement calls: वि. ६/१३ explained as Charaka's argument that single-दोष 'प्रकृति' persons are वातल/पित्तल/श्लेष्मल (अप्रकृतिस्थ), reconciled with वि. ८/९५ दोष प्रकृति; 'नाडी is not in दशविध आतुर परीक्षा' flagged as a common mistake; वि. ४ note says युक्ति as fourth प्रमाण is from च. सू. ११.
+- Modern boxes are teaching correlations (जनपदोद्ध्वंस ↔ epidemics, स्रोतस् ↔ organ systems, विसूचिका ↔ gastroenteritis/cholera, अलसक ↔ obstruction, क्रिमि ↔ lice/pinworm/roundworm, आतुर परीक्षा ↔ frailty/functional reserve); a clinician should glance at them.

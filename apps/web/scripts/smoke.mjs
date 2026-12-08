@@ -33,6 +33,8 @@ const pages = [
   ["/practice/sa2.charaka-sutra.set-2", "सूत्रस्थान २२–३०"],
   ["/study/note.rb.13-itihasa-rasashala", "र. र. स. ७/३"],
   ["/practice/rb.rasashastra.set-3", "रसशास्त्र"],
+  ["/study/note.sa2.vi05-sroto-vimana", "च. वि. ५/२४"],
+  ["/practice/sa2.charaka-vimana.set-1", "विमानस्थान"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],
