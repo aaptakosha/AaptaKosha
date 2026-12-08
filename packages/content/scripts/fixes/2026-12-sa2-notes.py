@@ -12,9 +12,10 @@ Shloka sources — every SHLOKA box is taken from (or asserted verbatim against,
 saved witness; verse numbers are those of carakasamhitaonline.com:
   * चरक सूत्र १३–३० — carakasamhitaonline.com chapter pages (wikitext, Sanskrit lines only):
     scripts/fixes/sources/charaka.sutra.NN.carakasamhitaonline.json
-  * चरक सूत्र २७ — the carakasamhitaonline text runs words together, so the spacing of the quoted
-    lines is taken from Sanskrit Wikisource rev 398649 (sources/charaka.sutra.27.sa-wikisource.json);
-    the letters are asserted identical to the carakasamhitaonline witness.
+  * चरक सूत्र २७ — the carakasamhitaonline text runs words together; the quoted lines were given word
+    spacing by AaptaKosha (spacing only — the letters are asserted identical to that witness). Sanskrit
+    Wikisource rev 398649 (sources/charaka.sutra.27.sa-wikisource.json) was used to cross-check the
+    verses it carries (its Su 27 stops at the हरित वर्ग).
 AaptaKosha editorial, AI-drafted (Dec 2026), expert review pending.
 
 Usage: python3 packages/content/scripts/fixes/2026-12-sa2-notes.py
@@ -74,10 +75,8 @@ def sh(ch, labels, anuvad, lines=None, part=False):
         for n in nums:
             lines += _clean(_verse(ch, n))
         if ch == 27:
-            lines = [l for l in (x.strip() for x in re.split(r"[।|]", " ".join(_spaced27(_norm(l)) for l in lines))) if l]
-    else:
-        if ch == 27:
             lines = [_spaced27(_norm(l)) for l in lines]
+    else:
         for l in lines:
             assert _norm(l) in NORM[ch], (ch, labels, l)
     ref = f"च. सू. {ch}/{labels}".replace("-", "–").translate(DIGITS) + (" (अंश)" if part else "")
@@ -110,7 +109,7 @@ def mcqs(items, seed=0):
 
 def note(s):
     ch = s["ch"]
-    extra = "; line spacing of चरक सूत्र २७ follows Sanskrit Wikisource" if ch == 27 else ""
+    extra = "; word spacing of the चरक सूत्र २७ lines added by AaptaKosha, letters unchanged" if ch == 27 else ""
     md = [f"# Samhita Adhyayan-2, Note {ch - 12}: चरक सूत्रस्थान {str(ch).translate(DIGITS)} — {s['title']}", "",
           HEADER.format(unit=s["unit"], extra=extra), "",
           "## 1. At a glance", "", s["glance"].strip(), "",
@@ -893,6 +892,1118 @@ Its key teaching: every निज (internal) disease arises only from वात,
               "Counting the 20s among the 48 wrongly — the three groups of twenty (क्रिमि, प्रमेह, योनिव्यापद्) are part of the 48.",
               "Calling सन्न्यास purely mental. Charaka: त्रिदोषात्मक, seated in **both** मन and शरीर."],
 ))
+
+# ------------------------------------------------------------ Su 20 महारोगाध्याय
+NOTES.append(dict(
+    ch=20, slug="maharoga-adhyaya", unit="Paper I · Topic 8 — Cha.Su.20 Maharoga Adhyaya · term 1",
+    title="महारोगाध्याय (four kinds of disease, दोष स्थान, नानात्मज विकार 80-40-20)",
+    glance="""
+रोग is of four kinds — आगन्तु, वातज, पित्तज, कफज — one in that all are पीडा (रुक्), two by origin (निज/आगन्तु), two by seat (मन/शरीर), and countless by variety.
+The chapter fixes the seats (स्थान) of the three दोष — पक्वाशय for वात, आमाशय (lower part) for पित्त, उरस् for कफ being the chief ones.
+Diseases are सामान्यज (from any दोष, listed in च. सू. १९) or नानात्मज (from one दोष only): 80 वात, 40 पित्त, 20 कफ विकार.
+For each दोष it gives the आत्मरूप (its own unchanging qualities) and कर्म (its actions in the body), so that even an unlisted disease can be recognised, and the chief remedy — बस्ति for वात, विरेचन for पित्त, वमन for कफ.
+Know the disease first, then the drug, then act.""",
+    objectives=[
+        "State the four kinds of रोग and their एकत्व, द्वित्व and असंख्यता.",
+        "List the स्थान of वात, पित्त and कफ and the chief seat of each.",
+        "Differentiate सामान्यज and नानात्मज विकार and recall the 80-40-20 count.",
+        "Describe the आत्मरूप and कर्म of each दोष.",
+        "State the chief शोधन for each दोष with Charaka's similes.",
+        "Explain why रोग-परीक्षा comes before औषध.",
+    ],
+    terms=[
+        ("आगन्तु", "external cause of disease", "च. सू. २०/३–४"),
+        ("अधिष्ठान", "seat (मन or शरीर)", "च. सू. २०/३"),
+        ("सामान्यज", "caused by any of the दोष", "च. सू. २०/१०"),
+        ("नानात्मज", "caused by one specific दोष only", "च. सू. २०/१०"),
+        ("आत्मरूप", "intrinsic, unchanging quality of a दोष", "च. सू. २०/१२"),
+        ("अपरिणामि", "not changing", "च. सू. २०/१२"),
+        ("पक्वाशय", "large bowel; chief seat of वात", "च. सू. २०/८"),
+        ("आमाशय", "stomach region; seat of पित्त and कफ", "च. सू. २०/८"),
+        ("उरस्", "chest; chief seat of कफ", "च. सू. २०/८"),
+    ],
+    core=f"""
+### 4.1 Four kinds of रोग
+
+{sh(20, "3", "चार रोग होते हैं — आगन्तु, वात, पित्त और श्लेष्मा के कारण; इन चारों का रोगत्व एक प्रकार का है, क्योंकि पीड़ा सबमें समान है; इनकी प्रकृति दो प्रकार की है — आगन्तु और निज के भेद से; इनका अधिष्ठान दो प्रकार का है — मन और शरीर के भेद से; और विकार असंख्य हैं, क्योंकि प्रकृति, अधिष्ठान, लिङ्ग और आयतन के विकल्प असंख्य हैं।")}
+
+- Causes of आगन्तु (२०/४): nails, teeth, falls, अभिचार, अभिशाप, अभिषङ्ग, injury, binding, burns, weapons, lightning, भूत. Causes of both (२०/५): असात्म्य इन्द्रियार्थ संयोग, प्रज्ञापराध, परिणाम (काल).
+- आगन्तु begins with pain and then involves वात-पित्त-कफ; निज begins with दोष imbalance and then pain (२०/७).
+
+{sh(20, "6", "बढ़े हुए ये चारों रोग एक-दूसरे से जुड़ जाते हैं, पर एक-दूसरे के साथ सन्देह [भ्रम] की स्थिति में नहीं पड़ते।")}
+
+### 4.2 Seats of the दोष
+
+{sh(20, "8", "बस्ति, पुरीषाधान, कटि, सक्थि, पाद, अस्थियाँ और पक्वाशय वात के स्थान हैं — उनमें भी पक्वाशय विशेष रूप से; स्वेद, रस, लसीका, रुधिर और आमाशय पित्त के स्थान हैं — उनमें भी आमाशय विशेष रूप से; उरस्, शिर, ग्रीवा, पर्व, आमाशय और मेद श्लेष्मा के स्थान हैं — उनमें भी उरस् विशेष रूप से।", lines=["बस्तिः पुरीषाधानं कटिः सक्थिनी पादावस्थीनि पक्वाशयश्च वातस्थानानि, तत्रापि पक्वाशयो विशेषेण वातस्थानं", "स्वेदो रसो लसीका रुधिरमामाशयश्च पित्तस्थानानि, तत्राप्यामाशयो विशेषेण पित्तस्थानम्", "उरः शिरो ग्रीवा पर्वाण्यामाशयो मेदश्च श्लेष्मस्थानानि, तत्राप्युरो विशेषेण श्लेष्मस्थानम्"], part=True)}
+
+| दोष | Seats | Chief seat |
+|---|---|---|
+| वात | बस्ति, पुरीषाधान, कटि, सक्थि, पाद, अस्थि, पक्वाशय | पक्वाशय |
+| पित्त | स्वेद, रस, लसीका, रुधिर, आमाशय | आमाशय |
+| कफ | उरस्, शिर, ग्रीवा, पर्व, आमाशय, मेद | उरस् |
+
+### 4.3 नानात्मज विकार
+
+{sh(20, "10", "विकार सामान्यज और नानात्मज होते हैं; सामान्यज पहले अष्टोदरीय में कहे गए हैं, नानात्मज इस अध्याय में कहे जाएँगे — अस्सी वात-विकार, चालीस पित्त-विकार और बीस श्लेष्म-विकार।", lines=["तत्र विकाराः सामान्यजा, नानात्मजाश्च", "तत्र सामान्यजाः पूर्वमष्टोदरीये व्याख्याताः, नानात्मजांस्त्विहाध्यायेऽनुव्याख्यास्यामः", "तद्यथा- अशीतिर्वातविकाराः, चत्वारिंशत् पित्तविकाराः, विंशतिः श्लेष्मविकाराः"])}
+
+- वात (80, २०/११): नखभेद, विपादिका, पादशूल, गृध्रसी, ऊरुस्तम्भ, खञ्जत्व, कुब्जत्व, पृष्ठग्रह, हृन्मोह, अर्दित, पक्षवध, आक्षेपक, दण्डक, तम, भ्रम, वेपथु, जृम्भा, अस्वप्न, अनवस्थितचित्तत्व …
+- पित्त (40, २०/१४): ओष, प्लोष, दाह, दवथु, धूमक, अम्लक, विदाह, अन्तर्दाह, अतिस्वेद, रक्तपित्त, कामला, तिक्तास्यता, पूतिमुख …
+- कफ (20, २०/१७): तृप्ति, तन्द्रा, निद्राधिक्य, स्तैमित्य, गुरुगात्रता, आलस्य, मुखमाधुर्य, मुखस्राव, बलासक, अपक्ति, हृदयोपलेप, कण्ठोपलेप, धमनीप्रतिचय, गलगण्ड, अतिस्थौल्य, शीताग्निता, उदर्द, श्वेतावभासता, श्वेतमूत्रनेत्रवर्चस्त्व.
+
+### 4.4 आत्मरूप, कर्म and chief remedy
+
+{sh(20, "12", "रौक्ष्य, शैत्य, लाघव, वैशद्य, गति, अमूर्तत्व और अनवस्थितत्व — ये वायु के आत्मरूप हैं।", lines=["रौक्ष्यं शैत्यं लाघवं वैशद्यं गतिरमूर्तत्वमनवस्थितत्वं चेति वायोरात्मरूपाणि"], part=True)}
+
+{sh(20, "13", "उन सब उपक्रमों में आस्थापन और अनुवासन [बस्ति] को ही वैद्य वात में सबसे प्रधान मानते हैं, क्योंकि वह आरम्भ में ही पक्वाशय में प्रवेश करके विकार करने वाले वात की जड़ को काट देता है; … जैसे वनस्पति की जड़ कटने पर तना, शाखा, अंकुर, फूल, फल और पत्ते निश्चित रूप से नष्ट हो जाते हैं।", lines=["तत्रास्थापनानुवासनं तु खलु सर्वत्रोपक्रमेभ्यो वाते प्रधानतमं मन्यन्ते भिषजः, तद्ध्यादित एव पक्वाशयमनुप्रविश्य केवलं वैकारिकं वातमूलं छिनत्ति", "यथा वनस्पतेर्मूले छिन्ने स्कन्धशाखाप्ररोहकुसुमफलपलाशादीनां नियतो विनाशस्तद्वत्"], part=True)}
+
+{sh(20, "15", "औष्ण्य, तैक्ष्ण्य, द्रवत्व, अनतिस्नेह, शुक्ल और अरुण को छोड़कर [अन्य] वर्ण, विस्र गन्ध, कटु और अम्ल रस, और सरत्व — ये पित्त के आत्मरूप हैं।", lines=["औष्ण्यं तैक्ष्ण्यं द्रवत्वमनतिस्नेहो वर्णश्च शुक्लारुणवर्जो गन्धश्च विस्रो रसौ च कटुकाम्लौ सरत्वं च पित्तस्यात्मरूपाणि"], part=True)}
+
+{sh(20, "16", "पित्त में सब उपक्रमों से विरेचन को वैद्य सबसे प्रधान मानते हैं, क्योंकि वह आरम्भ में ही आमाशय में प्रवेश करके विकारी पित्त की जड़ को खींच निकालता है; … जैसे अग्नि हटा देने पर अग्निगृह [चूल्हे वाला कमरा] ठण्डा हो जाता है।", lines=["विरेचनं तु सर्वोपक्रमेभ्यः पित्ते प्रधानतमं मन्यन्ते भिषजः", "यथाऽग्नौ व्यपोढे केवलमग्निगृहं शीतीभवति तद्वत्"], part=True)}
+
+{sh(20, "18", "स्नेह, शैत्य, शौक्ल्य, गौरव, माधुर्य, स्थैर्य, पैच्छिल्य और मार्त्स्न्य — ये श्लेष्मा के आत्मरूप हैं।", lines=["स्नेहशैत्यशौक्ल्यगौरवमाधुर्यस्थैर्यपैच्छिल्यमार्त्स्न्यानि श्लेष्मण आत्मरूपाणि"], part=True)}
+
+{sh(20, "19", "श्लेष्मा में सब उपक्रमों से वमन को वैद्य सबसे प्रधान मानते हैं, क्योंकि वह आरम्भ में ही आमाशय में प्रवेश करके उरस् में स्थित विकारी श्लेष्मा की जड़ को ऊपर फेंक देता है; … जैसे खेत की मेड़ टूट जाने पर शालि, यव, षष्टिक आदि पानी न मिलने से सूख जाते हैं।", lines=["वमनं तु सर्वोपक्रमेभ्यः श्लेष्मणि प्रधानतमं मन्यन्ते भिषजः, तद्ध्यादित एवामाशयमनुप्रविश्योरोगतं केवलं वैकारिकं श्लेष्ममूलमूर्ध्वमुत्क्षिपति", "यथा भिन्ने केदारसेतौ शालियवषष्टिकादीन्यनभिष्यन्द्यमानान्यम्भसा प्रशोषमापद्यन्ते तद्वदिति"], part=True)}
+
+{box("mem", "**बस्ति–विरेचन–वमन** for **वात–पित्त–कफ**. Similes: tree root cut (वात) · fire removed from the kitchen (पित्त) · field bund broken, crops dry (कफ).")}
+
+### 4.5 Know the disease first
+
+{sh(20, "21-22", "जो वैद्य रोग को जाने बिना कर्म आरम्भ करता है, वह औषध-विधान का ज्ञाता हो तो भी उसकी सिद्धि संयोग से [ही] होती है। जो रोग-विशेष को जानने वाला, सब औषधों में कुशल और देश, काल तथा प्रमाण को जानने वाला है, उसकी सिद्धि निःसन्देह होती है।")}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> रोग: 1 (रुक्) → 2 (निज/आगन्तु) → 2 (मन/शरीर) → ∞ (विकल्प)
+> नानात्मज: वात 80 · पित्त 40 · कफ 20 (= 140)
+> वात — पक्वाशय — बस्ति | पित्त — आमाशय — विरेचन | कफ — उरस् — वमन""",
+    clinical="""
+- The **आत्मरूप + कर्म** method — recognise the दोष by its qualities when the disease has no name — is like pattern recognition from cardinal signs (e.g. cold, dry, moving pain → वात).
+- Many नानात्मज वात disorders are neurological or musculoskeletal: गृध्रसी (sciatica), अर्दित (facial palsy), पक्षवध (hemiplegia), आक्षेपक (convulsions), कम्प (tremor).
+- कफज list items such as अतिस्थौल्य, गलगण्ड (goitre), धमनीप्रतिचय (often compared with atherosclerosis) and शीताग्निता match metabolic and endocrine slowing.
+- Why each शोधन suits its दोष is a classical rationale; modern evidence on बस्ति, विरेचन and वमन is still limited.""",
+    exam=dict(
+        weight="High yield: 80-40-20 नानात्मज विकार, दोष स्थान, आत्मरूप and chief शोधन with similes; 5- and 10-mark questions.",
+        long=["Describe the classification of रोग, दोष स्थान, नानात्मज विकार and the chief treatment of each दोष as per महारोगाध्याय."],
+        short=["सामान्यज vs नानात्मज विकार", "आत्मरूप of वात / पित्त / कफ", "Why बस्ति is अर्धचिकित्सा for वात (simile)", "दोष स्थान"],
+        viva=["How many नानात्मज पित्त विकार?", "Chief seat of कफ?", "Simile for विरेचन in पित्त?", "Name four वात नानात्मज विकार."],
+    ),
+    q=[
+        ("नानात्मज कफ विकार", ["२०", "४०", "८०", "१४०"], 0, "विंशतिः श्लेष्मविकाराः — च. सू. २०/१०"),
+        ("पित्त का विशेष स्थान", ["आमाशय", "पक्वाशय", "उरस्", "शिर"], 0, "तत्राप्यामाशयो विशेषेण पित्तस्थानम् — च. सू. २०/८"),
+        ("'केदारसेतु भिन्न' उपमा किस उपक्रम के लिए?", ["वमन (कफ)", "बस्ति (वात)", "विरेचन (पित्त)", "नस्य"], 0, "च. सू. २०/१९"),
+        ("वायु का आत्मरूप नहीं है", ["पैच्छिल्य", "रौक्ष्य", "लाघव", "अमूर्तत्व"], 0, "पैच्छिल्य श्लेष्मा का आत्मरूप — च. सू. २०/१२, १८"),
+    ],
+    mistakes=["Giving 80-40-20 as all वात, पित्त, कफ diseases. These are only the **नानात्मज** (one-दोष-only) diseases; सामान्यज diseases are in च. सू. १९.",
+              "Writing हृदय as the chief कफ seat. Charaka names **उरस्** (chest).",
+              "Swapping similes: tree root = बस्ति/वात; fire removed = विरेचन/पित्त; field bund = वमन/कफ."],
+))
+
+# ------------------------------------------------------------ Su 21 अष्टौनिन्दितीय
+NOTES.append(dict(
+    ch=21, slug="ashtauninditiya-adhyaya", unit="Paper I · Topic 9 — Cha.Su.21 Ashtauninditeeya Adhyaya · term 1",
+    title="अष्टौनिन्दितीयाध्याय (eight undesirable physiques, स्थौल्य, कार्श्य and निद्रा)",
+    glance="""
+Eight body types are निन्दित (undesirable): too tall, too short, too hairy, hairless, too dark, too fair, too obese, too lean — of these, अतिस्थूल and अतिकृश are the worst.
+अतिस्थौल्य has eight दोष (shortened life, slowness, difficult sex, weakness, bad smell, excess sweat, excess hunger, excess thirst), with causes, pathogenesis and treatment (गुरु and अतर्पण).
+अतिकार्श्य has its own causes and signs and is treated with लघु and सन्तर्पण; of the two, leanness is better.
+The well-proportioned person (सम मांसप्रमाण, सम संहनन) withstands disease.
+The second half is on निद्रा (sleep): why we sleep, how sleep governs happiness, strength and life, harms of दिवास्वप्न, and seven kinds of sleep.""",
+    objectives=[
+        "List the अष्ट निन्दित पुरुष.",
+        "Describe the causes, eight दोष, सम्प्राप्ति and चिकित्सा of अतिस्थौल्य.",
+        "Describe the causes, signs and चिकित्सा of अतिकार्श्य and say why कार्श्य is preferable.",
+        "Describe the सम मांसप्रमाण person.",
+        "Explain the mechanism and importance of निद्रा, the rules of दिवास्वप्न and the types of निद्रा.",
+    ],
+    terms=[
+        ("निन्दित", "undesirable, censured", "च. सू. २१/३"),
+        ("अतिस्थूल", "obese", "च. सू. २१/४, ९"),
+        ("अतिकृश", "emaciated", "च. सू. २१/११–१५"),
+        ("मेद", "fat tissue", "च. सू. २१/४"),
+        ("जवोपरोध", "slowness of movement", "च. सू. २१/४"),
+        ("संहनन", "compactness of build", "च. सू. २१/१८"),
+        ("कर्शन", "reducing therapy", "च. सू. २१/२०"),
+        ("निद्रा", "sleep", "च. सू. २१/३५"),
+        ("दिवास्वप्न", "day sleep", "च. सू. २१/४४"),
+        ("भूतधात्री", "nourisher of beings (natural night sleep)", "च. सू. २१/५९"),
+    ],
+    core=f"""
+### 4.1 Eight निन्दित पुरुष
+
+{sh(21, "3", "शरीर के विषय में आठ पुरुष निन्दित होते हैं — अति दीर्घ, अति ह्रस्व, अति लोम वाला, लोमरहित, अति कृष्ण, अति गौर, अति स्थूल और अति कृश।")}
+
+### 4.2 अतिस्थौल्य
+
+{sh(21, "4", "अतिस्थूल के ये आठ दोष होते हैं — आयु का ह्रास, जव [गति] का अवरोध, कष्ट से मैथुन, दुर्बलता, दुर्गन्ध, स्वेद से कष्ट, अत्यधिक भूख और अत्यधिक प्यास। वह अतिस्थौल्य अति-सम्पूरण [अधिक खाने], गुरु-मधुर-शीत-स्निग्ध के सेवन, व्यायाम न करने, मैथुन न करने, दिन में सोने, सदा प्रसन्न रहने, चिन्ता न करने और बीज-स्वभाव [आनुवंशिकता] से उत्पन्न होता है।", lines=["अतिस्थूलस्य तावदायुषो ह्रासो जवोपरोधः कृच्छ्रव्यवायता दौर्बल्यं दौर्गन्ध्यं स्वेदाबाधः क्षुदतिमात्रं पिपासातियोगश्चेति भवन्त्यष्टौ दोषाः", "तदतिस्थौल्यमतिसम्पूरणाद्गुरुमधुरशीतस्निग्धोपयोगादव्यायामादव्यवायाद्दिवास्वप्नाद्धर्षनित्यत्वादचिन्तनाद्बीजस्वभावाच्चोपजायते"], part=True)}
+
+- Why (२१/४): only मेद grows, not the other धातु → short life; मेद is loose, soft, heavy → slowness; little शुक्र and blocked channels → difficult sex; uneven धातु → weakness.
+
+{sh(21, "5-6", "मेद से मार्ग ढके होने के कारण वायु विशेष रूप से कोष्ठ में घूमता हुआ अग्नि को प्रदीप्त करता है और आहार को सुखा देता है। इसलिए वह [स्थूल] आहार को शीघ्र पचाता है और अत्यधिक [भोजन] चाहता है; और [भोजन के] समय के अतिक्रमण से कुछ भयंकर विकार पाता है।")}
+
+{sh(21, "9", "मेद और मांस की अति वृद्धि से जिसके नितम्ब, उदर और स्तन हिलते हैं, और जिसका उपचय और उत्साह असमान है — वह मनुष्य अतिस्थूल कहा जाता है।")}
+
+### 4.3 अतिकार्श्य, and which is worse
+
+- Causes (२१/११–१२): रूक्ष अन्नपान, लङ्घन, प्रमित भोजन, excess शोधन, शोक, वेगनिद्राविनिग्रह, रूक्ष उद्वर्तन, प्रकृति, जरा, chronic disease, क्रोध. Signs (२१/१३–१५): cannot bear exercise, overeating, hunger, thirst, disease, drugs, cold, heat or sex; prone to प्लीहा, कास, क्षय, श्वास, गुल्म, अर्श, उदर, ग्रहणी; dried buttocks, belly and neck, visible vessels, skin and bone.
+
+{sh(21, "17", "स्थौल्य और कार्श्य में कार्श्य श्रेष्ठ है, क्योंकि दोनों के उपकरण [चिकित्सा] समान हों तो भी, यदि दोनों को रोग आ जाए तो वह स्थूल को ही अधिक पीड़ित करता है।")}
+
+{sh(21, "18-19", "जिसका मांस और प्रमाण सम है, संहनन सम है और इन्द्रियाँ दृढ़ हैं, वह मनुष्य विकारों के बल से अभिभूत नहीं होता। वह भूख, प्यास, धूप, शीत और व्यायाम सहन करता है; उसकी पाचन-शक्ति सम, बुढ़ापा सम [समय पर] और मांस-चय सम होता है।")}
+
+{sh(21, "20", "स्थूलों को कर्शन [पतला करने] के लिए गुरु और अतर्पण [आहार] इष्ट है, और कृशों को बृंहण के लिए लघु और सन्तर्पण [आहार]।")}
+
+{box("key", "स्थौल्य: **गुरु + अतर्पण** — heavy-to-digest but non-nourishing food (so hunger is met without adding मेद), वात-कफ-मेद हर diet, रूक्ष उद्वर्तन, जागरण, व्यायाम, मधु, त्रिफला, तक्रारिष्ट, शिलाजतु (२१/२१–२८). कार्श्य: **लघु + सन्तर्पण** — sleep, cheerfulness, comfortable bed, milk, meat soups, स्नेह बस्ति, रसायन (२१/२९–३४).")}
+
+### 4.4 निद्रा
+
+{sh(21, "35", "जब मन थक जाता है और कर्मेन्द्रियाँ भी थककर विषयों से हट जाती हैं, तब मनुष्य सोता है।")}
+
+{sh(21, "36", "सुख-दुःख, पुष्टि-कार्श्य, बल-अबल, वृषता-क्लीबता, ज्ञान-अज्ञान और जीवन-मृत्यु — [सब] निद्रा के अधीन हैं।", lines=["निद्रायत्तं सुखं दुःखं पुष्टिः कार्श्यं बलाबलम्", "वृषता क्लीबता ज्ञानमज्ञानं जीवितं न च"])}
+
+- दिवास्वप्न is allowed for the exhausted (singing, study, drink, sex, load, travel), those with indigestion, injury, thirst, diarrhoea, colic, asthma, hiccup, the emaciated, old, children, weak, and in ग्रीष्म for all (२१/३९–४३). Otherwise it vitiates कफ-पित्त and causes हलीमक, शिरःशूल, स्तैमित्य, पीनस, ज्वर … (२१/४४–४९).
+- रात्रिजागरण is रूक्ष, दिवास्वप्न is स्निग्ध, sitting and dozing is neither (२१/५०).
+
+{sh(21, "58-59", "निद्रा [सात प्रकार की] — तमोभवा, श्लेष्म से उत्पन्न, मन के श्रम से, शरीर के श्रम से, आगन्तुकी, व्याधि का अनुसरण करने वाली, और रात्रि-स्वभाव से उत्पन्न। रात्रि-स्वभाव से उत्पन्न [निद्रा] को विद्वान् भूतधात्री कहते हैं; तमोभवा को पाप का मूल कहते हैं, और शेष को रोगों में गिनते हैं।")}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> 8 निन्दित: दीर्घ · ह्रस्व · अतिलोम · अलोम · कृष्ण · गौर · **स्थूल** · **कृश**
+> स्थौल्य → गुरु + अतर्पण | कार्श्य → लघु + सन्तर्पण | कार्श्य is the lesser evil
+> निद्रा (7): तमोभवा · श्लेष्मजा · मनःश्रम · शरीरश्रम · आगन्तुकी · व्याध्यनुवर्तिनी · रात्रिस्वभावा (भूतधात्री)""",
+    clinical="""
+- **अतिस्थौल्य ≈ obesity**: the eight दोष match modern findings — reduced life expectancy, poor mobility, sexual dysfunction, sweating, heat intolerance, hyperphagia; causes include overeating, inactivity, day sleep and heredity (बीजस्वभाव).
+- "Fat blocks the channels, वात fans the fire, so the obese eat more" foreshadows modern ideas of appetite dysregulation in obesity (a teaching parallel, not a proven mechanism).
+- गुरु-अतर्पण diet ≈ high-volume, low-energy-density food (whole grains, pulses, vegetables) used in weight loss.
+- **निद्रा** governing strength, sexual function, learning and life matches sleep science: sleep loss impairs memory, immunity, metabolism and testosterone; daytime napping in the obese is linked to weight gain, while short naps suit night-shift workers and the elderly.""",
+    exam=dict(
+        weight="Very high yield: स्थौल्य (8 दोष, causes, चिकित्सा) is a classic 10-mark question; निद्रा types and दिवास्वप्न rules are frequent short notes.",
+        long=["Describe the निदान, लक्षण, सम्प्राप्ति and चिकित्सा of अतिस्थौल्य as per Charaka.",
+              "Describe निद्रा — mechanism, importance, types and indications/contraindications of दिवास्वप्न."],
+        short=["अष्ट निन्दित पुरुष", "Why कार्श्य is better than स्थौल्य", "सम मांसप्रमाण पुरुष", "भूतधात्री निद्रा"],
+        viva=["Name the eight दोष of अतिस्थौल्य.", "In which season is day sleep allowed for all?", "Which निद्रा is called पाप का मूल?", "Diet principle for the obese?"],
+    ),
+    q=[
+        ("स्थूल के कर्शन हेतु आहार", ["गुरु और अतर्पण", "लघु और सन्तर्पण", "गुरु और सन्तर्पण", "लघु और अतर्पण"], 0, "गुरु चातर्पणं चेष्टं स्थूलानां कर्शनं प्रति — च. सू. २१/२०"),
+        ("भूतधात्री निद्रा", ["रात्रिस्वभावप्रभवा", "तमोभवा", "श्लेष्मसमुद्भवा", "आगन्तुकी"], 0, "च. सू. २१/५९"),
+        ("स्थौल्य और कार्श्य में श्रेष्ठ", ["कार्श्य", "स्थौल्य", "दोनों समान", "कोई नहीं"], 0, "स्थौल्यकार्श्ये वरं कार्श्यम् — च. सू. २१/१७"),
+        ("अतिस्थूल के आठ दोषों में नहीं है", ["निद्रानाश", "आयुह्रास", "दौर्गन्ध्य", "पिपासातियोग"], 0, "च. सू. २१/४"),
+    ],
+    mistakes=["Prescribing लघु-अतर्पण for obesity from this chapter. Charaka's rule is **गुरु** and अतर्पण for the obese (२१/२०), लघु and सन्तर्पण for the lean.",
+              "Saying day sleep is always harmful. It is allowed in ग्रीष्म for all and for the exhausted, sick, old and children (२१/३९–४३).",
+              "Counting six types of निद्रा. Charaka gives **seven** (२१/५८)."],
+))
+
+# ------------------------------------------------------------ Su 22 लङ्घनबृंहणीय
+NOTES.append(dict(
+    ch=22, slug="langhanabrimhaniya-adhyaya", unit="Paper I · Topic 10 — Cha.Su.22 Langhanabrimhaneeya Adhyaya · term 1",
+    title="लङ्घनबृंहणीयाध्याय (the षडुपक्रम — six basic therapies)",
+    glance="""
+All treatment reduces to six उपक्रम (therapeutic measures): लङ्घन (lightening), बृंहण (nourishing), रूक्षण (drying), स्नेहन (oleating), स्वेदन (sweating) and स्तम्भन (checking/astringing). One who knows them is a true physician.
+Each is defined by its effect on the body, and the द्रव्य that do each are described by their गुण.
+लङ्घन has ten forms — four शोधन, पिपासा, मारुत, आतप, पाचन, उपवास, व्यायाम — chosen by the patient's strength and disease.
+For each उपक्रम the chapter gives who needs it, and the signs of proper, excess and deficient use.
+Doshas combine in many ways, so treatments mix, but they never go beyond six — just as दोष never go beyond three.""",
+    objectives=[
+        "Define the six उपक्रम and the गुण of द्रव्य that do each.",
+        "List the ten types of लङ्घन and match them to patient strength.",
+        "State the indications (योग्य persons) for each उपक्रम.",
+        "State सम्यक्, अति and अयोग लक्षण of लङ्घन and बृंहण.",
+        "Explain why the उपक्रम are six and no more.",
+    ],
+    terms=[
+        ("उपक्रम", "therapeutic measure", "च. सू. २२/४, ४२"),
+        ("लङ्घन", "lightening / reducing therapy", "च. सू. २२/९"),
+        ("बृंहण", "nourishing / bulk-promoting therapy", "च. सू. २२/१०"),
+        ("रूक्षण", "drying therapy", "च. सू. २२/१०"),
+        ("स्नेहन", "oleating therapy", "च. सू. २२/११"),
+        ("स्वेदन", "sweating therapy", "च. सू. २२/११"),
+        ("स्तम्भन", "checking / astringent therapy", "च. सू. २२/१२"),
+        ("पाचन", "digesting आम", "च. सू. २२/१८"),
+        ("संशुद्धि", "शोधन (four forms)", "च. सू. २२/१८"),
+    ],
+    core=f"""
+### 4.1 The six उपक्रम
+
+{sh(22, "4", "लङ्घन, बृंहण, रूक्षण, स्नेहन, स्वेदन और स्तम्भन — जो इन्हें समय पर [प्रयोग करना] जानता है, वही वैद्य है।")}
+
+{sh(22, "9-10", "अग्निवेश का वचन सुनकर गुरु ने कहा — देह में जो कुछ भी लाघव [हल्कापन] करता है वह लङ्घन कहा गया है। जो शरीर में बृहत्त्व [वृद्धि] उत्पन्न करे वह बृंहण है; जो रूक्षता, खरता और विशदता करे वह रूक्षण है।", lines=["यत् किञ्चिल्लाघवकरं देहे तल्लङ्घनं स्मृतम्", "बृहत्त्वं यच्छरीरस्य जनयेत्तच्च बृंहणम्", "रौक्ष्यं खरत्वं वैशद्यं यत् कुर्यात्तद्धि रूक्षणम्"], part=True)}
+
+{sh(22, "11-12", "स्नेहन स्नेह, विष्यन्द [द्रवता], मृदुता और क्लेद करने वाला है; स्वेदन स्तम्भ, गौरव और शीत को नष्ट करने वाला तथा पसीना लाने वाला है। स्तम्भन वह है जो गतिशील और चल [द्रव्य] को रोक कर स्थिर करता है।", lines=["स्नेहनं स्नेहविष्यन्दमार्दवक्लेदकारकम्", "स्तम्भगौरवशीतघ्नं स्वेदनं स्वेदकारकम्", "स्तम्भनं स्तम्भयति यद्गतिमन्तं चलं ध्रुवम्"], part=True)}
+
+{sh(22, "12-13", "जो द्रव्य लघु, उष्ण, तीक्ष्ण, विशद, रूक्ष, सूक्ष्म, खर, सर और कठिन होता है, वह प्रायः लङ्घन कहा गया है।", lines=["लघूष्णतीक्ष्णविशदं रूक्षं सूक्ष्मं खरं सरम्", "कठिनं चैव यद्द्रव्यं प्रायस्तल्लङ्घनं स्मृतम्"], part=True)}
+
+| उपक्रम | द्रव्य गुण (२२/१२–१७) |
+|---|---|
+| लङ्घन | लघु, उष्ण, तीक्ष्ण, विशद, रूक्ष, सूक्ष्म, खर, सर, कठिन |
+| बृंहण | गुरु, शीत, मृदु, स्निग्ध, बहल, स्थूल, पिच्छिल, मन्द, स्थिर, श्लक्ष्ण |
+| रूक्षण | रूक्ष, लघु, खर, तीक्ष्ण, उष्ण, स्थिर, अपिच्छिल, कठिन |
+| स्नेहन | द्रव, सूक्ष्म, सर, स्निग्ध, पिच्छिल, गुरु, शीत, मन्द, मृदु |
+| स्वेदन | उष्ण, तीक्ष्ण, सर, स्निग्ध, रूक्ष, सूक्ष्म, द्रव, स्थिर, गुरु |
+| स्तम्भन | शीत, मन्द, मृदु, श्लक्ष्ण, रूक्ष, सूक्ष्म, द्रव, स्थिर, लघु |
+
+### 4.2 Ten forms of लङ्घन
+
+{sh(22, "18", "चार प्रकार की संशुद्धि [वमन, विरेचन, निरूह, शिरोविरेचन], पिपासा, मारुत, आतप, पाचन, उपवास और व्यायाम — यह लङ्घन है।")}
+
+{sh(22, "19", "जिनमें श्लेष्मा, पित्त, रक्त और मल अधिक हैं, वात संसृष्ट है, शरीर बड़ा है और जो बलवान् हैं — उनका लङ्घन संशुद्धि [शोधन] से करना चाहिए।")}
+
+- मध्य-बल कफ-पित्त रोग (वमि, अतिसार, हृद्रोग, विसूचिका, अलसक, ज्वर, विबन्ध, गौरव …) → पाचन first (२२/२०–२१); अल्प-बल → पिपासा-निग्रह and उपवास (२२/२२); मध्यबल in the strong → व्यायाम, आतप, मारुत (२२/२३).
+- लङ्घन in शिशिर for skin disease, प्रमेह, स्निग्ध-अभिष्यन्दि-बृंहण users, वातरोगी (२२/२४).
+
+### 4.3 Signs of proper and excess use
+
+{sh(22, "34-35", "वात, मूत्र और पुरीष के ठीक निकलने पर, शरीर हल्का होने पर, हृदय, डकार, कण्ठ और मुख शुद्ध होने पर, तन्द्रा और क्लम चले जाने पर, पसीना आने पर, रुचि होने पर, भूख-प्यास साथ-साथ लगने पर और अन्तरात्मा के व्यथा-रहित होने पर — लङ्घन ठीक हुआ ऐसा कहे।")}
+
+{sh(22, "36-37", "पर्वों में भेदन-पीड़ा, अंगमर्द, कास, मुखशोष, भूख का नाश, अरुचि, तृष्णा, कान-आँखों की दुर्बलता, मन का बार-बार भ्रम, ऊर्ध्ववात, हृदय में अँधेरा और देह, अग्नि तथा बल का नाश — ये लङ्घन अधिक होने पर होते हैं।")}
+
+{sh(22, "38", "बल और पुष्टि की प्राप्ति तथा कार्श्य-दोषों का दूर होना बृंहित का लक्षण है; अत्यधिक बृंहित में अति स्थौल्य [होता है]।")}
+
+### 4.4 Six and only six
+
+{sh(22, "42-43", "इस प्रकार सब रोगों के ये छः सम्यक् उपक्रम कहे गए, जो मात्रा और काल का अनुसरण करने पर साध्य रोगों को सिद्ध करते हैं। दोषों के बहुत-से संसर्ग से उपक्रम मिल-जुल जाते हैं, पर छः की संख्या को नहीं लाँघते — जैसे वात आदि तीन [की संख्या] को [नहीं लाँघते]।")}
+
+{box("mem", "Pairs of opposites: **लङ्घन ↔ बृंहण**, **रूक्षण ↔ स्नेहन**, **स्वेदन ↔ स्तम्भन**. संतर्पण and अपतर्पण (च. सू. २३) are the two umbrellas over them.")}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> षडुपक्रम: लङ्घन ↔ बृंहण · रूक्षण ↔ स्नेहन · स्वेदन ↔ स्तम्भन
+> लङ्घन 10: 4 शोधन (वमन · विरेचन · निरूह · शिरोविरेचन) + पिपासा · मारुत · आतप · पाचन · उपवास · व्यायाम
+> बल: बहु → शोधन · मध्य → पाचन · अल्प → उपवास / पिपासा""",
+    clinical="""
+- **लङ्घन** spans fasting, fluid restriction, exercise and elimination — comparable to intermittent fasting, gut rest in acute gastroenteritis, and exercise prescription. Its "proper" signs (appetite returns, clean tongue, lightness) are practical end-points.
+- **Excess लङ्घन** (joint pain, cough, dry mouth, weakness, giddiness, loss of strength) resembles starvation, dehydration and electrolyte imbalance — fasting must be dosed.
+- **बृंहण** ≈ nutritional rehabilitation in under-nutrition, convalescence and cachexia; overdoing it causes obesity.
+- **स्तम्भन** ≈ antidiarrhoeal and haemostatic measures; **स्वेदन** ≈ thermotherapy.""",
+    exam=dict(
+        weight="षडुपक्रम and the 10 types of लङ्घन are asked nearly every year (5–10 marks); MCQs on definitions and द्रव्य गुण.",
+        long=["Describe षडुपक्रम with definitions, द्रव्य गुण, indications and सम्यक्/अति लक्षण (च. सू. २२).", "Describe लङ्घन — types, indications by बल, सम्यक् and अतियोग लक्षण."],
+        short=["Ten types of लङ्घन", "सम्यक् लङ्घन लक्षण", "स्तम्भन", "Why उपक्रम are only six"],
+        viva=["Define लङ्घन per Charaka.", "Which लङ्घन for the strong with heavy दोष?", "Name the four संशुद्धि.", "Opposite of रूक्षण?"],
+    ),
+    q=[
+        ("'यत् किञ्चिल्लाघवकरं देहे' — परिभाषा", ["लङ्घन", "रूक्षण", "स्वेदन", "स्तम्भन"], 0, "च. सू. २२/९"),
+        ("लङ्घन के भेद", ["१०", "६", "४", "८"], 0, "चतुष्प्रकारा संशुद्धिः … व्यायामश्चेति — च. सू. २२/१८"),
+        ("अति बृंहण का परिणाम", ["अति स्थौल्य", "कार्श्य", "ग्लानि", "भ्रम"], 0, "स्थौल्यमति चात्यर्थबृंहिते — च. सू. २२/३८"),
+        ("उपक्रमों की संख्या छः से अधिक क्यों नहीं होती — उपमा", ["दोष तीन से अधिक नहीं", "रस छः", "ऋतु छः", "धातु सात"], 0, "षट्त्वं तु नातिवर्तन्ते त्रित्वं वातादयो यथा — च. सू. २२/४३"),
+    ],
+    mistakes=["Treating लङ्घन as fasting only. उपवास is one of ten forms; शोधन, पाचन, व्यायाम, आतप and मारुत are also लङ्घन.",
+              "Pairing स्नेहन with स्वेदन as opposites. The opposite pairs are लङ्घन–बृंहण, रूक्षण–स्नेहन, स्वेदन–स्तम्भन.",
+              "Giving उपवास to a strong patient with heavy दोष. Charaka advises **संशुद्धि** for them; उपवास suits अल्प-बल disease."],
+))
+
+# ------------------------------------------------------------ Su 23 सन्तर्पणीय
+NOTES.append(dict(
+    ch=23, slug="santarpaniya-adhyaya", unit="Paper I · Topic 11 — Cha.Su.23 Santarpaneeya Adhyaya · term 1",
+    title="सन्तर्पणीयाध्याय (diseases of over-nutrition and under-nutrition)",
+    glance="""
+सन्तर्पण (over-nourishment) — habitual unctuous, sweet, heavy, slimy food, new grain and wine, marshy and aquatic meat, dairy, jaggery and flour products in excess, with no exercise and much day sleep — causes सन्तर्पणजन्य रोग: प्रमेह, पिडका, कोठ, कण्डू, पाण्डु, ज्वर, कुष्ठ, आमदोष, मूत्रकृच्छ्र, अतिस्थौल्य, शोफ and others.
+Their remedy is अपतर्पण: वमन, विरेचन, रक्तमोक्षण, व्यायाम, उपवास, धूम, स्वेद, and many formulations (मुस्तादि, त्र्यूषणादि, सक्तु-मन्थ).
+अपतर्पण (under-nourishment) causes the opposite set — loss of body, अग्नि, बल, वर्ण, ओज, शुक्र and मांस, with वात diseases — remedied by सन्तर्पण, quick for sudden loss, slow for chronic wasting.
+The chapter ends with tarpana drinks (मन्थ) that nourish at once.""",
+    objectives=[
+        "List the निदान of सन्तर्पणजन्य रोग and name the diseases.",
+        "Describe the अपतर्पण measures and key formulations for them.",
+        "List the अपतर्पणजन्य रोग and their सन्तर्पण चिकित्सा.",
+        "Explain why sudden and chronic depletion are treated differently.",
+    ],
+    terms=[
+        ("सन्तर्पण", "over-nourishing / nourishing therapy", "च. सू. २३/३"),
+        ("अपतर्पण", "depletion / reducing therapy", "च. सू. २३/२६"),
+        ("आनूप, वारिज मांस", "meat of marshy and aquatic animals", "च. सू. २३/३"),
+        ("गौडिक, पैष्टिक", "jaggery and flour preparations", "च. सू. २३/४"),
+        ("प्रमीलक", "drowsy stupor", "च. सू. २३/७"),
+        ("उल्लेखन", "emesis", "च. सू. २३/८"),
+        ("मन्थ", "drink of roasted flour stirred in liquid", "च. सू. २३/३६–३९"),
+        ("सद्यःक्षीण / चिरक्षीण", "suddenly / chronically depleted", "च. सू. २३/३१"),
+    ],
+    core=f"""
+### 4.1 सन्तर्पणजन्य रोग
+
+{sh(23, "3-4", "जो [व्यक्ति] स्निग्ध, मधुर, गुरु और पिच्छिल [आहार], नए अन्न, नए मद्य, आनूप और जलचर मांस, गोरस [दूध-दही], गुड़ के और पिसे अन्न के [पदार्थों] से अत्यधिक मात्रा में तर्पण करता है, चेष्टा [श्रम] से द्वेष करता है और दिवास्वप्न, शय्या और आसन के सुख में लगा रहता है —")}
+
+{sh(23, "5-7", "उसको सन्तर्पण के कारण होने वाले रोग उत्पन्न होते हैं — प्रमेह, पिडका, कोठ, कण्डू, पाण्डु रोग, ज्वर, कुष्ठ, आमदोष, मूत्रकृच्छ्र, अरोचक, तन्द्रा, क्लैब्य, अतिस्थौल्य, आलस्य, शरीर का भारीपन, इन्द्रियों और स्रोतसों का लेप, बुद्धि का मोह, प्रमीलक, शोथ — और ऐसे ही अन्य [रोग], यदि शीघ्र प्रतिकार न किया जाए।")}
+
+{sh(23, "8", "वहाँ उल्लेखन [वमन], विरेचन, रक्तमोक्षण, व्यायाम, उपवास, धूम और स्वेदन प्रशस्त हैं।")}
+
+- Also: अभया with honey, mostly रूक्ष food, चूर्ण-प्रदेह; formulations like त्रिफला-आरग्वध-पाठा-सप्तपर्ण… decoction (२३/१०–११), मुस्तादि रस (२३/१२–१३), उद्वर्तन (२३/१४), तक्र-अरिष्ट (२३/१७), and the सक्तु yoga with व्योष, विडङ्ग, त्रिफला etc. which cures प्रमेह, प्लीहा, पाण्डु, शोफ, हृद्रोग, क्रिमि, श्वित्र, स्थौल्य (२३/१९–२४).
+
+{sh(23, "25", "नित्य व्यायाम करने वाला, [पिछला भोजन] पचने पर खाने वाला, यव और गोधूम का भोजन करने वाला [मनुष्य] सन्तर्पण से उत्पन्न दोषों और स्थौल्य से मुक्त हो जाता है।")}
+
+{box("key", "Three lifestyle cures for over-nutrition in one line (२३/२५): **व्यायाम + जीर्णाशन (eat only after digestion) + यव-गोधूम**.")}
+
+### 4.2 अपतर्पणजन्य रोग
+
+{sh(23, "27-29", "देह, अग्नि, बल, वर्ण, ओज, शुक्र और मांस का क्षय, ज्वर, कास का अनुबन्ध, पार्श्वशूल, अरोचक, श्रोत्र-दौर्बल्य, उन्माद, प्रलाप, हृदय-व्यथा, मल-मूत्र का रुकना, जाँघ-ऊरु-त्रिक में शूल, पर्व-अस्थि-सन्धि में भेदन, और अन्य वातज रोग तथा ऊर्ध्ववात आदि — ये सब अपतर्पण से उत्पन्न होते हैं।")}
+
+{sh(23, "30-31", "उनकी औषध विद्वानों ने फिर सन्तर्पण ही बताई है — जो तत्काल समर्थ हो या अभ्यास [लगातार सेवन] से। सद्यःक्षीण [अचानक क्षीण हुआ] तर्पण से शीघ्र ही पुष्ट हो जाता है, परन्तु चिरक्षीण सन्तर्पण के अभ्यास के बिना पुष्ट नहीं होता।")}
+
+- सन्तर्पण measures (२३/३२–३५): मांसरस, पय, घृत, स्नान, बस्ति, अभ्यङ्ग, तर्पण drinks; the चिरक्षीण must be built up slowly, respecting देह, अग्नि, दोष, भैषज्य, मात्रा and काल.
+
+{sh(23, "36", "सत्तू, मदिरा, मधु और शर्करा — यह तर्पण है; [इसे] पिए …", lines=["सक्तवो मदिरा क्षौद्रं शर्करा चेति तर्पणम्"], part=True)}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> सन्तर्पण (excess) → प्रमेह · स्थौल्य · कुष्ठ · पाण्डु · आमदोष … → treat by **अपतर्पण** (शोधन · व्यायाम · उपवास · यव-गोधूम)
+> अपतर्पण (deficit) → धातुक्षय · वातरोग · ऊर्ध्ववात … → treat by **सन्तर्पण** (सद्यःक्षीण fast · चिरक्षीण slow)""",
+    clinical="""
+- **सन्तर्पणजन्य रोग ≈ diseases of over-nutrition**: type 2 diabetes (प्रमेह), obesity, skin infections and itching, fatty liver, sedentary-lifestyle disease. The causes — sweets, dairy excess, refined flour, alcohol, no exercise, day sleep — are the modern risk factors of metabolic syndrome.
+- The cure line "exercise, eat after digestion, barley and wheat" mirrors lifestyle therapy for prediabetes (physical activity, meal discipline, whole grains).
+- **अपतर्पणजन्य रोग ≈ under-nutrition / starvation**: wasting, low immunity, fatigue, constipation, neuropathic pains.
+- "Sudden loss → quick refeeding, chronic loss → slow refeeding" parallels modern caution about **refeeding syndrome** in chronic malnutrition.""",
+    exam=dict(
+        weight="Frequent 5-mark questions: सन्तर्पणजन्य रोग and चिकित्सा; अपतर्पणजन्य रोग; MCQs on यव-गोधूम and सद्यःक्षीण vs चिरक्षीण.",
+        long=["Describe सन्तर्पणजन्य and अपतर्पणजन्य रोग with their चिकित्सा (च. सू. २३)."],
+        short=["Causes of सन्तर्पणजन्य रोग", "सद्यःक्षीण vs चिरक्षीण", "Lifestyle advice in च. सू. २३/२५", "तर्पण मन्थ"],
+        viva=["Name four सन्तर्पणजन्य रोग.", "Which grains are advised for the over-nourished?", "Is प्रमेह a सन्तर्पण or अपतर्पण disease?", "Name four अपतर्पणजन्य रोग."],
+    ),
+    q=[
+        ("सन्तर्पणजन्य रोग है", ["प्रमेह", "ऊर्ध्ववात", "पार्श्वशूल", "श्रोत्रदौर्बल्य"], 0, "च. सू. २३/५"),
+        ("सन्तर्पणकृत दोषों से मुक्ति के लिए आहार", ["यव और गोधूम", "माष और तिल", "नवान्न और गुड़", "दधि और मांस"], 0, "यवगोधूमभोजनः — च. सू. २३/२५"),
+        ("चिरक्षीण किससे पुष्ट होता है?", ["सन्तर्पण के अभ्यास से", "एक बार तर्पण से", "लङ्घन से", "वमन से"], 0, "नर्ते सन्तर्पणाभ्यासाच्चिरक्षीणस्तु पुष्यति — च. सू. २३/३१"),
+        ("सन्तर्पणजन्य रोगों में प्रशस्त नहीं", ["दिवास्वप्न", "उल्लेखन", "रक्तमोक्षण", "व्यायाम"], 0, "च. सू. २३/४, ८"),
+    ],
+    mistakes=["Putting ज्वर only in one list. ज्वर appears in **both** — सन्तर्पणज (२३/५) and अपतर्पणज (२३/२७); read the company of symptoms.",
+              "Refeeding the chronically wasted patient fast. Charaka says चिरक्षीण needs **अभ्यास** — slow, regular सन्तर्पण.",
+              "Writing मधुमेह alone; the text says प्रमेह (all twenty types) among सन्तर्पणज रोग."],
+))
+
+# ------------------------------------------------------------ Su 24 विधिशोणितीय
+NOTES.append(dict(
+    ch=24, slug="vidhishonitiya-adhyaya", unit="Paper I · Topic 12 — Cha.Su.24 Vidhishoniteeya Adhyaya · term 1",
+    title="विधिशोणितीयाध्याय (pure and vitiated रक्त; मद, मूर्च्छा, सन्न्यास)",
+    glance="""
+Blood formed by विधि (proper regimen of place, season, diet and habit) is pure and gives strength, colour, happiness and life — प्राण follows शोणित.
+Hot, sharp, salty, sour, pungent food, wine, curd, sesame oil, incompatible food, day sleep after heavy meals, anger, sun and fire, suppressing vomiting, and the nature of शरत् vitiate it and cause शोणितज रोग (मुखपाक, विसर्प, रक्तपित्त, विद्रधि, कुष्ठ, वातरक्त …).
+These are treated with रक्तपित्तहर क्रिया, विरेचन, उपवास and रक्तस्रावण.
+Signs of दोष-vitiated and pure blood are given.
+When दोष block the channels of रक्त, रस and संज्ञा, they cause मद, मूर्च्छा and सन्न्यास — each stronger than the last; सन्न्यास is an emergency.""",
+    objectives=[
+        "State how शुद्ध रक्त forms and why it matters.",
+        "List the causes of रक्तदुष्टि and the शोणितज रोग.",
+        "Describe the treatment of शोणितज रोग including रक्तमोक्षण.",
+        "Differentiate vāta-, pitta- and kapha-vitiated blood from pure blood.",
+        "Describe मद, मूर्च्छा and सन्न्यास — सम्प्राप्ति, लक्षण and चिकित्सा.",
+    ],
+    terms=[
+        ("शोणित / रक्त / रुधिर", "blood", "च. सू. २४/३"),
+        ("विधि", "proper regimen", "च. सू. २४/३"),
+        ("शोणितज रोग", "diseases of vitiated blood", "च. सू. २४/११–१६"),
+        ("रक्तमोक्षण / स्रावण", "bloodletting", "च. सू. २४/१८–१९"),
+        ("मद", "intoxication-like state", "च. सू. २४/२७"),
+        ("मूर्च्छा", "fainting", "च. सू. २४/२७"),
+        ("सन्न्यास", "coma", "च. सू. २४/४३–४४"),
+        ("संज्ञावह स्रोतस्", "channels carrying consciousness", "च. सू. २४/२५"),
+    ],
+    core=f"""
+### 4.1 Pure blood
+
+{sh(24, "3-4", "विधि से उत्पन्न शोणित प्राणियों में शुद्ध होता है — [यह विधि] देश, काल, ओक [अभ्यास] और सात्म्य की है, जो [पहले] कही गई है। वह शुद्ध रुधिर प्राणी को बल, वर्ण, सुख और आयु से युक्त करता है, क्योंकि प्राण शोणित का अनुसरण करता है।")}
+
+### 4.2 Causes and diseases of vitiated blood
+
+{sh(24, "5", "दूषित, बहुत तीक्ष्ण और उष्ण मद्यों तथा वैसे ही अन्य [पेयों] से, अति लवण, क्षार, अम्ल और कटु [पदार्थों] से —", part=True)}
+
+- Further causes (२४/६–१०): कुलत्थ, माष, निष्पाव, तिलतैल; पिण्डालु, मूलक; aquatic, marshy and burrowing animals; दधि, अम्ल, मस्तु, सुरा; विरुद्ध, decaying food; sleeping by day after liquid, unctuous, heavy food; overeating, anger, sun and fire, suppressing vomiting, untimely bloodletting; fatigue, injury, heat, indigestion, अध्यशन; and the nature of शरत् ऋतु.
+
+{sh(24, "11-12", "तब अलग-अलग प्रकार के शोणितज रोग उत्पन्न होते हैं — मुखपाक, अक्षिराग, नाक और मुख की दुर्गन्ध, गुल्म, उपकुश, विसर्प, रक्तपित्त, प्रमीलक, विद्रधि, रक्तमेह, प्रदर और वातशोणित।")}
+
+- Also (२४/१३–१६): वैवर्ण्य, अग्निसाद, पिपासा, गुरुगात्रता, सन्ताप, दौर्बल्य, अरुचि, शिरोरुक्, अन्न-विदाह, तिक्त-अम्ल उद्गार, क्रोध, बुद्धि-सम्मोह, लवणास्यता, स्वेद, दुर्गन्ध, मद, कम्प, स्वरक्षय, तन्द्रा, निद्राधिक्य, तमःप्रवेश, कण्डू, अरुः, कोठ, पिडका, कुष्ठ, चर्मदल. Diseases that do not yield to शीत-उष्ण, स्निग्ध-रूक्ष measures are रक्तज (२४/१७).
+
+{sh(24, "18", "शोणित-रोगों में रक्तपित्त-नाशक क्रिया, विरेचन, उपवास और शोणित का स्रावण करे।")}
+
+{sh(24, "19", "बल और दोष के प्रमाण के अनुसार, अथवा रक्त की शुद्धि [होने तक], अथवा आशय [रोग का स्थान] देखकर, प्राणी का रुधिर निकाले।", lines=["बलदोषप्रमाणाद्वा विशुद्ध्या रुधिरस्य वा", "रुधिरं स्रावयेज्जन्तोराशयं प्रसमीक्ष्य वा"])}
+
+### 4.3 Vitiated vs pure blood
+
+{sh(24, "20", "वात से [दूषित] रक्त अरुण आभा वाला, विशद, झागदार और पतला होता है; पित्त से पीला-काला, और उष्णता के कारण देर से जमता है।")}
+
+{sh(24, "22", "तपे हुए सोने और इन्द्रगोप [बीरबहूटी] जैसे रंग का, कमल और आलता [लाक्षा] के समान, और गुञ्जाफल के समान रंग वाले शोणित को विशुद्ध जानो।")}
+
+| | Colour | Consistency |
+|---|---|---|
+| वात | अरुण | thin, frothy, विशद |
+| पित्त | पीत-असित | clots slowly |
+| कफ | slightly pale | slimy, stringy, thick |
+| शुद्ध | like gold, इन्द्रगोप, lotus, लाक्षा, गुञ्जा | — |
+
+{sh(24, "24", "जिसका वर्ण और इन्द्रियाँ प्रसन्न हैं, जो इन्द्रिय-विषयों की इच्छा रखता है, जिसकी पाचन-शक्ति और वेग अबाधित हैं, जो सुखी और पुष्टि-बल से युक्त है — उस पुरुष को विशुद्ध रक्त वाला कहते हैं।", lines=["प्रसन्नवर्णेन्द्रियमिन्द्रियार्थानिच्छन्तमव्याहतपक्तृवेगम्", "विशुद्धरक्तं पुरुषं वदन्ति"], part=True)}
+
+### 4.4 मद, मूर्च्छा, सन्न्यास
+
+{sh(24, "25-27", "जब मलिन आहार का सेवन करने वाले, रज और मोह से आवृत आत्मा वाले [व्यक्ति] के रक्तवाही, रसवाही और संज्ञावाही स्रोतसों को कुपित मल अलग-अलग या एक साथ रोककर ठहर जाते हैं, तब रोग उत्पन्न होते हैं — उन्हें विचक्षण [वैद्य] मद, मूर्च्छा और सन्न्यास जाने; हेतु, लक्षण और शान्ति [चिकित्सा] में इनका बल उत्तरोत्तर अधिक होता है।")}
+
+- मद by दोष (२४/३०–३३): वातज — fast, broken, rambling speech, unsteady movement; पित्तज — angry, harsh, quarrelsome; कफज — little, incoherent speech, drowsy; सन्निपातज — all. Also मद from wine, poison and blood (२४/३४).
+- मूर्च्छा by दोष (२४/३५–४१): वात sees blue/black/red sky and recovers fast; पित्त sees red/yellow, sweats and has burning; कफ sees cloud-like dark sky, wakes slowly; सन्निपात like अपस्मार but without the frothing.
+
+{sh(24, "43-44", "अत्यन्त बलवान् मल वाणी, देह और मन की चेष्टा को रोककर, प्राणायतन [हृदय] में आश्रित होकर दुर्बल प्राणी को सन्न्यस्त [अचेत] कर देते हैं। सन्न्यास से ग्रस्त वह मनुष्य लकड़ी के समान, मृत के समान हो जाता है, और तत्काल फल देने वाली क्रियाओं के बिना शीघ्र प्राणों से अलग हो जाता है।")}
+
+{sh(24, "45", "जैसे गहरे जल में डूबते हुए पात्र को बुद्धिमान् [व्यक्ति] तल तक पहुँचने से पहले ही शीघ्र पकड़ लेता है, वैसे ही सन्न्यास से पीड़ित [रोगी] को [तुरन्त पकड़े — चिकित्सा करे]।")}
+
+- Emergency measures (२४/४६–५०): अञ्जन, अवपीड, धूम, प्रधमन नस्य, pricking with needles, burning, pulling hair, biting, आत्मगुप्ता rubbing, strong wine, मातुलुङ्ग juice with शुण्ठी, सौवर्चल, हिङ्गु — until consciousness returns.
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> विधि → शुद्ध रक्त → बल · वर्ण · सुख · आयु (प्राण follows शोणित)
+> दुष्ट रक्त → शोणितज रोग → रक्तपित्तहर क्रिया · विरेचन · उपवास · रक्तमोक्षण
+> मद < मूर्च्छा < सन्न्यास (बल उत्तरोत्तर अधिक) — सन्न्यास = emergency""",
+    clinical="""
+- **शोणितज रोग** list (skin eruptions, erysipelas-like विसर्प, bleeding disorders, abscess, gout-like वातरक्त, haematuria) spans dermatology, haematology and inflammatory disease.
+- **रक्तमोक्षण** survives in modern medicine as therapeutic phlebotomy (polycythaemia, haemochromatosis) and leech therapy in plastic surgery; it is not used for most of these conditions today.
+- **Pure blood** colour comparisons (bright red, lac, gunja) suggest well-oxygenated arterial blood; dark or frothy blood is described in disease.
+- **मद → मूर्च्छा → सन्न्यास** ≈ altered sensorium → syncope → coma. सन्न्यास is a medical emergency; the classical stimulating measures are historical — today follow ABC, glucose check and Glasgow Coma Scale.""",
+    exam=dict(
+        weight="Short notes: शुद्ध रक्त लक्षण, शोणितज रोग, मद-मूर्च्छा-सन्न्यास difference; MCQs on शरत् as cause and the drowning-pot simile.",
+        long=["Describe रक्त — formation by विधि, causes and diseases of रक्तदुष्टि, and चिकित्सा (च. सू. २४).", "Differentiate मद, मूर्च्छा and सन्न्यास with their treatment."],
+        short=["विशुद्ध रक्त and विशुद्ध रक्त पुरुष", "Doshic types of मूर्च्छा", "सन्न्यास चिकित्सा"],
+        viva=["Which season naturally vitiates रक्त?", "Which is strongest — मद, मूर्च्छा or सन्न्यास?", "Colour of वात-vitiated blood?", "What does 'प्राणः शोणितं ह्यनुवर्तते' mean?"],
+    ),
+    q=[
+        ("मद, मूर्च्छा, सन्न्यास में बल", ["उत्तरोत्तर अधिक", "समान", "उत्तरोत्तर कम", "निश्चित नहीं"], 0, "यथोत्तरं बलाधिक्यम् — च. सू. २४/२७"),
+        ("विशुद्ध शोणित का वर्ण", ["इन्द्रगोप जैसा", "श्याव", "पीतासित", "ईषत्पाण्डु"], 0, "तपनीयेन्द्रगोपाभम् — च. सू. २४/२२"),
+        ("'दुर्गेऽम्भसि मज्जद्भाजनम्' उपमा", ["सन्न्यास", "मद", "मूर्च्छा", "अपस्मार"], 0, "च. सू. २४/४५"),
+        ("पित्त-दुष्ट रक्त", ["पीतासित, देर से जमने वाला", "अरुण, फेनिल", "पिच्छिल, तन्तुमत्", "गुञ्जाफल वर्ण"], 0, "च. सू. २४/२०"),
+    ],
+    mistakes=["Saying सन्न्यास recovers on its own like मूर्च्छा. Charaka: मूर्च्छा may pass by itself (२४/४२), but सन्न्यास kills quickly without immediate treatment.",
+              "Forgetting शरत् ऋतु as a natural cause of रक्तदुष्टि (शरत्कालस्वभाव, २४/१०).",
+              "Writing 'pink, frothy' for pure blood. Frothy, thin, reddish blood is **वात**-vitiated."],
+))
+
+# ------------------------------------------------------------ Su 25 यज्जःपुरुषीय
+NOTES.append(dict(
+    ch=25, slug="yajjahpurushiya-adhyaya", unit="Paper I · Topic 13 — Cha.Su.25 Yajjapurusheeya Adhyaya · term 1",
+    title="यज्जःपुरुषीयाध्याय (origin of man and disease; हिताहार; अग्र्य संग्रह)",
+    glance="""
+A council of sages debates "from what is the पुरुष born, and from what his diseases?" — answers include आत्मा, सत्त्व (मन), रस, षड्धातु, माता-पिता, कर्म, स्वभाव, प्रजापति and काल.
+पुनर्वसु ends the debate: truth is hard to reach by clinging to a side; the very factors whose सम्पत् (wholesome state) produces man produce disease in their विपत्.
+The decisive answer is हिताहारोपयोग — wholesome diet alone makes man grow; unwholesome diet causes disease. हित is what keeps धातु in balance and restores balance.
+Food is analysed in many ways, with the best and worst items of each class.
+The chapter's famous अग्र्य संग्रह names about 150 "best-in-class" items (अन्न is best for sustaining life, हरीतकी for पथ्य, आमलक for वयःस्थापन …) and ends with 84 आसव.""",
+    objectives=[
+        "Summarise the views in the यज्जःपुरुषीय debate and पुनर्वसु's conclusion.",
+        "Define हित and अहित आहार.",
+        "Explain why हिताहार alone is the cause of growth and अहिताहार of disease.",
+        "Recall high-yield अग्र्य (best-in-class) items.",
+        "Define पथ्य and state the number of आसव.",
+    ],
+    terms=[
+        ("यज्ज", "born from what", "च. सू. २५/६"),
+        ("राशि पुरुष", "the person as an aggregate (आत्मा, इन्द्रिय, मन, अर्थ)", "च. सू. २५/४"),
+        ("पक्षसंश्रय", "clinging to a side in debate", "च. सू. २५/२६"),
+        ("हिताहार", "wholesome food", "च. सू. २५/३१, ३३"),
+        ("अग्र्य", "the best of its class", "च. सू. २५/४०"),
+        ("पथ्य", "wholesome, that which does not harm the channels", "च. सू. २५/४५"),
+        ("आसव", "fermented preparation", "च. सू. २५/४९–५०"),
+        ("वयःस्थापन", "maintaining youth", "च. सू. २५/४०"),
+    ],
+    core=f"""
+### 4.1 The debate
+
+{sh(25, "4", "आत्मा, इन्द्रिय, मन और [इन्द्रिय-]अर्थों का जो यह राशि पुरुष कहलाता है, उसकी और रोगों की पूर्व-उत्पत्ति के निश्चय के विषय में —", part=True)}
+
+| Sage | Proposed origin |
+|---|---|
+| पारीक्षि मौद्गल्य | आत्मा |
+| शरलोमा | सत्त्व (मन) |
+| वार्योविद | रस |
+| हिरण्याक्ष | षड्धातु (पाँच महाभूत + आत्मा) |
+| कौशिक | माता-पिता |
+| भद्रकाप्य | कर्म |
+| भरद्वाज | स्वभाव |
+| काङ्कायन | प्रजापति |
+| भिक्षु आत्रेय | काल |
+
+{sh(25, "26", "इस प्रकार विवाद करते हुए ऋषियों से पुनर्वसु ने यह कहा — ऐसा मत कहो; पक्ष का आश्रय लेने से तत्त्व [सत्य] कठिनता से प्राप्त होता है।")}
+
+{sh(25, "29", "जिन भावों की सम्पत् [समुचित अवस्था] मनुष्य को उत्पन्न करती है, उन्हीं की विपत् [विकृति] अनेक प्रकार के रोगों को उत्पन्न करती है।")}
+
+### 4.2 हिताहार — the deciding factor
+
+{sh(25, "31", "भगवान् आत्रेय ने उससे कहा — हित आहार का सेवन ही एकमात्र पुरुष की वृद्धि करने वाला है, और अहित आहार का सेवन रोग का कारण है।")}
+
+{sh(25, "33", "भगवान् आत्रेय ने कहा — हे अग्निवेश, जो आहार-द्रव्य सम शरीर-धातुओं को प्रकृति में स्थित रखता है और विषम [धातुओं] को सम करता है, उसे हित जानो; इसके विपरीत अहित है। यह हित-अहित का लक्षण अपवाद-रहित है।", lines=["यदाहारजातमग्निवेश! समांश्चैव शरीरधातून् प्रकृतौ स्थापयति विषमांश्च समीकरोतीत्येतद्धितं विद्धि, विपरीतं त्वहितमिति", "इत्येतद्धिताहितलक्षणमनपवादं भवति"])}
+
+- आहार is one by nature; then divided by source (स्थावर/जङ्गम), effect, way of taking (पान, अशन, भक्ष्य, लेह्य), रस (6), गुण (20) and endless combinations (२५/३६).
+- Best and worst of each class (२५/३८–३९): लोहितशालि best of शूकधान्य, मुद्ग of शमीधान्य, आन्तरिक्ष जल of waters, सैन्धव of salts, जीवन्ती of शाक, एण of meats, लाव of birds, गोधा of burrowers, रोहित of fish, गोघृत of ghees, गोक्षीर of milks, तिल तैल of plant oils, द्राक्षा of fruits, शर्करा of sugarcane products; यवक, माष, वर्षा-नादेय जल, ऊषर लवण, सर्षप शाक, गोमांस etc. are the worst.
+
+### 4.3 अग्र्य संग्रह (best-in-class)
+
+{sh(25, "40", "अन्न वृत्ति [जीवन-यापन] करने वालों में श्रेष्ठ है, जल आश्वासन देने वालों में, दूध जीवनीयों में, मांस बृंहणीयों में, रस [मांसरस] तर्पणीयों में, लवण अन्न-द्रव्य में रुचि उत्पन्न करने वालों में, अम्ल हृद्यों में …", lines=["अन्नं वृत्तिकराणां श्रेष्ठम्, उदकमाश्वासकराणां", "क्षीरं जीवनीयानां, मांसं बृंहणीयानां, रसस्तर्पणीयानां, लवणमन्नद्रव्यरुचिकराणाम्, अम्लं हृद्यानां"], part=True)}
+
+{sh(25, "40", "… आमलक वयःस्थापनों में, हरीतकी पथ्यों में … समय पर भोजन आरोग्य करने वालों में, तृप्ति आहार-गुणों में, वेग-सन्धारण अनारोग्य करने वालों में …", lines=["आमलकं वयःस्थापनानां, हरीतकी पथ्यानाम्", "कालभोजनमारोग्यकराणां, तृप्तिराहारगुणानां, वेगसन्धारणमनारोग्यकराणां"], part=True)}
+
+{sh(25, "40", "… ज्वर रोगों में, कुष्ठ दीर्घ रोगों में, राजयक्ष्मा रोग-समूहों में, प्रमेह अनुषङ्गी [बार-बार लौटने वाले] रोगों में, जलौका अनुशस्त्रों में, बस्ति तन्त्रों [चिकित्साओं] में …", lines=["ज्वरो रोगाणां, कुष्ठं दीर्घरोगाणां, राजयक्ष्मा रोगसमूहानां, प्रमेहोऽनुषङ्गिणां, जलौकसोऽनुशस्त्राणां, बस्तिस्तन्त्राणां"], part=True)}
+
+{box("mem", "Top-asked अग्र्य: अन्न (वृत्तिकर) · जल (आश्वासकर) · क्षीर (जीवनीय) · आमलक (वयःस्थापन) · हरीतकी (पथ्य) · ब्रह्मचर्य (आयुष्य) · कालभोजन (आरोग्यकर) · वेगसन्धारण (अनारोग्यकर) · ज्वर (रोग) · कुष्ठ (दीर्घरोग) · राजयक्ष्मा (रोगसमूह) · प्रमेह (अनुषङ्गी) · जलौका (अनुशस्त्र) · बस्ति (तन्त्र) · हिमवान् (औषधिभूमि) · मरुभूमि (आरोग्यदेश) · अनूप (अहितदेश) · विषाद (रोगवर्धन) · अनशन (आयुह्रासकर).")}
+
+### 4.4 पथ्य and the आसव
+
+{sh(25, "45", "जो पथ [स्रोतसों] से अलग न हो [उन्हें हानि न करे], और जो मन को प्रिय कहा गया है, वह पथ्य है; जो अप्रिय और अपथ्य है, उसे निश्चित रूप से [पथ्य] न माने।")}
+
+- Food acts differently with मात्रा, काल, क्रिया, भूमि, देह, दोष — so हित depends on these too (२५/४६–४७).
+
+{sh(25, "50", "मन, शरीर, अग्नि और बल देने वाले, अनिद्रा, शोक और अरुचि का नाश करने वाले और हर्ष देने वाले श्रेष्ठ आसवों की यह संख्या चौरासी कही गई है।", lines=["मनःशरीराग्निबलप्रदानामस्वप्नशोकारुचिनाशनानाम्", "संहर्षणानां प्रवरासवानामशीतिरुक्ता चतुरुत्तरैषा"])}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> पुरुष & रोग — origin? आत्मा · सत्त्व · रस · षड्धातु · माता-पिता · कर्म · स्वभाव · प्रजापति · काल
+> पुनर्वसु: सम्पत् → पुरुष · विपत् → रोग  ⇒  **हिताहार → वृद्धि, अहिताहार → रोग**
+> हित = keeps सम धातु सम + makes विषम सम | आसव 84""",
+    clinical="""
+- "Wholesome diet alone grows the person; unwholesome diet causes disease" matches the modern view of diet as the leading modifiable risk factor for non-communicable disease (Global Burden of Disease studies).
+- The अग्र्य list reads like a classical formulary of drugs of choice; several items have modern evidence (e.g. आमलक as an antioxidant-rich fruit, leech therapy for venous congestion), but most are traditional claims.
+- **वेगसन्धारण as the top cause of ill-health** and **कालभोजन as health-giving** fit modern advice on not holding urine/stool and on regular meal timing (chrononutrition).
+- पुनर्वसु's rejection of single-cause dogma matches the multifactorial model of disease.""",
+    exam=dict(
+        weight="Very high yield for MCQs: अग्र्य items (5–10 MCQs possible). Short notes: हिताहित लक्षण, यज्जःपुरुषीय debate; long question on हिताहार.",
+        long=["Describe the यज्जःपुरुषीय debate and पुनर्वसु's conclusion; define हित and अहित आहार.", "Write the अग्र्य संग्रह with examples."],
+        short=["हिताहित लक्षण", "पथ्य", "Best and worst of each आहार वर्ग", "84 आसव"],
+        viva=["Who proposed काल as the origin?", "Best for वयःस्थापन?", "Which is called the best of अनुशस्त्र?", "Which disease is best among रोगसमूह?"],
+    ),
+    q=[
+        ("वयःस्थापनों में श्रेष्ठ", ["आमलक", "हरीतकी", "अमृता", "मधुक"], 0, "आमलकं वयःस्थापनानाम् — च. सू. २५/४०"),
+        ("अनुशस्त्रों में श्रेष्ठ", ["जलौका", "क्षार", "अग्नि", "बस्ति"], 0, "जलौकसोऽनुशस्त्राणाम् — च. सू. २५/४०"),
+        ("आसवों की संख्या", ["८४", "८०", "६४", "१०८"], 0, "अशीतिरुक्ता चतुरुत्तरैषा — च. सू. २५/५०"),
+        ("'हिताहारोपयोग एक एव पुरुषवृद्धिकरः' — वक्ता", ["आत्रेय", "भद्रकाप्य", "काङ्कायन", "वामक"], 0, "तमुवाच भगवानात्रेयः — च. सू. २५/३१"),
+    ],
+    mistakes=["Writing हरीतकी as best for वयःस्थापन. **आमलक** is वयःस्थापन-श्रेष्ठ; हरीतकी is पथ्य-श्रेष्ठ.",
+              "Writing 'बस्ति is best of अनुशस्त्र'. बस्ति is best of **तन्त्र** (treatments); जलौका is best of अनुशस्त्र.",
+              "Attributing 'कर्म' to भरद्वाज. भद्रकाप्य proposed कर्म; भरद्वाज proposed स्वभाव."],
+))
+
+# ------------------------------------------------------------ Su 26 आत्रेयभद्रकाप्यीय
+NOTES.append(dict(
+    ch=26, slug="atreyabhadrakapyiya-adhyaya", unit="Paper I · Topic 14 — Cha.Su.26 Atreyabhadrakaapyeeya Adhyaya · term 1",
+    title="आत्रेयभद्रकाप्यीयाध्याय (रस, गुण, विपाक, वीर्य, प्रभाव and विरुद्ध आहार)",
+    glance="""
+A gathering of sages in चैत्ररथ forest debates the number of रस (tastes) — one, two, three … up to countless; आत्रेय settles it at six: मधुर, अम्ल, लवण, कटु, तिक्त, कषाय, whose source is water.
+Each रस arises from the dominance of particular महाभूत; their combinations make 63 and, with अनुरस, countless.
+The chapter defines the 10 परादि गुण, the actions and excess-effects of each रस, three विपाक, two (or eight) वीर्य, and प्रभाव — the special action not explained by रस, वीर्य and विपाक.
+It ends with विरुद्ध आहार (incompatible food): 18 kinds of virodha, the diseases it causes, and its remedy.
+This chapter is the classical foundation of द्रव्यगुण.""",
+    objectives=[
+        "State आत्रेय's conclusion on the number and source of रस.",
+        "Give the महाभूत composition of each रस.",
+        "Describe विपाक (3) and वीर्य (2 / 8), and the moment each is perceived.",
+        "Define प्रभाव with examples.",
+        "Define विरुद्ध आहार, list its types and the diseases it causes.",
+    ],
+    terms=[
+        ("रस", "taste", "च. सू. २६/९"),
+        ("अनुरस", "secondary taste", "च. सू. २६/२८"),
+        ("परादि गुण", "the ten pharmaceutical properties (पर, अपर, युक्ति …)", "च. सू. २६/२९–३५"),
+        ("विपाक", "post-digestive taste / effect", "च. सू. २६/५८"),
+        ("वीर्य", "potency", "च. सू. २६/६४–६५"),
+        ("प्रभाव", "specific action", "च. सू. २६/६७"),
+        ("निपात", "contact with the tongue", "च. सू. २६/६६"),
+        ("अधिवास", "stay in the body", "च. सू. २६/६६"),
+        ("विरुद्ध आहार", "incompatible food", "च. सू. २६/८५–८७"),
+    ],
+    core=f"""
+### 4.1 Six रस
+
+{sh(26, "9", "भगवान् आत्रेय पुनर्वसु ने कहा — रस छः ही हैं: मधुर, अम्ल, लवण, कटु, तिक्त और कषाय। इन छः रसों की योनि [उत्पत्ति-स्थान] जल है …", lines=["षडेव रसा इत्युवाच भगवानात्रेयः पुनर्वसुः, मधुराम्ललवणकटुतिक्तकषायाः", "तेषां षण्णां रसानां योनिरुदकं"], part=True)}
+
+- Other sages' views (२६/८): भद्रकाप्य — one रस; शाकुन्तेय — two (छेदनीय, उपशमनीय); पूर्णाक्ष — three; हिरण्याक्ष — four; कुमारशिरा भरद्वाज — five; वायोर्विद — six; निमि — seven; बडिश — eight; काङ्कायन — countless.
+
+{sh(26, "40", "इन छः रसों में सोम [जल] गुण की अधिकता से मधुर रस, पृथ्वी और अग्नि की अधिकता से अम्ल, जल और अग्नि की अधिकता से लवण, वायु और अग्नि की अधिकता से कटु, वायु और आकाश की अधिकता से तिक्त, और वायु तथा पृथ्वी की अधिकता से कषाय होता है।", lines=["तेषां षण्णां रसानां सोमगुणातिरेकान्मधुरो रसः, पृथिव्यग्निभूयिष्ठत्वादम्लः, सलिलाग्निभूयिष्ठत्वाल्लवणः, वाय्वग्निभूयिष्ठत्वात् कटुकः, वाय्वाकाशातिरिक्तत्वात्तिक्तः, पवनपृथिवीव्यतिरेकात् कषाय इति"], part=True)}
+
+| रस | महाभूत | दोष effect |
+|---|---|---|
+| मधुर | जल (सोम) | ↓ वात-पित्त, ↑ कफ |
+| अम्ल | पृथ्वी + अग्नि | ↓ वात, ↑ पित्त-कफ |
+| लवण | जल + अग्नि | ↓ वात, ↑ पित्त-कफ |
+| कटु | वायु + अग्नि | ↓ कफ, ↑ वात-पित्त |
+| तिक्त | वायु + आकाश | ↓ पित्त-कफ, ↑ वात |
+| कषाय | वायु + पृथ्वी | ↓ पित्त-कफ, ↑ वात |
+
+- 57 combinations of two or more रस + 6 single = 63 (२६/१४–२४); with अनुरस the variety is countless (२६/२३).
+
+### 4.2 विपाक
+
+{sh(26, "58", "कटु, तिक्त और कषाय [रसों] का विपाक प्रायः कटु होता है; अम्ल अम्ल में पकता है, और मधुर तथा लवण मधुर में।")}
+
+{sh(26, "61-62", "कटु विपाक शुक्र-नाशक, मल-मूत्र को बाँधने वाला और वातकारक है; मधुर विपाक मल-मूत्र को निकालने वाला और कफ-शुक्र-वर्धक है; अम्ल विपाक पित्तकारक, मल-मूत्र निकालने वाला और शुक्र-नाशक है। इनमें मधुर [विपाक] गुरु है, कटु और अम्ल इसके विपरीत [लघु] हैं।")}
+
+### 4.3 वीर्य and प्रभाव
+
+{sh(26, "64-65", "कुछ [आचार्य] वीर्य को आठ प्रकार का मानते हैं — मृदु, तीक्ष्ण, गुरु, लघु, स्निग्ध, रूक्ष, उष्ण और शीत; कुछ दो प्रकार का — शीत और उष्ण। जिससे जो क्रिया की जाती है वह वीर्य है; वीर्य के बिना कुछ नहीं होता, सब क्रिया वीर्य से ही होती है।")}
+
+{sh(26, "66", "रस द्रव्यों के निपात [जिह्वा पर पड़ने] पर, विपाक कर्म की परिणति से, और वीर्य [शरीर में] अधिवास से लेकर निपात तक जाना जाता है।")}
+
+{sh(26, "67", "जहाँ रस, वीर्य और विपाक की समानता दिखती है, फिर भी कर्मों में विशेषता होती है — वह उस [द्रव्य] का प्रभाव कहा गया है।")}
+
+{sh(26, "69", "विष को जो विषघ्न कहा गया है, वहाँ प्रभाव कारण है; और जो ऊर्ध्व [वमन] और अनुलोम [विरेचन] करने वाला है, वह भी प्रभाव से ही प्रभावित है।")}
+
+- Example (२६/६८): चित्रक and दन्ती are both कटु, उष्ण, कटु-विपाक, yet दन्ती purges — that is प्रभाव. Order of strength when all are equal (२६/७२–७३): रस < विपाक < वीर्य < प्रभाव.
+
+### 4.4 विरुद्ध आहार
+
+{sh(26, "85", "जो कोई भी आहार-द्रव्य दोष को उत्क्लिष्ट करके शरीर से बाहर नहीं निकालता, वह सब अहित के लिए होता है।")}
+
+{sh(26, "86-87", "और जो देश, काल, अग्नि, मात्रा, सात्म्य, वात आदि [दोष], संस्कार, वीर्य, कोष्ठ, अवस्था, क्रम, परिहार, उपचार, पाक, संयोग, हृत् [रुचि], सम्पत् और विधि से विरुद्ध है — वह हितकर नहीं है।")}
+
+{sh(26, "102-103", "षण्ढता, अन्धता, विसर्प, जलोदर, विस्फोट, उन्माद, भगन्दर, मूर्च्छा, मद, आध्मान, गलग्रह, पाण्डु रोग, आमविष, किलास, कुष्ठ, ग्रहणी रोग, शोथ, अम्लपित्त, ज्वर, पीनस, सन्तान-दोष और मृत्यु का भी कारण विरुद्ध अन्न को बताते हैं।")}
+
+{sh(26, "106", "सात्म्य होने से, अल्प मात्रा से, तथा दीप्ताग्नि, तरुण, स्निग्ध, व्यायामी और बलवान् व्यक्तियों में विरुद्ध [आहार] निष्फल हो जाता है।")}
+
+- Examples (२६/८१–८४, ८८–१०१): fish with milk (विरुद्ध वीर्य), honey + ghee in equal quantity, heated honey, कांस्य-stored ghee for ten days, milk with sour items, hot water after honey.
+- Remedy (२६/१०५): वमन, विरेचन, शमन, and prior प्रयोग of opposing (संशमन) drugs.
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> रस (निपात) → विपाक (कर्मनिष्ठा) → वीर्य (अधिवास → निपात) → प्रभाव (अचिन्त्य)
+> विपाक: मधुर (मधुर, लवण) · अम्ल (अम्ल) · कटु (कटु, तिक्त, कषाय)
+> वीर्य: 2 (शीत, उष्ण) or 8 · strength: प्रभाव > वीर्य > विपाक > रस
+> विरुद्ध: 18 — देश · काल · अग्नि · मात्रा · सात्म्य · दोष · संस्कार · वीर्य · कोष्ठ · अवस्था · क्रम · परिहार · उपचार · पाक · संयोग · हृत् · सम्पत् · विधि""",
+    clinical="""
+- The **रस-महाभूत** scheme is a classical model; modern taste science recognises sweet, sour, salty, bitter and umami, with pungency (chemesthesis) and astringency as tactile sensations — a partial overlap.
+- **विपाक** has no direct modern equivalent; it is sometimes compared with the metabolic end-effects of food (e.g. effects on stool, urine, fertility).
+- **प्रभाव** resembles drug-specific receptor actions that cannot be predicted from general chemical class.
+- **विरुद्ध आहार** overlaps with modern food–food and food–drug interactions, food allergy and food safety (e.g. heated honey forming HMF, reheated or improperly stored food), though most classical pairs are not tested clinically.""",
+    exam=dict(
+        weight="One of the most important chapters for both SA2 and द्रव्यगुण: रस-महाभूत, विपाक, वीर्य, प्रभाव and विरुद्ध आहार — long questions and many MCQs.",
+        long=["Describe रस — number, महाभूत composition, and the debate of च. सू. २६.", "Describe विपाक, वीर्य and प्रभाव with Charaka's examples.", "Define विरुद्ध आहार, its 18 types and diseases."],
+        short=["त्रिविध विपाक", "प्रभाव", "विरुद्ध आहार — any five examples", "रस-वीर्य-विपाक-प्रभाव bala"],
+        viva=["Source (योनि) of रस?", "Mahabhuta of तिक्त?", "Vipaka of लवण?", "How is वीर्य perceived?"],
+    ),
+    q=[
+        ("रसों की योनि", ["उदक", "पृथ्वी", "अग्नि", "आकाश"], 0, "तेषां षण्णां रसानां योनिरुदकम् — च. सू. २६/९"),
+        ("लवण रस का विपाक", ["मधुर", "अम्ल", "कटु", "लवण"], 0, "स्वादुर्मधुरं लवणस्तथा — च. सू. २६/५८"),
+        ("तिक्त रस के महाभूत", ["वायु + आकाश", "वायु + अग्नि", "जल + अग्नि", "वायु + पृथ्वी"], 0, "वाय्वाकाशातिरिक्तत्वात्तिक्तः — च. सू. २६/४०"),
+        ("'विषं विषघ्नम्' — कारण", ["प्रभाव", "वीर्य", "विपाक", "रस"], 0, "च. सू. २६/६९"),
+    ],
+    mistakes=["Writing कषाय = पृथ्वी + जल. Charaka: कषाय = **वायु + पृथ्वी** (पवनपृथिवीव्यतिरेकात्).",
+              "Saying लवण has लवण विपाक. Only three विपाक exist; लवण → **मधुर** विपाक.",
+              "Confusing the 63 रस-combinations with the 62 दोष-भेद of च. सू. १७."],
+))
+
+# ------------------------------------------------------------ Su 27 अन्नपानविधि
+NOTES.append(dict(
+    ch=27, slug="annapanavidhi-adhyaya", unit="Paper I · Topic 15 — Cha.Su.27 Annapaana vidhi Adhyaya · term 1",
+    title="अन्नपानविधि अध्याय (food and drink — twelve वर्ग, अनुपान, गुरु-लाघव)",
+    glance="""
+Food of good colour, smell, taste and touch, taken by the rules, is called the प्राण (life) of living beings; it fuels the अन्तराग्नि (inner fire), strengthens the mind and nourishes the धातु.
+To teach what is wholesome, Charaka groups all foods into twelve वर्ग (शूकधान्य … आहारयोगी) and describes each item by रस, वीर्य, विपाक and प्रभाव.
+Natural actions of common items are listed (water moistens, salt liquefies, honey binds, ghee oleates, milk enlivens, meat nourishes …).
+अनुपान (after-drink) is chosen opposite to the food's qualities and by दोष.
+गुरु-लाघव (heaviness) depends on चर, शरीरावयव, स्वभाव, धातु, क्रिया, लिङ्ग, प्रमाण, संस्कार and मात्रा; finally, all worldly and spiritual life rests on अन्न.""",
+    objectives=[
+        "Explain why अन्न is called प्राण.",
+        "Name the twelve आहार वर्ग and the best item of the main वर्ग.",
+        "State the स्वभाव कर्म of common foods.",
+        "Define अनुपान, choose it by दोष, and state its benefits and contraindications.",
+        "List the factors that decide गुरु-लाघव and the role of मात्रा and अग्नि.",
+    ],
+    terms=[
+        ("अन्नपान", "food and drink", "च. सू. २७/३"),
+        ("अन्तराग्नि", "digestive fire", "च. सू. २७/३, ३४२"),
+        ("वर्ग", "food group", "च. सू. २७/६–७"),
+        ("शूकधान्य", "awned cereals (rice, wheat, barley)", "च. सू. २७/६"),
+        ("शमीधान्य", "pulses / legumes", "च. सू. २७/६"),
+        ("कृतान्न", "cooked preparations", "च. सू. २७/७"),
+        ("आहारयोगी", "condiments and adjuncts (oils, spices, salts)", "च. सू. २७/७"),
+        ("अनुपान", "drink taken after food", "च. सू. २७/३१९"),
+        ("गुरु / लघु", "heavy / light to digest", "च. सू. २७/३३१–३४१"),
+    ],
+    core=f"""
+### 4.1 अन्न is प्राण
+
+{sh(27, "3", "इष्ट वर्ण, गन्ध, रस और स्पर्श वाले, विधि से विहित अन्नपान को कुशल [विद्वान्] प्राणियों का प्राण कहते हैं, क्योंकि [इसका] फल प्रत्यक्ष दिखता है; वह अन्तराग्नि का ईंधन है; वह सत्त्व [मन] को बल देता है …", lines=["इष्टवर्णगन्धरसस्पर्शं विधिविहितमन्नपानं प्राणिनां प्राणिसञ्ज्ञकानां प्राणमाचक्षते कुशलाः, प्रत्यक्षफलदर्शनात्", "तदिन्धना ह्यन्तरग्नेः स्थितिः", "तत्सत्त्वमूर्जयति"], part=True)}
+
+{sh(27, "4", "… लवण विष्यन्दन करता है, क्षार पचाता है, मधु जोड़ता है, सर्पि स्नेहन करता है, दूध जीवन देता है, मांस बृंहण करता है, मांसरस प्रीणन करता है …", lines=["लवणं विष्यन्दयति, क्षारः पाचयति, मधु सन्दधाति, सर्पिः स्नेहयति, क्षीरं जीवयति, मांसं बृंहयति, रसः प्रीणयति"], part=True)}
+
+### 4.2 Twelve वर्ग
+
+{sh(27, "6-7", "शूकधान्य, शमीधान्य, मांस, शाक, फल पर आश्रित, हरित, मद्य, अम्बु [जल], गोरस और इक्षुविकार के वर्ग — ये दस, और दो अन्य वर्ग कृतान्न और आहारयोगी के — [इन बारह का] रस, वीर्य, विपाक और प्रभाव से वर्णन करते हैं।")}
+
+| # | वर्ग | Best / note |
+|---|---|---|
+| 1 | शूकधान्य | रक्तशालि best of शालि (२७/११) |
+| 2 | शमीधान्य | मुद्ग best |
+| 3 | मांस | 8 groups by habitat (प्रसह, भूमिशय, आनूप, वारिशय, वारिचर, जाङ्गल, विष्किर, प्रतुद) |
+| 4 | शाक | जीवन्ती best |
+| 5 | फल | मृद्वीका best |
+| 6 | हरित | आर्द्रक, लशुन, पलाण्डु … |
+| 7 | मद्य | सुरा, आसव … |
+| 8 | जल | आन्तरिक्ष (rain) water best |
+| 9 | गोरस | गोक्षीर, घृत best |
+| 10 | इक्षुविकार | शर्करा, मधु |
+| 11 | कृतान्न | पेया, विलेपी, मण्ड, यूष … |
+| 12 | आहारयोगी | तैल, शुण्ठी, पिप्पली, मरिच, हिङ्गु, लवण … |
+
+### 4.3 अनुपान
+
+{sh(27, "319", "जो पेय आहार के गुणों से विपरीत हो, वह [अनुपान रूप में] इष्ट है; और अन्न-अनुपान वह है जो धातुओं के अविरोधी देखा गया हो।", lines=["यदाहारगुणैः पानं विपरीतं तदिष्यते", "अन्नानुपानं धातूनां दृष्टं यन्न विरोधि च"])}
+
+{sh(27, "321", "वात में स्निग्ध और उष्ण [अनुपान] प्रशस्त है, पित्त में मधुर और शीतल, कफ में रूक्ष और उष्ण, और क्षय में मांसरस सबसे श्रेष्ठ है।", lines=["स्निग्धोष्णं मारुते शस्तं पित्ते मधुरशीतलम्", "कफेऽनुपानं रूक्षोष्णं क्षये मांसरसः परम्"])}
+
+{sh(27, "326", "उचित रूप से लिया गया हितकर अनुपान मनुष्य को शीघ्र तृप्त करता है, आहार को सुख से पचाता है और आयु तथा बल के लिए होता है।", lines=["अनुपानं हितं युक्तं तर्पयत्याशु मानवम्", "सुखं पचति चाहारमायुषे च बलाय च"])}
+
+- Benefits (२७/३२५): अनुपान nourishes, pleases, energises, gives fullness, breaks hard masses, softens, aids digestion, spreads the food.
+- Not to drink water after food (२७/३२७–३२८): those with ऊर्ध्वजत्रु वात disorders, हिक्का, श्वास, कास, and singers, speakers and students — it stays in the throat and chest and washes off the protective स्नेह.
+
+### 4.4 गुरु-लाघव and the अग्नि
+
+- Heaviness depends on चर (habitat), शरीरावयव (part of the animal), स्वभाव (मुद्ग light, माष heavy), धातु, क्रिया, लिङ्ग (female lighter), प्रमाण, संस्कार and मात्रा (२७/३३१–३४१).
+
+{sh(27, "342", "बल, आरोग्य, आयु और प्राण अग्नि में प्रतिष्ठित हैं; अग्नि अन्नपान रूपी ईंधन से जलती है, अन्यथा बुझ जाती है।", lines=["बलमारोग्यमायुश्च प्राणाश्चाग्नौ प्रतिष्ठिताः", "अन्नपानेन्धनैश्चाग्निर्ज्वलति व्येति चान्यथा"])}
+
+{sh(27, "349-350", "अन्न प्राणियों का प्राण है, अन्न के लिए ही संसार दौड़ता है; वर्ण, प्रसन्नता, अच्छा स्वर, जीवन, प्रतिभा, सुख, तुष्टि, पुष्टि, बल और मेधा — सब अन्न में प्रतिष्ठित है।", lines=["प्राणाः प्राणभृतामन्नमन्नं लोकोऽभिधावति", "वर्णः प्रसादः सौस्वर्यं जीवितं प्रतिभा सुखम्", "तुष्टिः पुष्टिर्बलं मेधा सर्वमन्ने प्रतिष्ठितम्"])}
+
+{box("mem", "Anupana by दोष: **वात → स्निग्ध-उष्ण · पित्त → मधुर-शीत · कफ → रूक्ष-उष्ण · क्षय → मांसरस**.")}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> 12 वर्ग: शूकधान्य · शमीधान्य · मांस · शाक · फल · हरित · मद्य · जल · गोरस · इक्षुविकार · कृतान्न · आहारयोगी
+> अनुपान = opposite of the food's गुण, not opposed to धातु
+> अन्न → अग्नि (ईंधन) → बल · आरोग्य · आयु · प्राण""",
+    clinical="""
+- The twelve वर्ग are an early **food-group system**, comparable to modern dietary guidelines grouping cereals, pulses, meat, vegetables, fruit, dairy, sugars, oils and condiments.
+- "Light vs heavy" (मुद्ग vs माष, rice vs wheat) aligns with digestibility and gastric emptying; the advice to eat heavy food in small quantity and light food to satiety fits portion control.
+- अनुपान rules — warm water after fatty meals, no large water intake for those with chronic cough or voice strain — are practical; the evidence base is traditional.
+- "Bala, health and life rest on agni" is a classical idea; modern nutrition links digestive capacity and appetite with outcomes in the elderly and the sick.""",
+    exam=dict(
+        weight="Short notes and MCQs: twelve वर्ग, अनुपान by दोष, best items, गुरु-लाघव factors; long question on अन्नपानविधि rarely as a whole.",
+        long=["Describe the twelve आहार वर्ग and the principles of अनुपान (च. सू. २७)."],
+        short=["अनुपान — definition, types by दोष, benefits", "Factors of गुरु-लाघव", "Why अन्न is प्राण", "Best items of the main वर्ग"],
+        viva=["How many वर्ग in अन्नपानविधि?", "अनुपान in क्षय?", "Who should not drink water after food?", "Best शूकधान्य?"],
+    ),
+    q=[
+        ("अन्नपानविधि में आहार-वर्गों की संख्या", ["१२", "१०", "८", "१६"], 0, "दश द्वौ चापरौ वर्गौ — च. सू. २७/६–७"),
+        ("क्षय में श्रेष्ठ अनुपान", ["मांसरस", "उष्ण जल", "मधु-जल", "तक्र"], 0, "क्षये मांसरसः परम् — च. सू. २७/३२१"),
+        ("पित्त में अनुपान", ["मधुर-शीतल", "स्निग्ध-उष्ण", "रूक्ष-उष्ण", "अम्ल-उष्ण"], 0, "पित्ते मधुरशीतलम् — च. सू. २७/३२१"),
+        ("'सर्पिः स्नेहयति, क्षीरं …'", ["जीवयति", "बृंहयति", "प्रीणयति", "सन्दधाति"], 0, "क्षीरं जीवयति — च. सू. २७/४"),
+    ],
+    mistakes=["Counting ten वर्ग. There are **twelve** — कृतान्न and आहारयोगी are the last two.",
+              "Saying अनुपान should resemble the food. Charaka: it should be **opposite** to the food's गुण yet not opposed to the धातु.",
+              "Giving water after meals to singers and patients of कास-श्वास; Charaka forbids it (२७/३२७–३२८)."],
+))
+
+# ------------------------------------------------------------ Su 28 विविधाशितपीतीय
+NOTES.append(dict(
+    ch=28, slug="vividhashitapitiya-adhyaya", unit="Paper I · Topic 16 — Cha.Su.28 Vividhashitapeeteeya Adhyaya · term 1",
+    title="विविधाशितपीतीयाध्याय (आहार परिणाम, धातुपोषण, धातुप्रदोषज विकार, प्रज्ञापराध)",
+    glance="""
+Food eaten, drunk, licked and chewed (अशित, पीत, लीढ, खादित), digested by the अन्तराग्नि and the धातु-ऊष्मा, nourishes the whole body: धातु feed on धातु.
+Digestion splits food into प्रसाद (रस, the essence) and किट्ट (मल); प्रसाद feeds the seven धातु and ओज, किट्ट feeds स्वेद, मूत्र, पुरीष, दोष and the body's मल.
+Even a person on wholesome food can fall ill from काल-विपर्यय, प्रज्ञापराध and असात्म्य इन्द्रियार्थ.
+The chapter lists diseases of each vitiated धातु (रस … शुक्र), इन्द्रिय, स्नायु and मल, with their lines of treatment, and the movement of दोष between कोष्ठ and शाखा.
+It ends on the wise vs the foolish: the wise eat what is wholesome after examination; प्रज्ञापराध leads to the five unwholesome pursuits.""",
+    objectives=[
+        "Describe आहार परिणाम into प्रसाद and किट्ट and what each nourishes.",
+        "Explain why disease can occur despite हिताहार.",
+        "List the diseases of vitiated रस, रक्त, मांस, मेद, अस्थि, मज्जा and शुक्र and their treatment.",
+        "Explain the causes of दोष movement from कोष्ठ to शाखा and back.",
+        "Explain प्रज्ञापराध and the qualities of a wise person in diet.",
+    ],
+    terms=[
+        ("अशित, पीत, लीढ, खादित", "eaten, drunk, licked, chewed", "च. सू. २८/३"),
+        ("प्रसाद", "essence (nutritive part)", "च. सू. २८/४"),
+        ("किट्ट / मल", "waste part", "च. सू. २८/४"),
+        ("धात्वाहार", "धातु feeding on धातु", "च. सू. २८/३"),
+        ("धातुप्रदोषज विकार", "disease from vitiated धातु", "च. सू. २८/९–२२"),
+        ("कोष्ठ / शाखा", "trunk alimentary tract / peripheral tissues", "च. सू. २८/३१–३३"),
+        ("प्रज्ञापराध", "error of intellect", "च. सू. २८/७, ३९"),
+        ("परीक्षक", "the discerning (wise) person", "च. सू. २८/३७"),
+    ],
+    core=f"""
+### 4.1 From food to धातु
+
+{sh(28, "3", "विविध प्रकार का खाया, पिया, चाटा और चबाया हुआ हितकर [आहार], अन्तराग्नि से प्रदीप्त बल वाली अपनी-अपनी ऊष्मा द्वारा ठीक से पचकर … पूरे शरीर को उपचय, बल, वर्ण, सुख और आयु से युक्त करता है और शरीर-धातुओं को बल देता है। धातुएँ धातुओं का ही आहार लेकर प्रकृति में बनी रहती हैं।", lines=["विविधमशितं पीतं लीढं खादितं जन्तोर्हितमन्तरग्निसन्धुक्षितबलेन यथास्वेनोष्मणा सम्यग्विपच्यमानं", "केवलं शरीरमुपचयबलवर्णसुखायुषा योजयति शरीरधातूनूर्जयति च", "धातवो हि धात्वाहाराः प्रकृतिमनुवर्तन्ते"], part=True)}
+
+{sh(28, "4", "उस [पाक] से आहार-प्रसाद नामक रस और मल नामक किट्ट बनता है। किट्ट से स्वेद, मूत्र, पुरीष, वात, पित्त, श्लेष्मा, कान-आँख-नाक-मुख-लोमकूप-प्रजनन के मल और केश, श्मश्रु, लोम, नख आदि अवयव पुष्ट होते हैं। और आहार-रस से रस, रुधिर, मांस, मेद, अस्थि, मज्जा, शुक्र और ओज पुष्ट होते हैं …", lines=["तत्राहारप्रसादाख्यो रसः किट्टं च मलाख्यमभिनिर्वर्तते", "किट्टात् स्वेदमूत्रपुरीषवातपित्तश्लेष्माणः कर्णाक्षिनासिकास्यलोमकूपप्रजननमलाः केशश्मश्रुलोमनखादयश्चावयवाः पुष्यन्ति", "पुष्यन्ति त्वाहाररसाद्रसरुधिरमांसमेदोस्थिमज्जशुक्रौजांसि"], part=True)}
+
+### 4.2 Disease despite wholesome food
+
+{sh(28, "7", "भगवान् आत्रेय ने कहा — हे अग्निवेश, हित आहार लेने वालों को उस [आहार] के कारण रोग नहीं होते; पर केवल हिताहार से ही सब रोगों का भय पार नहीं हो जाता, क्योंकि अहित आहार के बिना भी अन्य रोग-कारण हैं — जैसे काल का विपर्यय, प्रज्ञापराध, और असात्म्य शब्द, स्पर्श, रूप, रस और गन्ध।", lines=["न हिताहारोपयोगिनामग्निवेश! तन्निमित्ता व्याधयो जायन्ते, न च केवलं हिताहारोपयोगादेव सर्वव्याधिभयमतिक्रान्तं भवति", "सन्ति ह्यृतेऽप्यहिताहारोपयोगादन्या रोगप्रकृतयः, तद्यथा- कालविपर्ययः, प्रज्ञापराधः, शब्दस्पर्शरूपरसगन्धाश्चासात्म्या इति"], part=True)}
+
+### 4.3 धातुप्रदोषज विकार
+
+{sh(28, "9-10", "अश्रद्धा, अरुचि, मुख की विरसता, रस-ज्ञान न होना, हृल्लास, गौरव, तन्द्रा, अंगमर्द सहित ज्वर, तम [अँधेरा छाना], पाण्डुता, स्रोतसों का अवरोध, क्लैब्य, अवसाद, कृशता, अग्नि का नाश, असमय झुर्रियाँ और बाल पकना — [ये रस-दोष से होने वाले रोग हैं]।")}
+
+| धातु | Key diseases (२८/९–१९) | Treatment (२८/२५–२८) |
+|---|---|---|
+| रस | अश्रद्धा, अरुचि, ज्वर, पाण्डु, क्लैब्य, अकाल वली-पलित | सर्व लङ्घन |
+| रक्त | कुष्ठ, विसर्प, पिडका, रक्तपित्त, असृग्दर, गुद-मेढ्र-आस्य पाक, प्लीहा, गुल्म, विद्रधि, व्यङ्ग … | as in च. सू. २४ |
+| मांस | अधिमांस, अर्बुद, कील, गलशालूक, उपजिह्विका, गलगण्ड … | संशुद्धि, शस्त्र, क्षार, अग्नि |
+| मेद | निन्दित प्रमेह-पूर्वरूप (स्थौल्य etc.) | as in च. सू. २१ |
+| अस्थि | अध्यस्थि, अधिदन्त, दन्त-अस्थि भेद, केश-लोम-नख-श्मश्रु दोष | पञ्चकर्म, तिक्त क्षीर-घृत बस्ति |
+| मज्जा | पर्वरुक्, भ्रम, मूर्च्छा, तमोदर्शन, पर्व-स्थूलमूल अरुंषि | स्वादु-तिक्त अन्न, व्यवाय, व्यायाम, शुद्धि |
+| शुक्र | क्लैब्य, अहर्षण, रोगी/क्लीब सन्तान, गर्भपात-स्राव | as मज्जा |
+
+{sh(28, "25", "रस से होने वाले विकारों की सम्पूर्ण औषध लङ्घन है; रक्त से होने वालों की चिकित्सा विधिशोणितीय अध्याय में [कही गई है]।")}
+
+### 4.4 कोष्ठ ⇄ शाखा
+
+{sh(28, "31", "व्यायाम से, ऊष्मा की तीक्ष्णता से, हित [आचरण] न करने से और वायु की द्रुतता से मल [दोष] कोष्ठ से शाखाओं में जाते हैं।")}
+
+{sh(28, "33", "वृद्धि, विष्यन्दन, पाक, स्रोतोमुखों के शोधन और वायु के निग्रह से मल शाखाओं को छोड़कर कोष्ठ में आ जाते हैं।")}
+
+{box("key", "This pair is the rationale for पूर्वकर्म: स्नेह and स्वेद cause विष्यन्दन and वृद्धि, bringing दोष from शाखा to कोष्ठ, from where शोधन removes them.")}
+
+### 4.5 प्रज्ञापराध and the wise eater
+
+{sh(28, "37", "श्रुत [शास्त्र-ज्ञान], बुद्धि, स्मृति, दक्षता, धृति, हित-सेवन, वाणी की शुद्धि, शम और धैर्य — ये परीक्षक [विवेकी पुरुष] में आश्रित रहते हैं।")}
+
+{sh(28, "39", "प्रज्ञापराध से [मनुष्य] पाँच अहित अर्थों [इन्द्रिय-विषयों] का सेवन करता है, वेगों को रोकता है और साहस [अति-श्रम के काम] करता है।", lines=["प्रज्ञापराधाद्ध्यहितानर्थान् पञ्च निषेवते", "सन्धारयति वेगांश्च सेवते साहसानि च"])}
+
+{sh(28, "41", "राग [लोभ] से या अज्ञान से आहार का सेवन न करे; परीक्षा करके हितकर [आहार] खाए, क्योंकि देह आहार से ही उत्पन्न है।")}
+
+- The eight आहारविधि विशेषायतन (प्रकृति, करण, संयोग, राशि, देश, काल, उपयोगसंस्था, उपयोक्ता) are detailed in च. वि. १ (२८/४२ points to them).
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> आहार → अन्तराग्नि + धात्वग्नि → प्रसाद (रस → रक्त → मांस → मेद → अस्थि → मज्जा → शुक्र → ओज) | किट्ट (स्वेद · मूत्र · पुरीष · दोष · केश-नख …)
+> Disease despite हिताहार: कालविपर्यय · प्रज्ञापराध · असात्म्य इन्द्रियार्थ
+> कोष्ठ → शाखा: व्यायाम · ऊष्म-तैक्ष्ण्य · अहित · वायु-द्रुतता | शाखा → कोष्ठ: वृद्धि · विष्यन्दन · पाक · स्रोतोमुख-शोधन · वायु-निग्रह""",
+    clinical="""
+- **प्रसाद and किट्ट** parallel absorption of nutrients vs formation of faeces, urine, sweat and other excretions; "धातु feed on धातु" resembles sequential tissue metabolism (a classical model, not a modern pathway).
+- **Disease despite good diet** — weather, poor judgement (smoking, alcohol, risky behaviour), and harmful sensory exposure (noise, UV, pollution) are recognised non-dietary risk factors today.
+- The **धातुप्रदोषज** table is an early organ-system classification: blood (skin disease, bleeding), muscle (tumours, swellings), bone (dental and nail disorders), marrow (neurological symptoms), शुक्र (infertility, miscarriage).
+- प्रज्ञापराध maps onto behavioural risk — the core target of health promotion.""",
+    exam=dict(
+        weight="High yield: धातुप्रदोषज विकार with चिकित्सा (10 marks), कोष्ठ-शाखा गति causes (5 marks), प्रज्ञापराध; MCQs on रसज treatment = लङ्घन.",
+        long=["Describe the धातुप्रदोषज विकार and their चिकित्सा (च. सू. २८).", "Describe आहार परिणाम and the causes of दोष गति between कोष्ठ and शाखा."],
+        short=["Causes of disease despite हिताहार", "कोष्ठ से शाखा में दोष गमन के कारण", "प्रज्ञापराध", "मज्जा प्रदोषज विकार"],
+        viva=["Treatment of रसज विकार?", "What does किट्ट nourish?", "Name two causes that bring दोष back to कोष्ठ.", "Name the qualities of a परीक्षक."],
+    ),
+    q=[
+        ("रसज विकारों की सम्पूर्ण औषध", ["लङ्घन", "बृंहण", "रक्तमोक्षण", "बस्ति"], 0, "रसजानां विकाराणां सर्वं लङ्घनमौषधम् — च. सू. २८/२५"),
+        ("दोषों के शाखा से कोष्ठ में आने का कारण", ["विष्यन्दन", "व्यायाम", "ऊष्मा की तीक्ष्णता", "वायु की द्रुतता"], 0, "च. सू. २८/३३"),
+        ("अस्थि-आश्रित व्याधियों की औषध", ["पञ्चकर्म, तिक्त क्षीर-घृत बस्ति", "सर्व लङ्घन", "शस्त्र-क्षार-अग्निकर्म", "केवल रसायन"], 0, "च. सू. २८/२७"),
+        ("हिताहार के बावजूद रोग का कारण नहीं है", ["मात्रावत् आहार", "कालविपर्यय", "प्रज्ञापराध", "असात्म्य इन्द्रियार्थ"], 0, "च. सू. २८/७"),
+    ],
+    mistakes=["Mixing up the causes of दोष gati: व्यायाम, ऊष्मा-तैक्ष्ण्य, अहित and वायु-द्रुतता take दोष **to the शाखा**; वृद्धि, विष्यन्दन, पाक, स्रोतोमुख-शोधन and वायु-निग्रह bring them **back to कोष्ठ**.",
+              "Writing ओज as a मल product. ओज is nourished from आहार-रस (प्रसाद), along with the seven धातु.",
+              "Thinking हिताहार alone guarantees health. Charaka explicitly denies this (२८/७)."],
+))
+
+# ------------------------------------------------------------ Su 29 दशप्राणायतनीय
+NOTES.append(dict(
+    ch=29, slug="dashapranayataniya-adhyaya", unit="Paper I · Topic 17 — Cha.Su.29 Dashapraanaayataneeya Adhyaya · term 2",
+    title="दशप्राणायतनीयाध्याय (दस प्राणायतन, प्राणाभिसर और रोगाभिसर वैद्य)",
+    glance="""
+Life (प्राण) is lodged in ten seats, the दश प्राणायतन: the two शङ्ख (temples), the three मर्म (heart, bladder, head — per the commentary), कण्ठ (throat), रक्त, शुक्र, ओज and गुद.
+A physician who knows these seats, the इन्द्रिय, consciousness and its cause, and the diseases is a **प्राणाभिसर** (one who brings back life).
+Physicians are of two kinds: प्राणाभिसर — saviours of life, destroyers of disease; and **रोगाभिसर** — bringers of disease, destroyers of life.
+Verse 7 lists the good physician's qualities and, in passing, recaps the whole of सूत्रस्थान chapter by chapter. Verses 8–12 describe the quack (भिषक्छद्मचर) in harsh images; verse 13 bows to the true physician.""",
+    objectives=[
+        "Enumerate the दश प्राणायतन.",
+        "Define प्राणाभिसर and रोगाभिसर वैद्य.",
+        "List the qualities of a प्राणाभिसर physician (२९/७).",
+        "Describe the features of the quack (भिषक्छद्मचर) and why a patient should avoid him.",
+        "Relate the chapter to present-day medical ethics and regulation.",
+    ],
+    terms=[
+        ("प्राणायतन", "seat of life", "च. सू. २९/३"),
+        ("शङ्ख", "temple (region of the head)", "च. सू. २९/३"),
+        ("मर्मत्रय", "the three vital spots — हृदय, बस्ति, शिर (commentary)", "च. सू. २९/३"),
+        ("ओज", "essence of the धातु; vital strength", "च. सू. २९/३"),
+        ("प्राणाभिसर", "one who brings back life", "च. सू. २९/४–५"),
+        ("रोगाभिसर", "one who brings on disease", "च. सू. २९/५, ८"),
+        ("जितहस्त", "skilled of hand (practised)", "च. सू. २९/७, १३"),
+        ("भिषक्छद्म", "the disguise of a physician (quackery)", "च. सू. २९/८, १०"),
+    ],
+    core=f"""
+### 4.1 The ten seats of life
+
+{sh(29, "3", "[ज्ञानी] दस आयतन बताते हैं जिनमें प्राण प्रतिष्ठित हैं — दो शङ्ख, तीन मर्म, कण्ठ, रक्त, शुक्र, ओज और गुद।")}
+
+{box("mem", "**शङ्ख ×२ · मर्म ×३ (हृदय-बस्ति-शिर) · कण्ठ · रक्त · शुक्र · ओज · गुद = १०**. The verse says only मर्मत्रय; the names of the three come from the commentary and च. सि. ९.")}
+
+{sh(29, "4", "जो उन [प्राणायतनों], इन्द्रियों, विज्ञान, चेतना के हेतु और रोगों को जानता है, वही विद्वान् प्राणाभिसर कहलाता है।")}
+
+### 4.2 Two kinds of physicians
+
+{sh(29, "5", "हे अग्निवेश, भिषक् दो प्रकार के होते हैं — कुछ प्राणों के अभिसर [लाने वाले] और रोगों के हन्ता [नाशक]; और कुछ रोगों के अभिसर और प्राणों के हन्ता।", lines=["द्विविधास्तु खलु भिषजो भवन्त्यग्निवेश! प्राणानामेकेऽभिसरा हन्तारो रोगाणां, रोगाणामेकेऽभिसरा हन्तारः प्राणानामिति"])}
+
+### 4.3 The प्राणाभिसर physician (२९/७)
+
+{sh(29, "7", "जो कुलीन हैं, जिनका शास्त्र-ज्ञान निर्मल है, जिन्होंने कर्म देखा है, जो दक्ष, शुचि, जितहस्त, जितात्मा, सब उपकरणों से युक्त, सब इन्द्रियों से सम्पन्न, प्रकृति को जानने वाले और प्रतिपत्ति [उचित उपाय] जानने वाले हैं — उन्हें प्राणों का अभिसर और रोगों का हन्ता जानना चाहिए … और जो स्मृति, मति, शास्त्र, युक्ति और ज्ञान से तथा अपने शील-गुणों की अविसंवादिता से [कुशल हैं] और माता-पिता-भाई-बन्धु के समान सब प्राणियों में मैत्री-चित्त रखते हैं — हे अग्निवेश, ऐसे [वैद्य] प्राणों के अभिसर और रोगों के हन्ता होते हैं।", lines=["य इमे कुलीनाः पर्यवदातश्रुताः परिदृष्टकर्माणो दक्षाः शुचयो जितहस्ता जितात्मानः सर्वोपकरणवन्तः सर्वेन्द्रियोपपन्नाः प्रकृतिज्ञाः प्रतिपत्तिज्ञाश्च ते ज्ञेयाः प्राणानामभिसरा हन्तारो रोगाणां", "कुशलाश्च स्मृतिमतिशास्त्रयुक्तिज्ञानस्यात्मनः शीलगुणैरविसंवादनेन च सम्पादनेन सर्वप्राणिषु चेतसो मैत्रस्य मातापितृभ्रातृबन्धुवत्", "एवंयुक्ता भवन्त्यग्निवेश! प्राणानामभिसरा हन्तारो रोगाणामिति"], part=True)}
+
+- The long middle of verse 7 (not quoted) says such physicians are free of doubt about the body, its formation, प्रकृति-विकृति, the four grades of curability, and the निदान-पूर्वरूप-लिङ्ग-उपशय of disease — and then names the contents of सूत्रस्थान 1–30 in order (35 मूल-फल, 4 स्नेह, 5 लवण, 8 मूत्र, 8 क्षीर, 28 यवागू, 600 विरेचन, 500 कषाय, स्वस्थवृत्त, षोडशकल भेषज, 64 उपकल्पना, 48 रोगाधिकरण, 140 नानात्मज व्याधि, 84 आसव, 12 अन्नपान वर्ग, 10 प्राणायतन …). It is the samhita's own table of contents.
+
+### 4.4 The रोगाभिसर — the quack
+
+{sh(29, "8", "इनसे विपरीत [लोग] रोगों के अभिसर और प्राणों के हन्ता हैं — वैद्य के वेश में छिपे, संसार के लिए काँटे समान, नकली [सिक्के] जैसे, जो राजाओं के प्रमाद से राष्ट्रों में घूमते हैं।", lines=["अतो विपरीता रोगाणामभिसरा हन्तारः प्राणानां, भिषक्छद्मप्रतिच्छन्नाः कण्टकभूता लोकस्य प्रतिरूपकसधर्माणो राज्ञां प्रमादाच्चरन्ति राष्ट्राणि"])}
+
+- Their marks (२९/९, outline): showy physician's dress, roaming the streets for work, rushing to any sick person they hear of, loudly praising themselves and repeatedly blaming the physician already treating, winning over the patient's friends, pretending to want little, hiding ignorance by bluster, and leaving when the case fails.
+- Similes (२९/१०–१२, outline): like a bird-catcher hiding behind a net (वीतंस); outcasts from श्रुत, दृष्ट, क्रिया, काल and मात्रा — servants of death walking the earth; like snakes that have drunk air — to be avoided by a wise patient.
+
+{sh(29, "13", "जो शास्त्र को जानने वाले, दक्ष, शुचि, कर्म में निपुण, जितहस्त और जितात्मा हैं, उन्हें सदा नमस्कार है।")}
+
+{box("key", "Four pillars recur in the good physician: **शास्त्र (पर्यवदातश्रुत) · कर्म (परिदृष्टकर्मा, जितहस्त) · दाक्ष्य · शौच** — compare the four qualities of the भिषक् in च. सू. ९/६.")}
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> दश प्राणायतन: शङ्ख २ · मर्म ३ · कण्ठ · रक्त · शुक्र · ओज · गुद
+> प्राणाभिसर = knows आयतन + इन्द्रिय + विज्ञान + चेतना-हेतु + आमय → saves life, kills disease
+> रोगाभिसर = भिषक्छद्म → brings disease, kills life · avoid (२९/१२)
+> | Good physician | Quack |
+> |---|---|
+> | पर्यवदातश्रुत, परिदृष्टकर्मा | श्रुत-दृष्ट-क्रिया-काल-मात्रा से बहिष्कृत |
+> | मैत्री to all beings | कर्मलोभ, self-praise, blames others |""",
+    clinical="""
+- The **ten seats** read like a list of sites where injury quickly threatens life: temples (thin skull over the middle meningeal artery), heart, bladder, head, throat (airway), blood (haemorrhage); शुक्र and ओज are vitality rather than anatomy, and गुद is a classical marma. These are teaching parallels, not exact equivalents.
+- The **good physician** list matches modern competency frameworks: knowledge, supervised clinical exposure, procedural skill, hygiene, equipment, sensory fitness, communication and compassion.
+- The **quack** section is an early argument for licensing: Charaka blames "the negligence of kings". In India today the NCISM Act 2020 and state registers regulate Ayurveda practice; practising without registration is an offence.""",
+    exam=dict(
+        weight="Short notes and viva: दश प्राणायतन, two kinds of वैद्य, features of a quack; MCQs on the list of ten.",
+        long=["Describe the दश प्राणायतन and the qualities of a प्राणाभिसर वैद्य (च. सू. २९)."],
+        short=["दश प्राणायतन", "प्राणाभिसर और रोगाभिसर वैद्य", "भिषक्छद्मचर के लक्षण", "सद्वैद्य के गुण"],
+        viva=["Name the ten prāṇāyatana.", "Which three marma are meant by मर्मत्रय?", "What does रोगाभिसर mean?", "To whom does Charaka offer namaskara in this chapter?"],
+    ),
+    q=[
+        ("प्राणायतनों की संख्या", ["१०", "७", "१२", "१०७"], 0, "दशैवायतनान्याहुः — च. सू. २९/३"),
+        ("दश प्राणायतन में सम्मिलित नहीं है", ["नाभि", "गुद", "ओज", "कण्ठ"], 0, "शङ्खौ मर्मत्रयं कण्ठो रक्तं शुक्रौजसी गुदम् — च. सू. २९/३"),
+        ("'रोगाणामभिसरा हन्तारः प्राणानाम्' — किसके लिए कहा गया?", ["भिषक्छद्मचर (कुवैद्य)", "प्राणाभिसर वैद्य", "परिचारक", "रोगी"], 0, "च. सू. २९/५, ८"),
+        ("कुवैद्यों के घूमने का कारण चरक ने बताया", ["राजाओं का प्रमाद", "रोगियों की अधिकता", "शास्त्रों का अभाव", "दुर्भिक्ष"], 0, "राज्ञां प्रमादाच्चरन्ति राष्ट्राणि — च. सू. २९/८"),
+    ],
+    mistakes=["Listing नाभि among the ten प्राणायतन. Charaka's list is शङ्ख ×2, मर्म ×3, कण्ठ, रक्त, शुक्र, ओज, गुद (२९/३).",
+              "Naming the three मर्म as if the verse names them. The verse says only मर्मत्रय; हृदय, बस्ति, शिर is the standard explanation.",
+              "Confusing प्राणाभिसर (brings life) with रोगाभिसर (brings disease). The word अभिसर means 'one who draws near / brings'."],
+))
+
+# ------------------------------------------------------------ Su 30 अर्थेदशमहामूलीय
+NOTES.append(dict(
+    ch=30, slug="arthedashamahamuliya-adhyaya", unit="Paper I · Topic 18 — Cha.Su.30 Arthedashamahamooleeya Adhyaya · term 2",
+    title="अर्थेदशमहामूलीयाध्याय (हृदय, ओज, दश महामूल धमनी, आयुर्वेद की परिभाषा, प्रयोजन, अष्टाङ्ग)",
+    glance="""
+Ten great vessels (दश महामूल) are attached to the हृदय, which is also called **महत्** and **अर्थ** — hence the chapter name.
+The body with its six parts, विज्ञान, the इन्द्रिय, their five अर्थ, the आत्मा with its गुण, the mind and its objects all rest in the heart, like rafters on the central beam of a house.
+The heart is the seat of **पर ओज**; injury to it causes मूर्च्छा, rupture causes death. The ten vessels carry ओज through the body — called धमनी, स्रोतस् and सिरा by their action.
+The second half is the summary of the whole तन्त्र: the six best things, the Atharvaveda link, आयु and its synonyms, why it is called आयुर्वेद, its प्रयोजन, why it is शाश्वत, its eight अङ्ग, who should study it and how to examine a physician.""",
+    objectives=[
+        "Explain why हृदय is called महत् and अर्थ and what rests in it.",
+        "Describe the दश महामूल धमनी and the derivation of धमनी, स्रोतस्, सिरा.",
+        "Describe पर ओज and the measures to protect heart and ओज.",
+        "Define आयुर्वेद and state its प्रयोजन (च. सू. ३०/२३, २६).",
+        "Give the three reasons why आयुर्वेद is शाश्वत and list its eight अङ्ग.",
+    ],
+    terms=[
+        ("महामूल", "great-rooted (the ten vessels rooted in the heart)", "च. सू. ३०/३, ८"),
+        ("महत् / अर्थ", "synonyms of हृदय", "च. सू. ३०/३, ७"),
+        ("षडङ्ग अङ्ग", "the body with six parts (four limbs, trunk, head)", "च. सू. ३०/४"),
+        ("गोपानसी / आगारकर्णिका", "rafters / central beam of a house", "च. सू. ३०/५"),
+        ("पर ओज", "the superior ओज, seated in the heart", "च. सू. ३०/७"),
+        ("धमनी · स्रोतस् · सिरा", "named from ध्मान (pulsing), स्रवण (oozing), सरण (flowing)", "च. सू. ३०/१२"),
+        ("आयु", "life — चेतनानुवृत्ति, जीवित, अनुबन्ध, धारि", "च. सू. ३०/२२"),
+        ("प्रयोजन", "purpose", "च. सू. ३०/२६"),
+        ("शाश्वत", "eternal", "च. सू. ३०/२७"),
+        ("अष्टाङ्ग", "eight branches of आयुर्वेद", "च. सू. ३०/२८"),
+    ],
+    core=f"""
+### 4.1 हृदय — महत्, अर्थ, the central beam
+
+{sh(30, "3", "अर्थ [हृदय] में दस महामूल [धमनियाँ] लगी हुई हैं जो महान् फल देने वाली हैं; विद्वान् हृदय को पर्याय से 'महत्' और 'अर्थ' कहते हैं।")}
+
+{sh(30, "4", "छः अङ्गों वाला शरीर, विज्ञान, इन्द्रियाँ, पाँच अर्थ [इन्द्रिय-विषय], गुण सहित आत्मा, चेतस् [मन] और चिन्त्य [मन का विषय] — ये हृदय में आश्रित हैं।")}
+
+{sh(30, "5", "इन भावों की प्रतिष्ठा के लिए हृदय माना जाता है, जैसे विचारक घर की गोपानसियों [कड़ियों] के लिए आगार-कर्णिका [केन्द्रीय धरन] को मानते हैं।")}
+
+{sh(30, "6-7", "उसके उपघात से [व्यक्ति] मूर्च्छा को और भेद से मरण को प्राप्त होता है; क्योंकि जो स्पर्श-विज्ञान [चेतना] को धारण करने वाला है, वह वहीं आश्रित है। वह पर ओज का स्थान है, वहाँ चैतन्य का संग्रह है; इसलिए चिकित्सक हृदय को 'महत्' और 'अर्थ' कहते हैं।")}
+
+### 4.2 The ten महामूल and ओज
+
+{sh(30, "8-9", "उस महान् मूल [हृदय] से दस महामूल मानी गई हैं — ओजोवहा [ओज ले जाने वाली], जो इस शरीर में चारों ओर फैलती हैं। जिस ओज से तृप्त होकर सब देहधारी जीते हैं, जिसके बिना किसी प्राणी का जीवन नहीं टिकता —")}
+
+{sh(30, "10-11", "जो गर्भ का पहला सार है, जो गर्भ-रस से रस [बनकर] फैलता हुआ सबसे पहले हृदय में प्रवेश करता है; जिसके नाश से नाश होता है, जो हृदय में आश्रित धारि है, जो शरीर-रस का स्नेह है और जिसमें प्राण प्रतिष्ठित हैं —")}
+
+{sh(30, "12", "वे [धमनियाँ] उसी [ओज] का फल लिए अनेक प्रकार से फलती-सी हैं, इसलिए महाफला हैं। ध्मान [स्पन्दन] से धमनी, स्रवण से स्रोतस् और सरण से सिरा [कहलाती हैं]।")}
+
+{box("mem", "**ध्मान → धमनी · स्रवण → स्रोतस् · सरण → सिरा** (३०/१२). The witness reads फलन्तीव(ति) — a variant in brackets; the sense is the same.")}
+
+{sh(30, "13-14", "उस महत् [हृदय], उन महामूलाओं और उस ओज की रक्षा करने वाले को विशेष रूप से मन के दुःख-कारणों से बचना चाहिए। जो हृद्य हो, जो ओजस्य हो, जो स्रोतसों को प्रसन्न करे — उसका प्रयत्नपूर्वक सेवन करे, और प्रशम तथा ज्ञान का भी।")}
+
+- The six "best" (३०/१५, outline): अहिंसा — best of प्राणवर्धन; वीर्य — of बलवर्धन; विद्या — of बृंहण; इन्द्रियजय — of नन्दन; तत्त्वावबोध — of हर्षण; ब्रह्मचर्य — of अयन (paths).
+
+### 4.3 आयु and आयुर्वेद
+
+- A physician asked "which Veda?" should declare devotion to the **अथर्ववेद**, since it speaks of चिकित्सा through दान, स्वस्त्ययन, बलि, मङ्गल, होम, नियम, प्रायश्चित्त, उपवास and मन्त्र (३०/२०–२१, outline).
+- आयु = चेतनानुवृत्ति, जीवित, अनुबन्ध, धारि — one meaning (३०/२२).
+
+{sh(30, "23", "वह आयु का ज्ञान कराता है, इसलिए आयुर्वेद है। कैसे? — [आयु को] उसके अपने लक्षण से, सुख-असुख से, हित-अहित से और प्रमाण-अप्रमाण से [बताता है]; और क्योंकि वह आयुष्य तथा अनायुष्य द्रव्य, गुण और कर्मों को बताता है, इसलिए भी आयुर्वेद है।", lines=["तदायुर्वेदयतीत्यायुर्वेदः", "कथमिति चेत्? उच्यते- स्वलक्षणतः सुखासुखतो हिताहिततः प्रमाणाप्रमाणतश्च", "यतश्चायुष्याण्यनायुष्याणि च द्रव्यगुणकर्माणि वेदयत्यतोऽप्यायुर्वेदः"], part=True)}
+
+- चतुर्विध आयु (३०/२४, outline): **सुख** (free of disease, young, strong, prosperous) vs **असुख**; **हित** (truthful, benevolent, self-controlled, pursuing धर्म-अर्थ-काम without harming each other) vs **अहित**. प्रमाण of आयु is judged from अरिष्ट (३०/२५; see इन्द्रियस्थान).
+
+{sh(30, "26", "इसका प्रयोजन है — स्वस्थ के स्वास्थ्य की रक्षा और आतुर [रोगी] के विकार का प्रशमन।")}
+
+{sh(30, "27", "यह आयुर्वेद शाश्वत कहा जाता है — अनादि होने से, स्वभाव से सिद्ध लक्षण वाला होने से, और भावों के स्वभाव के नित्य होने से। … इसका लक्षण स्वाभाविक और अकृत्रिम है, जैसा यहाँ पहले अध्याय में कहा गया — जैसे अग्नि की उष्णता, जल की द्रवता।", lines=["सोऽयमायुर्वेदः शाश्वतो निर्दिश्यते, अनादित्वात्, स्वभावसंसिद्धलक्षणत्वात्, भावस्वभावनित्यत्वाच्च", "स्वाभाविकं चास्य लक्षणमकृतकं, यदुक्तमिहाद्येऽध्याये च; यथा- अग्नेरौष्ण्यम्, अपां द्रवत्वम्"], part=True)}
+
+{sh(30, "28", "उस आयुर्वेद के आठ अङ्ग हैं — कायचिकित्सा, शालाक्य, शल्यापहर्तृक, विष-गर-वैरोधिक प्रशमन, भूतविद्या, कौमारभृत्य, रसायन और वाजीकरण।")}
+
+{box("key", "Charaka's order of the अष्टाङ्ग begins with **कायचिकित्सा**; Sushruta's list begins with शल्य. Examiners ask the order.")}
+
+- Who should study (३०/२९, outline): ब्राह्मण for compassion to beings, राजन्य for protection, वैश्य for livelihood — or anyone for धर्म, अर्थ and काम. Treating the virtuous and one's elders is the physician's highest धर्म.
+- Examining a physician (३०/३०, outline): ask him about तन्त्र, its अर्थ, स्थान, its अर्थ, अध्याय, its अर्थ, प्रश्न and its अर्थ — eight points, answered वाक्यशः, वाक्यार्थशः, अर्थावयवशः.
+- Synonyms (३०/३१): आयुर्वेद, शाखा, विद्या, सूत्र, ज्ञान, शास्त्र, लक्षण, तन्त्र.
+""",
+    infographic="""
+> 🔑 **KEY** — text infographic (drawn version pending)
+>
+> हृदय (महत् · अर्थ) = आगारकर्णिका → षडङ्ग शरीर · विज्ञान · इन्द्रिय · अर्थ ५ · आत्मा · मन · चिन्त्य
+> हृदय → पर ओज → दश महामूल (ओजोवहा) → धमनी (ध्मान) · स्रोतस् (स्रवण) · सिरा (सरण)
+> उपघात → मूर्च्छा · भेद → मरण
+> आयुर्वेद: आयु (सुख-असुख · हित-अहित · प्रमाण) | प्रयोजन: स्वास्थ्यरक्षण + विकारप्रशमन | शाश्वत: अनादि · स्वभावसंसिद्ध · भावस्वभावनित्य
+> अष्टाङ्ग: काय · शालाक्य · शल्य · विष · भूतविद्या · कौमारभृत्य · रसायन · वाजीकरण""",
+    clinical="""
+- **हृदय as seat of consciousness** — modern physiology places consciousness in the brain; but cardiac arrest causes loss of consciousness within seconds, and the classical "injury → मूर्च्छा, rupture → death" fits syncope and cardiac rupture. Treat this as a classical model.
+- **Ten vessels from the heart** — compare the great arteries and veins at the base of the heart (aorta, pulmonary trunk, venae cavae, pulmonary veins). The number ten is classical, not anatomical.
+- **Protect the heart by avoiding mental distress** (३०/१३) — matches evidence linking chronic stress, depression and anger with coronary heart disease ("broken-heart" takotsubo cardiomyopathy is an acute example).
+- **प्रयोजन** — "protect the health of the healthy, cure the sick" — anticipates the preventive + curative dual role of public health; WHO's definition of health is a modern counterpart.""",
+    exam=dict(
+        weight="High yield: आयुर्वेद definition and प्रयोजन (३०/२३, २६), शाश्वतत्व reasons, अष्टाङ्ग (each 5 marks); हृदय-ओज and दश महामूल (10 marks).",
+        long=["Describe हृदय, ओज and the दश महामूल धमनी as given in च. सू. ३०.", "Define आयुर्वेद; explain its प्रयोजन, शाश्वतत्व and अष्टाङ्ग (च. सू. ३०)."],
+        short=["पर ओज", "धमनी, स्रोतस्, सिरा — निरुक्ति", "आयुर्वेद शाश्वत क्यों है", "आयुर्वेद का प्रयोजन", "अष्टाङ्ग आयुर्वेद"],
+        viva=["Why is the heart called महत्?", "Best of प्राणवर्धन?", "Which Veda does the physician follow?", "Name the first अङ्ग in Charaka's list.", "Name four synonyms of आयु."],
+    ),
+    q=[
+        ("'ध्मानाद्धमन्यः' — धमनी नाम का कारण", ["ध्मान (स्पन्दन)", "स्रवण", "सरण", "वहन"], 0, "च. सू. ३०/१२"),
+        ("आयुर्वेद का प्रयोजन", ["स्वस्थ का स्वास्थ्यरक्षण और आतुर का विकारप्रशमन", "केवल रोगनाश", "केवल रसायन", "धर्मार्थकाम"], 0, "च. सू. ३०/२६"),
+        ("चरक के अष्टाङ्ग में पहला अङ्ग", ["कायचिकित्सा", "शल्य", "शालाक्य", "कौमारभृत्य"], 0, "च. सू. ३०/२८"),
+        ("आयुर्वेद के शाश्वत होने का कारण नहीं है", ["ब्रह्मा द्वारा रचित होना", "अनादित्व", "स्वभावसंसिद्धलक्षणत्व", "भावस्वभावनित्यत्व"], 0, "च. सू. ३०/२७"),
+    ],
+    mistakes=["Writing that the ten महामूल carry रक्त. Charaka calls them **ओजोवहा** (३०/८).",
+              "Giving Sushruta's अष्टाङ्ग order (शल्य first) for Charaka; Charaka starts with कायचिकित्सा (३०/२८).",
+              "Saying आयुर्वेद is शाश्वत because Brahma taught it. Charaka's reasons are अनादित्व, स्वभावसंसिद्धलक्षणत्व and भावस्वभावनित्यत्व; only its अवबोध and उपदेश have a beginning (३०/२७)."],
+))
+
+# ---------------------------------------------------------------- MCQ sets (q, correct, wrongs, why, ref)
+SETS = [
+    ("sa2.charaka-sutra.set-1", "संहिता अध्ययन-२ — अभ्यास सेट: चरक सूत्रस्थान १३–२१ (AaptaKosha editorial)", [
+        ("स्नेहों में उत्तम स्नेह", "सर्पि (घृत)", ["तैल", "वसा", "मज्जा"], "एषु चैवोत्तमं सर्पिः संस्कारस्यानुवर्तनात् — च. सू. १३/१३", "note.sa2.su13-sneha-adhyaya"),
+        ("स्नेह की विचारणाएँ", "२४", ["६४", "६३", "१२"], "चतुर्विंशतिरित्येताः — च. सू. १३/२५", "note.sa2.su13-sneha-adhyaya"),
+        ("चरक के अनुसार साग्नि स्वेद के प्रकार", "१३", ["१०", "४", "८"], "स्वेदयन्ति त्रयोदश — च. सू. १४/४०", "note.sa2.su14-sveda-adhyaya"),
+        ("शोधन के बाद संसर्जन क्रम का पहला आहार", "पेया", ["विलेपी", "मांसरस", "ओदन"], "च. सू. १५/१६", "note.sa2.su15-upakalpaniya-adhyaya"),
+        ("'याभिः क्रियाभिर्जायन्ते शरीरे धातवः समाः' — यह परिभाषा है", "चिकित्सा", ["स्वास्थ्य", "आयुर्वेद", "रसायन"], "च. सू. १६/३४", "note.sa2.su16-chikitsaprabhritiya-adhyaya"),
+        ("ओज की गन्ध", "लाजा जैसी", ["मधु जैसी", "दुग्ध जैसी", "कर्पूर जैसी"], "सर्पिर्वर्णं मधुरसं लाजगन्धि — च. सू. १७/७५", "note.sa2.su17-kiyantahshirasiya-adhyaya"),
+        ("रोहिणी में अधिकतम जीवन-अवधि", "त्रिरात्र", ["सप्तरात्र", "पक्ष", "एक मास"], "त्रिरात्रं परमं तस्य — च. सू. १८/३६", "note.sa2.su18-trishothiya-adhyaya"),
+        ("च. सू. १९ के अनुसार 'महागद'", "अतत्त्वाभिनिवेश", ["उन्माद", "अपस्मार", "सन्न्यास"], "च. सू. १९/४", "note.sa2.su19-ashtodariya-adhyaya"),
+        ("नानात्मज कफ विकारों की संख्या", "२०", ["४०", "८०", "१४०"], "विंशतिः श्लेष्मविकाराः — च. सू. २०/१०", "note.sa2.su20-maharoga-adhyaya"),
+        ("भूतधात्री निद्रा", "रात्रिस्वभावप्रभवा", ["तमोभवा", "श्लेष्मसमुद्भवा", "आगन्तुकी"], "च. सू. २१/५९", "note.sa2.su21-ashtauninditiya-adhyaya"),
+    ]),
+    ("sa2.charaka-sutra.set-2", "संहिता अध्ययन-२ — अभ्यास सेट: चरक सूत्रस्थान २२–३० (AaptaKosha editorial)", [
+        ("'यत् किञ्चिल्लाघवकरं देहे' — परिभाषा", "लङ्घन", ["रूक्षण", "स्वेदन", "स्तम्भन"], "च. सू. २२/९", "note.sa2.su22-langhanabrimhaniya-adhyaya"),
+        ("सन्तर्पणजन्य रोग", "प्रमेह", ["ऊर्ध्ववात", "पार्श्वशूल", "श्रोत्रदौर्बल्य"], "च. सू. २३/५", "note.sa2.su23-santarpaniya-adhyaya"),
+        ("मद, मूर्च्छा, सन्न्यास में बल", "उत्तरोत्तर अधिक", ["समान", "उत्तरोत्तर कम", "निश्चित नहीं"], "यथोत्तरं बलाधिक्यम् — च. सू. २४/२७", "note.sa2.su24-vidhishonitiya-adhyaya"),
+        ("वयःस्थापनों में श्रेष्ठ", "आमलक", ["हरीतकी", "अमृता", "मधुक"], "आमलकं वयःस्थापनानाम् — च. सू. २५/४०", "note.sa2.su25-yajjahpurushiya-adhyaya"),
+        ("'विषं विषघ्नम्' का कारण", "प्रभाव", ["वीर्य", "विपाक", "रस"], "च. सू. २६/६९", "note.sa2.su26-atreyabhadrakapyiya-adhyaya"),
+        ("अन्नपानविधि में आहार-वर्ग", "१२", ["१०", "८", "१६"], "च. सू. २७/६–७", "note.sa2.su27-annapanavidhi-adhyaya"),
+        ("रसज विकारों की सम्पूर्ण औषध", "लङ्घन", ["बृंहण", "रक्तमोक्षण", "बस्ति"], "रसजानां विकाराणां सर्वं लङ्घनमौषधम् — च. सू. २८/२५", "note.sa2.su28-vividhashitapitiya-adhyaya"),
+        ("दश प्राणायतन में सम्मिलित नहीं", "नाभि", ["गुद", "ओज", "कण्ठ"], "शङ्खौ मर्मत्रयं कण्ठो रक्तं शुक्रौजसी गुदम् — च. सू. २९/३", "note.sa2.su29-dashapranayataniya-adhyaya"),
+        ("दश महामूल किसका वहन करती हैं?", "ओज", ["रक्त", "रस", "वात"], "ओजोवहाः शरीरेऽस्मिन् विधम्यन्ते समन्ततः — च. सू. ३०/८", "note.sa2.su30-arthedashamahamuliya-adhyaya"),
+        ("प्राणवर्धनों में उत्कृष्टतम", "अहिंसा", ["वीर्य", "विद्या", "ब्रह्मचर्य"], "अहिंसा प्राणिनां प्राणवर्धनानामुत्कृष्टतमं — च. सू. ३०/१५", "note.sa2.su30-arthedashamahamuliya-adhyaya"),
+    ]),
+]
 
 
 # ---------------------------------------------------------------- MCQ sets

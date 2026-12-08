@@ -133,3 +133,14 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sa2-sharira-
 - Outline statements not quoted from a verse: शा. २ अष्ट विकृति table (summarised from 2/17–21); शा. ४ सत्त्व names (from 4/37–39 prose); शा. ८ गर्भस्थापन drug names follow चक्रपाणि's glosses; शा. ७ क्लोम identity left open.
 - Judgement calls: शा. १ mistake box says चरक's राशिपुरुष is 24 because अव्यक्त covers both प्रकृति and आत्मा (चक्रपाणि's reading); शा. ६ note that ऊर्ध्वशिराः describes earlier months; इ. ९ शङ्खक's modern identity marked uncertain.
 - Modern boxes are teaching parallels (preconception care, embryology timeline, palliative-care signs of the last days, SPIKES) — a clinician should glance at them. No new tiers were added to any samhita reader file (Sharira/Indriya are not in the reader yet).
+## AyUG-SA2 study notes `note.sa2.su13`–`note.sa2.su30` (Charaka Sutrasthana 13–30) + MCQ sets `sa2.charaka-sutra.set-1/2` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sa2-notes.py`. Every quoted line is asserted (spacing aside) against the saved carakasamhitaonline.com witness `scripts/fixes/sources/charaka.sutra.NN.carakasamhitaonline.json` (Su 27 also cross-checked with Sanskrit Wikisource rev 398649). Linked from y2 AyUG-SA2 units y2-sa2-1 … y2-sa2-18; set-1 (Su 13–21) on y2-sa2-1, set-2 (Su 22–30) on y2-sa2-10.
+- च. सू. १३/५९ witness reads `उत्केशः`; quoted as it stands, but the reading is probably `उत्क्लेशः` — the अनुवाद renders उत्क्लेश (मिचली). Please confirm against a print edition.
+- च. सू. १७/६२ witness reads `कुवेते` (doubtful, probably a typo); that verse is **not quoted**, only summarised.
+- च. सू. १७ — "18 क्षय": the verse (१७/६३) names the groups (दोष, धातु, मल, ओज); the count of 18 and its break-up follow the commentary / usual teaching, not the verse itself.
+- च. सू. २७ — the carakasamhitaonline text runs words together; **word spacing was added by AaptaKosha** (letters asserted identical to the witness).
+- च. सू. २६ — verse numbers follow carakasamhitaonline.com; printed editions may differ by a verse or two in the रस-विपाक-वीर्य section.
+- च. सू. २९ — the three मर्म of मर्मत्रय (हृदय, बस्ति, शिर) come from the commentary / च. सि. ९, not the verse. २९/९–१२ (quack features and similes) are summarised, not quoted.
+- च. सू. ३०/१२ witness reads `फलन्तीव(ति)` — quoted with the bracketed variant as it stands. ३०/१५, २०–२२, २४–२५, २९–३१ are summarised, not quoted.
+- Modern boxes are teaching parallels (ten प्राणायतन ↔ sites of fatal injury, दश महामूल ↔ great vessels at the heart base, stress ↔ heart disease, quackery ↔ NCISM Act 2020 registration) — a clinician should glance at them. Exam-weight lines are generic; per-chapter marks not verified.
