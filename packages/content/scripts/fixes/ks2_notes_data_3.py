@@ -231,6 +231,7 @@ Normal cycle **21–35 days**, flow **2–7 days**, loss ≈ 30–40 mL (> 80 mL
 {shloka("सु. शा. ९/१२", "susha9", ["तयोर्मूलं गर्भाशय आर्तववाहिन्यश्च धमन्यः तत्र विद्धाया वन्ध्यात्वं मैथुनासहिष्णुत्वमार्तवनाशश्च"], "उन [दो आर्तववह स्रोतसों] का मूल गर्भाशय और आर्तववाहिनी धमनियाँ हैं; वहाँ वेधन [चोट] होने पर वन्ध्यत्व, मैथुन-असहिष्णुता और आर्तव-नाश होता है।", part=True)}
 
 - सुश्रुत: आर्तवं शोणितं त्वाग्नेयम् — आर्तव is आग्नेय (fiery), शुक्र सौम्य; the embryo is अग्नीषोमीय (सु. सू. १४/७).
+- आर्तव as an उपधातु of रस is also covered in the Unit 11 (उपधातु) note.
 - **आर्तव क्षय** (सु. सू. १५): यथोचितकालादर्शनम् (not appearing at the proper time), अल्पता (scanty), योनिवेदना. **वृद्धि:** अङ्गमर्द, अतिप्रवृत्ति, दौर्गन्ध्य.
 
 {box("key", "Two readings of आर्तव in textbooks: (1) ==बहिःपुष्प== — the visible menstrual blood (सु. सू. १४/६, सु. शा. ३/१०); (2) ==अन्तःपुष्प== — the female reproductive factor that unites with शुक्र (often correlated with the ovum and ovarian hormones). ऋतुकाल of १२ रात्रि after menstruation ≈ the follicular-to-ovulatory window; अदृष्टार्तव ऋतु = ovulation without visible bleeding.")}""",

@@ -33,6 +33,8 @@ const pages = [
   ["/study/note.sw.17-primary-health-care", "च. सू. ९/३"],
   ["/study/note.rs.05-sandhi-sharira", "सु. शा. ५/२७"],
   ["/practice/rs.rachana-sharir.set-1", "रचना शारीर"],
+  ["/study/note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana", "च. वि. ५/७"],
+  ["/practice/ks.kriya-sharir.p2-units-21-24", "क्रिया शारीर"],
   ["/study/note.sa2.ni04-prameha-nidana", "च. नि. ४/३८–३९"],
   ["/practice/sa2.charaka-nidana.set-1", "निदानस्थान"],
   ["/study/note.sa2.sha04-mahati-garbhavakranti-masanumasika-vriddhi-sattva", "च. शा. ४/२४"],

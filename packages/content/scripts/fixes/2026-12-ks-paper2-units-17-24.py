@@ -7,7 +7,7 @@ sleep and dreams. Each note = standard modern physiology (Guyton-level values; d
 edition-dependent figures marked "verify") + आयुर्वेदीय correlation (रक्त, व्याधिक्षमत्व-बल-ओज,
 हृदय-रस संवहन, मांस, मेद, शुक्र-आर्तव, मूत्र-स्वेद-पुरीष, इन्द्रिय-निद्रा-स्वप्न).
 
-Existing Kriya notes overlap only on the classical side (07 dhatu, 08 ojas, 09 mala), so new notes
+Existing Kriya notes overlap only on the classical side (07 dhatu, 08 ojas, 09 mala, and the concurrent 12 upadhatu, 13 indriya, 16 nidra-swapna), so new notes
 note.kriya-sharir.17…24 were written (numbered by the Paper II unit) and the overlapping old note
 is linked from the unit as a second item.
 
@@ -89,9 +89,10 @@ def _set_for(n):
 
 
 # Existing classical notes that overlap a unit are linked as a second item.
-OLD = {17: "note.kriya-sharir.07-dhatu", 18: "note.kriya-sharir.08-ojas", 20: "note.kriya-sharir.07-dhatu",
-       21: "note.kriya-sharir.07-dhatu", 22: "note.kriya-sharir.07-dhatu", 23: "note.kriya-sharir.09-mala"}
-LINKS = {f"y1-ks2-{n}": [N[n], _set_for(n)] + ([OLD[n]] if n in OLD else []) for n in range(17, 25)}
+OLD = {17: ["note.kriya-sharir.07-dhatu"], 18: ["note.kriya-sharir.08-ojas"], 20: ["note.kriya-sharir.07-dhatu"],
+       21: ["note.kriya-sharir.07-dhatu"], 22: ["note.kriya-sharir.07-dhatu", "note.kriya-sharir.12-upadhatu-stanya-artava-tvak"],
+       23: ["note.kriya-sharir.09-mala"], 24: ["note.kriya-sharir.13-indriya-vigyan", "note.kriya-sharir.16-nidra-swapna"]}
+LINKS = {f"y1-ks2-{n}": [N[n], _set_for(n)] + OLD.get(n, []) for n in range(17, 25)}
 
 
 def main():

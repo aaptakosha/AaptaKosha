@@ -254,7 +254,7 @@ In आयुर्वेद, the five ज्ञानेन्द्रिय (s
 
 {shloka("च. सू. २१/५८", "ca21", ["तमोभवा श्लेष्मसमुद्भवा च मनःशरीरश्रमसम्भवा च", "आगन्तुकी व्याध्यनुवर्तिनी च रात्रिस्वभावप्रभवा च निद्रा"], "निद्रा [सात प्रकार की है] — तमोभवा, श्लेष्मसमुद्भवा, मनःश्रमसम्भवा, शरीरश्रमसम्भवा, आगन्तुकी, व्याध्यनुवर्तिनी और रात्रिस्वभावप्रभवा।")}
 
-Of these, the **रात्रिस्वभावप्रभवा** (natural night) sleep is called **भूतधात्री** (च. सू. २१/५९). Day sleep, night waking and sleep hygiene are covered in the Swasthavritta note on रात्रिचर्या.
+Of these, the **रात्रिस्वभावप्रभवा** (natural night) sleep is called **भूतधात्री** (च. सू. २१/५९). The classical side is covered in more depth in the Unit 13 (इन्द्रिय विज्ञान) and Unit 16 (निद्रा-स्वप्न) notes; day sleep, night waking and sleep hygiene in the Swasthavritta note on रात्रिचर्या.
 
 {box("key", "Bridge: ==मनसि क्लान्ते== (tired mind) + ==इन्द्रियाणि निवर्तन्ते== (senses withdraw) ≈ homeostatic sleep pressure (adenosine) + sensory gating by the thalamus during sleep; ==रात्रिस्वभावप्रभवा== ≈ the circadian (SCN–melatonin) drive; ==श्लेष्मसमुद्भवा, तमोभवा== ≈ the heavy, dull sleepiness after heavy meals, in hypothyroidism or sedation; ==व्याध्यनुवर्तिनी== ≈ sleepiness of illness (cytokine-induced).")}
 
