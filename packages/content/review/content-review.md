@@ -303,3 +303,74 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rs-paper2-no
 - **Editorial correlations** to verify by a Rachana faculty: चरक ८४ vs सुश्रुत १२० explained as a unit difference; कोष्ठाङ्ग table (नाभि = mesentery?, क्लोम disputed, वपावहन = omentum), आशय locations, कला ↔ membranes, त्वचा layers ↔ epidermal strata/dermis (layer-to-disease equations are literature proposals), धमनी (incl. sense/sleep functions) vs arteries, मर्म ↔ modern structures.
 - Su Sha verse numbers are the Wikisource page's own sequential numbers (e.g. kalā 4/5–21, marma 6/3–43); some printed editions differ by one or two.
 - MCQ answers in set-3/4 are spread a–d by seeded shuffle; one set-4 item ("जिह्वा counted twice") is an editorial inference from च. शा. ७/७ rather than a direct quote.
+
+## Ashtanga Hridaya Sutrasthana 5 (द्रवद्रव्यविज्ञानीय) and 7 (अन्नरक्षा) — samhita reader chapters `ashtanga.hridaya.sutra.05/07` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; built by `scripts/fixes/2026-12-ah-su5-su7.py` (layers in `ah_su57_text5.py`, `ah_su57_text7.py`, `ah_su57_important.py`). Sanskrit verbatim from **Sanskrit Wikisource** अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ५ (rev 70767) and ७ (rev 70937), saved as `sources/ashtanga.hridaya.sutra.05.sa-wikisource.json` / `.07.…`; spacing-only normalisation (compound hyphens and split-sandhi gaps closed, virama + independent vowel rejoined as the vowel sign). Cross-checked against **GRETIL** Das–Emmerick (`sources/ashtanga.hridaya.sutra.05-07.gretil.txt`): identical for every verse after normalisation (same transcription). Su 5 = 84 numbered + 6 '+' verses (12+1, 28+1ab, 53.1+1, 61.1+1, 65.1+1, 80.1+1), Su 7 = 77 numbered + 3 (64+1, 64+2, 64+3ab); '+' verses shown as supplementary. Hindi अनुवाद + व्याख्या on every verse; 22 (Su 5) and 20 (Su 7) important shlokas carry पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box. Curriculum chapters `ncism.y1.ayug-sa1.ah-su-5/7`: Sanskrit replaced by the sourced text (labels align 1:1), `meaning_en` rewritten as one English line per verse (Su 5 had Hindi text in `meaning_en` that drifted from v. ~78 onward; Su 7 English lines were generic and partly shifted). Please check:
+- **Witness readings kept as found, अनुवाद follows the sense**: Su 5/10 `कण्थ` (= कण्ठ); 5/25 `औष्ट्राकम्दीपनं` (usual `औष्ट्रकं दीपनं`); 5/40 `मूर्छाय` (usual `मूर्च्छा`, compound reading unclear); 5/42 `इक्षोः सरो गुरुः` (usual `इक्षो रसो गुरुः` — अनुवाद gives both 'रस' and 'सर'); **5/62 `मध्यं` (= मद्यं — the मद्यवर्ग opening; अनुवाद notes this)**; 7/39 `द्विशश्त्रिशः` (= द्विशस्त्रिशः); 7/40 hiatus `भिन्नांशे अपि`; 7/6 `विरसाः रागाः`.
+- **7/52 `आहारशयनाब्रह्मचर्यैः`** — witness reads अब्रह्मचर्य (regulated married sexual life, अरुणदत्त's sense); Charaka's त्रय उपस्तम्भ has ब्रह्मचर्य. Translated as found; please confirm wording of the exam note.
+- **Chapter opening/closing prose** (अथातो… व्याख्यास्यामः / इति… अध्यायः) is not in the witness and was not supplied.
+- **Importance tiers** chosen from NCISM AyUG-SA1 focus and PYQ frequency (Su 5: 1, 3, 6, 7, 14, 15, 16, 18, 19, 21, 29, 31, 32, 33, 39, 40, 52, 53, 54, 56, 57, 82; Su 7: 1, 2, 29, 30, 31, 39, 45, 46, 47, 48, 49, 52, 53, 55, 56, 57, 61, 65, 66, 73) — editorial judgement.
+- **Clinical boxes** are editorial comparisons (e.g. first-flush rainwater, fluid restriction in ascites vs ORS in diarrhoea, honey HMF on heating, castor oil ricinoleic acid, circadian disruption); 7/27–28 (ताम्र/हेम चूर्ण) and पशु-मूत्र are presented as classical text only, not self-treatment.
+- Differences between the earlier unsourced curriculum Sanskrit and the sourced witness (normalised, spaces/punctuation removed; mostly orthography — anusvāra vs class nasal, avagraha, `मूर्च्छा`/`मूर्छा`, `ब`/`व`; substantive ones in bold above or: 5/15 भक्त→भुक्त, 5/38 °अपहृत्→°अपहम्, 5/59 कोष→कोठ, 5/65 त्रिदोष→तद्दोष, 5/67, 7/1 प्रतिजागृतिः→प्रतिजागृविः, 7/5 श्याम°→ध्याम°, 7/25 सिन्दु°→सिन्धु°, 7/32 वरक→चणक, 7/68 स्वकालं):
+
+```
+Su 5.3: ेनाऽभिव → ेनाभिव; ाजतस्थ → ाजतेस्थ; ्गम्अन्य → ्गमन्य
+Su 5.10: दहृद्कण → दहृत्कण; कण्ठशिर → कण्थशिर
+Su 5.15: शाभक्त → शाभुक्त; ूर्च्छाच → ूर्छाछ; ्छाच्छर् → ्छाछर्
+Su 5.16: ्णंबस्त → ्णंवस्त
+Su 5.17: ्धिर्नवज → ्धिनवज
+Su 5.19: िकेरोदक → िकेलोदक; पनंबस्त → पनंवस्त
+Su 5.21: ःपयः,अत्र → ःपयोऽत्र
+Su 5.25: ट्रकंद → ट्राकम्; ्रकंदीप → राकम्दीप
+Su 5.26: श्चोतन → श्च्योतन
+Su 5.27: ंहिमाश → ंहिध्माश
+Su 5.32: ंनोऽमन् → ंनोमन्
+Su 5.34: रहाऽरुच → रहारुच; मयान्जय → मयाञ्जय
+Su 5.36: सङ्ग्र → संग्र; तुसङ्ग्र → तुसंग्र
+Su 5.38: ापहृत् → ापहम्
+Su 5.39: िभिःघृत → िभिर्घृत
+Su 5.40: मूर्च्छा → मूर्छा
+Su 5.42: विसम्भवे → विसंभवे; ्षोरसॊ → ्षोःसरोग; षोरसॊगुर → ःसरोगुर
+Su 5.44: मलसङ्करा → मलसंकरा
+Su 5.50: ूर्च्छास → ूर्छास
+Su 5.52: धनसन्धान → धनसंधान
+Su 5.58: ुक्षोफौ → ुक्शोफौ
+Su 5.59: ्कोषकुष → ्कोठकुष
+Su 5.62: नंमद्यं → नंमध्यं
+Su 5.64: ्राऽतिन → ्रातिन
+Su 5.65: रुत्रि → रुतद्दो; ुत्रिदोष → तद्दोष
+Su 5.66: ्पसम्भार → ्पसंभार
+Su 5.67: दराग्र → दरार्शोग्र; ेहनोगुर → ेहनीगुर; ुराऽनिल → ुरानिल; ृक्तन् → ृक्स्तन्
+Su 5.69: ्याबैभी → ्यावैभी
+Su 5.73: ादुर्हृद → ादुहृद
+Su 5.77: द्यामार → द्यमार; द्विकशु → द्वीकशु
+Su 5.78: ्यंतद् → ्यंचतद्
+Su 5.79: पनंबस्त → पनंवस्त
+Su 7.1: ागृतिः → ागृविः
+Su 7.4: मूर्च्छा → मूर्छा
+Su 7.5: ्तिश्या → ्तिध्या; ीनाऽतिर → ीनातिर
+Su 7.6: राजीसीम → राजिसीम; ुदसम्भवः → ुदसंभवः; रसाराग → रसाःराग
+Su 7.7: ीयसन्निभ → ीयसंनिभ
+Su 7.12: ुमृण्मय → ुमृन्मय
+Su 7.20: ालीसपत् → ालीशपत्; ीसपत्र → ीशपत्त्र
+Su 7.21: ह्वोष्ठ → ह्वौष्ठ; ड्यंमूष → ड्यमूष
+Su 7.22: ूर्च्छाध → ूर्छाध
+Su 7.24: बलसङ्क्ष → बलसंक्ष
+Su 7.25: िन्दुवा → िन्धुवा
+Su 7.28: पत्रेऽ → पत्त्रेऽ
+Su 7.32: त्थवरककङ → त्थचणककङ
+Su 7.38: ितःएकध् → ितःऐकध्
+Su 7.39: विशस्त् → विशश्त्
+Su 7.40: ंशेऽपिम → ंशेअपिम
+Su 7.41: दकाऽतिस → दकातिस
+Su 7.43: रिपत्र → रिपत्त्र; लाःएरण् → लाःऐरण्; ूर्च्छित → ूर्छित
+Su 7.45: पांशुपर → पांसुपर
+Su 7.49: हसाऽन्य → हसान्य
+Su 7.51: ्तसन्निध → ्तसंनिध
+Su 7.63: तिसङ्क्ष → तिसंक्ष
+Su 7.68: रासन्तोष → रासंतोष; कालेनात → कालंनात
+Su 7.69: ्टसङ्कीर → ्टसंकीर
+Su 7.70: ृशांसूत → ृशाम्सूत
+Su 7.73: ृतांहिम → ृताम्हिम
+```

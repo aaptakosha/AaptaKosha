@@ -1,0 +1,56 @@
+{
+  "content_id": "ashtanga.hridaya.sutra.07",
+  "created": "2026-12-08",
+  "sanskrit_source": {
+    "witness": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ७ (rev. 70937)",
+    "url": "https://sa.wikisource.org/w/index.php?oldid=70937",
+    "saved_copy": "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.07.sa-wikisource.json",
+    "normalisation": "spacing only: '-' removed, gap after virama closed, virama+independent vowel rejoined as vowel sign, ' ऽ' joined; dandas spaced uniformly",
+    "cross_check": {
+      "witness": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+      "saved_copy": "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.05-07.gretil.txt",
+      "result": "identical for all verses after normalisation"
+    }
+  },
+  "verse_count": 80,
+  "numbered_verses": 77,
+  "supplementary_verses": [
+    "64+1",
+    "64+2",
+    "64+3ab"
+  ],
+  "important_verses": [
+    "1",
+    "2",
+    "29",
+    "30",
+    "31",
+    "39",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "52",
+    "53",
+    "55",
+    "56",
+    "57",
+    "61",
+    "65",
+    "66",
+    "73"
+  ],
+  "editorial_layers": {
+    "author": "AaptaKosha editorial",
+    "method": "AI-drafted from the Sanskrit, Dec 2026",
+    "status": "expert review pending",
+    "data_files": [
+      "packages/content/scripts/fixes/ah_su57_text7.py",
+      "packages/content/scripts/fixes/ah_su57_important.py"
+    ]
+  },
+  "curriculum_chapter": "ncism.y1.ayug-sa1.ah-su-7",
+  "review_log": "packages/content/review/content-review.md (AH Su 5/7 section)",
+  "build_script": "packages/content/scripts/fixes/2026-12-ah-su5-su7.py"
+}
