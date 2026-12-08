@@ -16,7 +16,7 @@ EDITORIAL = (
 )
 
 
-def run(ch, anuvad, important, quality=None, section="madhyama", subject="AyUG-RB"):
+def run(ch, anuvad, important, quality=None, section="madhyama", subject="AyUG-RB", completeness="full"):
     quality = quality or {}
     path = os.path.join(ROOT, f"sarangadhara.{section}.{ch}.json")
     d = json.load(open(path, encoding="utf8"))
@@ -43,14 +43,17 @@ def run(ch, anuvad, important, quality=None, section="madhyama", subject="AyUG-R
         done += 1
     extra = set(anuvad) - {v["label"] for v in d["verses"]}
     assert not extra, (ch, sorted(extra))
-    d["completeness"] = "full"
+    d["completeness"] = completeness
     d["editorial_notes"] = [n for n in d.get("editorial_notes", []) if "AaptaKosha editorial" not in n] + [EDITORIAL]
     refs = d.get("curriculum_refs", [])
-    if subject not in refs:
+    if subject and subject not in refs:
         d["curriculum_refs"] = refs + [subject]
+    if refs or subject:
+        d.setdefault("curriculum_refs", refs)
     order = [k for k in d.keys() if k not in ("editorial_notes", "curriculum_refs")]
     i = order.index("sources")
-    order[i:i] = ["curriculum_refs"]
+    if "curriculum_refs" in d:
+        order[i:i] = ["curriculum_refs"]
     order.insert(order.index("sources") + 1, "editorial_notes")
     d = {k: d[k] for k in order}
     with open(path, "w", encoding="utf8") as f:
@@ -60,7 +63,7 @@ def run(ch, anuvad, important, quality=None, section="madhyama", subject="AyUG-R
     reg = json.load(open(reg_p, encoding="utf8"))
     for e in reg["entries"]:
         if e["content_id"] == d["content_id"]:
-            e["completeness"] = "full"
+            e["completeness"] = completeness
     with open(reg_p, "w", encoding="utf8") as f:
         json.dump(reg, f, ensure_ascii=False, indent=2)
         f.write("\n")

@@ -83,3 +83,12 @@ AaptaKosha editorial, AI-drafted from the Sanskrit in the repo (sa.wikisource wi
 - 2/4: anuvad takes the अंश (¼, ⅛, 1/16) as sita for वात, पित्त, कफ in that order and मधु reversed; confirm against Adhamalla.
 - Witness problems flagged in `quality_flags`: 2/57 repeats 55–56 before its own ऐकाहिक verse; 2/97 (कृष्णा-त्रिवृत्-खण्ड चूर्ण) and 2/134 (तालीसादि चूर्ण) look misplaced from the चूर्ण chapter; 2/98 and 2/135 each carry two verses (97b+98, 134b+135). Headings printed inside verses are shown as [शीर्षक: …].
 - Plant identities glossed only where standard (अब्द = मुस्त, विश्व = शुण्ठी, गोस्तनी = द्राक्षा, वरा = त्रिफला, कालिङ्ग = इन्द्रयव); others (तुणि, पारिस-पिप्पल, शुकनासा, बृहत् सिंही, श्रेयसी, गुन्द्रा, वृक्षवन्दा) left as in the text.
+
+## Sharangadhara Purva 5 (कलादिकाख्यान) — Hindi anuvad + important-shloka layers (Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-sarangadhara-purva-05-anuvad.py`. The chapter stays `partial` (witness has 72 of ~122 printed verses). Please check:
+- 6 shlokas ★ important (Pu. 5/1 सात-सात, 5/6 कला, 5/12 धातु-क्रम, 5/18 ओज, 5/25 पित्तं पङ्गु…, 5/28 पञ्च वायु). Year 1 (Kriya/Rachana Sharir) relevance; no curriculum link added.
+- 5/2 read as स्नायु ९००, सन्धि २१० (दशाधिकं द्विशतम्), अस्थि ३००, following the printed reading; the witness line is terse.
+- 5/32 contains v. 31 (यकृत्, नेत्र, हृदय पित्त) — anuvad covers both and notes it.
+- 5/27–28: पञ्च वायु mapped to the स्थान list in order (अपान–मलाशय, समान–कोष्ठ/अग्नि, प्राण–हृदय, उदान–कण्ठ, व्यान–सर्वाङ्ग); 5/27 lists six places for five वायु (कोष्ठ and वह्निस्थान both for समान) — confirm.
+- 5/51 विष्णुपदामृत / अम्बरपीयूष rendered literally (आकाश का अमृत).
