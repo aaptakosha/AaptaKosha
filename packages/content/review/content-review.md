@@ -66,3 +66,12 @@ AaptaKosha editorial, AI-drafted. Applied by `scripts/fixes/2026-12-dg-notes.py`
 - Note 6: the "कर्म of शीत / उष्ण वीर्य" table and Note 8 समान-/विचित्र-प्रत्यारब्ध are textbook summaries (चक्रपाणि), not quoted.
 - Note 10: पञ्चवल्कल follows शा. म. २/१५१ (वेतस as fifth); many textbooks give पारीश — both mentioned.
 - Notes link to `/dravya` (new `related.dravya` button on web and mobile study pages); individual cards are named in the text (आमलकी, गुडूची, हरीतकी, आरग्वध, कटुकी, त्रिवृत्, दशमूल drugs).
+
+## Sharangadhara Madhyama 7 (वटक कल्पना) — Hindi anuvad + important-shloka layers (Dec 2026)
+
+AaptaKosha editorial, AI-drafted from the Sanskrit in the repo (sa.wikisource witness); applied by `scripts/fixes/2026-12-sarangadhara-madhyama-07-anuvad.py`. Please check:
+- 6 shlokas ★ important (Ma. 7/1–5 वटी परिभाषा, निर्माण, अनुपात, मात्रा; 7/94 भेषज-काल) with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ. Confirm the selection; Chandraprabha (40–49), Yogaraja (56–69) and Kaishora (70–81) could be promoted if exam frequency warrants.
+- 7/60 reads विङ्गं — taken as वङ्गं (tin) and flagged `reading_doubtful_see_review`.
+- 7/7, 7/10 तेजोह्वा and 7/40 चन्द्रप्रभा (= कर्चूर per commentaries) glossed only where certain; 7/19 विष taken as शुद्ध वत्सनाभ (not stated in the verse).
+- 7/81 पुरसेवकः read as "गुग्गुलु-सेवी" (पुर = गुग्गुलु). 7/85 पुटं सप्तपलं read as पुरं (गुग्गुलु) — witness reads पुटं; flag if the printed text differs.
+- Headings printed inside verses 56, 70, 82, 84, 95, 101 are shown as [शीर्षक: …] in the anuvad.
