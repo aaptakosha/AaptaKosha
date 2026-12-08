@@ -189,3 +189,11 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-dg-notes-2.p
 - **Guduchi liver injury (note 17).** Stated as reported in a small number of patients (2020–21), "debated", with autoimmune predisposition — Ministry of Ayush disputed attribution. A clinician should check the wording is balanced.
 - Notes 13–14 (general/systemic pharmacology) are modern-pharmacology outlines with classical parallels (e.g. hepatoprotective, प्रमेहघ्न dravya) — teaching maps, not equivalences.
 - Infographics are text placeholders (drawn version pending).
+
+## AyUG-RN Paper II overview `note.roga-nidan.23-paper2-vyadhi-vigyan-overview` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rn-paper2-overview.py`. Linked from `y2-rn-paper2` (the y2 file has no Paper II unit children) together with `madhava.nidana.02`–`12`. Topic list, terms and hours from the NCISM AyUG-RN curriculum PDF, Table 2 (topics 29–88). Shlokas quoted verbatim from the repo's माधवनिदान files (मा. नि. २/२, ३/४, ६/२, ८/२, ८/१६, ९/२, १०/२, ११/२, १२/१७) with the repo anuvad; no new Sanskrit. Please check:
+- **Marks blocks.** Table 2 prints 43 / 25 / 32 against topics 29, 49 and 64; the note reads these as blocks 29–48, 49–63, 64–88. Confirm against the NCISM paper pattern / MSE.
+- **Srotas map is a teaching judgement**, not a classical list — especially उदर (उदकवह + स्वेदवह), प्रमेह (मेदोवह + मूत्रवह), खालित्य–पालित्य (अस्थिवह, केश as अस्थि-मल), फिरङ्ग / उपदंश (शुक्रवह by entry route), श्लीपद, हृद्रोग (रसवह vs प्राणवह), गलगण्ड. Also the dushti-type labels: कास as विमार्गगमन of प्राणवह, अतिसार as अतिप्रवृत्ति.
+- Modern correlation pairs (तमक श्वास ↔ asthma/COPD, ग्रहणी ↔ malabsorption/IBS/IBD, परिणाम शूल ↔ duodenal-ulcer pattern, आमवात ↔ RA, वातरक्त ↔ gout) are teaching correlations.
+- माधवनिदान verses quoted still carry `needs_print_collation` in the samhita files (Wikisource rev 75848).

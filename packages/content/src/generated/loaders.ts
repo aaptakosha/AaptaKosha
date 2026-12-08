@@ -221,6 +221,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "note.roga-nidan.20-infection-nutritional-disorders": () => import("../../data/notes/note.roga-nidan.20-infection-nutritional-disorders.json"),
   "note.roga-nidan.21-vyadhi-bala-pareeksha": () => import("../../data/notes/note.roga-nidan.21-vyadhi-bala-pareeksha.json"),
   "note.roga-nidan.22-digital-health-ai": () => import("../../data/notes/note.roga-nidan.22-digital-health-ai.json"),
+  "note.roga-nidan.23-paper2-vyadhi-vigyan-overview": () => import("../../data/notes/note.roga-nidan.23-paper2-vyadhi-vigyan-overview.json"),
   "note.sa2.in01-varnasvariya-prakriti-vikriti-varna-svara": () => import("../../data/notes/note.sa2.in01-varnasvariya-prakriti-vikriti-varna-svara.json"),
   "note.sa2.in02-pushpitaka-arishta-gandha-rasa": () => import("../../data/notes/note.sa2.in02-pushpitaka-arishta-gandha-rasa.json"),
   "note.sa2.in03-parimarshaniya-sparsha-arishta": () => import("../../data/notes/note.sa2.in03-parimarshaniya-sparsha-arishta.json"),
