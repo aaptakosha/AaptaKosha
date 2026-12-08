@@ -158,7 +158,6 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rb-notes-13-
 - पुट temperatures, doses and D&C Act / Schedule section and rule numbers (notes 16, 26, 27, 30, 31, 36) are from standard textbooks/AI drafting, not quoted from a source; they need an expert check.
 
 
-
 ## AyUG-SA2 study notes `note.sa2.vi01`–`note.sa2.vi08` (Charaka Vimanasthana 1–8) + MCQ set `sa2.charaka-vimana.set-1` (8 Dec 2026)
 
 AaptaKosha editorial, AI-drafted; same script `scripts/fixes/2026-12-sa2-nidana-vimana-notes.py`. Every quoted line is asserted against the saved witness `scripts/fixes/sources/charaka.vimana.0N.carakasamhitaonline.json` (fetched 8 Dec 2026; verse numbers are the site's). Linked from y2 AyUG-SA2 units 27–34 (Cha.Vi.01–08). Please check:
