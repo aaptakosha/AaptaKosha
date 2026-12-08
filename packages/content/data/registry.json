@@ -181,7 +181,7 @@
             "name": "भावप्रकाश निघण्टु",
             "name_en": "Bhāvaprakāśa Nighaṇṭu",
             "kind": "nighantu",
-            "status": "planned"
+            "status": "partial"
           },
           {
             "id": "shodhala-nighantu",
@@ -1253,6 +1253,51 @@
       "completeness": "partial",
       "provenance_path": "provenance/sarangadhara.uttara.13.json",
       "order": 61
+    },
+    {
+      "content_id": "bhavaprakasha.nighantu.01",
+      "kind": "samhita_chapter",
+      "path": "samhita/bhavaprakasha/bhavaprakasha.nighantu.01.json",
+      "title_hi": "हरीतक्यादि वर्ग",
+      "title_en": "Harītakyādi Varga",
+      "text_id": "bhavaprakasha",
+      "section_id": "nighantu",
+      "chapter_no": 1,
+      "completeness": "full",
+      "subject_ids": [
+        "AyUG-DG"
+      ],
+      "order": 9001
+    },
+    {
+      "content_id": "bhavaprakasha.nighantu.02",
+      "kind": "samhita_chapter",
+      "path": "samhita/bhavaprakasha/bhavaprakasha.nighantu.02.json",
+      "title_hi": "कर्पूरादि वर्ग",
+      "title_en": "Karpūrādi Varga",
+      "text_id": "bhavaprakasha",
+      "section_id": "nighantu",
+      "chapter_no": 2,
+      "completeness": "full",
+      "subject_ids": [
+        "AyUG-DG"
+      ],
+      "order": 9002
+    },
+    {
+      "content_id": "bhavaprakasha.nighantu.03",
+      "kind": "samhita_chapter",
+      "path": "samhita/bhavaprakasha/bhavaprakasha.nighantu.03.json",
+      "title_hi": "गुडूच्यादि वर्ग",
+      "title_en": "Guḍūcyādi Varga",
+      "text_id": "bhavaprakasha",
+      "section_id": "nighantu",
+      "chapter_no": 3,
+      "completeness": "partial",
+      "subject_ids": [
+        "AyUG-DG"
+      ],
+      "order": 9003
     },
     {
       "content_id": "ashtanga.hridaya.sutra.01.revision",
@@ -4495,6 +4540,27 @@
       ],
       "question_count": 10,
       "order": 347
+    },
+    {
+      "content_id": "note.dg.bp-01-bhavaprakasha-nighantu-parichaya",
+      "kind": "study_note",
+      "path": "notes/note.dg.bp-01-bhavaprakasha-nighantu-parichaya.json",
+      "title": "Dravyaguna — भावप्रकाश निघण्टु: परिचय, वर्ग और प्रमुख श्लोक (Bhavaprakasha Nighantu introduction)",
+      "subject_ids": [
+        "AyUG-DG"
+      ],
+      "order": 9010
+    },
+    {
+      "content_id": "dg.bhavaprakasha-nighantu.set-1",
+      "kind": "assessment",
+      "path": "assessments/dg.bhavaprakasha-nighantu.set-1.json",
+      "title_hi": "द्रव्यगुण — भावप्रकाश निघण्टु अभ्यास सेट 1: हरीतक्यादि, कर्पूरादि, गुडूच्यादि वर्ग (AaptaKosha editorial)",
+      "subject_ids": [
+        "AyUG-DG"
+      ],
+      "question_count": 10,
+      "order": 9011
     }
   ]
 }

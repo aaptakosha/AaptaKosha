@@ -49,6 +49,7 @@ const SAMHITA_ACCENT: Record<string, PaletteKey> = {
   "ashtanga-hridaya": "nila",
   "madhava-nidana": "ochre",
   sarangadhara: "plum",
+  bhavaprakasha: "haridra",
 };
 export function samhitaAccent(textId: string | undefined) {
   return palette[(textId && SAMHITA_ACCENT[textId]) || "neem"];
@@ -61,6 +62,7 @@ export const SAMHITA_SHORT: Record<string, { hi: string; en: string }> = {
   "ashtanga-hridaya": { hi: "अ.हृ.", en: "AH" },
   "madhava-nidana": { hi: "मा.नि.", en: "MN" },
   sarangadhara: { hi: "शा.", en: "Sha." },
+  bhavaprakasha: { hi: "भा.प्र.", en: "BP" },
 };
 
 export const radius = 14;

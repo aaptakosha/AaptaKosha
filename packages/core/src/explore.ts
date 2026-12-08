@@ -179,6 +179,7 @@ export const SAMHITA_STHANAS: Record<string, readonly SthanaDef[]> = {
     { section_id: "madhyama", title: { en: "Madhyama Khanda", hi: "मध्यखण्ड" } },
     { section_id: "uttara", title: { en: "Uttara Khanda", hi: "उत्तरखण्ड" } },
   ],
+  bhavaprakasha: [{ section_id: "nighantu", title: { en: "Bhavaprakasha Nighantu", hi: "भावप्रकाश निघण्टु" } }],
 };
 
 export type Sthana = { section_id: string; title: Bi; chapters: RegistryEntry[]; status: SectionStatus };

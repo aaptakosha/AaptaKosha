@@ -1,0 +1,1564 @@
+{
+  "schema_version": 1,
+  "content_id": "bhavaprakasha.nighantu.03",
+  "kind": "samhita_chapter",
+  "text_id": "bhavaprakasha",
+  "text_title_hi": "भावप्रकाश",
+  "section_id": "nighantu",
+  "section_title_hi": "भावप्रकाश निघण्टु (पूर्वखण्ड)",
+  "chapter_no": 3,
+  "title_hi": "गुडूच्यादि वर्ग",
+  "title_sa": "गुडूच्यादिवर्गः",
+  "title_en": "Guḍūcyādi Varga",
+  "completeness": "partial",
+  "academic_only": true,
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — भावप्रकाशः/पूर्वखण्डे भावप्रकाशनिघण्टुः (rev. 321662)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=321662",
+      "role": "Sanskrit text (primary witness)"
+    },
+    {
+      "name": "GRETIL — Bhavamisra: Bhavaprakasa (three chapters), Benares 1947, input O. Hellwig",
+      "url": "http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/7_ayur/bhavpr_u.htm",
+      "role": "cross-check witness"
+    }
+  ],
+  "editorial_notes": [
+    "Sanskrit verbatim from Sanskrit Wikisource rev. 321662 (भावप्रकाशः/पूर्वखण्डे भावप्रकाशनिघण्टुः); only two encoding artefacts fixed (stray '!' and a space after 'द्र'). Cross-checked against GRETIL (1947 Benares ed., input O. Hellwig); differences are on the expert review list.",
+    "Verse numbers follow Wikisource; printed editions (e.g. Chunekar, Chaukhambha) number some verses differently. Varga numbering in AaptaKosha follows the textbook order (हरीतक्यादि = 1); the source colophons count मिश्रप्रकरण first.",
+    "Hindi अनुवाद, units, tiers, padaccheda/anvaya/shabdartha/bhavartha and exam cues: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Not a substitute for the prescribed textbook.",
+    "Partial: verses 1-104 of 309 in this varga are included (गुडूची to काञ्चनार); शिग्रु onward to follow."
+  ],
+  "units": [
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-01",
+      "title_hi": "गुडूची",
+      "summary_hi": "रामायण-कथा से गुडूची की उत्पत्ति, पर्याय और गुण-कर्म।",
+      "range": "1-10",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.001",
+        "bhavaprakasha.nighantu.03.002",
+        "bhavaprakasha.nighantu.03.003",
+        "bhavaprakasha.nighantu.03.004",
+        "bhavaprakasha.nighantu.03.005",
+        "bhavaprakasha.nighantu.03.006",
+        "bhavaprakasha.nighantu.03.007",
+        "bhavaprakasha.nighantu.03.008",
+        "bhavaprakasha.nighantu.03.009",
+        "bhavaprakasha.nighantu.03.010"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-02",
+      "title_hi": "ताम्बूल",
+      "summary_hi": "पान के पर्याय और गुण।",
+      "range": "11-12",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.011",
+        "bhavaprakasha.nighantu.03.012"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-03",
+      "title_hi": "बृहत् पञ्चमूल",
+      "summary_hi": "बिल्व, गम्भारी, पाटला, अग्निमन्थ, श्योनाक और बृहत् पञ्चमूल।",
+      "range": "13-30",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.013",
+        "bhavaprakasha.nighantu.03.014",
+        "bhavaprakasha.nighantu.03.015",
+        "bhavaprakasha.nighantu.03.016",
+        "bhavaprakasha.nighantu.03.017",
+        "bhavaprakasha.nighantu.03.018",
+        "bhavaprakasha.nighantu.03.019",
+        "bhavaprakasha.nighantu.03.020",
+        "bhavaprakasha.nighantu.03.021",
+        "bhavaprakasha.nighantu.03.022",
+        "bhavaprakasha.nighantu.03.023",
+        "bhavaprakasha.nighantu.03.024",
+        "bhavaprakasha.nighantu.03.025",
+        "bhavaprakasha.nighantu.03.026",
+        "bhavaprakasha.nighantu.03.027",
+        "bhavaprakasha.nighantu.03.028",
+        "bhavaprakasha.nighantu.03.029",
+        "bhavaprakasha.nighantu.03.030"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-04",
+      "title_hi": "लघु पञ्चमूल और दशमूल",
+      "summary_hi": "शालपर्णी, पृश्निपर्णी, बृहती, कण्टकारी, गोक्षुर, लघु पञ्चमूल और दशमूल।",
+      "range": "31-49",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.031",
+        "bhavaprakasha.nighantu.03.032",
+        "bhavaprakasha.nighantu.03.033",
+        "bhavaprakasha.nighantu.03.034",
+        "bhavaprakasha.nighantu.03.035",
+        "bhavaprakasha.nighantu.03.036",
+        "bhavaprakasha.nighantu.03.037",
+        "bhavaprakasha.nighantu.03.038",
+        "bhavaprakasha.nighantu.03.039",
+        "bhavaprakasha.nighantu.03.040",
+        "bhavaprakasha.nighantu.03.041",
+        "bhavaprakasha.nighantu.03.042",
+        "bhavaprakasha.nighantu.03.043",
+        "bhavaprakasha.nighantu.03.044",
+        "bhavaprakasha.nighantu.03.045",
+        "bhavaprakasha.nighantu.03.046",
+        "bhavaprakasha.nighantu.03.047",
+        "bhavaprakasha.nighantu.03.048",
+        "bhavaprakasha.nighantu.03.049"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-05",
+      "title_hi": "जीवनीय गण",
+      "summary_hi": "जीवन्ती, मुद्गपर्णी, माषपर्णी और जीवनीय गण।",
+      "range": "50-59",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.050",
+        "bhavaprakasha.nighantu.03.051",
+        "bhavaprakasha.nighantu.03.052",
+        "bhavaprakasha.nighantu.03.053",
+        "bhavaprakasha.nighantu.03.054",
+        "bhavaprakasha.nighantu.03.055",
+        "bhavaprakasha.nighantu.03.056",
+        "bhavaprakasha.nighantu.03.057",
+        "bhavaprakasha.nighantu.03.058",
+        "bhavaprakasha.nighantu.03.059"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-06",
+      "title_hi": "एरण्ड",
+      "summary_hi": "दो एरण्ड, पत्र, फल और मज्जा के गुण।",
+      "range": "60-66",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.060",
+        "bhavaprakasha.nighantu.03.061",
+        "bhavaprakasha.nighantu.03.062",
+        "bhavaprakasha.nighantu.03.063",
+        "bhavaprakasha.nighantu.03.064",
+        "bhavaprakasha.nighantu.03.065",
+        "bhavaprakasha.nighantu.03.066"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-07",
+      "title_hi": "अर्क और स्नुही",
+      "summary_hi": "श्वेत-रक्त अर्क, पुष्प, क्षीर; स्नुही और उसका क्षीर।",
+      "range": "67-77",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.067",
+        "bhavaprakasha.nighantu.03.068",
+        "bhavaprakasha.nighantu.03.069",
+        "bhavaprakasha.nighantu.03.070",
+        "bhavaprakasha.nighantu.03.071",
+        "bhavaprakasha.nighantu.03.072",
+        "bhavaprakasha.nighantu.03.073",
+        "bhavaprakasha.nighantu.03.074",
+        "bhavaprakasha.nighantu.03.075",
+        "bhavaprakasha.nighantu.03.076",
+        "bhavaprakasha.nighantu.03.077"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-08",
+      "title_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "summary_hi": "विषाक्त/तीक्ष्ण द्रव्य।",
+      "range": "78-87",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.078",
+        "bhavaprakasha.nighantu.03.079",
+        "bhavaprakasha.nighantu.03.080",
+        "bhavaprakasha.nighantu.03.081",
+        "bhavaprakasha.nighantu.03.082",
+        "bhavaprakasha.nighantu.03.083",
+        "bhavaprakasha.nighantu.03.084",
+        "bhavaprakasha.nighantu.03.085",
+        "bhavaprakasha.nighantu.03.086",
+        "bhavaprakasha.nighantu.03.087"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.03.unit-09",
+      "title_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "summary_hi": "तिक्त द्रव्य और उनके भाग।",
+      "range": "88-104",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.03.088",
+        "bhavaprakasha.nighantu.03.089",
+        "bhavaprakasha.nighantu.03.090",
+        "bhavaprakasha.nighantu.03.091",
+        "bhavaprakasha.nighantu.03.092",
+        "bhavaprakasha.nighantu.03.093",
+        "bhavaprakasha.nighantu.03.094",
+        "bhavaprakasha.nighantu.03.095",
+        "bhavaprakasha.nighantu.03.096",
+        "bhavaprakasha.nighantu.03.097",
+        "bhavaprakasha.nighantu.03.098",
+        "bhavaprakasha.nighantu.03.099",
+        "bhavaprakasha.nighantu.03.100",
+        "bhavaprakasha.nighantu.03.101",
+        "bhavaprakasha.nighantu.03.102",
+        "bhavaprakasha.nighantu.03.103",
+        "bhavaprakasha.nighantu.03.104"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.001",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "अथ लङ्केश्वरो मानी रावणो राक्षसाधिपः\nरामपत्नीं बलात्सीतां जहार मदनातुरः",
+      "anuvad_hi": "तब लङ्का का स्वामी, अभिमानी राक्षसराज रावण कामातुर होकर राम की पत्नी सीता को बलपूर्वक हर ले गया।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 1 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.002",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "ततस्तं वलवान् रामो रिपुं जायाऽपहारिणम्\nवृतो बानरसैन्येन जघान रणमूर्धनि",
+      "anuvad_hi": "तब वानर-सेना से घिरे बलवान् राम ने पत्नी का अपहरण करने वाले उस शत्रु को युद्धभूमि में मार डाला।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 2 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.003",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "हते तस्मिन्सुरारातौ रावणे बलगर्विते\nदेवराजः सहस्राक्षः परितुष्टश्चराघवे",
+      "anuvad_hi": "देवताओं के शत्रु, बल के अभिमानी उस रावण के मारे जाने पर सहस्र नेत्रों वाले देवराज [इन्द्र] राघव (राम) पर अत्यन्त प्रसन्न हुए।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 3 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.004",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "तत्र ये वानराः कैचिद्राक्षसैर्निहता रणे\nतानिन्द्रो जीवयामास संसिच्यामृतवृष्टिभिः",
+      "anuvad_hi": "वहाँ युद्ध में जो कुछ वानर राक्षसों द्वारा मारे गए थे, उन्हें इन्द्र ने अमृत की वर्षा से सींचकर जीवित कर दिया।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 4 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.005",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "ततो येषु प्रदेशेषु कपिगात्रात्परिच्युताः\nपीयूषबिन्दवः पेतुस्तेभ्यो जाता गुडूचिका",
+      "anuvad_hi": "तब जिन-जिन प्रदेशों में वानरों के शरीर से अमृत की बूँदें गिरीं, उनसे गुडूचिका उत्पन्न हुई।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 5 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.006",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "गुडूची मधुपर्णी स्यादमृताऽमृतवल्लरी\nछिन्ना छिन्नरुहा छिन्नोद्भवा वत्सादनीति च",
+      "anuvad_hi": "गुडूची, मधुपर्णी, अमृता, अमृतवल्लरी, छिन्ना, छिन्नरुहा, छिन्नोद्भवा और वत्सादनी —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 6 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.007",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "जीवन्ती तन्त्रिका सोमा सोमवल्ली च कुण्डली\nचक्रलक्षणिका धीरा विशल्या च रसायनी",
+      "anuvad_hi": "जीवन्ती, तन्त्रिका, सोमा, सोमवल्ली, कुण्डली, चक्रलक्षणिका, धीरा, विशल्या और रसायनी —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 7 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.008",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "चन्द्रहासा वयस्था च मण्डली देवनिर्मिता\nगुडूची कटुका तिक्ता स्वादुपाका रसायनी",
+      "anuvad_hi": "चन्द्रहासा, वयस्था, मण्डली और देवनिर्मिता [गुडूची के नाम हैं]। गुडूची कटु, तिक्त, मधुर विपाक वाली और रसायन है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 8 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "चन्द्रहासा वयस्था च मण्डली देवनिर्मिता । गुडूची कटुका तिक्ता स्वादुपाका रसायनी",
+      "anvaya_sa": "चन्द्रहासा, वयस्था, मण्डली, देवनिर्मिता च [गुडूच्याः नामानि]; गुडूची कटुका, तिक्ता, स्वादुपाका, रसायनी [च] ।",
+      "shabdartha": [
+        {
+          "pada": "चन्द्रहासा",
+          "artha_hi": "गुडूची का पर्याय"
+        },
+        {
+          "pada": "वयस्था",
+          "artha_hi": "आयु को स्थिर रखने वाली"
+        },
+        {
+          "pada": "देवनिर्मिता",
+          "artha_hi": "देवों द्वारा निर्मित"
+        },
+        {
+          "pada": "कटुका",
+          "artha_hi": "कटु रस वाली"
+        },
+        {
+          "pada": "तिक्ता",
+          "artha_hi": "तिक्त रस वाली"
+        },
+        {
+          "pada": "स्वादुपाका",
+          "artha_hi": "मधुर विपाक वाली"
+        },
+        {
+          "pada": "रसायनी",
+          "artha_hi": "रसायन"
+        }
+      ],
+      "bhavartha_hi": "गुडूची रस में कटु-तिक्त, विपाक में मधुर और रसायन है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "गुडूची रस-विपाक (frequent MCQ)"
+        }
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.009",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "संग्राहिणी कषायोष्णा लघ्वी बल्याऽग्निदीपिनी\nदोषत्रयामतृड्दाहमेहकासांश्च पाण्डुताम्",
+      "anuvad_hi": "[गुडूची] संग्राही, कषाय, उष्ण, लघु, बल्य और अग्निदीपक है; त्रिदोष, आम, तृष्णा, दाह, प्रमेह, कास, पाण्डुता —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 9 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.010",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "गुडूची",
+      "sanskrit": "कामलाकुष्ठवातास्रज्वरकृमिवमीन्हरेत्\nप्रिमेहश्वासकासार्शः कृच्छ्रहृद्रोगवातनुत्",
+      "anuvad_hi": "— कामला, कुष्ठ, वातरक्त, ज्वर, कृमि और वमन को हरती है; प्रमेह, श्वास, कास, अर्श, मूत्रकृच्छ्र, हृदयरोग और वात को दूर करती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 10 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.011",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "ताम्बूल",
+      "sanskrit": "ताम्बूलवल्ली ताम्बूली नागिनी नागवल्लरी\nताम्बूलं विशदं रुच्यं तीक्ष्णोष्णं तुवरं सरम्",
+      "anuvad_hi": "ताम्बूलवल्ली, ताम्बूली, नागिनी और नागवल्लरी [पान के नाम हैं]। ताम्बूल विशद, रुचिकर, तीक्ष्ण, उष्ण, कषाय और सारक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 11 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.012",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "ताम्बूल",
+      "sanskrit": "वश्यं तिक्तं कटु क्षारं रक्तपित्तकरं लघु\nबल्यं श्लेष्मास्यदौर्गन्ध्यमलवातश्रमापहम्",
+      "anuvad_hi": "[ताम्बूल] वशीकरण करने वाला, तिक्त, कटु, क्षारयुक्त, रक्तपित्तकारक, लघु और बल्य है; कफ, मुख की दुर्गन्ध, मल, वात और श्रम को दूर करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 12 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.013",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "बिल्वः शाण्डिल्यशैलूषौ मालूरश्रीफलावपि\nश्रीफलस्तुवरस्तिक्तो ग्राही रूक्षोऽग्निपित्तकृत्\nवातश्लेष्महरो बल्यो लघुरुष्णश्च पाचनः",
+      "anuvad_hi": "बिल्व, शाण्डिल्य, शैलूष, मालूर और श्रीफल [बेल के नाम हैं]। श्रीफल कषाय, तिक्त, ग्राही, रूक्ष, अग्नि और पित्त बढ़ाने वाला, वात-कफ हरने वाला, बल्य, लघु, उष्ण और पाचन है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 13 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.014",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "गम्भारी भद्रपर्णी च श्रीपर्णी मधुपर्णिका\nकाश्मीरी काश्मरी हीरा काश्मर्यः पीतरोहिणी",
+      "anuvad_hi": "गम्भारी, भद्रपर्णी, श्रीपर्णी, मधुपर्णिका, काश्मीरी, काश्मरी, हीरा, काश्मर्य और पीतरोहिणी —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 14 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.015",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "कृष्णवृन्ता मधुरसा महाकुसुमिकाऽपि च\nकाश्मीरी तुवरा तिक्ता वीर्योष्णा मधुरा गुरुः",
+      "anuvad_hi": "कृष्णवृन्ता, मधुरसा और महाकुसुमिका [गम्भारी के नाम हैं]। काश्मीरी कषाय, तिक्त, उष्णवीर्य, मधुर और गुरु है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 15 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.016",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "दीपनी पाचनी मेध्या भेदिनी भ्रमशोषजित्\nदोषतृष्णाऽमशूलार्शोविषदाहज्वरापहा",
+      "anuvad_hi": "[गम्भारी] दीपन, पाचन, मेध्य, भेदन, भ्रम और शोष को जीतने वाली है; दोष, तृष्णा, आम, शूल, अर्श, विष, दाह और ज्वर को दूर करती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 16 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.017",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "तत्फलं बृंहणं वृष्यं गुरु केश्यं रसायनम्\nवातपित्ततृषारक्तक्षयमूत्रविबन्धनुत्",
+      "anuvad_hi": "उसका फल बृंहण, वृष्य, गुरु, केश्य और रसायन है; वात, पित्त, तृषा, रक्तविकार, क्षय और मूत्र के विबन्ध को दूर करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 17 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.018",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "स्वादु पाके हिमं स्निग्धं तुवराम्लं विशुद्धिकृत्\nहन्याद्दाहतृषावातरक्तपित्तक्षतक्षयान्",
+      "anuvad_hi": "[गम्भारी फल] विपाक में मधुर, शीत, स्निग्ध, कषाय-अम्ल और शुद्धि करने वाला है; दाह, तृषा, वातरक्त, रक्तपित्त, क्षत और क्षय को नष्ट करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 18 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.019",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "पाटलि पाटलाऽमोघा मधुदूतो फलेरुहा\nकृष्णवृन्ता कुबेराक्षी कालस्थाल्यलिवल्लभा",
+      "anuvad_hi": "पाटलि, पाटला, अमोघा, मधुदूती, फलेरुहा, कृष्णवृन्ता, कुबेराक्षी, कालस्थाली, अलिवल्लभा —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 19 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.020",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "ताम्रपुष्पी च कथिताऽपरा स्यात्पाटला सिता\nमुष्कको मोक्षको घण्टापाटलिकाष्टपाटला",
+      "anuvad_hi": "और ताम्रपुष्पी [लाल पाटला के नाम] कहे गए हैं; दूसरी श्वेत पाटला है — मुष्कक, मोक्षक, घण्टापाटलि और काष्ठपाटला [उसके नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 20 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.021",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "पाटला तुवरा तिक्ताऽनुष्णा दोषत्रयापहा\nअरुचिश्वासशोथास्रच्छर्दिहिक्कातृषाहरी",
+      "anuvad_hi": "पाटला कषाय, तिक्त, अनुष्ण और त्रिदोषनाशक है; अरुचि, श्वास, शोथ, रक्तविकार, छर्दि, हिक्का और तृषा को हरती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 21 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.022",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "पुष्पं कषायं मधुरं हिमं हृद्यं कफास्रनुत्\nपित्तातिसारहृत्कण्ठ्यं फलं हिक्काऽस्रपित्तहृत्",
+      "anuvad_hi": "[पाटला का] पुष्प कषाय, मधुर, शीत, हृद्य, कफ और रक्त [विकार] को दूर करने वाला, पित्तातिसार हरने वाला और कण्ठ्य है; फल हिक्का और रक्तपित्त को हरता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 22 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.023",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "अग्निमन्थो जयः सस्याच्छ्रीपर्णी गणिकारिका\nजया जयन्ती तर्कारी नादेयी वैजयन्तिका",
+      "anuvad_hi": "अग्निमन्थ, जय, श्रीपर्णी, गणिकारिका, जया, जयन्ती, तर्कारी, नादेयी और वैजयन्तिका [अग्निमन्थ के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 23 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.024",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "अग्निमन्थः श्वयथुनुद्वीर्योष्णः कफवातहृत्\nपाण्डुनुत्कटुकस्तिक्तस्तुवरो मधुरोऽग्निदः",
+      "anuvad_hi": "अग्निमन्थ शोथनाशक, उष्णवीर्य, कफ-वात हरने वाला, पाण्डुनाशक, कटु, तिक्त, कषाय, मधुर और अग्निवर्धक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 24 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.025",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "श्योनाकः शोषणश्च स्यान्नटकट्वङ्गटुण्टुकाः\nमण्डूकपर्णपत्रोर्णशुकनासकुटन्नटाः",
+      "anuvad_hi": "श्योनाक, शोषण, नट, कट्वङ्ग, टुण्टुक, मण्डूकपर्ण, पत्रोर्ण, शुकनास और कुटन्नट —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 25 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.026",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "दीर्घवृन्तोऽरलुश्चापि पृथुशिम्बः कटम्भरः\nश्योनाको दीपनः पाके कटुकस्तुवरो हिमः\nग्राही तिक्तोऽनिलश्लेष्मपित्तकासप्रणाशनः",
+      "anuvad_hi": "दीर्घवृन्त, अरलु, पृथुशिम्ब और कटम्भर [श्योनाक के नाम हैं]। श्योनाक दीपन, विपाक में कटु, कषाय, शीत, ग्राही, तिक्त और वात, कफ, पित्त तथा कास का नाश करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 26 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.027",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "टुण्टुकस्य फलं बालं रूक्षं वातकफापहम्",
+      "anuvad_hi": "टुण्टुक (श्योनाक) का कच्चा फल रूक्ष और वात-कफ नाशक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 27 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.028",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "हृद्यं कषायं मधुरं रोचनं लघु दीपनम्\nगुल्मार्शःकृमिहृत् प्रौढं गुरु वातप्रकोपणम्",
+      "anuvad_hi": "[कच्चा फल] हृद्य, कषाय, मधुर, रोचन, लघु, दीपन, गुल्म, अर्श और कृमि को हरने वाला है; पका (प्रौढ़) फल गुरु और वात को प्रकुपित करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 28 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.029",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "श्रीफलः सर्वतोभद्रा पाटला गणिकारिका\nश्योनाकः पञ्चभिश्चैतैः पञ्चमूलं महन्मतम्",
+      "anuvad_hi": "श्रीफल (बिल्व), सर्वतोभद्रा (गम्भारी), पाटला, गणिकारिका (अग्निमन्थ) और श्योनाक — इन पाँचों से बना पञ्चमूल महत् (बृहत् पञ्चमूल) माना गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 29 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "श्रीफलः सर्वतोभद्रा पाटला गणिकारिका । श्योनाकः पञ्चभिः च एतैः पञ्चमूलं महत् मतम्",
+      "anvaya_sa": "श्रीफलः, सर्वतोभद्रा, पाटला, गणिकारिका, श्योनाकः च — एतैः पञ्चभिः महत् पञ्चमूलं मतम् ।",
+      "shabdartha": [
+        {
+          "pada": "श्रीफलः",
+          "artha_hi": "बिल्व"
+        },
+        {
+          "pada": "सर्वतोभद्रा",
+          "artha_hi": "गम्भारी"
+        },
+        {
+          "pada": "पाटला",
+          "artha_hi": "पाटला"
+        },
+        {
+          "pada": "गणिकारिका",
+          "artha_hi": "अग्निमन्थ"
+        },
+        {
+          "pada": "श्योनाकः",
+          "artha_hi": "श्योनाक"
+        },
+        {
+          "pada": "महत् पञ्चमूलम्",
+          "artha_hi": "बृहत् पञ्चमूल"
+        }
+      ],
+      "bhavartha_hi": "बिल्व, गम्भारी, पाटला, अग्निमन्थ, श्योनाक — बृहत् पञ्चमूल।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "बृहत् पञ्चमूल के घटक (frequent MCQ)"
+        }
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.030",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "बृहत् पञ्चमूल",
+      "sanskrit": "पञ्चमूलं महत् तिक्तं कषायँ कफवातनुत्\nमधुरं श्वासकासघ्नमुष्णं लघ्वग्निदीपनम्",
+      "anuvad_hi": "महत् पञ्चमूल तिक्त, कषाय, कफ-वातनाशक, मधुर, श्वास-कास नाशक, उष्ण, लघु और अग्निदीपक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 30 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.031",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "शालपर्णी स्थिरा सौम्या त्रिपर्णी पीवरी गुहा\nविदारिगन्धा दीर्घाङ्गी दीर्घपत्रांऽशुमत्यपि",
+      "anuvad_hi": "शालपर्णी, स्थिरा, सौम्या, त्रिपर्णी, पीवरी, गुहा, विदारिगन्धा, दीर्घाङ्गी, दीर्घपत्रा और अंशुमती [शालपर्णी के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 31 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.032",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "शालपर्णी गुरुश्छर्दिज्वरश्वासातिसारजित्",
+      "anuvad_hi": "शालपर्णी गुरु है और छर्दि, ज्वर, श्वास तथा अतिसार को जीतती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 32 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.033",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "शोषदोषत्रयहरी बृंहण्युक्ता रसायनी\nतिक्ता विषहरी स्वादुः क्षतकासकृमिप्रणुत्",
+      "anuvad_hi": "[शालपर्णी] शोष और तीनों दोषों को हरने वाली, बृंहण और रसायन कही गई है; तिक्त, विषहर, मधुर है और क्षतकास तथा कृमि को दूर करती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 33 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.034",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "पृश्निपर्णी पृथक्पर्णी चित्रपर्ण्यहिपर्ण्यपि\nक्रोष्टुविन्ना सिंहपुच्छी कलशी धावनिर्गुहा",
+      "anuvad_hi": "पृश्निपर्णी, पृथक्पर्णी, चित्रपर्णी, अहिपर्णी, क्रोष्टुविन्ना, सिंहपुच्छी, कलशी, धावनी और गुहा [पृश्निपर्णी के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 34 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.035",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "पृश्निपर्णी त्रिदोषघ्नी वृष्योष्णा मधुराऽसरा\nहन्ति दाहज्वरश्वासरक्तातीसारतृड्वमीः",
+      "anuvad_hi": "पृश्निपर्णी त्रिदोषनाशक, वृष्य, उष्ण, मधुर और असारक है; दाह, ज्वर, श्वास, रक्तातिसार, तृष्णा और वमन को नष्ट करती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 35 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.036",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "वार्त्ताकी क्षुद्रभण्टाकी महती बृहती कुली\nहिङ्गुली राष्ट्रिका सिंही महोष्ट्री दुष्प्रधर्षिणी\nबृहती ग्राहिणी हृद्या पाचनी कफवातहृत्",
+      "anuvad_hi": "वार्ताकी, क्षुद्रभण्टाकी, महती, बृहती, कुली, हिङ्गुली, राष्ट्रिका, सिंही, महोष्ट्री और दुष्प्रधर्षिणी [बृहती के नाम हैं]। बृहती ग्राही, हृद्य, पाचन और कफ-वात हरने वाली है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 36 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.037",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "कटुतिक्ताऽस्यवैरस्यमलारोचकनाशिनी\nउष्णा कुष्ठज्वरश्वासशूलकासाग्निमान्द्यजित्",
+      "anuvad_hi": "[बृहती] कटु, तिक्त है; मुख की विरसता, मल और अरोचक का नाश करती है; उष्ण है और कुष्ठ, ज्वर, श्वास, शूल, कास तथा अग्निमान्द्य को जीतती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 37 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.038",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "कण्टकारी तु दुःस्पर्शा क्षुद्रा व्याघ्री निदिग्धिका\nकण्टालिका कण्टकिनी धावनी बृहती तथा",
+      "anuvad_hi": "कण्टकारी, दुःस्पर्शा, क्षुद्रा, व्याघ्री, निदिग्धिका, कण्टालिका, कण्टकिनी, धावनी और बृहती [कण्टकारी के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 38 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.039",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "श्वेता क्षुद्रा चन्द्रहासा लक्ष्मणा क्षेत्रदूतिका\nगर्भदा चन्द्रमा चन्द्री चन्द्रपुष्पा प्रियङ्करी",
+      "anuvad_hi": "श्वेत क्षुद्रा (श्वेत कण्टकारी) — चन्द्रहासा, लक्ष्मणा, क्षेत्रदूतिका, गर्भदा, चन्द्रमा, चन्द्री, चन्द्रपुष्पा और प्रियङ्करी [कही जाती है]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 39 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.040",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "कण्टकारी सरा तिक्ता कटुका दीपनी लघुः",
+      "anuvad_hi": "कण्टकारी सारक, तिक्त, कटु, दीपन और लघु है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 40 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.041",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "रूक्षोष्णा पाचनी कासश्वासज्वरकफानिलान्\nनिहन्ति पीनसं पार्श्वपीडाकृमिहृदामयान्",
+      "anuvad_hi": "[कण्टकारी] रूक्ष, उष्ण, पाचन है; कास, श्वास, ज्वर, कफ, वात, पीनस, पार्श्वपीडा, कृमि और हृदयरोग को नष्ट करती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 41 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.042",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "तयोः फलं कटु रसे पाके च कटुकं भवेत्\nशुक्रस्य रेचनं भेदि तिक्तं पित्ताग्निकृल्लघु\nहन्यात्कफमरुत्कण्डूकासमेदः कृमिज्वरान्",
+      "anuvad_hi": "उन दोनों (बृहती-कण्टकारी) का फल रस और विपाक में कटु, शुक्र का रेचन करने वाला, भेदन, तिक्त, पित्त और अग्नि बढ़ाने वाला और लघु है; कफ, वात, कण्डू, कास, मेद, कृमि और ज्वर को नष्ट करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 42 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.043",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "तद्वत्प्रोक्ता सिता क्षुद्रा विशेषाद् गर्भकारिणी",
+      "anuvad_hi": "श्वेत क्षुद्रा (कण्टकारी) भी वैसी ही कही गई है, विशेषकर गर्भ देने वाली है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 43 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.044",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "गोक्षुरः क्षुरकोऽपि स्यात्त्रिकण्टः स्वादुकण्टकः\nगोकण्टको गोक्षुरको वनशृङ्गाट इत्यपि",
+      "anuvad_hi": "गोक्षुर, क्षुरक, त्रिकण्ट, स्वादुकण्टक, गोकण्टक, गोक्षुरक और वनशृङ्गाट —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 44 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.045",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "पलङ्कषा श्वदंष्ट्रा च तथा स्यादिक्षुगन्धिका\nगोक्षुरः शीतलःस्वादुर्बलकृद्बस्तिशोधनः",
+      "anuvad_hi": "पलङ्कषा, श्वदंष्ट्रा और इक्षुगन्धिका [गोक्षुर के नाम हैं]। गोक्षुर शीतल, मधुर, बलकारक और बस्ति का शोधन करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 45 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.046",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "मधुरो दीपनो वृष्यः पुष्टिदश्चाश्मरीहरः\nप्रमेहश्वासकासार्शः कृच्छ्रहृद्रोगवातनुत्",
+      "anuvad_hi": "[गोक्षुर] मधुर, दीपन, वृष्य, पुष्टिदायक और अश्मरी को हरने वाला है; प्रमेह, श्वास, कास, अर्श, मूत्रकृच्छ्र, हृदयरोग और वात को दूर करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 46 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.047",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "शालपर्णी पृश्निपर्णी वार्त्ताकी कण्टकारिका\nगोक्षुरः पञ्चभिश्चैतैः कनिष्ठं पञ्चमूलकम्",
+      "anuvad_hi": "शालपर्णी, पृश्निपर्णी, वार्ताकी (बृहती), कण्टकारिका और गोक्षुर — इन पाँचों से कनिष्ठ (लघु) पञ्चमूल बनता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 47 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "शालपर्णी पृश्निपर्णी वार्त्ताकी कण्टकारिका । गोक्षुरः पञ्चभिः च एतैः कनिष्ठं पञ्चमूलकम्",
+      "anvaya_sa": "शालपर्णी, पृश्निपर्णी, वार्त्ताकी, कण्टकारिका, गोक्षुरः च — एतैः पञ्चभिः कनिष्ठं पञ्चमूलकम् [भवति] ।",
+      "shabdartha": [
+        {
+          "pada": "शालपर्णी",
+          "artha_hi": "शालपर्णी"
+        },
+        {
+          "pada": "पृश्निपर्णी",
+          "artha_hi": "पृश्निपर्णी"
+        },
+        {
+          "pada": "वार्त्ताकी",
+          "artha_hi": "बृहती"
+        },
+        {
+          "pada": "कण्टकारिका",
+          "artha_hi": "कण्टकारी"
+        },
+        {
+          "pada": "गोक्षुरः",
+          "artha_hi": "गोखरू"
+        },
+        {
+          "pada": "कनिष्ठं पञ्चमूलकम्",
+          "artha_hi": "लघु पञ्चमूल"
+        }
+      ],
+      "bhavartha_hi": "शालपर्णी, पृश्निपर्णी, बृहती, कण्टकारी, गोक्षुर — लघु पञ्चमूल।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "लघु पञ्चमूल के घटक (frequent MCQ)"
+        }
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.048",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "पञ्चमूलं लघु स्वादु बल्यं पित्तानिलापहम्\nनात्युष्णं बृंहणं ग्राहि ज्वरश्वासाश्मरीप्रणुत्",
+      "anuvad_hi": "[लघु] पञ्चमूल लघु, मधुर, बल्य, पित्त-वात को दूर करने वाला, अधिक उष्ण नहीं, बृंहण, ग्राही और ज्वर, श्वास तथा अश्मरी को नष्ट करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 48 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.049",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "लघु पञ्चमूल और दशमूल",
+      "sanskrit": "उभाभ्यां पञ्चमूलाभ्यां दशमूलमुदाहृतम्\nदशमूलं त्रिदोषघ्नं श्वासकासशिरोरुजः\nतन्द्रा शोथज्वरानाहपार्श्वपीडाऽरुचीर्हरेत्",
+      "anuvad_hi": "दोनों पञ्चमूलों से दशमूल कहा गया है। दशमूल त्रिदोषनाशक है; श्वास, कास, सिरदर्द, तन्द्रा, शोथ, ज्वर, आनाह, पार्श्वपीडा और अरुचि को हरता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 49 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "उभाभ्यां पञ्चमूलाभ्यां दशमूलम् उदाहृतम् । दशमूलं त्रिदोषघ्नं श्वास-कास-शिरोरुजः । तन्द्रा-शोथ-ज्वर-आनाह-पार्श्वपीडा-अरुचीः हरेत्",
+      "anvaya_sa": "उभाभ्यां पञ्चमूलाभ्यां दशमूलम् उदाहृतम् । दशमूलं त्रिदोषघ्नं, श्वासकासशिरोरुजः तन्द्राशोथज्वरानाहपार्श्वपीडारुचीः [च] हरेत् ।",
+      "shabdartha": [
+        {
+          "pada": "उभाभ्याम्",
+          "artha_hi": "दोनों से"
+        },
+        {
+          "pada": "पञ्चमूलाभ्याम्",
+          "artha_hi": "[बृहत् और लघु] पञ्चमूलों से"
+        },
+        {
+          "pada": "उदाहृतम्",
+          "artha_hi": "कहा गया"
+        },
+        {
+          "pada": "त्रिदोषघ्नम्",
+          "artha_hi": "त्रिदोष नाशक"
+        },
+        {
+          "pada": "शिरोरुजः",
+          "artha_hi": "सिरदर्द"
+        },
+        {
+          "pada": "पार्श्वपीडा",
+          "artha_hi": "पसलियों की पीड़ा"
+        },
+        {
+          "pada": "हरेत्",
+          "artha_hi": "हरता है"
+        }
+      ],
+      "bhavartha_hi": "दोनों पञ्चमूल मिलकर दशमूल — त्रिदोषनाशक; श्वास, कास, शिरःशूल, शोथ, ज्वर, आनाह, पार्श्वशूल में उपयोगी।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "दशमूल परिभाषा और कर्म (frequent)"
+        }
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.050",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "जीवन्ती जीवनी जीवा जीवनीया मधुस्रवा\nमाङ्गल्यनामधेया च शाकश्रेष्ठा पयस्विनी",
+      "anuvad_hi": "जीवन्ती, जीवनी, जीवा, जीवनीया, मधुस्रवा, माङ्गल्यनामधेया, शाकश्रेष्ठा और पयस्विनी [जीवन्ती के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 50 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.051",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "जीवन्ती शीतला स्वादुः स्निग्धा दोषत्रयापहा\nरसायनी बलकरी चक्षुष्या ग्राहिणी लघुः",
+      "anuvad_hi": "जीवन्ती शीतल, मधुर, स्निग्ध, त्रिदोषनाशक, रसायन, बलकारक, चक्षुष्य, ग्राही और लघु है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 51 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.052",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "मुद्गपर्णी काकपर्णी सूर्यपर्ण्यल्पिका सहा",
+      "anuvad_hi": "मुद्गपर्णी, काकपर्णी, सूर्यपर्णी, अल्पिका, सहा —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 52 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.053",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "काकमुद्गा च सा प्रोक्ता तथा मार्जारगन्धिका\nमुद्गपर्णी हिमा रूक्षा तिक्ता स्वादुश्च शुक्रला",
+      "anuvad_hi": "काकमुद्गा और मार्जारगन्धिका [मुद्गपर्णी के नाम] कहे गए हैं। मुद्गपर्णी शीत, रूक्ष, तिक्त, मधुर और शुक्रवर्धक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 53 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.054",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "चक्षुष्या क्षतशोथघ्नी ग्राहिणी ज्वरदाहनुत्\nदोषत्रयहरी लघ्वी ग्रहण्यर्शोऽतिसारजित्",
+      "anuvad_hi": "[मुद्गपर्णी] चक्षुष्य, क्षत और शोथ को नष्ट करने वाली, ग्राही, ज्वर और दाह को दूर करने वाली, त्रिदोषहर, लघु तथा ग्रहणी, अर्श और अतिसार को जीतने वाली है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 54 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.055",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "माषपर्णी सूर्यपर्णी काम्बोजी हयपुच्छिका\nपाण्डुलोमशपर्णी च कृष्णवृन्ता महासहा",
+      "anuvad_hi": "माषपर्णी, सूर्यपर्णी, काम्बोजी, हयपुच्छिका, पाण्डुलोमशपर्णी, कृष्णवृन्ता और महासहा [माषपर्णी के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 55 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.056",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "माषपर्णी हिमा तिक्ता रूक्षा शुक्रबलासकृत्\nमधुरा ग्राहिणी शोथवातपित्तज्वरास्रजित्",
+      "anuvad_hi": "माषपर्णी शीत, तिक्त, रूक्ष, शुक्र और कफ बढ़ाने वाली, मधुर, ग्राही है; शोथ, वात, पित्त, ज्वर और रक्तविकार को जीतती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 56 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.057",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "अष्टवर्गः सयष्टीको जीवन्ती मुद्गपर्णिका\nमाषपर्णी गणोऽय तु जीवनीय इति स्मृतः",
+      "anuvad_hi": "मुलेठी सहित अष्टवर्ग, जीवन्ती, मुद्गपर्णी और माषपर्णी — यह गण जीवनीय कहा गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 57 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "अष्टवर्गः सयष्टीकः जीवन्ती मुद्गपर्णिका । माषपर्णी गणः अयं तु जीवनीयः इति स्मृतः",
+      "anvaya_sa": "सयष्टीकः अष्टवर्गः, जीवन्ती, मुद्गपर्णिका, माषपर्णी [च] — अयं गणः तु जीवनीयः इति स्मृतः ।",
+      "shabdartha": [
+        {
+          "pada": "अष्टवर्गः",
+          "artha_hi": "आठ द्रव्यों का वर्ग"
+        },
+        {
+          "pada": "सयष्टीकः",
+          "artha_hi": "यष्टीमधु सहित"
+        },
+        {
+          "pada": "मुद्गपर्णिका",
+          "artha_hi": "मुद्गपर्णी"
+        },
+        {
+          "pada": "माषपर्णी",
+          "artha_hi": "माषपर्णी"
+        },
+        {
+          "pada": "जीवनीयः",
+          "artha_hi": "जीवनीय गण"
+        }
+      ],
+      "bhavartha_hi": "अष्टवर्ग + यष्टीमधु + जीवन्ती + मुद्गपर्णी + माषपर्णी = जीवनीय गण।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "जीवनीय गण (Bhavaprakasha version)"
+        }
+      ],
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.058",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "जीवनो मधुरश्चापि नाम्ना स परिकीर्त्तितः\nजीवनीयगणः प्रोक्तः शुक्रकृद् बृंहणो हिमः",
+      "anuvad_hi": "इसे जीवन और मधुर नाम से भी कहा गया है। जीवनीय गण शुक्र बढ़ाने वाला, बृंहण और शीत कहा गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 58 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.059",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "जीवनीय गण",
+      "sanskrit": "गुरुर्गर्भप्रदः स्तन्यकफकृत्पित्तरक्तहृत्\nतृष्णां शोषं ज्वरं दाहं रक्तपित्तं व्यपोहति",
+      "anuvad_hi": "[जीवनीय गण] गुरु, गर्भ देने वाला, स्तन्य और कफ बढ़ाने वाला, पित्त और रक्त [विकार] को हरने वाला है; तृष्णा, शोष, ज्वर, दाह और रक्तपित्त को दूर करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 59 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.060",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "शुक्ल एरण्ड आमण्डश्चित्रो गन्धर्वहस्तकः\nपञ्चाङ्गुलो वर्द्धमानो दीर्घदण्डो व्यडम्बकः",
+      "anuvad_hi": "शुक्ल एरण्ड — आमण्ड, चित्र, गन्धर्वहस्तक, पञ्चाङ्गुल, वर्धमान, दीर्घदण्ड, व्यडम्बक —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 60 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.061",
+      "label": "61",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "वातारिस्तरुणश्चापि रुबूकश्च निगद्यते\nरक्तोऽपरो रुबूकः स्यादुरुबूको रुबुस्तथा",
+      "anuvad_hi": "वातारि, तरुण और रुबूक कहलाता है; दूसरा लाल [एरण्ड] — रुबूक, उरुबूक और रुबु —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 61 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.062",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "व्याघ्रपुच्छश्च वातारिश्चञ्चुरुत्तानपत्रकः\nएरण्डयुग्मं मधुरमुष्णं गुरु विनाशयेत्",
+      "anuvad_hi": "व्याघ्रपुच्छ, वातारि, चञ्चु और उत्तानपत्रक [कहलाता है]। दोनों एरण्ड मधुर, उष्ण और गुरु हैं तथा नष्ट करते हैं —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 62 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.063",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "शूलशौथकटीबस्तिशिरःपीडोदरज्वरान्\nव्रघ्नश्वासकफानाहकासकुष्ठाप्तमारुतान्",
+      "anuvad_hi": "शूल, शोथ, कटि-बस्ति-सिर की पीड़ा, उदररोग, ज्वर, ब्रध्न (वृद्धि), श्वास, कफ, आनाह, कास, कुष्ठ और आमवात को।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 63 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ]
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.064",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "एरण्डपत्रं वातघ्नं कफक्रिमिविनाशनम्\nमूत्रकृच्छ्रहरं चापि पित्तरक्तप्रकोपणम्\nवातार्यग्रदलं गुल्मबस्तिशूलहरं परम्",
+      "anuvad_hi": "एरण्ड का पत्ता वातनाशक, कफ और कृमि का नाशक, मूत्रकृच्छ्र हरने वाला, किन्तु पित्त और रक्त को प्रकुपित करने वाला है; एरण्ड के अग्र पत्ते गुल्म और बस्तिशूल को अत्यधिक हरते हैं।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 64 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.065",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "कफवातकृमीन्हन्ति वृद्धिं सप्तविधामपि\nएरण्डफलमत्युष्णं गुल्मशूलानिलापहम्",
+      "anuvad_hi": "[एरण्ड के अग्र पत्ते] कफ, वात और कृमियों को नष्ट करते हैं और सात प्रकार की वृद्धि को भी; एरण्ड का फल अत्यन्त उष्ण तथा गुल्म, शूल और वात को दूर करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 65 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.066",
+      "label": "66",
+      "kind": "verse",
+      "section_hi": "एरण्ड",
+      "sanskrit": "यकृत्प्लीहोदरार्शोघ्नं कटुकं दीपनं परम्\nतद्वन्मज्जा च विडभेदी वातश्लेष्मोदरापहः",
+      "anuvad_hi": "[एरण्ड फल] यकृत्, प्लीहा, उदर और अर्श रोग का नाशक, कटु और परम दीपन है; उसकी मज्जा भी वैसी ही, मलभेदक तथा वात, कफ और उदररोग को दूर करने वाली है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 66 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.067",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "श्वेतार्को गणरूपः स्यान्मन्दारो वसुकोऽपि च\nश्वेतपुष्पः सदापुष्पः स चालर्कः प्रतापसः",
+      "anuvad_hi": "श्वेत अर्क — गणरूप, मन्दार, वसुक, श्वेतपुष्प, सदापुष्प, अलर्क और प्रतापस [कहलाता है]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 67 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.068",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "रक्तोऽपरोऽकनामा स्यादर्कपर्णो विकीरणः\nरक्तपुष्पः शुक्लफलस्तथाऽस्फोटः प्रकीर्त्तितः",
+      "anuvad_hi": "दूसरा लाल [अर्क] — अर्क नाम वाला, अर्कपर्ण, विकीरण, रक्तपुष्प, शुक्लफल और आस्फोट कहा गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 68 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.069",
+      "label": "69",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "अर्कद्वयं सरं वातकुष्ठकण्डूविषव्रणान्\nनिहन्ति प्लीहगुल्मार्शःश्लेष्मोदरशकृत्कृमीन्",
+      "anuvad_hi": "दोनों अर्क सारक हैं; वात, कुष्ठ, कण्डू, विष, व्रण, प्लीहा, गुल्म, अर्श, कफ, उदररोग, मल और कृमियों को नष्ट करते हैं।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 69 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.070",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "अलर्ककुसुमं वृष्यं लघु दीपनपाचनम्\nअरोचकप्रसेकार्शः कासश्वासनिवारणम्",
+      "anuvad_hi": "अलर्क (श्वेत अर्क) का पुष्प वृष्य, लघु, दीपन और पाचन है; अरोचक, प्रसेक, अर्श, कास और श्वास को दूर करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 70 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.071",
+      "label": "71",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "रक्तार्कपुष्पं मधुरं सतिक्तं कुष्ठकृमिघ्नं कफनाशनञ्च\nअर्शो विषं हन्ति च रक्तपित्तं संग्राहि गुल्मे श्वयथौ हितं तत्",
+      "anuvad_hi": "लाल अर्क का पुष्प मधुर, कुछ तिक्त, कुष्ठ और कृमि का नाशक तथा कफनाशक है; अर्श, विष और रक्तपित्त को नष्ट करता है, संग्राही है और गुल्म तथा शोथ में हितकर है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 71 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.072",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "क्षीरमर्कस्य तिक्तोष्णं स्निग्धं सलवणं लघु\nकुष्ठगुल्मोदरहरं श्रेष्ठमेतद्विरेचनम्",
+      "anuvad_hi": "अर्क का दूध तिक्त, उष्ण, स्निग्ध, लवणयुक्त और लघु है; कुष्ठ, गुल्म और उदररोग को हरता है — यह श्रेष्ठ विरेचन है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 72 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.073",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "सेहुण्डः सिंहतुण्डः स्याद्वज्री वज्रद्रुमोऽपि च\nसुधासमन्तदुग्धा च स्नुक्स्त्रियां स्यात्स्नुही गुडा",
+      "anuvad_hi": "सेहुण्ड, सिंहतुण्ड, वज्री, वज्रद्रुम, सुधा, समन्तदुग्धा, स्नुक् (स्त्रीलिङ्ग में), स्नुही और गुडा [स्नुही के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 73 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.074",
+      "label": "74",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "सेहुण्डो रेचनस्तीक्ष्णो दीपनः कटुको गुरुः\nशूलामाष्ठीलिकाऽध्मानकफगुल्मोदरानिलान्",
+      "anuvad_hi": "सेहुण्ड रेचक, तीक्ष्ण, दीपन, कटु और गुरु है; शूल, आमाष्ठीला, आध्मान, कफ, गुल्म, उदररोग और वात —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 74 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.075",
+      "label": "75",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "उन्मादमोहकुष्ठार्शः शोथमेदोऽश्मपाण्डुताः\nव्रणशोथज्वरप्लीहविषदूषीविषं हरेत्",
+      "anuvad_hi": "— उन्माद, मोह, कुष्ठ, अर्श, शोथ, मेद, अश्मरी, पाण्डुता, व्रणशोथ, ज्वर, प्लीहा, विष और दूषीविष को हरता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 75 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.076",
+      "label": "76",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "उष्णवीर्यं स्नुहीक्षीरं स्निग्धञ्च कटुकं लघु\nगुल्मिनां कुष्ठिनाञ्चापि तथैवोदररोगिणाम्",
+      "anuvad_hi": "स्नुही का दूध उष्णवीर्य, स्निग्ध, कटु और लघु है; गुल्म के रोगियों, कुष्ठ के रोगियों तथा उदररोगियों के लिए —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 76 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.077",
+      "label": "77",
+      "kind": "verse",
+      "section_hi": "अर्क और स्नुही",
+      "sanskrit": "हितमेतद्विरेकार्थं ये चान्ये दीर्घरोगिणः",
+      "anuvad_hi": "— और जो अन्य दीर्घकालीन रोगी हैं, उनके लिए यह विरेचन के लिए हितकर है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 77 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.078",
+      "label": "78",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "शातला सप्तला सारा विमला विदुला च सा\nतथा निगदिता भूरिफेना चर्मकषेत्यपि",
+      "anuvad_hi": "शातला, सप्तला, सारा, विमला, विदुला, भूरिफेना और चर्मकषा [सप्तला के नाम] कहे गए हैं।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 78 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.079",
+      "label": "79",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "शातला कटुका पाके वातला शीतला लघुः\nतिक्ता शोथकफानाहपित्तोदावर्त्तरक्तजित्",
+      "anuvad_hi": "शातला विपाक में कटु, वातकारक, शीतल, लघु और तिक्त है; शोथ, कफ, आनाह, पित्त, उदावर्त और रक्तविकार को जीतती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 79 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.080",
+      "label": "80",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "कलिहारी तु हलिनी लाङ्गली शक्रपुष्प्यपि\nविशल्याऽग्निशिखाऽनन्तावह्निवक्त्रा च गर्भनुत्\nकलिहारी सरा कुष्ठशोफार्शोव्रणशूलजित्",
+      "anuvad_hi": "कलिहारी, हलिनी, लाङ्गली, शक्रपुष्पी, विशल्या, अग्निशिखा, अनन्ता, वह्निवक्त्रा और गर्भनुत् [कलिहारी के नाम हैं]। कलिहारी सारक है और कुष्ठ, शोथ, अर्श, व्रण और शूल को जीतती है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 80 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.081",
+      "label": "81",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "सक्षारा श्लेष्मजित्तिक्ताकटुका तुवराऽपि च\nतीक्ष्णोष्णा कृमिहृल्लघ्वी पित्तलागर्भपातिनी",
+      "anuvad_hi": "[कलिहारी] क्षारयुक्त, कफ को जीतने वाली, तिक्त, कटु, कषाय, तीक्ष्ण, उष्ण, कृमि हरने वाली, लघु, पित्तकारक और गर्भपात कराने वाली है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 81 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.082",
+      "label": "82",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "करवीरः श्वेतपुष्पः शतकुम्भोऽश्वमारकः\nद्वितीयो रक्तपुष्पश्च चण्डातो लगुडस्तथा",
+      "anuvad_hi": "करवीर — श्वेतपुष्प, शतकुम्भ, अश्वमारक; दूसरा रक्तपुष्प, चण्डात और लगुड [कहलाता है]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 82 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.083",
+      "label": "83",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "करवीरद्वयं तिक्तं कषायं कटुकञ्च तत्\nव्रणलाघवकृन्नेत्रकोपकुष्ठव्रणापहम्",
+      "anuvad_hi": "दोनों करवीर तिक्त, कषाय और कटु हैं; व्रण को हल्का करने वाले, नेत्रकोप, कुष्ठ और व्रण को दूर करने वाले हैं।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 83 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.084",
+      "label": "84",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "वीर्योष्णं कृमिकण्डूघ्नं भक्षितं विषवन्मतम्",
+      "anuvad_hi": "[करवीर] उष्णवीर्य, कृमि और कण्डू का नाशक है; खाने पर विष के समान माना गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 84 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.085",
+      "label": "85",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "धत्तूरधूर्त्तधुत्तूरा उन्मत्तः कनकाह्वयः\nदेवता कितवस्तूरी महामोही शिवप्रियः",
+      "anuvad_hi": "धत्तूर, धूर्त, धुत्तूर, उन्मत्त, कनकाह्वय, देवता, कितव, तूरी, महामोही, शिवप्रिय —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 85 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.086",
+      "label": "86",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "मातुलो मदनश्चास्य फले मातुलपुत्रकः\nधत्तूरो मदवर्णाग्निवातकृज्ज्वरकुष्ठनुत्",
+      "anuvad_hi": "मातुल और मदन [धत्तूर के नाम हैं]; इसके फल को मातुलपुत्रक कहते हैं। धत्तूर मद, वर्ण, अग्नि और वात करने वाला तथा ज्वर और कुष्ठ को दूर करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 86 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.087",
+      "label": "87",
+      "kind": "verse",
+      "section_hi": "सप्तला, कलिहारी, करवीर, धत्तूर",
+      "sanskrit": "कषायो मधुरस्तिक्तो यूकालिक्षाविनाशकः\nउष्णो गुरुर्व्रणश्लेष्मकण्डूकृमिविषापहः",
+      "anuvad_hi": "[धत्तूर] कषाय, मधुर, तिक्त, जूँ और लीख का नाशक, उष्ण, गुरु और व्रण, कफ, कण्डू, कृमि तथा विष को दूर करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 87 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.088",
+      "label": "88",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "वासको वासिका वासा भिषङ्माता च सिंहिका\nसिंहास्यो वाजिदन्ता स्यादाटरूषोऽटरूषकः",
+      "anuvad_hi": "वासक, वासिका, वासा, भिषङ्माता, सिंहिका, सिंहास्य, वाजिदन्ता, आटरूष, अटरूषक —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 88 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.089",
+      "label": "89",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "अटरूषो वृषस्ताम्रः सिंहपर्णश्च स स्मृतः\nवासको वातकृत्स्वर्यः कफपित्तास्रनाशनः",
+      "anuvad_hi": "अटरूष, वृष, ताम्र और सिंहपर्ण [वासा के नाम] कहे गए हैं। वासक वातकारक, स्वर्य और कफ, पित्त तथा रक्त [विकार] का नाशक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 89 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.090",
+      "label": "90",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "तिक्तस्तुवरको हृद्यो लघुशीतस्तृडर्त्तिहृत्\nश्वासकासज्वरच्छर्दिमेहकुष्ठक्षयापहः",
+      "anuvad_hi": "[वासक] तिक्त, कषाय, हृद्य, लघु, शीत और तृष्णा की पीड़ा हरने वाला है; श्वास, कास, ज्वर, छर्दि, प्रमेह, कुष्ठ और क्षय को दूर करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 90 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.091",
+      "label": "91",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "पर्पटो वरतिक्तश्च स्मृतः पर्पटकश्च सः\nकथितः पांशुपर्यायस्तथा कवचनामकः",
+      "anuvad_hi": "पर्पट, वरतिक्त और पर्पटक [पित्तपापड़े के नाम] कहे गए हैं; इसे पांशु के पर्याय और कवच नाम से भी कहा गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 91 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.092",
+      "label": "92",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "पर्पटो हन्ति पित्तास्रभ्रमतृष्णाकफज्वरान्\nसंग्राही शीतलस्तिक्तो दाहनुद्वातलो लघुः",
+      "anuvad_hi": "पर्पट रक्तपित्त, भ्रम, तृष्णा, कफ और ज्वर को नष्ट करता है; संग्राही, शीतल, तिक्त, दाहनाशक, वातकारक और लघु है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 92 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.093",
+      "label": "93",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "निम्बः स्यात्पिचुमर्दश्च पिचुमन्दश्च तिक्तकः\nअरिष्टः पारिभद्रश्च हिङ्गुनिर्यास इत्यपि",
+      "anuvad_hi": "निम्ब, पिचुमर्द, पिचुमन्द, तिक्तक, अरिष्ट, पारिभद्र और हिङ्गुनिर्यास [निम्ब के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 93 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.094",
+      "label": "94",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "निम्बः शीतो लघुर्ग्राही कटुपाकोऽग्निवातनुत्\nअहृद्यः श्रमतृट्कासज्वरारुचिकृमिप्रणुत्\nव्रणपित्तकफच्छर्दिकुष्ठहृल्लासमेहनुत्",
+      "anuvad_hi": "निम्ब शीत, लघु, ग्राही, कटु विपाक वाला, अग्नि और वात करने वाला, अहृद्य है; श्रम, तृष्णा, कास, ज्वर, अरुचि और कृमि को दूर करता है; व्रण, पित्त, कफ, छर्दि, कुष्ठ, हृल्लास और प्रमेह को नष्ट करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 94 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.095",
+      "label": "95",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "निम्बपत्रं स्मृतं नेत्र्यं कृमिपित्तविषप्रणुत्\nवातलं कटुपाकञ्च सर्वारोचककुष्ठनुत्",
+      "anuvad_hi": "निम्ब का पत्ता नेत्रों के लिए हितकर, कृमि, पित्त और विष का नाशक, वातकारक, कटु विपाक वाला तथा सब प्रकार के अरोचक और कुष्ठ को दूर करने वाला माना गया है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 95 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.096",
+      "label": "96",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "निम्बफलं रसे तिक्तं पाके तु कटुभेदनम्\nस्निग्धं लघूष्णं कुष्ठघ्नं गुल्मार्शःकृमिमेहनुत्",
+      "anuvad_hi": "निम्ब का फल रस में तिक्त, विपाक में कटु, भेदन, स्निग्ध, लघु, उष्ण, कुष्ठनाशक तथा गुल्म, अर्श, कृमि और प्रमेह को दूर करने वाला है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 96 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.097",
+      "label": "97",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "महानिम्बः स्मृतो द्रेका रम्यको विषमुष्टिकः\nकेशमुष्टिर्निम्बकश्च कार्मुको जीव इत्यपि",
+      "anuvad_hi": "महानिम्ब, द्रेका, रम्यक, विषमुष्टिक, केशमुष्टि, निम्बक, कार्मुक और जीव [महानिम्ब के नाम] कहे गए हैं।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 97 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.098",
+      "label": "98",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "महानिम्बो हिमो रूक्षस्तिक्तो ग्राही कषायकः",
+      "anuvad_hi": "महानिम्ब शीत, रूक्ष, तिक्त, ग्राही और कषाय है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 98 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.099",
+      "label": "99",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "कफपित्तभ्रमच्छर्दिकुष्ठहृल्लासरक्तजित्\nप्रमेहश्वासगुल्मार्शोमूषिकाविषनाशनः",
+      "anuvad_hi": "[महानिम्ब] कफ, पित्त, भ्रम, छर्दि, कुष्ठ, हृल्लास और रक्तविकार को जीतता है; प्रमेह, श्वास, गुल्म, अर्श और मूषिका-विष का नाश करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 99 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.100",
+      "label": "100",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "पारिभद्रो निम्बतरुर्मन्दारः पारिजातकः\nपारिभद्रो ऽनिलश्लेष्मशोथमेदः कृमिप्रणुत्\nतत्पत्रं पित्तरोगघ्नं कर्णव्याधिविनाशनम्",
+      "anuvad_hi": "पारिभद्र, निम्बतरु, मन्दार और पारिजातक [पारिभद्र के नाम हैं]। पारिभद्र वात, कफ, शोथ, मेद और कृमि को दूर करता है; उसका पत्ता पित्तरोगनाशक और कर्णरोगों का विनाशक है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 100 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.101",
+      "label": "101",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "काञ्चनारः काञ्चनको गण्डारिः शोणपुष्पकः",
+      "anuvad_hi": "काञ्चनार, काञ्चनक, गण्डारि और शोणपुष्पक —",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 101 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.102",
+      "label": "102",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "कोविदारश्च मरिकः कुद्दालो युगपत्रकः\nकुण्डली ताम्रपुष्पश्चाश्मन्तकः स्वल्पकेशरी",
+      "anuvad_hi": "कोविदार, मरिक, कुद्दाल, युगपत्रक, कुण्डली, ताम्रपुष्प, अश्मन्तक और स्वल्पकेशरी [काञ्चनार-कोविदार के नाम हैं]।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 102 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.103",
+      "label": "103",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "काञ्चनारो हिमो ग्राही तुवरः श्लेष्मपित्तनुत्\nकृमिकुष्ठगुदभ्रंशगण्डमालाव्रणापहः",
+      "anuvad_hi": "काञ्चनार शीत, ग्राही, कषाय और कफ-पित्त को दूर करने वाला है; कृमि, कुष्ठ, गुदभ्रंश, गण्डमाला और व्रण को नष्ट करता है।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 103 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.03.104",
+      "label": "104",
+      "kind": "verse",
+      "section_hi": "वासा, पर्पट, निम्ब, महानिम्ब, पारिभद्र, काञ्चनार",
+      "sanskrit": "कोविदारोऽपि तद्वत्स्यात्तयोः पुष्पं लघु स्मृतम्\nरूक्षं संग्राहि पित्तास्रप्रदरक्षयकासनुत्",
+      "anuvad_hi": "कोविदार भी वैसा ही है; दोनों के पुष्प लघु माने गए हैं — रूक्ष, संग्राही तथा रक्तपित्त, प्रदर, क्षय और कास को दूर करने वाले।",
+      "source_locator": "भावप्रकाश निघण्टु, गुडूच्यादि वर्ग, श्लोक 104 (Sanskrit Wikisource rev. 321662)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev321662; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    }
+  ]
+}

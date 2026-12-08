@@ -56,6 +56,7 @@
 .accent-ashtanga-hridaya { --accent: var(--nila); --accent-ink: var(--nila); --accent-soft: var(--nila-soft); }
 .accent-madhava-nidana { --accent: var(--ochre); --accent-ink: var(--ochre-text); --accent-soft: var(--ochre-soft); }
 .accent-sarangadhara { --accent: var(--plum); --accent-ink: var(--plum); --accent-soft: var(--plum-soft); }
+.accent-bhavaprakasha { --accent: var(--haridra); --accent-ink: var(--haridra-text); --accent-soft: var(--haridra-soft); }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 12px); }
