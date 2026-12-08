@@ -51,6 +51,11 @@ const pages = [
   ["/samhita", "भावप्रकाश"],
   ["/study/note.dg.bp-01-bhavaprakasha-nighantu-parichaya", "भा. प्र. नि., हरीतक्यादि वर्ग ३४"],
   ["/practice/dg.bhavaprakasha-nighantu.set-1", "भावप्रकाश"],
+  // Year 1: Kriya Sharir 10–16 and Sanskrit/Itihas notes (Dec 2026)
+  ["/study/note.kriya-sharir.16-nidra-swapna", "च. सू. २१/५८–५९"],
+  ["/study/note.kriya-sharir.11-ashraya-ashrayi-bhava", "अ. हृ. सू. ११/२६"],
+  ["/study/note.sanskrit.paper-2.part-b.01-ayurveda-itihas", "सु. सू. १/२०–२१"],
+  ["/practice/ks.mool-siddhanta-indriya-manas.set-1", "क्रिया शारीर"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],
