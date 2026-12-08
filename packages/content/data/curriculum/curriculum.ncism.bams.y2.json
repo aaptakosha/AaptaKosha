@@ -347,7 +347,14 @@
               "lecture_hours": 8.0,
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 1"
+              "source_locator": "Table 2, topic 1",
+              "content_ids": [
+                "note.at.01-agada-tantra-visha-paribhasha-utpatti",
+                "note.at.02-visha-dasha-guna",
+                "note.at.03-visha-bheda-sthavara-jangama-kritrima",
+                "note.at.05-visha-vega",
+                "at.agada-tantra.set-1"
+              ]
             },
             {
               "node_id": "y2-at-2",
@@ -358,7 +365,12 @@
               "lecture_hours": 5.0,
               "non_lecture_hours": 4.0,
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 2"
+              "source_locator": "Table 2, topic 2",
+              "content_ids": [
+                "note.at.11-chaturvimshati-upakrama",
+                "note.at.12-visha-chikitsa-siddhanta",
+                "at.agada-tantra.set-2"
+              ]
             },
             {
               "node_id": "y2-at-3",
@@ -369,7 +381,10 @@
               "lecture_hours": 3.0,
               "non_lecture_hours": 2.0,
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 3"
+              "source_locator": "Table 2, topic 3",
+              "content_ids": [
+                "note.at.10-viruddha-ahara"
+              ]
             },
             {
               "node_id": "y2-at1-4",
@@ -377,7 +392,11 @@
               "code": "4",
               "name": "Garavisha and Dooshivisha",
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 4"
+              "source_locator": "Paper I blueprint item 4",
+              "content_ids": [
+                "note.at.08-dushi-visha",
+                "note.at.09-gara-visha-kritrima"
+              ]
             },
             {
               "node_id": "y2-at1-5",
@@ -417,7 +436,10 @@
               "code": "9",
               "name": "Kritrima visha / Sthavara Visha – Poisons of Metallic origin",
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 9"
+              "source_locator": "Paper I blueprint item 9",
+              "content_ids": [
+                "note.at.04-sthavara-visha-dasha-adhishthana"
+              ]
             },
             {
               "node_id": "y2-at1-10",
@@ -425,7 +447,11 @@
               "code": "10",
               "name": "Jangama Visha",
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 10"
+              "source_locator": "Paper I blueprint item 10",
+              "content_ids": [
+                "note.at.06-jangama-visha-adhishthana-lakshana",
+                "note.at.07-sarpa-visha-darvikara-mandali-rajimanta"
+              ]
             },
             {
               "node_id": "y2-at1-11",

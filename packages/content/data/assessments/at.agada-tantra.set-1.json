@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "content_id": "at.agada-tantra.set-1",
+  "kind": "assessment",
+  "title_hi": "अगद तन्त्र — अभ्यास सेट 1: विष परिभाषा, गुण, भेद, स्थावर विष, वेग (AaptaKosha editorial)",
+  "subject_id": "AyUG-AT",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-AT"
+  ],
+  "questions": [
+    {
+      "question_id": "at.agada-tantra.set-1.q01",
+      "prompt_hi": "चरक के अनुसार 'विष' नाम का कारण",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "विष्णु से उत्पत्ति"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "विषम गुण"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "जगत् का विषण्ण होना"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "विशेष वेग"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "जगद्विषण्णं तं दृष्ट्वा तेनासौ विषसञ्ज्ञितः — च. चि. २३/५।",
+      "refs": [
+        "note.at.01-agada-tantra-visha-paribhasha-utpatti"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q02",
+      "prompt_hi": "विष किस ऋतु के अन्त में मन्दवीर्य हो जाता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वसन्त"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वर्षा (घनात्यय)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "ग्रीष्म"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "हेमन्त"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "प्रयाति मन्दवीर्यत्वं विषं तस्माद्धनात्यये — च. चि. २३/८।",
+      "refs": [
+        "note.at.01-agada-tantra-visha-paribhasha-utpatti"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q03",
+      "prompt_hi": "चरक के विष-गुणों में है, सुश्रुत के में नहीं",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "अनिर्देश्यरस"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "अपाकि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "आशु"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "विकासि"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. चि. २३/२४; सु. क. २/१९–२०।",
+      "refs": [
+        "note.at.02-visha-dasha-guna"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q04",
+      "prompt_hi": "विष किस गुण से प्राणघ्न है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "लघु"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सूक्ष्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "विशद"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "विकासि"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "प्राणघ्नं तद्विकासित्वात् — च. चि. २३/२६।",
+      "refs": [
+        "note.at.02-visha-dasha-guna"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q05",
+      "prompt_hi": "अधोगामी विष",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "मूलज"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "धातु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "कन्द"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "जङ्गम"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "जङ्गमं स्यादधोभागम् — च. चि. २३/१७।",
+      "refs": [
+        "note.at.03-visha-bheda-sthavara-jangama-kritrima"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q06",
+      "prompt_hi": "सुश्रुत के अनुसार कुल स्थावर विष",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "१३"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "१०"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "५५"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "८०"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "पञ्चपञ्चाशत् स्थावरविषाणि — सु. क. २/५।",
+      "refs": [
+        "note.at.04-sthavara-visha-dasha-adhishthana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q07",
+      "prompt_hi": "स्पर्श-अज्ञान, वेपथु और स्तम्भ किस विष में?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वत्सनाभ"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "कालकूट"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "सर्षप"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मुस्तक"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "सु. क. २/१२।",
+      "refs": [
+        "note.at.04-sthavara-visha-dasha-adhishthana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q08",
+      "prompt_hi": "चरक के अनुसार चतुष्पदों में विष वेग",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "४"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "३"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "७"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "८"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "चतुष्पदां स्याच्चतुर्विधः — च. चि. २३/२१।",
+      "refs": [
+        "note.at.05-visha-vega"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q09",
+      "prompt_hi": "चरक के अनुसार तीसरे वेग में दूषित होता है",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रस"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रक्त"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मांस"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मेद"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "दुष्टपिशितात्तृतीये — च. चि. २३/१९।",
+      "refs": [
+        "note.at.05-visha-vega"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-1.q10",
+      "prompt_hi": "सुश्रुत के अनुसार स्थावर विष का प्रथम वेग",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "हिक्का"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्कन्धभङ्ग"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "प्रज्ञानाश"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "जिह्वा श्याव-स्तब्ध, मूर्च्छा, श्वास"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "सु. क. २/३४।",
+      "refs": [
+        "note.at.05-visha-vega"
+      ],
+      "points": 1
+    }
+  ]
+}

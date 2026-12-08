@@ -106,3 +106,12 @@ Audit: verses 1–67 carried an anuvad of their own Sanskrit; from 68 to 133 and
 ## Ashtanga Hridaya Sutrasthana 3 (ऋतुचर्या) — anuvad realigned (8 Dec 2026)
 
 Found by the new alignment check in `validate.ts`: from about verse 19 the anuvad had become a running paraphrase of the season regimen, one or more verses off. Verses 18–58 re-translated verse by verse by `scripts/fixes/2026-12-ah-su3-anuvad-realign.py`; drifted vyakhya removed. Sanskrit untouched. No tiers added yet (chapter still to be tiered). Please check the paraphrase-heavy descriptive verses 21–24 and 33–41 (pleasure-garden imagery) and 56 (घनान्त = शरद्).
+
+## AyUG-AT study notes `note.at.01`–`note.at.12` + MCQ sets `at.agada-tantra.set-1/2` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-at-notes.py`. Every quoted line is asserted against a saved witness in `scripts/fixes/sources/`: Charaka Chikitsa 23 (carakasamhitaonline.com, Sanskrit lines only), Sushruta Kalpa (Sanskrit Wikisource rev 75793), Sushruta Sutra 1 (rev 75779), Charaka Sutra 26 (rev 398649), Charaka Sutra 1 (repo). Please check:
+- **Sushruta references use the Wikisource numbering** (e.g. अगदतन्त्र definition = सु. सू. १/६ there; printed editions number it differently). A print collation would let us switch to standard numbers.
+- सु. क. २/२५ witness reads `जङ्गममकृत्रिंमं` — anuvad renders it as "[अ]कृत्रिम" and teaches the usual reading (स्थावर, जङ्गम, कृत्रिम); confirm against a print.
+- Textbook statements not quoted from a verse (marked as outline): गर विष लक्षण list (note 9); अन्नपान-रक्षा tests (सु. क. १); the 16 जङ्गम आश्रय list is from सु. क. ३/४ (checked in the witness).
+- Modern boxes: snake correlations (दर्वीकर ≈ cobra, मण्डली ≈ Russell's viper, राजिमान् ≈ krait) are teaching maps; first-aid statements follow WHO and India's National Snakebite Management Protocol (immobilise, no incision/suction/tight tourniquet). Antidote list in note 12 is standard; a clinician should glance at it.
+- No new tiers on Charaka Chikitsa 23 or Sushruta Kalpa — those chapters are not yet in the samhita reader.
