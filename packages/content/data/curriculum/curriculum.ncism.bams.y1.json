@@ -151,7 +151,10 @@
               "code": "11",
               "name": "विशेषण-विशेष्यम्",
               "term": 3,
-              "status": "structure_ready"
+              "status": "structure_ready",
+              "content_ids": [
+                "note.sanskrit.13-visheshana-visheshya"
+              ]
             }
           ]
         },
@@ -241,7 +244,10 @@
               "name": "Ayurved Itihas",
               "term": 2,
               "status": "structure_ready",
-              "source_locator": "Paper II Part B"
+              "source_locator": "Paper II Part B",
+              "content_ids": [
+                "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+              ]
             }
           ]
         }
@@ -1168,7 +1174,12 @@
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 2"
+              "source_locator": "Table 2, topic 2",
+              "content_ids": [
+                "note.kriya-sharir.10-ayurveda-mool-siddhanta",
+                "note.kriya-sharir.01-sharir",
+                "ks.mool-siddhanta-indriya-manas.set-1"
+              ]
             },
             {
               "node_id": "y1-ks-3",
@@ -1397,7 +1408,10 @@
               "name": "Concept of Ashraya-Ashrayi bhava",
               "term": 2,
               "status": "structure_ready",
-              "source_locator": "Paper II topic 9"
+              "source_locator": "Paper II topic 9",
+              "content_ids": [
+                "note.kriya-sharir.11-ashraya-ashrayi-bhava"
+              ]
             },
             {
               "node_id": "y1-ks2-10",
@@ -1418,7 +1432,11 @@
               "name": "Upadhatu: Stanya, Artava, Tvak",
               "term": 2,
               "status": "structure_ready",
-              "source_locator": "Paper II topic 11"
+              "source_locator": "Paper II topic 11",
+              "content_ids": [
+                "note.kriya-sharir.12-upadhatu-stanya-artava-tvak",
+                "note.kriya-sharir.07-dhatu"
+              ]
             },
             {
               "node_id": "y1-ks2-12",
@@ -1439,7 +1457,10 @@
               "name": "Indriya Vidnyan",
               "term": 3,
               "status": "structure_ready",
-              "source_locator": "Paper II topic 13"
+              "source_locator": "Paper II topic 13",
+              "content_ids": [
+                "note.kriya-sharir.13-indriya-vigyan"
+              ]
             },
             {
               "node_id": "y1-ks2-14",
@@ -1448,7 +1469,10 @@
               "name": "Manas",
               "term": 3,
               "status": "structure_ready",
-              "source_locator": "Paper II topic 14"
+              "source_locator": "Paper II topic 14",
+              "content_ids": [
+                "note.kriya-sharir.14-manas"
+              ]
             },
             {
               "node_id": "y1-ks2-15",
@@ -1457,7 +1481,10 @@
               "name": "Atma",
               "term": 3,
               "status": "structure_ready",
-              "source_locator": "Paper II topic 15"
+              "source_locator": "Paper II topic 15",
+              "content_ids": [
+                "note.kriya-sharir.15-atma"
+              ]
             },
             {
               "node_id": "y1-ks2-16",
@@ -1466,7 +1493,10 @@
               "name": "Nidra & Swapna",
               "term": 3,
               "status": "structure_ready",
-              "source_locator": "Paper II topic 16"
+              "source_locator": "Paper II topic 16",
+              "content_ids": [
+                "note.kriya-sharir.16-nidra-swapna"
+              ]
             },
             {
               "node_id": "y1-ks2-17",
