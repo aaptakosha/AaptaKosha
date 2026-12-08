@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "content_id": "at.agada-tantra.set-3",
+  "kind": "assessment",
+  "title_hi": "अगद तन्त्र — अभ्यास सेट 3: विष उपद्रव, श्वासावरोध, त्वक् विष, अगद योग, मद्य, पर्यावरण, स्थावर विष (AaptaKosha editorial)",
+  "subject_id": "AyUG-AT",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-AT"
+  ],
+  "questions": [
+    {
+      "question_id": "at.agada-tantra.set-3.q01",
+      "prompt_hi": "सुश्रुत के अनुसार क्षीण और अहितसेवी का दूषी विष",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "साध्य"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "याप्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "सुखसाध्य"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "असाध्य"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "दूषीविषमसाध्यं तु क्षीणस्याहितसेविनः — सु. क. २/५५।",
+      "refs": [
+        "note.at.13-visha-upadrava-drug-occupational-toxicity"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q02",
+      "prompt_hi": "Hanging और strangulation में अन्तर — strangulation का ligature mark",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Oblique, गाँठ पर gap"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल ठुड्डी के नीचे"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Horizontal, continuous, thyroid के नीचे/स्तर पर"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कोई mark नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Hanging में oblique और non-continuous।",
+      "refs": [
+        "note.at.14-asphyxial-deaths"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q03",
+      "prompt_hi": "चरक के अनुसार दूषित वस्त्र-अलङ्कार से त्वचा पर",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "केवल ज्वर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "कण्डू, कोठ, पिडका, शोथ"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "हिक्का"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "अतिसार"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. चि. २३/११८।",
+      "refs": [
+        "note.at.15-visha-dermatological-manifestations"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q04",
+      "prompt_hi": "दूषीविषारि अगद देने से पहले",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "स्वेदन तथा ऊर्ध्व-अधः शोधन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "लङ्घन मात्र"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रक्तमोक्षण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "नस्य"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "दूषीविषार्तं सुस्विन्नमूर्ध्वं चाधश्च शोधितम् — सु. क. २/५०।",
+      "refs": [
+        "note.at.16-agada-yoga-therapeutic-utility"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q05",
+      "prompt_hi": "एकसर गण किसका है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "चरक (सूत्र ४)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सुश्रुत (कल्प ५)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "वाग्भट"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "शार्ङ्गधर"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "सु. क. ५/८६।",
+      "refs": [
+        "note.at.16-agada-yoga-therapeutic-utility"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q06",
+      "prompt_hi": "चरक के अनुसार ओज का गुण",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "विशद"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "आशु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "तीक्ष्ण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "प्रसन्न"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "च. चि. २४/३१।",
+      "refs": [
+        "note.at.17-madya-madatyaya-substance-abuse-ndps"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q07",
+      "prompt_hi": "मदात्यय की चिकित्सा का क्रम (चरक)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "कफ-स्थान से आरम्भ"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वात से आरम्भ"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल पित्त"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रक्तमोक्षण पहले"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "कफस्थानानुपूर्व्या च क्रिया कार्या मदात्यये — च. चि. २४/१०८।",
+      "refs": [
+        "note.at.17-madya-madatyaya-substance-abuse-ndps"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q08",
+      "prompt_hi": "Itai-itai रोग का कारण",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mercury"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Arsenic"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Cadmium"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Lead"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "जापान; अस्थि-पीड़ा, वृक्क-क्षति।",
+      "refs": [
+        "note.at.25-environmental-toxicology-vishakta-vayu-jala-bhumi"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q09",
+      "prompt_hi": "धत्तूर विषाक्तता में आँख की पुतली",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "सिकुड़ी (pin-point)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "फैली हुई (mydriasis)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "सामान्य"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "असमान"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Anticholinergic — atropine-जैसा।",
+      "refs": [
+        "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "at.agada-tantra.set-3.q10",
+      "prompt_hi": "लाङ्गली (Gloriosa) का विषैला तत्त्व",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Abrin"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Aconitine"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Cerberin"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Colchicine"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "कन्द; बहु-अंग विफलता, बाद में alopecia।",
+      "refs": [
+        "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant"
+      ],
+      "points": 1
+    }
+  ]
+}
