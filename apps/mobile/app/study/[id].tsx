@@ -38,8 +38,9 @@ function Note({ doc }: { doc: StudyNote }) {
     <>
       <VerseActions contentId={doc.content_id} label={doc.title} />
       <Markdown source={doc.body_md} />
-      {doc.related?.samhita ? <Button small title="📜 शार्ङ्गधर संहिता →" onPress={() => router.push({ pathname: "/samhita/[id]", params: { id: doc.related!.samhita! } })} /> : null}
+      {doc.related?.samhita ? <Button small title={doc.related.samhita.startsWith("sarangadhara") ? "📜 शार्ङ्गधर संहिता →" : "📜 संहिता अध्याय →"} onPress={() => router.push({ pathname: "/samhita/[id]", params: { id: doc.related!.samhita! } })} /> : null}
       {doc.related?.assessment ? <Button small title="✅ Practice" onPress={() => router.push({ pathname: "/practice/[id]", params: { id: doc.related!.assessment! } })} /> : null}
+      {doc.related?.dravya ? <Button small title="🌿 द्रव्य कार्ड →" onPress={() => router.push("/dravya")} /> : null}
     </>
   );
 }

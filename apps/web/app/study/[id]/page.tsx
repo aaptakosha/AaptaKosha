@@ -38,6 +38,7 @@ export default async function StudyPage({ params }: Params) {
           <section className="verse-actions-row">
             {doc.related.samhita && <Link className="btn" href={`/samhita/${doc.related.samhita}`}>📜 {titleOf(content.entry(doc.related.samhita)) || doc.related.samhita}</Link>}
             {doc.related.assessment && <Link className="btn" href={`/practice/${doc.related.assessment}`}>✅ <T k="nav_practice" /></Link>}
+            {doc.related.dravya && <Link className="btn btn-ghost" href="/dravya">🌿 <T k="dravya_title" /></Link>}
           </section>
         )}
         <ReadingTracker contentId={id} verseIds={[]} />

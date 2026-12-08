@@ -55,3 +55,14 @@ Source: https://sa.wikisource.org/wiki/शार्ङ्गधरसंहि�
 - Purva 3/13 says सौम्य शकुन is not good for the messenger and प्रदीप्त is; translated literally — check the reading.
 - Purva 5: v. 31 is merged into v. 32, and v. 55 has no number in the witness (flagged).
 - Purva 3 has Hindi anuvad (AI-drafted) and ★ tier for नाडी verses 1–5; Purva 5 has Sanskrit only — anuvad pending.
+
+## AyUG-DG study notes `note.dg.01`–`note.dg.12` + MCQ sets `dg.fundamentals.set-1/2` (Dec 2026)
+
+AaptaKosha editorial, AI-drafted. Applied by `scripts/fixes/2026-12-dg-notes.py`. Please check:
+- **New source: चरक सूत्र २६ (आत्रेयभद्रकाप्यीय)** from Sanskrit Wikisource, `चरकसंहिता/सूत्रस्थानम्` revision 398649, mula only, kept at `scripts/fixes/sources/charaka.sutra.26.sa-wikisource.json`. Verse numbers follow the witness tags (चसं-१,२६.N), which match the usual च. सू. २६/N numbering for the verses quoted. Prose passages (२६/९, ११, ४०, ४३) are quoted as whole sentences and marked "अंश". Cross-check against carakasamhitaonline before adding the chapter as a full samhita file.
+- Witness spellings kept as found: २६/६६ अधीवासान् (usual अधिवासात्), २६/७९ विकास्यपि; ४३ मोहयन्ति for कटु अतियोग (printed: मोहयति).
+- **चरक सूत्र १ in the app has mismatched Hindi anuvad for vv. ६७–७३ and later** (e.g. 1/68 and 1/72 carry generic text unrelated to the verse). The notes use fresh anuvad; the chapter file itself needs re-translation.
+- भावप्रकाश निघण्टु / पूर्वखण्ड is **not on Sanskrit Wikisource** (only मध्यखण्ड ज्वराधिकार) and no public-domain archive.org scan was used, so these are textbook summaries without a shloka: रस-स्कन्ध members (च. वि. ८), सुश्रुत's रस-भूत table and two विपाक, मिश्रक गण members other than दशमूल and पञ्चवल्कल, अष्टवर्ग and अभाव-प्रतिनिधि pairs (Note 12), राज निघण्टु naming bases, and the nighantu dates (Note 11 — approximate; please confirm authors/centuries).
+- Note 6: the "कर्म of शीत / उष्ण वीर्य" table and Note 8 समान-/विचित्र-प्रत्यारब्ध are textbook summaries (चक्रपाणि), not quoted.
+- Note 10: पञ्चवल्कल follows शा. म. २/१५१ (वेतस as fifth); many textbooks give पारीश — both mentioned.
+- Notes link to `/dravya` (new `related.dravya` button on web and mobile study pages); individual cards are named in the text (आमलकी, गुडूची, हरीतकी, आरग्वध, कटुकी, त्रिवृत्, दशमूल drugs).

@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "content_id": "dg.fundamentals.set-1",
+  "kind": "assessment",
+  "title_hi": "द्रव्यगुण — अभ्यास सेट 1: पदार्थ, द्रव्य, रस, गुण, वीर्य (AaptaKosha editorial)",
+  "subject_id": "AyUG-DG",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "questions": [
+    {
+      "question_id": "dg.fundamentals.set-1.q01",
+      "prompt_hi": "द्रव्यगुण के सप्त पदार्थों में कौन नहीं है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "समवाय"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "विपाक"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "प्रभाव"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कर्म"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सप्त पदार्थ: द्रव्य, गुण, रस, विपाक, वीर्य, प्रभाव, कर्म।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q02",
+      "prompt_hi": "चरक के अनुसार 'येन कुर्वन्ति' किसकी परिभाषा है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "कर्म"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वीर्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उपाय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "अधिकरण"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "यत् कुर्वन्ति तत् कर्म, येन कुर्वन्ति तद्वीर्यम् — च. सू. २६/१३।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q03",
+      "prompt_hi": "जो ओषधि फल पकने पर नष्ट हो जाती है",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वनस्पति"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वानस्पत्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "ओषधि"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वीरुध्"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "ओषध्यः फलपाकान्ताः — च. सू. १/७२।",
+      "refs": [
+        "charaka.sutra.01"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q04",
+      "prompt_hi": "सौषिर्य (छिद्रता) किस भौतिक द्रव्य का कर्म है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पार्थिव"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "आप्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "आग्नेय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "आकाशीय"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "मार्दवसौषिर्यलाघवकराणि — च. सू. २६/११।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q05",
+      "prompt_hi": "चरक के अनुसार तिक्त रस किन महाभूतों की अधिकता से बनता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वायु + अग्नि"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "पृथ्वी + अग्नि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "वायु + आकाश"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "जल + अग्नि"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "वाय्वाकाशातिरिक्तत्वात् तिक्तः — च. सू. २६/४०।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q06",
+      "prompt_hi": "रस को अपरिसंख्येय (असंख्य) किसने कहा?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "भद्रकाप्य"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "निमि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बडिश"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "काङ्कायन"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "अपरिसंख्येया रसा इति काङ्कायनो वाह्लीकभिषक् — च. सू. २६/८।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q07",
+      "prompt_hi": "सबसे अधिक रूक्ष रस",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "तिक्त"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "कषाय"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "कटु"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "लवण"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "रौक्ष्यात्कषायो रूक्षाणामुत्तमः — च. सू. २६/५३।",
+      "refs": [
+        "note.dg.04-rasa-upalabdhi-gunakarma"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q08",
+      "prompt_hi": "दाँतों का खट्टा होना (दन्तहर्ष) किस रस का लक्षण है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "अम्ल"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "लवण"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "कटु"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कषाय"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "दन्तहर्षान् … अम्लं रसं वदेत् — च. सू. २६/७५।",
+      "refs": [
+        "note.dg.04-rasa-upalabdhi-gunakarma"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q09",
+      "prompt_hi": "संस्कार किस गुण-वर्ग का सदस्य है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुर्वादि गुण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "परादि गुण"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "आध्यात्मिक गुण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सार्थ गुण"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "परादि: पर, अपर, युक्ति, संख्या, संयोग, विभाग, पृथक्त्व, परिमाण, संस्कार, अभ्यास — च. सू. २६/२९–३०।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.fundamentals.set-1.q10",
+      "prompt_hi": "उष्ण वीर्य वाला तिक्त द्रव्य",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "निम्ब"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "पटोल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुडूची"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कटुकी"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "अर्कागुरुगुडूचीनां तिक्तानामुष्णमुच्यते — च. सू. २६/४९।",
+      "refs": [
+        "note.dg.06-virya-dvividha-ashtavidha"
+      ],
+      "points": 1
+    }
+  ]
+}
