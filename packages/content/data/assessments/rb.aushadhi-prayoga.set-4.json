@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "content_id": "rb.aushadhi-prayoga.set-4",
+  "kind": "assessment",
+  "title_hi": "औषधि प्रयोग विज्ञान — अभ्यास सेट 4: नियमन, प्रशस्त भेषज, योग, अनुपान, प्रयोग मार्ग, फार्माकोविजिलेंस (AaptaKosha editorial)",
+  "subject_id": "AyUG-RB",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-RB"
+  ],
+  "questions": [
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q01",
+      "prompt_hi": "ASU औषधियों के लिए GMP किस अनुसूची में है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Schedule M"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Schedule E(1)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Schedule H"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Schedule T"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Drugs Rules 1945, Rule 157।",
+      "refs": [
+        "note.rb.27-drugs-cosmetics-act-schedule-t-gmp"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q02",
+      "prompt_hi": "Spurious ASU drug की परिभाषा",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "धारा 33E"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "धारा 33EE"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "धारा 33EEA"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "धारा 3(h)"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "D&C Act अध्याय IV-A।",
+      "refs": [
+        "note.rb.27-drugs-cosmetics-act-schedule-t-gmp"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q03",
+      "prompt_hi": "चरक के प्रशस्त भेषज गुणों में नहीं है",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "बहुता"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सुलभ मूल्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "तत्रयोग्यत्व"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सम्पत्"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. ९/७।",
+      "refs": [
+        "note.rb.28-aushadhi-prayoga-vigyana-prashasta-bheshaja"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q04",
+      "prompt_hi": "प्रमेह में गुडूची स्वरस का अनुपान",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "मधु"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "घृत"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "दुग्ध"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "उष्णोदक"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "अमृताया रसः क्षौद्रयुक्तः — शा. म. १/७।",
+      "refs": [
+        "note.rb.29-single-drug-guduchi-amalaki-bhallataka-gandhaka-gairika"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q05",
+      "prompt_hi": "आनन्दभैरव रस की मात्रा (शार्ङ्गधर)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "१ कर्ष"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "१ पल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "१–२ गुञ्जा"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "६ माष"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "शा. म. १२/११८।",
+      "refs": [
+        "note.rb.31-aushadhi-kalpa-rasa-yoga"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q06",
+      "prompt_hi": "योगराज गुग्गुलु का प्रमेह में अनुपान",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गोमूत्र"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मधु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "निम्ब क्वाथ"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दार्वी क्वाथ"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "शा. म. ७/६७।",
+      "refs": [
+        "note.rb.34-anupana-prayoga"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q07",
+      "prompt_hi": "काङ्कायन गुटिका — पित्तज गुल्म में अनुपान",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गोक्षीर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मद्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मूत्र"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दशमूल"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "शा. म. ७/५४।",
+      "refs": [
+        "note.rb.34-anupana-prayoga"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q08",
+      "prompt_hi": "अस्थिभग्न के लिए पाठ्यक्रम में दिया गया तैल",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "जात्यादि तैल"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मुरिवेण्ण तैल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "भृङ्गराज तैल"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सहचरादि तैल"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "NCISM Paper II Unit 9।",
+      "refs": [
+        "note.rb.35-aushadhi-prayoga-marga"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q09",
+      "prompt_hi": "ASU&H फार्माकोविजिलेंस का राष्ट्रीय केन्द्र",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "CDSCO"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "AIIA, नई दिल्ली"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "NIN हैदराबाद"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "AIIMS"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Central Sector Scheme।",
+      "refs": [
+        "note.rb.36-rational-prescription-dispensing-pharmacovigilance"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rb.aushadhi-prayoga.set-4.q10",
+      "prompt_hi": "TKDL किसके द्वारा आरम्भ किया गया?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "CSIR और आयुष"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "WHO"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "FSSAI"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "NABH"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "2001।",
+      "refs": [
+        "note.rb.37-traditional-local-health-practices-tkdl"
+      ],
+      "points": 1
+    }
+  ]
+}
