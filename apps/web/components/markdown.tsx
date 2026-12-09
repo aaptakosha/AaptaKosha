@@ -1,4 +1,4 @@
-import { groupSections, isShlokaGlossLine, parseMarkdown, type Block, type CalloutKind, type SectionLabel, type Span } from "@aaptakosha/core";
+import { groupSections, isShlokaGlossLine, parseMarkdown, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
 import { Fragment, type ReactNode } from "react";
 import { NoteExpandAll } from "./note-expand-all";
 
@@ -69,6 +69,17 @@ export function Markdown({ source }: { source: string }) {
   );
 }
 
+function Table({ b }: { b: TableBlock }) {
+  return (
+    <div className="table-wrap">
+      <table>
+        <thead><tr>{b.header.map((h, j) => <th key={j}><Spans spans={h} /></th>)}</tr></thead>
+        <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}><Spans spans={c} /></td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  );
+}
+
 function BlockList({ blocks }: { blocks: Block[] }) {
   return (
     <>
@@ -85,7 +96,13 @@ function BlockList({ blocks }: { blocks: Block[] }) {
             return <L key={i}>{b.items.map((it, j) => <li key={j}><Spans spans={it} /></li>)}</L>;
           }
           case "quote":
-            return <blockquote key={i} className="sanskrit-quote">{b.lines.map((l, j) => <p key={j}><Spans spans={l} /></p>)}</blockquote>;
+            return (
+              <blockquote key={i} className="sanskrit-quote">
+                {b.body
+                  ? b.body.map((x, j) => (x.type === "table" ? <Table key={j} b={x} /> : <p key={j}><Spans spans={x.spans} /></p>))
+                  : b.lines.map((l, j) => <p key={j}><Spans spans={l} /></p>)}
+              </blockquote>
+            );
           case "callout": {
             const meta = CALLOUT_LABEL[b.kind];
             const shloka = b.kind === "shloka";
@@ -96,22 +113,16 @@ function BlockList({ blocks }: { blocks: Block[] }) {
                   <span className="callout-label">{meta.label}</span>
                   {b.title && <span className="callout-title"><Spans spans={b.title} /></span>}
                 </div>
-                {b.lines.map((l, j) => {
-                  const verse = shloka && !isShlokaGlossLine(l);
-                  return <p key={j} className={verse ? "callout-verse" : shloka ? "callout-gloss" : undefined} lang={verse ? "sa" : undefined}><Spans spans={l} /></p>;
+                {(b.body ?? b.lines.map((spans) => ({ type: "paragraph" as const, spans }))).map((x, j) => {
+                  if (x.type === "table") return <Table key={j} b={x} />;
+                  const verse = shloka && !isShlokaGlossLine(x.spans);
+                  return <p key={j} className={verse ? "callout-verse" : shloka ? "callout-gloss" : undefined} lang={verse ? "sa" : undefined}><Spans spans={x.spans} /></p>;
                 })}
               </aside>
             );
           }
           case "table":
-            return (
-              <div key={i} className="table-wrap">
-                <table>
-                  <thead><tr>{b.header.map((h, j) => <th key={j}><Spans spans={h} /></th>)}</tr></thead>
-                  <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}><Spans spans={c} /></td>)}</tr>)}</tbody>
-                </table>
-              </div>
-            );
+            return <Table key={i} b={b} />;
           case "code":
             return <pre key={i}><code>{b.text}</code></pre>;
           case "image":

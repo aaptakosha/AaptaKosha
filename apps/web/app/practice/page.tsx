@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
-import { isPyqEntry, subjectName } from "@aaptakosha/core";
+import { isPyqEntry, MOCK_TEST, mockTestSize, subjectName } from "@aaptakosha/core";
 import { T } from "@/components/providers";
 import { content, titleOf } from "@/lib/content";
 
@@ -12,6 +12,9 @@ export default function PracticePage() {
   const subjects = content.practiceSubjects();
   const pyq = assessments.filter(isPyqEntry);
   const chapterTests = assessments.filter((a) => !isPyqEntry(a));
+  // Whole bank (every assessment) vs the size of one mock test drawn from it.
+  const bankSize = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
+  const mockSize = mockTestSize(bankSize);
   return (
     <div className="stack">
       <h1><T k="practice_title" /></h1>
@@ -19,7 +22,8 @@ export default function PracticePage() {
         <Link href="/mock" className="card tile-big">
           <span className="tile-icon" aria-hidden>⏱</span>
           <b><T k="mock_test" /></b>
-          <span className="muted small">{assessments.reduce((a, e) => a + (e.question_count ?? 0), 0)} <T k="questions" /></span>
+          <span className="muted small">{mockSize} <T k="questions" /> · {MOCK_TEST.secondsPerQuestion} s <T k="per_question" /></span>
+          <span className="muted small"><T k="question_bank" />: {bankSize} <T k="questions" /></span>
         </Link>
         <div className="card">
           <h2 className="section-title"><T k="practice_by_subject" /></h2>

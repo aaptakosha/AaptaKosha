@@ -1,6 +1,6 @@
 import { Fragment, useMemo, useState } from "react";
 import { Image, Pressable, StyleSheet, Text, View } from "react-native";
-import { groupSections, isShlokaGlossLine, parseMarkdown, pngTwin, type Block, type CalloutKind, type SectionLabel, type Span } from "@aaptakosha/core";
+import { groupSections, isShlokaGlossLine, parseMarkdown, pngTwin, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
 import { SITE_URL } from "../site";
 import { colors } from "../theme";
 
@@ -110,6 +110,20 @@ export function Markdown({ source }: { source: string }) {
   );
 }
 
+function Table({ b }: { b: TableBlock }) {
+  return (
+    <View style={st.table}>
+      {[b.header, ...b.rows].map((row, r) => (
+        <View key={r} style={[st.tr, r === 0 && { backgroundColor: colors.forestSoft }]}>
+          {row.map((cell, c) => (
+            <Text key={c} style={[st.td, r === 0 && { fontWeight: "700" }]}><Spans spans={cell} /></Text>
+          ))}
+        </View>
+      ))}
+    </View>
+  );
+}
+
 function BlockList({ blocks }: { blocks: Block[] }) {
   return (
     <View style={{ gap: 10 }}>
@@ -138,7 +152,9 @@ function BlockList({ blocks }: { blocks: Block[] }) {
           case "quote":
             return (
               <View key={i} style={st.quote}>
-                {b.lines.map((l, j) => <Text key={j} style={[st.p, { color: colors.sanskrit }]} selectable><Spans spans={l} /></Text>)}
+                {b.body
+                  ? b.body.map((x, j) => (x.type === "table" ? <Table key={j} b={x} /> : <Text key={j} style={[st.p, { color: colors.sanskrit }]} selectable><Spans spans={x.spans} /></Text>))
+                  : b.lines.map((l, j) => <Text key={j} style={[st.p, { color: colors.sanskrit }]} selectable><Spans spans={l} /></Text>)}
               </View>
             );
           case "callout": {
@@ -150,24 +166,18 @@ function BlockList({ blocks }: { blocks: Block[] }) {
                   {k.icon} <Text style={st.calloutLabel}>{k.label}</Text>
                   {b.title ? <Text style={{ fontWeight: "600" }}>{"  "}<Spans spans={b.title} /></Text> : null}
                 </Text>
-                {b.lines.map((l, j) => (
-                  <Text key={j} style={shloka && !isShlokaGlossLine(l) ? st.verse : st.p} selectable><Spans spans={l} /></Text>
-                ))}
+                {(b.body ?? b.lines.map((spans) => ({ type: "paragraph" as const, spans }))).map((x, j) =>
+                  x.type === "table" ? (
+                    <Table key={j} b={x} />
+                  ) : (
+                    <Text key={j} style={shloka && !isShlokaGlossLine(x.spans) ? st.verse : st.p} selectable><Spans spans={x.spans} /></Text>
+                  ),
+                )}
               </View>
             );
           }
           case "table":
-            return (
-              <View key={i} style={st.table}>
-                {[b.header, ...b.rows].map((row, r) => (
-                  <View key={r} style={[st.tr, r === 0 && { backgroundColor: colors.forestSoft }]}>
-                    {row.map((cell, c) => (
-                      <Text key={c} style={[st.td, r === 0 && { fontWeight: "700" }]}><Spans spans={cell} /></Text>
-                    ))}
-                  </View>
-                ))}
-              </View>
-            );
+            return <Table key={i} b={b} />;
           case "code":
             return <Text key={i} style={st.code}>{b.text}</Text>;
           case "image":

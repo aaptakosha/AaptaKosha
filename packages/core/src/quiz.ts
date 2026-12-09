@@ -108,6 +108,14 @@ export function optionLetter(index: number): string {
   return String.fromCharCode(65 + index);
 }
 
+/** The timed mock test's shape, shared by every screen that starts or describes it. */
+export const MOCK_TEST = { count: 50, secondsPerQuestion: 60 } as const;
+
+/** Questions a mock test will actually have, given the pool it draws from. */
+export function mockTestSize(poolSize: number, count: number = MOCK_TEST.count): number {
+  return Math.max(0, Math.min(count, poolSize));
+}
+
 export type MockTestOptions = {
   count: number;
   /** seconds per question used to size the timer (default 60) */

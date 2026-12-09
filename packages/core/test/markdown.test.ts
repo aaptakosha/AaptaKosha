@@ -144,4 +144,44 @@ describe("markdown", () => {
     expect(isShlokaGlossLine(parseInline("*English:* In brief"))).toBe(true);
     expect(isShlokaGlossLine(parseInline("(In brief …)"))).toBe(true);
   });
+
+  it("parses tables inside a blockquote (and a callout) as tables, keeping the text lines in order", () => {
+    const md = [
+      "> 🔑 **KEY** — ऋतु wheel (text version)",
+      ">",
+      "> | ऋतु | काल | दोष event |",
+      "> |---|---|---|",
+      "> | शिशिर | आदान | कफ सञ्चय |",
+      "> | वसन्त | आदान | कफ प्रकोप |",
+      "> after the table",
+      "",
+      "> [!KEY] Quick table",
+      "> | | Modern | आयुर्वेद |",
+      "> |---|---|---|",
+      "> | Source | marrow | रस धातु |",
+    ].join("\n");
+    const b = parseMarkdown(md);
+    expect(b.map((x) => x.type)).toEqual(["quote", "callout"]);
+    const q = b[0] as Extract<Block, { type: "quote" }>;
+    expect(q.body?.map((x) => x.type)).toEqual(["paragraph", "table", "paragraph"]);
+    const t = q.body![1] as Extract<Block, { type: "table" }>;
+    expect(t.header.map(spansToText)).toEqual(["ऋतु", "काल", "दोष event"]);
+    expect(t.rows).toHaveLength(2);
+    expect(spansToText(t.rows[1]![2]!)).toBe("कफ प्रकोप");
+    expect(q.lines.some((l) => spansToText(l).includes("|---"))).toBe(false);
+    const c = b[1] as Extract<Block, { type: "callout" }>;
+    expect(c.kind).toBe("key");
+    expect(c.body?.map((x) => x.type)).toEqual(["table"]);
+    expect((c.body![0] as Extract<Block, { type: "table" }>).header.map(spansToText)).toEqual(["", "Modern", "आयुर्वेद"]);
+    const plain = markdownToPlainText(md);
+    expect(plain).toContain("शिशिर | आदान | कफ सञ्चय");
+    expect(plain).not.toContain("|---");
+  });
+
+  it("leaves a quote with pipes but no table separator as plain lines", () => {
+    const b = parseMarkdown("> **धारि जीवितम् |**\n> नित्यगश्चानुबन्धश्च पर्यायैरायुरुच्यते ||");
+    const q = b[0] as Extract<Block, { type: "quote" }>;
+    expect(q.body).toBeUndefined();
+    expect(q.lines).toHaveLength(2);
+  });
 });

@@ -25,12 +25,20 @@ export type Block =
   | { type: "heading"; level: 1 | 2 | 3 | 4 | 5 | 6; spans: Span[]; text: string; label?: SectionLabel }
   | { type: "paragraph"; spans: Span[] }
   | { type: "list"; ordered: boolean; items: Span[][] }
-  | { type: "quote"; lines: Span[][] }
-  | { type: "callout"; kind: CalloutKind; title?: Span[]; lines: Span[][] }
+  /**
+   * `lines` are the quote's text lines. When the quote also holds a table, `body` is set: the same
+   * content in order, one paragraph per text line plus the table blocks, and renderers draw `body`.
+   */
+  | { type: "quote"; lines: Span[][]; body?: QuoteBodyBlock[] }
+  | { type: "callout"; kind: CalloutKind; title?: Span[]; lines: Span[][]; body?: QuoteBodyBlock[] }
   | { type: "table"; header: Span[][]; rows: Span[][][] }
   | { type: "code"; text: string }
   | { type: "image"; src: string; alt: string }
   | { type: "hr" };
+
+export type TableBlock = { type: "table"; header: Span[][]; rows: Span[][][] };
+/** What a quote or callout `body` holds: its text lines as paragraphs, and tables. */
+export type QuoteBodyBlock = { type: "paragraph"; spans: Span[] } | TableBlock;
 
 /** `![caption](/notes/img/name.svg)` alone on a line. Group 1 = caption, group 2 = src. */
 export const IMAGE_LINE_RE = /^\s*!\[([^\]\n]*)\]\((\/notes\/img\/[A-Za-z0-9][A-Za-z0-9._-]*\.svg)\)\s*$/;
@@ -92,12 +100,45 @@ export function parseInline(text: string): Span[] {
 
 const CALLOUT_RE = /^\[!([A-Za-z]+)\][+-]?\s*(.*)$/;
 
+/** A table starting at `lines[i]`: header row, separator, then body rows (stops at a blank or pipe-less line). */
+function readTable(lines: readonly string[], i: number): { table: TableBlock; next: number } | undefined {
+  const line = lines[i];
+  if (line === undefined || !line.includes("|") || !isTableSep(lines[i + 1])) return undefined;
+  const header = splitRow(line).map(parseInline);
+  let j = i + 2;
+  const rows: Span[][][] = [];
+  while (j < lines.length && lines[j]!.includes("|") && lines[j]!.trim()) rows.push(splitRow(lines[j++]!).map(parseInline));
+  return { table: { type: "table", header, rows }, next: j };
+}
+
+/** Text lines of a quote/callout, plus `body` (lines and tables in order) when a table is inside. */
+function quoteContent(raw: readonly string[]): { lines: Span[][]; body?: QuoteBodyBlock[] } {
+  const lines: Span[][] = [];
+  const body: QuoteBodyBlock[] = [];
+  let hasTable = false;
+  let i = 0;
+  while (i < raw.length) {
+    const t = readTable(raw, i);
+    if (t) {
+      hasTable = true;
+      body.push(t.table);
+      i = t.next;
+      continue;
+    }
+    const spans = parseInline(raw[i]!);
+    lines.push(spans);
+    if (raw[i]!.trim()) body.push({ type: "paragraph", spans });
+    i++;
+  }
+  return hasTable ? { lines, body } : { lines };
+}
+
 function toQuoteOrCallout(raw: string[]): Block {
   const m = CALLOUT_RE.exec(raw[0]!.trim());
   const kind = m?.[1]!.toLowerCase() as CalloutKind | undefined;
-  if (!m || !kind || !CALLOUT_KINDS.includes(kind)) return { type: "quote", lines: raw.map(parseInline) };
+  if (!m || !kind || !CALLOUT_KINDS.includes(kind)) return { type: "quote", ...quoteContent(raw) };
   const title = m[2]!.trim();
-  return { type: "callout", kind, ...(title ? { title: parseInline(title) } : {}), lines: raw.slice(1).map(parseInline) };
+  return { type: "callout", kind, ...(title ? { title: parseInline(title) } : {}), ...quoteContent(raw.slice(1)) };
 }
 
 /** Trailing ` · Must know` / ` · Good to know` on a heading (also accepts `—`, `-`, `|` as the separator). */
@@ -152,12 +193,10 @@ export function parseMarkdown(md: string): Block[] {
       i++;
       continue;
     }
-    if (line.includes("|") && isTableSep(lines[i + 1])) {
-      const header = splitRow(line).map(parseInline);
-      i += 2;
-      const rows: Span[][][] = [];
-      while (i < lines.length && lines[i]!.includes("|") && lines[i]!.trim()) rows.push(splitRow(lines[i++]!).map(parseInline));
-      blocks.push({ type: "table", header, rows });
+    const tbl = readTable(lines, i);
+    if (tbl) {
+      blocks.push(tbl.table);
+      i = tbl.next;
       continue;
     }
     if (/^\s*>/.test(line)) {
@@ -226,9 +265,9 @@ export function blockToPlainText(b: Block): string {
     case "list":
       return b.items.map(spansToText).join("\n");
     case "quote":
-      return b.lines.map(spansToText).join("\n");
+      return b.body ? b.body.map(blockToPlainText).join("\n") : b.lines.map(spansToText).join("\n");
     case "callout":
-      return [b.title ? spansToText(b.title) : "", ...b.lines.map(spansToText)].filter(Boolean).join("\n");
+      return [b.title ? spansToText(b.title) : "", ...(b.body ? b.body.map(blockToPlainText) : b.lines.map(spansToText))].filter(Boolean).join("\n");
     case "table":
       return [b.header, ...b.rows].map((r) => r.map(spansToText).join(" | ")).join("\n");
     case "code":
