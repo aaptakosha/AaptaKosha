@@ -1,0 +1,52 @@
+{
+  "content_id": "aiapget.2022.ayurveda.02",
+  "origin": "NTA AIAPGET 2022 Ayurveda question paper, final answer key",
+  "paper_url": "https://nta.ac.in/Download/ExamPaper/Paper_20230312182421.pdf",
+  "answer_key_url": "https://nta.ac.in/Download/Notice/Notice_20221109211342.pdf",
+  "publisher": "https://exams.nta.ac.in/AIAPGET/",
+  "method": "NTA paper PDF (question bodies are images, Question ID / Option ID in the text layer) rendered at 200 dpi and read with Tesseract OCR (English); question boundaries from the text layer; English lines kept, Hindi lines dropped (bilingual options cut at \" / \"); option-letter tokens normalised only when unambiguous; match-list questions left out until a second reading verifies them; answers mapped by Question ID → Option ID from the NTA final answer key (result compiled on it; Option ID n of Question q is option n-4(q-1)).",
+  "questions_in_paper_range": 60,
+  "questions_included": 34,
+  "skipped": {
+    "match-list options read by OCR, not yet verified by a second reading": [
+      61,
+      62,
+      67,
+      70,
+      85,
+      86,
+      98,
+      106
+    ],
+    "option letters not cleanly extracted": [
+      91,
+      92,
+      110
+    ],
+    "question or options cut short in extraction": [
+      71,
+      78,
+      82,
+      111
+    ],
+    "garbled Devanagari quote (Sanskrit text in the question did not extract)": [
+      73,
+      74,
+      79,
+      80,
+      88
+    ],
+    "Hindi text mixed into the English question": [
+      63,
+      120
+    ],
+    "question or options not cleanly extracted": [
+      94,
+      103,
+      105,
+      109
+    ]
+  },
+  "tags": "AaptaKosha editorial subject classification (needs_expert_review)",
+  "review_status": "needs_expert_review"
+}
