@@ -493,3 +493,10 @@ q027 (Rasa Tarangini 49 : 24), q030 (Chakradatta सिंहनाद गुग
 q050 (Kashyapa स्तनकीलक / लेहन), q058 (Kashyapa क्रिमि आशय), q062 (अरिकीलक), q076 (सु. चि. ४ षड्धरण), q078 (च. चि. ५ तैल पञ्चक),
 q083 (एकायाम = अर्दित, अ. हृ. नि. १५), q087 (शिरोविरेचन अतियोग list, च. सि.), q103 (पुष्पकासीस अञ्जन, अ. हृ. उ.),
 q109 (बला तैल in नासानाह, सु. उ.). Modern-science items cite standard textbooks (Park, Khurana, Harrison) by name only.
+
+### AH Su 1–3 revision sets (56 explanations)
+All keyed answers match the repo verses; no key in doubt. Refs that pointed at a neighbouring verse were corrected so the
+source preview matches the explanation: AH2 q18 (२/३४ → २/३५ सन्दिग्धनाव), AH3 q2 (→ ३/२), q4 (→ ३/७), q5 (→ ३/८, १०, १२),
+q6 (→ ३/१८), q7 (→ ३/१९), q10 (→ ३/४२, ४४), q11 (→ ३/४५, ४७); extra verses added to AH2 q2, q14 and AH3 q1, q9, q14.
+Wording to check: AH3 q15's keyed option adds "देश/प्रकृति" to ३/५७, which speaks only of ऋतु; AH3 q7's option names धूम,
+which ३/१९ covers only under "वमननस्याद्यैः".
