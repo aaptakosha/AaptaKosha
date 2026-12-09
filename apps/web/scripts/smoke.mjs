@@ -62,6 +62,10 @@ const pages = [
   ["/practice/ks.mool-siddhanta-indriya-manas.set-1", "क्रिया शारीर"],
   ["/study/note.rs.18-marma-sharira-saptottara-shata", "सु. शा. ६/८"],
   ["/practice/rs.rachana-sharir.set-4", "मर्म"],
+  // Ashtanga Hridaya Sutrasthana 9–12 in the samhita reader (Dec 2026)
+  ["/samhita/ashtanga.hridaya.sutra.09", "द्रव्यमेव रसादीनां"],
+  ["/samhita/ashtanga.hridaya.sutra.12", "पाचकं नाम"],
+  ["/samhita/ashtanga.hridaya.sutra.12", "पदच्छेद · अन्वय"],
   ["/curriculum", "AyUG"],
   ["/practice", "MCQ"],
   ["/practice", "AIAPGET PYQ"],

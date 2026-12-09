@@ -374,3 +374,22 @@ Su 7.69: ्टसङ्कीर → ्टसंकीर
 Su 7.70: ृशांसूत → ृशाम्सूत
 Su 7.73: ृतांहिम → ृताम्हिम
 ```
+
+## Ashtanga Hridaya Sutrasthana 9–12 in the samhita reader — `ashtanga.hridaya.sutra.09`–`12` (8–9 Dec 2026)
+
+Sanskrit verbatim from Sanskrit Wikisource (revs 70940 / 70942 / 70943 / 70945 — the Das–Emmerick text with hyphenated compounds), spacing closed up only; cross-checked verse by verse against GRETIL (Das & Emmerick): no textual difference. The 1939 Nirṇayasāgara text (e-Vāgbhaṭa, Sushruta Project) was used as a second witness for doubtful readings only. Saved copies under `scripts/fixes/sources/`; built by `scripts/fixes/2026-12-ah-su-09-12.py` (+ `ah_su_09_12_data_1..4.py`). Hindi अनुवाद under every verse, units, tiers (8 / 9 / 9 / 13 ★ important) with पदच्छेद/अन्वय/शब्दार्थ/भावार्थ + 🩺 clinical box: AaptaKosha editorial, AI-drafted. All four chapters `full` (29 / 49 / 46 / 79 verses). Curriculum layer (`ncism.y1.ayug-sa1.ah-su-9/10/12`): templated `meaning_en` replaced by a one-line meaning per verse and `samhita_ref` pointed at the new files (Su 11 already had real lines). Please check:
+- **Doubtful readings (flagged `reading_doubtful_see_review`; reader keeps the witness, anuvad follows the 1939 reading and gives the witness in [स्रोत-पाठ …]):**
+  - 9/8 witness `…प्रकाशपवनात्मकम्`; 1939 `pacanātmakam` (and Aruṇadatta quotes it so) — पचन fits आग्नेय; पवन looks like a slip.
+  - 10/24 witness `तुकाक्षीरी`; 1939 and the curriculum `तुगाक्षीरी` (vaṃśalocana).
+  - 11/12 witness `वृद्धं शुक्तं`; 1939 and the curriculum `वृद्धं शुक्रं` — context is शुक्र-वृद्धि.
+  - 12/11 witness `त्यक्तद्रव्यत्वं`; 1939 and the curriculum `त्यक्तद्रवत्वं` — पाचक पित्त loses its fluidity (द्रवत्व).
+  - 12/50 witness `…हर्षणतर्पणम्`; 1939 `harṣaṇatarṣaṇam` — तर्षण (thirst) belongs to the वात-लक्षण list.
+- **12/62 encoding repair:** the witness has a broken character `ताō̃ लक्षयेद्…` (= tāṃl lakṣayed); written as `तांल्लक्षयेद्…`, the only non-spacing change to the witness. Confirm against a print.
+- **6 extra verses** of the Das–Emmerick text that are absent from the 1939 Nirṇayasāgara edition, kept and marked `supplementary` (`extra_verse_not_in_1939_edition_see_review`): 10/26+1 (वृक्षाम्ल… अम्ल-गण), 10/39.1+1, +2, +3 (रस-क्रम for वात / पित्त / कफ), 10/40+1 (द्विक रस-संयोग = १५ की गणना), 11/31+1 (मज्ज-शुक्र रोग चिकित्सा). Decide whether students should see them.
+- **Curriculum file vs witness (curriculum Sanskrit is unsourced, not edited):**
+  - Su 9: 9/7 curriculum drops `सूक्ष्म` (`…विशदरूपगुणोल्बणम्`); 9/10 `जगत्येवनौषधम्` (lost म्); 9/11 `ऊर्ध्वगतं` for `ऊर्ध्वगमं`; 9/13 `तद्वदेवाष्टधा मतम्` for `तदेवं मतमष्टधा`; 9/16 `सम्भवन्त्यपि` for `संभवत्यपि`.
+  - Su 10: 10/13 `वलिम्` for `वलीम्`; 10/21 drops `सः` (`शीलितोऽति` for `शीलितः सोऽति`); 10/22 `अक्षोड` for `अक्षोट`; 10/24 see above; 10/26 `राजतं` for `रजतं`; 10/27 `बिडं … शीसं` for `विडं … सीसं`; the 5 extra verses are not in the curriculum file. Also anusvāra/ṅ-ñ spellings and verse-line breaks (not listed).
+  - Su 11: 11/6 `कामित्व` (= the witness's own variant 11.6av) for `कामत्व`; 11/12 see above; 11/13, 11/31 `बस्ति` for `वस्ति`; 11/19 `अस्थनि … अस्थनं` for `अस्थ्नि … अस्थ्नां`; 11/22 `सास्त्रम्` for `सास्रम्`; 11/40 `दुःच्छायो` for `दुश्छायो`; stray commas in 11/2, 5, 26, 27, 29, 32, 36, 44; 11/31+1 not in the curriculum file.
+  - **Su 12 restructured:** the curriculum file regroups 10–31 (पाचक pitta and the five pitta / five kapha subtypes split into one line each, e.g. its 13 `आमाशयस्थं तु रञ्जकम्…`, 19 `रसनास्थायी … बोधकः`, 20 `शिरस्थ… तर्पकः`, which are prose paraphrases rather than the verse text), runs about +1 to +4 ahead of the witness from 44 onwards, and lacks witness 74–77. The samhita file follows the witness numbering; the curriculum file keeps its own numbering and only its `meaning_en` was rewritten. A later pass should re-align or retire the curriculum Sanskrit for Su 12.
+- Internal cross-references in the study notes are AH-only and checked against the witness: a Su 10 clinical box → सू. १२/७८ (द्विषष्टि भेद + त्रिषष्टि स्वास्थ्य), 12/12 clinical → सू. ११/३४ (कायाग्नि-अंश in धातु). No Charaka/Sushruta parallels quoted.
+- Sarvāṅgasundarī / Āyurvedarasāyana translation for unimportant verses not added.
