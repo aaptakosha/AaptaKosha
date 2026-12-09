@@ -1,0 +1,2112 @@
+{
+ "schema_version": 1,
+ "content_id": "ashtanga.hridaya.sutra.05",
+ "kind": "samhita_chapter",
+ "text_id": "ashtanga-hridaya",
+ "text_title_hi": "अष्टाङ्गहृदय",
+ "section_id": "sutrasthana",
+ "section_title_hi": "सूत्रस्थान",
+ "chapter_no": 5,
+ "title_hi": "द्रवद्रव्यविज्ञानीयाध्यायः",
+ "title_sa": "द्रवद्रव्यविज्ञानीयाध्यायः",
+ "title_en": "Dravadravyavijñānīya Adhyāya",
+ "completeness": "full",
+ "curriculum_refs": [
+  "AyUG-SA1"
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ५ (rev. 70767)",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=70767",
+   "role": "Sanskrit text (primary witness; Das–Emmerick transcription)"
+  },
+  {
+   "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+   "role": "cross-check witness (identical after normalisation)"
+  }
+ ],
+ "editorial_notes": [
+  "Sanskrit verbatim from Sanskrit Wikisource rev. 70767; spacing-only normalisation (compound hyphens and split-sandhi gaps closed). Cross-checked verse by verse against GRETIL — no differences. Variant-reading lines (…v) of the edition are not shown; they stay in the saved source copy. Opening/closing prose formulae (अथातो… / इति…) are absent in this witness and are not supplied.",
+  "Verse numbers follow the Das–Emmerick edition; verses marked '+' are extra readings of that edition and are shown as supplementary. Printed Hindi editions may number some verses differently.",
+  "Hindi अनुवाद and व्याख्या, units, importance tiers (22 important shlokas with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box): AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Not a classical टीका (अरुणदत्त/हेमाद्रि not yet translated). Words in [ ] are the translator's additions. Classical therapeutic statements are for academic study only, not self-treatment advice."
+ ],
+ "units": [
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-01",
+   "title_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "range": "1–19",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.01",
+    "ashtanga.hridaya.sutra.05.02",
+    "ashtanga.hridaya.sutra.05.03",
+    "ashtanga.hridaya.sutra.05.04",
+    "ashtanga.hridaya.sutra.05.05",
+    "ashtanga.hridaya.sutra.05.06",
+    "ashtanga.hridaya.sutra.05.07",
+    "ashtanga.hridaya.sutra.05.08",
+    "ashtanga.hridaya.sutra.05.09",
+    "ashtanga.hridaya.sutra.05.10",
+    "ashtanga.hridaya.sutra.05.11",
+    "ashtanga.hridaya.sutra.05.12",
+    "ashtanga.hridaya.sutra.05.12-x1",
+    "ashtanga.hridaya.sutra.05.13",
+    "ashtanga.hridaya.sutra.05.14",
+    "ashtanga.hridaya.sutra.05.15",
+    "ashtanga.hridaya.sutra.05.16",
+    "ashtanga.hridaya.sutra.05.17",
+    "ashtanga.hridaya.sutra.05.18",
+    "ashtanga.hridaya.sutra.05.19"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-02",
+   "title_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "range": "20–28",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.20",
+    "ashtanga.hridaya.sutra.05.21",
+    "ashtanga.hridaya.sutra.05.22",
+    "ashtanga.hridaya.sutra.05.23",
+    "ashtanga.hridaya.sutra.05.24",
+    "ashtanga.hridaya.sutra.05.25",
+    "ashtanga.hridaya.sutra.05.26",
+    "ashtanga.hridaya.sutra.05.27",
+    "ashtanga.hridaya.sutra.05.28",
+    "ashtanga.hridaya.sutra.05.28-x1"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-03",
+   "title_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "range": "29–36",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.29",
+    "ashtanga.hridaya.sutra.05.30",
+    "ashtanga.hridaya.sutra.05.31",
+    "ashtanga.hridaya.sutra.05.32",
+    "ashtanga.hridaya.sutra.05.33",
+    "ashtanga.hridaya.sutra.05.34",
+    "ashtanga.hridaya.sutra.05.35",
+    "ashtanga.hridaya.sutra.05.36"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-04",
+   "title_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "range": "37–42",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.37",
+    "ashtanga.hridaya.sutra.05.38",
+    "ashtanga.hridaya.sutra.05.39",
+    "ashtanga.hridaya.sutra.05.40",
+    "ashtanga.hridaya.sutra.05.41",
+    "ashtanga.hridaya.sutra.05.42"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-05",
+   "title_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "range": "43–50",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.43",
+    "ashtanga.hridaya.sutra.05.44",
+    "ashtanga.hridaya.sutra.05.45",
+    "ashtanga.hridaya.sutra.05.46",
+    "ashtanga.hridaya.sutra.05.47",
+    "ashtanga.hridaya.sutra.05.48",
+    "ashtanga.hridaya.sutra.05.49",
+    "ashtanga.hridaya.sutra.05.50"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-06",
+   "title_hi": "मधुवर्ग — मधु के गुण और उष्ण-मधु निषेध",
+   "range": "51–54",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.51",
+    "ashtanga.hridaya.sutra.05.52",
+    "ashtanga.hridaya.sutra.05.53",
+    "ashtanga.hridaya.sutra.05.53-x1",
+    "ashtanga.hridaya.sutra.05.54"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-07",
+   "title_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "range": "55–61",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.55",
+    "ashtanga.hridaya.sutra.05.56",
+    "ashtanga.hridaya.sutra.05.57",
+    "ashtanga.hridaya.sutra.05.58",
+    "ashtanga.hridaya.sutra.05.59",
+    "ashtanga.hridaya.sutra.05.60",
+    "ashtanga.hridaya.sutra.05.61",
+    "ashtanga.hridaya.sutra.05.61-x1"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-08",
+   "title_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "range": "62–75",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.62",
+    "ashtanga.hridaya.sutra.05.63",
+    "ashtanga.hridaya.sutra.05.64",
+    "ashtanga.hridaya.sutra.05.65",
+    "ashtanga.hridaya.sutra.05.65-x1",
+    "ashtanga.hridaya.sutra.05.66",
+    "ashtanga.hridaya.sutra.05.67",
+    "ashtanga.hridaya.sutra.05.68",
+    "ashtanga.hridaya.sutra.05.69",
+    "ashtanga.hridaya.sutra.05.70",
+    "ashtanga.hridaya.sutra.05.71",
+    "ashtanga.hridaya.sutra.05.72",
+    "ashtanga.hridaya.sutra.05.73",
+    "ashtanga.hridaya.sutra.05.74",
+    "ashtanga.hridaya.sutra.05.75"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-09",
+   "title_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "range": "76–81",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.76",
+    "ashtanga.hridaya.sutra.05.77",
+    "ashtanga.hridaya.sutra.05.78",
+    "ashtanga.hridaya.sutra.05.79",
+    "ashtanga.hridaya.sutra.05.80",
+    "ashtanga.hridaya.sutra.05.80-x1",
+    "ashtanga.hridaya.sutra.05.81"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.05.unit-10",
+   "title_hi": "मूत्रवर्ग और उपसंहार",
+   "range": "82–84",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.05.82",
+    "ashtanga.hridaya.sutra.05.83",
+    "ashtanga.hridaya.sutra.05.84"
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.01",
+   "label": "1",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "जीवनं तर्पणं हृद्यं ह्लादि बुद्धिप्रबोधनम् । तन्वव्यक्तरसं मृष्टं शीतं लघ्वमृतोपमम् ॥ १ ॥",
+   "anuvad_hi": "[गाङ्ग जल] जीवन देने वाला, तर्पण करने वाला, हृद्य, आह्लाद देने वाला, बुद्धि को प्रबुद्ध करने वाला, तनु [पतला], अव्यक्त रस वाला, मृष्ट [स्वच्छ-रुचिकर], शीत, लघु और अमृत के समान है।",
+   "vyakhya_hi": "आकाश से गिरे वर्षाजल (गाङ्ग जल) के दस गुण — परीक्षा में पूरा क्रम पूछा जाता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 1; GRETIL Das–Emmerick 5.1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "जीवनं तर्पणं हृद्यं ह्लादि बुद्धिप्रबोधनम् तनु अव्यक्तरसं मृष्टं शीतं लघु अमृतोपमम्",
+   "anvaya_sa": "गाङ्गम् अम्बु जीवनं तर्पणं हृद्यं ह्लादि बुद्धिप्रबोधनं तनु अव्यक्तरसं मृष्टं शीतं लघु अमृतोपमं (च भवति)",
+   "shabdartha": [
+    {
+     "pada": "जीवनम्",
+     "artha_hi": "प्राण देने वाला"
+    },
+    {
+     "pada": "तर्पणम्",
+     "artha_hi": "तृप्ति देने वाला"
+    },
+    {
+     "pada": "ह्लादि",
+     "artha_hi": "आह्लादक"
+    },
+    {
+     "pada": "तनु",
+     "artha_hi": "पतला, सूक्ष्म"
+    },
+    {
+     "pada": "अव्यक्तरसम्",
+     "artha_hi": "जिसका रस स्पष्ट न हो"
+    },
+    {
+     "pada": "अमृतोपमम्",
+     "artha_hi": "अमृत के समान"
+    }
+   ],
+   "bhavartha_hi": "आकाश से गिरा शुद्ध जल अमृत के समान दस गुणों वाला है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "गाङ्ग जल के गुण गिनाने वाला short-note श्लोक; 'अव्यक्तरस' जल का मूल लक्षण है (सु. सू. ४५ से तुलना करें)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पेयजल की शुद्धता (स्वच्छ, गन्धहीन, स्वादहीन) का आधुनिक मानक इसी विचार से मेल खाता है; वर्षाजल आज प्रदूषण के कारण बिना शोधन के पेय नहीं माना जाता।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.02",
+   "label": "2",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "गङ्गाम्बु नभसो भ्रष्टं स्पृष्टं त्वर्केन्दुमारुतैः । हिताहितत्वे तद्भूयो देशकालावपेक्षते ॥ २ ॥",
+   "anuvad_hi": "आकाश से गिरा और सूर्य, चन्द्र तथा वायु से स्पृष्ट गङ्गाम्बु हित है या अहित — यह अधिकतर देश और काल पर निर्भर करता है।",
+   "vyakhya_hi": "वर्षाजल के गुण स्थिर नहीं; जिस भूमि पर और जिस ऋतु में गिरता है, उससे बदलते हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 2; GRETIL Das–Emmerick 5.2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.03",
+   "label": "3",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "येनाभिवृष्टममलं शाल्यन्नं राजते स्थितम् । अक्लिन्नमविवर्णं च तत्पेयं गाङ्गमन्यथा ॥ ३ ॥",
+   "anuvad_hi": "जिस [जल] से भिगोया गया, चाँदी के पात्र में रखा शालि-अन्न निर्मल, अक्लिन्न [गीला-लसलसा नहीं] और अविवर्ण [रंग न बदले] रहे, वह गाङ्ग [जल] पीने योग्य है; अन्यथा [वह सामुद्र है]।",
+   "vyakhya_hi": "गाङ्ग और सामुद्र जल पहचानने की 'शालि-अन्न परीक्षा' — रजत पात्र में भात पर जल डालकर रंग व गीलापन देखें।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 3; GRETIL Das–Emmerick 5.3",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "येन अभिवृष्टम् अमलं शालि अन्नं राजते स्थितम् अक्लिन्नम् अविवर्णं च तत् पेयं गाङ्गम् अन्यथा",
+   "anvaya_sa": "येन अभिवृष्टं राजते स्थितं शाल्यन्नम् अमलम् अक्लिन्नम् अविवर्णं च (स्यात्), तत् गाङ्गं पेयम्; अन्यथा (सामुद्रम्)",
+   "shabdartha": [
+    {
+     "pada": "अभिवृष्टम्",
+     "artha_hi": "जिस पर जल गिराया गया"
+    },
+    {
+     "pada": "राजते",
+     "artha_hi": "चाँदी के पात्र में"
+    },
+    {
+     "pada": "शाल्यन्नम्",
+     "artha_hi": "शालि चावल का भात"
+    },
+    {
+     "pada": "अक्लिन्नम्",
+     "artha_hi": "लसलसा न हुआ"
+    },
+    {
+     "pada": "अविवर्णम्",
+     "artha_hi": "रंग न बदला"
+    }
+   ],
+   "bhavartha_hi": "रजत पात्र में रखे भात पर जल डालकर गाङ्ग-सामुद्र जल की पहचान करें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'गाङ्ग जल परीक्षा' प्रायः short answer में पूछी जाती है।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "यह एक प्राचीन जल-गुणवत्ता bio-assay है; आज जल की जाँच pH, TDS और microbiological परीक्षण से होती है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.04",
+   "label": "4",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "सामुद्रं तन्न पातव्यं मासादाश्वयुजाद्विना । ऐन्द्रमम्बु सुपात्रस्थमविपन्नं सदा पिबेत् ॥ ४ ॥",
+   "anuvad_hi": "वह सामुद्र [जल] आश्वयुज मास को छोड़कर नहीं पीना चाहिए। ऐन्द्र [आकाश से सीधे संगृहीत] जल, अच्छे पात्र में रखा और अविपन्न [दूषित न हुआ], सदा पीना चाहिए।",
+   "vyakhya_hi": "आश्विन मास में सामुद्र जल भी पेय माना गया; सीधे संग्रहित ऐन्द्र जल सर्वश्रेष्ठ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 4; GRETIL Das–Emmerick 5.4",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.05",
+   "label": "5",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "तदभावे च भूमिष्ठमान्तरिक्षानुकारि यत् । शुचिपृथ्वसितश्वेते देशेऽर्कपवनाहतम् ॥ ५ ॥",
+   "anuvad_hi": "उसके अभाव में भूमि पर स्थित वह जल [पीयें] जो आन्तरिक्ष जल के समान [गुण वाला] हो — पवित्र, विस्तृत, काली या श्वेत मिट्टी वाले देश में हो और सूर्य-वायु से स्पृष्ट हो।",
+   "vyakhya_hi": "भौम जल चुनने के मानदण्ड: स्वच्छ विस्तृत भूमि, काली/श्वेत मृदा, धूप और हवा का स्पर्श।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 5; GRETIL Das–Emmerick 5.5",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.06",
+   "label": "6",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "न पिबेत्पङ्कशैवालतृणपर्णाविलास्तृतम् । सूर्येन्दुपवनादृष्टमभिवृष्टं घनं गुरु ॥ ६ ॥",
+   "anuvad_hi": "कीचड़, शैवाल, तृण और पत्तों से गंदला या ढका हुआ, सूर्य-चन्द्र-वायु से अदृष्ट [अस्पृष्ट], [ताज़ी] वर्षा से अभिवृष्ट, घन [गाढ़ा] और गुरु जल न पिएँ।",
+   "vyakhya_hi": "अपेय जल के लक्षण (भाग १) — दूषित, धूप-हवा रहित, नया बरसा, गाढ़ा-भारी जल।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 6; GRETIL Das–Emmerick 5.6",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "न पिबेत् पङ्कशैवालतृणपर्णाविलास्तृतम् सूर्येन्दुपवनादृष्टम् अभिवृष्टं घनं गुरु",
+   "anvaya_sa": "पङ्कशैवालतृणपर्णाविलास्तृतं सूर्येन्दुपवनादृष्टम् अभिवृष्टं घनं गुरु (जलं) न पिबेत्",
+   "shabdartha": [
+    {
+     "pada": "पङ्क",
+     "artha_hi": "कीचड़"
+    },
+    {
+     "pada": "शैवाल",
+     "artha_hi": "काई"
+    },
+    {
+     "pada": "आविल",
+     "artha_hi": "गंदला"
+    },
+    {
+     "pada": "आस्तृतम्",
+     "artha_hi": "ढका हुआ"
+    },
+    {
+     "pada": "अदृष्टम्",
+     "artha_hi": "जिस तक न पहुँचे"
+    },
+    {
+     "pada": "घनम्",
+     "artha_hi": "गाढ़ा"
+    }
+   ],
+   "bhavartha_hi": "दूषित, धूप-हवा से वंचित, गाढ़ा और भारी जल अपेय है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अपेय जल के लक्षण (श्लोक ६-८) एक साथ याद करें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "रुका, काई-युक्त, धूप-रहित जल में जीवाणु और मच्छर-लार्वा पनपते हैं — जलजन्य रोगों (हैजा, टाइफॉइड, हेपेटाइटिस-A) की रोकथाम से तुलना करें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.07",
+   "label": "7",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "फेनिलं जन्तुमत्तप्तं दन्तग्राह्यतिशैत्यतः । अनार्तवं च यद्दिव्यमार्तवं प्रथमं च यत् ॥ ७ ॥",
+   "anuvad_hi": "झागदार, जन्तुयुक्त, तप्त, अत्यधिक शीतलता से दाँतों में लगने वाला, अनार्तव [ऋतु के बिना बरसा] दिव्य जल और ऋतु की पहली वर्षा का जल [न पिएँ]।",
+   "vyakhya_hi": "अपेय जल (भाग २) — असमय की वर्षा और ऋतु की पहली वर्षा दोनों त्याज्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 7; GRETIL Das–Emmerick 5.7",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "फेनिलं जन्तुमत् तप्तं दन्तग्राहि अतिशैत्यतः अनार्तवं च यत् दिव्यम् आर्तवं प्रथमं च यत्",
+   "anvaya_sa": "फेनिलं जन्तुमत् तप्तम् अतिशैत्यतः दन्तग्राहि, यत् अनार्तवं दिव्यं, यत् च प्रथमम् आर्तवं (तत् न पिबेत्)",
+   "shabdartha": [
+    {
+     "pada": "फेनिलम्",
+     "artha_hi": "झागदार"
+    },
+    {
+     "pada": "जन्तुमत्",
+     "artha_hi": "कीटाणु/जीवों से युक्त"
+    },
+    {
+     "pada": "दन्तग्राहि",
+     "artha_hi": "दाँतों को झनझना दे"
+    },
+    {
+     "pada": "अनार्तवम्",
+     "artha_hi": "बिना ऋतु के बरसा"
+    },
+    {
+     "pada": "प्रथमम् आर्तवम्",
+     "artha_hi": "ऋतु की पहली वर्षा"
+    }
+   ],
+   "bhavartha_hi": "झागदार, जीवयुक्त, अति ठंडा, असमय का और ऋतु की पहली वर्षा का जल न पिएँ।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'प्रथमम् आर्तवम्' — पहली वर्षा का जल वायु-प्रदूषकों को धोकर लाता है, इसीलिए त्याज्य।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पहली वर्षा का जल धूल, धुएँ और अम्लीय गैसों से अधिक दूषित होता है (first-flush diversion इसी कारण rainwater harvesting में किया जाता है)।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.08",
+   "label": "8",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "लूतादितन्तुविण्मूत्रविषसंश्लेषदूषितम् । पश्चिमोदधिगाः शीघ्रवहा याश्चामलोदकाः ॥ ८ ॥",
+   "anuvad_hi": "मकड़ी आदि के जाल, विष्ठा, मूत्र और विष के संपर्क से दूषित [जल भी त्याज्य है]। जो नदियाँ पश्चिम समुद्र में जाती हैं, शीघ्र बहती हैं और जिनका जल निर्मल है —",
+   "vyakhya_hi": "यहाँ अपेय जल की सूची पूरी होती है और नदी-जल का विचार आरम्भ होता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 8; GRETIL Das–Emmerick 5.8",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.09",
+   "label": "9",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "पथ्याः समासात्ता नद्यो विपरीतास्त्वतोऽन्यथा । उपलास्फालनाक्षेपविच्छेदैः खेदितोदकाः ॥ ९ ॥",
+   "anuvad_hi": "— संक्षेप में वे नदियाँ पथ्य हैं; इनसे विपरीत [नदियाँ] अपथ्य हैं। पत्थरों से टकराने, उछलने और विच्छेद से जिनका जल श्रमित [मथित] होता है —",
+   "vyakhya_hi": "शीघ्रवाही, निर्मल, पश्चिमवाहिनी नदियाँ पथ्य; पत्थरों पर से बहता जल आगे के श्लोक से जुड़ता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 9; GRETIL Das–Emmerick 5.9",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.10",
+   "label": "10",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "हिमवन्मलयोद्भूताः पथ्यास्ता एव च स्थिराः । कृमिश्लीपदहृत्कण्थशिरोरोगान्प्रकुर्वते ॥ १० ॥",
+   "anuvad_hi": "— हिमालय और मलय से निकली वे नदियाँ पथ्य हैं; वही [नदियाँ] स्थिर [जल वाली] होने पर कृमि, श्लीपद, हृदय, कण्ठ और शिर के रोग उत्पन्न करती हैं।",
+   "vyakhya_hi": "एक ही नदी का जल बहता हो तो पथ्य, रुका हो तो रोगकारक — प्रवाह का महत्त्व।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 10; GRETIL Das–Emmerick 5.10",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.11",
+   "label": "11",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "प्राच्यावन्त्यपरान्तोत्था दुर्नामानि महेन्द्रजाः । उदरश्लीपदातङ्कान्सह्यविन्ध्योद्भवाः पुनः ॥ ११ ॥",
+   "anuvad_hi": "प्राच्य, अवन्ति और अपरान्त देश की नदियाँ दुर्नाम [अर्श] उत्पन्न करती हैं; महेन्द्र पर्वत से निकली नदियाँ उदर और श्लीपद रोग; और सह्य-विन्ध्य से उत्पन्न [नदियाँ] —",
+   "vyakhya_hi": "भौगोलिक क्षेत्र के अनुसार नदी-जल के रोगकारक प्रभाव।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 11; GRETIL Das–Emmerick 5.11",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.12",
+   "label": "12",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "कुष्ठपाण्डुशिरोरोगान्दोषघ्न्यः पारियात्रजाः । बलपौरुषकारिण्यः सागराम्भस्त्रिदोषकृत् ॥ १२ ॥",
+   "anuvad_hi": "— कुष्ठ, पाण्डु और शिरोरोग उत्पन्न करती हैं; पारियात्र से निकली नदियाँ दोषघ्न तथा बल और पौरुष देने वाली हैं। समुद्र का जल त्रिदोषकारक है।",
+   "vyakhya_hi": "पारियात्र की नदियाँ श्रेष्ठ; समुद्र (खारा) जल त्रिदोषकर।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 12; GRETIL Das–Emmerick 5.12",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.12-x1",
+   "label": "12+1",
+   "kind": "supplementary",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "आविलं समलं नीलं घनं पीतमथापि च । सक्षारं पिच्छिलं चैव सामुद्रं तन्निगद्यते ॥ १२+१ ॥",
+   "anuvad_hi": "गंदला, मलयुक्त, नीला, गाढ़ा, पीला, क्षारयुक्त और पिच्छिल — ऐसा [जल] सामुद्र कहा जाता है।",
+   "vyakhya_hi": "कुछ पाठों में मिलने वाला अतिरिक्त श्लोक — सामुद्र जल के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 12+1; GRETIL Das–Emmerick 5.12+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.13",
+   "label": "13",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "विद्यात्कूपतडागादीन्जाङ्गलानूपशैलतः । नाम्बु पेयमशक्त्या वा स्वल्पमल्पाग्निगुल्मिभिः ॥ १३ ॥",
+   "anuvad_hi": "कूप, तडाग आदि [जलाशयों] को जाङ्गल, आनूप और शैल [देश] के अनुसार जानें। अल्प अग्नि वाले और गुल्म रोगी जल न पिएँ, या अशक्ति में अत्यल्प पिएँ —",
+   "vyakhya_hi": "जलाशय का गुण देश से; मन्दाग्नि व गुल्म में जल-पान सीमित।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 13; GRETIL Das–Emmerick 5.13",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.14",
+   "label": "14",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "पाण्डूदरातिसारार्शोग्रहणीशोषशोथिभिः । ऋते शरन्निदाघाभ्यां पिबेत्स्वस्थोऽपि चाल्पशः ॥ १४ ॥",
+   "anuvad_hi": "— [तथा] पाण्डु, उदर, अतिसार, अर्श, ग्रहणी, शोष और शोथ के रोगी भी। शरद् और ग्रीष्म को छोड़कर स्वस्थ व्यक्ति भी थोड़ा-थोड़ा [जल] पिए।",
+   "vyakhya_hi": "जलपान-निषेध वाले रोगों की सूची; स्वस्थ व्यक्ति के लिए भी शरद्-ग्रीष्म के अतिरिक्त अल्पजलपान।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 14; GRETIL Das–Emmerick 5.14",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "पाण्डु उदर अतिसार अर्शः ग्रहणी शोष शोथिभिः ऋते शरत् निदाघाभ्यां पिबेत् स्वस्थः अपि च अल्पशः",
+   "anvaya_sa": "पाण्डूदरातिसारार्शोग्रहणीशोषशोथिभिः (अपि अम्बु न पेयम्, अशक्त्या वा स्वल्पम्); शरन्निदाघाभ्याम् ऋते स्वस्थः अपि अल्पशः पिबेत्",
+   "shabdartha": [
+    {
+     "pada": "उदर",
+     "artha_hi": "जलोदर आदि उदर रोग"
+    },
+    {
+     "pada": "शोष",
+     "artha_hi": "क्षय/शरीर-शोषण"
+    },
+    {
+     "pada": "शोथ",
+     "artha_hi": "सूजन"
+    },
+    {
+     "pada": "ऋते",
+     "artha_hi": "को छोड़कर"
+    },
+    {
+     "pada": "निदाघ",
+     "artha_hi": "ग्रीष्म"
+    },
+    {
+     "pada": "अल्पशः",
+     "artha_hi": "थोड़ा-थोड़ा"
+    }
+   ],
+   "bhavartha_hi": "जलोदर, शोथ, अतिसार आदि में जल सीमित करें; स्वस्थ व्यक्ति भी शरद्-ग्रीष्म के अतिरिक्त थोड़ा-थोड़ा पिए।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'जलपान-निषेध' वाले रोग — श्लोक १३-१४ मिलाकर सूची बनाएँ (PYQ)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "जलोदर (ascites), शोथ (oedema) और हृदय/वृक्क रोग में आज भी fluid restriction दी जाती है; अतिसार में इसके विपरीत ORS से जलपूर्ति आवश्यक है — शास्त्रीय कथन को आधुनिक निर्जलीकरण-प्रबन्धन से अलग रखें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.15",
+   "label": "15",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "समस्थूलकृशा भुक्तमध्यान्तप्रथमाम्बुपाः । शीतं मदात्ययग्लानिमूर्छाछर्दिश्रमभ्रमान् ॥ १५ ॥",
+   "anuvad_hi": "भोजन के मध्य, अन्त और आरम्भ में जल पीने वाले क्रमशः सम, स्थूल और कृश [होते हैं]। शीतल [जल] मदात्यय, ग्लानि, मूर्छा, छर्दि, श्रम, भ्रम —",
+   "vyakhya_hi": "जलपान का समय और शरीर पर प्रभाव: बीच में = सम, अन्त में = स्थूल, आरम्भ में = कृश।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 15; GRETIL Das–Emmerick 5.15",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "समस्थूलकृशाः भुक्तमध्यान्तप्रथमाम्बुपाः शीतं मदात्ययग्लानिमूर्छाछर्दिश्रमभ्रमान्",
+   "anvaya_sa": "भुक्तमध्यान्तप्रथमाम्बुपाः (क्रमेण) समस्थूलकृशाः (भवन्ति); शीतम् (अम्बु) मदात्ययग्लानिमूर्छाछर्दिश्रमभ्रमान् (नियच्छति)",
+   "shabdartha": [
+    {
+     "pada": "भुक्तमध्य",
+     "artha_hi": "भोजन के बीच"
+    },
+    {
+     "pada": "अन्त",
+     "artha_hi": "भोजन के अन्त में"
+    },
+    {
+     "pada": "प्रथम",
+     "artha_hi": "भोजन से पहले"
+    },
+    {
+     "pada": "अम्बुपाः",
+     "artha_hi": "जल पीने वाले"
+    },
+    {
+     "pada": "मदात्यय",
+     "artha_hi": "मद्य-विकार"
+    }
+   ],
+   "bhavartha_hi": "भोजन के बीच जल = सम शरीर, अन्त में = स्थूल, आरम्भ में = कृश।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "बहुत पूछा जाने वाला सूत्र — क्रम उल्टा न लिखें (मध्य-अन्त-प्रथम → सम-स्थूल-कृश)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "भोजन से पहले जल पीने से तृप्ति जल्दी होती है और कम खाया जाता है — आधुनिक weight-management सलाह से तुलनीय।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.16",
+   "label": "16",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "तृष्णोष्णदाहपित्तास्रविषाण्यम्बु नियच्छति । दीपनं पाचनं कण्ठ्यं लघूष्णं वस्तिशोधनम् ॥ १६ ॥",
+   "anuvad_hi": "— तृष्णा, उष्णता, दाह, रक्तपित्त और विष — इनको जल [शीतल] रोकता है। [उष्ण जल] दीपन, पाचन, कण्ठ्य, लघु, उष्ण और वस्तिशोधन है —",
+   "vyakhya_hi": "शीत जल के कर्म पूरे होते हैं, उष्ण जल के गुण आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 16; GRETIL Das–Emmerick 5.16",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "तृष्णा उष्ण दाह पित्त अस्र विषाणि अम्बु नियच्छति दीपनं पाचनं कण्ठ्यं लघु उष्णं वस्तिशोधनम्",
+   "anvaya_sa": "(शीतम्) अम्बु तृष्णोष्णदाहपित्तास्रविषाणि नियच्छति; उष्णं (अम्बु) दीपनं पाचनं कण्ठ्यं लघु वस्तिशोधनं (च)",
+   "shabdartha": [
+    {
+     "pada": "नियच्छति",
+     "artha_hi": "रोकता है"
+    },
+    {
+     "pada": "अस्र",
+     "artha_hi": "रक्त"
+    },
+    {
+     "pada": "दीपनम्",
+     "artha_hi": "अग्नि बढ़ाने वाला"
+    },
+    {
+     "pada": "पाचनम्",
+     "artha_hi": "आम पचाने वाला"
+    },
+    {
+     "pada": "वस्तिशोधनम्",
+     "artha_hi": "मूत्राशय शुद्ध करने वाला"
+    }
+   ],
+   "bhavartha_hi": "शीत जल पित्तज विकारों को रोकता है; उष्ण जल दीपन-पाचन, लघु और वस्तिशोधक है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "शीत जल बनाम उष्ण जल तुलना तालिका बनाकर लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "गुनगुना जल gastric motility और आम (अपक्व आहार) के पाचन में सहायक माना जाता है; ज्वर में गरम पेय hydration के साथ आराम देते हैं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.17",
+   "label": "17",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "हिध्माध्मानानिलश्लेष्मसद्यःशुद्धिनवज्वरे । कासामपीनसश्वासपार्श्वरुक्षु च शस्यते ॥ १७ ॥",
+   "anuvad_hi": "— और हिध्मा, आध्मान, वात, कफ, सद्यःशुद्धि [वमन-विरेचन के तुरन्त बाद], नवज्वर, कास, आम, पीनस, श्वास और पार्श्वशूल में प्रशस्त है।",
+   "vyakhya_hi": "उष्ण जल के प्रयोग-स्थल — विशेषकर नवज्वर और शोधन के बाद।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 17; GRETIL Das–Emmerick 5.17",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.18",
+   "label": "18",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "अनभिष्यन्दि लघु च तोयं क्वथितशीतलम् । पित्तयुक्ते हितं दोषे व्युषितं तत्त्रिदोषकृत् ॥ १८ ॥",
+   "anuvad_hi": "उबालकर ठंडा किया जल अनभिष्यन्दि और लघु है, पित्तयुक्त दोष में हितकर है; [पर] बासी होने पर वही त्रिदोषकारक है।",
+   "vyakhya_hi": "शृतशीत जल हित, पर रात भर रखा (व्युषित) उबला जल त्रिदोषकर।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 18; GRETIL Das–Emmerick 5.18",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "अनभिष्यन्दि लघु च तोयं क्वथितशीतलम् पित्तयुक्ते हितं दोषे व्युषितं तत् त्रिदोषकृत्",
+   "anvaya_sa": "क्वथितशीतलं तोयम् अनभिष्यन्दि लघु च, पित्तयुक्ते दोषे हितम्; तत् व्युषितं त्रिदोषकृत्",
+   "shabdartha": [
+    {
+     "pada": "क्वथितशीतलम्",
+     "artha_hi": "उबालकर ठंडा किया"
+    },
+    {
+     "pada": "अनभिष्यन्दि",
+     "artha_hi": "स्रोतों को अवरुद्ध न करने वाला"
+    },
+    {
+     "pada": "व्युषितम्",
+     "artha_hi": "रात भर रखा, बासी"
+    }
+   ],
+   "bhavartha_hi": "उबालकर ठंडा जल लघु और पित्तसंसर्ग में हित; बासी होने पर त्रिदोषकारक।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'शृतशीत जल' और 'व्युषित जल' का भेद — short note।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "उबालना जीवाणु नष्ट करता है; ढककर न रखा उबला जल दोबारा दूषित हो सकता है — 'व्युषित' निषेध से संगत।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.19",
+   "label": "19",
+   "kind": "verse",
+   "section_hi": "तोयवर्ग — जल के भेद, पेय-अपेय और जलपान-विधि",
+   "sanskrit": "नारिकेलोदकं स्निग्धं स्वादु वृष्यं हिमं लघु । तृष्णापित्तानिलहरं दीपनं वस्तिशोधनम् ॥ १९ ॥",
+   "anuvad_hi": "नारिकेल का जल स्निग्ध, स्वादु, वृष्य, शीतल, लघु, तृष्णा-पित्त-वात को हरने वाला, दीपन और वस्तिशोधन है।",
+   "vyakhya_hi": "नारिकेलोदक के गुण — शीत होकर भी दीपन, यह विशेषता याद रखें।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 19; GRETIL Das–Emmerick 5.19",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "नारिकेलोदकं स्निग्धं स्वादु वृष्यं हिमं लघु तृष्णापित्तानिलहरं दीपनं वस्तिशोधनम्",
+   "anvaya_sa": "नारिकेलोदकं स्निग्धं स्वादु वृष्यं हिमं लघु तृष्णापित्तानिलहरं दीपनं वस्तिशोधनं (च)",
+   "shabdartha": [
+    {
+     "pada": "नारिकेलोदकम्",
+     "artha_hi": "नारियल पानी"
+    },
+    {
+     "pada": "वृष्यम्",
+     "artha_hi": "शुक्रवर्धक"
+    },
+    {
+     "pada": "हिमम्",
+     "artha_hi": "शीतल"
+    },
+    {
+     "pada": "अनिल",
+     "artha_hi": "वात"
+    }
+   ],
+   "bhavartha_hi": "नारियल पानी शीतल होकर भी दीपन और वस्तिशोधक है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "नारिकेलोदक के गुण प्रायः MCQ में।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "नारियल पानी में पोटैशियम और इलेक्ट्रोलाइट होते हैं — हल्के निर्जलीकरण में उपयोगी; वृक्क-रोग (hyperkalaemia) में सावधानी।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.20",
+   "label": "20",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "वर्षासु दिव्यनादेये परं तोये वरावरे । स्वादुपाकरसं स्निग्धमोजस्यं धातुवर्धनम् ॥ २० ॥",
+   "anuvad_hi": "वर्षा में दिव्य और नादेय [नदी] जल क्रमशः श्रेष्ठ और अवर हैं। [दूध] मधुर विपाक और रस वाला, स्निग्ध, ओजस्य, धातुवर्धक —",
+   "vyakhya_hi": "वर्षा में आकाश-जल श्रेष्ठ, नदी-जल हीन। यहीं से क्षीरवर्ग आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 20; GRETIL Das–Emmerick 5.20",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.21",
+   "label": "21",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "वातपित्तहरं वृष्यं श्लेष्मलं गुरु शीतलम् । प्रायः पयोऽत्र गव्यं तु जीवनीयं रसायनम् ॥ २१ ॥",
+   "anuvad_hi": "— वात-पित्त हरने वाला, वृष्य, कफकारक, गुरु और शीतल [होता है] — यह प्रायः दूध [का सामान्य गुण] है; इनमें गाय का दूध जीवनीय और रसायन है।",
+   "vyakhya_hi": "क्षीर के सामान्य गुण और गव्य क्षीर की श्रेष्ठता — 'जीवनीयं रसायनम्'।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 21; GRETIL Das–Emmerick 5.21",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "वातपित्तहरं वृष्यं श्लेष्मलं गुरु शीतलम् प्रायः पयः अत्र गव्यं तु जीवनीयं रसायनम्",
+   "anvaya_sa": "अत्र पयः प्रायः वातपित्तहरं वृष्यं श्लेष्मलं गुरु शीतलं (च); गव्यं तु जीवनीयं रसायनम्",
+   "shabdartha": [
+    {
+     "pada": "पयः",
+     "artha_hi": "दूध"
+    },
+    {
+     "pada": "श्लेष्मलम्",
+     "artha_hi": "कफ बढ़ाने वाला"
+    },
+    {
+     "pada": "गव्यम्",
+     "artha_hi": "गाय का"
+    },
+    {
+     "pada": "जीवनीयम्",
+     "artha_hi": "जीवनशक्ति देने वाला"
+    },
+    {
+     "pada": "रसायनम्",
+     "artha_hi": "जरा-व्याधि नाशक"
+    }
+   ],
+   "bhavartha_hi": "दूध सामान्यतः वात-पित्तहर, कफकर, गुरु, शीतल है; गोदुग्ध जीवनीय और रसायन है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "क्षीर के सामान्य गुण + 'गव्यं जीवनीयं रसायनम्' — long answer की भूमिका।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दूध प्रोटीन, कैल्शियम और ऊर्जा का स्रोत है; lactose intolerance और कफ-प्रधान व्यक्तियों में गुरुता का अनुभव होता है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.22",
+   "label": "22",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "क्षतक्षीणहितं मेध्यं बल्यं स्तन्यकरं सरम् । श्रमभ्रममदालक्ष्मीश्वासकासातितृट्क्षुधः ॥ २२ ॥",
+   "anuvad_hi": "[गव्य क्षीर] क्षत-क्षीण के लिए हित, मेध्य, बल्य, स्तन्यवर्धक और सर है; श्रम, भ्रम, मद, अलक्ष्मी, श्वास, कास, अतितृष्णा और अतिक्षुधा —",
+   "vyakhya_hi": "गोदुग्ध के कर्म — मेधा, बल और स्तन्य बढ़ाता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 22; GRETIL Das–Emmerick 5.22",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.23",
+   "label": "23",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "जीर्णज्वरं मूत्रकृच्छ्रं रक्तपित्तं च नाशयेत् । हितमत्यग्न्यनिद्रेभ्यो गरीयो माहिषं हिमम् ॥ २३ ॥",
+   "anuvad_hi": "— जीर्णज्वर, मूत्रकृच्छ्र और रक्तपित्त को नष्ट करता है। भैंस का दूध अधिक गुरु और शीतल है, अत्यग्नि और अनिद्रा वालों के लिए हित है।",
+   "vyakhya_hi": "माहिष क्षीर — अत्यग्नि और अनिद्रा में उपयोगी।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 23; GRETIL Das–Emmerick 5.23",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.24",
+   "label": "24",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "अल्पाम्बुपानव्यायामकटुतिक्ताशनैर्लघु । आजं शोषज्वरश्वासरक्तपित्तातिसारजित् ॥ २४ ॥",
+   "anuvad_hi": "कम जल पीने, व्यायाम और कटु-तिक्त आहार के कारण बकरी का दूध लघु है; यह शोष, ज्वर, श्वास, रक्तपित्त और अतिसार को जीतता है।",
+   "vyakhya_hi": "आज क्षीर लघु क्यों — बकरी की जीवनशैली से; शोष व अतिसार में प्रमुख।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 24; GRETIL Das–Emmerick 5.24",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.25",
+   "label": "25",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "ईषद्रूक्षोष्णलवणमौष्ट्राकम्दीपनं लघु । शस्तं वातकफानाहकृमिशोफोदरार्शसाम् ॥ २५ ॥",
+   "anuvad_hi": "ऊँटनी का दूध थोड़ा रूक्ष, उष्ण, लवण, दीपन और लघु है; वात, कफ, आनाह, कृमि, शोफ, उदर और अर्श में प्रशस्त है।",
+   "vyakhya_hi": "औष्ट्र क्षीर — उदर रोग में विशेष उपयोगी।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 25; GRETIL Das–Emmerick 5.25",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.26",
+   "label": "26",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "मानुषं वातपित्तासृगभिघाताक्षिरोगजित् । तर्पणाश्च्योतनैर्नस्यैरहृद्यं तूष्णमाविकम् ॥ २६ ॥",
+   "anuvad_hi": "मानुष [स्त्री का] दूध वात, पित्त, रक्त, अभिघात और नेत्ररोगों को तर्पण, आश्च्योतन और नस्य के द्वारा जीतता है। भेड़ का दूध अहृद्य और उष्ण है —",
+   "vyakhya_hi": "स्तन्य का नेत्र में तर्पण/आश्च्योतन व नस्य रूप में प्रयोग।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 26; GRETIL Das–Emmerick 5.26",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.27",
+   "label": "27",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "वातव्याधिहरं हिध्माश्वासपित्तकफप्रदम् । हस्तिन्याः स्थैर्यकृद्बाढमुष्णं त्वैकशफं लघु ॥ २७ ॥",
+   "anuvad_hi": "— वातव्याधि को हरता है, [पर] हिध्मा, श्वास, पित्त और कफ उत्पन्न करता है। हथिनी का दूध अत्यधिक स्थिरता देता है; एक खुर वाले [घोड़ी आदि] का दूध उष्ण और लघु है —",
+   "vyakhya_hi": "आविक, हस्तिनी और ऐकशफ क्षीर के गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 27; GRETIL Das–Emmerick 5.27",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.28",
+   "label": "28",
+   "kind": "verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "शाखावातहरं साम्ललवणं जडताकरम् । पयोऽभिष्यन्दि गुर्वामं युक्त्या शृतमतोऽन्यथा ॥ २८ ॥",
+   "anuvad_hi": "— शाखागत वात को हरता है, थोड़ा अम्ल-लवण और जड़ता करने वाला है। कच्चा दूध अभिष्यन्दि और गुरु है; युक्ति से उबाला [दूध] इससे विपरीत [लघु] है।",
+   "vyakhya_hi": "आम क्षीर गुरु-अभिष्यन्दि, शृत क्षीर लघु — दूध उबालकर पीने का आधार।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 28; GRETIL Das–Emmerick 5.28",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.28-x1",
+   "label": "28+1ab",
+   "kind": "half_verse",
+   "section_hi": "क्षीरवर्ग — दुग्ध के सामान्य गुण और प्राणि-भेद",
+   "sanskrit": "विना तु वनितास्तन्यमाममेव हितं हि तत् ॥ २८+१अब् ॥",
+   "anuvad_hi": "परन्तु स्त्री का स्तन्य कच्चा ही हितकर है।",
+   "vyakhya_hi": "अर्धश्लोक — स्तन्य को उबालने का अपवाद।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 28+1ab; GRETIL Das–Emmerick 5.28+1ab",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.29",
+   "label": "29",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "भवेद्गरीयोऽतिशृतं धारोष्णममृतोपमम् । अम्लपाकरसं ग्राहि गुरूष्णं दधि वातजित् ॥ २९ ॥",
+   "anuvad_hi": "अति-उबाला [दूध] और गुरु हो जाता है; धारोष्ण [तुरन्त दुहा गरम] दूध अमृत के समान है। दही अम्ल विपाक और रस वाला, ग्राही, गुरु, उष्ण और वातजित् है —",
+   "vyakhya_hi": "धारोष्ण क्षीर अमृतोपम; यहाँ से दधि के गुण आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 29; GRETIL Das–Emmerick 5.29",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "भवेत् गरीयः अतिशृतं धारोष्णम् अमृतोपमम् अम्लपाकरसं ग्राहि गुरु उष्णं दधि वातजित्",
+   "anvaya_sa": "अतिशृतं (पयः) गरीयः भवेत्, धारोष्णम् अमृतोपमम्; दधि अम्लपाकरसं ग्राहि गुरु उष्णं वातजित् (च)",
+   "shabdartha": [
+    {
+     "pada": "अतिशृतम्",
+     "artha_hi": "बहुत अधिक उबाला"
+    },
+    {
+     "pada": "धारोष्णम्",
+     "artha_hi": "दुहने के तुरन्त बाद का गरम"
+    },
+    {
+     "pada": "ग्राहि",
+     "artha_hi": "मल बाँधने वाला"
+    },
+    {
+     "pada": "वातजित्",
+     "artha_hi": "वात को जीतने वाला"
+    }
+   ],
+   "bhavartha_hi": "अधिक उबाला दूध गुरु, धारोष्ण दूध अमृत; दही अम्ल, ग्राही, गुरु, उष्ण, वातघ्न।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दधि के गुण (२९-३०) और निषेध (३१-३३) एक इकाई में पढ़ें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दही probiotic (lactic acid bacteria) से भरपूर है; 'धारोष्ण' कच्चे दूध के संक्रमण-जोखिम को आज ध्यान में रखें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.30",
+   "label": "30",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "मेदःशुक्रबलश्लेष्मपित्तरक्ताग्निशोफकृत् । रोचिष्णु शस्तमरुचौ शीतके विषमज्वरे ॥ ३० ॥",
+   "anuvad_hi": "— मेद, शुक्र, बल, कफ, पित्त, रक्त, अग्नि और शोफ बढ़ाता है; रुचिकर है; अरुचि, शीतक [शीतपूर्व] विषमज्वर —",
+   "vyakhya_hi": "दधि बृंहण है पर पित्त-रक्त-शोफ भी बढ़ाता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 30; GRETIL Das–Emmerick 5.30",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.31",
+   "label": "31",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "पीनसे मूत्रकृच्छ्रे च रूक्षं तु ग्रहणीगदे । नैवाद्यान्निशि नैवोष्णं वसन्तोष्णशरत्सु न ॥ ३१ ॥",
+   "anuvad_hi": "— पीनस और मूत्रकृच्छ्र में प्रशस्त है; और रूक्ष [मक्खन निकाला दही] ग्रहणी रोग में। [दही] रात में न खाएँ, गरम करके न खाएँ, वसन्त, ग्रीष्म और शरद् में न खाएँ —",
+   "vyakhya_hi": "दधि-सेवन निषेध (भाग १): रात्रि, उष्ण, वसन्त-ग्रीष्म-शरद्।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 31; GRETIL Das–Emmerick 5.31",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "पीनसे मूत्रकृच्छ्रे च रूक्षं तु ग्रहणीगदे न एव अद्यात् निशि न एव उष्णं वसन्त उष्ण शरत्सु न",
+   "anvaya_sa": "(दधि) पीनसे मूत्रकृच्छ्रे च (शस्तम्), रूक्षं तु ग्रहणीगदे; (दधि) निशि न एव अद्यात्, न एव उष्णं, न वसन्तोष्णशरत्सु",
+   "shabdartha": [
+    {
+     "pada": "रूक्षम्",
+     "artha_hi": "मक्खन निकाला हुआ"
+    },
+    {
+     "pada": "ग्रहणीगद",
+     "artha_hi": "ग्रहणी रोग"
+    },
+    {
+     "pada": "निशि",
+     "artha_hi": "रात में"
+    },
+    {
+     "pada": "उष्ण",
+     "artha_hi": "ग्रीष्म ऋतु / गरम किया"
+    }
+   ],
+   "bhavartha_hi": "दही रात में, गरम करके, और वसन्त-ग्रीष्म-शरद् में न खाएँ।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दधि-सेवन विधि का सर्वाधिक पूछा गया श्लोक (चरक सू. ७/६१-६२ से तुलना करें)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "रात में दही से कुछ लोगों में अम्लता/कफ-वृद्धि का अनुभव; ग्रहणी (IBS-जैसी अवस्था) में तक्र/रूक्ष दधि अधिक सह्य।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.32",
+   "label": "32",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "नामुद्गसूपं नाक्षौद्रं तन्नाघृतसितोपलम् । न चानामलकं नापि नित्यं नो मन्दमन्यथा ॥ ३२ ॥",
+   "anuvad_hi": "— न मूँग के यूष के बिना, न मधु के बिना, न घृत और मिश्री के बिना, न आँवले के बिना, न नित्य, न अधजमा (मन्द) — अन्यथा [दही] —",
+   "vyakhya_hi": "दधि-सेवन नियम (भाग २): मुद्गसूप, मधु, घृत, सिता, आमलक में से किसी के साथ, नित्य नहीं, पूरा जमा हुआ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 32; GRETIL Das–Emmerick 5.32",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "न अमुद्गसूपं न अक्षौद्रं तत् न अघृतसितोपलम् न च अनामलकं न अपि नित्यं नो मन्दम् अन्यथा",
+   "anvaya_sa": "तत् (दधि) अमुद्गसूपं न, अक्षौद्रं न, अघृतसितोपलं न, अनामलकं च न, नित्यं न अपि, मन्दं नो (अद्यात्); अन्यथा (ज्वरादीन् करोति)",
+   "shabdartha": [
+    {
+     "pada": "मुद्गसूप",
+     "artha_hi": "मूँग का यूष"
+    },
+    {
+     "pada": "क्षौद्र",
+     "artha_hi": "मधु"
+    },
+    {
+     "pada": "सितोपल",
+     "artha_hi": "मिश्री"
+    },
+    {
+     "pada": "आमलक",
+     "artha_hi": "आँवला"
+    },
+    {
+     "pada": "मन्दम्",
+     "artha_hi": "अधजमा दही"
+    }
+   ],
+   "bhavartha_hi": "दही मूँग-यूष, मधु, घी-मिश्री या आँवले के साथ ही, नित्य नहीं और पूरा जमा हुआ खाएँ।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दधि के छह सहयोगी/नियम — 'न अमुद्गसूपम्…' क्रम से याद करें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अधजमा दही में lactic fermentation पूरा नहीं होता; संतुलित संयोग से अम्लता घटती है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.33",
+   "label": "33",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "ज्वरासृक्पित्तवीसर्पकुष्ठपाण्डुभ्रमप्रदम् । तक्रं लघु कषायाम्लं दीपनं कफवातजित् ॥ ३३ ॥",
+   "anuvad_hi": "— ज्वर, रक्तपित्त, विसर्प, कुष्ठ, पाण्डु और भ्रम देता है। तक्र लघु, कषाय-अम्ल, दीपन और कफ-वात को जीतने वाला है —",
+   "vyakhya_hi": "नियम तोड़ने पर दधि के दुष्परिणाम; तक्र के गुण आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 33; GRETIL Das–Emmerick 5.33",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "ज्वर असृक्पित्त वीसर्प कुष्ठ पाण्डु भ्रम प्रदम् तक्रं लघु कषाय अम्लं दीपनं कफवातजित्",
+   "anvaya_sa": "(अन्यथा दधि) ज्वरासृक्पित्तवीसर्पकुष्ठपाण्डुभ्रमप्रदम्; तक्रं लघु कषायाम्लं दीपनं कफवातजित्",
+   "shabdartha": [
+    {
+     "pada": "असृक्पित्त",
+     "artha_hi": "रक्तपित्त"
+    },
+    {
+     "pada": "वीसर्प",
+     "artha_hi": "फैलने वाला त्वक् रोग"
+    },
+    {
+     "pada": "तक्रम्",
+     "artha_hi": "मट्ठा"
+    },
+    {
+     "pada": "कफवातजित्",
+     "artha_hi": "कफ-वात को जीतने वाला"
+    }
+   ],
+   "bhavartha_hi": "विधि-विरुद्ध दही ज्वर-रक्तपित्त आदि करता है; तक्र लघु, कषाय-अम्ल, दीपन और कफ-वातघ्न है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "तक्र के गुण (३३-३४) — ग्रहणी और अर्श में तक्र की प्रधानता।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "मट्ठा कम वसा वाला probiotic पेय है; IBS/दस्त की कुछ अवस्थाओं में सह्य।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.34",
+   "label": "34",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "शोफोदरार्शोग्रहणीदोषमूत्रग्रहारुचीः । प्लीहगुल्मघृतव्यापद्गरपाण्ड्वामयाञ्जयेत् ॥ ३४ ॥",
+   "anuvad_hi": "— शोफ, उदर, अर्श, ग्रहणीदोष, मूत्रग्रह, अरुचि, प्लीहा, गुल्म, घृतव्यापद्, गरविष और पाण्डु रोगों को जीतता है।",
+   "vyakhya_hi": "तक्र के रोगहर प्रयोग — ग्रहणी और अर्श में प्रमुख।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 34; GRETIL Das–Emmerick 5.34",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.35",
+   "label": "35",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "तद्वन्मस्तु सरं स्रोतःशोधि विष्टम्भजिल्लघु । नवनीतं नवं वृष्यं शीतं वर्णबलाग्निकृत् ॥ ३५ ॥",
+   "anuvad_hi": "उसी प्रकार मस्तु [दही का पानी] सर, स्रोतःशोधक, विष्टम्भ को जीतने वाला और लघु है। ताज़ा नवनीत वृष्य, शीतल, वर्ण-बल-अग्निवर्धक —",
+   "vyakhya_hi": "मस्तु और नवनीत के गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 35; GRETIL Das–Emmerick 5.35",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.36",
+   "label": "36",
+   "kind": "verse",
+   "section_hi": "दधि, तक्र, मस्तु और नवनीत",
+   "sanskrit": "संग्राहि वातपित्तासृक्क्षयार्शोऽर्दितकासजित् । क्षीरोद्भवं तु संग्राहि रक्तपित्ताक्षिरोगजित् ॥ ३६ ॥",
+   "anuvad_hi": "— संग्राही है, वात, पित्त, रक्त, क्षय, अर्श, अर्दित और कास को जीतता है। दूध से निकला नवनीत संग्राही है, रक्तपित्त और नेत्ररोगों को जीतता है।",
+   "vyakhya_hi": "दधिज और क्षीरज नवनीत का भेद।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 36; GRETIL Das–Emmerick 5.36",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.37",
+   "label": "37",
+   "kind": "verse",
+   "section_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "sanskrit": "शस्तं धीस्मृतिमेधाग्निबलायुःशुक्रचक्षुषाम् । बालवृद्धप्रजाकान्तिसौकुमार्यस्वरार्थिनाम् ॥ ३७ ॥",
+   "anuvad_hi": "[घृत] बुद्धि, स्मृति, मेधा, अग्नि, बल, आयु, शुक्र और चक्षु के लिए प्रशस्त है; बालक, वृद्ध, संतान, कान्ति, सौकुमार्य और स्वर चाहने वालों के लिए —",
+   "vyakhya_hi": "घृत के कर्म — धी-धृति-स्मृति, अग्नि और चक्षु।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 37; GRETIL Das–Emmerick 5.37",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.38",
+   "label": "38",
+   "kind": "verse",
+   "section_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "sanskrit": "क्षतक्षीणपरीसर्पशस्त्राग्निग्लपितात्मनाम् । वातपित्तविषोन्मादशोषालक्ष्मीज्वरापहम् ॥ ३८ ॥",
+   "anuvad_hi": "— क्षत-क्षीण, परिसर्प, शस्त्र और अग्नि से पीड़ित शरीर वालों के लिए; वात, पित्त, विष, उन्माद, शोष, अलक्ष्मी और ज्वर को दूर करता है।",
+   "vyakhya_hi": "घृत के रोगहर प्रयोग।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 38; GRETIL Das–Emmerick 5.38",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.39",
+   "label": "39",
+   "kind": "verse",
+   "section_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "sanskrit": "स्नेहानामुत्तमं शीतं वयसः स्थापनं परम् । सहस्रवीर्यं विधिभिर्घृतं कर्मसहस्रकृत् ॥ ३९ ॥",
+   "anuvad_hi": "[घृत] स्नेहों में उत्तम, शीतल और वयःस्थापन में श्रेष्ठ है; विधि से संस्कार करने पर सहस्र-वीर्य होकर सहस्र कर्म करता है।",
+   "vyakhya_hi": "'योगवाही' घृत — संस्कारानुवर्तन; स्नेहों में उत्तम।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 39; GRETIL Das–Emmerick 5.39",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "स्नेहानाम् उत्तमं शीतं वयसः स्थापनं परम् सहस्रवीर्यं विधिभिः घृतं कर्मसहस्रकृत्",
+   "anvaya_sa": "घृतं स्नेहानाम् उत्तमं शीतं वयसः परं स्थापनं, विधिभिः सहस्रवीर्यं कर्मसहस्रकृत् (च भवति)",
+   "shabdartha": [
+    {
+     "pada": "स्नेहानाम्",
+     "artha_hi": "स्नेह द्रव्यों में"
+    },
+    {
+     "pada": "वयसः स्थापनम्",
+     "artha_hi": "यौवन को स्थिर रखने वाला"
+    },
+    {
+     "pada": "सहस्रवीर्यम्",
+     "artha_hi": "हज़ार गुण वाला"
+    },
+    {
+     "pada": "विधिभिः",
+     "artha_hi": "संस्कार-विधियों से"
+    }
+   ],
+   "bhavartha_hi": "घृत स्नेहों में श्रेष्ठ, वयःस्थापक है और संस्कार से हज़ारों कर्म करता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'संस्कारस्यानुवर्तनम्' — घृत के योगवाही गुण पर short note।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "घी वसा-घुलनशील औषध-अंशों का वाहक (lipid vehicle) बनता है; हृदय-रोग/उच्च कोलेस्ट्रॉल में मात्रा सीमित रखें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.40",
+   "label": "40",
+   "kind": "verse",
+   "section_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "sanskrit": "मदापस्मारमूर्छायशिरःकर्णाक्षियोनिजान् । पुराणं जयति व्याधीन्व्रणशोधनरोपणम् ॥ ४० ॥",
+   "anuvad_hi": "पुराण घृत मद, अपस्मार, मूर्छा, शिर-कर्ण-नेत्र-योनि के रोगों को जीतता है; व्रण का शोधन और रोपण करता है।",
+   "vyakhya_hi": "पुराण घृत — अपस्मार, मूर्छा, उन्माद में; व्रणशोधन-रोपण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 40; GRETIL Das–Emmerick 5.40",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "मद अपस्मार मूर्छाय शिरः कर्ण अक्षि योनिजान् पुराणं जयति व्याधीन् व्रणशोधनरोपणम्",
+   "anvaya_sa": "पुराणं (घृतं) मदापस्मारमूर्छायशिरःकर्णाक्षियोनिजान् व्याधीन् जयति, व्रणशोधनरोपणं (च)",
+   "shabdartha": [
+    {
+     "pada": "पुराणम्",
+     "artha_hi": "पुराना (घृत)"
+    },
+    {
+     "pada": "अपस्मार",
+     "artha_hi": "मिर्गी"
+    },
+    {
+     "pada": "योनिज",
+     "artha_hi": "योनि-रोग"
+    },
+    {
+     "pada": "व्रणशोधनरोपणम्",
+     "artha_hi": "घाव को शुद्ध और भरने वाला"
+    }
+   ],
+   "bhavartha_hi": "पुराण घृत अपस्मार, मूर्छा, मद और शिर-कर्ण-नेत्र-योनि रोगों में तथा व्रण में उपयोगी है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पुराण घृत — short answer (परिभाषा और प्रयोग)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अपस्मार (epilepsy) में आधुनिक anti-epileptic उपचार अनिवार्य है; शास्त्रीय कथन को अध्ययन-संदर्भ में ही पढ़ें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.41",
+   "label": "41",
+   "kind": "verse",
+   "section_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "sanskrit": "बल्याः किलाटपीयूषकूर्चिकामोरणादयः । शुक्रनिद्राकफकरा विष्टम्भिगुरुदोषलाः ॥ ४१ ॥",
+   "anuvad_hi": "किलाट, पीयूष, कूर्चिका, मोरण आदि बल्य हैं; ये शुक्र, निद्रा और कफ बढ़ाते हैं, विष्टम्भी, गुरु और दोषकारक हैं।",
+   "vyakhya_hi": "क्षीरविकार (फटा दूध, खीस आदि) बल्य पर गुरु।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 41; GRETIL Das–Emmerick 5.41",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.42",
+   "label": "42",
+   "kind": "verse",
+   "section_hi": "घृत, क्षीरविकार और क्षीरवर्ग-निष्कर्ष",
+   "sanskrit": "गव्ये क्षीरघृते श्रेष्ठे निन्दिते चाविसंभवे । इक्षोः सरो गुरुः स्निग्धो बृंहणः कफमूत्रकृत् ॥ ४२ ॥",
+   "anuvad_hi": "गाय के दूध और घी श्रेष्ठ हैं, भेड़ के निन्दित हैं। इक्षु [ईख] का रस सर, गुरु, स्निग्ध, बृंहण, कफ और मूत्र बढ़ाने वाला —",
+   "vyakhya_hi": "क्षीरवर्ग का निष्कर्ष; इक्षुवर्ग आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 42; GRETIL Das–Emmerick 5.42",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.43",
+   "label": "43",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "वृष्यः शीतोऽस्रपित्तघ्नः स्वादुपाकरसो रसः । सोऽग्रे सलवणो दन्तपीडितः शर्करासमः ॥ ४३ ॥",
+   "anuvad_hi": "— वृष्य, शीतल, रक्तपित्तनाशक, मधुर विपाक और रस वाला है। वह अग्रभाग में सलवण होता है; दाँतों से पीड़ित [चूसा] रस शर्करा के समान है।",
+   "vyakhya_hi": "दन्तपीडित इक्षुरस सर्वोत्तम।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 43; GRETIL Das–Emmerick 5.43",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.44",
+   "label": "44",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "मूलाग्रजन्तुजग्धादिपीडनान्मलसंकरात् । किञ्चित्कालं विधृत्या च विकृतिं याति यान्त्रिकः ॥ ४४ ॥",
+   "anuvad_hi": "मूल, अग्र और कीड़ों से खाए भाग आदि को पेरने से, मल के मिलने से और कुछ समय रखने से यन्त्र [कोल्हू] से निकाला रस विकृत हो जाता है —",
+   "vyakhya_hi": "यान्त्रिक इक्षुरस क्यों हीन।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 44; GRETIL Das–Emmerick 5.44",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.45",
+   "label": "45",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "विदाही गुरुविष्टम्भी तेनासौ तत्र पौण्ड्रकः । शैत्यप्रसादमाधुर्यैर्वरस्तमनु वांशिकः ॥ ४५ ॥",
+   "anuvad_hi": "— इससे वह विदाही, गुरु और विष्टम्भी होता है। इनमें पौण्ड्रक [ईख] शीतलता, प्रसन्नता और मधुरता से श्रेष्ठ है; उसके बाद वांशिक —",
+   "vyakhya_hi": "इक्षु के भेद — पौण्ड्रक श्रेष्ठ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 45; GRETIL Das–Emmerick 5.45",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.46",
+   "label": "46",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "शतपर्वककान्तारनैपालाद्यास्ततः क्रमात् । सक्षाराः सकषायाश्च सोष्णाः किञ्चिद्विदाहिनः ॥ ४६ ॥",
+   "anuvad_hi": "— फिर शतपर्वक, कान्तार, नैपाल आदि क्रमशः [हीन हैं], क्षार-कषाय युक्त, उष्ण और कुछ विदाही।",
+   "vyakhya_hi": "अन्य इक्षु-जातियाँ उत्तरोत्तर हीन।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 46; GRETIL Das–Emmerick 5.46",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.47",
+   "label": "47",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "फाणितं गुर्वभिष्यन्दि चयकृन्मूत्रशोधनम् । नातिश्लेष्मकरो धौतः सृष्टमूत्रशकृद्गुडः ॥ ४७ ॥",
+   "anuvad_hi": "फाणित गुरु, अभिष्यन्दि, [दोष-]चयकारक और मूत्रशोधक है। धौत [शुद्ध] गुड़ अधिक कफ नहीं करता, मूत्र-मल प्रवर्तक है।",
+   "vyakhya_hi": "फाणित (राब) और शुद्ध गुड़।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 47; GRETIL Das–Emmerick 5.47",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.48",
+   "label": "48",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "प्रभूतकृमिमज्जासृङ्मेदोमांसकफोऽपरः । हृद्यः पुराणः पथ्यश्च नवः श्लेष्माग्निसादकृत् ॥ ४८ ॥",
+   "anuvad_hi": "दूसरा [अशुद्ध गुड़] अधिक कृमि, मज्जा, रक्त, मेद, मांस और कफ बढ़ाता है। पुराना गुड़ हृद्य और पथ्य है; नया कफ और अग्निमान्द्य करता है।",
+   "vyakhya_hi": "पुराण गुड़ पथ्य, नवीन गुड़ कफकर।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 48; GRETIL Das–Emmerick 5.48",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.49",
+   "label": "49",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "वृष्याः क्षीणक्षतहिता रक्तपित्तानिलापहाः । मत्स्यण्डिकाखण्डसिताः क्रमेण गुणवत्तमाः ॥ ४९ ॥",
+   "anuvad_hi": "मत्स्यण्डिका, खण्ड और सिता क्रमशः अधिक गुणवान हैं; ये वृष्य, क्षीण-क्षत के लिए हित और रक्तपित्त-वात को दूर करने वाली हैं।",
+   "vyakhya_hi": "शर्करा-भेद: मत्स्यण्डिका < खण्ड < सिता।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 49; GRETIL Das–Emmerick 5.49",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.50",
+   "label": "50",
+   "kind": "verse",
+   "section_hi": "इक्षुवर्ग — इक्षुरस, गुड़ और शर्करा",
+   "sanskrit": "तद्गुणा तिक्तमधुरा कषाया यासशर्करा । दाहतृट्छर्दिमूर्छासृक्पित्तघ्न्यः सर्वशर्कराः ॥ ५० ॥",
+   "anuvad_hi": "यास-शर्करा उन्हीं गुणों वाली, तिक्त-मधुर और कषाय है। सभी शर्कराएँ दाह, तृष्णा, छर्दि, मूर्छा और रक्तपित्त को दूर करती हैं।",
+   "vyakhya_hi": "सभी शर्कराओं का सामान्य कर्म — पित्तशामक।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 50; GRETIL Das–Emmerick 5.50",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.51",
+   "label": "51",
+   "kind": "verse",
+   "section_hi": "मधुवर्ग — मधु के गुण और उष्ण-मधु निषेध",
+   "sanskrit": "शर्करेक्षुविकाराणां फाणितं च वरावरे । चक्षुष्यं छेदि तृट्श्लेष्मविषहिध्मास्रपित्तनुत् ॥ ५१ ॥",
+   "anuvad_hi": "इक्षु-विकारों में शर्करा श्रेष्ठ और फाणित अवर है। [मधु] चक्षुष्य, छेदी, तृष्णा, कफ, विष, हिध्मा और रक्तपित्त को दूर करने वाला —",
+   "vyakhya_hi": "इक्षुविकारों का निष्कर्ष; मधु के गुण आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 51; GRETIL Das–Emmerick 5.51",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.52",
+   "label": "52",
+   "kind": "verse",
+   "section_hi": "मधुवर्ग — मधु के गुण और उष्ण-मधु निषेध",
+   "sanskrit": "मेहकुष्ठकृमिच्छर्दिश्वासकासातिसारजित् । व्रणशोधनसंधानरोपणं वातलं मधु ॥ ५२ ॥",
+   "anuvad_hi": "— प्रमेह, कुष्ठ, कृमि, छर्दि, श्वास, कास और अतिसार को जीतने वाला, व्रण का शोधन, सन्धान और रोपण करने वाला तथा वातल है — [यह] मधु है।",
+   "vyakhya_hi": "मधु के कर्म — व्रण के तीनों कर्म (शोधन, सन्धान, रोपण) एक ही द्रव्य में।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 52; GRETIL Das–Emmerick 5.52",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "मेह कुष्ठ कृमि छर्दि श्वास कास अतिसार जित् व्रणशोधनसंधानरोपणं वातलं मधु",
+   "anvaya_sa": "मधु मेहकुष्ठकृमिच्छर्दिश्वासकासातिसारजित् व्रणशोधनसंधानरोपणं वातलं (च)",
+   "shabdartha": [
+    {
+     "pada": "मेह",
+     "artha_hi": "प्रमेह"
+    },
+    {
+     "pada": "व्रणशोधन",
+     "artha_hi": "घाव की शुद्धि"
+    },
+    {
+     "pada": "संधान",
+     "artha_hi": "जोड़ना"
+    },
+    {
+     "pada": "रोपण",
+     "artha_hi": "घाव भरना"
+    },
+    {
+     "pada": "वातलम्",
+     "artha_hi": "वात बढ़ाने वाला"
+    }
+   ],
+   "bhavartha_hi": "मधु प्रमेह, कुष्ठ, कृमि आदि को जीतता और व्रण का शोधन-संधान-रोपण करता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "मधु के गुण — 'योगवाहि' और व्रण के तीन कर्म।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "शहद में antibacterial गुण हैं; medical-grade honey घाव-ड्रेसिंग में प्रयुक्त होता है। मधुमेह में शहद भी रक्त-शर्करा बढ़ाता है — 'मेहजित्' को आधुनिक मधुमेह-आहार सलाह न मानें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.53",
+   "label": "53",
+   "kind": "verse",
+   "section_hi": "मधुवर्ग — मधु के गुण और उष्ण-मधु निषेध",
+   "sanskrit": "रूक्षं कषायमधुरं तत्तुल्या मधुशर्करा । उष्णमुष्णार्तमुष्णे च युक्तं चोष्णैर्निहन्ति तत् ॥ ५३ ॥",
+   "anuvad_hi": "[मधु] रूक्ष, कषाय-मधुर है; मधुशर्करा उसी के समान है। उष्ण [मधु], उष्ण से पीड़ित [व्यक्ति] को, उष्ण [काल] में या उष्ण द्रव्यों के साथ मिलाया गया — वह [व्यक्ति को] मार डालता है।",
+   "vyakhya_hi": "उष्ण मधु निषेध — चार प्रकार से 'उष्ण' का संयोग घातक।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 53; GRETIL Das–Emmerick 5.53",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "रूक्षं कषायमधुरं तत्तुल्या मधुशर्करा उष्णम् उष्णार्तम् उष्णे च युक्तं च उष्णैः निहन्ति तत्",
+   "anvaya_sa": "(मधु) रूक्षं कषायमधुरं, मधुशर्करा तत्तुल्या; उष्णम्, उष्णार्तम्, उष्णे, उष्णैः युक्तं च तत् (मधु) निहन्ति",
+   "shabdartha": [
+    {
+     "pada": "मधुशर्करा",
+     "artha_hi": "शहद से बनी शर्करा"
+    },
+    {
+     "pada": "उष्णम्",
+     "artha_hi": "गरम किया"
+    },
+    {
+     "pada": "उष्णार्तम्",
+     "artha_hi": "गर्मी से पीड़ित व्यक्ति को"
+    },
+    {
+     "pada": "उष्णे",
+     "artha_hi": "ग्रीष्म में"
+    },
+    {
+     "pada": "निहन्ति",
+     "artha_hi": "मारता है"
+    }
+   ],
+   "bhavartha_hi": "गरम किया मधु, गर्मी-पीड़ित को, ग्रीष्म में या उष्ण द्रव्यों के साथ — घातक है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "उष्ण मधु निषेध — 'चतुर्विध उष्ण' (PYQ बहुत बार)। अपवाद श्लोक ५४।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "गरम करने पर शहद में HMF बनता है और enzymes नष्ट होते हैं; 'घातक' का शास्त्रीय कथन विषवत् अहित का संकेत है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.53-x1",
+   "label": "53.1+1",
+   "kind": "supplementary",
+   "section_hi": "मधुवर्ग — मधु के गुण और उष्ण-मधु निषेध",
+   "sanskrit": "यक्ष्मार्शोऽर्दितपित्तासृङ्नाशनं ग्राहि दीपनम् ॥ ५३.१+१ ॥",
+   "anuvad_hi": "[मधु] यक्ष्मा, अर्श, अर्दित और रक्तपित्त को नष्ट करता है, ग्राही और दीपन है।",
+   "vyakhya_hi": "अतिरिक्त पाठ — मधु के और गुण (Das–Emmerick ५३.१+१)।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 53.1+1; GRETIL Das–Emmerick 5.53.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.54",
+   "label": "54",
+   "kind": "verse",
+   "section_hi": "मधुवर्ग — मधु के गुण और उष्ण-मधु निषेध",
+   "sanskrit": "प्रच्छर्दने निरूहे च मधूष्णं न निवार्यते । अलब्धपाकमाश्वेव तयोर्यस्मान्निवर्तते ॥ ५४ ॥",
+   "anuvad_hi": "वमन और निरूह में उष्ण मधु वर्जित नहीं है, क्योंकि पाक प्राप्त किए बिना ही वह उन दोनों में शीघ्र बाहर निकल जाता है।",
+   "vyakhya_hi": "उष्ण मधु निषेध का अपवाद — वमन व निरूह बस्ति।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 54; GRETIL Das–Emmerick 5.54",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "प्रच्छर्दने निरूहे च मधु उष्णं न निवार्यते अलब्धपाकम् आशु एव तयोः यस्मात् निवर्तते",
+   "anvaya_sa": "प्रच्छर्दने निरूहे च उष्णं मधु न निवार्यते, यस्मात् (तत्) तयोः अलब्धपाकम् आशु एव निवर्तते",
+   "shabdartha": [
+    {
+     "pada": "प्रच्छर्दन",
+     "artha_hi": "वमन"
+    },
+    {
+     "pada": "निरूह",
+     "artha_hi": "आस्थापन बस्ति"
+    },
+    {
+     "pada": "अलब्धपाकम्",
+     "artha_hi": "पचने से पहले ही"
+    },
+    {
+     "pada": "निवर्तते",
+     "artha_hi": "बाहर निकल जाता है"
+    }
+   ],
+   "bhavartha_hi": "वमन और निरूह बस्ति में उष्ण मधु निषिद्ध नहीं, क्योंकि वह बिना पचे शीघ्र निकल जाता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "उष्ण मधु निषेध का अपवाद — कारण सहित लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "शोधन-कर्म चिकित्सकीय प्रक्रिया है; योग्य वैद्य की देखरेख में ही।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.55",
+   "label": "55",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "तैलं स्वयोनिवत्तत्र मुख्यं तीक्ष्णं व्यवायि च । त्वग्दोषकृदचक्षुष्यं सूक्ष्मोष्णं कफकृन्न च ॥ ५५ ॥",
+   "anuvad_hi": "तैल अपनी योनि [उत्पत्ति-द्रव्य] के समान गुण वाला होता है; उनमें [तिल-तैल] मुख्य है — तीक्ष्ण, व्यवायी, त्वचा-दोष करने वाला, अचक्षुष्य, सूक्ष्म, उष्ण और कफ न बढ़ाने वाला।",
+   "vyakhya_hi": "'तैलं स्वयोनिवत्' — तैल अपने स्रोत-द्रव्य के गुण ग्रहण करता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 55; GRETIL Das–Emmerick 5.55",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.56",
+   "label": "56",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "कृशानां बृंहणायालं स्थूलानां कर्शनाय च । बद्धविट्कं कृमिघ्नं च संस्कारात्सर्वरोगजित् ॥ ५६ ॥",
+   "anuvad_hi": "[तिल-तैल] कृशों के बृंहण और स्थूलों के कर्शन में समर्थ है, मल को बाँधता है, कृमिघ्न है और संस्कार से सब रोगों को जीतता है।",
+   "vyakhya_hi": "तिलतैल का द्विविध कर्म — कृश में बृंहण, स्थूल में कर्शन।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 56; GRETIL Das–Emmerick 5.56",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "कृशानां बृंहणाय अलं स्थूलानां कर्शनाय च बद्धविट्कं कृमिघ्नं च संस्कारात् सर्वरोगजित्",
+   "anvaya_sa": "(तिलतैलं) कृशानां बृंहणाय स्थूलानां कर्शनाय च अलम्, बद्धविट्कं कृमिघ्नं च, संस्कारात् सर्वरोगजित्",
+   "shabdartha": [
+    {
+     "pada": "बृंहणाय",
+     "artha_hi": "पुष्टि के लिए"
+    },
+    {
+     "pada": "कर्शनाय",
+     "artha_hi": "कृश करने के लिए"
+    },
+    {
+     "pada": "अलम्",
+     "artha_hi": "समर्थ"
+    },
+    {
+     "pada": "बद्धविट्कम्",
+     "artha_hi": "मल बाँधने वाला"
+    },
+    {
+     "pada": "संस्कारात्",
+     "artha_hi": "औषध-संस्कार से"
+    }
+   ],
+   "bhavartha_hi": "तिल-तैल कृश को पुष्ट और स्थूल को कृश करता है, संस्कार से सर्वरोगहर बनता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "तैल का 'उभयकर्म' — परीक्षा में कारण सहित।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "तिल-तैल अभ्यङ्ग से त्वचा का barrier सुधरता है; तैल-संस्कार औषध-अंशों के वाहक के रूप में काम करता है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.57",
+   "label": "57",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "सतिक्तोषणमैरण्डं तैलं स्वादु सरं गुरु । वर्ध्मगुल्मानिलकफानुदरं विषमज्वरम् ॥ ५७ ॥",
+   "anuvad_hi": "एरण्ड तैल तिक्त-कटु युक्त, स्वादु, सर और गुरु है; वर्ध्म, गुल्म, वात-कफ, उदर, विषमज्वर —",
+   "vyakhya_hi": "एरण्ड तैल — सर (विरेचक) गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 57; GRETIL Das–Emmerick 5.57",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "सतिक्त ऊषणम् ऐरण्डं तैलं स्वादु सरं गुरु वर्ध्म गुल्म अनिल कफान् उदरं विषमज्वरम्",
+   "anvaya_sa": "ऐरण्डं तैलं सतिक्तोषणं स्वादु सरं गुरु (च), वर्ध्मगुल्मानिलकफान् उदरं विषमज्वरं (जयेत्)",
+   "shabdartha": [
+    {
+     "pada": "ऐरण्डम्",
+     "artha_hi": "एरण्ड का"
+    },
+    {
+     "pada": "सरम्",
+     "artha_hi": "विरेचक"
+    },
+    {
+     "pada": "वर्ध्म",
+     "artha_hi": "अण्डवृद्धि/हर्निया"
+    },
+    {
+     "pada": "गुल्म",
+     "artha_hi": "पेट की गाँठ"
+    },
+    {
+     "pada": "विषमज्वर",
+     "artha_hi": "अनियमित ज्वर"
+    }
+   ],
+   "bhavartha_hi": "एरण्ड तैल स्वादु, सर, गुरु है; वर्ध्म, गुल्म, वात-कफ, उदर और विषमज्वर में उपयोगी।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "एरण्ड तैल — विरेचन और वातव्याधि (आमवात) में प्रमुख।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "Castor oil का ricinoleic acid आँतों को उत्तेजित कर विरेचन करता है; गर्भावस्था में बिना परामर्श वर्जित।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.58",
+   "label": "58",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "रुक्शोफौ च कटीगुह्यकोष्ठपृष्ठाश्रयौ जयेत् । तीक्ष्णोष्णं पिच्छिलं विस्रं रक्तैरण्डोद्भवं त्वति ॥ ५८ ॥",
+   "anuvad_hi": "— और कटि, गुह्य, कोष्ठ और पीठ में स्थित पीड़ा और शोफ को जीतता है। लाल एरण्ड से उत्पन्न [तैल] अत्यधिक तीक्ष्ण, उष्ण, पिच्छिल और विस्र-गन्धी है।",
+   "vyakhya_hi": "रक्तैरण्ड तैल अधिक तीक्ष्ण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 58; GRETIL Das–Emmerick 5.58",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.59",
+   "label": "59",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "कटूष्णं सार्षपं तीक्ष्णं कफशुक्रानिलापहम् । लघु पित्तास्रकृत्कोठकुष्ठार्शोव्रणजन्तुजित् ॥ ५९ ॥",
+   "anuvad_hi": "सर्षप तैल कटु, उष्ण, तीक्ष्ण, कफ-शुक्र-वात को हरने वाला, लघु, पित्त-रक्त को दूषित करने वाला; कोठ, कुष्ठ, अर्श, व्रण और कृमि को जीतता है।",
+   "vyakhya_hi": "सार्षप तैल — कृमि और त्वक् रोग में।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 59; GRETIL Das–Emmerick 5.59",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.60",
+   "label": "60",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "आक्षं स्वादु हिमं केश्यं गुरु पित्तानिलापहम् । नात्युष्णं निम्बजं तिक्तं कृमिकुष्ठकफप्रणुत् ॥ ६० ॥",
+   "anuvad_hi": "आक्ष [बहेड़े का] तैल स्वादु, शीतल, केश्य, गुरु और पित्त-वात दूर करने वाला है। निम्ब का तैल अधिक उष्ण नहीं, तिक्त और कृमि-कुष्ठ-कफ को दूर करता है।",
+   "vyakhya_hi": "आक्ष तैल केश्य; निम्ब तैल कृमि-कुष्ठघ्न।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 60; GRETIL Das–Emmerick 5.60",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.61",
+   "label": "61",
+   "kind": "verse",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "उमाकुसुम्भजं चोष्णं त्वग्दोषकफपित्तकृत् । वसा मज्जा च वातघ्नौ बलपित्तकफप्रदौ ॥ ६१ ॥",
+   "anuvad_hi": "उमा [अलसी] और कुसुम्भ का तैल उष्ण, त्वचा-दोष, कफ और पित्त करने वाला है। वसा और मज्जा वातघ्न तथा बल, पित्त और कफ बढ़ाने वाली हैं।",
+   "vyakhya_hi": "अतसी-कुसुम्भ तैल; वसा-मज्जा का सामान्य कर्म।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 61; GRETIL Das–Emmerick 5.61",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.61-x1",
+   "label": "61.1+1",
+   "kind": "supplementary",
+   "section_hi": "तैलवर्ग — तिल, एरण्ड, सर्षप आदि तैल; वसा-मज्जा",
+   "sanskrit": "कषायतिक्तकटुकं कारञ्जं व्रणशोधनम् ॥ ६१.१+१ ॥",
+   "anuvad_hi": "करञ्ज तैल कषाय-तिक्त-कटु और व्रणशोधन है।",
+   "vyakhya_hi": "अतिरिक्त पाठ — करञ्ज तैल (Das–Emmerick ६१.१+१)।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 61.1+1; GRETIL Das–Emmerick 5.61.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.62",
+   "label": "62",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "मांसानुगस्वरूपौ च विद्यान्मेदोऽपि ताविव । दीपनं रोचनं मध्यं तीक्ष्णोष्णं तुष्टिपुष्टिदम् ॥ ६२ ॥",
+   "anuvad_hi": "[वसा-मज्जा] जिस प्राणी के मांस से हैं, उसी के स्वरूप वाली जानें; मेद को भी उन्हीं के समान। मद्य [साक्ष्य-पाठ 'मध्यं'; अर्थतः 'मद्यं'] दीपन, रोचन, तीक्ष्ण, उष्ण, तुष्टि-पुष्टि देने वाला —",
+   "vyakhya_hi": "वसा-मज्जा-मेद मांसानुग; यहाँ से मद्यवर्ग।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 62; GRETIL Das–Emmerick 5.62",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.63",
+   "label": "63",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "सस्वादुतिक्तकटुकमम्लपाकरसं सरम् । सकषायं स्वरारोग्यप्रतिभावर्णकृल्लघु ॥ ६३ ॥",
+   "anuvad_hi": "— स्वादु, तिक्त, कटु युक्त, अम्ल विपाक और रस वाला, सर, कषाय युक्त, स्वर, आरोग्य, प्रतिभा और वर्ण बढ़ाने वाला और लघु है —",
+   "vyakhya_hi": "मद्य के रस-विपाक — अम्ल प्रधान।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 63; GRETIL Das–Emmerick 5.63",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.64",
+   "label": "64",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "नष्टनिद्रातिनिद्रेभ्यो हितं पित्तास्रदूषणम् । कृशस्थूलहितं रूक्षं सूक्ष्मं स्रोतोविशोधनम् ॥ ६४ ॥",
+   "anuvad_hi": "— नष्टनिद्रा और अतिनिद्रा वालों के लिए हित, पित्त-रक्त को दूषित करने वाला, कृश और स्थूल दोनों के लिए हित, रूक्ष, सूक्ष्म और स्रोतों का शोधक है —",
+   "vyakhya_hi": "मद्य के उभयविध कर्म — अनिद्रा और अतिनिद्रा दोनों में।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 64; GRETIL Das–Emmerick 5.64",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.65",
+   "label": "65",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "वातश्लेष्महरं युक्त्या पीतं विषवदन्यथा । गुरु तद्दोषजननं नवं जीर्णमतोऽन्यथा ॥ ६५ ॥",
+   "anuvad_hi": "— युक्ति से पीया [मद्य] वात-कफ हरता है, अन्यथा विष के समान है। नया [मद्य] गुरु और दोषजनक है, पुराना इसके विपरीत।",
+   "vyakhya_hi": "'युक्त्या पीतम्' — मात्रा-युक्ति से ही मद्य औषध, अन्यथा विषवत्।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 65; GRETIL Das–Emmerick 5.65",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.65-x1",
+   "label": "65.1+1",
+   "kind": "supplementary",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "द्राक्षेक्षवः सखर्जूराः शालिपिष्टम्यवस्य च । पञ्च मद्याकाराः श्रेष्ठा द्राक्षा तेषां विशिष्यते ॥ ६५.१+१ ॥",
+   "anuvad_hi": "द्राक्षा, इक्षु, खर्जूर, शालि-पिष्ट और यव — ये पाँच मद्य के आकर [स्रोत] श्रेष्ठ हैं; उनमें द्राक्षा विशिष्ट है।",
+   "vyakhya_hi": "कुछ पाठों में मिलने वाला अतिरिक्त श्लोक।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 65.1+1; GRETIL Das–Emmerick 5.65.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.66",
+   "label": "66",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "पेयं नोष्णोपचारेण न विरिक्तक्षुधातुरैः । नात्यर्थतीक्ष्णमृद्वल्पसंभारं कलुषं न च ॥ ६६ ॥",
+   "anuvad_hi": "[मद्य] उष्ण उपचार के साथ न पिएँ, न विरेचन लिए हुए और भूख से पीड़ित व्यक्ति पिएँ; अति तीक्ष्ण, अति मृदु, अल्प संभार [द्रव्य] वाला और गंदला [मद्य] भी न पिएँ।",
+   "vyakhya_hi": "मद्यपान निषेध की परिस्थितियाँ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 66; GRETIL Das–Emmerick 5.66",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.67",
+   "label": "67",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "गुल्मोदरार्शोग्रहणीशोषहृत्स्नेहनी गुरुः । सुरानिलघ्नी मेदोऽसृक्स्तन्यमूत्रकफावहा ॥ ६७ ॥",
+   "anuvad_hi": "सुरा गुल्म, उदर, अर्श, ग्रहणी और शोष को हरती है, स्नेहन, गुरु, वातघ्न है और मेद, रक्त, स्तन्य, मूत्र और कफ बढ़ाती है।",
+   "vyakhya_hi": "सुरा के गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 67; GRETIL Das–Emmerick 5.67",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.68",
+   "label": "68",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "तद्गुणा वारुणी हृद्या लघुस्तीक्ष्णा निहन्ति च । शूलकासवमिश्वासविबन्धाध्मानपीनसान् ॥ ६८ ॥",
+   "anuvad_hi": "वारुणी उन्हीं गुणों वाली, हृद्य, लघु और तीक्ष्ण है; शूल, कास, वमन, श्वास, विबन्ध, आध्मान और पीनस को नष्ट करती है।",
+   "vyakhya_hi": "वारुणी — सुरा से लघु।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 68; GRETIL Das–Emmerick 5.68",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.69",
+   "label": "69",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "नातितीव्रमदा लघ्वी पथ्या वैभीतकी सुरा । व्रणे पाण्ड्वामये कुष्ठे न चात्यर्थं विरुध्यते ॥ ६९ ॥",
+   "anuvad_hi": "बिभीतक की सुरा अधिक तीव्र मद वाली नहीं, लघु और पथ्य है; व्रण, पाण्डु और कुष्ठ में बहुत विरोधी नहीं।",
+   "vyakhya_hi": "वैभीतकी सुरा — अपेक्षाकृत पथ्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 69; GRETIL Das–Emmerick 5.69",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.70",
+   "label": "70",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "विष्टम्भिनी यवसुरा गुर्वी रूक्षा त्रिदोषला । यथाद्रव्यगुणोऽरिष्टः सर्वमद्यगुणाधिकः ॥ ७० ॥",
+   "anuvad_hi": "यव की सुरा विष्टम्भी, गुरु, रूक्ष और त्रिदोषकारक है। अरिष्ट अपने द्रव्यों के गुण वाला और सब मद्यों के गुणों से अधिक है —",
+   "vyakhya_hi": "अरिष्ट — 'यथाद्रव्यगुण', मद्यों में श्रेष्ठ।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 70; GRETIL Das–Emmerick 5.70",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.71",
+   "label": "71",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "ग्रहणीपाण्डुकुष्ठार्शःशोफशोषोदरज्वरान् । हन्ति गुल्मकृमिप्लीह्नः कषायकटुवातलः ॥ ७१ ॥",
+   "anuvad_hi": "— ग्रहणी, पाण्डु, कुष्ठ, अर्श, शोफ, शोष, उदर, ज्वर, गुल्म, कृमि और प्लीहा को नष्ट करता है; कषाय, कटु और वातल है।",
+   "vyakhya_hi": "अरिष्ट के रोगहर प्रयोग।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 71; GRETIL Das–Emmerick 5.71",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.72",
+   "label": "72",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "मार्द्वीकं लेखनं हृद्यं नात्युष्णं मधुरं सरम् । अल्पपित्तानिलं पाण्डुमेहार्शःकृमिनाशनम् ॥ ७२ ॥",
+   "anuvad_hi": "मार्द्वीक [द्राक्षा का मद्य] लेखन, हृद्य, अधिक उष्ण नहीं, मधुर और सर है, थोड़ा पित्त-वात करता है, पाण्डु, प्रमेह, अर्श और कृमि नाशक है।",
+   "vyakhya_hi": "द्राक्षासव/मार्द्वीक के गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 72; GRETIL Das–Emmerick 5.72",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.73",
+   "label": "73",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "अस्मादल्पान्तरगुणं खार्जूरं वातलं गुरु । शार्करः सुरभिः स्वादुहृद्यो नातिमदो लघुः ॥ ७३ ॥",
+   "anuvad_hi": "इससे थोड़ा कम गुण वाला खार्जूर [मद्य] वातल और गुरु है। शार्कर [शर्करा का मद्य] सुगन्धित, स्वादु, हृद्य, अधिक मद न करने वाला और लघु है।",
+   "vyakhya_hi": "खार्जूर और शार्कर मद्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 73; GRETIL Das–Emmerick 5.73",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.74",
+   "label": "74",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "सृष्टमूत्रशकृद्वातो गौडस्तर्पणदीपनः । वातपित्तकरः सीधुः स्नेहश्लेष्मविकारहा ॥ ७४ ॥",
+   "anuvad_hi": "गौड [गुड़ का मद्य] मूत्र, मल और वात को प्रवृत्त करता है, तर्पण और दीपन है। सीधु वात-पित्त करता है, स्नेह और कफ के विकारों को हरता है —",
+   "vyakhya_hi": "गौड और सीधु।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 74; GRETIL Das–Emmerick 5.74",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.75",
+   "label": "75",
+   "kind": "verse",
+   "section_hi": "मद्यवर्ग — मद्य के सामान्य गुण, सुरा, अरिष्ट, आसव",
+   "sanskrit": "मेदःशोफोदरार्शोघ्नस्तत्र पक्वरसो वरः । छेदी मध्वासवस्तीक्ष्णो मेहपीनसकासजित् ॥ ७५ ॥",
+   "anuvad_hi": "— मेद, शोफ, उदर और अर्श को नष्ट करता है; उनमें पक्वरस [सीधु] श्रेष्ठ है। मध्वासव छेदी, तीक्ष्ण और प्रमेह, पीनस और कास को जीतता है।",
+   "vyakhya_hi": "पक्वरस सीधु श्रेष्ठ; मध्वासव छेदी।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 75; GRETIL Das–Emmerick 5.75",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.76",
+   "label": "76",
+   "kind": "verse",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "रक्तपित्तकफोत्क्लेदि शुक्तं वातानुलोमनम् । भृशोष्णतीक्ष्णरूक्षाम्लं हृद्यं रुचिकरं सरम् ॥ ७६ ॥",
+   "anuvad_hi": "शुक्त रक्त-पित्त-कफ का उत्क्लेश करने वाला, वातानुलोमन, अत्यन्त उष्ण, तीक्ष्ण, रूक्ष, अम्ल, हृद्य, रुचिकर और सर है —",
+   "vyakhya_hi": "शुक्त (सिरका-जैसा अम्ल किण्वित द्रव) के गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 76; GRETIL Das–Emmerick 5.76",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.77",
+   "label": "77",
+   "kind": "verse",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "दीपनं शिशिरस्पर्शं पाण्डुदृक्कृमिनाशनम् । गुडेक्षुमद्यमार्द्वीकशुक्तं लघु यथोत्तरम् ॥ ७७ ॥",
+   "anuvad_hi": "— दीपन, स्पर्श में शीतल, पाण्डु, नेत्ररोग और कृमि नाशक है। गुड़, इक्षु, मद्य और मार्द्वीक से बना शुक्त उत्तरोत्तर लघु है।",
+   "vyakhya_hi": "शुक्त-भेदों में लघुता का क्रम।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 77; GRETIL Das–Emmerick 5.77",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.78",
+   "label": "78",
+   "kind": "verse",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "कन्दमूलफलाद्यं च तद्वद्विद्यात्तदासुतम् । शाण्डाकी चासुतं चान्यत्कालाम्लं रोचनं लघु ॥ ७८ ॥",
+   "anuvad_hi": "कन्द, मूल, फल आदि से बना उसका आसुत भी वैसा ही जानें। शाण्डाकी, आसुत और अन्य कालाम्ल [समय से खट्टे हुए द्रव] रोचन और लघु हैं।",
+   "vyakhya_hi": "कन्द-मूल-फल आसुत, शाण्डाकी और कालाम्ल।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 78; GRETIL Das–Emmerick 5.78",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.79",
+   "label": "79",
+   "kind": "verse",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "धान्याम्लं भेदि तीक्ष्णोष्णं पित्तकृत्स्पर्शशीतलम् । श्रमक्लमहरं रुच्यं दीपनं वस्तिशूलनुत् ॥ ७९ ॥",
+   "anuvad_hi": "धान्याम्ल भेदी, तीक्ष्ण, उष्ण, पित्तकारक, स्पर्श में शीतल, श्रम-क्लम हरने वाला, रुचिकर, दीपन और वस्तिशूल को दूर करने वाला है —",
+   "vyakhya_hi": "धान्याम्ल (काञ्जी) के गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 79; GRETIL Das–Emmerick 5.79",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.80",
+   "label": "80",
+   "kind": "verse",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "शस्तमास्थापने हृद्यं लघु वातकफापहम् । एभिरेव गुणैर्युक्ते सौवीरकतुषोदके ॥ ८० ॥",
+   "anuvad_hi": "— आस्थापन [बस्ति] में प्रशस्त, हृद्य, लघु और वात-कफ नाशक है। सौवीरक और तुषोदक भी इन्हीं गुणों से युक्त हैं —",
+   "vyakhya_hi": "धान्याम्ल आस्थापन बस्ति में; सौवीरक-तुषोदक समान गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 80; GRETIL Das–Emmerick 5.80",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.80-x1",
+   "label": "80.1+1",
+   "kind": "supplementary",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "गण्डूषधारणाद्वक्त्रमलदौर्गन्ध्यशोषजित् ॥ ८०.१+१ ॥",
+   "anuvad_hi": "गण्डूष धारण से [धान्याम्ल] मुख के मल, दुर्गन्ध और शोष को जीतता है।",
+   "vyakhya_hi": "कुछ पाठों में मिलने वाली अतिरिक्त पंक्ति — धान्याम्ल गण्डूष।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 80.1+1; GRETIL Das–Emmerick 5.80.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.81",
+   "label": "81",
+   "kind": "verse",
+   "section_hi": "शुक्त, धान्याम्ल, सौवीरक और तुषोदक",
+   "sanskrit": "कृमिहृद्रोगगुल्मार्शःपाण्डुरोगनिबर्हणे । ते क्रमाद्वितुषैर्विद्यात्सतुषैश्च यवैः कृते ॥ ८१ ॥",
+   "anuvad_hi": "— और कृमि, हृद्रोग, गुल्म, अर्श और पाण्डु रोग को नष्ट करते हैं। वे क्रमशः तुषरहित और तुषसहित यव से बने हुए जानें।",
+   "vyakhya_hi": "सौवीरक = तुषरहित यव से, तुषोदक = तुषसहित यव से।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 81; GRETIL Das–Emmerick 5.81",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.82",
+   "label": "82",
+   "kind": "verse",
+   "section_hi": "मूत्रवर्ग और उपसंहार",
+   "sanskrit": "मूत्रं गोऽजाविमहिषीगजाश्वोष्ट्रखरोद्भवम् । पित्तलं रूक्षतीक्ष्णोष्णं लवणानुरसं कटु ॥ ८२ ॥",
+   "anuvad_hi": "गाय, बकरी, भेड़, भैंस, हाथी, घोड़ा, ऊँट और गधे से उत्पन्न मूत्र पित्तकारक, रूक्ष, तीक्ष्ण, उष्ण, लवण अनुरस वाला और कटु है —",
+   "vyakhya_hi": "अष्ट मूत्र और उनके सामान्य गुण।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 82; GRETIL Das–Emmerick 5.82",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "मूत्रं गो अज अवि महिषी गज अश्व उष्ट्र खर उद्भवम् पित्तलं रूक्ष तीक्ष्ण उष्णं लवण अनुरसं कटु",
+   "anvaya_sa": "गोऽजाविमहिषीगजाश्वोष्ट्रखरोद्भवं मूत्रं पित्तलं रूक्षतीक्ष्णोष्णं कटु लवणानुरसं (च)",
+   "shabdartha": [
+    {
+     "pada": "अजा",
+     "artha_hi": "बकरी"
+    },
+    {
+     "pada": "अवि",
+     "artha_hi": "भेड़"
+    },
+    {
+     "pada": "खर",
+     "artha_hi": "गधा"
+    },
+    {
+     "pada": "पित्तलम्",
+     "artha_hi": "पित्त बढ़ाने वाला"
+    },
+    {
+     "pada": "लवणानुरसम्",
+     "artha_hi": "लवण अनुरस वाला"
+    }
+   ],
+   "bhavartha_hi": "आठ पशुओं का मूत्र पित्तकर, रूक्ष, तीक्ष्ण, उष्ण, कटु और लवणानुरस है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अष्टमूत्र — नाम क्रम से; चरक सू. १ से तुलना करें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पशु-मूत्र का औषधीय प्रयोग शास्त्रीय/औषध-निर्माण संदर्भ में है; स्वयं सेवन की सलाह नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.83",
+   "label": "83",
+   "kind": "verse",
+   "section_hi": "मूत्रवर्ग और उपसंहार",
+   "sanskrit": "कृमिशोफोदरानाहशूलपाण्डुकफानिलान् । गुल्मारुचिविषश्वित्रकुष्ठार्शांसि जयेल्लघु ॥ ८३ ॥",
+   "anuvad_hi": "— और कृमि, शोफ, उदर, आनाह, शूल, पाण्डु, कफ-वात, गुल्म, अरुचि, विष, श्वित्र, कुष्ठ और अर्श को जीतता है; लघु है।",
+   "vyakhya_hi": "मूत्र के रोगहर प्रयोग — उदर और कृमि में प्रमुख।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 83; GRETIL Das–Emmerick 5.83",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.05.84",
+   "label": "84",
+   "kind": "verse",
+   "section_hi": "मूत्रवर्ग और उपसंहार",
+   "sanskrit": "तोयक्षीरेक्षुतैलानां वर्गैर्मद्यस्य च क्रमात् । इति द्रवैकदेशोऽयं यथास्थूलमुदाहृतः ॥ ८४ ॥",
+   "anuvad_hi": "जल, क्षीर, इक्षु, तैल और मद्य के वर्गों द्वारा क्रम से — यह द्रव [द्रव्यों] का एक अंश स्थूल रूप से कहा गया है।",
+   "vyakhya_hi": "उपसंहार — द्रव द्रव्यों के पाँच वर्ग (मूत्र सहित) संक्षेप में।",
+   "source_locator": "Sanskrit Wikisource rev. 70767, अष्टाङ्गहृदय सूत्रस्थान 5, श्लोक 84; GRETIL Das–Emmerick 5.84",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70767_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  }
+ ]
+}

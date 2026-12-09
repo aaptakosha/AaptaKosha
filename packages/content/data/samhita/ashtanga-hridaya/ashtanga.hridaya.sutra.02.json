@@ -30,7 +30,8 @@
   ],
   "editorial_notes": [
     "दिनचर्या को यांत्रिक checklist की तरह नहीं, व्यक्ति की अवस्था, बल, ऋतु और रोगावस्था के अनुसार समझना चाहिए।",
-    "जहाँ श्लोक में रोगावस्था या निषेध दिया गया है, उसे सामान्य स्वस्थ व्यक्ति के नियम से अलग पढ़ें।"
+    "जहाँ श्लोक में रोगावस्था या निषेध दिया गया है, उसे सामान्य स्वस्थ व्यक्ति के नियम से अलग पढ़ें।",
+    "Importance tiers (Dec 2026): 8 important shlokas carry पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box; tiering by NCISM weight and PYQ frequency is an editorial judgement (AaptaKosha editorial, AI-drafted, expert review pending). Parallel references in those notes were checked against saved witnesses."
   ],
   "units": [
     {
@@ -185,9 +186,51 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — प्रातः जागरण का विधान किया गया है। ब्राह्ममुहूर्त रात्रि का अन्तिम मुहूर्त है; उसमें स्वस्थ व्यक्ति को जागना चाहिए। रोगी के लिए यह नियम नियत नहीं है।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "दिनचर्या का आरम्भ-श्लोक। 'स्वस्थः' शब्द पर ध्यान — रोगी के लिए यह नियम अनिवार्य नहीं।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 नियमित जल्दी उठना और स्थिर नींद-चक्र आधुनिक sleep hygiene/circadian स्वास्थ्य से तुलनीय है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 1; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 1; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "ब्राह्मे मुहूर्ते उत्तिष्ठेत् स्वस्थः रक्षा-अर्थम् आयुषः । शरीर-चिन्तां निर्वर्त्य कृत-शौच-विधिः ततः",
+      "anvaya_sa": "स्वस्थः आयुषः रक्षार्थं ब्राह्मे मुहूर्ते उत्तिष्ठेत्; शरीरचिन्तां निर्वर्त्य ततः कृतशौचविधिः (भवेत्)।",
+      "shabdartha": [
+        {
+          "pada": "ब्राह्मे मुहूर्ते",
+          "artha_hi": "सूर्योदय से पहले का मुहूर्त"
+        },
+        {
+          "pada": "उत्तिष्ठेत्",
+          "artha_hi": "उठे"
+        },
+        {
+          "pada": "स्वस्थः",
+          "artha_hi": "स्वस्थ व्यक्ति"
+        },
+        {
+          "pada": "रक्षार्थम् आयुषः",
+          "artha_hi": "आयु की रक्षा के लिए"
+        },
+        {
+          "pada": "शरीरचिन्ताम्",
+          "artha_hi": "शरीर की स्थिति (पाचन आदि) का विचार"
+        },
+        {
+          "pada": "कृतशौचविधिः",
+          "artha_hi": "शौच-क्रिया करके"
+        }
+      ],
+      "bhavartha_hi": "स्वस्थ व्यक्ति आयु-रक्षा के लिए ब्राह्म मुहूर्त में उठे, शरीर की स्थिति देखकर शौच करे।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.2",
@@ -209,7 +252,8 @@
           "text_hi": "आयुर्वेदरसायन — दन्तधावन के लिए निर्दिष्ट वृक्षों की कोमल टहनियों का ग्रहण बताया गया है। कषाय, कटु और तिक्त रसयुक्त दन्तकाष्ठ अभिप्रेत है; ‘आदि’ शब्द से समान गुण वाले अन्य द्रव्य भी ग्रहण होते हैं।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 2; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 2; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.3",
@@ -229,9 +273,51 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — दन्तकाष्ठ के परिमाण का विधान है—लगभग बारह अंगुल लम्बा, सीधा और उचित मोटाई वाला। उसका प्रयोग दाँत और मसूड़ों को बाधा पहुँचाए बिना करना चाहिए।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "दन्तधावन के द्रव्य (श्लोक २: अर्क, न्यग्रोध, खदिर, करञ्ज, ककुभ; कषाय-कटु-तिक्त) और निषेध (श्लोक ४) साथ लिखें।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 नीम आदि दातुन के रोगाणुरोधी प्रभाव पर अध्ययन हैं; आधुनिक दन्त-स्वच्छता (ब्रश-फ्लॉस) का यह विकल्प नहीं, पूरक-तुलना है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 3; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 3; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "कनीनी-अग्र-सम-स्थौल्यं प्रगुणं द्वादश-अङ्गुलम् । भक्षयेत् दन्त-पवनं दन्त-मांसानि अबाधयन्",
+      "anvaya_sa": "कनीन्यग्रसमस्थौल्यं प्रगुणं द्वादशाङ्गुलं दन्तपवनं दन्तमांसानि अबाधयन् भक्षयेत्।",
+      "shabdartha": [
+        {
+          "pada": "कनीन्यग्रसमस्थौल्यम्",
+          "artha_hi": "कनिष्ठिका के अग्रभाग जितना मोटा"
+        },
+        {
+          "pada": "प्रगुणम्",
+          "artha_hi": "सीधा"
+        },
+        {
+          "pada": "द्वादशाङ्गुलम्",
+          "artha_hi": "बारह अंगुल लम्बा"
+        },
+        {
+          "pada": "दन्तपवनम्",
+          "artha_hi": "दातुन"
+        },
+        {
+          "pada": "दन्तमांसानि",
+          "artha_hi": "मसूड़े"
+        },
+        {
+          "pada": "अबाधयन्",
+          "artha_hi": "चोट न पहुँचाते हुए"
+        }
+      ],
+      "bhavartha_hi": "कनिष्ठिका जितनी मोटी, सीधी, बारह अंगुल की दातुन से मसूड़ों को बचाते हुए दन्तधावन करें।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.4",
@@ -253,7 +339,8 @@
           "text_hi": "आयुर्वेदरसायन — अजीर्ण आदि रोगों में दन्तधावन का निषेध किया गया है। श्लोक में गिनाए गए वमन से लेकर कर्णरोग तक सभी अवस्थाओं के साथ ‘न भक्षयेत्’ का सम्बन्ध करना चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 4; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 4; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.5",
@@ -275,7 +362,8 @@
           "text_hi": "आयुर्वेदरसायन — नेत्रों में अञ्जन का विधान किया गया है। सौवीर अञ्जन का नित्य प्रयोग नेत्रहितकर है; नेत्रों में कफजन्य दोष की विशेष सम्भावना होने से उससे रक्षा का प्रयोजन है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 5; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 5; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.6",
@@ -297,7 +385,8 @@
           "text_hi": "आयुर्वेदरसायन — रसाञ्जन का सप्ताह में एक बार स्रावणार्थ प्रयोग और उसके बाद नस्य आदि ऊर्ध्वजत्रु-सम्बन्धी उपायों का विधान है। नस्य, गण्डूष, धूम और ताम्बूल को क्रमशः ग्रहण करना अभिप्रेत है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 6; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 6; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.7",
@@ -319,7 +408,8 @@
           "text_hi": "आयुर्वेदरसायन — ताम्बूल के निषेधित व्यक्तियों का निरूपण है। क्षत, पित्त, रक्त, रूक्षता, कुपित नेत्र, विष, मूर्च्छा, मद और शोष से पीड़ित व्यक्ति ताम्बूल से बचे।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 7; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 7; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.8",
@@ -339,9 +429,59 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — अभ्यङ्ग का विधान किया गया है। क्षुधा उत्पन्न होने पर इसे करना चाहिए। नियमित अभ्यङ्ग से शरीर में वातशमन तथा बल, पुष्टि और अन्य बताए हुए लाभ प्राप्त होते हैं।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अभ्यङ्ग के लाभ और निषेध (श्लोक ९: कफग्रस्त, संशोधन के बाद, अजीर्ण में वर्ज्य) — दोनों लिखें। समानान्तर: च. सू. ५/८५–८९ (अभ्यङ्ग के लाभ)।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 तेल-मालिश से त्वचा-नमी, मांसपेशी-शिथिलता और नींद में सुधार के कुछ अध्ययन हैं — तुलना; त्वचा-संक्रमण आदि में सावधानी।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 8; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 8; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "अभ्यङ्गम् आचरेत् नित्यं सः जरा-श्रम-वात-हा । दृष्टि-प्रसाद-पुष्टि-आयुः-स्वप्न-सुत्वक्त्व-दार्ढ्य-कृत्",
+      "anvaya_sa": "अभ्यङ्गं नित्यम् आचरेत्; सः जराश्रमवातहा, दृष्टिप्रसादपुष्ट्यायुःस्वप्नसुत्वक्त्वदार्ढ्यकृत् (च)।",
+      "shabdartha": [
+        {
+          "pada": "अभ्यङ्गम्",
+          "artha_hi": "तेल-मालिश"
+        },
+        {
+          "pada": "नित्यम्",
+          "artha_hi": "प्रतिदिन"
+        },
+        {
+          "pada": "जराश्रमवातहा",
+          "artha_hi": "बुढ़ापा, थकान और वात को हरने वाला"
+        },
+        {
+          "pada": "दृष्टिप्रसाद",
+          "artha_hi": "दृष्टि की निर्मलता"
+        },
+        {
+          "pada": "पुष्टि",
+          "artha_hi": "पोषण"
+        },
+        {
+          "pada": "स्वप्न",
+          "artha_hi": "अच्छी नींद"
+        },
+        {
+          "pada": "सुत्वक्त्व",
+          "artha_hi": "सुन्दर त्वचा"
+        },
+        {
+          "pada": "दार्ढ्य",
+          "artha_hi": "दृढ़ता"
+        }
+      ],
+      "bhavartha_hi": "नित्य अभ्यङ्ग जरा, श्रम, वात हरता है और दृष्टि, पुष्टि, आयु, नींद, त्वचा व दृढ़ता देता है।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.9",
@@ -363,7 +503,8 @@
           "text_hi": "आयुर्वेदरसायन — अभ्यङ्ग का विशेष अभ्यास शिर, कर्ण और पाद में करना चाहिए; एक ही प्रयोग को बार-बार करना अभ्यास कहलाता है। नियमित प्रयोग का विधान ‘नित्य’ शब्द से हो जाता है। कफप्रकोप, शोधन के उसी दिन और अजीर्ण में अभ्यङ्ग त्याज्य है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 9; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 9; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.10",
@@ -383,9 +524,47 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — व्यायाम के लाभ बताकर उसका विधान किया गया है। व्यायाम से लाघव आदि गुण उत्पन्न होते हैं और अंग सुसन्निविष्ट तथा दृढ़ होते हैं। आयास उत्पन्न करने वाला शारीरिक कर्म ही व्यायाम है; इसमें नियुद्ध आदि भी आते हैं।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "व्यायाम के लाभ (१०), निषेध (११), मात्रा — अर्धशक्ति (११–१२), अतियोग (१३) — क्रम से लिखें।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 नियमित व्यायाम से चयापचय, हृदय-स्वास्थ्य और शरीर-संरचना में सुधार आधुनिक प्रमाणों से स्थापित है — यह तुलना है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 10; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 10; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "लाघवं कर्म-सामर्थ्यं दीप्तः अग्निः मेदसः क्षयः । विभक्त-घन-गात्रत्वं व्यायामात् उपजायते",
+      "anvaya_sa": "व्यायामात् लाघवं, कर्मसामर्थ्यं, दीप्तः अग्निः, मेदसः क्षयः, विभक्तघनगात्रत्वं (च) उपजायते।",
+      "shabdartha": [
+        {
+          "pada": "लाघवम्",
+          "artha_hi": "हल्कापन"
+        },
+        {
+          "pada": "कर्मसामर्थ्यम्",
+          "artha_hi": "काम करने की क्षमता"
+        },
+        {
+          "pada": "दीप्तः अग्निः",
+          "artha_hi": "प्रबल पाचन-शक्ति"
+        },
+        {
+          "pada": "मेदसः क्षयः",
+          "artha_hi": "चर्बी घटना"
+        },
+        {
+          "pada": "विभक्तघनगात्रत्वम्",
+          "artha_hi": "सुगठित, ठोस अंग"
+        }
+      ],
+      "bhavartha_hi": "व्यायाम से हल्कापन, कार्य-क्षमता, प्रबल अग्नि, मेदक्षय और सुगठित शरीर।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.11",
@@ -405,9 +584,51 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — वातादि रोगों में व्यायाम का निषेध है। श्लोक में बताए बाल, वृद्ध और अजीर्ण व्यक्ति भी व्यायाम से विरत रहें।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "'अर्धशक्ति' के लक्षण (टीका: माथे, बगल, नाक पर पसीना और मुँह से श्वास) — टीका-अनुवाद देखें।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 व्यायाम-निर्धारण में आयु, रोग और क्षमता के अनुसार तीव्रता (जैसे moderate intensity) का विचार आधुनिक exercise prescription से तुलनीय।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 11; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 11; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "वात-पित्त-आमयी बालः वृद्धः अजीर्णी च तं त्यजेत् । अर्ध-शक्त्या निषेव्यः तु बलिभिः स्निग्ध-भोजिभिः",
+      "anvaya_sa": "वातपित्तामयी, बालः, वृद्धः, अजीर्णी च तं (व्यायामं) त्यजेत्; बलिभिः स्निग्धभोजिभिः तु अर्धशक्त्या निषेव्यः।",
+      "shabdartha": [
+        {
+          "pada": "वातपित्तामयी",
+          "artha_hi": "वात-पित्त रोग वाला"
+        },
+        {
+          "pada": "अजीर्णी",
+          "artha_hi": "अजीर्ण से पीड़ित"
+        },
+        {
+          "pada": "त्यजेत्",
+          "artha_hi": "त्यागे"
+        },
+        {
+          "pada": "अर्धशक्त्या",
+          "artha_hi": "आधी शक्ति तक"
+        },
+        {
+          "pada": "बलिभिः",
+          "artha_hi": "बलवानों द्वारा"
+        },
+        {
+          "pada": "स्निग्धभोजिभिः",
+          "artha_hi": "स्निग्ध भोजन करने वालों द्वारा"
+        }
+      ],
+      "bhavartha_hi": "वात-पित्त रोगी, बालक, वृद्ध और अजीर्णी व्यायाम न करें; बलवान् स्निग्धभोजी अर्धशक्ति तक करें।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.12",
@@ -429,7 +650,8 @@
           "text_hi": "आयुर्वेदरसायन — व्यायाम की मात्रा आधी शक्ति तक बताई गई है, और यह बलवान तथा स्निग्धभोजी के लिए है। हेमन्त-शिशिर में तथा वसन्त में इसका सेवन किया जा सकता है; अन्य ऋतुओं या कम बल की अवस्था में आधी शक्ति से भी कम, मन्द व्यायाम करना चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 12; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 12; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.13",
@@ -449,9 +671,55 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — व्यायाम की निर्धारित मात्रा से अधिक करने पर होने वाले दोष बताए गए हैं। क्षय को राजयक्ष्मा, प्रतमक को तमकश्वास का भेद, श्रम को कर्मेन्द्रियों की कार्य-असमर्थता और क्लम को ज्ञानेन्द्रियों की कार्य-असमर्थता समझाया गया है।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अतिव्यायाम के ९ विकार गिनें; श्लोक १४ का 'गज-सिंह' दृष्टान्त साथ लिखें।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 अत्यधिक व्यायाम से निर्जलीकरण, exercise-induced bronchospasm, rhabdomyolysis, overtraining syndrome — आधुनिक तुलना।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 13; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 13; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "तृष्णा क्षयः प्रतमकः रक्त-पित्तं श्रमः क्लमः । अति-व्यायामतः कासः ज्वरः छर्दिः च जायते",
+      "anvaya_sa": "अतिव्यायामतः तृष्णा, क्षयः, प्रतमकः, रक्तपित्तं, श्रमः, क्लमः, कासः, ज्वरः, छर्दिः च जायते।",
+      "shabdartha": [
+        {
+          "pada": "तृष्णा",
+          "artha_hi": "प्यास"
+        },
+        {
+          "pada": "क्षयः",
+          "artha_hi": "धातुक्षय"
+        },
+        {
+          "pada": "प्रतमकः",
+          "artha_hi": "प्रतमक श्वास"
+        },
+        {
+          "pada": "रक्तपित्तम्",
+          "artha_hi": "रक्तस्राव का रोग"
+        },
+        {
+          "pada": "श्रमः",
+          "artha_hi": "थकान"
+        },
+        {
+          "pada": "क्लमः",
+          "artha_hi": "बिना श्रम की थकान"
+        },
+        {
+          "pada": "अतिव्यायामतः",
+          "artha_hi": "अधिक व्यायाम से"
+        }
+      ],
+      "bhavartha_hi": "अतिव्यायाम से तृष्णा, क्षय, प्रतमक श्वास, रक्तपित्त, श्रम, क्लम, कास, ज्वर और छर्दि।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.14",
@@ -473,7 +741,8 @@
           "text_hi": "आयुर्वेदरसायन — व्यायाम आदि के साथ अति-जागरण, अध्वगमन, स्त्रीसंग, हास्य और भाषण आदि में अयथाबल आरम्भ को ‘साहस’ कहा गया है। अपनी शक्ति के विरुद्ध ऐसा साहस करने वाला नष्ट हो जाता है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 14; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 14; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.15",
@@ -495,7 +764,8 @@
           "text_hi": "आयुर्वेदरसायन — उद्वर्तन को उसके हितकर फल के आधार पर विधेय बताया गया है। यह कफहर, मेद को द्रवित कर शोषित करने वाला और त्वचा को हितकर है; कषाय आदि चूर्णों से शरीर का घर्षण करना उद्वर्तन है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 15; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 15; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.16",
@@ -517,7 +787,8 @@
           "text_hi": "आयुर्वेदरसायन — स्नान के हितकर गुणों का निरूपण है। यह अग्नि को प्रदीप्त करने, पुष्टि/वीर्य तथा आयु को बढ़ाने और बल देने वाला माना गया है तथा बताए हुए कण्डू, मल, श्रम, स्वेद, तन्द्रा, तृष्णा और दाह आदि को दूर करता है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 16; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 16; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.17",
@@ -539,7 +810,8 @@
           "text_hi": "आयुर्वेदरसायन — उष्ण जल के उपयोग में स्थानभेद बताया गया है। अधोभाग में उसका परिषेक बलावह है, जबकि शिर अर्थात् उत्तमाङ्ग पर वही उष्ण जल बल, केश और नेत्रों को हानि पहुँचाता है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 17; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 17; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.18",
@@ -561,7 +833,8 @@
           "text_hi": "आयुर्वेदरसायन — अर्दित आदि रोगों में स्नान निषिद्ध किया गया है। अर्दित का अर्थ एकायाम, आध्मान का उदरपूरण और ‘भुक्तवत्’ का अर्थ जिसने भोजन किया है—ऐसी अवस्थाओं में स्नान गर्हित है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 18; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 18; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.19",
@@ -583,7 +856,8 @@
           "text_hi": "आयुर्वेदरसायन — भोजन, वेग और रोगोपेक्षा का क्रम बताया गया है। जीर्ण आहार के बाद ही पथ्य और मित भोजन हो; वेगों को बलपूर्वक न रोकें या न उत्पन्न करें। उत्पन्न वेग को छोड़कर अन्य कार्य न करें और साध्य रोग की चिकित्सा पूर्ण किए बिना उसे उपेक्षित न करें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 19; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 19; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.20",
@@ -603,9 +877,47 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — सुख की प्राप्ति के लिए धर्म को आधार बताया गया है। सभी प्राणियों की प्रवृत्तियों का लक्ष्य सुख है, पर धर्मविरुद्ध सुख को पूर्ण सुख नहीं माना गया; इसलिए धर्मपरायणता का निर्देश है।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "सद्वृत्त का आधार-श्लोक; दशविध पापकर्म (२१–२२) से जोड़ें।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 नैतिक, सामाजिक रूप से जुड़ा जीवन और मानसिक स्वास्थ्य के बीच सम्बन्ध आधुनिक positive psychology में भी चर्चित है — तुलना।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 20; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 20; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "सुख-अर्थाः सर्व-भूतानां मताः सर्वाः प्रवृत्तयः । सुखं च न विना धर्मात् तस्मात् धर्म-परः भवेत्",
+      "anvaya_sa": "सर्वभूतानां सर्वाः प्रवृत्तयः सुखार्थाः मताः; सुखं च धर्मात् विना न; तस्मात् धर्मपरः भवेत्।",
+      "shabdartha": [
+        {
+          "pada": "सुखार्थाः",
+          "artha_hi": "सुख के लिए"
+        },
+        {
+          "pada": "सर्वभूतानाम्",
+          "artha_hi": "सभी प्राणियों की"
+        },
+        {
+          "pada": "प्रवृत्तयः",
+          "artha_hi": "क्रियाएँ/चेष्टाएँ"
+        },
+        {
+          "pada": "धर्मात् विना",
+          "artha_hi": "धर्म के बिना"
+        },
+        {
+          "pada": "धर्मपरः",
+          "artha_hi": "धर्म में तत्पर"
+        }
+      ],
+      "bhavartha_hi": "सब प्राणियों की प्रवृत्ति सुख के लिए है; धर्म के बिना सुख नहीं, इसलिए धर्मपरायण बनें।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.21",
@@ -627,7 +939,8 @@
           "text_hi": "आयुर्वेदरसायन — सद्व्यवहार के लिए कल्याणमित्रों की सेवा और अनुचित संगति से दूरी बताई गई है। आगे कायिक और वाचिक पापकर्मों के त्याग का उपदेश है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 21; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 21; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.22",
@@ -649,7 +962,8 @@
           "text_hi": "आयुर्वेदरसायन — दश पापकर्मों का वर्गीकरण किया गया है। शरीर से तीन, वाणी से चार और मन से तीन पापकर्म बताए गए हैं; इन्हें काय, वाक् और मन से त्यागना सद्वृत्त का अंग है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 22; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 22; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.23",
@@ -671,7 +985,8 @@
           "text_hi": "आयुर्वेदरसायन — दीन, रोगी और शोकग्रस्त लोगों के प्रति यथाशक्ति अनुग्रह तथा आत्मवत् दृष्टि का विधान है। छोटे से छोटे प्राणी में भी अपने समान जीवत्व देखकर करुणा रखनी चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 23; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 23; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.24",
@@ -693,7 +1008,8 @@
           "text_hi": "आयुर्वेदरसायन — याचक-द्वेष का निषेध है। याचक को तीन प्रकार से दुःख न देना चाहिए—उसे विमुख न करना, अवज्ञा न करना और कठोर वचन से न परिभवित करना।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 24; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 24; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.25",
@@ -715,7 +1031,8 @@
           "text_hi": "आयुर्वेदरसायन — परोपकार का विधान है—अपकार करने वाले शत्रु में भी उपकारप्रधान रहना चाहिए। सम्पत्ति-विपत्ति में समभाव रखें और कारण अर्थात् गुण की ओर प्रेरक दृष्टि रख सकते हैं, पर दूसरे के प्राप्त फल के प्रति ईर्ष्या न करें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 25; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 25; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.26",
@@ -737,7 +1054,8 @@
           "text_hi": "आयुर्वेदरसायन — वाणी का विधान किया गया है। अवसर देखकर बोलना चाहिए; वचन पथ्य, आवश्यक सीमा में, सत्य और मधुर होना चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 26; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 26; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.27",
@@ -759,7 +1077,8 @@
           "text_hi": "आयुर्वेदरसायन — पूर्वाभिभाषी वह है जो मिलने पर पहले कुशल पूछे; सुमुख प्रसन्नवदन, सुशील शिष्टव्यवहार वाला और करुणामृदु सामर्थ्य होते हुए भी कृपालु है। सुख के साधनों को अपने तक सीमित न रखे तथा विश्वास योग्य में विश्वास और अविश्वसनीय में सावधानी रखे।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 27; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 27; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.28",
@@ -781,7 +1100,8 @@
           "text_hi": "आयुर्वेदरसायन — अपने वैर को प्रकट करने का निषेध है—‘यह मेरा शत्रु है’ या ‘मैं उसका शत्रु हूँ’ ऐसा न बताएं। किसी से प्राप्त अपमान और स्वामी के अपने प्रति निःस्नेह भाव को भी प्रकट न करें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 28; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 28; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.29",
@@ -803,7 +1123,8 @@
           "text_hi": "आयुर्वेदरसायन — लोकसन्तोष का विधान है—लोगों के अभिप्राय को समझकर उनके अनुकूल उचित व्यवहार करे और दूसरों को प्रसन्न करने की विधि में निपुण हो। इन्द्रियपीड़ा और इन्द्रियातिलालन दोनों का निषेध किया गया है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 29; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 29; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.30",
@@ -825,7 +1146,8 @@
           "text_hi": "आयुर्वेदरसायन — त्रिवर्गशून्य आरम्भ का निषेध है; ऐसा कर्म न करें जिसमें धर्म, अर्थ या काम में से कोई आवश्यक फल न देता हो। परस्पर विरोध उत्पन्न करने वाले कर्म भी त्यागें। सभी आचारों में राग-द्वेष से रहित मध्यम बुद्धि का अनुसरण करें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 30; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 30; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.31",
@@ -847,7 +1169,8 @@
           "text_hi": "आयुर्वेदरसायन — रोम-नख-श्मश्रु की छेदन-सफाई, मलमार्गों की शुद्धि, स्नान, सुगन्ध और सुवेष का विधान है। स्नान नियमित हो और वस्त्र-अलंकार सुसंस्कृत तथा मर्यादित हों।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 31; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 31; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.32",
@@ -869,7 +1192,8 @@
           "text_hi": "आयुर्वेदरसायन — रत्नादि को धारण करने का निर्देश है—रत्न, सिद्ध मन्त्र और महौषधि को बाहु, ग्रीवा आदि पर धारण किया जाए। यात्रा में छत्र और जूते पहनें तथा सामने सीमित दूरी तक देखकर सावधानी से चलें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 32; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 32; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.33",
@@ -891,7 +1215,8 @@
           "text_hi": "आयुर्वेदरसायन — रात्रिकालीन गमन को केवल अत्यावश्यक कार्य तक सीमित किया गया है। ऐसा कार्य अपरिहार्य हो तो दण्ड, सिर का आवरण और सहायक सहित जाना चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 33; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 33; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.34",
@@ -913,7 +1238,8 @@
           "text_hi": "आयुर्वेदरसायन — चैत्य, पूज्य, ध्वज आदि की छाया तथा भस्म, तुष और अशुचि का अतिक्रमण न करने का निर्देश है। शर्करा, लोष्ट, बलि और स्नान से सम्बन्धित स्थानों को भी न लाँघें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 34; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 34; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.35",
@@ -935,7 +1261,8 @@
           "text_hi": "आयुर्वेदरसायन — यात्रा में संदिग्ध नाव या वृक्ष तथा दोषयुक्त वाहन से बचने का निर्देश है। छींक, हास्य और जृम्भा जैसे अवसरों पर मुख को असंवृत न रखना शिष्टाचार और सुरक्षा का भाग है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 35; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 35; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.36",
@@ -957,7 +1284,8 @@
           "text_hi": "आयुर्वेदरसायन — नाक को अनावश्यक रूप से न खींचना और भूमि को बिना कारण न कुरेदना चाहिए। हाथ-पाँव से अनुचित चेष्टा न करें और लंबे समय तक उत्कट आसन में न बैठें।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 36; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 36; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.37",
@@ -979,7 +1307,8 @@
           "text_hi": "आयुर्वेदरसायन — श्रम उत्पन्न होने से पहले सभी चेष्टाओं को रोकने का निर्देश है। व्यायाम के अतिरिक्त अन्य शारीरिक चेष्टाएँ भी यहाँ ग्रहण हैं। घुटनों को ऊपर करके लम्बे समय तक बैठने या रहने का निषेध है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 37; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 37; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.38",
@@ -1001,7 +1330,8 @@
           "text_hi": "आयुर्वेदरसायन — रात्रिकालीन द्रुम आदि के सेवन का निषेध है और चत्वर, चैत्यसमीप, चतुष्पथ तथा देवालय से भी रात्रि में बचना चाहिए। सूना, अटवी, शून्यगृह और श्मशान दिन में भी त्याज्य हैं।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 38; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 38; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.39",
@@ -1023,7 +1353,8 @@
           "text_hi": "आयुर्वेदरसायन — सूर्यदर्शन, शिर पर भार और लगातार सूक्ष्म आदि वस्तुओं को देखने का निषेध है। प्रतत दृष्टि का अर्थ आँखें फैलाकर लगातार देखना है; सूक्ष्म अणु, दीप्त तेजस्वी, अमेध्य अशुचि और अप्रिय वस्तुओं से भी दृष्टि बचानी चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 39; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 39; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.40",
@@ -1045,7 +1376,8 @@
           "text_hi": "आयुर्वेदरसायन — मद्य के विक्रय आदि का निषेध किया गया है। विक्रय मूल्य लेकर देना, सन्धान उसका निर्माण करना और आदान ग्रहण करना है; औषधीय प्रयोग के लिए शास्त्र में मद्य के विधान होने से सामान्य क्रय-पान का निषेध यहाँ अभिप्रेत नहीं।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 40; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 40; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.41",
@@ -1067,7 +1399,8 @@
           "text_hi": "आयुर्वेदरसायन — पुरोवात पूर्वदिशा की वायु, आतप गर्मी, रज धूल, तुषार ओस/पाला और परुषानिल चण्ड वायु है—इनसे बचना चाहिए। क्षवथु आदि छह क्रियाओं में अनुचित मुद्रा का निषेध है। कूलछाया, राजद्वेषी और व्याल-दंष्ट्रि-विषाणी से भी दूर रहे।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 41; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 41; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.42",
@@ -1089,7 +1422,8 @@
           "text_hi": "आयुर्वेदरसायन — सन्ध्याकाल में भोजन आदि पाँच क्रियाओं का निषेध बताया गया है। अभ्यवहार भोजन, स्त्रीशब्द सम्भोग, स्वप्न निद्रा और चिन्तन अधीत विषय का पुनर्विचार है। हीनानार्य सेवा तथा उत्तम व्यक्तियों से विग्रह भी त्याज्य हैं।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 42; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 42; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.43",
@@ -1111,7 +1445,8 @@
           "text_hi": "आयुर्वेदरसायन — शत्रु आदि के असंगत समूह, सत्र, गणिका और पणिक के स्थान पर भोजन का निषेध है। गात्र, मुख या नख से वाद्य-ध्वनि निकालना तथा हाथ से केशों को झटकना भी अनुचित आचरण माना गया है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 43; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 43; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.44",
@@ -1133,7 +1468,8 @@
           "text_hi": "आयुर्वेदरसायन — यात्रा को जल, अग्नि और पूज्य वस्तु के मध्य से न चलाने का निर्देश है। धूम, शवस्थान और मद्य में अति-आसक्ति त्याज्य है; स्त्रियों के प्रति अति-विश्वास/स्वातन्त्र्य के विषय में भी सावधानी बताई गई है।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 44; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 44; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.45",
@@ -1155,7 +1491,8 @@
           "text_hi": "आयुर्वेदरसायन — लोक से आचार सीखने का विधान है। बुद्धिमान के लिए लोक शिक्षक है; अतः वह लोक के आचरण को देखकर, कौन क्या और किस उद्देश्य से करता है इसका परीक्षण करते हुए उचित व्यवहार अपनाए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 45; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 45; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.46",
@@ -1163,7 +1500,7 @@
       "kind": "verse",
       "section_hi": "दिनचर्याध्यायः",
       "sanskrit": "आर्द्र सन्तानता त्यागः कायवाक्चेतसां दमः\nस्वार्थबुद्धिः परार्थेषु पर्याप्तमिति सद्व्रतम्",
-      "anuvad_hi": "आसक्ति का त्याग, काय-वाक्-चित्त का संयम और परार्थ में स्वार्थबुद्धि का त्याग—इतना सद्व्रत के लिए पर्याप्त कहा गया है।",
+      "anuvad_hi": "आर्द्रसन्तानता [दयालु-स्नेहिल हृदय], त्याग [दान], काय-वाणी-चित्त का दम [संयम], और परार्थ में स्वार्थ-बुद्धि [दूसरों के हित को अपना हित समझना] — इतना सद्व्रत [के लिए] पर्याप्त है।",
       "vyakhya_hi": "यह श्लोक सद्वृत्त का संक्षिप्त सार प्रस्तुत करता है।",
       "tika": [
         {
@@ -1175,9 +1512,51 @@
           "commentary_id": "ayurvedarasayana",
           "label_hi": "आयुर्वेदरसायन",
           "text_hi": "आयुर्वेदरसायन — सद्व्रत का संक्षिप्त स्वरूप बताया गया है—करुणा, दान, काय-वाक्-चित्त का उपशम और परार्थ में स्वार्थबुद्धि। अर्थात् दूसरे का हित भी अपने हित के समान समझना चाहिए।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "सद्वृत्त का संक्षिप्त सूत्र — छोटे प्रश्न में पूरा लिखें। (पुराना अनुवाद 'आसक्ति का त्याग' इस श्लोक के शब्दों से मेल नहीं खाता था — सुधारा गया।)"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 करुणा, परोपकार और आत्म-संयम के अभ्यास का मानसिक-स्वास्थ्य लाभ (stress reduction) आधुनिक अध्ययनों में भी बताया गया है — तुलना।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 46; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 46; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "important",
+      "padaccheda_sa": "आर्द्र-सन्तानता त्यागः काय-वाक्-चेतसां दमः । स्व-अर्थ-बुद्धिः पर-अर्थेषु पर्याप्तम् इति सद्-व्रतम्",
+      "anvaya_sa": "आर्द्रसन्तानता, त्यागः, कायवाक्चेतसां दमः, परार्थेषु स्वार्थबुद्धिः — इति (एतावत्) सद्व्रतं पर्याप्तम्।",
+      "shabdartha": [
+        {
+          "pada": "आर्द्रसन्तानता",
+          "artha_hi": "कोमल, दयायुक्त चित्त-प्रवाह"
+        },
+        {
+          "pada": "त्यागः",
+          "artha_hi": "दान"
+        },
+        {
+          "pada": "दमः",
+          "artha_hi": "संयम"
+        },
+        {
+          "pada": "कायवाक्चेतसाम्",
+          "artha_hi": "शरीर, वाणी और मन का"
+        },
+        {
+          "pada": "परार्थेषु स्वार्थबुद्धिः",
+          "artha_hi": "दूसरों के काम को अपना समझना"
+        },
+        {
+          "pada": "सद्व्रतम्",
+          "artha_hi": "सदाचार"
+        }
+      ],
+      "bhavartha_hi": "दयालुता, दान, मन-वाणी-शरीर का संयम और परहित को स्वहित समझना — यही सद्व्रत का सार है।"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.47",
@@ -1199,7 +1578,8 @@
           "text_hi": "आयुर्वेदरसायन — आचार के प्रति निरन्तर सावधानी का विधान है। देश, काल, आयु, मन और वर्तमान कार्य के संदर्भ में ‘मेरे दिन-रात कैसे बीत रहे हैं?’ ऐसी सजग स्मृति रखने वाला दुःख से बचता है; इसलिए सदा अवहित रहना चाहिए।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 47; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 47; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.02.48",
@@ -1221,7 +1601,8 @@
           "text_hi": "आयुर्वेदरसायन — अध्याय का उपसंहार करते हुए कहा गया है कि आचार शिष्टों द्वारा अनुमोदित व्यवहार है। ‘समासेन’ का अर्थ धर्मशास्त्र की अपेक्षा से संक्षेप है; अत्यधिक संक्षेप से न्यूनता और अत्यधिक विस्तार से प्रतिज्ञाभंग होता। इसके फल में आयु, आरोग्य, ऐश्वर्य अर्थात् अप्रतिहत शक्ति, यश और विष्णुलोक आदि शाश्वत लोक बताए गए हैं।"
         }
       ],
-      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 48; primary Sanskrit source: e-Vāgbhaṭa / I-AIM"
+      "source_locator": "TransLiteral Sūtrasthāna 2, śloka 48; primary Sanskrit source: e-Vāgbhaṭa / I-AIM",
+      "tier": "unimportant"
     }
   ],
   "study_aids": [

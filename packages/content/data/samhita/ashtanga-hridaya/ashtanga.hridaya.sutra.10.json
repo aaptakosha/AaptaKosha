@@ -1,0 +1,1080 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.hridaya.sutra.10",
+  "kind": "samhita_chapter",
+  "text_id": "ashtanga-hridaya",
+  "text_title_hi": "अष्टाङ्गहृदय",
+  "section_id": "sutrasthana",
+  "section_title_hi": "सूत्रस्थान",
+  "chapter_no": 10,
+  "title_hi": "रसभेदीय अध्याय",
+  "title_sa": "रसभेदीयाध्यायः",
+  "title_en": "Rasabhedīya Adhyāya",
+  "completeness": "full",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः १० (rev. 70942)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=70942",
+      "role": "Sanskrit text (primary witness)"
+    },
+    {
+      "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+      "role": "cross-check witness"
+    },
+    {
+      "name": "e-Vāgbhaṭa — 1939 Nirṇayasāgara edition with Sarvāṅgasundarī and Āyurvedarasāyana",
+      "url": "https://sushrutaproject.github.io/eTexts/eHrdaya/sutrasthana/",
+      "role": "second witness for doubtful readings only"
+    }
+  ],
+  "editorial_notes": [
+    "Sanskrit verbatim from Sanskrit Wikisource rev. 70942 (Das–Emmerick text with hyphenated compounds); only spacing closed up (hyphens, split sandhi, virama + vowel written as matra). Cross-checked verse by verse against GRETIL (Das & Emmerick): no textual difference. Doubtful readings are flagged and listed in content-review.md with the 1939 Nirṇayasāgara (e-Vāgbhaṭa) reading.",
+    "Verse numbers follow the witness. Verses labelled like 26+1 or 39.1+1 are extra verses of the Das–Emmerick text that are absent from the 1939 Nirṇayasāgara edition; they are kept, marked 'supplementary'. The adhyāya-opening prose line and colophon are not in the witness and are not added.",
+    "Hindi अनुवाद, units, tiers, पदच्छेद/अन्वय/शब्दार्थ/भावार्थ, अध्ययन-टिप्पणी and 🩺 clinical notes: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Translator's additions are in [square brackets]. Sarvāṅgasundarī/Āyurvedarasāyana translation for unimportant verses is not yet added."
+  ],
+  "units": [
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-01",
+      "title_hi": "रसोत्पत्ति और रस-लक्षण",
+      "summary_hi": "दो-दो उल्बण भूतों से छह रसों की उत्पत्ति; मुख में अनुभव से हर रस की पहचान।",
+      "range": "1–6",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.01",
+        "ashtanga.hridaya.sutra.10.02",
+        "ashtanga.hridaya.sutra.10.03",
+        "ashtanga.hridaya.sutra.10.04",
+        "ashtanga.hridaya.sutra.10.05",
+        "ashtanga.hridaya.sutra.10.06"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-02",
+      "title_hi": "मधुर रस-कर्म",
+      "summary_hi": "मधुर के गुण, कर्म और अतियोग के रोग।",
+      "range": "7–9",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.07",
+        "ashtanga.hridaya.sutra.10.08",
+        "ashtanga.hridaya.sutra.10.09"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-03",
+      "title_hi": "अम्ल रस-कर्म",
+      "summary_hi": "अम्ल के गुण, कर्म और अतियोग के रोग।",
+      "range": "10–11",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.10",
+        "ashtanga.hridaya.sutra.10.11"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-04",
+      "title_hi": "लवण रस-कर्म",
+      "summary_hi": "लवण के गुण, कर्म और अतियोग के रोग।",
+      "range": "12–13",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.12",
+        "ashtanga.hridaya.sutra.10.13"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-05",
+      "title_hi": "तिक्त रस-कर्म",
+      "summary_hi": "तिक्त के गुण, कर्म और अतियोग के रोग।",
+      "range": "14–16",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.14",
+        "ashtanga.hridaya.sutra.10.15",
+        "ashtanga.hridaya.sutra.10.16"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-06",
+      "title_hi": "कटु रस-कर्म",
+      "summary_hi": "कटु के गुण, कर्म और अतियोग के रोग।",
+      "range": "17–19",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.17",
+        "ashtanga.hridaya.sutra.10.18",
+        "ashtanga.hridaya.sutra.10.19"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-07",
+      "title_hi": "कषाय रस-कर्म",
+      "summary_hi": "कषाय के गुण, कर्म और अतियोग के रोग।",
+      "range": "20–21",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.20",
+        "ashtanga.hridaya.sutra.10.21"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-08",
+      "title_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "summary_hi": "मधुर, अम्ल, लवण, तिक्त, कटु और कषाय गणों के द्रव्य।",
+      "range": "22–32",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.22",
+        "ashtanga.hridaya.sutra.10.23",
+        "ashtanga.hridaya.sutra.10.24",
+        "ashtanga.hridaya.sutra.10.25",
+        "ashtanga.hridaya.sutra.10.26",
+        "ashtanga.hridaya.sutra.10.26-1",
+        "ashtanga.hridaya.sutra.10.27",
+        "ashtanga.hridaya.sutra.10.28",
+        "ashtanga.hridaya.sutra.10.29",
+        "ashtanga.hridaya.sutra.10.30",
+        "ashtanga.hridaya.sutra.10.31",
+        "ashtanga.hridaya.sutra.10.32"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-09",
+      "title_hi": "रसों के सामान्य नियम और अपवाद",
+      "summary_hi": "मधुर प्रायः श्लेष्मल, अम्ल पित्तजनक आदि के अपवाद; वीर्य, रूक्ष-स्निग्ध और गुरु-लघु क्रम।",
+      "range": "33–38",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.33",
+        "ashtanga.hridaya.sutra.10.34",
+        "ashtanga.hridaya.sutra.10.35",
+        "ashtanga.hridaya.sutra.10.36",
+        "ashtanga.hridaya.sutra.10.37",
+        "ashtanga.hridaya.sutra.10.38"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.10.unit-10",
+      "title_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "summary_hi": "५७ संयोग, ६३ कल्पनाएँ; दोषानुसार रस-क्रम; रसानुरस से असंख्य भेद।",
+      "range": "39–44",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.10.39",
+        "ashtanga.hridaya.sutra.10.39-1-1",
+        "ashtanga.hridaya.sutra.10.39-1-2",
+        "ashtanga.hridaya.sutra.10.39-1-3",
+        "ashtanga.hridaya.sutra.10.40",
+        "ashtanga.hridaya.sutra.10.40-1",
+        "ashtanga.hridaya.sutra.10.41",
+        "ashtanga.hridaya.sutra.10.42",
+        "ashtanga.hridaya.sutra.10.43",
+        "ashtanga.hridaya.sutra.10.44"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "रसोत्पत्ति और रस-लक्षण",
+      "sanskrit": "क्ष्माम्भोऽग्निक्ष्माम्बुतेजःखवाय्वग्न्यनिलगोऽनिलैः ।\nद्वयोल्बणैः क्रमाद्भूतैर्मधुरादिरसोद्भवः ॥ १ ॥",
+      "anuvad_hi": "क्रमशः दो-दो उल्बण (प्रधान) भूतों—क्ष्मा-अम्भ (पृथ्वी-जल), अग्नि-क्ष्मा, अम्बु-तेज, ख-वायु (आकाश-वायु), अग्नि-अनिल और गो-अनिल (पृथ्वी-वायु)—से मधुर आदि रसों की उत्पत्ति होती है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 1 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "क्ष्मा-अम्भः-अग्नि-क्ष्मा-अम्बु-तेजः-ख-वायु-अग्नि-अनिल-गो-अनिलैः । द्वय-उल्बणैः क्रमात् भूतैः मधुर-आदि-रस-उद्भवः",
+      "anvaya_sa": "क्ष्माम्भोऽग्निक्ष्माम्बुतेजःखवाय्वग्न्यनिलगोऽनिलैः द्वयोल्बणैः भूतैः क्रमात् मधुरादिरसोद्भवः (भवति)।",
+      "shabdartha": [
+        {
+          "pada": "क्ष्मा-अम्भः",
+          "artha_hi": "पृथ्वी+जल → मधुर"
+        },
+        {
+          "pada": "अग्नि-क्ष्मा",
+          "artha_hi": "अग्नि+पृथ्वी → अम्ल"
+        },
+        {
+          "pada": "अम्बु-तेजः",
+          "artha_hi": "जल+अग्नि → लवण"
+        },
+        {
+          "pada": "ख-वायु",
+          "artha_hi": "आकाश+वायु → तिक्त"
+        },
+        {
+          "pada": "अग्नि-अनिल",
+          "artha_hi": "अग्नि+वायु → कटु"
+        },
+        {
+          "pada": "गो-अनिल",
+          "artha_hi": "पृथ्वी+वायु → कषाय"
+        },
+        {
+          "pada": "द्वयोल्बणैः",
+          "artha_hi": "दो-दो प्रधान भूतों से"
+        }
+      ],
+      "bhavartha_hi": "हर रस दो प्रधान महाभूतों से बनता है: मधुर पृथ्वी-जल, अम्ल अग्नि-पृथ्वी, लवण जल-अग्नि, तिक्त आकाश-वायु, कटु अग्नि-वायु, कषाय पृथ्वी-वायु।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रस-पाञ्चभौतिकत्व — सबसे अधिक पूछा जाने वाला श्लोक। छहों युग्म क्रम से याद करें; अन्य संहिताओं से तुलना पूछी जाए तो पाठ्यपुस्तक से मिलाकर लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रस-भूत संरचना से गुण का अनुमान होता है (जैसे आकाश-वायु प्रधान तिक्त लघु-रूक्ष), जिससे स्थौल्य में तिक्त-कषाय और कार्श्य में मधुर आहार का तर्क बनता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "रसोत्पत्ति और रस-लक्षण",
+      "sanskrit": "तेषां विद्याद्रसं स्वादुं यो वक्त्रमनुलिम्पति ।\nआस्वाद्यमानो देहस्य ह्लादनोऽक्षप्रसादनः ॥ २ ॥",
+      "anuvad_hi": "उनमें उस रस को स्वादु (मधुर) जानें जो मुख को लिप्त करता है, आस्वादन करते समय देह को ह्लादित करता है और इन्द्रियों (अक्ष) को प्रसन्न करता है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 2 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "तेषां विद्यात् रसं स्वादुं यः वक्त्रम् अनुलिम्पति । आस्वाद्यमानः देहस्य ह्लादनः अक्ष-प्रसादनः",
+      "anvaya_sa": "तेषां (मध्ये) यः आस्वाद्यमानः वक्त्रम् अनुलिम्पति, देहस्य ह्लादनः अक्षप्रसादनः (च भवति), तं रसं स्वादुं विद्यात्।",
+      "shabdartha": [
+        {
+          "pada": "स्वादुम्",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "वक्त्रम्",
+          "artha_hi": "मुख को"
+        },
+        {
+          "pada": "अनुलिम्पति",
+          "artha_hi": "लिप्त करता है"
+        },
+        {
+          "pada": "आस्वाद्यमानः",
+          "artha_hi": "चखे जाते समय"
+        },
+        {
+          "pada": "ह्लादनः",
+          "artha_hi": "आनन्द देने वाला"
+        },
+        {
+          "pada": "अक्षप्रसादनः",
+          "artha_hi": "इन्द्रियों को प्रसन्न करने वाला"
+        }
+      ],
+      "bhavartha_hi": "जो रस मुख में लिपट जाए, शरीर को आनन्दित करे और इन्द्रियों को प्रसन्न करे, वह मधुर है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रस-लक्षण (श्लो. २-६) के छह सूत्र बिन्दुवार लिखें — मधुर: अनुलेपन, ह्लादन, अक्षप्रसादन, पिपीलिका-प्रियता।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रस-परीक्षा (organoleptic evaluation) में मुख में होने वाली प्रतिक्रिया ही आधार है — आज भी औषधि-पहचान में स्वाद-परीक्षण का प्रारम्भिक उपयोग होता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "रसोत्पत्ति और रस-लक्षण",
+      "sanskrit": "प्रियः पिपीलिकादीनामम्लः क्षालयते मुखम् ।\nहर्षणो रोमदन्तानामक्षिभ्रुवनिकोचनः ॥ ३ ॥",
+      "anuvad_hi": "और पिपीलिका (चींटी) आदि को प्रिय है। अम्ल मुख को धोता है (स्राव लाता है), रोम और दाँतों को हर्षित (सिहरित) करता है तथा आँख-भौंह को सिकोड़ता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 3 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "प्रियः पिपीलिका-आदीनाम् अम्लः क्षालयते मुखम् । हर्षणः रोम-दन्तानाम् अक्षि-भ्रुव-निकोचनः",
+      "anvaya_sa": "(मधुरः) पिपीलिकादीनां प्रियः। अम्लः मुखं क्षालयते, रोमदन्तानां हर्षणः, अक्षिभ्रुवनिकोचनः (च भवति)।",
+      "shabdartha": [
+        {
+          "pada": "पिपीलिकादीनाम्",
+          "artha_hi": "चींटी आदि का"
+        },
+        {
+          "pada": "क्षालयते",
+          "artha_hi": "धोता है, स्राव लाता है"
+        },
+        {
+          "pada": "हर्षणः",
+          "artha_hi": "सिहरन/दंतहर्ष करने वाला"
+        },
+        {
+          "pada": "निकोचनः",
+          "artha_hi": "सिकोड़ने वाला"
+        }
+      ],
+      "bhavartha_hi": "मधुर चींटियों को प्रिय है; अम्ल मुख में स्राव लाता, दाँत-रोम सिहराता और आँख-भौंह सिकोड़ता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अम्ल-लक्षण: मुख-क्षालन, दन्तहर्ष, रोमहर्ष, अक्षि-भ्रू निकोचन।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अम्ल के बाद 'दन्तहर्ष' (dentin hypersensitivity जैसा अनुभव) सामान्य अवलोकन है; अत्यधिक अम्ल-सेवन से दन्त-क्षरण भी देखा जाता है (editorial correlation)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "रसोत्पत्ति और रस-लक्षण",
+      "sanskrit": "लवणः स्यन्दयत्यास्यं कपोलगलदाहकृत् ।\nतिक्तो विशदयत्यास्यं रसनं प्रतिहन्ति च ॥ ४ ॥",
+      "anuvad_hi": "लवण मुख में स्यन्दन (स्राव) करता है और कपोल तथा गले में दाह करता है। तिक्त मुख को विशद (स्वच्छ) करता है और रसना (स्वाद-ग्रहण) को प्रतिहत करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 4 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "लवणः स्यन्दयति आस्यं कपोल-गल-दाह-कृत् । तिक्तः विशदयति आस्यं रसनं प्रतिहन्ति च",
+      "anvaya_sa": "लवणः आस्यं स्यन्दयति, कपोलगलदाहकृत् (च)। तिक्तः आस्यं विशदयति रसनं च प्रतिहन्ति।",
+      "shabdartha": [
+        {
+          "pada": "स्यन्दयति",
+          "artha_hi": "स्राव कराता है"
+        },
+        {
+          "pada": "आस्यम्",
+          "artha_hi": "मुख को"
+        },
+        {
+          "pada": "कपोलगलदाहकृत्",
+          "artha_hi": "गाल व गले में जलन करने वाला"
+        },
+        {
+          "pada": "विशदयति",
+          "artha_hi": "स्वच्छ करता है"
+        },
+        {
+          "pada": "रसनम्",
+          "artha_hi": "स्वाद-शक्ति को"
+        },
+        {
+          "pada": "प्रतिहन्ति",
+          "artha_hi": "बाधित करता है"
+        }
+      ],
+      "bhavartha_hi": "लवण मुख में लार बहाता और गाल-गले में जलन करता है; तिक्त मुख साफ करता और दूसरे स्वाद को दबा देता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "लवण: स्यन्दन + दाह; तिक्त: वैशद्य + रसना-प्रतिघात।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "तिक्त द्रव्य के बाद अन्य स्वाद मन्द लगना — इसीलिए तिक्त औषध भोजन से अलग समय पर देने की परम्परा है (editorial)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "रसोत्पत्ति और रस-लक्षण",
+      "sanskrit": "उद्वेजयति जिह्वाग्रं कुर्वंश्चिमिचिमां कटुः ।\nस्रावयत्यक्षिनासास्यं कपोलं दहतीव च ॥ ५ ॥",
+      "anuvad_hi": "कटु जिह्वाग्र को उद्वेजित करता है, चिमचिमाहट उत्पन्न करता है, आँख-नाक-मुख से स्राव कराता है और कपोल को मानो जलाता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 5 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "उद्वेजयति जिह्वा-अग्रं कुर्वन् चिमिचिमां कटुः । स्रावयति अक्षि-नासा-आस्यं कपोलं दहति इव च",
+      "anvaya_sa": "कटुः जिह्वाग्रम् उद्वेजयति, चिमिचिमां कुर्वन् अक्षिनासास्यं स्रावयति, कपोलं च दहति इव।",
+      "shabdartha": [
+        {
+          "pada": "उद्वेजयति",
+          "artha_hi": "उत्तेजित/व्याकुल करता है"
+        },
+        {
+          "pada": "चिमिचिमाम्",
+          "artha_hi": "चुनचुनाहट"
+        },
+        {
+          "pada": "स्रावयति",
+          "artha_hi": "स्राव कराता है"
+        },
+        {
+          "pada": "दहति इव",
+          "artha_hi": "मानो जलाता है"
+        }
+      ],
+      "bhavartha_hi": "कटु जीभ की नोक को चुभता, चुनचुनाहट करता, आँख-नाक-मुख से स्राव कराता और गाल को जलाता-सा लगता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "कटु-लक्षण के चार बिन्दु; 'चिमिचिमा' शब्द viva में पूछा जाता है।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "मरिच, शुण्ठी आदि कटु द्रव्यों से नासा-नेत्र स्राव — इसी गुण से कफज प्रतिश्याय में इनका प्रयोग समझाया जाता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "रसोत्पत्ति और रस-लक्षण",
+      "sanskrit": "कषायो जडयेज्जिह्वां कण्ठस्रोतोविबन्धकृत् ।\nरसानामिति रूपाणि कर्माणि मधुरो रसः ॥ ६ ॥",
+      "anuvad_hi": "कषाय जिह्वा को जड़ (सुन्न) करता है और कण्ठ के स्रोतों में विबन्ध करता है। ये रसों के रूप (लक्षण) हैं। [अब] कर्म—मधुर रस",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 6 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "कषायः जडयेत् जिह्वां कण्ठ-स्रोतः-विबन्ध-कृत् । रसानाम् इति रूपाणि कर्माणि मधुरः रसः",
+      "anvaya_sa": "कषायः जिह्वां जडयेत्, कण्ठस्रोतोविबन्धकृत् (च)। इति रसानां रूपाणि। (अथ) कर्माणि—मधुरः रसः …",
+      "shabdartha": [
+        {
+          "pada": "जडयेत्",
+          "artha_hi": "जड़/सुन्न करता है"
+        },
+        {
+          "pada": "कण्ठस्रोतोविबन्धकृत्",
+          "artha_hi": "कण्ठ के मार्गों में अवरोध करने वाला"
+        },
+        {
+          "pada": "रूपाणि",
+          "artha_hi": "लक्षण"
+        },
+        {
+          "pada": "कर्माणि",
+          "artha_hi": "कर्म (आगे)"
+        }
+      ],
+      "bhavartha_hi": "कषाय जीभ को सुन्न करता और कण्ठ में रुकावट-सी लाता है; ये छहों रसों के लक्षण हैं, अब उनके कर्म।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रस-लक्षण का समापन; इसी पंक्ति से रस-कर्म का प्रकरण शुरू होता है।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "कषाय (tannin-युक्त) द्रव्यों का 'astringent' मुख-अनुभव और स्तम्भन कर्म — अतिसार, रक्तस्राव में प्रयोग का आधार।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "मधुर रस-कर्म",
+      "sanskrit": "आजन्मसात्म्यात्कुरुते धातूनां प्रबलं बलम् ।\nबालवृद्धक्षतक्षीणवर्णकेशेन्द्रियौजसाम् ॥ ७ ॥",
+      "anuvad_hi": "जन्म से सात्म्य होने के कारण धातुओं को प्रबल बल देता है; बाल, वृद्ध, क्षत और क्षीण [व्यक्तियों] के लिए तथा वर्ण, केश, इन्द्रिय और ओज के लिए",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 7 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "मधुर रस-कर्म",
+      "sanskrit": "प्रशस्तो बृंहणः कण्ठ्यः स्तन्यसंधानकृद्गुरुः ।\nआयुष्यो जीवनः स्निग्धः पित्तानिलविषापहः ॥ ८ ॥",
+      "anuvad_hi": "प्रशस्त है; वह बृंहण, कण्ठ्य, स्तन्य बढ़ाने वाला, सन्धानकारक, गुरु, आयुष्य, जीवन, स्निग्ध और पित्त, अनिल (वात) तथा विष का नाशक है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 8 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "मधुर रस-कर्म",
+      "sanskrit": "कुरुतेऽत्युपयोगेन स मेदःश्लेष्मजान्गदान् ।\nस्थौल्याग्निसादसंन्यासमेहगण्डार्बुदादिकान् ॥ ९ ॥",
+      "anuvad_hi": "अति उपयोग से वह मेद और श्लेष्मा से उत्पन्न रोग—स्थौल्य, अग्निसाद, संन्यास, प्रमेह, गण्ड, अर्बुद आदि—करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 9 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "अम्ल रस-कर्म",
+      "sanskrit": "अम्लोऽग्निदीप्तिकृत्स्निग्धो हृद्यः पाचनरोचनः ।\nउष्णवीर्यो हिमस्पर्शः प्रीणनः क्लेदनो लघुः ॥ १० ॥",
+      "anuvad_hi": "अम्ल अग्नि को दीप्त करने वाला, स्निग्ध, हृद्य, पाचन, रोचन, उष्णवीर्य, स्पर्श में हिम (शीत), प्रीणन, क्लेदन और लघु है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 10 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "अम्ल रस-कर्म",
+      "sanskrit": "करोति कफपित्तास्रं मूढवातानुलोमनः ।\nसोऽत्यभ्यस्तस्तनोः कुर्याच्छैथिल्यं तिमिरं भ्रमम् ॥ ११ ॥",
+      "anuvad_hi": "वह कफ, पित्त और अस्र (रक्त) को [बढ़ाता] है और मूढ (रुके) वात का अनुलोमन करता है। अति अभ्यास से वह शरीर में शैथिल्य, तिमिर, भ्रम,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 11 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "लवण रस-कर्म",
+      "sanskrit": "कण्डूपाण्डुत्ववीसर्पशोफविस्फोटतृड्ज्वरान् ।\nलवणः स्तम्भसंघातबन्धविध्मापनोऽग्निकृत् ॥ १२ ॥",
+      "anuvad_hi": "कण्डू, पाण्डुता, वीसर्प, शोफ, विस्फोट, तृष्णा और ज्वर उत्पन्न करता है। लवण स्तम्भ, संघात और बन्ध को विध्मापित (दूर) करने वाला तथा अग्निकारक है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 12 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "लवण रस-कर्म",
+      "sanskrit": "स्नेहनः स्वेदनस्तीक्ष्णो रोचनश्छेदभेदकृत् ।\nसोऽतियुक्तोऽस्रपवनं खलतिं पलितं वलीम् ॥ १३ ॥",
+      "anuvad_hi": "स्नेहन, स्वेदन, तीक्ष्ण, रोचन और छेदन-भेदन करने वाला है। अति प्रयोग से वह अस्र-पवन (रक्त-वात दुष्टि), खलति (गंज), पलित (केश श्वेत होना), वली (झुर्रियाँ),",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 13 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "तिक्त रस-कर्म",
+      "sanskrit": "तृट्कुष्ठविषवीसर्पान्जनयेत्क्षपयेद्बलम् ।\nतिक्तः स्वयमरोचिष्णुररुचिं कृमितृड्विषम् ॥ १४ ॥",
+      "anuvad_hi": "तृष्णा, कुष्ठ, विष, वीसर्प उत्पन्न करता है और बल का क्षय करता है। तिक्त स्वयं अरोचिष्णु (अरुचिकर) होकर भी अरुचि, कृमि, तृष्णा, विष,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 14 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "तिक्त रस-कर्म",
+      "sanskrit": "कुष्ठमूर्छाज्वरोत्क्लेशदाहपित्तकफाञ्जयेत् ।\nक्लेदमेदोवसामज्जशकृन्मूत्रोपशोषणः ॥ १५ ॥",
+      "anuvad_hi": "कुष्ठ, मूर्छा, ज्वर, उत्क्लेश, दाह, पित्त और कफ को जीतता है; क्लेद, मेद, वसा, मज्जा, शकृत् और मूत्र का उपशोषण करता है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 15 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "तिक्त रस-कर्म",
+      "sanskrit": "लघुर्मेध्यो हिमो रूक्षः स्तन्यकण्ठविशोधनः ।\nधातुक्षयानिलव्याधीनतियोगात्करोति सः ॥ १६ ॥",
+      "anuvad_hi": "लघु, मेध्य, हिम, रूक्ष है और स्तन्य तथा कण्ठ का शोधन करता है। अति योग से वह धातुक्षय और अनिल (वात) व्याधियाँ उत्पन्न करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 16 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.17",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "कटु रस-कर्म",
+      "sanskrit": "कटुर्गलामयोदर्दकुष्ठालसकशोफजित् ।\nव्रणावसादनः स्नेहमेदःक्लेदोपशोषणः ॥ १७ ॥",
+      "anuvad_hi": "कटु गलामय, उदर्द, कुष्ठ, अलसक और शोफ को जीतता है, व्रण का अवसादन करता है, स्नेह, मेद और क्लेद का उपशोषण करता है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 17 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.18",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "कटु रस-कर्म",
+      "sanskrit": "दीपनः पाचनो रुच्यः शोधनोऽन्नस्य शोषणः ।\nछिनत्ति बन्धान्स्रोतांसि विवृणोति कफापहः ॥ १८ ॥",
+      "anuvad_hi": "वह दीपन, पाचन, रुच्य, शोधन और अन्न का शोषण करने वाला है; बन्धों को छिन्न करता है, स्रोतों को खोलता है और कफ को दूर करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 18 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.19",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "कटु रस-कर्म",
+      "sanskrit": "कुरुते सोऽतियोगेन तृष्णां शुक्रबलक्षयम् ।\nमूर्छामाकुञ्चनं कम्पं कटीपृष्ठादिषु व्यथाम् ॥ १९ ॥",
+      "anuvad_hi": "अति योग से वह तृष्णा, शुक्र और बल का क्षय, मूर्छा, आकुञ्चन, कम्प तथा कटि-पृष्ठ आदि में व्यथा करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 19 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.20",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "कषाय रस-कर्म",
+      "sanskrit": "कषायः पित्तकफहा गुरुरस्रविशोधनः ।\nपीडनो रोपणः शीतः क्लेदमेदोविशोषणः ॥ २० ॥",
+      "anuvad_hi": "कषाय पित्त-कफ का नाशक, गुरु, अस्र (रक्त) का शोधक, पीडन (व्रण-पीडन), रोपण, शीत और क्लेद-मेद का विशोषण करने वाला है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 20 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.21",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "कषाय रस-कर्म",
+      "sanskrit": "आमसंस्तम्भनो ग्राही रूक्षोऽति त्वक्प्रसादनः ।\nकरोति शीलितः सोऽति विष्टम्भाध्मानहृद्रुजः ॥ २१ ॥",
+      "anuvad_hi": "वह आम का संस्तम्भन करने वाला, ग्राही, रूक्ष और अत्यधिक त्वक्-प्रसादन है। अधिक शीलित (सेवित) होने पर वह विष्टम्भ, आध्मान, हृद्-रुजा,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 21 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.22",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "तृट्कार्श्यपौरुषभ्रंशस्रोतोरोधमलग्रहान् ।\nघृतहेमगुडाक्षोटमोचचोचपरूषकम् ॥ २२ ॥",
+      "anuvad_hi": "तृष्णा, कार्श्य, पौरुष-भ्रंश, स्रोतोरोध और मल-ग्रह उत्पन्न करता है। [मधुर गण:] घृत, हेम (स्वर्ण), गुड, अक्षोट, मोच, चोच, परूषक,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 22 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.23",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "अभीरुवीरापनसराजादनबलात्रयम् ।\nमेदे चतस्रः पर्णिन्यो जीवन्ती जीवकर्षभौ ॥ २३ ॥",
+      "anuvad_hi": "अभीरु (शतावरी), वीरा, पनस, राजादन, बला-त्रय, दोनों मेदा, चारों पर्णियाँ, जीवन्ती, जीवक और ऋषभक,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 23 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.24",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "मधूकं मधुकं बिम्बी विदारी श्रावणीयुगम् ।\nक्षीरशुक्ला तुकाक्षीरी क्षीरिण्यौ काश्मरी सहे ॥ २४ ॥",
+      "anuvad_hi": "मधूक, मधुक (यष्टिमधु), बिम्बी, विदारी, श्रावणी-युगल, क्षीरशुक्ला, तुगाक्षीरी [स्रोत-पाठ 'तुका'], दोनों क्षीरिणी, काश्मरी, दोनों सहा,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 24 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.25",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "क्षीरेक्षुगोक्षुरक्षौद्रद्राक्षादिर्मधुरो गणः ।\nअम्लो धात्रीफलाम्लीकामातुलुङ्गाम्लवेतसम् ॥ २५ ॥",
+      "anuvad_hi": "क्षीर, इक्षु, गोक्षुर, क्षौद्र (मधु), द्राक्षा आदि—यह मधुर गण है। अम्ल [गण]: धात्रीफल (आमलकी), अम्लीका, मातुलुङ्ग, अम्लवेतस,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 25 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.26",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "दाडिमं रजतं तक्रं चुक्रं पालेवतं दधि ।\nआम्रमाम्रातकं भव्यं कपित्थं करमर्दकम् ॥ २६ ॥",
+      "anuvad_hi": "दाडिम, रजत, तक्र, चुक्र, पालेवत, दधि, आम्र, आम्रातक, भव्य, कपित्थ और करमर्दक।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 26 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.26-1",
+      "label": "26+1",
+      "kind": "supplementary",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "वृक्षाम्लकोललिकुचकोशाम्लातकधन्वनम् ।\nमस्तुधान्याम्लमद्यानि जम्बीरं तिलकण्टकम् ॥ २६+१ ॥",
+      "anuvad_hi": "वृक्षाम्ल, कोल, लिकुच, कोशाम्र, आम्लातक, धन्वन, मस्तु, धान्याम्ल, मद्य, जम्बीर और तिलकण्टक [भी अम्ल गण में]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 26+1 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "extra_verse_not_in_1939_edition_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.27",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "वरं सौवर्चलं कृष्णं विडं सामुद्रमौद्भिदम् ।\nरोमकं पांसुजं सीसं क्षारश्च लवणो गणः ॥ २७ ॥",
+      "anuvad_hi": "वर (श्रेष्ठ) [लवण], सौवर्चल, कृष्ण [लवण], विड, सामुद्र, औद्भिद, रोमक, पांसुज, सीस और क्षार—यह लवण गण है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 27 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.28",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "तिक्तः पटोली त्रायन्ती वालकोशीरचन्दनम् ।\nभूनिम्बनिम्बकटुकातगरागुरुवत्सकम् ॥ २८ ॥",
+      "anuvad_hi": "तिक्त [गण]: पटोली, त्रायन्ती, वालक, उशीर, चन्दन, भूनिम्ब, निम्ब, कटुका, तगर, अगुरु, वत्सक,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 28 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.29",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "नक्तमालद्विरजनीमुस्तमूर्वाटरूषकम् ।\nपाठापामार्गकांस्यायोगुडूचीधन्वयासकम् ॥ २९ ॥",
+      "anuvad_hi": "नक्तमाल, दोनों रजनी (हरिद्रा-दारुहरिद्रा), मुस्त, मूर्वा, आटरूषक, पाठा, अपामार्ग, कांस्य, अयस् (लौह), गुडूची, धन्वयासक,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 29 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.30",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "पञ्चमूलं महद्व्याघ्र्यौ विशालातिविषा वचा ।\nकटुको हिङ्गुमरिचकृमिजित्पञ्चकोलकम् ॥ ३० ॥",
+      "anuvad_hi": "महत् पञ्चमूल, दोनों व्याघ्री, विशाला, अतिविषा और वचा। कटु [गण]: हिङ्गु, मरिच, कृमिजित् (विडङ्ग), पञ्चकोल,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 30 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.31",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "कुठेराद्या हरितकाः पित्तं मूत्रमरुष्करम् ।\nवर्गः कषायः पथ्याक्षं शिरीषः खदिरो मधु ॥ ३१ ॥",
+      "anuvad_hi": "कुठेर आदि हरितक (हरे शाक), पित्त, मूत्र और अरुष्कर। कषाय वर्ग: पथ्या, अक्ष (बिभीतक), शिरीष, खदिर, मधु,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 31 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.32",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "रस-स्कन्ध (रसानुसार द्रव्य-गण)",
+      "sanskrit": "कदम्बोदुम्बरं मुक्ताप्रवालाञ्जनगैरिकम् ।\nबालं कपित्थं खर्जूरं बिसपद्मोत्पलादि च ॥ ३२ ॥",
+      "anuvad_hi": "कदम्ब, उदुम्बर, मुक्ता, प्रवाल, अञ्जन, गैरिक, बाल (कच्चा) कपित्थ, खर्जूर, बिस, पद्म, उत्पल आदि।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 32 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.33",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "रसों के सामान्य नियम और अपवाद",
+      "sanskrit": "मधुरं श्लेष्मलं प्रायो जीर्णाच्छालियवादृते ।\nमुद्गाद्गोधूमतः क्षौद्रात्सिताया जाङ्गलामिषात् ॥ ३३ ॥",
+      "anuvad_hi": "मधुर प्रायः श्लेष्मल (कफवर्धक) है—जीर्ण (पुराने) शालि-यव, मुद्ग, गोधूम, क्षौद्र, सिता और जाङ्गल आमिष (मांस) को छोड़कर।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 33 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.34",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "रसों के सामान्य नियम और अपवाद",
+      "sanskrit": "प्रायोऽम्लं पित्तजननं दाडिमामलकादृते ।\nअपथ्यं लवणं प्रायश्चक्षुषोऽन्यत्र सैन्धवात् ॥ ३४ ॥",
+      "anuvad_hi": "अम्ल प्रायः पित्तजनक है—दाडिम और आमलक को छोड़कर। लवण प्रायः चक्षु के लिए अपथ्य है—सैन्धव को छोड़कर।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 34 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.35",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "रसों के सामान्य नियम और अपवाद",
+      "sanskrit": "तिक्तं कटु च भूयिष्ठमवृष्यं वातकोपनम् ।\nऋतेऽमृतापटोलीभ्यां शुण्ठीकृष्णारसोनतः ॥ ३५ ॥",
+      "anuvad_hi": "तिक्त और कटु अधिकतर अवृष्य और वातकोपन हैं—अमृता और पटोली तथा शुण्ठी, कृष्णा (पिप्पली) और रसोन को छोड़कर।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 35 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.36",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "रसों के सामान्य नियम और अपवाद",
+      "sanskrit": "कषायं प्रायशः शीतं स्तम्भनं चाभयां विना ।\nरसाः कट्वम्ललवणा वीर्येणोष्णा यथोत्तरम् ॥ ३६ ॥",
+      "anuvad_hi": "कषाय प्रायः शीत और स्तम्भन है—अभया (हरीतकी) के बिना। कटु, अम्ल और लवण रस वीर्य में उत्तरोत्तर उष्ण हैं;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 36 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "कषायं प्रायशः शीतं स्तम्भनं च अभयां विना । रसाः कटु-अम्ल-लवणाः वीर्येण उष्णाः यथा-उत्तरम्",
+      "anvaya_sa": "अभयां विना कषायं प्रायशः शीतं स्तम्भनं च। कट्वम्ललवणाः रसाः वीर्येण यथोत्तरम् उष्णाः।",
+      "shabdartha": [
+        {
+          "pada": "अभयां विना",
+          "artha_hi": "हरीतकी को छोड़कर"
+        },
+        {
+          "pada": "स्तम्भनम्",
+          "artha_hi": "रोकने वाला"
+        },
+        {
+          "pada": "वीर्येण",
+          "artha_hi": "वीर्य में"
+        },
+        {
+          "pada": "यथोत्तरम्",
+          "artha_hi": "क्रम से उत्तरोत्तर अधिक"
+        }
+      ],
+      "bhavartha_hi": "हरीतकी के अतिरिक्त कषाय प्रायः शीत-स्तम्भन है; कटु < अम्ल < लवण क्रम से अधिक उष्ण हैं।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "उष्णता-क्रम: कटु < अम्ल < लवण (लवण सबसे उष्ण); शीतता-क्रम अगले श्लोक में। दोनों क्रम एक सारणी में याद करें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "हरीतकी कषाय होते हुए भी अनुलोमक है — 'प्रायशः' नियम के अपवाद का क्लासिक उदाहरण।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.37",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "रसों के सामान्य नियम और अपवाद",
+      "sanskrit": "तिक्तः कषायो मधुरस्तद्वदेव च शीतलाः ।\nतिक्तः कटुः कषायश्च रूक्षा बद्धमलास्तथा ॥ ३७ ॥",
+      "anuvad_hi": "तिक्त, कषाय और मधुर उसी प्रकार [उत्तरोत्तर] शीतल हैं। तिक्त, कटु और कषाय रूक्ष तथा मल को बाँधने वाले हैं;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 37 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "तिक्तः कषायः मधुरः तद्वत् एव च शीतलाः । तिक्तः कटुः कषायः च रूक्षाः बद्ध-मलाः तथा",
+      "anvaya_sa": "तिक्तः कषायः मधुरः च तद्वत् एव (यथोत्तरं) शीतलाः। तिक्तः कटुः कषायः च रूक्षाः तथा बद्धमलाः।",
+      "shabdartha": [
+        {
+          "pada": "तद्वत् एव",
+          "artha_hi": "उसी प्रकार (उत्तरोत्तर)"
+        },
+        {
+          "pada": "शीतलाः",
+          "artha_hi": "शीत वीर्य वाले"
+        },
+        {
+          "pada": "रूक्षाः",
+          "artha_hi": "रूखे"
+        },
+        {
+          "pada": "बद्धमलाः",
+          "artha_hi": "मल को बाँधने वाले"
+        }
+      ],
+      "bhavartha_hi": "तिक्त < कषाय < मधुर क्रम से अधिक शीत हैं; तिक्त-कटु-कषाय रूक्ष और मल बाँधने वाले हैं।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "शीतता-क्रम और रूक्ष-स्निग्ध विभाजन (श्लो. ३७-३८) एक सारणी में याद करें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "मलबद्धता के रोगी को अधिक तिक्त-कटु-कषाय आहार से बचाना और पट्वम्लमधुर देना — इसी नियम का व्यावहारिक रूप।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.38",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "रसों के सामान्य नियम और अपवाद",
+      "sanskrit": "पट्वम्लमधुराः स्निग्धाः सृष्टविण्मूत्रमारुताः ।\nपटोः कषायस्तस्माच्च मधुरः परमं गुरुः ॥ ३८ ॥",
+      "anuvad_hi": "पटु, अम्ल और मधुर स्निग्ध तथा विट्, मूत्र और मारुत (वात) को निकालने वाले हैं। पटु से कषाय, और उससे मधुर [अधिक गुरु है]—मधुर परम गुरु है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 38 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.39",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "लघुरम्लः कटुस्तस्मात्तस्मादपि च तिक्तकः ।\nसंयोगाः सप्तपञ्चाशत्कल्पना तु त्रिषष्टिधा ॥ ३९ ॥",
+      "anuvad_hi": "अम्ल लघु है, उससे कटु, और उससे भी तिक्त [अधिक लघु] है। [रसों के] संयोग सत्तावन हैं, किन्तु कल्पना तिरसठ प्रकार की है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 39 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "लघुः अम्लः कटुः तस्मात् तस्मात् अपि च तिक्तकः । संयोगाः सप्त-पञ्चाशत् कल्पना तु त्रि-षष्टि-धा",
+      "anvaya_sa": "अम्लः लघुः, तस्मात् कटुः, तस्मात् अपि च तिक्तकः (लघुतरः)। संयोगाः सप्तपञ्चाशत्, कल्पना तु त्रिषष्टिधा।",
+      "shabdartha": [
+        {
+          "pada": "लघुः",
+          "artha_hi": "हल्का"
+        },
+        {
+          "pada": "तिक्तकः",
+          "artha_hi": "तिक्त"
+        },
+        {
+          "pada": "संयोगाः",
+          "artha_hi": "रसों के मेल"
+        },
+        {
+          "pada": "सप्तपञ्चाशत्",
+          "artha_hi": "सत्तावन"
+        },
+        {
+          "pada": "कल्पना",
+          "artha_hi": "गणना-भेद"
+        },
+        {
+          "pada": "त्रिषष्टिधा",
+          "artha_hi": "तिरसठ प्रकार"
+        }
+      ],
+      "bhavartha_hi": "लघुता-क्रम अम्ल < कटु < तिक्त; रसों के संयोग ५७ और (६ एकल रस जोड़कर) कल्पनाएँ ६३ हैं।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "५७ संयोग = १५ द्विक + २० त्रिक + १५ चतुष्क + ६ पञ्चक + १ षड्रस; ६ एकल जोड़कर ६३ — गणना-प्रश्न में यही हिसाब लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "६३ रस-कल्पना से दोष-भेदों (६२+१, सू. १२) की समानान्तर गणना याद रखने में सहायता मिलती है; चिकित्सा में रस-संयोग दोषानुसार चुना जाता है (श्लो. ४४)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.39-1-1",
+      "label": "39.1+1",
+      "kind": "supplementary",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "लवणादम्लमधुरौ कार्यौ स्यातां यथाक्रमम् ।\nवायोर्निरनुबन्धस्य पाकशान्तिप्रवृत्तये ॥ ३९.१+१ ॥",
+      "anuvad_hi": "निरनुबन्ध (अन्य दोष से न जुड़े) वायु के पाक, शान्ति और प्रवृत्ति के लिए लवण के बाद क्रमशः अम्ल और मधुर [रस] प्रयोग किए जाने चाहिए।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 39.1+1 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "extra_verse_not_in_1939_edition_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.39-1-2",
+      "label": "39.1+2",
+      "kind": "supplementary",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "प्राक्तिक्तो मधुरः पश्चात्कषायोऽन्ते विधीयते ।\nतैः पित्तं शममभ्येति पक्वाच्छीकृतपिण्डितम् ॥ ३९.१+२ ॥",
+      "anuvad_hi": "पहले तिक्त, फिर मधुर और अन्त में कषाय दिया जाता है; उनसे पक्व, अच्छ (स्वच्छ) और पिण्डित हुआ पित्त शम को प्राप्त होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 39.1+2 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "extra_verse_not_in_1939_edition_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.39-1-3",
+      "label": "39.1+3",
+      "kind": "supplementary",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "कटुः प्राक्तिक्तकः पश्चात्कषायोऽन्ते विधीयते ।\nतैः श्लेष्मा शममभ्येति पक्वाच्छीकृतपिण्डितः ॥ ३९.१+३ ॥",
+      "anuvad_hi": "पहले कटु, फिर तिक्तक और अन्त में कषाय दिया जाता है; उनसे पक्व, अच्छ और पिण्डित हुआ श्लेष्मा शम को प्राप्त होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 39.1+3 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "extra_verse_not_in_1939_edition_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.40",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "रसानां यौगिकत्वेन यथास्थूलं विभज्यते ।\nएकैकहीनास्तान्पञ्चदश यान्ति रसा द्विके ॥ ४० ॥",
+      "anuvad_hi": "रसों का यौगिकत्व (संयोग) के अनुसार स्थूल रूप से विभाग किया जाता है: द्विक (दो-दो के संयोग) में एक-एक घटते हुए रस पन्द्रह [भेद] प्राप्त करते हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 40 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.40-1",
+      "label": "40+1",
+      "kind": "supplementary",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "स्वादुर्द्विकेषु पञ्चाम्लश्चतुरो लवणस्त्रयम् ।\nद्वौ तिक्तः कटुकश्चैकं याति पञ्चदशेति तु ॥ ४०+१ ॥",
+      "anuvad_hi": "द्विकों में स्वादु पाँच, अम्ल चार, लवण तीन, तिक्त दो और कटुक एक [संयोग] प्राप्त करता है—इस प्रकार पन्द्रह।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 40+1 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "extra_verse_not_in_1939_edition_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.41",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "त्रिके स्वादुर्दशाम्लः षट्त्रीन्पटुस्तिक्त एककम् ।\nचतुष्केषु दश स्वादुश्चतुरोऽम्लः पटुः सकृत् ॥ ४१ ॥",
+      "anuvad_hi": "त्रिकों में स्वादु दस, अम्ल छह, पटु तीन और तिक्त एक; चतुष्कों में स्वादु दस, अम्ल चार और पटु एक बार,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 41 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.42",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "पञ्चकेष्वेकमेवाम्लो मधुरः पञ्च सेवते ।\nद्रव्यमेकं षडास्वादमसंयुक्ताश्च षड्रसाः ॥ ४२ ॥",
+      "anuvad_hi": "पञ्चकों में अम्ल एक ही और मधुर पाँच [संयोगों] का सेवन करता है। एक द्रव्य षडास्वाद (छहों रसों वाला) और छह असंयुक्त रस।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 42 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.43",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "षट्पञ्चका षट्च पृथग्रसाः स्युश्चतुर्द्विकौ पञ्चदशप्रकारौ ।\nभेदास्त्रिका विंशतिरेकमेव द्रव्यं षडास्वादमिति त्रिषष्टिः ॥ ४३ ॥",
+      "anuvad_hi": "छह पञ्चक, छह पृथक् रस, चतुष्क और द्विक पन्द्रह-पन्द्रह प्रकार के, त्रिक बीस भेद, और एक षडास्वाद द्रव्य—इस प्रकार तिरसठ।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 43 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.10.44",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "रस-संयोग और त्रिषष्टि कल्पना",
+      "sanskrit": "ते रसानुरसतो रसभेदास्तारतम्यपरिकल्पनया च ।\nसंभवन्ति गणनां समतीता दोषभेषजवशादुपयोज्याः ॥ ४४ ॥",
+      "anuvad_hi": "वे रस-भेद रस-अनुरस के भाव और तारतम्य की परिकल्पना से गणना से परे हो जाते हैं; उन्हें दोष और भेषज के अनुसार प्रयोग करना चाहिए।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 10, श्लोक 44 (Sanskrit Wikisource rev. 70942; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70942_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    }
+  ]
+}

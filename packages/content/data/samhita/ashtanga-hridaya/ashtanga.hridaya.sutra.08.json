@@ -1,0 +1,1824 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.hridaya.sutra.08",
+  "kind": "samhita_chapter",
+  "text_id": "ashtanga-hridaya",
+  "text_title_hi": "अष्टाङ्गहृदय",
+  "section_id": "sutrasthana",
+  "section_title_hi": "सूत्रस्थान",
+  "chapter_no": 8,
+  "title_hi": "मात्राशितीय अध्याय",
+  "title_sa": "मात्राशितीयोऽध्यायः",
+  "title_en": "Mātrāśitīya Adhyāya",
+  "completeness": "full",
+  "academic_only": true,
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ८ (rev. 70939)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=70939",
+      "role": "Sanskrit text (primary witness)"
+    },
+    {
+      "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+      "url": "http://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAgbhaTa-aSTAGgahRdayasUtra.xml",
+      "role": "cross-check witness"
+    },
+    {
+      "name": "e-Vāgbhaṭa (Sushruta Project eTexts)",
+      "url": "https://sushrutaproject.github.io/eTexts/eHrdaya/sutrasthana/08-matrasitiyadhyayo-stamah/",
+      "role": "cross-check witness for doubtful readings"
+    }
+  ],
+  "editorial_notes": [
+    "Sanskrit verbatim from Sanskrit Wikisource rev. 70939 (अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ८, Das–Emmerick text); only compound hyphens and sandhi word-gaps closed up; the closing stanza (witness 55ab–55f) is kept as 55ab + 55. GRETIL (Das & Emmerick) matches the Wikisource text; e-Vāgbhaṭa consulted for doubtful readings (see the expert review list).",
+    "56 numbered verse units plus 1 supplementary ('+') lines of the witness, all with Hindi अनुवाद. Printed editions may number verses differently.",
+    "Hindi अनुवाद, units, tiers, padaccheda/anvaya/shabdartha/bhavartha, 🩺 clinical boxes and exam cues: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Classical dietetic/therapeutic statements are academic content, not self-treatment advice."
+  ],
+  "units": [
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-01",
+      "title_hi": "आहारमात्रा",
+      "summary_hi": "मात्रा का अग्नि से सम्बन्ध; हीन और अति मात्रा के परिणाम।",
+      "range": "1–4",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.001",
+        "ashtanga.hridaya.sutra.08.002",
+        "ashtanga.hridaya.sutra.08.003",
+        "ashtanga.hridaya.sutra.08.004"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-02",
+      "title_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "summary_hi": "अतिमात्रा से उत्पन्न घोर रोग, उनकी निरुक्ति, लक्षण, असाध्यता और अलसक-विषूचिका की चिकित्सा।",
+      "range": "5–17",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.005",
+        "ashtanga.hridaya.sutra.08.006",
+        "ashtanga.hridaya.sutra.08.007",
+        "ashtanga.hridaya.sutra.08.008",
+        "ashtanga.hridaya.sutra.08.009",
+        "ashtanga.hridaya.sutra.08.010",
+        "ashtanga.hridaya.sutra.08.011",
+        "ashtanga.hridaya.sutra.08.012",
+        "ashtanga.hridaya.sutra.08.013",
+        "ashtanga.hridaya.sutra.08.014",
+        "ashtanga.hridaya.sutra.08.015",
+        "ashtanga.hridaya.sutra.08.016",
+        "ashtanga.hridaya.sutra.08.016-1-p1",
+        "ashtanga.hridaya.sutra.08.017"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-03",
+      "title_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "summary_hi": "अजीर्ण में औषध-निषेध, अपतर्पण, त्रिविध दोष-चिकित्सा, हेतु- और व्याधि-विपर्यय।",
+      "range": "18–24",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.018",
+        "ashtanga.hridaya.sutra.08.019",
+        "ashtanga.hridaya.sutra.08.020",
+        "ashtanga.hridaya.sutra.08.021",
+        "ashtanga.hridaya.sutra.08.022",
+        "ashtanga.hridaya.sutra.08.023",
+        "ashtanga.hridaya.sutra.08.024"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-04",
+      "title_hi": "अजीर्ण के भेद और लक्षण",
+      "summary_hi": "आम, विष्टब्ध, विदग्ध, विलम्बिका, रसशेष; अजीर्ण के सामान्य लक्षण और कारण।",
+      "range": "25–32",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.025",
+        "ashtanga.hridaya.sutra.08.026",
+        "ashtanga.hridaya.sutra.08.027",
+        "ashtanga.hridaya.sutra.08.028",
+        "ashtanga.hridaya.sutra.08.029",
+        "ashtanga.hridaya.sutra.08.030",
+        "ashtanga.hridaya.sutra.08.031",
+        "ashtanga.hridaya.sutra.08.032"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-05",
+      "title_hi": "समशन, अध्यशन, विषमाशन",
+      "summary_hi": "तीन दोषपूर्ण भोजन-विधियाँ और उनका परिणाम।",
+      "range": "33–34",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.033",
+        "ashtanga.hridaya.sutra.08.034"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-06",
+      "title_hi": "भोजन-विधि और पथ्यापथ्य",
+      "summary_hi": "भोजन के नियम, त्याज्य और नित्य-सेव्य द्रव्य, भोजन का क्रम।",
+      "range": "35–45",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.035",
+        "ashtanga.hridaya.sutra.08.036",
+        "ashtanga.hridaya.sutra.08.037",
+        "ashtanga.hridaya.sutra.08.038",
+        "ashtanga.hridaya.sutra.08.039",
+        "ashtanga.hridaya.sutra.08.040",
+        "ashtanga.hridaya.sutra.08.041",
+        "ashtanga.hridaya.sutra.08.042",
+        "ashtanga.hridaya.sutra.08.043",
+        "ashtanga.hridaya.sutra.08.044",
+        "ashtanga.hridaya.sutra.08.045"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-07",
+      "title_hi": "कुक्षि-विभाग और अनुपान",
+      "summary_hi": "उदर के चार भाग; अनुपान के प्रकार, कर्म, निषेध।",
+      "range": "46–54",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.046",
+        "ashtanga.hridaya.sutra.08.047",
+        "ashtanga.hridaya.sutra.08.048",
+        "ashtanga.hridaya.sutra.08.049",
+        "ashtanga.hridaya.sutra.08.050",
+        "ashtanga.hridaya.sutra.08.051",
+        "ashtanga.hridaya.sutra.08.052",
+        "ashtanga.hridaya.sutra.08.053",
+        "ashtanga.hridaya.sutra.08.054"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.08.unit-08",
+      "title_hi": "भोजनोत्तर निषेध और आहार-काल",
+      "summary_hi": "भोजन के बाद त्याज्य कर्म और आहार के उचित काल के लक्षण।",
+      "range": "55ab–55",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.08.055-ab",
+        "ashtanga.hridaya.sutra.08.055"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.001",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "आहारमात्रा",
+      "sanskrit": "मात्राशी सर्वकालं स्यान्मात्रा ह्यग्नेः प्रवर्तिका । मात्रां द्रव्याण्यपेक्षन्ते गुरूण्यपि लघून्यपि ॥ १ ॥",
+      "anuvad_hi": "सदा मात्रा से (उचित परिमाण में) भोजन करने वाला होना चाहिए, क्योंकि मात्रा ही अग्नि को प्रवृत्त (प्रदीप्त) करती है। गुरु और लघु—दोनों प्रकार के द्रव्य मात्रा की अपेक्षा रखते हैं।",
+      "source_locator": "अ. हृ. सू. 8/1 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "मात्राशी सर्वकालं स्यात् मात्रा हि अग्नेः प्रवर्तिका । मात्रां द्रव्याणि अपेक्षन्ते गुरूणि अपि लघूनि अपि",
+      "anvaya_sa": "सर्वकालं मात्राशी स्यात्; हि मात्रा अग्नेः प्रवर्तिका। गुरूणि अपि लघूनि अपि द्रव्याणि मात्राम् अपेक्षन्ते।",
+      "shabdartha": [
+        {
+          "pada": "मात्राशी",
+          "artha_hi": "उचित मात्रा में खाने वाला"
+        },
+        {
+          "pada": "सर्वकालम्",
+          "artha_hi": "सदा"
+        },
+        {
+          "pada": "प्रवर्तिका",
+          "artha_hi": "प्रवृत्त/प्रदीप्त करने वाली"
+        },
+        {
+          "pada": "अपेक्षन्ते",
+          "artha_hi": "अपेक्षा रखते हैं"
+        },
+        {
+          "pada": "गुरूणि",
+          "artha_hi": "भारी"
+        },
+        {
+          "pada": "लघूनि",
+          "artha_hi": "हल्के"
+        }
+      ],
+      "bhavartha_hi": "उचित मात्रा ही अग्नि को ठीक चलाती है; हल्के-भारी सभी द्रव्यों में मात्रा आवश्यक है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 आधुनिक पोषण-विज्ञान में portion control और energy balance इसी विचार के निकट हैं; अधिक भोजन से dyspepsia, कम से undernutrition—यह तुलना है, अनुवाद नहीं।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अध्याय का प्रथम श्लोक—आहारमात्रा और अग्नि का सम्बन्ध (short note / viva)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.002",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "आहारमात्रा",
+      "sanskrit": "गुरूणामर्धसौहित्यं लघूनां नातितृप्तता । मात्राप्रमाणं निर्दिष्टं सुखं यावद्विजीर्यति ॥ २ ॥",
+      "anuvad_hi": "गुरु द्रव्यों का अर्ध-सौहित्य (आधी तृप्ति तक) और लघु द्रव्यों का भी अति-तृप्ति तक नहीं—[सेवन करें]। मात्रा का प्रमाण यही बताया गया है कि [भोजन] जितना सुखपूर्वक पच जाए।",
+      "source_locator": "अ. हृ. सू. 8/2 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "गुरूणाम् अर्धसौहित्यं लघूनां न अतितृप्तता । मात्राप्रमाणं निर्दिष्टं सुखं यावत् विजीर्यति",
+      "anvaya_sa": "गुरूणाम् अर्धसौहित्यं, लघूनां [च] न अतितृप्तता [विहिता]। यावत् सुखं विजीर्यति [तावत्] मात्राप्रमाणं निर्दिष्टम्।",
+      "shabdartha": [
+        {
+          "pada": "अर्धसौहित्यम्",
+          "artha_hi": "आधी तृप्ति"
+        },
+        {
+          "pada": "अतितृप्तता",
+          "artha_hi": "अत्यधिक तृप्ति"
+        },
+        {
+          "pada": "मात्राप्रमाणम्",
+          "artha_hi": "मात्रा का माप"
+        },
+        {
+          "pada": "यावत्",
+          "artha_hi": "जितना"
+        },
+        {
+          "pada": "विजीर्यति",
+          "artha_hi": "पच जाता है"
+        }
+      ],
+      "bhavartha_hi": "गुरु द्रव्य आधा पेट, लघु भी पेट भरकर नहीं; जितना आराम से पचे वही मात्रा।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Satiety से पहले रुकना (early satiety awareness) और भारी, वसा-युक्त भोजन का धीमा gastric emptying—तुलनात्मक संदर्भ।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "गुरु-लघु द्रव्यों की मात्रा; 'सुखं यावद्विजीर्यति' मात्रा की परिभाषा के रूप में उद्धृत।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.003",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "आहारमात्रा",
+      "sanskrit": "भोजनं हीनमात्रं तु न बलोपचयौजसे । सर्वेषां वातरोगाणां हेतुतां च प्रपद्यते ॥ ३ ॥",
+      "anuvad_hi": "हीन मात्रा वाला भोजन बल, उपचय (शरीर-पुष्टि) और ओज के लिए [पर्याप्त] नहीं होता, और सभी वातरोगों का कारण बन जाता है।",
+      "source_locator": "अ. हृ. सू. 8/3 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "भोजनं हीनमात्रं तु न बल-उपचय-ओजसे । सर्वेषां वातरोगाणां हेतुतां च प्रपद्यते",
+      "anvaya_sa": "हीनमात्रं भोजनं तु बलोपचयौजसे न [भवति]; सर्वेषां वातरोगाणां हेतुतां च प्रपद्यते।",
+      "shabdartha": [
+        {
+          "pada": "हीनमात्रम्",
+          "artha_hi": "कम मात्रा वाला"
+        },
+        {
+          "pada": "उपचय",
+          "artha_hi": "शरीर की पुष्टि"
+        },
+        {
+          "pada": "ओजसे",
+          "artha_hi": "ओज के लिए"
+        },
+        {
+          "pada": "हेतुताम्",
+          "artha_hi": "कारण होना"
+        },
+        {
+          "pada": "प्रपद्यते",
+          "artha_hi": "प्राप्त होता है"
+        }
+      ],
+      "bhavartha_hi": "कम भोजन बल-पुष्टि-ओज नहीं देता और वातरोगों का कारण बनता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Chronic undernutrition में weight loss, fatigue, immunity में कमी—हीनमात्रा के परिणामों से तुलनीय।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "हीनमात्रा भोजन के दोष (short answer)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.004",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "आहारमात्रा",
+      "sanskrit": "अतिमात्रं पुनः सर्वानाशु दोषान्प्रकोपयेत् । पीड्यमाना हि वाताद्या युगपत्तेन कोपिताः ॥ ४ ॥",
+      "anuvad_hi": "अति मात्रा [का भोजन] तो सभी दोषों को शीघ्र प्रकुपित कर देता है; क्योंकि उससे दबाए गए वात आदि [दोष] एक साथ कुपित होकर—",
+      "source_locator": "अ. हृ. सू. 8/4 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "अतिमात्रं पुनः सर्वान् आशु दोषान् प्रकोपयेत् । पीड्यमानाः हि वात-आद्याः युगपत् तेन कोपिताः",
+      "anvaya_sa": "अतिमात्रं पुनः सर्वान् दोषान् आशु प्रकोपयेत्; हि तेन पीड्यमानाः वाताद्याः युगपत् कोपिताः [भवन्ति]।",
+      "shabdartha": [
+        {
+          "pada": "अतिमात्रम्",
+          "artha_hi": "अधिक मात्रा"
+        },
+        {
+          "pada": "आशु",
+          "artha_hi": "शीघ्र"
+        },
+        {
+          "pada": "प्रकोपयेत्",
+          "artha_hi": "प्रकुपित करता है"
+        },
+        {
+          "pada": "पीड्यमानाः",
+          "artha_hi": "दबाए जाते हुए"
+        },
+        {
+          "pada": "युगपत्",
+          "artha_hi": "एक साथ"
+        }
+      ],
+      "bhavartha_hi": "अधिक भोजन तीनों दोषों को एक साथ शीघ्र कुपित करता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Overeating से acute gastric distension, reflux और vomiting/diarrhoea—अतिमात्रा का आधुनिक समानान्तर।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अतिमात्रा भोजन → अलसक/विषूचिका का निदान-क्रम।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.005",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "आमेनान्नेन दुष्टेन तदेवाविश्य कुर्वते । विष्टम्भयन्तोऽलसकं च्यावयन्तो विषूचिकाम् ॥ ५ ॥",
+      "anuvad_hi": "उसी दूषित आम अन्न में प्रविष्ट होकर, [उसे] रोकते हुए अलसक और [ऊपर-नीचे] निकालते हुए विषूचिका उत्पन्न करते हैं।",
+      "source_locator": "अ. हृ. सू. 8/5 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "आमेन अन्नेन दुष्टेन तत् एव आविश्य कुर्वते । विष्टम्भयन्तः अलसकं च्यावयन्तः विषूचिकाम्",
+      "anvaya_sa": "[ते दोषाः] तत् एव दुष्टेन आमेन अन्नेन आविश्य, विष्टम्भयन्तः अलसकं, च्यावयन्तः विषूचिकां कुर्वते।",
+      "shabdartha": [
+        {
+          "pada": "आमेन",
+          "artha_hi": "अपक्व से"
+        },
+        {
+          "pada": "आविश्य",
+          "artha_hi": "प्रवेश करके"
+        },
+        {
+          "pada": "विष्टम्भयन्तः",
+          "artha_hi": "रोकते हुए"
+        },
+        {
+          "pada": "अलसकम्",
+          "artha_hi": "अलसक रोग"
+        },
+        {
+          "pada": "च्यावयन्तः",
+          "artha_hi": "गिराते/निकालते हुए"
+        },
+        {
+          "pada": "विषूचिकाम्",
+          "artha_hi": "विषूचिका रोग"
+        }
+      ],
+      "bhavartha_hi": "दोष आम अन्न को रोकें तो अलसक, निकालें तो विषूचिका।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 विषूचिका की तुलना acute gastroenteritis/cholera-like illness से और अलसक की acute gastric stasis/ileus से की जाती है—केवल तुलनात्मक।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अलसक बनाम विषूचिका का भेद (long/short question में बार-बार)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.006",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "अधरोत्तरमार्गाभ्यां सहसैवाजितात्मनः । प्रयाति नोर्ध्वं नाधस्तादाहारो न च पच्यते ॥ ६ ॥",
+      "anuvad_hi": "अजितात्मा (असंयमी) व्यक्ति के अधः और ऊर्ध्व मार्गों से [अन्न] अचानक [निकलता है—यह विषूचिका है]। [अलसक में] आहार न ऊपर जाता है, न नीचे, और न पचता है;",
+      "source_locator": "अ. हृ. सू. 8/6 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.007",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "आमाशयेऽलसीभूतस्तेन सोऽलसकः स्मृतः । विविधैर्वेदनोद्भेदैर्वाय्वादिभृशकोपतः ॥ ७ ॥",
+      "anuvad_hi": "आमाशय में आलसी (निष्क्रिय) होकर पड़ा रहता है, इसलिए वह अलसक कहलाता है। वायु आदि के तीव्र प्रकोप से नाना प्रकार की वेदनाओं के उठने से—",
+      "source_locator": "अ. हृ. सू. 8/7 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "आमाशये अलसीभूतः तेन सः अलसकः स्मृतः । विविधैः वेदना-उद्भेदैः वायु-आदि-भृश-कोपतः",
+      "anvaya_sa": "[आहारः] आमाशये अलसीभूतः [तिष्ठति], तेन सः अलसकः स्मृतः। वाय्वादिभृशकोपतः विविधैः वेदनोद्भेदैः—",
+      "shabdartha": [
+        {
+          "pada": "अलसीभूतः",
+          "artha_hi": "निष्क्रिय हुआ"
+        },
+        {
+          "pada": "स्मृतः",
+          "artha_hi": "कहा गया"
+        },
+        {
+          "pada": "वेदनोद्भेदैः",
+          "artha_hi": "पीड़ाओं के उठने से"
+        },
+        {
+          "pada": "भृशकोपतः",
+          "artha_hi": "तीव्र प्रकोप से"
+        }
+      ],
+      "bhavartha_hi": "आमाशय में निष्क्रिय पड़ा अन्न 'अलसक' कहलाता है—यह नाम की निरुक्ति है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Gastric outlet obstruction/ileus में भोजन न ऊपर जाता न नीचे—अलसक की तुलना; निदान आधुनिक जाँच से ही।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अलसक की निरुक्ति (viva)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.008",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "सूचीभिरिव गात्राणि विध्यतीति विषूचिका । तत्र शूलभ्रमानाहकम्पस्तम्भादयोऽनिलात् ॥ ८ ॥",
+      "anuvad_hi": "[जो] अङ्गों को मानो सुइयों से बींधती है, इसलिए वह विषूचिका कहलाती है। उसमें वात से शूल, भ्रम, आनाह, कम्प, स्तम्भ आदि होते हैं;",
+      "source_locator": "अ. हृ. सू. 8/8 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "सूचीभिः इव गात्राणि विध्यति इति विषूचिका । तत्र शूल-भ्रम-आनाह-कम्प-स्तम्भ-आदयः अनिलात्",
+      "anvaya_sa": "[सा] गात्राणि सूचीभिः इव विध्यति इति विषूचिका। तत्र अनिलात् शूलभ्रमानाहकम्पस्तम्भादयः [भवन्ति]।",
+      "shabdartha": [
+        {
+          "pada": "सूचीभिः",
+          "artha_hi": "सुइयों से"
+        },
+        {
+          "pada": "गात्राणि",
+          "artha_hi": "अङ्गों को"
+        },
+        {
+          "pada": "विध्यति",
+          "artha_hi": "बींधती है"
+        },
+        {
+          "pada": "आनाह",
+          "artha_hi": "अफारा/अवरोध"
+        },
+        {
+          "pada": "स्तम्भ",
+          "artha_hi": "जकड़न"
+        },
+        {
+          "pada": "अनिलात्",
+          "artha_hi": "वात से"
+        }
+      ],
+      "bhavartha_hi": "सुई चुभने जैसी पीड़ा से विषूचिका नाम; वात से शूल, भ्रम, आनाह, कम्प, स्तम्भ।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Severe dehydration में muscle cramps और electrolyte imbalance—विषूचिका के 'सुई-सी' वेदना वर्णन से तुलनीय।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "विषूचिका की निरुक्ति और वातज लक्षण।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.009",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "पित्ताज्ज्वरातिसारान्तर्दाहतृट्प्रलयादयः । कफाच्छर्द्यङ्गगुरुतावाक्सङ्गष्ठीवनादयः ॥ ९ ॥",
+      "anuvad_hi": "पित्त से ज्वर, अतिसार, अन्तर्दाह, तृष्णा, प्रलय (मूर्च्छा) आदि; कफ से छर्दि, अङ्गों का भारीपन, वाक्-सङ्ग (बोलने में रुकावट), ष्ठीवन (बार-बार थूकना) आदि होते हैं।",
+      "source_locator": "अ. हृ. सू. 8/9 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.010",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "विशेषाद्दुर्बलस्याल्पवह्नेर्वेगविधारिणः । पीडितं मारुतेनान्नं श्लेष्मणा रुद्धमन्तरा ॥ १० ॥",
+      "anuvad_hi": "विशेषकर दुर्बल, अल्प अग्नि वाले और वेगों को रोकने वाले व्यक्ति का अन्न, वायु द्वारा दबाया हुआ और कफ द्वारा बीच में रोका हुआ—",
+      "source_locator": "अ. हृ. सू. 8/10 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.011",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "अलसं क्षोभितं दोषैः शल्यत्वेनैव संस्थितम् । शूलादीन्कुरुते तीव्रांश्छर्द्यतीसारवर्जितान् ॥ ११ ॥",
+      "anuvad_hi": "अलस (निष्क्रिय), दोषों से क्षुब्ध होकर शल्य (काँटे) के समान ही स्थित रहता है और छर्दि-अतिसार रहित तीव्र शूल आदि उत्पन्न करता है।",
+      "source_locator": "अ. हृ. सू. 8/11 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.012",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "सोऽलसोऽत्यर्थदुष्टास्तु दोषा दुष्टामबद्धखाः । यान्तस्तिर्यक्तनुं सर्वां दण्डवत्स्तम्भयन्ति चेत् ॥ १२ ॥",
+      "anuvad_hi": "वह अलसक है। और यदि अत्यधिक दुष्ट दोष, दुष्ट आम से स्रोतस् (ख) को अवरुद्ध करके, तिरछे जाते हुए पूरे शरीर को दण्ड के समान जकड़ दें,",
+      "source_locator": "अ. हृ. सू. 8/12 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.013",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "दण्डकालसकं नाम तं त्यजेदाशुकारिणम् । विरुद्धाध्यशनाजीर्णशीलिनो विषलक्षणम् ॥ १३ ॥",
+      "anuvad_hi": "तो उसे दण्डालसक कहते हैं; शीघ्र मारने वाले उस [रोग] को [असाध्य मानकर] त्याग दे। विरुद्ध आहार, अध्यशन और अजीर्ण के अभ्यासी व्यक्ति में विष जैसे लक्षणों वाला—",
+      "source_locator": "अ. हृ. सू. 8/13 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "दण्डकालसकं नाम तं त्यजेत् आशुकारिणम् । विरुद्ध-अध्यशन-अजीर्ण-शीलिनः विषलक्षणम्",
+      "anvaya_sa": "तं दण्डकालसकं नाम आशुकारिणं त्यजेत्। विरुद्धाध्यशनाजीर्णशीलिनः विषलक्षणम्—",
+      "shabdartha": [
+        {
+          "pada": "दण्डकालसकम्",
+          "artha_hi": "दण्ड-सी जकड़न वाला अलसक"
+        },
+        {
+          "pada": "आशुकारिणम्",
+          "artha_hi": "शीघ्र घातक"
+        },
+        {
+          "pada": "त्यजेत्",
+          "artha_hi": "छोड़ दे (असाध्य)"
+        },
+        {
+          "pada": "शीलिनः",
+          "artha_hi": "अभ्यासी का"
+        },
+        {
+          "pada": "विषलक्षणम्",
+          "artha_hi": "विष जैसे लक्षणों वाला"
+        }
+      ],
+      "bhavartha_hi": "दण्डालसक शीघ्र घातक और असाध्य है; विरुद्धाहार आदि के अभ्यासी में विष-सदृश आम बनता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 दण्डालसक की तुलना कभी-कभी tetany/severe electrolyte disturbance या generalised rigidity से की जाती है—पुष्टि नहीं, केवल चर्चा-बिन्दु।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "दण्डालसक—असाध्यता (short note)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.014",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "आमदोषं महाघोरं वर्जयेद्विषसंज्ञकम् । विषरूपाशुकारित्वाद्विरुद्धोपक्रमत्वतः ॥ १४ ॥",
+      "anuvad_hi": "आमदोष अत्यन्त घोर है; विष के समान रूप और शीघ्रकारी होने तथा [उसकी] चिकित्सा परस्पर-विरुद्ध होने से उस विषसंज्ञक (आमविष) को [असाध्य मानकर] छोड़ दे।",
+      "source_locator": "अ. हृ. सू. 8/14 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "आमदोषं महाघोरं वर्जयेत् विषसंज्ञकम् । विषरूप-आशुकारित्वात् विरुद्ध-उपक्रमत्वतः",
+      "anvaya_sa": "विषरूपाशुकारित्वात् विरुद्धोपक्रमत्वतः [च] महाघोरं विषसंज्ञकम् आमदोषं वर्जयेत्।",
+      "shabdartha": [
+        {
+          "pada": "आमदोषम्",
+          "artha_hi": "आम-जन्य दोष"
+        },
+        {
+          "pada": "विषसंज्ञकम्",
+          "artha_hi": "आमविष नामक"
+        },
+        {
+          "pada": "आशुकारित्वात्",
+          "artha_hi": "शीघ्रकारी होने से"
+        },
+        {
+          "pada": "विरुद्धोपक्रमत्वतः",
+          "artha_hi": "चिकित्सा परस्पर-विरुद्ध होने से"
+        },
+        {
+          "pada": "वर्जयेत्",
+          "artha_hi": "छोड़ दे"
+        }
+      ],
+      "bhavartha_hi": "आमविष विष-सदृश, शीघ्रकारी और विरुद्ध-चिकित्सा वाला होने से असाध्य है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 आम को उष्ण-तीक्ष्ण उपचार चाहिए और विष को शीत—यही 'विरुद्धोपक्रम'; आधुनिक संदर्भ में severe food poisoning/toxaemia से तुलना।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आमविष के असाध्य होने के दो कारण (frequent viva)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.015",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "अथाममलसीभूतं साध्यं त्वरितमुल्लिखेत् । पीत्वा सोग्रापटुफलं वार्युष्णं योजयेत्ततः ॥ १५ ॥",
+      "anuvad_hi": "अब, साध्य अलसीभूत आम को शीघ्र वमन द्वारा निकाले—उग्रा (वचा), पटु (लवण) और फल (मदनफल) सहित उष्ण जल पिलाकर; उसके बाद—",
+      "source_locator": "अ. हृ. सू. 8/15 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.016",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "स्वेदनं फलवर्तिं च मलवातानुलोमनीम् । नाम्यमानानि चाङ्गानि भृशं स्विन्नानि वेष्टयेत् ॥ १६ ॥",
+      "anuvad_hi": "स्वेदन और मल-वात का अनुलोमन करने वाली फलवर्ति का प्रयोग करे; [ऐंठन से] मुड़ते हुए अङ्गों को खूब स्वेदित करके [वस्त्र से] लपेट दे।",
+      "source_locator": "अ. हृ. सू. 8/16 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.016-1-p1",
+      "label": "16.1+1",
+      "kind": "supplementary",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "मदनं पिप्पली कुष्ठं वचा गौराश्च सर्षपाः । गुडक्षारसमायुक्ता फलवर्तिः प्रशस्यते ॥ १६.१+१ ॥",
+      "anuvad_hi": "मदनफल, पिप्पली, कुष्ठ, वचा और गौरसर्षप—इनको गुड़ और क्षार से मिलाकर बनी फलवर्ति प्रशस्त है।",
+      "source_locator": "अ. हृ. सू. 8/16.1+1 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.017",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "अलसक, विषूचिका, दण्डालसक और आमविष",
+      "sanskrit": "विषूच्यामतिवृद्धायां पार्ष्ण्योर्दाहः प्रशस्यते । तदहश्चोपवास्यैनं विरिक्तवदुपाचरेत् ॥ १७ ॥",
+      "anuvad_hi": "विषूचिका अत्यधिक बढ़ जाने पर दोनों एड़ियों पर दाह (दागना) प्रशस्त है। उस दिन रोगी को उपवास कराकर विरेचन के बाद के समान (संसर्जन-क्रम से) उपचार करे।",
+      "source_locator": "अ. हृ. सू. 8/17 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.018",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "तीव्रार्तिरपि नाजीर्णी पिबेच्छूलघ्नमौषधम् । आमसन्नोऽनलो नालं पक्तुं दोषौषधाशनम् ॥ १८ ॥",
+      "anuvad_hi": "तीव्र पीड़ा होने पर भी अजीर्ण वाला व्यक्ति शूलनाशक औषध न पिए; आम से दबी हुई अग्नि दोष, औषध और आहार को पचाने में समर्थ नहीं होती,",
+      "source_locator": "अ. हृ. सू. 8/18 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.019",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "निहन्यादपि चैतेषां विभ्रमः सहसातुरम् । जीर्णाशने तु भैषज्यं युञ्ज्यात्स्तब्धगुरूदरे ॥ १९ ॥",
+      "anuvad_hi": "और इन [तीनों] का विभ्रम (उपद्रव) रोगी को अचानक मार भी सकता है। भोजन पच जाने पर, यदि उदर स्तब्ध और भारी हो, तो औषध दे—",
+      "source_locator": "अ. हृ. सू. 8/19 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.020",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "दोषशेषस्य पाकार्थमग्नेः संधुक्षणाय च । शान्तिरामविकाराणां भवति त्वपतर्पणात् ॥ २० ॥",
+      "anuvad_hi": "दोष-शेष को पचाने और अग्नि को संधुक्षित (प्रदीप्त) करने के लिए। आमविकारों की शान्ति अपतर्पण से होती है।",
+      "source_locator": "अ. हृ. सू. 8/20 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "दोषशेषस्य पाकार्थम् अग्नेः संधुक्षणाय च । शान्तिः आमविकाराणां भवति तु अपतर्पणात्",
+      "anvaya_sa": "दोषशेषस्य पाकार्थम् अग्नेः संधुक्षणाय च [औषधं युञ्ज्यात्]। आमविकाराणां शान्तिः तु अपतर्पणात् भवति।",
+      "shabdartha": [
+        {
+          "pada": "दोषशेषस्य",
+          "artha_hi": "बचे हुए दोष के"
+        },
+        {
+          "pada": "पाकार्थम्",
+          "artha_hi": "पचाने के लिए"
+        },
+        {
+          "pada": "संधुक्षणाय",
+          "artha_hi": "प्रदीप्त करने के लिए"
+        },
+        {
+          "pada": "अपतर्पणात्",
+          "artha_hi": "अपतर्पण (लङ्घन) से"
+        }
+      ],
+      "bhavartha_hi": "आमविकार अपतर्पण से शान्त होते हैं; शेष दोष पचाने और अग्नि जगाने हेतु औषध।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Acute dyspepsia में थोड़ी देर का bowel rest और हल्का आहार—अपतर्पण सिद्धान्त का व्यावहारिक समानान्तर।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आमविकार चिकित्सा-सूत्र: अपतर्पण।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.021",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "त्रिविधं त्रिविधे दोषे तत्समीक्ष्य प्रयोजयेत् । तत्राल्पे लङ्घनं पथ्यं मध्ये लङ्घनपाचनम् ॥ २१ ॥",
+      "anuvad_hi": "तीन प्रकार के दोष में उसकी परीक्षा करके तीन प्रकार का [अपतर्पण] प्रयोग करे—अल्प [दोष] में लङ्घन पथ्य है, मध्य में लङ्घन और पाचन,",
+      "source_locator": "अ. हृ. सू. 8/21 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "त्रिविधं त्रिविधे दोषे तत् समीक्ष्य प्रयोजयेत् । तत्र अल्पे लङ्घनं पथ्यं मध्ये लङ्घन-पाचनम्",
+      "anvaya_sa": "त्रिविधे दोषे तत् त्रिविधं [अपतर्पणं] समीक्ष्य प्रयोजयेत्; तत्र अल्पे [दोषे] लङ्घनं पथ्यं, मध्ये लङ्घनपाचनम्,",
+      "shabdartha": [
+        {
+          "pada": "त्रिविधम्",
+          "artha_hi": "तीन प्रकार का"
+        },
+        {
+          "pada": "समीक्ष्य",
+          "artha_hi": "परीक्षा करके"
+        },
+        {
+          "pada": "अल्पे",
+          "artha_hi": "अल्प (दोष) में"
+        },
+        {
+          "pada": "लङ्घनम्",
+          "artha_hi": "उपवास/लाघव"
+        },
+        {
+          "pada": "पाचनम्",
+          "artha_hi": "आम-पाचक औषध"
+        }
+      ],
+      "bhavartha_hi": "दोष अल्प हो तो लङ्घन, मध्य हो तो लङ्घन-पाचन।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 रोग-भार के अनुसार उपचार की तीव्रता बढ़ाना (stepped care) आधुनिक चिकित्सा का भी सिद्धान्त है—तुलना।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "त्रिविध अपतर्पण—अल्प/मध्य/प्रभूत दोष (long question का भाग)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.022",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "प्रभूते शोधनं तद्धि मूलादुन्मूलयेन्मलान् । एवमन्यानपि व्याधीन्स्वनिदानविपर्ययात् ॥ २२ ॥",
+      "anuvad_hi": "प्रभूत (अधिक) में शोधन; क्योंकि वह मलों को जड़ से उखाड़ देता है। इसी प्रकार अन्य व्याधियों की भी अपने निदान के विपर्यय से—",
+      "source_locator": "अ. हृ. सू. 8/22 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "प्रभूते शोधनं तत् हि मूलात् उन्मूलयेत् मलान् । एवम् अन्यान् अपि व्याधीन् स्वनिदानविपर्ययात्",
+      "anvaya_sa": "प्रभूते [दोषे] शोधनम्; हि तत् मलान् मूलात् उन्मूलयेत्। एवम् अन्यान् अपि व्याधीन् स्वनिदानविपर्ययात् [चिकित्सेत्]।",
+      "shabdartha": [
+        {
+          "pada": "प्रभूते",
+          "artha_hi": "अधिक होने पर"
+        },
+        {
+          "pada": "शोधनम्",
+          "artha_hi": "वमन-विरेचन आदि"
+        },
+        {
+          "pada": "मूलात्",
+          "artha_hi": "जड़ से"
+        },
+        {
+          "pada": "उन्मूलयेत्",
+          "artha_hi": "उखाड़ देता है"
+        },
+        {
+          "pada": "स्वनिदानविपर्ययात्",
+          "artha_hi": "अपने कारण के विपरीत उपचार से"
+        }
+      ],
+      "bhavartha_hi": "दोष अधिक हो तो शोधन, जो मल को जड़ से हटाता है; अन्य रोगों में भी निदान-विपर्यय।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Cause-directed therapy (कारण हटाना) और elimination—निदान-परिवर्जन का आधुनिक समानान्तर।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "प्रभूत दोष में शोधन; निदान-विपर्यय चिकित्सा।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.023",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "चिकित्सेदनुबन्धे तु सति हेतुविपर्ययम् । त्यक्त्वा यथायथं वैद्यो युञ्ज्याद्व्याधिविपर्ययम् ॥ २३ ॥",
+      "anuvad_hi": "चिकित्सा करे; परन्तु अनुबन्ध (रोग के जम जाने) पर वैद्य हेतु-विपर्यय को छोड़कर यथायोग्य व्याधि-विपर्यय का प्रयोग करे,",
+      "source_locator": "अ. हृ. सू. 8/23 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.024",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "अजीर्ण चिकित्सा के सिद्धान्त",
+      "sanskrit": "तदर्थकारि वा पक्वे दोषे त्विद्धे च पावके । हितमभ्यञ्जनस्नेहपानवस्त्यादि युक्तितः ॥ २४ ॥",
+      "anuvad_hi": "अथवा तदर्थकारी (उसी प्रयोजन को सिद्ध करने वाला) [उपचार]। दोष पक जाने और अग्नि प्रदीप्त हो जाने पर युक्तिपूर्वक अभ्यञ्जन, स्नेहपान, वस्ति आदि हितकर हैं।",
+      "source_locator": "अ. हृ. सू. 8/24 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.025",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "अजीर्णं च कफादामं तत्र शोफोऽक्षिगण्डयोः । सद्योभुक्त इवोद्गारः प्रसेकोत्क्लेशगौरवम् ॥ २५ ॥",
+      "anuvad_hi": "और अजीर्ण [तीन प्रकार का है]—कफ से आमाजीर्ण; उसमें आँखों और कपोलों पर शोफ, तुरन्त खाए हुए के समान डकार, प्रसेक (मुँह में पानी), उत्क्लेश और भारीपन होता है;",
+      "source_locator": "अ. हृ. सू. 8/25 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "अजीर्णं च कफात् आमं तत्र शोफः अक्षि-गण्डयोः । सद्योभुक्ते इव उद्गारः प्रसेक-उत्क्लेश-गौरवम्",
+      "anvaya_sa": "अजीर्णं च [त्रिविधम्]—कफात् आमम्; तत्र अक्षिगण्डयोः शोफः, सद्योभुक्ते इव उद्गारः, प्रसेकोत्क्लेशगौरवम् [च भवति]।",
+      "shabdartha": [
+        {
+          "pada": "आमम्",
+          "artha_hi": "आमाजीर्ण"
+        },
+        {
+          "pada": "गण्डयोः",
+          "artha_hi": "कपोलों पर"
+        },
+        {
+          "pada": "सद्योभुक्ते इव",
+          "artha_hi": "मानो अभी खाया हो"
+        },
+        {
+          "pada": "उद्गारः",
+          "artha_hi": "डकार"
+        },
+        {
+          "pada": "प्रसेकः",
+          "artha_hi": "मुँह में पानी आना"
+        },
+        {
+          "pada": "उत्क्लेशः",
+          "artha_hi": "जी मिचलाना"
+        }
+      ],
+      "bhavartha_hi": "कफज आमाजीर्ण: आँख-कपोल पर शोथ, ताज़े भोजन-सी डकार, प्रसेक, उत्क्लेश, भारीपन।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Postprandial fullness, nausea, water-brash—functional dyspepsia के लक्षणों से तुलनीय।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अजीर्ण के भेद—आमाजीर्ण के लक्षण (long question: 'अजीर्ण के प्रकार, लक्षण, चिकित्सा')।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.026",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "विष्टब्धमनिलाच्छूलविबन्धाध्मानसादकृत् । पित्ताद्विदग्धं तृण्मोहभ्रमाम्लोद्गारदाहवत् ॥ २६ ॥",
+      "anuvad_hi": "वात से विष्टब्धाजीर्ण—शूल, विबन्ध, आध्मान और अवसाद करता है; पित्त से विदग्धाजीर्ण—तृष्णा, मोह, भ्रम, खट्टी डकार और दाह से युक्त होता है।",
+      "source_locator": "अ. हृ. सू. 8/26 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "विष्टब्धम् अनिलात् शूल-विबन्ध-आध्मान-साद-कृत् । पित्तात् विदग्धं तृट्-मोह-भ्रम-अम्ल-उद्गार-दाहवत्",
+      "anvaya_sa": "अनिलात् विष्टब्धं शूलविबन्धाध्मानसादकृत्; पित्तात् विदग्धं तृण्मोहभ्रमाम्लोद्गारदाहवत् [भवति]।",
+      "shabdartha": [
+        {
+          "pada": "विष्टब्धम्",
+          "artha_hi": "विष्टब्धाजीर्ण"
+        },
+        {
+          "pada": "विबन्ध",
+          "artha_hi": "मल-अवरोध"
+        },
+        {
+          "pada": "आध्मान",
+          "artha_hi": "पेट फूलना"
+        },
+        {
+          "pada": "साद",
+          "artha_hi": "थकावट"
+        },
+        {
+          "pada": "विदग्धम्",
+          "artha_hi": "विदग्धाजीर्ण"
+        },
+        {
+          "pada": "अम्लोद्गार",
+          "artha_hi": "खट्टी डकार"
+        }
+      ],
+      "bhavartha_hi": "वातज विष्टब्ध: शूल, विबन्ध, आध्मान; पित्तज विदग्ध: तृष्णा, मोह, भ्रम, खट्टी डकार, दाह।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 विदग्धाजीर्ण की तुलना hyperacidity/GERD से, विष्टब्ध की bloating-predominant dyspepsia से—तुलनात्मक।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "तीनों अजीर्ण की तुलनात्मक तालिका—प्रिय प्रश्न।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.027",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "लङ्घनं कार्यमामे तु विष्टब्धे स्वेदनं भृशम् । विदग्धे वमनं यद्वा यथावस्थं हितं भवेत् ॥ २७ ॥",
+      "anuvad_hi": "आमाजीर्ण में लङ्घन करना चाहिए, विष्टब्ध में खूब स्वेदन, विदग्ध में वमन—अथवा अवस्था के अनुसार जो हितकर हो।",
+      "source_locator": "अ. हृ. सू. 8/27 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.028",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "गरीयसो भवेल्लीनादामादेव विलम्बिका । कफवातानुबद्धामलिङ्गा तत्समसाधना ॥ २८ ॥",
+      "anuvad_hi": "अधिक गुरु और लीन (स्रोतों में चिपके) आम से ही विलम्बिका होती है—कफ-वात से अनुबद्ध, आम के लक्षणों वाली; उसकी चिकित्सा भी उसी (आम) के समान है।",
+      "source_locator": "अ. हृ. सू. 8/28 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.029",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "अश्रद्धा हृद्व्यथा शुद्धेऽप्युद्गारे रसशेषतः । शयीत किञ्चिदेवात्र सर्वश्चानाशितो दिवा ॥ २९ ॥",
+      "anuvad_hi": "शुद्ध डकार आने पर भी अश्रद्धा (भोजन में अरुचि) और हृदय में व्यथा रसशेष [अजीर्ण] से होती है। इसमें कुछ सो लेना चाहिए। और सभी [अजीर्णी] दिन में बिना खाए—",
+      "source_locator": "अ. हृ. सू. 8/29 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "अश्रद्धा हृद्व्यथा शुद्धे अपि उद्गारे रसशेषतः । शयीत किञ्चित् एव अत्र सर्वः च अनाशितः दिवा",
+      "anvaya_sa": "शुद्धे उद्गारे अपि अश्रद्धा हृद्व्यथा [च] रसशेषतः [भवतः]। अत्र किञ्चित् एव शयीत; सर्वः च [अजीर्णी] अनाशितः दिवा [स्वप्यात्]।",
+      "shabdartha": [
+        {
+          "pada": "अश्रद्धा",
+          "artha_hi": "भोजन की इच्छा न होना"
+        },
+        {
+          "pada": "हृद्व्यथा",
+          "artha_hi": "छाती में व्यथा"
+        },
+        {
+          "pada": "शुद्धे उद्गारे",
+          "artha_hi": "शुद्ध डकार होने पर"
+        },
+        {
+          "pada": "रसशेषतः",
+          "artha_hi": "रसशेष अजीर्ण से"
+        },
+        {
+          "pada": "अनाशितः",
+          "artha_hi": "बिना खाए"
+        }
+      ],
+      "bhavartha_hi": "शुद्ध डकार के बाद भी अरुचि-हृद्व्यथा रसशेष के लक्षण; थोड़ा सो लेना हितकर।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Delayed digestion/post-prandial discomfort में आराम और भोजन टालना—सामान्य परामर्श से मेल।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रसशेषाजीर्ण—चौथा अजीर्ण (विलम्बिका के साथ) — short note।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.030",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "स्वप्यादजीर्णी संजातबुभुक्षोऽद्यान्मितं लघु । विबन्धोऽतिप्रवृत्तिर्वा ग्लानिर्मारुतमूढता ॥ ३० ॥",
+      "anuvad_hi": "सो जाएँ; भूख लगने पर अजीर्णी थोड़ा और लघु भोजन करे। विबन्ध या अति-प्रवृत्ति (मल का अधिक निकलना), ग्लानि, वायु का मूढ़ होना (अवरुद्ध गति),",
+      "source_locator": "अ. हृ. सू. 8/30 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.031",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "अजीर्णलिङ्गं सामान्यं विष्टम्भो गौरवं भ्रमः । न चातिमात्रमेवान्नमामदोषाय केवलम् ॥ ३१ ॥",
+      "anuvad_hi": "विष्टम्भ, गौरव और भ्रम—ये अजीर्ण के सामान्य लक्षण हैं। केवल अति मात्रा भोजन ही आमदोष का कारण नहीं है—",
+      "source_locator": "अ. हृ. सू. 8/31 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.032",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "अजीर्ण के भेद और लक्षण",
+      "sanskrit": "द्विष्टविष्टम्भिदग्धामगुरुरूक्षहिमाशुचि । विदाहि शुष्कमत्यम्बुप्लुतं चान्नं न जीर्यति ॥ ३२ ॥",
+      "anuvad_hi": "द्विष्ट (अप्रिय), विष्टम्भी, दग्ध, कच्चा, गुरु, रूक्ष, शीत, अशुचि, विदाही, सूखा और अत्यधिक जल में भीगा अन्न भी नहीं पचता;",
+      "source_locator": "अ. हृ. सू. 8/32 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.033",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "समशन, अध्यशन, विषमाशन",
+      "sanskrit": "उपतप्तेन भुक्तं च शोकक्रोधक्षुदादिभिः । मिश्रं पथ्यमपथ्यं च भुक्तं समशनं मतम् ॥ ३३ ॥",
+      "anuvad_hi": "तथा शोक, क्रोध, भूख आदि से उपतप्त (पीड़ित) व्यक्ति द्वारा खाया गया [अन्न भी नहीं पचता]। पथ्य और अपथ्य मिलाकर खाना समशन माना गया है।",
+      "source_locator": "अ. हृ. सू. 8/33 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "उपतप्तेन भुक्तं च शोक-क्रोध-क्षुत्-आदिभिः । मिश्रं पथ्यम् अपथ्यं च भुक्तं समशनं मतम्",
+      "anvaya_sa": "शोकक्रोधक्षुदादिभिः उपतप्तेन भुक्तं च [अन्नं न जीर्यति]। पथ्यम् अपथ्यं च मिश्रं भुक्तं समशनं मतम्।",
+      "shabdartha": [
+        {
+          "pada": "उपतप्तेन",
+          "artha_hi": "पीड़ित व्यक्ति द्वारा"
+        },
+        {
+          "pada": "शोक",
+          "artha_hi": "दुःख"
+        },
+        {
+          "pada": "क्रोध",
+          "artha_hi": "गुस्सा"
+        },
+        {
+          "pada": "मिश्रम्",
+          "artha_hi": "मिलाकर"
+        },
+        {
+          "pada": "समशनम्",
+          "artha_hi": "पथ्य-अपथ्य मिश्रित भोजन"
+        }
+      ],
+      "bhavartha_hi": "शोक-क्रोध में खाया अन्न नहीं पचता; पथ्य-अपथ्य मिलाकर खाना समशन है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 तनाव (stress) से gut motility और secretion पर प्रभाव—brain-gut axis का आधुनिक संदर्भ।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "समशन की परिभाषा (MCQ/viva)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.034",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "समशन, अध्यशन, विषमाशन",
+      "sanskrit": "विद्यादध्यशनं भूयो भुक्तस्योपरि भोजनम् । अकाले बहु चाल्पं वा भुक्तं तु विषमाशनम् ॥ ३४ ॥",
+      "anuvad_hi": "खाए हुए [अन्न के पचने से पहले] उसके ऊपर फिर भोजन करना अध्यशन जानें। अनुचित समय पर अधिक या कम खाना विषमाशन है।",
+      "source_locator": "अ. हृ. सू. 8/34 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "विद्यात् अध्यशनं भूयः भुक्तस्य उपरि भोजनम् । अकाले बहु च अल्पं वा भुक्तं तु विषमाशनम्",
+      "anvaya_sa": "भुक्तस्य उपरि भूयः भोजनम् अध्यशनं विद्यात्। अकाले बहु अल्पं वा भुक्तं तु विषमाशनम् [विद्यात्]।",
+      "shabdartha": [
+        {
+          "pada": "अध्यशनम्",
+          "artha_hi": "पूर्व भोजन के ऊपर भोजन"
+        },
+        {
+          "pada": "भुक्तस्य उपरि",
+          "artha_hi": "खाए हुए के ऊपर"
+        },
+        {
+          "pada": "अकाले",
+          "artha_hi": "अनुचित समय पर"
+        },
+        {
+          "pada": "विषमाशनम्",
+          "artha_hi": "असमय, असम मात्रा में भोजन"
+        }
+      ],
+      "bhavartha_hi": "पचने से पहले फिर खाना अध्यशन; असमय अधिक या कम खाना विषमाशन।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Frequent snacking और irregular meal timing का metabolic health पर दुष्प्रभाव—तुलनीय आधुनिक अवधारणा।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "समशन-अध्यशन-विषमाशन की परिभाषाएँ—अत्यन्त प्रिय short question।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.035",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "त्रीण्यप्येतानि मृत्युं वा घोरान्व्याधीन्सृजन्ति वा । काले सात्म्यं शुचि हितं स्निग्धोष्णं लघु तन्मनाः ॥ ३५ ॥",
+      "anuvad_hi": "ये तीनों मृत्यु या घोर व्याधियाँ उत्पन्न करते हैं। [भोजन] उचित काल में, सात्म्य, शुद्ध, हितकर, स्निग्ध, उष्ण और लघु [हो, और खाने वाला] तन्मना (भोजन में मन लगाए) होकर—",
+      "source_locator": "अ. हृ. सू. 8/35 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "त्रीणि अपि एतानि मृत्युं वा घोरान् व्याधीन् सृजन्ति वा । काले सात्म्यं शुचि हितं स्निग्ध-उष्णं लघु तन्मनाः",
+      "anvaya_sa": "एतानि त्रीणि अपि मृत्युं वा घोरान् व्याधीन् वा सृजन्ति। [पुरुषः] तन्मनाः काले सात्म्यं शुचि हितं स्निग्धोष्णं लघु [भुञ्जीत]—",
+      "shabdartha": [
+        {
+          "pada": "सृजन्ति",
+          "artha_hi": "उत्पन्न करते हैं"
+        },
+        {
+          "pada": "काले",
+          "artha_hi": "उचित समय पर"
+        },
+        {
+          "pada": "सात्म्यम्",
+          "artha_hi": "अनुकूल/अभ्यस्त"
+        },
+        {
+          "pada": "शुचि",
+          "artha_hi": "शुद्ध"
+        },
+        {
+          "pada": "तन्मनाः",
+          "artha_hi": "भोजन में मन लगाए"
+        }
+      ],
+      "bhavartha_hi": "तीनों दोषपूर्ण भोजन-विधियाँ घातक; भोजन समय पर, सात्म्य, शुद्ध, हित, स्निग्ध, उष्ण, लघु और मन लगाकर।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Mindful eating और food hygiene—आधुनिक आहार-परामर्श से मेल खाते बिन्दु।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आहार-विधि-विशेषायतन/भोजन-विधि का प्रश्न।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.036",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "षड्रसं मधुरप्रायं नातिद्रुतविलम्बितम् । स्नातः क्षुद्वान्विविक्तस्थो धौतपादकराननः ॥ ३६ ॥",
+      "anuvad_hi": "छहों रसों से युक्त, मधुर-प्रधान [भोजन] न अति शीघ्र न अति विलम्ब से [खाए]; स्नान करके, भूख लगने पर, एकान्त स्थान में बैठकर, हाथ-पैर-मुख धोकर—",
+      "source_locator": "अ. हृ. सू. 8/36 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "षड्रसं मधुरप्रायं न अति-द्रुत-विलम्बितम् । स्नातः क्षुद्वान् विविक्तस्थः धौत-पाद-कर-आननः",
+      "anvaya_sa": "षड्रसं मधुरप्रायं नातिद्रुतविलम्बितं [भुञ्जीत]; स्नातः, क्षुद्वान्, विविक्तस्थः, धौतपादकराननः [सन्]—",
+      "shabdartha": [
+        {
+          "pada": "षड्रसम्",
+          "artha_hi": "छहों रसों से युक्त"
+        },
+        {
+          "pada": "मधुरप्रायम्",
+          "artha_hi": "मधुर-प्रधान"
+        },
+        {
+          "pada": "नातिद्रुतविलम्बितम्",
+          "artha_hi": "न अति जल्दी, न अति देर से"
+        },
+        {
+          "pada": "क्षुद्वान्",
+          "artha_hi": "भूखा"
+        },
+        {
+          "pada": "विविक्तस्थः",
+          "artha_hi": "एकान्त में बैठा"
+        },
+        {
+          "pada": "धौतपादकराननः",
+          "artha_hi": "हाथ-पैर-मुख धोए"
+        }
+      ],
+      "bhavartha_hi": "षड्रस, मधुर-प्रधान भोजन, न जल्दी न देर से; स्नान, भूख, एकान्त और स्वच्छता के साथ।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 हाथ धोना (hand hygiene) और balanced diet—सार्वजनिक स्वास्थ्य के आधारभूत नियम।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "भोजन-विधि के नियम (long question का भाग)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.037",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "तर्पयित्वा पितॄन्देवानतिथीन्बालकान्गुरून् । प्रत्यवेक्ष्य तिरश्चोऽपि प्रतिपन्नपरिग्रहान् ॥ ३७ ॥",
+      "anuvad_hi": "पितरों, देवताओं, अतिथियों, बालकों और गुरुजनों को तृप्त करके, अपने आश्रित पशु-पक्षियों का भी ध्यान रखकर—",
+      "source_locator": "अ. हृ. सू. 8/37 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.038",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "समीक्ष्य सम्यगात्मानमनिन्दन्नब्रुवन्द्रवम् । इष्टमिष्टैः सहाश्नीयाच्छुचिभक्तजनाहृतम् ॥ ३८ ॥",
+      "anuvad_hi": "अपनी [प्रकृति और अवस्था] की भली-भाँति समीक्षा करके, [अन्न की] निन्दा न करते हुए, न बोलते हुए, द्रव-युक्त इष्ट (प्रिय) भोजन प्रिय जनों के साथ खाए—जो शुद्ध और भक्त (निष्ठावान्) जनों द्वारा लाया गया हो।",
+      "source_locator": "अ. हृ. सू. 8/38 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.039",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "भोजनं तृणकेशादिजुष्टमुष्णीकृतं पुनः । शाकावरान्नभूयिष्ठमत्युष्णलवणं त्यजेत् ॥ ३९ ॥",
+      "anuvad_hi": "तिनके, बाल आदि से युक्त, फिर से गर्म किया हुआ, शाक और अवर (निकृष्ट) अन्न की बहुलता वाला, अत्यधिक उष्ण और अत्यधिक लवण भोजन त्याग दे।",
+      "source_locator": "अ. हृ. सू. 8/39 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.040",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "किलाटदधिकूचीकाक्षारशुक्ताममूलकम् । कृशशुष्कवराहाविगोमत्स्यमहिषामिषम् ॥ ४० ॥",
+      "anuvad_hi": "किलाट, दधि, कूचीका, क्षार, शुक्त, कच्ची मूली; कृश और सूखे [पशु] का मांस तथा वराह, अवि (भेड़), गो, मत्स्य और महिष का मांस;",
+      "source_locator": "अ. हृ. सू. 8/40 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.041",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "माषनिष्पावशालूकबिसपिष्टविरूढकम् । शुष्कशाकानि यवकान्फाणितं च न शीलयेत् ॥ ४१ ॥",
+      "anuvad_hi": "माष, निष्पाव, शालूक, बिस, पिष्ट (पिट्ठी के पदार्थ), विरूढक (अंकुरित धान्य), सूखे शाक, यवक और फाणित—इनका नियमित सेवन न करे।",
+      "source_locator": "अ. हृ. सू. 8/41 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.042",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "शीलयेच्छालिगोधूमयवषष्टिकजाङ्गलम् । सुनिषण्णकजीवन्तीबालमूलकवास्तुकम् ॥ ४२ ॥",
+      "anuvad_hi": "शालि, गोधूम, यव, षष्टिक, जाङ्गल मांस, सुनिषण्णक, जीवन्ती, बाल (कोमल) मूलक और वास्तुक का नियमित सेवन करे;",
+      "source_locator": "अ. हृ. सू. 8/42 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.043",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "पथ्यामलकमृद्वीकापटोलीमुद्गशर्कराः । घृतदिव्योदकक्षीरक्षौद्रदाडिमसैन्धवम् ॥ ४३ ॥",
+      "anuvad_hi": "पथ्या (हरीतकी), आमलक, मृद्वीका, पटोल, मुद्ग, शर्करा, घृत, दिव्योदक (वर्षा-जल), क्षीर, क्षौद्र (मधु), दाडिम और सैन्धव का [भी];",
+      "source_locator": "अ. हृ. सू. 8/43 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.044",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "त्रिफलां मधुसर्पिर्भ्यां निशि नेत्रबलाय च । स्वास्थ्यानुवृत्तिकृद्यच्च रोगोच्छेदकरं च यत् ॥ ४४ ॥",
+      "anuvad_hi": "और रात में नेत्र-बल के लिए मधु और घृत के साथ त्रिफला; तथा जो स्वास्थ्य को बनाए रखे और जो रोग का उच्छेद करे [उसका सेवन करे]।",
+      "source_locator": "अ. हृ. सू. 8/44 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.045",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "भोजन-विधि और पथ्यापथ्य",
+      "sanskrit": "बिसेक्षुमोचचोचाम्रमोदकोत्कारिकादिकम् । अद्याद्द्रव्यं गुरु स्निग्धं स्वादु मन्दं स्थिरं पुरः ॥ ४५ ॥",
+      "anuvad_hi": "बिस, इक्षु, मोच (केला), चोच, आम्र, मोदक, उत्कारिका आदि—गुरु, स्निग्ध, मधुर, मन्द और स्थिर द्रव्य [भोजन के] आरम्भ में खाए;",
+      "source_locator": "अ. हृ. सू. 8/45 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.046",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "विपरीतमतश्चान्ते मध्येऽम्ललवणोत्कटम् । अन्नेन कुक्षेर्द्वावंशौ पानेनैकं प्रपूरयेत् ॥ ४६ ॥",
+      "anuvad_hi": "इसके विपरीत (लघु, रूक्ष आदि) अन्त में, और मध्य में अम्ल-लवण-प्रधान। कुक्षि (आमाशय) के दो भाग अन्न से और एक भाग पेय से भरे;",
+      "source_locator": "अ. हृ. सू. 8/46 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "विपरीतम् अतः च अन्ते मध्ये अम्ल-लवण-उत्कटम् । अन्नेन कुक्षेः द्वौ अंशौ पानेन एकं प्रपूरयेत्",
+      "anvaya_sa": "अतः विपरीतं च अन्ते, मध्ये अम्ललवणोत्कटं [अद्यात्]। कुक्षेः द्वौ अंशौ अन्नेन, एकं पानेन प्रपूरयेत्।",
+      "shabdartha": [
+        {
+          "pada": "विपरीतम्",
+          "artha_hi": "उल्टे गुण वाला"
+        },
+        {
+          "pada": "उत्कटम्",
+          "artha_hi": "प्रधान"
+        },
+        {
+          "pada": "कुक्षेः",
+          "artha_hi": "उदर/आमाशय के"
+        },
+        {
+          "pada": "द्वौ अंशौ",
+          "artha_hi": "दो भाग"
+        },
+        {
+          "pada": "प्रपूरयेत्",
+          "artha_hi": "भरे"
+        }
+      ],
+      "bhavartha_hi": "भोजन का क्रम—गुरु पहले, लघु अन्त में, अम्ल-लवण मध्य में; पेट के दो भाग अन्न, एक भाग द्रव।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 Gastric capacity का 'खाली भाग' छोड़ना और over-distension से बचना—portion guidance से तुलनीय।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "कुक्षि का चतुर्विध विभाग—बार-बार पूछा जाने वाला MCQ।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.047",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "आश्रयं पवनादीनां चतुर्थमवशेषयेत् । अनुपानं हिमं वारि यवगोधूमयोर्हितम् ॥ ४७ ॥",
+      "anuvad_hi": "चौथा भाग वायु आदि [दोषों] के आश्रय के लिए खाली छोड़े। यव और गोधूम [के भोजन] पर अनुपान के रूप में शीतल जल हितकर है।",
+      "source_locator": "अ. हृ. सू. 8/47 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "आश्रयं पवन-आदीनां चतुर्थम् अवशेषयेत् । अनुपानं हिमं वारि यव-गोधूमयोः हितम्",
+      "anvaya_sa": "पवनादीनाम् आश्रयं चतुर्थम् [अंशम्] अवशेषयेत्। यवगोधूमयोः अनुपानं हिमं वारि हितम्।",
+      "shabdartha": [
+        {
+          "pada": "आश्रयम्",
+          "artha_hi": "स्थान"
+        },
+        {
+          "pada": "पवनादीनाम्",
+          "artha_hi": "वायु आदि दोषों का"
+        },
+        {
+          "pada": "अवशेषयेत्",
+          "artha_hi": "खाली छोड़े"
+        },
+        {
+          "pada": "अनुपानम्",
+          "artha_hi": "भोजन के साथ/बाद लिया जाने वाला द्रव"
+        },
+        {
+          "pada": "हिमं वारि",
+          "artha_hi": "शीतल जल"
+        }
+      ],
+      "bhavartha_hi": "पेट का चौथा भाग दोषों के लिए खाली; यव-गोधूम पर शीतल जल अनुपान।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 भोजन के बाद पेट में स्थान छोड़ना reflux और discomfort घटाता है—तुलनात्मक।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "चतुर्थ अंश दोषों के लिए; यव-गोधूम का अनुपान (MCQ)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.048",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "दध्नि मद्ये विषे क्षौद्रे कोष्णं पिष्टमयेषु तु । शाकमुद्गादिविकृतौ मस्तुतक्राम्लकाञ्जिकम् ॥ ४८ ॥",
+      "anuvad_hi": "दही, मद्य, विष और मधु पर [शीतल जल]; पिष्ट (पिट्ठी) से बने पदार्थों पर गुनगुना [जल]; शाक और मुद्ग आदि के विकारों पर मस्तु, तक्र या अम्ल काञ्जी;",
+      "source_locator": "अ. हृ. सू. 8/48 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.049",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "सुरा कृशानां पुष्ट्यर्थं स्थूलानां तु मधूदकम् । शोषे मांसरसो मद्यं मांसे स्वल्पे च पावके ॥ ४९ ॥",
+      "anuvad_hi": "कृश लोगों की पुष्टि के लिए सुरा, स्थूलों के लिए मधूदक (मधु-जल); शोष में मांसरस; मांस [भोजन] पर और अल्प अग्नि में मद्य;",
+      "source_locator": "अ. हृ. सू. 8/49 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.050",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "व्याध्यौषधाध्वभाष्यस्त्रीलङ्घनातपकर्मभिः । क्षीणे वृद्धे च बाले च पयः पथ्यं यथामृतम् ॥ ५० ॥",
+      "anuvad_hi": "व्याधि, औषध, मार्ग-गमन, भाषण, स्त्री-सङ्ग, लङ्घन और धूप [के सेवन जैसे] कर्मों से क्षीण, वृद्ध और बालक के लिए दूध अमृत के समान पथ्य है।",
+      "source_locator": "अ. हृ. सू. 8/50 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.051",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "विपरीतं यदन्नस्य गुणैः स्यादविरोधि च । अनुपानं समासेन सर्वदा तत्प्रशस्यते ॥ ५१ ॥",
+      "anuvad_hi": "जो अन्न के गुणों से विपरीत हो और [उससे] विरोधी भी न हो, संक्षेप में वही अनुपान सदा प्रशस्त है।",
+      "source_locator": "अ. हृ. सू. 8/51 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "विपरीतं यत् अन्नस्य गुणैः स्यात् अविरोधि च । अनुपानं समासेन सर्वदा तत् प्रशस्यते",
+      "anvaya_sa": "यत् अन्नस्य गुणैः विपरीतम् अविरोधि च स्यात्, तत् अनुपानं समासेन सर्वदा प्रशस्यते।",
+      "shabdartha": [
+        {
+          "pada": "विपरीतम्",
+          "artha_hi": "विपरीत गुण वाला"
+        },
+        {
+          "pada": "अन्नस्य गुणैः",
+          "artha_hi": "अन्न के गुणों से"
+        },
+        {
+          "pada": "अविरोधि",
+          "artha_hi": "विरोध न करने वाला"
+        },
+        {
+          "pada": "समासेन",
+          "artha_hi": "संक्षेप में"
+        },
+        {
+          "pada": "प्रशस्यते",
+          "artha_hi": "प्रशंसित है"
+        }
+      ],
+      "bhavartha_hi": "अनुपान का सामान्य नियम: अन्न के गुणों के विपरीत पर उससे अविरोधी।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 भोजन के साथ लिए जाने वाले पेय का चयन (जैसे भारी भोजन पर हल्का/गुनगुना पेय)—व्यावहारिक आहार-परामर्श।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अनुपान की परिभाषा/सामान्य सिद्धान्त (short note)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.052",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "अनुपानं करोत्यूर्जां तृप्तिं व्याप्तिं दृढाङ्गताम् । अन्नसंघातशैथिल्यविक्लित्तिजरणानि च ॥ ५२ ॥",
+      "anuvad_hi": "अनुपान ऊर्जा, तृप्ति, व्याप्ति (अन्न का शरीर में फैलना) और अङ्गों की दृढ़ता करता है, तथा अन्न-संघात (अन्न-पिण्ड) का शैथिल्य, विक्लित्ति (गीला-मृदु होना) और जरण (पाचन) करता है।",
+      "source_locator": "अ. हृ. सू. 8/52 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "अनुपानं करोति ऊर्जां तृप्तिं व्याप्तिं दृढ-अङ्गताम् । अन्न-संघात-शैथिल्य-विक्लित्ति-जरणानि च",
+      "anvaya_sa": "अनुपानम् ऊर्जां तृप्तिं व्याप्तिं दृढाङ्गताम् अन्नसंघातशैथिल्यविक्लित्तिजरणानि च करोति।",
+      "shabdartha": [
+        {
+          "pada": "ऊर्जाम्",
+          "artha_hi": "बल-उत्साह"
+        },
+        {
+          "pada": "तृप्तिम्",
+          "artha_hi": "सन्तोष"
+        },
+        {
+          "pada": "व्याप्तिम्",
+          "artha_hi": "अन्न का शरीर में फैलाव"
+        },
+        {
+          "pada": "अन्नसंघात",
+          "artha_hi": "अन्न-पिण्ड"
+        },
+        {
+          "pada": "विक्लित्ति",
+          "artha_hi": "गीलापन/मृदुता"
+        },
+        {
+          "pada": "जरणम्",
+          "artha_hi": "पाचन"
+        }
+      ],
+      "bhavartha_hi": "अनुपान ऊर्जा, तृप्ति, व्याप्ति, दृढ़ता देता है और अन्न-पिण्ड को ढीला, गीला कर पचाता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 भोजन के साथ द्रव bolus को नरम कर gastric mixing में सहायक—तुलनात्मक।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अनुपान के कर्म (short answer; गिनती पूछी जाती है)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.053",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "नोर्ध्वजत्रुगदश्वासकासोरःक्षतपीनसे । गीतभाष्यप्रसङ्गे च स्वरभेदे च तद्धितम् ॥ ५३ ॥",
+      "anuvad_hi": "जत्रु के ऊपर के रोग, श्वास, कास, उरःक्षत और पीनस में, गाने और बोलने के अधिक प्रसंग में तथा स्वरभेद में वह (अनुपान) हितकर नहीं है।",
+      "source_locator": "अ. हृ. सू. 8/53 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.054",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "कुक्षि-विभाग और अनुपान",
+      "sanskrit": "प्रक्लिन्नदेहमेहाक्षिगलरोगव्रणातुराः । पानं त्यजेयुः सर्वश्च भाष्याध्वशयनं त्यजेत् ॥ ५४ ॥",
+      "anuvad_hi": "प्रक्लिन्न देह (क्लेद-युक्त शरीर), प्रमेह, नेत्ररोग, गलरोग और व्रण से पीड़ित व्यक्ति पान (अनुपान) त्याग दें; और सभी [लोग भोजन के बाद] भाषण, मार्ग-गमन और शयन त्याग दें,",
+      "source_locator": "अ. हृ. सू. 8/54 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.055-ab",
+      "label": "55ab",
+      "kind": "half_verse",
+      "section_hi": "भोजनोत्तर निषेध और आहार-काल",
+      "sanskrit": "पीत्वा भुक्त्वातपं वह्निं यानं प्लवनवाहनम् ।",
+      "anuvad_hi": "[तथा अनुपान] पीकर और भोजन करके धूप, अग्नि [का सेवन], यान, तैरना और वाहन [की सवारी भी त्याग दें]।",
+      "source_locator": "अ. हृ. सू. 8/55ab (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.08.055",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "भोजनोत्तर निषेध और आहार-काल",
+      "sanskrit": "प्रसृष्टे विण्मूत्रे हृदि सुविमले दोषे स्वपथगे । विशुद्धे चोद्गारे क्षुदुपगमने वातेऽनुसरति । तथाग्नावुद्रिक्ते विशदकरणे देहे च सुलघौ । प्रयुञ्जीताहारं विधिनियमितं कालः स हि मतः ॥ ५५ ॥",
+      "anuvad_hi": "मल-मूत्र भली प्रकार निकल जाने पर, हृदय (मन) निर्मल होने पर, दोष अपने-अपने मार्ग में होने पर, डकार शुद्ध होने पर, भूख लगने पर, वायु के अनुलोम गति करने पर, अग्नि प्रदीप्त होने पर, इन्द्रियाँ विशद होने पर और देह हल्का होने पर—विधि-नियमों के अनुसार आहार ग्रहण करे; वही [आहार का] काल माना गया है।",
+      "source_locator": "अ. हृ. सू. 8/55 (Sanskrit Wikisource rev. 70939; GRETIL Das–Emmerick)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70939_gretil_match; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "प्रसृष्टे विण्मूत्रे हृदि सुविमले दोषे स्वपथगे विशुद्धे च उद्गारे क्षुत्-उपगमने वाते अनुसरति । तथा अग्नौ उद्रिक्ते विशदकरणे देहे च सुलघौ प्रयुञ्जीत आहारं विधिनियमितं कालः सः हि मतः",
+      "anvaya_sa": "विण्मूत्रे प्रसृष्टे, हृदि सुविमले, दोषे स्वपथगे, उद्गारे च विशुद्धे, क्षुदुपगमने, वाते अनुसरति, तथा अग्नौ उद्रिक्ते, विशदकरणे, देहे च सुलघौ [सति] विधिनियमितम् आहारं प्रयुञ्जीत; हि सः कालः मतः।",
+      "shabdartha": [
+        {
+          "pada": "प्रसृष्टे",
+          "artha_hi": "निकल जाने पर"
+        },
+        {
+          "pada": "सुविमले",
+          "artha_hi": "अत्यन्त निर्मल"
+        },
+        {
+          "pada": "स्वपथगे",
+          "artha_hi": "अपने मार्ग में"
+        },
+        {
+          "pada": "क्षुदुपगमने",
+          "artha_hi": "भूख लगने पर"
+        },
+        {
+          "pada": "अनुसरति",
+          "artha_hi": "अनुलोम होने पर"
+        },
+        {
+          "pada": "उद्रिक्ते",
+          "artha_hi": "प्रदीप्त होने पर"
+        },
+        {
+          "pada": "विशदकरणे",
+          "artha_hi": "इन्द्रियाँ निर्मल होने पर"
+        },
+        {
+          "pada": "सुलघौ",
+          "artha_hi": "हल्का होने पर"
+        }
+      ],
+      "bhavartha_hi": "आहार-काल के लक्षण: मल-मूत्र-त्याग, मन निर्मल, दोष स्वमार्ग में, शुद्ध डकार, भूख, वायु अनुलोम, अग्नि प्रदीप्त, इन्द्रियाँ विशद, शरीर हल्का।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 आधुनिक सहसम्बन्ध (CLINICAL)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 'भूख लगने पर ही खाना'—hunger cues पर आधारित भोजन (intuitive eating) का आधुनिक समानान्तर।"
+        },
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आहार-काल के लक्षण—अध्याय का अन्तिम (शिखरिणी) श्लोक, बार-बार पूछा जाता है।"
+        }
+      ]
+    }
+  ],
+  "study_aids": [
+    {
+      "aid_id": "a01",
+      "type": "comparison_table",
+      "title_hi": "अजीर्ण के भेद (अ. हृ. सू. ८/२५–३०)",
+      "columns": [
+        "अजीर्ण",
+        "दोष",
+        "मुख्य लक्षण",
+        "चिकित्सा"
+      ],
+      "rows": [
+        [
+          "आमाजीर्ण",
+          "कफ",
+          "अक्षि-गण्ड शोफ, सद्योभुक्त-सी डकार, प्रसेक, उत्क्लेश, गौरव",
+          "लङ्घन"
+        ],
+        [
+          "विष्टब्धाजीर्ण",
+          "वात",
+          "शूल, विबन्ध, आध्मान, साद",
+          "भृश स्वेदन"
+        ],
+        [
+          "विदग्धाजीर्ण",
+          "पित्त",
+          "तृष्णा, मोह, भ्रम, अम्लोद्गार, दाह",
+          "वमन / यथावस्था"
+        ],
+        [
+          "विलम्बिका",
+          "कफ-वात + लीन आम",
+          "आम के लक्षण",
+          "आम के समान"
+        ],
+        [
+          "रसशेष",
+          "—",
+          "शुद्ध डकार पर भी अश्रद्धा, हृद्व्यथा",
+          "थोड़ा शयन"
+        ]
+      ]
+    },
+    {
+      "aid_id": "a02",
+      "type": "comparison_table",
+      "title_hi": "तीन दोषपूर्ण भोजन-विधियाँ (८/३३–३५)",
+      "columns": [
+        "नाम",
+        "परिभाषा"
+      ],
+      "rows": [
+        [
+          "समशन",
+          "पथ्य और अपथ्य मिलाकर खाना"
+        ],
+        [
+          "अध्यशन",
+          "पूर्व भोजन पचने से पहले फिर खाना"
+        ],
+        [
+          "विषमाशन",
+          "अकाल में अधिक या कम खाना"
+        ]
+      ]
+    }
+  ]
+}

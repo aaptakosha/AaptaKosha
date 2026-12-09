@@ -108,5 +108,22 @@
         "translation_status": "exact_faithful_translation"
       }
     }
+  },
+  "importance_tiers_2026_12": {
+    "important_verses": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "7",
+      "18",
+      "42",
+      "49",
+      "55",
+      "58"
+    ],
+    "data_file": "packages/content/scripts/fixes/ah_su01_04_tiers.py",
+    "build_script": "packages/content/scripts/fixes/2026-12-ah-su13-15.py",
+    "author": "AaptaKosha editorial, AI-drafted Dec 2026, expert review pending"
   }
 }

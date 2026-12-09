@@ -304,6 +304,117 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rs-paper2-no
 - Su Sha verse numbers are the Wikisource page's own sequential numbers (e.g. kalā 4/5–21, marma 6/3–43); some printed editions differ by one or two.
 - MCQ answers in set-3/4 are spread a–d by seeded shuffle; one set-4 item ("जिह्वा counted twice") is an editorial inference from च. शा. ७/७ rather than a direct quote.
 
+## Ashtanga Hridaya Sutrasthana 5 (द्रवद्रव्यविज्ञानीय) and 7 (अन्नरक्षा) — samhita reader chapters `ashtanga.hridaya.sutra.05/07` (8 Dec 2026)
+
+AaptaKosha editorial, AI-drafted; built by `scripts/fixes/2026-12-ah-su5-su7.py` (layers in `ah_su57_text5.py`, `ah_su57_text7.py`, `ah_su57_important.py`). Sanskrit verbatim from **Sanskrit Wikisource** अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ५ (rev 70767) and ७ (rev 70937), saved as `sources/ashtanga.hridaya.sutra.05.sa-wikisource.json` / `.07.…`; spacing-only normalisation (compound hyphens and split-sandhi gaps closed, virama + independent vowel rejoined as the vowel sign). Cross-checked against **GRETIL** Das–Emmerick (`sources/ashtanga.hridaya.sutra.05-07.gretil.txt`): identical for every verse after normalisation (same transcription). Su 5 = 84 numbered + 6 '+' verses (12+1, 28+1ab, 53.1+1, 61.1+1, 65.1+1, 80.1+1), Su 7 = 77 numbered + 3 (64+1, 64+2, 64+3ab); '+' verses shown as supplementary. Hindi अनुवाद + व्याख्या on every verse; 22 (Su 5) and 20 (Su 7) important shlokas carry पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box. Curriculum chapters `ncism.y1.ayug-sa1.ah-su-5/7`: Sanskrit replaced by the sourced text (labels align 1:1), `meaning_en` rewritten as one English line per verse (Su 5 had Hindi text in `meaning_en` that drifted from v. ~78 onward; Su 7 English lines were generic and partly shifted). Please check:
+- **Witness readings kept as found, अनुवाद follows the sense**: Su 5/10 `कण्थ` (= कण्ठ); 5/25 `औष्ट्राकम्दीपनं` (usual `औष्ट्रकं दीपनं`); 5/40 `मूर्छाय` (usual `मूर्च्छा`, compound reading unclear); 5/42 `इक्षोः सरो गुरुः` (usual `इक्षो रसो गुरुः` — अनुवाद gives both 'रस' and 'सर'); **5/62 `मध्यं` (= मद्यं — the मद्यवर्ग opening; अनुवाद notes this)**; 7/39 `द्विशश्त्रिशः` (= द्विशस्त्रिशः); 7/40 hiatus `भिन्नांशे अपि`; 7/6 `विरसाः रागाः`.
+- **7/52 `आहारशयनाब्रह्मचर्यैः`** — witness reads अब्रह्मचर्य (regulated married sexual life, अरुणदत्त's sense); Charaka's त्रय उपस्तम्भ has ब्रह्मचर्य. Translated as found; please confirm wording of the exam note.
+- **Chapter opening/closing prose** (अथातो… व्याख्यास्यामः / इति… अध्यायः) is not in the witness and was not supplied.
+- **Importance tiers** chosen from NCISM AyUG-SA1 focus and PYQ frequency (Su 5: 1, 3, 6, 7, 14, 15, 16, 18, 19, 21, 29, 31, 32, 33, 39, 40, 52, 53, 54, 56, 57, 82; Su 7: 1, 2, 29, 30, 31, 39, 45, 46, 47, 48, 49, 52, 53, 55, 56, 57, 61, 65, 66, 73) — editorial judgement.
+- **Clinical boxes** are editorial comparisons (e.g. first-flush rainwater, fluid restriction in ascites vs ORS in diarrhoea, honey HMF on heating, castor oil ricinoleic acid, circadian disruption); 7/27–28 (ताम्र/हेम चूर्ण) and पशु-मूत्र are presented as classical text only, not self-treatment.
+- Differences between the earlier unsourced curriculum Sanskrit and the sourced witness (normalised, spaces/punctuation removed; mostly orthography — anusvāra vs class nasal, avagraha, `मूर्च्छा`/`मूर्छा`, `ब`/`व`; substantive ones in bold above or: 5/15 भक्त→भुक्त, 5/38 °अपहृत्→°अपहम्, 5/59 कोष→कोठ, 5/65 त्रिदोष→तद्दोष, 5/67, 7/1 प्रतिजागृतिः→प्रतिजागृविः, 7/5 श्याम°→ध्याम°, 7/25 सिन्दु°→सिन्धु°, 7/32 वरक→चणक, 7/68 स्वकालं):
+
+```
+Su 5.3: ेनाऽभिव → ेनाभिव; ाजतस्थ → ाजतेस्थ; ्गम्अन्य → ्गमन्य
+Su 5.10: दहृद्कण → दहृत्कण; कण्ठशिर → कण्थशिर
+Su 5.15: शाभक्त → शाभुक्त; ूर्च्छाच → ूर्छाछ; ्छाच्छर् → ्छाछर्
+Su 5.16: ्णंबस्त → ्णंवस्त
+Su 5.17: ्धिर्नवज → ्धिनवज
+Su 5.19: िकेरोदक → िकेलोदक; पनंबस्त → पनंवस्त
+Su 5.21: ःपयः,अत्र → ःपयोऽत्र
+Su 5.25: ट्रकंद → ट्राकम्; ्रकंदीप → राकम्दीप
+Su 5.26: श्चोतन → श्च्योतन
+Su 5.27: ंहिमाश → ंहिध्माश
+Su 5.32: ंनोऽमन् → ंनोमन्
+Su 5.34: रहाऽरुच → रहारुच; मयान्जय → मयाञ्जय
+Su 5.36: सङ्ग्र → संग्र; तुसङ्ग्र → तुसंग्र
+Su 5.38: ापहृत् → ापहम्
+Su 5.39: िभिःघृत → िभिर्घृत
+Su 5.40: मूर्च्छा → मूर्छा
+Su 5.42: विसम्भवे → विसंभवे; ्षोरसॊ → ्षोःसरोग; षोरसॊगुर → ःसरोगुर
+Su 5.44: मलसङ्करा → मलसंकरा
+Su 5.50: ूर्च्छास → ूर्छास
+Su 5.52: धनसन्धान → धनसंधान
+Su 5.58: ुक्षोफौ → ुक्शोफौ
+Su 5.59: ्कोषकुष → ्कोठकुष
+Su 5.62: नंमद्यं → नंमध्यं
+Su 5.64: ्राऽतिन → ्रातिन
+Su 5.65: रुत्रि → रुतद्दो; ुत्रिदोष → तद्दोष
+Su 5.66: ्पसम्भार → ्पसंभार
+Su 5.67: दराग्र → दरार्शोग्र; ेहनोगुर → ेहनीगुर; ुराऽनिल → ुरानिल; ृक्तन् → ृक्स्तन्
+Su 5.69: ्याबैभी → ्यावैभी
+Su 5.73: ादुर्हृद → ादुहृद
+Su 5.77: द्यामार → द्यमार; द्विकशु → द्वीकशु
+Su 5.78: ्यंतद् → ्यंचतद्
+Su 5.79: पनंबस्त → पनंवस्त
+Su 7.1: ागृतिः → ागृविः
+Su 7.4: मूर्च्छा → मूर्छा
+Su 7.5: ्तिश्या → ्तिध्या; ीनाऽतिर → ीनातिर
+Su 7.6: राजीसीम → राजिसीम; ुदसम्भवः → ुदसंभवः; रसाराग → रसाःराग
+Su 7.7: ीयसन्निभ → ीयसंनिभ
+Su 7.12: ुमृण्मय → ुमृन्मय
+Su 7.20: ालीसपत् → ालीशपत्; ीसपत्र → ीशपत्त्र
+Su 7.21: ह्वोष्ठ → ह्वौष्ठ; ड्यंमूष → ड्यमूष
+Su 7.22: ूर्च्छाध → ूर्छाध
+Su 7.24: बलसङ्क्ष → बलसंक्ष
+Su 7.25: िन्दुवा → िन्धुवा
+Su 7.28: पत्रेऽ → पत्त्रेऽ
+Su 7.32: त्थवरककङ → त्थचणककङ
+Su 7.38: ितःएकध् → ितःऐकध्
+Su 7.39: विशस्त् → विशश्त्
+Su 7.40: ंशेऽपिम → ंशेअपिम
+Su 7.41: दकाऽतिस → दकातिस
+Su 7.43: रिपत्र → रिपत्त्र; लाःएरण् → लाःऐरण्; ूर्च्छित → ूर्छित
+Su 7.45: पांशुपर → पांसुपर
+Su 7.49: हसाऽन्य → हसान्य
+Su 7.51: ्तसन्निध → ्तसंनिध
+Su 7.63: तिसङ्क्ष → तिसंक्ष
+Su 7.68: रासन्तोष → रासंतोष; कालेनात → कालंनात
+Su 7.69: ्टसङ्कीर → ्टसंकीर
+Su 7.70: ृशांसूत → ृशाम्सूत
+Su 7.73: ृतांहिम → ृताम्हिम
+```
+
+## Ashtanga Hridaya Sutrasthana 9–12 in the samhita reader — `ashtanga.hridaya.sutra.09`–`12` (8–9 Dec 2026)
+
+Sanskrit verbatim from Sanskrit Wikisource (revs 70940 / 70942 / 70943 / 70945 — the Das–Emmerick text with hyphenated compounds), spacing closed up only; cross-checked verse by verse against GRETIL (Das & Emmerick): no textual difference. The 1939 Nirṇayasāgara text (e-Vāgbhaṭa, Sushruta Project) was used as a second witness for doubtful readings only. Saved copies under `scripts/fixes/sources/`; built by `scripts/fixes/2026-12-ah-su-09-12.py` (+ `ah_su_09_12_data_1..4.py`). Hindi अनुवाद under every verse, units, tiers (8 / 9 / 9 / 13 ★ important) with पदच्छेद/अन्वय/शब्दार्थ/भावार्थ + 🩺 clinical box: AaptaKosha editorial, AI-drafted. All four chapters `full` (29 / 49 / 46 / 79 verses). Curriculum layer (`ncism.y1.ayug-sa1.ah-su-9/10/12`): templated `meaning_en` replaced by a one-line meaning per verse and `samhita_ref` pointed at the new files (Su 11 already had real lines). Please check:
+- **Doubtful readings (flagged `reading_doubtful_see_review`; reader keeps the witness, anuvad follows the 1939 reading and gives the witness in [स्रोत-पाठ …]):**
+  - 9/8 witness `…प्रकाशपवनात्मकम्`; 1939 `pacanātmakam` (and Aruṇadatta quotes it so) — पचन fits आग्नेय; पवन looks like a slip.
+  - 10/24 witness `तुकाक्षीरी`; 1939 and the curriculum `तुगाक्षीरी` (vaṃśalocana).
+  - 11/12 witness `वृद्धं शुक्तं`; 1939 and the curriculum `वृद्धं शुक्रं` — context is शुक्र-वृद्धि.
+  - 12/11 witness `त्यक्तद्रव्यत्वं`; 1939 and the curriculum `त्यक्तद्रवत्वं` — पाचक पित्त loses its fluidity (द्रवत्व).
+  - 12/50 witness `…हर्षणतर्पणम्`; 1939 `harṣaṇatarṣaṇam` — तर्षण (thirst) belongs to the वात-लक्षण list.
+- **12/62 encoding repair:** the witness has a broken character `ताō̃ लक्षयेद्…` (= tāṃl lakṣayed); written as `तांल्लक्षयेद्…`, the only non-spacing change to the witness. Confirm against a print.
+- **6 extra verses** of the Das–Emmerick text that are absent from the 1939 Nirṇayasāgara edition, kept and marked `supplementary` (`extra_verse_not_in_1939_edition_see_review`): 10/26+1 (वृक्षाम्ल… अम्ल-गण), 10/39.1+1, +2, +3 (रस-क्रम for वात / पित्त / कफ), 10/40+1 (द्विक रस-संयोग = १५ की गणना), 11/31+1 (मज्ज-शुक्र रोग चिकित्सा). Decide whether students should see them.
+- **Curriculum file vs witness (curriculum Sanskrit is unsourced, not edited):**
+  - Su 9: 9/7 curriculum drops `सूक्ष्म` (`…विशदरूपगुणोल्बणम्`); 9/10 `जगत्येवनौषधम्` (lost म्); 9/11 `ऊर्ध्वगतं` for `ऊर्ध्वगमं`; 9/13 `तद्वदेवाष्टधा मतम्` for `तदेवं मतमष्टधा`; 9/16 `सम्भवन्त्यपि` for `संभवत्यपि`.
+  - Su 10: 10/13 `वलिम्` for `वलीम्`; 10/21 drops `सः` (`शीलितोऽति` for `शीलितः सोऽति`); 10/22 `अक्षोड` for `अक्षोट`; 10/24 see above; 10/26 `राजतं` for `रजतं`; 10/27 `बिडं … शीसं` for `विडं … सीसं`; the 5 extra verses are not in the curriculum file. Also anusvāra/ṅ-ñ spellings and verse-line breaks (not listed).
+  - Su 11: 11/6 `कामित्व` (= the witness's own variant 11.6av) for `कामत्व`; 11/12 see above; 11/13, 11/31 `बस्ति` for `वस्ति`; 11/19 `अस्थनि … अस्थनं` for `अस्थ्नि … अस्थ्नां`; 11/22 `सास्त्रम्` for `सास्रम्`; 11/40 `दुःच्छायो` for `दुश्छायो`; stray commas in 11/2, 5, 26, 27, 29, 32, 36, 44; 11/31+1 not in the curriculum file.
+  - **Su 12 restructured:** the curriculum file regroups 10–31 (पाचक pitta and the five pitta / five kapha subtypes split into one line each, e.g. its 13 `आमाशयस्थं तु रञ्जकम्…`, 19 `रसनास्थायी … बोधकः`, 20 `शिरस्थ… तर्पकः`, which are prose paraphrases rather than the verse text), runs about +1 to +4 ahead of the witness from 44 onwards, and lacks witness 74–77. The samhita file follows the witness numbering; the curriculum file keeps its own numbering and only its `meaning_en` was rewritten. A later pass should re-align or retire the curriculum Sanskrit for Su 12.
+- Internal cross-references in the study notes are AH-only and checked against the witness: a Su 10 clinical box → सू. १२/७८ (द्विषष्टि भेद + त्रिषष्टि स्वास्थ्य), 12/12 clinical → सू. ११/३४ (कायाग्नि-अंश in धातु). No Charaka/Sushruta parallels quoted.
+- Sarvāṅgasundarī / Āyurvedarasāyana translation for unimportant verses not added.
+
+## Ashtanga Hridaya Sutrasthana 6 (अन्नस्वरूपविज्ञानीय) and 8 (मात्राशितीय) — samhita reader + curriculum realignment (9 Dec 2026)
+
+Built by `scripts/fixes/2026-12-ah-su-06-08.py` (editorial layers in `ah_su6_data.py`, `ah_su8_data.py`). Sanskrit verbatim from **Sanskrit Wikisource** rev 70935 (Su 6) / 70939 (Su 8), Das–Emmerick text, snapshots in `sources/ashtanga.hridaya.sutra.06|08.sa-wikisource.json`; **GRETIL** Das–Emmerick (excerpt `sources/ashtanga.hridaya.sutra.06-08.gretil.txt`) matches it character-for-character after normalisation; **e-Vāgbhaṭa** (`sources/ashtanga.hridaya.sutra.06-08.e-vagbhata.json`) consulted for doubtful places. Only hyphens/word-gaps closed up. Su 6: 172 numbered + 14 supplementary ('+') lines, 26 important; Su 8: 54 + 55ab + 55 + 1 supplementary, 24 important. Hindi अनुवाद on every entry, पदच्छेद/अन्वय/शब्दार्थ/भावार्थ/🩺/exam cue on important verses, curriculum meaning_en — all AaptaKosha editorial, AI-drafted. Please check:
+- **Su 6/13** witness (Wikisource and GRETIL alike) reads `स्पर्शो शीतो` — grammatically स्पर्शे शीतः ("cold to touch") is expected; kept as found, पदच्छेद gives स्पर्शे with the witness reading in brackets. e-Vāgbhaṭa shows that half-line only as a dash, so no third reading is available.
+- **Su 6/42 encoding**: Wikisource and GRETIL both print `एकयोनीō̃ लघून्` (a Latin ō + combining tilde, conversion artefact); repaired to `एकयोनींल्लघून्` following e-Vāgbhaṭa `ekayonīṃl laghūn`. This is the only non-spacing change to the Sanskrit (flagged on the verse).
+- **Su 6/16+1 `जूर्णाध्मानकरा`**: meaning of जूर्णा uncertain (commonly taken as a millet, ज्वार); the अनुवाद says so in brackets. Please confirm against Aruṇadatta/Hemādri.
+- **Su 6 curriculum half-verse shift**: the old unsourced Sanskrit in `ncism.y1.ayug-sa1.ah-su-6` ran half a verse behind the witness from v26 (e.g. its v26 began `मण्डपेयाविलेपीनामोदनस्य…`, which is the second half of witness 26); 86 of 172 verses disagreed. The curriculum Sanskrit is now realigned verse by verse to the witness (owner-approved), the 14 '+' lines are listed as `supplementary_verses`, and every filler meaning_en is replaced by a one-line English meaning. Su 8 curriculum text realigned likewise (v55 = witness 55ab + 55c–f; 16.1+1 supplementary).
+- **Su 8/55 numbering**: the witness numbers the closing stanza 55ab, 55c, 55d, 55e, 55f (Wikisource shows `५५अब्` etc., a transliteration artefact); the reader keeps 55ab (half verse) and 55 (c–f, the शिखरिणी stanza on आहार-काल).
+- **Parallel reference** in the 6/5 exam cue (च. सू. २७ शूकधान्य वर्ग) checked against the saved Ch Su 27 Wikisource snapshot; no other cross-text references are asserted.
+- **Editorial 🩺 correlations** (pigmented rice, barley β-glucan, pulses and flatulence, overeating/dyspepsia, hunger-cue eating, etc.) are comparisons, not translations; a Swasthavritta/Dravyaguna faculty member should check wording.
+
+## Ashtanga Hridaya Sutrasthana 13–15 in the samhita reader + Su 4 text fixes + importance tiers for Su 1–4 (9 Dec 2026)
+AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-ah-su13-15.py` (layers in `ah_su13_data.py`, `ah_su14_data.py`, `ah_su15_data.py`, `ah_su01_04_tiers.py`). Sanskrit from **Sanskrit Wikisource** revs 70946 (Su 13), 70948 (14), 70949 (15), 70766 (4) — saved as `sources/ashtanga.hridaya.sutra.NN.sa-wikisource.json`; verse boundaries from **GRETIL** Das–Emmerick (excerpt `sources/ashtanga.hridaya.sutra.04-13-15.gretil.txt`, Devanagari in `…04-13-15.verses.json`) because the Wikisource pages mix variant-reading lines (and their run-on continuation lines) into the text and print Su 15/43, 45 as quarter-lines. Every verse is asserted to occur letter-for-letter in the Wikisource main text; spacing-only normalisation (hyphens and split-sandhi gaps closed, so word-final consonants join the next word: `दोषान्पञ्चधा`). Su 13: 41 numbered + 13 supplementary ('+') verses, 14 ★; Su 14: 37, 12 ★; Su 15: 47, 13 ★. All marked `full`. Please check:
+- **Old curriculum Sanskrit (unsourced) vs witness** — replaced in `ncism.y1.ayug-sa1.ah-su-13/14/15.json`. Real reading differences: **Su 13** v3 (old text dropped a `न` and had द for ग), v11, v12, v26, v29 (old `…ः` / missing `र्`/`स्तां`); **Su 14** v2 `बृहत्त्वाय` (old `गुरुत्वाय`), v3–4 were split one half-line off (old v3 began `स्नेहनं…`; witness v3 = `देहस्य भवतः प्रायो भौमापम्…`), v9/v30 वस्ति (old बस्ति), v14 `बलाधिकान्` (old `बलादिकान्`), v15 `अल्पबलैर्नरान्` and `बृंहयेत्` (old `बृहयेत्`), v29 `अतिकार्श्यं भ्रमः` (old `अतिकायभ्रमः`), v31, v33; **Su 15** v4/v45/v46 were split off by a quarter-line (old v4 began with the end of v3; old v45 lacked its last quarter). English meanings rewritten for those verses; Su 13's 41 identical filler meanings ("This verse presents a classical principle…") replaced by one real line per verse. Supplementary '+' verses are in the reader only, not added to the curriculum chapter.
+- **Su 4 fixes** (reader + curriculum): v7 lacked `योजनाद्वयम्`; v16 read `हृद्रुनन्यास्तम्भा रुचिभ्रमाः` for `हृद्रुङ्मन्यास्तम्भारुचिभ्रमाः` (anuvad already had अरुचि); v32 `इन्द्रियौपशमः` → `इन्द्रियोपशमः`; v34 `विधिरेषः` → `विधिरेष` (curriculum too). Not changed: बस्ति in v4, v5, v21 (witness वस्ति — spelling only). The witness's supplementary verse **4/2+1** is not in the Su 4 reader file (legacy file kept as is) — add if wanted.
+- **Su 15/45** GRETIL reads `कुटरणा`; the Wikisource line next to it carries the variant `कुटरणी`. Reader follows the main text (`कुटरणा`).
+- **Drug identities** in [brackets] in Su 15 (e.g. मिशि, कृतवेधन, तार्क्ष्यशैल = रसाञ्जन, त्रुटि = एला, पृथ्वीका, चण्डा) follow common teaching usage; several are disputed — please verify against a dravyaguna reference.
+- **Importance tiers** (Su 1: 12, Su 2: 8, Su 3: 10, Su 4: 8; Su 13–15 as above) are an editorial judgement from NCISM syllabus weight and PYQ frequency; a few Su 1–4 anuvad lines were replaced by more literal ones (`a=` in the tiers file).
+- **Parallel references** in the परीक्षा-संकेत boxes were checked against saved witnesses and given exact locators: च. सू. १/४४, १/५४, १/५७, १/५९–६१, ५/८५–८९, ७/३–४ (13 वेग, no कास, with उद्गार), ७/२६–२७, ९/३, ९/४, १६/२०, २०/१३, १६, २०, २१/३, २२/४, २२/९–१०, २२/१८, २२/३४–३५, २५/४० (`बस्तिर्वातहराणां`), च. सू. ४ जीवनीय (10 drugs); च. नि. ८/२३; च. वि. ८/९५–१००; च. शा. २/४६ (Wikisource rev 332687); सु. सू. १/७, १४/१०; internal अ. हृ. सू. १/१४, १/२०, २/१९, ४/३५, १३/३३–३५, १९/४५, २०/१ (GRETIL). **Dropped** (no saved witness): सुश्रुत ऋतु-क्रम (Su 3/1 note), सु. सू. २१ (क्रियाकाल), सु. सू. ३८ (आरग्वधादि/सालसारादि/वरुणादि, three notes), च. क. १ (मदनकल्प), भावप्रकाश अभाव-वर्ग, and "चरक के पञ्चकर्म में अनुवासन…(और सुश्रुत)" — the Su 14/5 note now just lists वाग्भट's पञ्चविध शोधन from the verse itself.
+- Clinical (🩺) boxes are comparisons for study, not treatment advice; the obesity/leanness and meat-as-brimhana boxes in Su 14 especially should get a clinician's read.
+
 ## Kriya Sharir Paper I ch 5 — पित्त दोष, folded into `note.kriya-sharir.03-vata-pitta-kapha-bheda` (format v2, PR #1, 9 Dec 2026)
 
 AI-drafted study note, first shown as the format sample `…05-pitta-dosha.sample-format` (now removed). The full पित्त chapter
@@ -330,7 +441,8 @@ Open items (carried over):
 - **App AH Su 12 vv 10–16 (`ncism.y1.ayug-sa1.ah-su-12`) do not match the standard text** of the five-पित्त passage (half-line
   `पित्तं पञ्चात्मकं तत्र` missing; रञ्जक/साधक/आलोचक/भ्राजक lines reworded and split). The note quotes Wikisource (12/10–14).
   App numbering after v9 also runs ahead of Wikisource.
-- अ. हृ. सू. १२/११: Wikisource reads `त्यक्त-द्रव्य-त्वं`; the app (and the usual reading) has `त्यक्तद्रवत्वं`, used in the note.
+- अ. हृ. सू. १२/११: Wikisource (and the reader) read `त्यक्तद्रव्यत्वं`; the 1939 Nirnayasagara print and the curriculum have `त्यक्तद्रवत्वं`
+  (see the AH Su 9–12 entry above), used in the note because the gloss "gives up liquidity" depends on it.
 - `charaka.sutra.12` v12.011 is truncated with "…" and reads `मरीचिरूवाच` (should be `मरीचिरुवाच`); the note quotes carakasamhitaonline.
 - Suśruta Sū 21/9–10 on Wikisource has OCR errors; only clean extracts are quoted.
 - Teaching lines cited without a verse: निरुक्ति `तपति इति पित्तम्`; पित्त = अग्नि + जल; आधार–आधेय reading of च. सू. १२/११; the घृत
@@ -349,8 +461,8 @@ removed); it replaces the earlier short body of `note.kriya-sharir.02-tridosha`.
 - श्लोक re-checked line by line on 9 Dec 2026: अ. हृ. सू. १/७–११, १/१५, ३/४, १२/१–३, १२/२५–२७ (app numbering; Wikisource २५–२८),
   १३/२३–२४, १३/२७ against sa.wikisource (saved `ashtanga.hridaya.sutra.01|03|12|13.sa-wikisource.json`) and the app data;
   अ. हृ. सू. ११/२४ (Wikisource); च. सू. १/४४, १/५९–६१ (carakasamhitaonline + app), च. सू. १७/११७, च. चि. १५/९–११ (carakasamhitaonline).
-- **Reading difference:** अ. हृ. सू. १२/२५–२६ — the app text (quoted) has `ओषधीभिः`/`ओषधीभिश्च`; Wikisource has `ओषधिभिः`/`ओषधिभिश्`.
-  Please collate with a print.
+- अ. हृ. सू. १२/२५–२८: quoted from the Wikisource witness now in the reader (`ashtanga.hridaya.sutra.12`, `ओषधिभिः`/`ओषधिभिश्च`, numbering
+  २५–२८); the older curriculum text (`ncism.y1.ayug-sa1.ah-su-12`) reads `ओषधीभिः` and numbers it २५–२७.
 - अ. हृ. सू. १३/२७: Wikisource `संपृक्ता`, note (app) `सम्पृक्ता` — anusvāra spelling only.
 - New in v2: हिन्दी अनुवाद in every SHLOKA box; पदच्छेद + अन्वय for अ. हृ. सू. १/७, १/८, १/११, १/१५, १२/१–३, च. सू. १/४४
   (AaptaKosha editorial, AI-drafted).

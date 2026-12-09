@@ -1,0 +1,1406 @@
+{
+ "schema_version": 1,
+ "content_id": "ashtanga.hridaya.sutra.13",
+ "kind": "samhita_chapter",
+ "text_id": "ashtanga-hridaya",
+ "text_title_hi": "अष्टाङ्गहृदय",
+ "section_id": "sutrasthana",
+ "section_title_hi": "सूत्रस्थान",
+ "chapter_no": 13,
+ "title_hi": "दोषोपक्रमणीय अध्याय",
+ "title_sa": "दोषोपक्रमणीयोऽध्यायः",
+ "title_en": "Doṣopakramaṇīya Adhyāya",
+ "completeness": "full",
+ "curriculum_refs": [
+  "AyUG-SA1"
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः १३ (rev. 70946)",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=70946",
+   "role": "Sanskrit text (primary witness; Das–Emmerick transcription)"
+  },
+  {
+   "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+   "role": "verse boundaries and cross-check witness (letter-identical to the Wikisource main text)"
+  }
+ ],
+ "editorial_notes": [
+  "Sanskrit from Sanskrit Wikisource rev. 70946; spacing-only normalisation (compound hyphens and split-sandhi gaps closed). Verse boundaries follow GRETIL (same Das–Emmerick transcription) because the Wikisource page mixes variant-reading lines into the text; every verse is checked to occur letter-for-letter in the Wikisource main text. Variant-reading lines (…v) are not shown; they stay in the saved source copy. Opening/closing prose formulae (अथातो… / इति…) are absent in this witness and are not supplied.",
+  "Verse numbers follow the Das–Emmerick edition; verses marked '+' (21.1+1, 24.1+1, 24.1+2, 27+1, 27+2, 27+3, 27+4, 27+5, 27+6, 27+7, 33+1, 35.1+1, 35.1+2) are extra readings of that edition, shown as supplementary — printed Hindi editions usually do not number them separately.",
+  "Hindi अनुवाद and व्याख्या, units, importance tiers (14 important shlokas with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box): AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Not a classical टीका (अरुणदत्त/हेमाद्रि not yet translated). Words in [ ] are the translator's additions. Classical therapeutic statements are for academic study only, not self-treatment advice."
+ ],
+ "units": [
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-01",
+   "title_hi": "वातोपक्रम",
+   "range": "1–3",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.01",
+    "ashtanga.hridaya.sutra.13.02",
+    "ashtanga.hridaya.sutra.13.03"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-02",
+   "title_hi": "पित्तोपक्रम",
+   "range": "4–9",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.04",
+    "ashtanga.hridaya.sutra.13.05",
+    "ashtanga.hridaya.sutra.13.06",
+    "ashtanga.hridaya.sutra.13.07",
+    "ashtanga.hridaya.sutra.13.08",
+    "ashtanga.hridaya.sutra.13.09"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-03",
+   "title_hi": "कफोपक्रम",
+   "range": "10–12",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.10",
+    "ashtanga.hridaya.sutra.13.11",
+    "ashtanga.hridaya.sutra.13.12"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-04",
+   "title_hi": "संसर्ग-सन्निपात और चिकित्सा-क्रम",
+   "range": "13–16",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.13",
+    "ashtanga.hridaya.sutra.13.14",
+    "ashtanga.hridaya.sutra.13.15",
+    "ashtanga.hridaya.sutra.13.16"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-05",
+   "title_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "range": "17–24.1+2",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.17",
+    "ashtanga.hridaya.sutra.13.18",
+    "ashtanga.hridaya.sutra.13.19",
+    "ashtanga.hridaya.sutra.13.20",
+    "ashtanga.hridaya.sutra.13.21",
+    "ashtanga.hridaya.sutra.13.21-x1",
+    "ashtanga.hridaya.sutra.13.22",
+    "ashtanga.hridaya.sutra.13.23",
+    "ashtanga.hridaya.sutra.13.24",
+    "ashtanga.hridaya.sutra.13.24-x1",
+    "ashtanga.hridaya.sutra.13.24-x2"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-06",
+   "title_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "range": "25–32",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.25",
+    "ashtanga.hridaya.sutra.13.26",
+    "ashtanga.hridaya.sutra.13.27",
+    "ashtanga.hridaya.sutra.13.27-x1",
+    "ashtanga.hridaya.sutra.13.27-x2",
+    "ashtanga.hridaya.sutra.13.27-x3",
+    "ashtanga.hridaya.sutra.13.27-x4",
+    "ashtanga.hridaya.sutra.13.27-x5",
+    "ashtanga.hridaya.sutra.13.27-x6",
+    "ashtanga.hridaya.sutra.13.27-x7",
+    "ashtanga.hridaya.sutra.13.28",
+    "ashtanga.hridaya.sutra.13.29",
+    "ashtanga.hridaya.sutra.13.30",
+    "ashtanga.hridaya.sutra.13.31",
+    "ashtanga.hridaya.sutra.13.32"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-07",
+   "title_hi": "ऋतु-शोधन और क्रियाकाल",
+   "range": "33–36",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.33",
+    "ashtanga.hridaya.sutra.13.33-x1",
+    "ashtanga.hridaya.sutra.13.34",
+    "ashtanga.hridaya.sutra.13.35",
+    "ashtanga.hridaya.sutra.13.35-x1",
+    "ashtanga.hridaya.sutra.13.35-x2",
+    "ashtanga.hridaya.sutra.13.36"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.13.unit-08",
+   "title_hi": "दस औषध-सेवन काल",
+   "range": "37–41",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.13.37",
+    "ashtanga.hridaya.sutra.13.38",
+    "ashtanga.hridaya.sutra.13.39",
+    "ashtanga.hridaya.sutra.13.40",
+    "ashtanga.hridaya.sutra.13.41"
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.01",
+   "label": "1",
+   "kind": "verse",
+   "section_hi": "वातोपक्रम",
+   "sanskrit": "वातस्योपक्रमः स्नेहः स्वेदः संशोधनं मृदु । स्वाद्वम्ललवणोष्णानि भोज्यान्यभ्यङ्गमर्दनम् ॥ १ ॥",
+   "anuvad_hi": "वात का उपक्रम [चिकित्सा] है — स्नेह, स्वेद, मृदु संशोधन; स्वादु [मधुर], अम्ल, लवण और उष्ण भोजन; अभ्यङ्ग और मर्दन।",
+   "vyakhya_hi": "वात रूक्ष-शीत-लघु-चल है, इसलिए उपक्रम उसके विपरीत स्निग्ध, उष्ण, गुरु और स्थिर करने वाले हैं; शोधन भी 'मृदु' ही।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १; GRETIL Das–Emmerick 13.1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "वातस्य उपक्रमः स्नेहः स्वेदः संशोधनं मृदु । स्वादु-अम्ल-लवण-उष्णानि भोज्यानि अभ्यङ्ग-मर्दनम्",
+   "anvaya_sa": "वातस्य उपक्रमः — स्नेहः, स्वेदः, मृदु संशोधनम्, स्वादु-अम्ल-लवण-उष्णानि भोज्यानि, अभ्यङ्ग-मर्दनम् (च)।",
+   "shabdartha": [
+    {
+     "pada": "उपक्रमः",
+     "artha_hi": "चिकित्सा-विधि"
+    },
+    {
+     "pada": "स्नेहः",
+     "artha_hi": "स्नेहन, घृत-तैल का प्रयोग"
+    },
+    {
+     "pada": "स्वेदः",
+     "artha_hi": "स्वेदन, पसीना लाना"
+    },
+    {
+     "pada": "संशोधनं मृदु",
+     "artha_hi": "हल्का शोधन"
+    },
+    {
+     "pada": "स्वाद्वम्ललवणोष्णानि",
+     "artha_hi": "मधुर, अम्ल, लवण और उष्ण"
+    },
+    {
+     "pada": "अभ्यङ्गमर्दनम्",
+     "artha_hi": "तेल-मालिश और दबाव से मर्दन"
+    }
+   ],
+   "bhavartha_hi": "वात की चिकित्सा: स्नेह, स्वेद, मृदु शोधन, मधुर-अम्ल-लवण उष्ण भोजन, अभ्यङ्ग-मर्दन।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "परीक्षा में वात-पित्त-कफ उपक्रम की तालिका बनाएँ (श्लोक १–१२)। समानान्तर: च. सू. २०/१३, १६, २० में भी वात-पित्त-कफ के उपक्रम और प्रधान चिकित्सा (वस्ति, विरेचन, वमन) गिनाए गए हैं।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 स्नेहन-स्वेदन को आज के संदर्भ में मस्कुलोस्केलेटल जकड़न, शुष्क त्वचा और कब्ज़ में सहायक माना जाता है — यह तुलना है, अनुवाद नहीं; उपचार चिकित्सक-निर्देशन में।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.02",
+   "label": "2",
+   "kind": "verse",
+   "section_hi": "वातोपक्रम",
+   "sanskrit": "वेष्टनं त्रासनं सेको मद्यं पैष्टिकगौडिकम् । स्निग्धोष्णा वस्तयो वस्तिनियमः सुखशीलता ॥ २ ॥",
+   "anuvad_hi": "वेष्टन [लपेटना], त्रासन [भय दिखाना], सेक [परिषेक], पैष्टिक और गौडिक मद्य, स्निग्ध-उष्ण वस्तियाँ, वस्ति-नियम [वस्ति के समय का संयम] और सुखशीलता।",
+   "vyakhya_hi": "वस्ति को वात की प्रधान चिकित्सा माना गया है; 'वस्तिनियम' से वस्ति-काल के आहार-विहार नियम समझें।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २; GRETIL Das–Emmerick 13.2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.03",
+   "label": "3",
+   "kind": "verse",
+   "section_hi": "वातोपक्रम",
+   "sanskrit": "दीपनैः पाचनैः स्निग्धाः स्नेहाश्चानेकयोनयः । विशेषान्मेद्यपिशितरसतैलानुवासनम् ॥ ३ ॥",
+   "anuvad_hi": "दीपन-पाचन द्रव्यों से सिद्ध अनेक योनियों [स्रोतों] के स्नेह; विशेषतः मेद्य [चर्बीयुक्त] प्राणियों के मांसरस, तैल और अनुवासन [स्नेह-वस्ति]।",
+   "vyakhya_hi": "तैल को वात का श्रेष्ठ स्नेह माना जाता है; अनुवासन वस्ति वातोपक्रम का अन्तिम और प्रमुख अंग है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३; GRETIL Das–Emmerick 13.3",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.04",
+   "label": "4",
+   "kind": "verse",
+   "section_hi": "पित्तोपक्रम",
+   "sanskrit": "पित्तस्य सर्पिषः पानं स्वादुशीतैर्विरेचनम् । स्वादुतिक्तकषायाणि भोजनान्यौषधानि च ॥ ४ ॥",
+   "anuvad_hi": "पित्त का [उपक्रम है] — सर्पि [घृत] का पान, स्वादु-शीत द्रव्यों से विरेचन, तथा स्वादु, तिक्त और कषाय भोजन व औषध।",
+   "vyakhya_hi": "पित्त के लिए घृत-पान और विरेचन प्रधान हैं; तिक्त-मधुर-कषाय रस पित्तशामक हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ४; GRETIL Das–Emmerick 13.4",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "पित्तस्य सर्पिषः पानं स्वादु-शीतैः विरेचनम् । स्वादु-तिक्त-कषायाणि भोजनानि औषधानि च",
+   "anvaya_sa": "पित्तस्य (उपक्रमः) — सर्पिषः पानम्, स्वादु-शीतैः विरेचनम्, स्वादु-तिक्त-कषायाणि भोजनानि औषधानि च।",
+   "shabdartha": [
+    {
+     "pada": "सर्पिषः पानम्",
+     "artha_hi": "घृत पीना"
+    },
+    {
+     "pada": "स्वादुशीतैः",
+     "artha_hi": "मधुर और शीतल द्रव्यों से"
+    },
+    {
+     "pada": "विरेचनम्",
+     "artha_hi": "विरेचन, दस्त द्वारा शोधन"
+    },
+    {
+     "pada": "स्वादुतिक्तकषायाणि",
+     "artha_hi": "मधुर, तिक्त, कषाय रस वाले"
+    },
+    {
+     "pada": "भोजनानि औषधानि",
+     "artha_hi": "आहार और औषध"
+    }
+   ],
+   "bhavartha_hi": "पित्त की चिकित्सा: घृत-पान, मधुर-शीत द्रव्यों से विरेचन, मधुर-तिक्त-कषाय आहार-औषध।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "घृत पित्त का श्रेष्ठ शामक और विरेचन पित्त का श्रेष्ठ शोधन — इसे अष्टाङ्गहृदय सू. १/२५–२६ के 'परम औषध' से जोड़ें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 पित्त-प्रधान लक्षण (दाह, अम्लता, त्वचा-दाह) में शीतल, मधुर-तिक्त आहार का आधुनिक समकक्ष हल्का, कम मसालेदार आहार है — तुलना मात्र; विरेचन केवल चिकित्सक की देखरेख में।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.05",
+   "label": "5",
+   "kind": "verse",
+   "section_hi": "पित्तोपक्रम",
+   "sanskrit": "सुगन्धिशीतहृद्यानां गन्धानामुपसेवनम् । कण्ठेगुणानां हाराणां मणीनामुरसा धृतिः ॥ ५ ॥",
+   "anuvad_hi": "सुगन्धित, शीतल और हृद्य गन्धों का सेवन; कण्ठ में पहने जाने वाले हारों और मणियों को वक्ष पर धारण करना।",
+   "vyakhya_hi": "पित्त में मन को प्रसन्न करने वाले शीतल उपचार भी चिकित्सा का भाग हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ५; GRETIL Das–Emmerick 13.5",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.06",
+   "label": "6",
+   "kind": "verse",
+   "section_hi": "पित्तोपक्रम",
+   "sanskrit": "कर्पूरचन्दनोशीरैरनुलेपः क्षणे क्षणे । प्रदोषश्चन्द्रमाः सौधं हारि गीतं हिमोऽनिलः ॥ ६ ॥",
+   "anuvad_hi": "कर्पूर, चन्दन और उशीर से क्षण-क्षण अनुलेप; प्रदोष [सन्ध्या], चन्द्रमा, सौध [महल की छत], मनोहर गीत और शीतल वायु।",
+   "vyakhya_hi": "बाह्य शीतल लेप और शीतल वातावरण पित्त के दाह को शान्त करते हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ६; GRETIL Das–Emmerick 13.6",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.07",
+   "label": "7",
+   "kind": "verse",
+   "section_hi": "पित्तोपक्रम",
+   "sanskrit": "अयन्त्रणसुखं मित्रं पुत्रः संदिग्धमुग्धवाक् । छन्दानुवर्तिनो दाराः प्रियाः शीलविभूषिताः ॥ ७ ॥",
+   "anuvad_hi": "बिना संकोच सुख देने वाले मित्र, तोतली मधुर वाणी वाला पुत्र, इच्छा के अनुकूल चलने वाली प्रिय और शील से विभूषित पत्नियाँ [पित्त में हितकर हैं]।",
+   "vyakhya_hi": "मानसिक प्रसन्नता को पित्तोपक्रम में स्पष्ट स्थान दिया गया है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ७; GRETIL Das–Emmerick 13.7",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.08",
+   "label": "8",
+   "kind": "verse",
+   "section_hi": "पित्तोपक्रम",
+   "sanskrit": "शीताम्बुधारागर्भाणि गृहाण्युद्यानदीर्घिकाः । सुतीर्थविपुलस्वच्छसलिलाशयसैकते ॥ ८ ॥",
+   "anuvad_hi": "भीतर शीतल जल-धाराओं वाले गृह, उद्यान की दीर्घिकाएँ [बावड़ियाँ], अच्छे घाटों वाले विशाल स्वच्छ जलाशयों के रेतीले तट—",
+   "vyakhya_hi": "धारागृह और जलाशय-तट जैसे शीतल स्थान पित्त-प्रकोप में सुझाए गए हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ८; GRETIL Das–Emmerick 13.8",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.09",
+   "label": "9",
+   "kind": "verse",
+   "section_hi": "पित्तोपक्रम",
+   "sanskrit": "साम्भोजजलतीरान्ते कायमाने द्रुमाकुले । सौम्या भावाः पयः सर्पिर्विरेकश्च विशेषतः ॥ ९ ॥",
+   "anuvad_hi": "कमलयुक्त जल के किनारे, वृक्षों से घिरे कायमान [लता-मण्डप] में [निवास]; सौम्य भाव, दूध, घी और विशेष रूप से विरेचन [पित्त में हितकर हैं]।",
+   "vyakhya_hi": "पित्तोपक्रम का सार: घृत-दुग्ध, शीतलता और विरेचन।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ९; GRETIL Das–Emmerick 13.9",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.10",
+   "label": "10",
+   "kind": "verse",
+   "section_hi": "कफोपक्रम",
+   "sanskrit": "श्लेष्मणो विधिना युक्तं तीक्ष्णं वमनरेचनम् । अन्नं रूक्षाल्पतीक्ष्णोष्णं कटुतिक्तकषायकम् ॥ १० ॥",
+   "anuvad_hi": "कफ का [उपक्रम है] — विधिपूर्वक तीक्ष्ण वमन और विरेचन; रूक्ष, अल्प, तीक्ष्ण, उष्ण तथा कटु-तिक्त-कषाय अन्न।",
+   "vyakhya_hi": "कफ स्निग्ध-शीत-गुरु है; इसलिए रूक्ष, उष्ण, लघु और तीक्ष्ण उपक्रम, और वमन प्रधान शोधन।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १०; GRETIL Das–Emmerick 13.10",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "श्लेष्मणः विधिना युक्तं तीक्ष्णं वमन-रेचनम् । अन्नं रूक्ष-अल्प-तीक्ष्ण-उष्णं कटु-तिक्त-कषायकम्",
+   "anvaya_sa": "श्लेष्मणः (उपक्रमः) — विधिना युक्तं तीक्ष्णं वमन-रेचनम्, रूक्ष-अल्प-तीक्ष्ण-उष्णं कटु-तिक्त-कषायकम् अन्नम् (च)।",
+   "shabdartha": [
+    {
+     "pada": "श्लेष्मणः",
+     "artha_hi": "कफ का"
+    },
+    {
+     "pada": "विधिना युक्तम्",
+     "artha_hi": "विधिपूर्वक दिया हुआ"
+    },
+    {
+     "pada": "तीक्ष्णं वमनरेचनम्",
+     "artha_hi": "तीक्ष्ण वमन और विरेचन"
+    },
+    {
+     "pada": "रूक्षाल्पतीक्ष्णोष्णम्",
+     "artha_hi": "रूखा, थोड़ा, तीक्ष्ण, गर्म"
+    },
+    {
+     "pada": "कटुतिक्तकषायकम्",
+     "artha_hi": "कटु, तिक्त, कषाय रस वाला"
+    }
+   ],
+   "bhavartha_hi": "कफ की चिकित्सा: विधिपूर्वक तीक्ष्ण वमन-विरेचन और रूक्ष, अल्प, तीक्ष्ण, उष्ण, कटु-तिक्त-कषाय अन्न।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "कफ के उपक्रम (१०–१२) में वमन, मधु, व्यायाम, जागरण, उपवास और 'निःसुखत्व' — सब कफ के गुरु-स्निग्ध-शीत गुणों के विपरीत हैं।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 कफ-प्रधान स्थितियों (स्थौल्य, कफयुक्त श्वसन-रोग) में हल्का, कम मात्रा का भोजन और नियमित व्यायाम आधुनिक जीवनशैली-परामर्श से मेल खाता है — यह तुलना है, समतुल्यता नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.11",
+   "label": "11",
+   "kind": "verse",
+   "section_hi": "कफोपक्रम",
+   "sanskrit": "दीर्घकालस्थितं मद्यं रतिप्रीतिः प्रजागरः । अनेकरूपो व्यायामश्चिन्ता रूक्षं विमर्दनम् ॥ ११ ॥",
+   "anuvad_hi": "बहुत समय तक रखा हुआ [पुराना] मद्य, रति-प्रीति, प्रजागर [रात्रि-जागरण], अनेक प्रकार का व्यायाम, चिन्ता और रूक्ष विमर्दन [उद्वर्तन]।",
+   "vyakhya_hi": "जागरण, व्यायाम और रूक्ष उद्वर्तन कफ के गुरु-स्निग्ध गुणों को घटाते हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ११; GRETIL Das–Emmerick 13.11",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.12",
+   "label": "12",
+   "kind": "verse",
+   "section_hi": "कफोपक्रम",
+   "sanskrit": "विशेषाद्वमनं यूषः क्षौद्रं मेदोघ्नमौषधम् । धूमोपवासगण्डूषा निःसुखत्वं सुखाय च ॥ १२ ॥",
+   "anuvad_hi": "विशेषतः वमन, यूष, क्षौद्र [मधु], मेदोघ्न औषध, धूम, उपवास, गण्डूष और सुख का त्याग [कफ-रोगी के] सुख के लिए है।",
+   "vyakhya_hi": "कफ में आराम छोड़ना ही हितकर है — 'निःसुखत्वं सुखाय'।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १२; GRETIL Das–Emmerick 13.12",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.13",
+   "label": "13",
+   "kind": "verse",
+   "section_hi": "संसर्ग-सन्निपात और चिकित्सा-क्रम",
+   "sanskrit": "उपक्रमः पृथग्दोषान्योऽयमुद्दिश्य कीर्तितः । संसर्गसंनिपातेषु तं यथास्वं विकल्पयेत् ॥ १३ ॥",
+   "anuvad_hi": "पृथक्-पृथक् दोषों को लक्ष्य करके जो यह उपक्रम कहा गया है, उसे संसर्ग और सन्निपात में यथायोग्य मिलाकर [विकल्पित करके] प्रयोग करें।",
+   "vyakhya_hi": "द्विदोषज और त्रिदोषज अवस्थाओं में अलग-अलग दोष-उपक्रमों का अनुपात से संयोजन करें।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १३; GRETIL Das–Emmerick 13.13",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "उपक्रमः पृथक् दोषान् यः अयम् उद्दिश्य कीर्तितः । संसर्ग-संनिपातेषु तं यथा-स्वं विकल्पयेत्",
+   "anvaya_sa": "यः अयम् उपक्रमः पृथक् दोषान् उद्दिश्य कीर्तितः, तं संसर्ग-संनिपातेषु यथास्वं विकल्पयेत्।",
+   "shabdartha": [
+    {
+     "pada": "पृथक् दोषान् उद्दिश्य",
+     "artha_hi": "अलग-अलग दोषों को लक्ष्य करके"
+    },
+    {
+     "pada": "कीर्तितः",
+     "artha_hi": "कहा गया"
+    },
+    {
+     "pada": "संसर्ग",
+     "artha_hi": "दो दोषों का मेल"
+    },
+    {
+     "pada": "संनिपात",
+     "artha_hi": "तीनों दोषों का मेल"
+    },
+    {
+     "pada": "यथास्वम्",
+     "artha_hi": "प्रत्येक के अनुपात के अनुसार"
+    },
+    {
+     "pada": "विकल्पयेत्",
+     "artha_hi": "संयोजित करके प्रयोग करे"
+    }
+   ],
+   "bhavartha_hi": "एकल दोषों के उपक्रम को संसर्ग और सन्निपात में अनुपात से मिलाकर प्रयोग करें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'विकल्पना' = दोषों के अंशांश-बल के अनुसार उपक्रमों का मिश्रण। अगला श्लोक (१४) इसका ऋतुचर्या-आधारित व्यावहारिक नियम देता है।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 बहु-कारकीय रोगों में चिकित्सा को प्रमुख कारक के अनुसार प्राथमिकता देना आधुनिक बहु-औषध प्रबन्धन (multimorbidity) के सिद्धान्त से तुलनीय है — केवल तुलना।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.14",
+   "label": "14",
+   "kind": "verse",
+   "section_hi": "संसर्ग-सन्निपात और चिकित्सा-क्रम",
+   "sanskrit": "ग्रैष्मः प्रायो मरुत्पित्ते वासन्तः कफमारुते । मरुतो योगवाहित्वात्कफपित्ते तु शारदः ॥ १४ ॥",
+   "anuvad_hi": "वात-पित्त में प्रायः ग्रीष्म की चर्या, कफ-वात में वसन्त की और कफ-पित्त में शरद् की चर्या हितकर है; क्योंकि मरुत् [वात] योगवाही है।",
+   "vyakhya_hi": "ऋतुचर्या को संसर्ग-चिकित्सा का व्यावहारिक संकेत बनाया गया है; वात जिससे मिलता है उसी के गुण बढ़ाता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १४; GRETIL Das–Emmerick 13.14",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.15",
+   "label": "15",
+   "kind": "verse",
+   "section_hi": "संसर्ग-सन्निपात और चिकित्सा-क्रम",
+   "sanskrit": "चय एव जयेद्दोषं कुपितं त्वविरोधयन् । सर्वकोपे बलीयांसं शेषदोषाविरोधतः ॥ १५ ॥",
+   "anuvad_hi": "दोष को चय [संचय] की अवस्था में ही जीत लें; कुपित होने पर [अन्य दोषों का] विरोध न करते हुए जीतें; सब दोषों के प्रकोप में बलवान् दोष को, शेष दोषों से विरोध न करते हुए, [पहले] जीतें।",
+   "vyakhya_hi": "चिकित्सा का सबसे अच्छा समय चय-अवस्था है; सन्निपात में बलवान् दोष प्राथमिक लक्ष्य है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १५; GRETIL Das–Emmerick 13.15",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "चये एव जयेत् दोषं कुपितं तु अविरोधयन् । सर्व-कोपे बलीयांसं शेष-दोष-अविरोधतः",
+   "anvaya_sa": "दोषं चये एव जयेत्; कुपितं तु अविरोधयन् (जयेत्); सर्वकोपे शेषदोषाविरोधतः बलीयांसं (जयेत्)।",
+   "shabdartha": [
+    {
+     "pada": "चये",
+     "artha_hi": "संचय की अवस्था में"
+    },
+    {
+     "pada": "जयेत्",
+     "artha_hi": "जीते, शान्त करे"
+    },
+    {
+     "pada": "कुपितम्",
+     "artha_hi": "प्रकुपित हुए को"
+    },
+    {
+     "pada": "अविरोधयन्",
+     "artha_hi": "अन्य दोषों को न उभारते हुए"
+    },
+    {
+     "pada": "सर्वकोपे",
+     "artha_hi": "तीनों दोषों के प्रकोप में"
+    },
+    {
+     "pada": "बलीयांसम्",
+     "artha_hi": "सबसे बलवान् दोष को"
+    }
+   ],
+   "bhavartha_hi": "दोष को संचय में ही जीतें; प्रकोप में अन्य दोषों को न उभारें; सन्निपात में बलवान् दोष को प्राथमिकता दें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "षट्-क्रियाकाल (सञ्चय → प्रकोप → प्रसर → स्थानसंश्रय → व्यक्ति → भेद) में 'चय' पहला काल है — उत्तर में यह क्रम लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 रोग को प्रारम्भिक अवस्था में ही रोकना आधुनिक प्राथमिक/द्वितीयक निवारण (early detection) की अवधारणा के निकट है — तुलना, अनुवाद नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.16",
+   "label": "16",
+   "kind": "verse",
+   "section_hi": "संसर्ग-सन्निपात और चिकित्सा-क्रम",
+   "sanskrit": "प्रयोगः शमयेद्व्याधिमेकं योऽन्यमुदीरयेत् । नासौ विशुद्धः शुद्धस्तु शमयेद्यो न कोपयेत् ॥ १६ ॥",
+   "anuvad_hi": "जो प्रयोग एक व्याधि को शान्त करे पर दूसरी को उभार दे, वह विशुद्ध [चिकित्सा] नहीं है; शुद्ध तो वह है जो शान्त करे और [दूसरे को] कुपित न करे।",
+   "vyakhya_hi": "'शुद्ध चिकित्सा' की परिभाषा — औषध का दुष्प्रभाव भी चिकित्सा की विफलता माना गया है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १६; GRETIL Das–Emmerick 13.16",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "प्रयोगः शमयेत् व्याधिम् एकं यः अन्यम् उदीरयेत् । न असौ विशुद्धः शुद्धः तु शमयेत् यः न कोपयेत्",
+   "anvaya_sa": "यः प्रयोगः एकं व्याधिं शमयेत् अन्यम् उदीरयेत्, असौ विशुद्धः न; यः शमयेत् न कोपयेत्, (सः) तु शुद्धः।",
+   "shabdartha": [
+    {
+     "pada": "प्रयोगः",
+     "artha_hi": "चिकित्सा-प्रयोग"
+    },
+    {
+     "pada": "शमयेत्",
+     "artha_hi": "शान्त करे"
+    },
+    {
+     "pada": "उदीरयेत्",
+     "artha_hi": "उभार दे, उत्पन्न करे"
+    },
+    {
+     "pada": "विशुद्धः / शुद्धः",
+     "artha_hi": "सही, दोषरहित चिकित्सा"
+    },
+    {
+     "pada": "न कोपयेत्",
+     "artha_hi": "प्रकुपित न करे"
+    }
+   ],
+   "bhavartha_hi": "जो चिकित्सा एक रोग मिटाकर दूसरा उत्पन्न करे वह शुद्ध नहीं; शुद्ध चिकित्सा वही जो शान्त करे और नया प्रकोप न करे।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'शुद्ध चिकित्सा' की परिभाषा — अत्यन्त पूछा जाने वाला श्लोक। समानान्तर: च. नि. ८/२३ ('नासौ विशुद्धः, शुद्धस्तु शमयेद्यो न कोपयेत्')।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 यह विचार आधुनिक औषध-सुरक्षा (adverse drug reaction, iatrogenic disease) और 'first, do no harm' के बहुत निकट है — तुलना है, समतुल्य परिभाषा नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.17",
+   "label": "17",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "व्यायामादूष्मणस्तैक्ष्ण्यादहिताचरणादपि । कोष्ठाच्छाखास्थिमर्माणि द्रुतत्वान्मारुतस्य च ॥ १७ ॥",
+   "anuvad_hi": "व्यायाम, ऊष्मा [अग्नि] की तीक्ष्णता, अहित आचरण और मारुत [वात] की द्रुतता से दोष कोष्ठ से शाखा, अस्थि और मर्मों में जाते हैं;",
+   "vyakhya_hi": "दोषों की कोष्ठ से शाखा की ओर गति के चार कारण गिनाए गए हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १७; GRETIL Das–Emmerick 13.17",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "व्यायामात् ऊष्मणः तैक्ष्ण्यात् अहित-आचरणात् अपि । कोष्ठात् शाखा-अस्थि-मर्माणि द्रुतत्वात् मारुतस्य च",
+   "anvaya_sa": "व्यायामात्, ऊष्मणः तैक्ष्ण्यात्, अहिताचरणात् अपि, मारुतस्य द्रुतत्वात् च (दोषाः) कोष्ठात् शाखा-अस्थि-मर्माणि (यान्ति)।",
+   "shabdartha": [
+    {
+     "pada": "व्यायामात्",
+     "artha_hi": "व्यायाम से"
+    },
+    {
+     "pada": "ऊष्मणः तैक्ष्ण्यात्",
+     "artha_hi": "अग्नि/ऊष्मा की तीव्रता से"
+    },
+    {
+     "pada": "अहिताचरणात्",
+     "artha_hi": "अहितकर आचरण से"
+    },
+    {
+     "pada": "कोष्ठात्",
+     "artha_hi": "महास्रोतस् से"
+    },
+    {
+     "pada": "शाखास्थिमर्माणि",
+     "artha_hi": "शाखा (रक्तादि धातु-त्वचा), अस्थि-सन्धि और मर्म"
+    },
+    {
+     "pada": "द्रुतत्वात् मारुतस्य",
+     "artha_hi": "वायु की तीव्र गति से"
+    }
+   ],
+   "bhavartha_hi": "व्यायाम, ऊष्मा की तीक्ष्णता, अहित आचरण और वात की द्रुत गति से दोष कोष्ठ से शाखा-अस्थि-मर्म में जाते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "कोष्ठ → शाखा के ४ कारण (१७) और शाखा → कोष्ठ के ५ कारण (१८) — दोनों सूचियाँ एक साथ याद करें; अगला श्लोक देखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 स्थानीय विकार के सर्वांगीण फैलाव (जैसे स्थानीय संक्रमण का प्रणालीगत होना) से तुलना की जा सकती है — यह शिक्षण-सेतु है, शारीरिक समतुल्यता नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.18",
+   "label": "18",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "दोषा यान्ति तथा तेभ्यः स्रोतोमुखविशोधनात् । वृद्ध्याभिष्यन्दनात्पाकात्कोष्ठं वायोश्च निग्रहात् ॥ १८ ॥",
+   "anuvad_hi": "और उसी प्रकार स्रोतोमुखों के विशोधन, वृद्धि, अभिष्यन्दन, पाक और वायु के निग्रह से वे शाखाओं से कोष्ठ में लौटते हैं।",
+   "vyakhya_hi": "शाखा से कोष्ठ की ओर गति के पाँच कारण — इसी से शोधन के लिए दोषों को कोष्ठ में लाने की युक्ति बनती है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १८; GRETIL Das–Emmerick 13.18",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "दोषाः यान्ति तथा तेभ्यः स्रोतः-मुख-विशोधनात् । वृद्ध्या अभिष्यन्दनात् पाकात् कोष्ठं वायोः च निग्रहात्",
+   "anvaya_sa": "तथा दोषाः तेभ्यः (शाखादिभ्यः) स्रोतोमुखविशोधनात्, वृद्ध्या, अभिष्यन्दनात्, पाकात्, वायोः निग्रहात् च कोष्ठं यान्ति।",
+   "shabdartha": [
+    {
+     "pada": "तेभ्यः",
+     "artha_hi": "उन (शाखा आदि) से"
+    },
+    {
+     "pada": "स्रोतोमुखविशोधनात्",
+     "artha_hi": "स्रोतों के मुख खुलने/शुद्ध होने से"
+    },
+    {
+     "pada": "वृद्ध्या",
+     "artha_hi": "दोष की वृद्धि से"
+    },
+    {
+     "pada": "अभिष्यन्दनात्",
+     "artha_hi": "द्रवीभाव/बहाव से"
+    },
+    {
+     "pada": "पाकात्",
+     "artha_hi": "पाक होने से"
+    },
+    {
+     "pada": "वायोः निग्रहात्",
+     "artha_hi": "वायु के नियन्त्रण से"
+    }
+   ],
+   "bhavartha_hi": "स्रोतोमुख-विशोधन, वृद्धि, अभिष्यन्दन, पाक और वायु-निग्रह से दोष शाखा से कोष्ठ में लौटते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "स्नेहन-स्वेदन पूर्वकर्म का तर्क इसी से: वे दोषों को द्रवित (अभिष्यन्दन) और स्रोतोमुख खोलकर कोष्ठ में लाते हैं, जहाँ से शोधन होता है।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 पूर्वकर्म के बाद शोधन की क्रमबद्धता को आधुनिक भाषा में 'mobilisation before elimination' की तरह समझाया जा सकता है — यह व्याख्यात्मक तुलना है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.19",
+   "label": "19",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "तत्रस्थाश्च विलम्बेरन्भूयो हेतुप्रतीक्षिणः । ते कालादिबलं लब्ध्वा कुप्यन्त्यन्याश्रयेष्वपि ॥ १९ ॥",
+   "anuvad_hi": "और वहाँ [अन्य स्थान में] स्थित होकर वे पुनः हेतु की प्रतीक्षा में ठहरे रह सकते हैं; काल आदि का बल पाकर वे अन्य आश्रयों में भी कुपित हो जाते हैं।",
+   "vyakhya_hi": "स्थानान्तरित दोष सुप्त रहकर बाद में कुपित हो सकते हैं — इसलिए अधूरी चिकित्सा पुनरावृत्ति का कारण है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक १९; GRETIL Das–Emmerick 13.19",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.20",
+   "label": "20",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "तत्रान्यस्थानसंस्थेषु तदीयामबलेषु तु । कुर्याच्चिकित्सां स्वामेव बलेनान्याभिभाविषु ॥ २० ॥",
+   "anuvad_hi": "उनमें, दूसरे [दोष] के स्थान में स्थित दोष यदि अबल हों तो उस स्थान-दोष [तदीय] की चिकित्सा करें; और यदि वे बल से दूसरे को दबा रहे हों तो उनकी अपनी चिकित्सा करें।",
+   "vyakhya_hi": "आगन्तु दोष दुर्बल हो तो स्थानी दोष की चिकित्सा, बलवान् हो तो आगन्तु दोष की।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २०; GRETIL Das–Emmerick 13.20",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.21",
+   "label": "21",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "आगन्तुं शमयेद्दोषं स्थानिनं प्रतिकृत्य वा । प्रायस्तिर्यग्गता दोषाः क्लेशयन्त्यातुरांश्चिरम् ॥ २१ ॥",
+   "anuvad_hi": "आगन्तु दोष को शान्त करें, या स्थानी दोष का प्रतिकार करके [उसे शान्त करें]; तिर्यग्गत दोष प्रायः रोगी को दीर्घ काल तक क्लेश देते हैं।",
+   "vyakhya_hi": "तिर्यक् मार्ग में गए दोष जीर्ण, कठिन रोग बनाते हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २१; GRETIL Das–Emmerick 13.21",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.21-x1",
+   "label": "21.1+1",
+   "kind": "supplementary",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "साधारणं वा कुर्वीत क्रियामुभययोगिनीम् ॥ २१.१+१ ॥",
+   "anuvad_hi": "अथवा दोनों [दोषों] में उपयोगी साधारण क्रिया करें।",
+   "vyakhya_hi": "यह अर्ध-श्लोक इस पाठ-संस्करण में अतिरिक्त रूप से मिलता है; दोनों दोषों पर एक साथ काम करने वाली चिकित्सा का विकल्प देता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २१.१+१; GRETIL Das–Emmerick 13.21.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.22",
+   "label": "22",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "कुर्यान्न तेषु त्वरया देहाग्निबलवित्क्रियाम् । शमयेत्तान्प्रयोगेण सुखं वा कोष्ठमानयेत् ॥ २२ ॥",
+   "anuvad_hi": "देह और अग्नि का बल जानने वाला [वैद्य] उन [तिर्यग्गत दोषों] में शीघ्रता से क्रिया न करे; उन्हें प्रयोग से शान्त करे, या धीरे-धीरे कोष्ठ में ले आए।",
+   "vyakhya_hi": "शाखागत दोषों पर जल्दबाज़ी में शोधन नहीं; पहले पाचन-स्नेहन-स्वेदन से उन्हें कोष्ठ में लाएँ।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २२; GRETIL Das–Emmerick 13.22",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.23",
+   "label": "23",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "ज्ञात्वा कोष्ठप्रपन्नांश्च यथासन्नं विनिर्हरेत् । स्रोतोरोधबलभ्रंशगौरवानिलमूढताः ॥ २३ ॥",
+   "anuvad_hi": "और उन्हें कोष्ठ में पहुँचा जानकर समीपस्थ मार्ग से निकाल दें। स्रोतोरोध, बलभ्रंश, गौरव, अनिल-मूढता [वात की रुकावट/अप्रवृत्ति],",
+   "vyakhya_hi": "निकट मार्ग का सिद्धान्त: आमाशयस्थ को वमन से, पक्वाशयस्थ को विरेचन/वस्ति से। उत्तरार्ध से साम-लक्षण आरम्भ होते हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २३; GRETIL Das–Emmerick 13.23",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.24",
+   "label": "24",
+   "kind": "verse",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "आलस्यापक्तिनिष्ठीवमलसङ्गारुचिक्लमाः । लिङ्गं मलानां सामानां निरामाणां विपर्ययः ॥ २४ ॥",
+   "anuvad_hi": "आलस्य, अपक्ति [अपच], निष्ठीव [बार-बार थूकना], मल-सङ्ग, अरुचि और क्लम — ये साम मलों [दोषों] के लक्षण हैं; निराम में इनसे विपरीत [लक्षण होते हैं]।",
+   "vyakhya_hi": "साम दोष के आठ-नौ सामान्य लक्षण परीक्षा में बार-बार पूछे जाते हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २४; GRETIL Das–Emmerick 13.24",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "आलस्य-अपक्ति-निष्ठीव-मल-सङ्ग-अरुचि-क्लमाः । लिङ्गं मलानां सामानां निर्-आमाणां विपर्ययः",
+   "anvaya_sa": "(स्रोतोरोध-बलभ्रंश-गौरव-अनिलमूढताः) आलस्य-अपक्ति-निष्ठीव-मलसङ्ग-अरुचि-क्लमाः (च) सामानां मलानां लिङ्गम्; निरामाणां विपर्ययः।",
+   "shabdartha": [
+    {
+     "pada": "आलस्य",
+     "artha_hi": "आलस्य, सुस्ती"
+    },
+    {
+     "pada": "अपक्ति",
+     "artha_hi": "अपच"
+    },
+    {
+     "pada": "निष्ठीव",
+     "artha_hi": "बार-बार थूकना"
+    },
+    {
+     "pada": "मलसङ्ग",
+     "artha_hi": "मल का रुकना"
+    },
+    {
+     "pada": "अरुचि",
+     "artha_hi": "भोजन में रुचि न होना"
+    },
+    {
+     "pada": "क्लम",
+     "artha_hi": "बिना श्रम थकान"
+    },
+    {
+     "pada": "सामानां मलानाम्",
+     "artha_hi": "आमयुक्त दोषों के"
+    },
+    {
+     "pada": "विपर्ययः",
+     "artha_hi": "विपरीत"
+    }
+   ],
+   "bhavartha_hi": "स्रोतोरोध, बलभ्रंश, गौरव, अनिलमूढता, आलस्य, अपक्ति, निष्ठीव, मलसङ्ग, अरुचि, क्लम — साम दोष के लक्षण; निराम में विपरीत।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "श्लोक २३ के उत्तरार्ध से मिलाकर साम-लक्षण पूरे होते हैं (कुल १०)। परीक्षा में पूरी सूची क्रम से लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 भारीपन, अरुचि, अपच, थकान जैसे 'साम' लक्षण आधुनिक अपच/कार्यात्मक जठर-विकार (functional dyspepsia) के लक्षणों से मिलते-जुलते हैं — यह तुलना है, निदान-समतुल्यता नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.24-x1",
+   "label": "24.1+1",
+   "kind": "supplementary",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "विण्मूत्रनखदन्तत्वक्चक्षुषां पीतता भवेत् । रक्तत्वमथ कृष्णत्वं पृष्ठास्थिकटिसंधिरुक् ॥ २४.१+१ ॥",
+   "anuvad_hi": "मल, मूत्र, नख, दन्त, त्वचा और नेत्रों में पीतता, अथवा रक्तता या कृष्णता होती है; पीठ, अस्थि, कटि और सन्धियों में पीड़ा—",
+   "vyakhya_hi": "यह अतिरिक्त पाठ साम दोष के वर्ण-लक्षण जोड़ता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २४.१+१; GRETIL Das–Emmerick 13.24.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.24-x2",
+   "label": "24.1+2",
+   "kind": "supplementary",
+   "section_hi": "दोषों की कोष्ठ-शाखा गति और स्थान-अनुसार चिकित्सा",
+   "sanskrit": "शिरोरुक्जायते तीव्रा निद्रा विरसता मुखे । क्वचिच्च श्वयथुर्गात्रे ज्वरातीसारहर्षणम् ॥ २४.१+२ ॥",
+   "anuvad_hi": "तीव्र शिरःशूल, निद्रा, मुख में विरसता, कभी शरीर में शोथ, ज्वर, अतीसार और रोमहर्ष उत्पन्न होते हैं।",
+   "vyakhya_hi": "यह भी अतिरिक्त पाठ है; साम अवस्था के सामान्य दैहिक लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २४.१+२; GRETIL Das–Emmerick 13.24.1+2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.25",
+   "label": "25",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "ऊष्मणोऽल्पबलत्वेन धातुमाद्यमपाचितम् । दुष्टमामाशयगतं रसमामं प्रचक्षते ॥ २५ ॥",
+   "anuvad_hi": "ऊष्मा [अग्नि] के अल्प बल के कारण अपाचित, दुष्ट और आमाशय में स्थित आद्य धातु [रस] को आम कहते हैं।",
+   "vyakhya_hi": "आम की प्रमुख परिभाषा: मन्द अग्नि → अपक्व आद्य धातु (रस) → आमाशय में दूषित अवस्था।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २५; GRETIL Das–Emmerick 13.25",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "ऊष्मणः अल्प-बलत्वेन धातुम् आद्यम् अपाचितम् । दुष्टम् आमाशय-गतं रसम् आमं प्रचक्षते",
+   "anvaya_sa": "ऊष्मणः अल्पबलत्वेन अपाचितं दुष्टम् आमाशयगतम् आद्यं धातुं रसम् आमं प्रचक्षते।",
+   "shabdartha": [
+    {
+     "pada": "ऊष्मणः",
+     "artha_hi": "अग्नि की (जाठराग्नि)"
+    },
+    {
+     "pada": "अल्पबलत्वेन",
+     "artha_hi": "दुर्बलता के कारण"
+    },
+    {
+     "pada": "धातुम् आद्यम्",
+     "artha_hi": "पहला धातु"
+    },
+    {
+     "pada": "अपाचितम्",
+     "artha_hi": "न पचा हुआ"
+    },
+    {
+     "pada": "दुष्टम्",
+     "artha_hi": "दूषित"
+    },
+    {
+     "pada": "आमाशयगतम्",
+     "artha_hi": "आमाशय में स्थित"
+    },
+    {
+     "pada": "रसम्",
+     "artha_hi": "रस (आहार-रस)"
+    },
+    {
+     "pada": "आमम्",
+     "artha_hi": "आम"
+    }
+   ],
+   "bhavartha_hi": "मन्द अग्नि के कारण अपक्व, दूषित, आमाशयस्थ आद्य धातु (रस) को आम कहते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "आम की सर्वाधिक पूछी जाने वाली परिभाषा। अगले श्लोक (२६) का दूसरा मत — दोषों का परस्पर मूर्छन — साथ में लिखें। आम-लक्षण: श्लोक २३–२४।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 आम को आधुनिक शोध में कभी अपूर्ण पाचन के उत्पाद, आँत की पारगम्यता या चयापचयी 'टॉक्सिन' से जोड़ा जाता है — ये परिकल्पनाएँ हैं, स्थापित समतुल्यता नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.26",
+   "label": "26",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "अन्ये दोषेभ्य एवातिदुष्टेभ्योऽन्योऽन्यमूर्छनात् । कोद्रवेभ्यो विषस्येव वदन्त्यामस्य संभवम् ॥ २६ ॥",
+   "anuvad_hi": "अन्य [आचार्य] कहते हैं कि अत्यन्त दुष्ट दोषों के परस्पर मूर्छन [मिलन] से ही आम की उत्पत्ति होती है, जैसे कोद्रव से विष की।",
+   "vyakhya_hi": "आम-उत्पत्ति का दूसरा मत — दोषों के परस्पर मूर्छन से।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २६; GRETIL Das–Emmerick 13.26",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27",
+   "label": "27",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "आमेन तेन संपृक्ता दोषा दूष्याश्च दूषिताः । सामा इत्युपदिश्यन्ते ये च रोगास्तदुद्भवाः ॥ २७ ॥",
+   "anuvad_hi": "उस आम से संपृक्त होकर दूषित हुए दोष और दूष्य 'साम' कहे जाते हैं, और उनसे उत्पन्न रोग भी [साम कहलाते हैं]।",
+   "vyakhya_hi": "साम दोष, साम दूष्य और साम रोग — तीनों की परिभाषा एक साथ।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७; GRETIL Das–Emmerick 13.27",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x1",
+   "label": "27+1",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "वायुः सामो विबन्धाग्निसादस्तम्भान्त्रकूजनैः । वेदनाशोफनिस्तोदैः क्रमशोऽङ्गानि पीडयन् ॥ २७+१ ॥",
+   "anuvad_hi": "साम वायु विबन्ध, अग्निसाद, स्तम्भ, आन्त्रकूजन, वेदना, शोफ और निस्तोद से क्रमशः अङ्गों को पीड़ित करता हुआ—",
+   "vyakhya_hi": "अतिरिक्त पाठ: साम वात के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+१; GRETIL Das–Emmerick 13.27+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x2",
+   "label": "27+2",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "विचरेद्युगपच्चापि गृह्णाति कुपितो भृशम् । स्नेहाद्यैर्वृद्धिमायाति सूर्यमेघोदये निशि ॥ २७+२ ॥",
+   "anuvad_hi": "[कभी] एक साथ भी विचरता है, और कुपित होने पर अत्यधिक जकड़ता है; स्नेह आदि से, सूर्योदय और मेघोदय में तथा रात्रि में बढ़ता है।",
+   "vyakhya_hi": "साम वात स्नेह से बढ़ता है — इसलिए साम अवस्था में स्नेहन वर्जित।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+२; GRETIL Das–Emmerick 13.27+2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x3",
+   "label": "27+3",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "निरामो विशदो रूक्षो निर्विबन्धोऽल्पवेदनः । विपरीतगुणैः शान्तिं स्निग्धैर्याति विशेषतः ॥ २७+३ ॥",
+   "anuvad_hi": "निराम [वायु] विशद, रूक्ष, निर्विबन्ध और अल्प वेदना वाला होता है; विपरीत गुणों से, विशेषतः स्निग्ध द्रव्यों से, शान्त होता है।",
+   "vyakhya_hi": "निराम वात में ही स्नेहन उचित है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+३; GRETIL Das–Emmerick 13.27+3",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x4",
+   "label": "27+4",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "दुर्गन्धि हरितं श्यावं पित्तमम्लं घनं गुरु । अम्लीकाकण्ठहृद्दाहकरं सामं विनिर्दिशेत् ॥ २७+४ ॥",
+   "anuvad_hi": "दुर्गन्धित, हरित, श्याव, अम्ल, घन और गुरु, तथा अम्लीका [खट्टी डकार], कण्ठ और हृदय में दाह करने वाला पित्त 'साम' जानें।",
+   "vyakhya_hi": "अतिरिक्त पाठ: साम पित्त के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+४; GRETIL Das–Emmerick 13.27+4",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x5",
+   "label": "27+5",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "आताम्रपीतमत्युष्णं रसे कटुकमस्थिरम् । पक्वं विगन्धि विज्ञेयं रुचिपक्तिबलप्रदम् ॥ २७+५ ॥",
+   "anuvad_hi": "आताम्र-पीत, अति उष्ण, रस में कटु, अस्थिर और विगन्धि [गन्धरहित] पित्त को पक्व [निराम] जानें; यह रुचि, पक्ति और बल देता है।",
+   "vyakhya_hi": "निराम पित्त प्राकृत कर्म (रुचि, पाचन, बल) करता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+५; GRETIL Das–Emmerick 13.27+5",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x6",
+   "label": "27+6",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "आविलस्तन्तुलः स्त्यानः कण्ठदेशेऽवतिष्ठते । सामो बलासो दुर्गन्धिः क्षुदुद्गारविघातकृत् ॥ २७+६ ॥",
+   "anuvad_hi": "आविल [मलिन], तन्तुल [तारदार], स्त्यान [गाढ़ा], कण्ठ-देश में चिपका रहने वाला, दुर्गन्धित, तथा क्षुधा और उद्गार में बाधा करने वाला बलास [कफ] साम होता है।",
+   "vyakhya_hi": "अतिरिक्त पाठ: साम कफ के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+६; GRETIL Das–Emmerick 13.27+6",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.27-x7",
+   "label": "27+7",
+   "kind": "supplementary",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "फेनवान्पिण्डितः पाण्दुर्निःसारोऽगन्ध एव च । पक्वः स एव विज्ञेयश्छेदवान्वक्त्रशुद्धिदः ॥ २७+७ ॥",
+   "anuvad_hi": "फेनयुक्त, पिण्डित, पाण्डु, निःसार, गन्धरहित, सरलता से टूटकर निकलने वाला और मुख को शुद्ध करने वाला वही [कफ] पक्व [निराम] जानें।",
+   "vyakhya_hi": "निराम कफ के लक्षण; साक्षी पाठ में 'पाण्दुर्' छपा है (पाण्डुर् का मुद्रण-दोष) — समीक्षा-लॉग देखें।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २७+७; GRETIL Das–Emmerick 13.27+7",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.28",
+   "label": "28",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "सर्वदेहप्रविसृतान्सामान्दोषान्न निर्हरेत् । लीनान्धातुष्वनुत्क्लिष्टान्फलादामाद्रसानिव ॥ २८ ॥",
+   "anuvad_hi": "सारे शरीर में फैले, धातुओं में लीन और अनुत्क्लिष्ट [न उभरे] साम दोषों को न निकालें — जैसे कच्चे फल से रस [नहीं निकलता]।",
+   "vyakhya_hi": "साम अवस्था में शोधन निषेध का मुख्य श्लोक; 'फलादामाद्रसानिव' उपमा परीक्षा में पूछी जाती है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २८; GRETIL Das–Emmerick 13.28",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "सर्व-देह-प्रविसृतान् सामान् दोषान् न निर्हरेत् । लीनान् धातुषु अनुत्क्लिष्टान् फलात् आमात् रसान् इव",
+   "anvaya_sa": "सर्वदेहप्रविसृतान् धातुषु लीनान् अनुत्क्लिष्टान् सामान् दोषान् न निर्हरेत्, आमात् फलात् रसान् इव।",
+   "shabdartha": [
+    {
+     "pada": "सर्वदेहप्रविसृतान्",
+     "artha_hi": "सारे शरीर में फैले"
+    },
+    {
+     "pada": "सामान् दोषान्",
+     "artha_hi": "आमयुक्त दोषों को"
+    },
+    {
+     "pada": "न निर्हरेत्",
+     "artha_hi": "न निकाले"
+    },
+    {
+     "pada": "लीनान् धातुषु",
+     "artha_hi": "धातुओं में चिपके"
+    },
+    {
+     "pada": "अनुत्क्लिष्टान्",
+     "artha_hi": "न उभरे, न ढीले हुए"
+    },
+    {
+     "pada": "फलात् आमात् रसान् इव",
+     "artha_hi": "जैसे कच्चे फल से रस"
+    }
+   ],
+   "bhavartha_hi": "सर्वदेह में फैले, धातुओं में लीन, अनुत्क्लिष्ट साम दोषों को शोधन से न निकालें — जैसे कच्चे फल से रस नहीं निकलता।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "क्यों? — श्लोक २९: वे आश्रय का नाश करते हैं। क्या करें? — पाचन, दीपन, स्नेह, स्वेद से 'परिष्कृत' करके फिर शोधन (२९–३०)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 पहले स्थिरीकरण फिर हस्तक्षेप का सिद्धान्त आधुनिक चिकित्सा में भी है (जैसे तीव्र अवस्था शान्त होने पर ही elective procedure) — केवल तुलना।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.29",
+   "label": "29",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "आश्रयस्य हि नाशाय ते स्युर्दुर्निर्हरत्वतः । पाचनैर्दीपनैः स्नेहैस्तान्स्वेदैश्च परिष्कृतान् ॥ २९ ॥",
+   "anuvad_hi": "क्योंकि कठिनाई से निकलने के कारण वे अपने आश्रय [धातु/अंग] का नाश कर देते हैं। पाचन, दीपन, स्नेह और स्वेद से परिष्कृत किए हुए उनको—",
+   "vyakhya_hi": "पहले पाचन-दीपन से आम पचाना, फिर स्नेहन-स्वेदन — यही पूर्वकर्म का तर्क है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक २९; GRETIL Das–Emmerick 13.29",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.30",
+   "label": "30",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "शोधयेच्छोधनैः काले यथासन्नं यथाबलम् । हन्त्याशु युक्तं वक्त्रेण द्रव्यमामाशयान्मलान् ॥ ३० ॥",
+   "anuvad_hi": "उचित काल में, समीपस्थ मार्ग से और बल के अनुसार शोधन-द्रव्यों से शुद्ध करें। मुख से दिया द्रव्य आमाशय के मलों को शीघ्र नष्ट [निकाल] करता है;",
+   "vyakhya_hi": "मार्ग-निर्धारण: आमाशय → मुख (वमन)।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३०; GRETIL Das–Emmerick 13.30",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.31",
+   "label": "31",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "घ्राणेन चोर्ध्वजत्रूत्थान्पक्वाधानाद्गुदेन च । उत्क्लिष्टानध ऊर्ध्वं वा न चामान्वहतः स्वयम् ॥ ३१ ॥",
+   "anuvad_hi": "घ्राण [नासा] से ऊर्ध्वजत्रु [हँसली से ऊपर] के, और गुद से पक्वाधान [पक्वाशय] के [मलों को]। उत्क्लिष्ट होकर स्वयं नीचे या ऊपर बहते दोषों को — और आम दोषों को भी —",
+   "vyakhya_hi": "मार्ग-निर्धारण पूर्ण: ऊर्ध्वजत्रु → नस्य, पक्वाशय → गुद (वस्ति)।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३१; GRETIL Das–Emmerick 13.31",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.32",
+   "label": "32",
+   "kind": "verse",
+   "section_hi": "आम, साम-निराम लक्षण और शोधन-नियम",
+   "sanskrit": "धारयेदौषधैर्दोषान्विधृतास्ते हि रोगदाः । प्रवृत्तान्प्रागतो दोषानुपेक्षेत हिताशिनः ॥ ३२ ॥",
+   "anuvad_hi": "औषधों से न रोकें, क्योंकि रोके गए दोष रोग देते हैं। इसलिए हितकर आहार लेने वाले [रोगी] के प्रवृत्त दोषों की पहले उपेक्षा करें [उन्हें निकलने दें]।",
+   "vyakhya_hi": "स्वयं निकलते दोषों को तुरन्त स्तम्भित न करें — जैसे आमातिसार में ग्राही औषध पहले नहीं। ('न च आमान्' की योजना समीक्षा-लॉग में।)",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३२; GRETIL Das–Emmerick 13.32",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.33",
+   "label": "33",
+   "kind": "verse",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "विबद्धान्पाचनैस्तैस्तैः पाचयेन्निर्हरेत वा । श्रावणे कार्त्तिके चैत्रे मासि साधारणे क्रमात् ॥ ३३ ॥",
+   "anuvad_hi": "विबद्ध [रुके हुए] दोषों को उन-उन पाचन द्रव्यों से पचाएँ या निकालें। क्रमशः श्रावण, कार्तिक और चैत्र — [ये] साधारण मास—",
+   "vyakhya_hi": "ऋतु-शोधन के तीन साधारण मास: श्रावण (वर्षा/प्रावृट्), कार्तिक (शरद्), चैत्र (वसन्त)।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३३; GRETIL Das–Emmerick 13.33",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "विबद्धान् पाचनैः तैः तैः पाचयेत् निर्हरेत वा । श्रावणे कार्त्तिके चैत्रे मासि साधारणे क्रमात्",
+   "anvaya_sa": "विबद्धान् (दोषान्) तैः तैः पाचनैः पाचयेत् निर्हरेत वा; क्रमात् श्रावणे कार्त्तिके चैत्रे (च) साधारणे मासि (शोधयेत्)।",
+   "shabdartha": [
+    {
+     "pada": "विबद्धान्",
+     "artha_hi": "रुके हुए दोषों को"
+    },
+    {
+     "pada": "पाचनैः",
+     "artha_hi": "पाचन द्रव्यों से"
+    },
+    {
+     "pada": "निर्हरेत",
+     "artha_hi": "बाहर निकाले"
+    },
+    {
+     "pada": "श्रावणे कार्त्तिके चैत्रे",
+     "artha_hi": "श्रावण, कार्तिक, चैत्र में"
+    },
+    {
+     "pada": "साधारणे मासि",
+     "artha_hi": "न अति उष्ण न अति शीत मास में"
+    }
+   ],
+   "bhavartha_hi": "रुके दोषों को पचाएँ या निकालें; ऋतु-शोधन क्रमशः श्रावण, कार्तिक और चैत्र — इन साधारण मासों में।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "ग्रीष्म-संचित वात → श्रावण (वस्ति), वर्षा-संचित पित्त → कार्तिक (विरेचन), हेमन्त-संचित कफ → चैत्र (वमन) — तालिका बनाएँ (श्लोक ३३–३५)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 मौसमी स्वास्थ्य-जाँच/निवारक कार्यक्रम से इसकी तुलना की जा सकती है; शोधन स्वयं एक चिकित्सकीय प्रक्रिया है, स्व-प्रयोग नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.33-x1",
+   "label": "33+1",
+   "kind": "supplementary",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "प्रावृट्शरद्वसन्तेषु मासेष्वेतेषु शोधयेत् । साधारणेषु विधिना त्रिमासान्तरितान्मलान् ॥ ३३+१ ॥",
+   "anuvad_hi": "प्रावृट्, शरद् और वसन्त के इन साधारण मासों में विधिपूर्वक तीन-तीन मास के अन्तराल से [संचित] मलों का शोधन करें।",
+   "vyakhya_hi": "अतिरिक्त पाठ: तीन-तीन मास पर नियमित ऋतु-शोधन।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३३+१; GRETIL Das–Emmerick 13.33+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.34",
+   "label": "34",
+   "kind": "verse",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "ग्रीष्मवर्षाहिमचितान्वाय्वादीनाशु निर्हरेत् । अत्युष्णवर्षशीता हि ग्रीष्मवर्षाहिमागमाः ॥ ३४ ॥",
+   "anuvad_hi": "ग्रीष्म, वर्षा और हेमन्त में संचित वात आदि को शीघ्र निकालें; क्योंकि ग्रीष्म, वर्षा और हिम के आगमन अत्यन्त उष्ण, वर्षायुक्त और शीत होते हैं।",
+   "vyakhya_hi": "चरम ऋतुओं में शोधन कठिन है, इसलिए संचित दोष को साधारण ऋतु में निकालना।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३४; GRETIL Das–Emmerick 13.34",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.35",
+   "label": "35",
+   "kind": "verse",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "संधौ साधारणे तेषां दुष्टान्दोषान्विशोधयेत् । स्वस्थवृत्तमभिप्रेत्य व्याधौ व्याधिवशेन तु ॥ ३५ ॥",
+   "anuvad_hi": "उनके बीच की साधारण सन्धि में दुष्ट दोषों का विशोधन करें — यह स्वस्थवृत्त को ध्यान में रखकर [कहा] है; व्याधि में तो व्याधि के अनुसार [शोधन करें]।",
+   "vyakhya_hi": "ऋतु-शोधन स्वस्थ के लिए नियम है; रोगी में काल-नियम रोग के अधीन है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३५; GRETIL Das–Emmerick 13.35",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.35-x1",
+   "label": "35.1+1",
+   "kind": "supplementary",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "त्रयः साधारणास्तेषामन्तरे प्रावृषादयः । प्रावृट्शुचिनभौ तेषु शरदूर्जसहौ स्मृतौ ॥ ३५.१+१ ॥",
+   "anuvad_hi": "उनके बीच प्रावृट् आदि तीन साधारण [ऋतुएँ] हैं; उनमें प्रावृट् = शुचि और नभ [आषाढ़-श्रावण], शरद् = ऊर्ज और सह [कार्तिक-मार्गशीर्ष] माने गए हैं।",
+   "vyakhya_hi": "अतिरिक्त पाठ: शोधन-प्रयोजन से ऋतु-मास निर्धारण।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३५.१+१; GRETIL Das–Emmerick 13.35.1+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.35-x2",
+   "label": "35.1+2",
+   "kind": "supplementary",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "तपस्यो मधुमासश्च वसन्तः शोधनं प्रति । एतानृतून्विकल्प्यैवं दद्यात्संशोधनं भिषक् ॥ ३५.१+२ ॥",
+   "anuvad_hi": "और शोधन के प्रयोजन से वसन्त = तपस्य और मधु [फाल्गुन-चैत्र]। इस प्रकार इन ऋतुओं का विकल्प करके वैद्य संशोधन दे।",
+   "vyakhya_hi": "शोधन के लिए छह के स्थान पर ऋतु-विभाग का व्यावहारिक रूप।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३५.१+२; GRETIL Das–Emmerick 13.35.1+2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.36",
+   "label": "36",
+   "kind": "verse",
+   "section_hi": "ऋतु-शोधन और क्रियाकाल",
+   "sanskrit": "कृत्वा शीतोष्णवृष्टीनां प्रतीकारं यथायथम् । प्रयोजयेत्क्रियां प्राप्तां क्रियाकालं न हापयेत् ॥ ३६ ॥",
+   "anuvad_hi": "शीत, उष्ण और वृष्टि का यथायोग्य प्रतीकार करके प्राप्त क्रिया का प्रयोग करें; क्रियाकाल को न जाने दें।",
+   "vyakhya_hi": "'क्रियाकालं न हापयेत्' — उचित समय पर चिकित्सा का सूत्र।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३६; GRETIL Das–Emmerick 13.36",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.37",
+   "label": "37",
+   "kind": "verse",
+   "section_hi": "दस औषध-सेवन काल",
+   "sanskrit": "युञ्ज्यादनन्नमन्नादौ मध्येऽन्ते कवडान्तरे । ग्रासे ग्रासे मुहुः सान्नं सामुद्गं निशि चौषधम् ॥ ३७ ॥",
+   "anuvad_hi": "औषध का प्रयोग करें — अनन्न [बिना भोजन], अन्न के आदि में, मध्य में, अन्त में, कवलों के बीच, प्रत्येक ग्रास के साथ, बार-बार, अन्न के साथ, सामुद्ग [भोजन के पहले और बाद] और रात्रि में।",
+   "vyakhya_hi": "दस औषध-सेवन काल का गणना-श्लोक — परीक्षा का अत्यन्त महत्त्वपूर्ण।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३७; GRETIL Das–Emmerick 13.37",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "युञ्ज्यात् अन्-अन्नम् अन्न-आदौ मध्ये अन्ते कवड-अन्तरे । ग्रासे ग्रासे मुहुः स-अन्नं सामुद्गं निशि च औषधम्",
+   "anvaya_sa": "औषधम् अनन्नम्, अन्नादौ, मध्ये, अन्ते, कवडान्तरे, ग्रासे ग्रासे, मुहुः, सान्नम्, सामुद्गम्, निशि च युञ्ज्यात्।",
+   "shabdartha": [
+    {
+     "pada": "अनन्नम्",
+     "artha_hi": "खाली पेट"
+    },
+    {
+     "pada": "अन्नादौ",
+     "artha_hi": "भोजन के आरम्भ में"
+    },
+    {
+     "pada": "मध्ये / अन्ते",
+     "artha_hi": "भोजन के बीच / अन्त में"
+    },
+    {
+     "pada": "कवडान्तरे",
+     "artha_hi": "दो कौरों के बीच"
+    },
+    {
+     "pada": "ग्रासे ग्रासे",
+     "artha_hi": "हर कौर के साथ"
+    },
+    {
+     "pada": "मुहुः",
+     "artha_hi": "बार-बार"
+    },
+    {
+     "pada": "सान्नम्",
+     "artha_hi": "भोजन में मिलाकर"
+    },
+    {
+     "pada": "सामुद्गम्",
+     "artha_hi": "भोजन के पहले और बाद दोनों"
+    },
+    {
+     "pada": "निशि",
+     "artha_hi": "रात्रि में"
+    }
+   ],
+   "bhavartha_hi": "औषध-सेवन के दस काल: अनन्न, अन्नादि, मध्य, अन्त, कवलान्तर, ग्रास-ग्रास, मुहुर्मुहुः, सान्न, सामुद्ग, निशि।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अत्यन्त महत्त्वपूर्ण गणना। प्रत्येक काल का संकेत श्लोक ३८–४१ में; शार्ङ्गधर (पू. ख. २) पाँच काल गिनाते हैं — तुलना करें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 आधुनिक फार्माकोलॉजी में भी भोजन के सापेक्ष दवा का समय (empty stomach, with food, bedtime) अवशोषण और सहनशीलता के लिए निर्धारित होता है — तुलना है, समतुल्यता नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.38",
+   "label": "38",
+   "kind": "verse",
+   "section_hi": "दस औषध-सेवन काल",
+   "sanskrit": "कफोद्रेके गदेऽनन्नं बलिनो रोगरोगिणोः । अन्नादौ विगुणेऽपाने समाने मध्य इष्यते ॥ ३८ ॥",
+   "anuvad_hi": "कफ के उद्रेक वाले रोग में, जब रोग और रोगी बलवान् हों, अनन्न [औषध]; अपान के विगुण होने पर अन्न के आदि में; समान [की विकृति] में मध्य में [औषध] इष्ट है।",
+   "vyakhya_hi": "काल-निर्धारण दोष और वायु-भेद से जुड़ा है।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३८; GRETIL Das–Emmerick 13.38",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "कफ-उद्रेके गदे अन्-अन्नं बलिनः रोग-रोगिणोः । अन्न-आदौ वि-गुणे अपाने समाने मध्ये इष्यते",
+   "anvaya_sa": "रोगरोगिणोः बलिनोः (सतोः) कफोद्रेके गदे अनन्नम्; विगुणे अपाने अन्नादौ; समाने (विगुणे) मध्ये (औषधम्) इष्यते।",
+   "shabdartha": [
+    {
+     "pada": "कफोद्रेके गदे",
+     "artha_hi": "कफ-प्रधान रोग में"
+    },
+    {
+     "pada": "बलिनः रोगरोगिणोः",
+     "artha_hi": "रोग और रोगी दोनों बलवान् हों तो"
+    },
+    {
+     "pada": "अनन्नम्",
+     "artha_hi": "खाली पेट"
+    },
+    {
+     "pada": "विगुणे अपाने",
+     "artha_hi": "अपान वायु की विकृति में"
+    },
+    {
+     "pada": "समाने मध्ये",
+     "artha_hi": "समान वायु में भोजन के बीच"
+    }
+   ],
+   "bhavartha_hi": "कफ-प्रधान रोग में (बली रोगी) खाली पेट; अपान-विकृति में भोजन से पहले; समान में भोजन के बीच औषध।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "काल-संकेत तालिका: अनन्न-कफ; प्राग्भक्त-अपान; मध्यभक्त-समान; अधोभक्त (प्रातः)-व्यान; सायं-अधोभक्त-उदान; ग्रास/ग्रासान्तर-प्राण (३८–३९)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 खाली पेट दी गई दवा तेज़ असर करती है पर जठर-क्षोभ भी कर सकती है — इसलिए 'बलवान् रोगी' की शर्त आधुनिक सहनशीलता-विचार से तुलनीय है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.39",
+   "label": "39",
+   "kind": "verse",
+   "section_hi": "दस औषध-सेवन काल",
+   "sanskrit": "व्यानेऽन्ते प्रातराशस्य सायमाशस्य तूत्तरे । ग्रासग्रासान्तयोः प्राणे प्रदुष्टे मातरिश्वनि ॥ ३९ ॥",
+   "anuvad_hi": "व्यान [की विकृति] में प्रातराश [सुबह के भोजन] के अन्त में, उदान में सायमाश [सायं भोजन] के बाद; प्राण वायु के दुष्ट होने पर ग्रास-ग्रास में और ग्रासों के बीच।",
+   "vyakhya_hi": "'उत्तरे' = सायं भोजन के बाद (उदान के लिए); प्राण के लिए ग्रास-काल।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ३९; GRETIL Das–Emmerick 13.39",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.40",
+   "label": "40",
+   "kind": "verse",
+   "section_hi": "दस औषध-सेवन काल",
+   "sanskrit": "मुहुर्मुहुर्विषच्छर्दिहिध्मातृट्श्वासकासिषु । योज्यं सभोज्यं भैषज्यं भोज्यैश्चित्रैररोचके ॥ ४० ॥",
+   "anuvad_hi": "विष, छर्दि, हिध्मा, तृष्णा, श्वास और कास के रोगियों में बार-बार; अरोचक में विविध भोजनों के साथ मिलाकर भोज्य-सहित औषध देना चाहिए।",
+   "vyakhya_hi": "मुहुर्मुहुः काल तीव्र, बार-बार आने वाले लक्षणों के लिए।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ४०; GRETIL Das–Emmerick 13.40",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.13.41",
+   "label": "41",
+   "kind": "verse",
+   "section_hi": "दस औषध-सेवन काल",
+   "sanskrit": "कम्पाक्षेपकहिध्मासु सामुद्गं लघुभोजिनाम् । ऊर्ध्वजत्रुविकारेषु स्वप्नकाले प्रशस्यते ॥ ४१ ॥",
+   "anuvad_hi": "कम्प, आक्षेपक और हिध्मा में लघु भोजन करने वालों को सामुद्ग; ऊर्ध्वजत्रु विकारों में स्वप्नकाल [रात्रि] में [औषध] प्रशस्त है।",
+   "vyakhya_hi": "सामुद्ग और निशि काल के संकेत।",
+   "source_locator": "Sanskrit Wikisource rev. 70946, अष्टाङ्गहृदय सूत्रस्थान १३, श्लोक ४१; GRETIL Das–Emmerick 13.41",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70946_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  }
+ ]
+}
