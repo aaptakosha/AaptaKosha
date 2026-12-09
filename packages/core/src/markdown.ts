@@ -3,35 +3,96 @@
  * mobile so both render notes identically without a heavy dependency.
  * Supports: ATX headings, paragraphs, ordered/unordered lists, blockquotes,
  * GFM tables, horizontal rules, fenced code, and inline **bold**, *italic*,
- * `code`. Text is never altered — only split into blocks and spans.
+ * `code`, ==highlight==. Callouts are blockquotes whose first line is
+ * `[!TYPE] optional title` (TYPE one of CALLOUT_KINDS, case-insensitive);
+ * any other blockquote stays a plain quote. A line holding only
+ * `![caption](/notes/img/<name>.svg)` is an image block (`src`, `alt` = caption);
+ * the files live in apps/web/public/notes/img/ (each SVG has a PNG twin for mobile). Text is never altered — only
+ * split into blocks and spans (markers are removed).
  */
 
-export type Span = { text: string; bold?: boolean; italic?: boolean; code?: boolean };
+export type Span = { text: string; bold?: boolean; italic?: boolean; code?: boolean; highlight?: boolean };
+
+export const CALLOUT_KINDS = ["shloka", "key", "memory", "mistake", "exam", "clinical"] as const;
+export type CalloutKind = (typeof CALLOUT_KINDS)[number];
 
 export type Block =
   | { type: "heading"; level: 1 | 2 | 3 | 4 | 5 | 6; spans: Span[]; text: string }
   | { type: "paragraph"; spans: Span[] }
   | { type: "list"; ordered: boolean; items: Span[][] }
   | { type: "quote"; lines: Span[][] }
+  | { type: "callout"; kind: CalloutKind; title?: Span[]; lines: Span[][] }
   | { type: "table"; header: Span[][]; rows: Span[][][] }
   | { type: "code"; text: string }
+  | { type: "image"; src: string; alt: string }
   | { type: "hr" };
 
-export function parseInline(text: string): Span[] {
-  const spans: Span[] = [];
-  const re = /(`[^`]+`|\*\*[^*]+\*\*|__[^_]+__|\*[^*\s][^*]*\*|_[^_\s][^_]*_)/g;
+/** `![caption](/notes/img/name.svg)` alone on a line. Group 1 = caption, group 2 = src. */
+export const IMAGE_LINE_RE = /^\s*!\[([^\]\n]*)\]\((\/notes\/img\/[A-Za-z0-9][A-Za-z0-9._-]*\.svg)\)\s*$/;
+
+/** Every image src referenced by a note (for validation). */
+export function imageSources(md: string): string[] {
+  return md
+    .replace(/\r\n?/g, "\n")
+    .split("\n")
+    .map((l) => IMAGE_LINE_RE.exec(l)?.[2])
+    .filter((x): x is string => !!x);
+}
+
+/** The PNG twin of an SVG note image (React Native has no built-in SVG support). */
+export const pngTwin = (src: string) => src.replace(/\.svg$/, ".png");
+
+/** `==text==` — needs non-space just inside both markers, so `a == b` is left alone. */
+const HIGHLIGHT = String.raw`==(?=\S)(?:[^=]|=(?!=))+?(?<=\S)==`;
+const INLINE_RE = new RegExp(String.raw`(\`[^\`]+\`|${HIGHLIGHT}|\*\*[^*]+\*\*|__[^_]+__|\*[^*\s][^*]*\*|_[^_\s][^_]*_)`, "g");
+const HIGHLIGHT_RE = new RegExp(HIGHLIGHT, "g");
+
+type Flags = Omit<Span, "text">;
+
+/** Splits only on ==highlight== inside a bold/italic run (keeps e.g. `**snake_case**` intact). */
+function splitHighlight(text: string, flags: Flags): Span[] {
+  const out: Span[] = [];
   let last = 0;
-  for (const m of text.matchAll(re)) {
+  for (const m of text.matchAll(HIGHLIGHT_RE)) {
     const idx = m.index ?? 0;
-    if (idx > last) spans.push({ text: text.slice(last, idx) });
+    if (idx > last) out.push({ text: text.slice(last, idx), ...flags });
+    out.push({ text: m[0].slice(2, -2), ...flags, highlight: true });
+    last = idx + m[0].length;
+  }
+  if (last < text.length) out.push({ text: text.slice(last), ...flags });
+  return out;
+}
+
+function inline(text: string, flags: Flags): Span[] {
+  const spans: Span[] = [];
+  let last = 0;
+  for (const m of text.matchAll(INLINE_RE)) {
+    const idx = m.index ?? 0;
+    if (idx > last) spans.push({ text: text.slice(last, idx), ...flags });
     const tok = m[0];
-    if (tok.startsWith("`")) spans.push({ text: tok.slice(1, -1), code: true });
-    else if (tok.startsWith("**") || tok.startsWith("__")) spans.push({ text: tok.slice(2, -2), bold: true });
-    else spans.push({ text: tok.slice(1, -1), italic: true });
+    if (tok.startsWith("`")) spans.push({ text: tok.slice(1, -1), ...flags, code: true });
+    else if (tok.startsWith("==")) spans.push(...inline(tok.slice(2, -2), { ...flags, highlight: true }));
+    else if (tok.startsWith("**") || tok.startsWith("__")) spans.push(...splitHighlight(tok.slice(2, -2), { ...flags, bold: true }));
+    else spans.push(...splitHighlight(tok.slice(1, -1), { ...flags, italic: true }));
     last = idx + tok.length;
   }
-  if (last < text.length) spans.push({ text: text.slice(last) });
+  if (last < text.length) spans.push({ text: text.slice(last), ...flags });
+  return spans;
+}
+
+export function parseInline(text: string): Span[] {
+  const spans = inline(text, {});
   return spans.length ? spans : [{ text: "" }];
+}
+
+const CALLOUT_RE = /^\[!([A-Za-z]+)\][+-]?\s*(.*)$/;
+
+function toQuoteOrCallout(raw: string[]): Block {
+  const m = CALLOUT_RE.exec(raw[0]!.trim());
+  const kind = m?.[1]!.toLowerCase() as CalloutKind | undefined;
+  if (!m || !kind || !CALLOUT_KINDS.includes(kind)) return { type: "quote", lines: raw.map(parseInline) };
+  const title = m[2]!.trim();
+  return { type: "callout", kind, ...(title ? { title: parseInline(title) } : {}), lines: raw.slice(1).map(parseInline) };
 }
 
 const splitRow = (line: string) =>
@@ -62,6 +123,12 @@ export function parseMarkdown(md: string): Block[] {
       blocks.push({ type: "code", text: buf.join("\n") });
       continue;
     }
+    const img = IMAGE_LINE_RE.exec(line);
+    if (img) {
+      blocks.push({ type: "image", src: img[2]!, alt: img[1]!.trim() });
+      i++;
+      continue;
+    }
     const h = /^(#{1,6})\s+(.*)$/.exec(line);
     if (h) {
       const text = h[2]!.replace(/\s+#+\s*$/, "");
@@ -83,9 +150,9 @@ export function parseMarkdown(md: string): Block[] {
       continue;
     }
     if (/^\s*>/.test(line)) {
-      const buf: Span[][] = [];
-      while (i < lines.length && /^\s*>/.test(lines[i]!)) buf.push(parseInline(lines[i++]!.replace(/^\s*>\s?/, "")));
-      blocks.push({ type: "quote", lines: buf });
+      const raw: string[] = [];
+      while (i < lines.length && /^\s*>/.test(lines[i]!)) raw.push(lines[i++]!.replace(/^\s*>\s?/, ""));
+      blocks.push(toQuoteOrCallout(raw));
       continue;
     }
     const li = /^\s*([-*+]|\d+[.)])\s+(.*)$/.exec(line);
@@ -113,6 +180,7 @@ export function parseMarkdown(md: string): Block[] {
       !/^\s*>/.test(lines[i]!) &&
       !/^\s*([-*+]|\d+[.)])\s+/.test(lines[i]!) &&
       !lines[i]!.startsWith("```") &&
+      !IMAGE_LINE_RE.test(lines[i]!) &&
       !(lines[i]!.includes("|") && isTableSep(lines[i + 1]))
     ) {
       // Markdown hard line break: two trailing spaces
@@ -126,4 +194,33 @@ export function parseMarkdown(md: string): Block[] {
 
 export function spansToText(spans: readonly Span[]): string {
   return spans.map((s) => s.text).join("");
+}
+
+/** Plain text of a parsed block (markers already stripped), for search/snippets. */
+export function blockToPlainText(b: Block): string {
+  switch (b.type) {
+    case "heading":
+      return spansToText(b.spans);
+    case "paragraph":
+      return spansToText(b.spans);
+    case "list":
+      return b.items.map(spansToText).join("\n");
+    case "quote":
+      return b.lines.map(spansToText).join("\n");
+    case "callout":
+      return [b.title ? spansToText(b.title) : "", ...b.lines.map(spansToText)].filter(Boolean).join("\n");
+    case "table":
+      return [b.header, ...b.rows].map((r) => r.map(spansToText).join(" | ")).join("\n");
+    case "code":
+      return b.text;
+    case "image":
+      return b.alt;
+    case "hr":
+      return "";
+  }
+}
+
+/** Markdown → plain text: no `#`, `**`, `==`, `>`, `[!TYPE]` or table pipes-as-syntax. */
+export function markdownToPlainText(md: string): string {
+  return parseMarkdown(md).map(blockToPlainText).filter(Boolean).join("\n\n");
 }

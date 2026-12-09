@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseInline, parseMarkdown, spansToText } from "../src/markdown";
+import { imageSources, markdownToPlainText, parseInline, parseMarkdown, pngTwin, spansToText, type Block } from "../src/markdown";
 
 describe("markdown", () => {
   it("parses headings, lists, quotes, tables and keeps Devanagari intact", () => {
@@ -37,5 +37,78 @@ describe("markdown", () => {
       { text: " " },
       { text: "d", italic: true },
     ]);
+  });
+
+  it("parses ==highlight== alone and combined with bold/italic/code", () => {
+    expect(parseInline("a ==b== c")).toEqual([{ text: "a " }, { text: "b", highlight: true }, { text: " c" }]);
+    expect(parseInline("==**वात** दोष==")).toEqual([
+      { text: "वात", highlight: true, bold: true },
+      { text: " दोष", highlight: true },
+    ]);
+    expect(parseInline("**x ==y==**")).toEqual([{ text: "x ", bold: true }, { text: "y", bold: true, highlight: true }]);
+    expect(parseInline("*==y==*")).toEqual([{ text: "y", italic: true, highlight: true }]);
+    expect(parseInline("`a ==b==`")).toEqual([{ text: "a ==b==", code: true }]);
+    // not highlights
+    expect(parseInline("a == b")).toEqual([{ text: "a == b" }]);
+    expect(parseInline("x == y == z")).toEqual([{ text: "x == y == z" }]);
+    expect(parseInline("**snake_case_name**")).toEqual([{ text: "snake_case_name", bold: true }]);
+  });
+  it("highlights inside tables, lists and quotes", () => {
+    const b = parseMarkdown(["- ==a==", "", "> ==b==", "", "| h |", "|---|", "| ==c== |"].join("\n"));
+    expect(b.map((x) => x.type)).toEqual(["list", "quote", "table"]);
+    expect((b[0] as Extract<Block, { type: "list" }>).items[0]).toEqual([{ text: "a", highlight: true }]);
+    expect((b[1] as Extract<Block, { type: "quote" }>).lines[0]).toEqual([{ text: "b", highlight: true }]);
+    expect((b[2] as Extract<Block, { type: "table" }>).rows[0]![0]).toEqual([{ text: "c", highlight: true }]);
+  });
+  it("parses callouts with optional title, case-insensitively", () => {
+    const b = parseMarkdown(
+      ["> [!SHLOKA] च. सू. १/४१", "> हिताहितं सुखं दुःखम्", "> आयुस्तस्य हिताहितम्", "", "> [!key]", "> **Point**", "", "> [!Clinical] ==Case=="].join("\n"),
+    );
+    expect(b).toEqual([
+      {
+        type: "callout",
+        kind: "shloka",
+        title: [{ text: "च. सू. १/४१" }],
+        lines: [[{ text: "हिताहितं सुखं दुःखम्" }], [{ text: "आयुस्तस्य हिताहितम्" }]],
+      },
+      { type: "callout", kind: "key", lines: [[{ text: "Point", bold: true }]] },
+      { type: "callout", kind: "clinical", title: [{ text: "Case", highlight: true }], lines: [] },
+    ]);
+    for (const k of ["MEMORY", "MISTAKE", "EXAM"]) expect(parseMarkdown(`> [!${k}] t\n> x`)[0]).toMatchObject({ type: "callout", kind: k.toLowerCase() });
+  });
+  it("keeps plain and unknown-type blockquotes as quotes", () => {
+    expect(parseMarkdown("> a\n> **b**")).toEqual([{ type: "quote", lines: [[{ text: "a" }], [{ text: "b", bold: true }]] }]);
+    expect(parseMarkdown("> [!NOTE] hi\n> x")).toEqual([{ type: "quote", lines: [[{ text: "[!NOTE] hi" }], [{ text: "x" }]] }]);
+    expect(parseMarkdown("> text [!KEY] later")[0]!.type).toBe("quote");
+  });
+  it("plain-text extraction strips == and [!TYPE] markers", () => {
+    const txt = markdownToPlainText("# ==शीर्षक==\n\n> [!EXAM] **Q** 2023\n> ==answer==\n\nSee ==this==.");
+    expect(txt).toBe("शीर्षक\n\nQ 2023\nanswer\n\nSee this.");
+    expect(txt).not.toMatch(/==|\[!/);
+  });
+  it("parses a line holding only ![caption](/notes/img/x.svg) as an image block", () => {
+    const b = parseMarkdown(["Intro text", "![षट्क्रियाकाल — six stages](/notes/img/rn-04-kriyakala.svg)", "After"].join("\n"));
+    expect(b).toEqual([
+      { type: "paragraph", spans: [{ text: "Intro text" }] },
+      { type: "image", src: "/notes/img/rn-04-kriyakala.svg", alt: "षट्क्रियाकाल — six stages" },
+      { type: "paragraph", spans: [{ text: "After" }] },
+    ]);
+    expect(parseMarkdown("  ![](/notes/img/a-b_c.1.svg)  ")).toEqual([{ type: "image", src: "/notes/img/a-b_c.1.svg", alt: "" }]);
+  });
+  it("leaves other image-like text as paragraphs", () => {
+    for (const md of [
+      "see ![x](/notes/img/a.svg) inline",
+      "![x](https://example.com/a.svg)",
+      "![x](/notes/img/a.png)",
+      "![x](/notes/img/../secret.svg)",
+      "![x](/notes/img/a.svg) trailing",
+    ])
+      expect(parseMarkdown(md)[0]!.type).toBe("paragraph");
+  });
+  it("plain text uses the image caption; imageSources/pngTwin", () => {
+    const md = "# T\n\n![Tridosha zones](/notes/img/ks-03-tridosha-zones.svg)\n\n![](/notes/img/b.svg)";
+    expect(markdownToPlainText(md)).toBe("T\n\nTridosha zones");
+    expect(imageSources(md)).toEqual(["/notes/img/ks-03-tridosha-zones.svg", "/notes/img/b.svg"]);
+    expect(pngTwin("/notes/img/b.svg")).toBe("/notes/img/b.png");
   });
 });

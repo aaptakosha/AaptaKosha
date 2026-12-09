@@ -8,13 +8,19 @@
  *     curriculum links, daily shloka set, chapter_ref, samhita_ref, provenance_path).
  *  6. src/generated/loaders.ts is up to date with the registry.
  *  7. Sanskrit/Hindi fields are non-empty; scraped web text and English-in-Hindi fields are errors.
+ *  8. study-note images: every `![caption](/notes/img/name.svg)` line resolves to
+ *     apps/web/public/notes/img/name.svg and its PNG twin name.png (used by the mobile app);
+ *     any other line starting with `![` is an error (unsupported image syntax).
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  IMAGE_LINE_RE,
   Registry,
   SCHEMAS_BY_KIND,
+  imageSources,
+  pngTwin,
   linkedContentIds,
   verseTierIssues,
   type AnyContent,
@@ -24,6 +30,7 @@ import { renderLoaders } from "./generate-loaders";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
+const webPublic = join(root, "../../apps/web/public");
 const errors: string[] = [];
 const warnings: string[] = [];
 const err = (m: string) => errors.push(m);
@@ -219,6 +226,13 @@ for (const [cid, doc] of loaded) {
       if (!ch || ch.kind !== "samhita_chapter") err(`daily: unknown chapter ${it.chapter_id}`);
       else if (!ch.verses.some((v) => v.verse_id === it.verse_id && v.anuvad_hi)) err(`daily: ${it.verse_id} missing or has no anuvad`);
     }
+  }
+  if (doc.kind === "study_note") {
+    for (const line of doc.body_md.split("\n"))
+      if (line.trim().startsWith("![") && !IMAGE_LINE_RE.test(line))
+        err(`${cid}: unsupported image line "${line.trim().slice(0, 80)}" — use ![caption](/notes/img/<name>.svg) on its own line`);
+    for (const src of imageSources(doc.body_md))
+      for (const f of [src, pngTwin(src)]) if (!existsSync(join(webPublic, f))) err(`${cid}: image ${f} not found in apps/web/public`);
   }
   if (doc.kind === "study_module" || doc.kind === "study_note") for (const id of Object.values(doc.related ?? {})) if (!ids.has(id)) err(`${cid}: related ${id} unknown`);
 }
