@@ -6,6 +6,8 @@ import { useLocale, useUserData } from "./providers";
 type Index = Record<string, { title: string; href?: string; kind: string }>;
 
 function hrefOf(index: Index, contentId: string, verseId?: string) {
+  // A saved dravya opens its own dossier page.
+  if (index[contentId]?.kind === "dravya_set" && verseId?.startsWith(`${contentId}.`)) return `/dravya/${verseId.slice(contentId.length + 1)}`;
   const base = index[contentId]?.href ?? "#";
   return verseId ? `${base}#${verseId}` : base;
 }

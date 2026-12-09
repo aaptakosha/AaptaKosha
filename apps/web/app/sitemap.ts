@@ -18,6 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/roadmap", "/privacy", "/account/delete"];
   const curricula = await content.getMany("curriculum");
+  const dravya = await content.getMany("dravya_set");
 
   return [
     ...staticPaths.map((p) => url(p, p === "/" ? 1 : 0.8)),
@@ -27,5 +28,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...content.list("assessment").map((e) => url(`/practice/${e.content_id}`, 0.5)),
     ...content.practiceSubjects().map((s) => url(`/practice/subject/${s}`, 0.5)),
     ...content.registry.entries.filter((e) => STUDY_KINDS.has(e.kind)).map((e) => url(`/study/${e.content_id}`)),
+    ...dravya.flatMap((s) => s.items.map((d) => url(`/dravya/${d.dravya_id}`, 0.5))),
   ];
 }

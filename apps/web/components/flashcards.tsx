@@ -1,11 +1,12 @@
 "use client";
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { gradeForButton, DAILY_NEW_CARDS, nextDueAt, recordReview, REVIEW_BUTTONS, studyQueue, type Flashcard } from "@aaptakosha/core";
+import { cardsForDravya, gradeForButton, DAILY_NEW_CARDS, nextDueAt, recordReview, REVIEW_BUTTONS, studyQueue, type Flashcard } from "@aaptakosha/core";
 import { useLocale, useUserData } from "./providers";
 
 export type DeckSummary = { deck_id: string; title: string; cards: Flashcard[] };
 
-export function Flashcards({ decks, initialDeck }: { decks: DeckSummary[]; initialDeck?: string }) {
+export function Flashcards({ decks, initialDeck, dravyaIds = [] }: { decks: DeckSummary[]; initialDeck?: string; dravyaIds?: string[] }) {
   const { t } = useLocale();
   const { data, update } = useUserData();
   const [deckId, setDeckId] = useState<string>(initialDeck && decks.some((d) => d.deck_id === initialDeck) ? initialDeck : "all");
@@ -13,12 +14,18 @@ export function Flashcards({ decks, initialDeck }: { decks: DeckSummary[]; initi
   // "now" moves on each grade (and when a relearning card comes due), never while a card is open.
   const [now, setNow] = useState(() => new Date());
 
-  const cards = useMemo(() => (deckId === "all" ? decks.flatMap((d) => d.cards) : decks.find((d) => d.deck_id === deckId)?.cards ?? []), [decks, deckId]);
+  // "Revise these" on /dravya narrows the deck to the chosen dravya and lifts the daily new-card cap for them.
+  const revising = dravyaIds.length > 0;
+  const idsKey = dravyaIds.join(",");
+  const cards = useMemo(() => {
+    const all = deckId === "all" ? decks.flatMap((d) => d.cards) : decks.find((d) => d.deck_id === deckId)?.cards ?? [];
+    return idsKey ? cardsForDravya(all, idsKey.split(",")) : all;
+  }, [decks, deckId, idsKey]);
   const byId = useMemo(() => new Map(cards.map((c) => [c.card_id, c])), [cards]);
   // New cards are a daily cap (20 per local day, all decks); "now" is re-read on every grade.
   const { queue, due: dueCount, fresh: newCount } = useMemo(
-    () => studyQueue(cards.map((c) => c.card_id), data.cards, { now, newLimit: DAILY_NEW_CARDS }),
-    [cards, data.cards, now],
+    () => studyQueue(cards.map((c) => c.card_id), data.cards, { now, newLimit: revising ? DAILY_NEW_CARDS + cards.length : DAILY_NEW_CARDS }),
+    [cards, data.cards, now, revising],
   );
   const current = queue[0] ? byId.get(queue[0]) : undefined;
   // With nothing to show, wake up when the next relearning card ("Again", a few minutes) comes due.
@@ -50,6 +57,11 @@ export function Flashcards({ decks, initialDeck }: { decks: DeckSummary[]; initi
         </select>
         <span className="muted">{dueCount} {t("due_today")} · {newCount} {t("new_cards")}</span>
       </div>
+      {revising && (
+        <p className="notice small">
+          {t("dravya_revising")} ({dravyaIds.length}) · <Link href="/flashcards">{t("dravya_clear")}</Link>
+        </p>
+      )}
       {current ? (
         <div className="flashcard-wrap">
           <button type="button" className={flipped ? "flashcard flipped" : "flashcard"} onClick={() => setFlipped((f) => !f)} aria-live="polite">

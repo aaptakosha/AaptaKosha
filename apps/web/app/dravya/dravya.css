@@ -1,0 +1,84 @@
+/* Dravya grid, dossier and compare (own file so reader/global CSS work elsewhere does not collide). */
+.dravya-head h1 { margin-bottom: 4px; }
+.dravya-tools { display: grid; gap: 10px; padding: 14px 16px; }
+.dravya-search input { width: 100%; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font: inherit; }
+.dravya-search input:focus-visible { outline: 2px solid var(--neem); outline-offset: 1px; }
+.dravya-filters > summary { cursor: pointer; font-weight: 600; color: var(--neem); display: inline-flex; gap: 8px; align-items: center; }
+.dravya-filter-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px 12px; margin: 10px 0 6px; }
+.dravya-filter { display: grid; gap: 3px; font-size: 0.82rem; color: var(--turmeric-text); font-weight: 600; }
+.dravya-filter select { min-height: 40px; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 4px 8px; font: inherit; font-weight: 400; color: var(--masi); max-width: 100%; }
+
+.dravya-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.dravya-card { position: relative; background: var(--patra-light); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; }
+.dravya-card.picked { border-color: var(--neem); box-shadow: 0 0 0 2px var(--neem-soft), var(--shadow); }
+.dravya-card-link { display: flex; flex-direction: column; text-decoration: none; color: inherit; flex: 1; }
+.dravya-card-link:hover .dravya-card-sa { text-decoration: underline; text-underline-offset: 4px; }
+.dravya-card-link:focus-visible { outline: 3px solid var(--neem); outline-offset: -3px; }
+.dravya-photo { display: block; aspect-ratio: 4 / 3; background: var(--patra-deep); overflow: hidden; }
+.dravya-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dravya-photo-soon { display: grid; place-items: center; width: 100%; height: 100%; min-height: 120px; color: var(--muted); font-size: 0.85rem; background: repeating-linear-gradient(135deg, var(--patra-deep) 0 10px, #e4d8bd 10px 20px); }
+.dravya-card-body { display: grid; gap: 4px; padding: 10px 14px 6px; }
+.dravya-card-sa { font-family: var(--font-text); font-size: 1.45rem; font-weight: 700; color: var(--neem); line-height: 1.25; }
+.dravya-card-en { font-size: 0.82rem; color: var(--muted); line-height: 1.35; }
+.dravya-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.dravya-chip { cursor: default; margin: 0; font-size: 0.78rem; padding: 3px 9px; background: var(--haridra-soft); border-color: transparent; color: var(--haridra-text); }
+.dravya-no { position: absolute; top: 8px; left: 8px; min-width: 28px; height: 28px; padding: 0 6px; display: grid; place-items: center; border-radius: 999px; background: rgba(251, 247, 236, 0.92); color: var(--neem); font-weight: 700; font-size: 0.8rem; }
+.dravya-pick { display: flex; align-items: center; gap: 6px; padding: 6px 14px 10px; font-size: 0.85rem; color: var(--muted); cursor: pointer; min-height: 36px; }
+.dravya-pick input { width: 18px; height: 18px; accent-color: var(--neem); }
+
+.dravya-tray { position: sticky; bottom: 12px; z-index: 20; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-top: 16px; padding: 10px 16px; background: var(--patra-light); border: 1px solid var(--neem); border-radius: 16px; box-shadow: 0 8px 28px rgba(31, 90, 67, 0.18); }
+.dravya-tray-names { font-size: 0.9rem; }
+.dravya-tray-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* dossier */
+.dossier-head { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); padding: 0; overflow: hidden; }
+@media (min-width: 720px) { .dossier-head { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.dossier-cover { margin: 0; aspect-ratio: 4 / 3; background: var(--patra-deep); }
+.dossier-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dossier-names { padding: 16px 20px 20px; display: grid; align-content: center; justify-items: start; gap: 6px; }
+.dossier-sa { font-family: var(--font-text); color: var(--neem); font-size: 2.3rem; margin: 0; line-height: 1.2; }
+.dossier-sub { margin: 0; font-size: 1.05rem; }
+.dossier-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.pill-muted { background: var(--patra-deep); color: var(--muted); }
+.dossier .props div { display: grid; grid-template-columns: minmax(96px, 150px) 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.dossier .props div:last-child { border-bottom: 0; }
+.dossier .props dt { font-weight: 700; color: var(--turmeric-text); }
+.dossier .props dd { margin: 0; }
+.dossier-section .section-title { margin-top: 0; }
+.dossier-list { margin: 6px 0 0; padding-left: 1.2em; }
+.dossier-list li + li { margin-top: 3px; }
+.dossier-h3 { font-size: 1rem; margin: 14px 0 4px; color: var(--turmeric-text); }
+.dossier-shloka { margin: 0 0 12px; }
+.dossier-shloka blockquote { margin: 0; white-space: pre-line; font-family: var(--font-shloka); font-size: 1.15rem; line-height: 1.7; border-left: 3px solid var(--haridra); padding-left: 12px; }
+.dossier-gallery { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.dossier-gallery figure { margin: 0; }
+.dossier-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; background: var(--patra-deep); }
+.dossier-gallery figcaption { margin-top: 4px; overflow-wrap: anywhere; }
+.dossier-source p { margin: 0 0 6px; overflow-wrap: anywhere; }
+.dossier-nav { display: flex; justify-content: space-between; gap: 12px; }
+.dossier-nav a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--patra-light); font-family: var(--font-text); }
+
+/* compare */
+.dravya-compare-wrap { padding: 0; overflow-x: auto; }
+.dravya-compare { width: 100%; border-collapse: collapse; min-width: 520px; }
+.dravya-compare th, .dravya-compare td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+.dravya-compare thead th { background: var(--patra-light); }
+.dravya-compare tbody th { width: 130px; color: var(--turmeric-text); background: transparent; font-size: 0.9rem; }
+.dravya-compare tr.differs td { background: rgba(248, 234, 208, 0.45); }
+.dravya-compare-name { display: grid; gap: 2px; text-decoration: none; }
+.dravya-compare-name img { width: 100%; max-width: 160px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+
+/* phones: two cards per row, tray above the bottom tab bar */
+@media (max-width: 760px) {
+  .dravya-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dravya-card-body { padding: 8px 10px 4px; }
+  .dravya-card-sa { font-size: 1.2rem; }
+  .dravya-card-en { font-size: 0.75rem; }
+  .dravya-chip, .dravya-card .chip-soon { font-size: 0.7rem; padding: 2px 7px; }
+  .dravya-pick { padding: 4px 10px 8px; }
+  .dravya-tray .btn { padding: 8px 14px; min-height: 40px; }
+  .dossier-sa { font-size: 1.9rem; }
+}
+@media (max-width: 640px) {
+  .dravya-tray { bottom: calc(72px + env(safe-area-inset-bottom)); padding: 8px 12px; }
+}

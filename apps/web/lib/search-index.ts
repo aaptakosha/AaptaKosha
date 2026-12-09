@@ -54,7 +54,7 @@ export async function buildSiteIndex(): Promise<SiteIndex> {
   }
   for (const set of await content.getMany("dravya_set")) {
     for (const d of set.items) {
-      items.push(["dravya", d.name_sa, `${d.name_hi} · ${d.name_en} · ${d.botanical_name}`, `/dravya#${set.content_id}.${d.dravya_id}`]);
+      items.push(["dravya", d.name_sa, `${d.name_hi} · ${d.name_en} · ${d.botanical_name}${d.name_iast ? ` · ${d.name_iast}` : ""}`, `/dravya/${d.dravya_id}`]);
     }
   }
   for (const e of content.registry.entries) {
