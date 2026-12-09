@@ -33,6 +33,16 @@ export function isCorrect(question: Question, selected: string | null | undefine
   return selected != null && question.correct_option_ids.includes(selected);
 }
 
+/** "official" unless the question says its answer was dropped or never published. */
+export function answerStatus(question: Pick<Question, "answer_status">): "official" | "dropped" | "not_published" {
+  return question.answer_status ?? "official";
+}
+
+/** Only questions with an official answer can be marked right or wrong. */
+export function hasOfficialAnswer(question: Pick<Question, "answer_status">): boolean {
+  return answerStatus(question) === "official";
+}
+
 export function scoreQuiz(questions: readonly Question[], answers: Answers, opts: ScoreOptions = {}): QuizScore {
   const neg = opts.negativeMarking ?? 0;
   let score = 0;
@@ -43,6 +53,11 @@ export function scoreQuiz(questions: readonly Question[], answers: Answers, opts
   const results: QuestionResult[] = questions.map((q) => {
     const selected = answers[q.question_id] ?? null;
     const ok = isCorrect(q, selected);
+    if (!hasOfficialAnswer(q)) {
+      // dropped / unpublished answers are not marked in practice; they still show in the review
+      if (selected == null) unanswered++;
+      return { question_id: q.question_id, selected, correct_option_ids: q.correct_option_ids, is_correct: false, points_awarded: 0, points_possible: 0 };
+    }
     max += q.points;
     let awarded = 0;
     if (selected == null) unanswered++;
@@ -127,7 +142,8 @@ export type MockTest = {
  * Pick `count` questions spread across chapters (round-robin over chapters,
  * shuffled with a seed so a test can be reproduced or reviewed later).
  */
-export function buildMockTest(pool: readonly PoolQuestion[], opts: MockTestOptions): MockTest {
+export function buildMockTest(allPool: readonly PoolQuestion[], opts: MockTestOptions): MockTest {
+  const pool = allPool.filter(hasOfficialAnswer);
   const seed = opts.seed ?? Date.now();
   const rand = seededRandom(String(seed));
   const byChapter = new Map<string, PoolQuestion[]>();
@@ -159,4 +175,89 @@ export function formatClock(totalSeconds: number): string {
   const s = Math.max(0, Math.floor(totalSeconds));
   const m = Math.floor(s / 60);
   return `${String(m).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+}
+
+// ------------------------------------------------------------ full exam papers
+
+export type PaperMarking = { correct: number; wrong: number };
+
+export type PaperScore = {
+  total: number;
+  /** questions with an official answer (scored +correct / wrong) */
+  keyed: number;
+  correct: number;
+  incorrect: number;
+  /** keyed questions left blank */
+  unanswered: number;
+  /** dropped by the examiner: full marks to everyone */
+  dropped: number;
+  /** answer never officially published: not scored */
+  unkeyed: number;
+  attempted: number;
+  score: number;
+  max_score: number;
+};
+
+/**
+ * Exam-style marking for a full previous-year paper (AIAPGET: +4 / −1, blank 0).
+ * Dropped questions earn full marks whatever was chosen (the examiner awarded them to every
+ * candidate); questions whose answer was never published are left out of the score.
+ */
+export function scorePaper(questions: readonly Question[], answers: Answers, marking: PaperMarking): PaperScore {
+  const s: PaperScore = { total: questions.length, keyed: 0, correct: 0, incorrect: 0, unanswered: 0, dropped: 0, unkeyed: 0, attempted: 0, score: 0, max_score: 0 };
+  for (const q of questions) {
+    const selected = answers[q.question_id] ?? null;
+    if (selected != null) s.attempted++;
+    const status = answerStatus(q);
+    if (status === "not_published") {
+      s.unkeyed++;
+      continue;
+    }
+    s.max_score += marking.correct;
+    if (status === "dropped") {
+      s.dropped++;
+      s.score += marking.correct;
+      continue;
+    }
+    s.keyed++;
+    if (selected == null) s.unanswered++;
+    else if (isCorrect(q, selected)) {
+      s.correct++;
+      s.score += marking.correct;
+    } else {
+      s.incorrect++;
+      s.score += marking.wrong;
+    }
+  }
+  return s;
+}
+
+type PaperInfo = NonNullable<Assessment["paper"]>;
+
+/** Stable key for one exam paper, shared by all its parts, e.g. "aiapget-2024-ayurveda". */
+export function paperKey(p: Pick<PaperInfo, "exam" | "year" | "stream">): string {
+  return `${p.exam}-${p.year}-${p.stream}`.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+}
+
+export type FullPaper = { key: string; paper: PaperInfo; parts: string[]; questions: PoolQuestion[] };
+
+/**
+ * Join the parts of each exam paper (assessments with the same paper key) into one paper,
+ * questions in the original order. Assessments without `paper` are ignored.
+ */
+export function assemblePapers(assessments: readonly Assessment[]): FullPaper[] {
+  const byKey = new Map<string, Assessment[]>();
+  for (const a of assessments) {
+    if (!a.paper) continue;
+    const k = paperKey(a.paper);
+    byKey.set(k, [...(byKey.get(k) ?? []), a]);
+  }
+  const out: FullPaper[] = [];
+  for (const [key, parts] of byKey) {
+    parts.sort((x, y) => x.paper!.part - y.paper!.part);
+    const questions = questionPool(parts).sort((x, y) => (x.source_number ?? 0) - (y.source_number ?? 0));
+    const first = parts[0]!.paper!;
+    out.push({ key, paper: { ...first, part: 1, parts: parts.length }, parts: parts.map((p) => p.content_id), questions });
+  }
+  return out.sort((x, y) => y.paper.year - x.paper.year);
 }

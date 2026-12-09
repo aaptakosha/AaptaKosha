@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
-import { isPyqEntry, subjectName } from "@aaptakosha/core";
+import { assemblePapers, isPyqEntry, subjectName } from "@aaptakosha/core";
 import { T } from "@/components/providers";
 import { content, titleOf } from "@/lib/content";
 
 export const metadata: Metadata = { title: "MCQ practice" };
 
-export default function PracticePage() {
+export default async function PracticePage() {
+  const papers = assemblePapers(await content.getMany("assessment", isPyqEntry));
   const assessments = content.list("assessment");
   const subjects = content.practiceSubjects();
   const pyq = assessments.filter(isPyqEntry);
@@ -36,6 +37,20 @@ export default function PracticePage() {
         <section className="card" id="aiapget-pyq">
           <h2 className="section-title"><T k="aiapget_pyq" /></h2>
           <p className="muted small"><T k="aiapget_pyq_note" /></p>
+          {papers.length > 0 && (
+            <>
+              <h3><Bi hi="पूरा प्रश्नपत्र (समयबद्ध, +4 / −1)" en="Full paper (timed, +4 / −1)" /></h3>
+              <ul className="list">
+                {papers.map((p) => (
+                  <li key={p.key}>
+                    <Link href={`/practice/paper/${p.key}`}>{p.paper.exam} {p.paper.year} {p.paper.stream} (official NTA paper)</Link>{" "}
+                    <span className="muted small">· {p.questions.length}/{p.paper.total_questions} <T k="questions" /> · {p.paper.duration_minutes} min{p.paper.answer_key === "none" ? " · no official key" : ""}</span>
+                  </li>
+                ))}
+              </ul>
+              <h3><Bi hi="भागवार अभ्यास" en="Practice by part" /></h3>
+            </>
+          )}
           <ul className="list">
             {pyq.map((a) => (
               <li key={a.content_id}>

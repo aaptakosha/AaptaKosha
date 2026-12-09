@@ -14,6 +14,16 @@ them — is **not** covered by the MIT License. Each source has its own terms:
   beyond what those terms allow.
 - Notes labelled "AaptaKosha editorial" are the project's own study notes; they are
   provided for study and have not all been reviewed by an expert.
+- **Third-party exam papers.** The AIAPGET previous-year questions
+  (`packages/content/data/assessments/aiapget.*`) are from question papers and final
+  answer keys published by the National Testing Agency (NTA). The question text and
+  answers belong to NTA / the exam's owners; AaptaKosha reproduces them for exam
+  practice with attribution ("Question paper published by NTA; answers from NTA final
+  answer key") and links to the PDFs used. Text was extracted by machine (PDF text or
+  OCR) and checked, so an extraction error is possible: the official PDF is the
+  authority. Where NTA published no answer (2019 and 2023 papers) or dropped a
+  question, the app says so and never supplies an answer of its own. Subject/topic
+  tags are AaptaKosha editorial.
 
 Source and edition details are recorded per item where known (see
 `packages/content/data/provenance`). Open review items are in

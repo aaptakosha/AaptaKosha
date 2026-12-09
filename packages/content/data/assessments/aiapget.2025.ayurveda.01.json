@@ -1,0 +1,1115 @@
+{
+  "schema_version": 1,
+  "content_id": "aiapget.2025.ayurveda.01",
+  "kind": "assessment",
+  "title_hi": "AIAPGET 2025 Ayurveda (official NTA paper) — Part 1 (Q1–60)",
+  "subject_id": "AIAPGET",
+  "mode": "pyq",
+  "status": "published",
+  "sources": [
+    {
+      "name": "NTA AIAPGET 2025 Ayurveda question paper (04 July 2025, 10:00–12:00)",
+      "url": "https://nta.ac.in/Download/ExamPaper/Paper_20251004204351_03a7b2d6.pdf",
+      "role": "question text (English medium)"
+    },
+    {
+      "name": "NTA AIAPGET 2025 final answer key (Ayurveda), copy hosted by homeopathy360",
+      "url": "https://www.homeopathy360.com/wp-content/uploads/AIAPGET-2025-Final-Answer-Key.pdf",
+      "role": "answers"
+    },
+    {
+      "name": "AglaSem copy of the paper and final key",
+      "url": "https://admission.aglasem.com/aiapget-2025-question-paper/",
+      "role": "cross-check"
+    },
+    {
+      "name": "NTA AIAPGET official site",
+      "url": "https://exams.nta.ac.in/AIAPGET/",
+      "role": "publisher"
+    }
+  ],
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 22 of the 60 questions in this part are not included yet (reasons in the provenance file: match options not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted).",
+  "paper": {
+    "exam": "AIAPGET",
+    "year": 2025,
+    "stream": "Ayurveda",
+    "exam_date": "2025-07-04",
+    "total_questions": 120,
+    "duration_minutes": 120,
+    "marks_correct": 4,
+    "marks_wrong": -1,
+    "part": 1,
+    "parts": 2,
+    "attribution": "Question paper published by NTA; answers from NTA final answer key",
+    "answer_key": "final"
+  },
+  "questions": [
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q001",
+      "prompt_hi": "\"Kshnabhangurvada\" is the doctrine of which philosopher?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Shankaracharya"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Buddha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kapila"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Gautama"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4001",
+      "source_number": 1,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q003",
+      "prompt_hi": "Which combination (Sandhi) is in word 'Sane?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Yana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ayadi"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Guna"
+        }
+      ],
+      "correct_option_ids": [
+        "o1",
+        "o2"
+      ],
+      "source_question_id": "4003",
+      "source_number": 3,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q004",
+      "prompt_hi": "According to Sushruta consider two statements as given below:\nStatement I : Ojasa is a Sara of Shukra.\nStatement II : 'Sandhivishlesha' is the feature of Ojakshaya.\nIn the light of the above statements, choose the most approrpriate answer from the\noptions given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4004",
+      "source_number": 4,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q007",
+      "prompt_hi": "How many types of Nidraa has been described by Ashtanga Sangraha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "3"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "1"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "6"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "7"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4007",
+      "source_number": 7,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q008",
+      "prompt_hi": "Which Bhava is responsible for 'Indriya Prasada'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Rasaja Bhava"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Satmyaja Bhava"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Satvaja Bhava"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Matrija Bhava"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4008",
+      "source_number": 8,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q009",
+      "prompt_hi": "Which of the following is not a content of femoral sheath?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Femoral artery"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Femoral nerve"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Femoral vein"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Femoral canal"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4009",
+      "source_number": 9,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q012",
+      "prompt_hi": "According to Ashantga Hridaya in which of the following disease Sleep is prohibited\nduring night time?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Indigestion"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Throat disease"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Diarrhoea"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Abdominal pain"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4012",
+      "source_number": 12,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q013",
+      "prompt_hi": "The Lekhan Anjana is prepared from which of the following type of drugs?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Drugs having Bitter taste and hot potency"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Drugs having Sweet taste and cold potency"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Drugs having Astringent, sour and salt taste"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Drugs having Pungent, Bitter and Astringent taste"
+        }
+      ],
+      "correct_option_ids": [
+        "o3",
+        "o4"
+      ],
+      "source_question_id": "4013",
+      "source_number": 13,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q014",
+      "prompt_hi": "Given below are two statements as per Charak Samhita:\nStatement I : 'Nidrabaladihani' is mentioned as one of the lakshana of Vamana\nAtiyoga.\nStatement II : 'Nidrabalabhava' is mentioned as one of the lakshana of virechana\nAtiyoga.\nIn the light of the above statements, choose the most approrpriate answer from the\noptions given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "4014",
+      "source_number": 14,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q015",
+      "prompt_hi": "Botanical name of herb 'Nidigdhika' is ——————.",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Curcuma longa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Curcuma augustifolia"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Solanum surattense"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Solanum nigrum"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4015",
+      "source_number": 15,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q018",
+      "prompt_hi": "A patient comes to an OPD with complaints of Diarrhoea with indigested food particles\nand mucus. He has diagnosed with Apakwa Atisaar. Which action is required to treat the\ncondition?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Grahi"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Stambhana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sandhaneeya"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pureeshvirajaneeya"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "4018",
+      "source_number": 18,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q019",
+      "prompt_hi": "Which of the following is an example of phase-II Biotransformation reactions?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Oxydation"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Methylation"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Reduction"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Hydrolysis"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4019",
+      "source_number": 19,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q020",
+      "prompt_hi": "Given below are two statements :\nStatement I : Useful part of Nagkesar to treat Raktarsha is Strikeshara (Gynacium).\nStatement II : As per Charaka, Nagkeshara is admistered along with Navneeta &\nSharkara in Raktarsha.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4020",
+      "source_number": 20,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q023",
+      "prompt_hi": "Xanthoproteic reaction is noticed in",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Sulphuric acid poisoning"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Nitric acid poisoning"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Oxalic acid poisoning"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Carbolic acid poisoning"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4023",
+      "source_number": 23,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q024",
+      "prompt_hi": "Which one is not the feature of Kupilu poisoning?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Convulsions"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Risus Sardonicus"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Run amok"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Breathing difficulty"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4024",
+      "source_number": 24,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q025",
+      "prompt_hi": "According to Sharangadhara 'Suryavarta Rasa' is indicated in",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kushtha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Timira"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Suryavarta"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Swasa"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4025",
+      "source_number": 25,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q026",
+      "prompt_hi": "According to Acharya Sharangadhara, which among the following is a synonym of\n'Drona'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Goni"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shoorpa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Nalwana"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Droni"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4026",
+      "source_number": 26,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q027",
+      "prompt_hi": "The another name of 'Sudhanidhi Rasa' is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Rasapushpa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Mugdha Rasa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Siddha Makardhwaj"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Rasa Karpoora"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "4027",
+      "source_number": 27,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q028",
+      "prompt_hi": "In the context of which Basti, Acharya Sharangadhara has mentioned the use of blood of\nGoat (Aja), Sheep (Bhed) and Deer (Harin)?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Siddha Basti"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pichchhil Basti"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Samshaman Basti"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Yaapana Basti"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4028",
+      "source_number": 28,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q030",
+      "prompt_hi": "Which of the following are used in the preparation of Bilwa Taila?\n(A) Gomutra\n(B) Aja Dugdha\n(C) Aja Mutra\n(D) Go Dugdha\n(E) Jala\nChoose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "(A), (B), (E) only"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "(B), (C), (E) only"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(C), (D), (E) only"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A), (D), (E) only"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "4030",
+      "source_number": 30,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q031",
+      "prompt_hi": "'Shankh Dant Venvaadi Dhaaritam' — According to Rasa Ratna Samuchchaya, this verse is\nrelated to collection (storage) of which of the following Bhasma?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Svarna Bhasma"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vajra Bhasma"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Abhraka Bhasma"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Rasa Bhasma"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4031",
+      "source_number": 31,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q032",
+      "prompt_hi": "Which of the following statements related to the preparation and use of 'Anu Taila' is\nincorrect?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Taila prepared by Avartana process"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "It is used for Nasya Karma"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Goat's Milk (Aja Dugdh) is used"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "The oil is cooked 8 times"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4032",
+      "source_number": 32,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q034",
+      "prompt_hi": "According to Acharya Charaka, which Rasa is 'Sarvarasapratyaneeka'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Amla Rasa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Madhura Rasa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Lavana Rasa"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Tikta Rasa"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4034",
+      "source_number": 34,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q035",
+      "prompt_hi": "Feeling of scorpion bite like pain is found in which of the following disease?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vaata Rakta"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vishuchika"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Aamavaata"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vilambika"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4035",
+      "source_number": 35,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q036",
+      "prompt_hi": "Which dosha is predominant in Kardama Visarpa?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vata Pitta"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pitta Kapha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kapha Vata"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Tridosha"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4036",
+      "source_number": 36,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q039",
+      "prompt_hi": "Which one of the following is not a \"Shleshma Naanaatamaja Vikara\"?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Hridayoplepa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Hrinmoha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Dhamani Pratichaya"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Balaasaka"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4039",
+      "source_number": 39,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q042",
+      "prompt_hi": "Given below are two statements :\nStatement I : Adhoga Raktapitta is yapya because virechana can not be\nadministered here.\nStatement II : Urdhavga Raktapitta is Sadhya, because it is treated with virechana.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4042",
+      "source_number": 42,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q044",
+      "prompt_hi": "Which of the following is not contraindicated in spring season according to Ashtanga\nHridaya?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Madhura Rasa Substances"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Amla Rasa Substances"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Lavana Rasa Substances"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Snigdha guna substances"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4044",
+      "source_number": 44,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q045",
+      "prompt_hi": "Which of the following is not caused by suppression of Adhovata Vega according to\nAshtanga Hridaya?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Drishti Dosha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Udaavarta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Hridaya Roga"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Jwara"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4045",
+      "source_number": 45,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q047",
+      "prompt_hi": "'Screening of the diseases' comes under which of the following type of prevention?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Premordial Prevention"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Primary Prevention"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Secondary Prevention"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Tertiary Prevention"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4047",
+      "source_number": 47,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q048",
+      "prompt_hi": "Which of the following is correct supplementary nutrition for children (6-72 months)\nthrough Integrated Mother and Child Development Services Scheme (ICDS)?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "10-12 gm/day protein and 300 K cal/day energy"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "12-15 gm/day protein and 500 K cal/day energy"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "15-18 gm/day protein and 700 K cal/day energy"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "18-20 gm/day protein and 1000 K cal/day energy"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4048",
+      "source_number": 48,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q049",
+      "prompt_hi": "According to Acharya Sushruta, which of the following type of water is indicated for\nMadhyapaana Samudbhoota Roga?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ushna"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shrutasheeta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sheetala"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Aakhashiya"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4049",
+      "source_number": 49,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q051",
+      "prompt_hi": "Which of the following Arista lakshana of pregnant woman is not told by Kashyapa as an\nindication for instrumental delivery of fetus?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Female's nose assumes shape like crow"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Eyes have drooped"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Emits the smell of Shakunta bird"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Has desire to eat flesh of horse"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "source_question_id": "4051",
+      "source_number": 51,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q052",
+      "prompt_hi": "Which of the following disease is not manifest in the newborn, due to bearing down\nefforts made (Pravahana) in the absence of labour pains?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mooka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Minminatva"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Badhira"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vyastahanu"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4052",
+      "source_number": 52,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q053",
+      "prompt_hi": "Which of the following antihypertensive drug is not safe in pregnancy?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Methyldopa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Captopril"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Labetalol"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Nifedipine"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "4053",
+      "source_number": 53,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q054",
+      "prompt_hi": "According to Bhela samhita, which of the following is divided by Vayu to form\nyamala (twin) Garbha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Shukraartava"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Beeja"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kalala"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Budabuda"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "source_question_id": "4054",
+      "source_number": 54,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q059",
+      "prompt_hi": "Given below are two statements :\nStatement I : According to Charaka, if the pregnant lady consumes hot pungent\ndravyas after the stabilization of fetus in 4th month, it may cause\nbleeding or discharge per vagina.\nStatement II : Accordin to Vagbhata, if the pregnant lady suffers from discharge or\nbleeding per vagina, this can lead to improper growth of fetus or\nsometimes fetus does not grow but quivers with an extended stay in\nthe uterus.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1",
+        "o3"
+      ],
+      "source_question_id": "4059",
+      "source_number": 59,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.01.q060",
+      "prompt_hi": "According to Kashyapa Samhita the dose of Ghrita for Jatmatra child is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Equal to Kolaasthi"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Equal to Kolaardha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kolamatram"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shushka Aamalakmaatram"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "4060",
+      "source_number": 60,
+      "points": 1
+    }
+  ]
+}
