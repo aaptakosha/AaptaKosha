@@ -1,0 +1,1506 @@
+{
+ "text_id": "charaka",
+ "order": 1,
+ "title": {
+  "sa": "चरकसंहिता",
+  "en": "Charaka Samhita"
+ },
+ "tagline": {
+  "en": "Kāyacikitsā — internal medicine",
+  "hi": "कायचिकित्सा का मूल ग्रन्थ"
+ },
+ "review_status": "ai_drafted",
+ "intro": {
+  "lineage": [
+   {
+    "sa": "पुनर्वसु आत्रेय",
+    "en": "Punarvasu Ātreya",
+    "role": {
+     "en": "teacher",
+     "hi": "उपदेष्टा"
+    }
+   },
+   {
+    "sa": "अग्निवेश",
+    "en": "Agniveśa",
+    "role": {
+     "en": "author of the Agniveśa Tantra",
+     "hi": "अग्निवेशतन्त्र के रचयिता"
+    }
+   },
+   {
+    "sa": "चरक",
+    "en": "Caraka",
+    "role": {
+     "en": "redactor (pratisaṃskartā)",
+     "hi": "प्रतिसंस्कर्ता"
+    }
+   },
+   {
+    "sa": "दृढबल",
+    "en": "Dṛḍhabala",
+    "role": {
+     "en": "completed the text",
+     "hi": "पूरक (अपूर्ण भाग की पूर्ति)"
+    }
+   }
+  ],
+  "period": {
+   "en": "Agniveśa's tantra is very old (traditionally pre-Common Era). Caraka's redaction is commonly placed around the 1st–2nd century CE and Dṛḍhabala's completion around the 4th–5th century CE. Exact dates are debated.",
+   "hi": "अग्निवेशतन्त्र अत्यन्त प्राचीन (परम्परा से ईसा-पूर्व) माना जाता है। चरक का प्रतिसंस्कार सामान्यतः ईसा की पहली–दूसरी शताब्दी और दृढबल की पूर्ति चौथी–पाँचवीं शताब्दी में मानी जाती है। सटीक काल पर मतभेद है।"
+  },
+  "structure": {
+   "en": "8 sthānas, 120 chapters: Sūtra 30 · Nidāna 8 · Vimāna 8 · Śārīra 8 · Indriya 12 · Cikitsā 30 · Kalpa 12 · Siddhi 12.",
+   "hi": "8 स्थान, 120 अध्याय: सूत्र 30 · निदान 8 · विमान 8 · शारीर 8 · इन्द्रिय 12 · चिकित्सा 30 · कल्प 12 · सिद्धि 12।"
+  },
+  "importance": {
+   "en": "First of the Bṛhattrayī and the foundational text of Kāyacikitsā. It sets out the core theory (doṣa, dhātu, mala, agni, srotas), the methods of examination and the principles of treatment and prevention.",
+   "hi": "बृहत्त्रयी का प्रथम ग्रन्थ और कायचिकित्सा का आधार। दोष, धातु, मल, अग्नि, स्रोतस् के सिद्धान्त, परीक्षा-विधि तथा चिकित्सा और स्वास्थ्य-रक्षण के मूल नियम इसी में प्रतिपादित हैं।"
+  },
+  "commentaries": [
+   {
+    "name": {
+     "sa": "आयुर्वेददीपिका",
+     "en": "Āyurveda Dīpikā"
+    },
+    "author": {
+     "en": "Cakrapāṇidatta",
+     "hi": "चक्रपाणिदत्त"
+    },
+    "period": {
+     "en": "11th c.",
+     "hi": "११वीं शती"
+    }
+   },
+   {
+    "name": {
+     "sa": "जल्पकल्पतरु",
+     "en": "Jalpakalpataru"
+    },
+    "author": {
+     "en": "Gaṅgādhara Kaviratna",
+     "hi": "गङ्गाधर कविरत्न"
+    },
+    "period": {
+     "en": "19th c.",
+     "hi": "१९वीं शती"
+    }
+   },
+   {
+    "name": {
+     "sa": "चरकन्यास",
+     "en": "Carakanyāsa"
+    },
+    "author": {
+     "en": "Bhaṭṭāra Haricandra (earliest known; fragments only)",
+     "hi": "भट्टार हरिचन्द्र (सबसे प्राचीन ज्ञात; अंशतः उपलब्ध)"
+    }
+   },
+   {
+    "name": {
+     "sa": "निरन्तरपदव्याख्या",
+     "en": "Nirantarapadavyākhyā"
+    },
+    "author": {
+     "en": "Jejjaṭa",
+     "hi": "जेज्जट"
+    }
+   }
+  ],
+  "exam_points": [
+   {
+    "en": "Dṛḍhabala added 41 chapters: 17 of Cikitsāsthāna and all of Kalpa and Siddhi.",
+    "hi": "दृढबल ने 41 अध्याय जोड़े: चिकित्सास्थान के 17 तथा सम्पूर्ण कल्प और सिद्धि स्थान।"
+   },
+   {
+    "en": "Sūtrasthāna = 7 catuṣkas of 4 chapters + 2 saṅgraha chapters.",
+    "hi": "सूत्रस्थान = 4-4 अध्यायों के 7 चतुष्क + 2 संग्रहाध्याय।"
+   },
+   {
+    "en": "Trisūtra Āyurveda — hetu, liṅga, auṣadha (Ca. Sū. 1/24).",
+    "hi": "त्रिसूत्र आयुर्वेद — हेतु, लिङ्ग, औषध (च. सू. १/२४)।"
+   },
+   {
+    "en": "Agniveśa was one of the six disciples of Punarvasu Ātreya (with Bheḍa, Jatūkarṇa, Parāśara, Hārīta, Kṣārapāṇi).",
+    "hi": "अग्निवेश पुनर्वसु आत्रेय के छह शिष्यों में एक थे (भेड, जतूकर्ण, पराशर, हारीत, क्षारपाणि के साथ)।"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "id": "sutrasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "सूत्रस्थान",
+    "en": "Sūtrasthāna"
+   },
+   "gloss": {
+    "en": "Principles",
+    "hi": "सिद्धान्त"
+   },
+   "intro": {
+    "en": "The foundation of the text: drugs, diet, daily and seasonal regimen, doṣa theory and the physician's conduct. Its 30 chapters fall into 7 catuṣkas of four chapters and 2 saṅgraha chapters.",
+    "hi": "ग्रन्थ की नींव: द्रव्य, आहार, दिनचर्या-ऋतुचर्या, दोष-सिद्धान्त और वैद्य का आचरण। इसके 30 अध्याय चार-चार अध्यायों के 7 चतुष्कों और 2 संग्रहाध्यायों में बँटे हैं।"
+   },
+   "count": 30,
+   "groups": [
+    {
+     "title": {
+      "sa": "भेषजचतुष्क",
+      "en": "Bheṣaja catuṣka"
+     },
+     "gloss": {
+      "en": "Bheṣaja catuṣka",
+      "hi": "औषध चतुष्क"
+     },
+     "from": 1,
+     "to": 4
+    },
+    {
+     "title": {
+      "sa": "स्वस्थचतुष्क",
+      "en": "Svastha catuṣka"
+     },
+     "gloss": {
+      "en": "Svastha catuṣka",
+      "hi": "स्वस्थवृत्त चतुष्क"
+     },
+     "from": 5,
+     "to": 8
+    },
+    {
+     "title": {
+      "sa": "निर्देशचतुष्क",
+      "en": "Nirdeśa catuṣka"
+     },
+     "gloss": {
+      "en": "Nirdeśa catuṣka",
+      "hi": "निर्देश चतुष्क"
+     },
+     "from": 9,
+     "to": 12
+    },
+    {
+     "title": {
+      "sa": "कल्पनाचतुष्क",
+      "en": "Kalpanā catuṣka"
+     },
+     "gloss": {
+      "en": "Kalpanā catuṣka",
+      "hi": "कल्पना चतुष्क"
+     },
+     "from": 13,
+     "to": 16
+    },
+    {
+     "title": {
+      "sa": "रोगचतुष्क",
+      "en": "Roga catuṣka"
+     },
+     "gloss": {
+      "en": "Roga catuṣka",
+      "hi": "रोग चतुष्क"
+     },
+     "from": 17,
+     "to": 20
+    },
+    {
+     "title": {
+      "sa": "योजनाचतुष्क",
+      "en": "Yojanā catuṣka"
+     },
+     "gloss": {
+      "en": "Yojanā catuṣka",
+      "hi": "योजना चतुष्क"
+     },
+     "from": 21,
+     "to": 24
+    },
+    {
+     "title": {
+      "sa": "अन्नपानचतुष्क",
+      "en": "Annapāna catuṣka"
+     },
+     "gloss": {
+      "en": "Annapāna catuṣka",
+      "hi": "अन्नपान चतुष्क"
+     },
+     "from": 25,
+     "to": 28
+    },
+    {
+     "title": {
+      "sa": "संग्रहद्वय",
+      "en": "Saṅgraha dvaya"
+     },
+     "gloss": {
+      "en": "Saṅgraha dvaya",
+      "hi": "संग्रह अध्याय"
+     },
+     "from": 29,
+     "to": 30
+    }
+   ],
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.sutra.01",
+     "sa": "दीर्घञ्जीवितीय",
+     "iast": "Dīrghañjīvitīya"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.sutra.02",
+     "sa": "अपामार्गतण्डुलीय",
+     "iast": "Apāmārgataṇḍulīya"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.sutra.03",
+     "sa": "आरग्वधीय",
+     "iast": "Āragvadhīya"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.sutra.04",
+     "sa": "षड्विरेचनशताश्रितीय",
+     "iast": "Ṣaḍvirecanaśatāśritīya",
+     "notes": [
+      "note.dg.10-dashemani-mishraka-gana"
+     ]
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.sutra.05",
+     "sa": "मात्राशितीय",
+     "iast": "Mātrāśitīya"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.sutra.06",
+     "sa": "तस्याशितीय",
+     "iast": "Tasyāśitīya"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.sutra.07",
+     "sa": "नवेगान्धारणीय",
+     "iast": "Navegāndhāraṇīya"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.sutra.08",
+     "sa": "इन्द्रियोपक्रमणीय",
+     "iast": "Indriyopakramaṇīya"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "charaka.sutra.09",
+     "sa": "खुड्डाकचतुष्पाद",
+     "iast": "Khuḍḍākacatuṣpāda"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "charaka.sutra.10",
+     "sa": "महाचतुष्पाद",
+     "iast": "Mahācatuṣpāda"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "charaka.sutra.11",
+     "sa": "तिस्रैषणीय",
+     "iast": "Tisraiṣaṇīya"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "charaka.sutra.12",
+     "sa": "वातकलाकलीय",
+     "iast": "Vātakalākalīya"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "charaka.sutra.13",
+     "sa": "स्नेहाध्याय",
+     "iast": "Snehādhyāya",
+     "notes": [
+      "note.sa2.su13-sneha-adhyaya"
+     ]
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "charaka.sutra.14",
+     "sa": "स्वेदाध्याय",
+     "iast": "Svedādhyāya",
+     "notes": [
+      "note.sa2.su14-sveda-adhyaya"
+     ]
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "charaka.sutra.15",
+     "sa": "उपकल्पनीय",
+     "iast": "Upakalpanīya",
+     "notes": [
+      "note.sa2.su15-upakalpaniya-adhyaya"
+     ]
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "charaka.sutra.16",
+     "sa": "चिकित्साप्राभृतीय",
+     "iast": "Cikitsāprābhṛtīya",
+     "notes": [
+      "note.sa2.su16-chikitsaprabhritiya-adhyaya"
+     ]
+    },
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "charaka.sutra.17",
+     "sa": "कियन्तःशिरसीय",
+     "iast": "Kiyantaḥśirasīya",
+     "notes": [
+      "note.sa2.su17-kiyantahshirasiya-adhyaya"
+     ]
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "charaka.sutra.18",
+     "sa": "त्रिशोथीय",
+     "iast": "Triśothīya",
+     "notes": [
+      "note.sa2.su18-trishothiya-adhyaya"
+     ]
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "charaka.sutra.19",
+     "sa": "अष्टोदरीय",
+     "iast": "Aṣṭodarīya",
+     "notes": [
+      "note.sa2.su19-ashtodariya-adhyaya"
+     ]
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "charaka.sutra.20",
+     "sa": "महारोगाध्याय",
+     "iast": "Mahārogādhyāya",
+     "notes": [
+      "note.sa2.su20-maharoga-adhyaya"
+     ]
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "charaka.sutra.21",
+     "sa": "अष्टौनिन्दितीय",
+     "iast": "Aṣṭauninditīya",
+     "notes": [
+      "note.sa2.su21-ashtauninditiya-adhyaya"
+     ]
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "charaka.sutra.22",
+     "sa": "लङ्घनबृंहणीय",
+     "iast": "Laṅghanabṛṃhaṇīya",
+     "notes": [
+      "note.sa2.su22-langhanabrimhaniya-adhyaya"
+     ]
+    },
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "charaka.sutra.23",
+     "sa": "सन्तर्पणीय",
+     "iast": "Santarpaṇīya",
+     "notes": [
+      "note.sa2.su23-santarpaniya-adhyaya"
+     ]
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "charaka.sutra.24",
+     "sa": "विधिशोणितीय",
+     "iast": "Vidhiśoṇitīya",
+     "notes": [
+      "note.sa2.su24-vidhishonitiya-adhyaya"
+     ]
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "charaka.sutra.25",
+     "sa": "यज्जःपुरुषीय",
+     "iast": "Yajjaḥpuruṣīya",
+     "notes": [
+      "note.sa2.su25-yajjahpurushiya-adhyaya"
+     ]
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "charaka.sutra.26",
+     "sa": "आत्रेयभद्रकाप्यीय",
+     "iast": "Ātreyabhadrakāpyīya",
+     "notes": [
+      "note.sa2.su26-atreyabhadrakapyiya-adhyaya"
+     ]
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "charaka.sutra.27",
+     "sa": "अन्नपानविधि",
+     "iast": "Annapānavidhi",
+     "notes": [
+      "note.sa2.su27-annapanavidhi-adhyaya"
+     ]
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "charaka.sutra.28",
+     "sa": "विविधाशितपीतीय",
+     "iast": "Vividhāśitapītīya",
+     "notes": [
+      "note.sa2.su28-vividhashitapitiya-adhyaya"
+     ]
+    },
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "charaka.sutra.29",
+     "sa": "दशप्राणायतनीय",
+     "iast": "Daśaprāṇāyatanīya",
+     "notes": [
+      "note.sa2.su29-dashapranayataniya-adhyaya"
+     ]
+    },
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "charaka.sutra.30",
+     "sa": "अर्थेदशमहामूलीय",
+     "iast": "Arthedaśamahāmūlīya",
+     "notes": [
+      "note.sa2.su30-arthedashamahamuliya-adhyaya"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nidanasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "निदानस्थान",
+    "en": "Nidānasthāna"
+   },
+   "gloss": {
+    "en": "Aetiology",
+    "hi": "निदान"
+   },
+   "intro": {
+    "en": "Causes, prodromes, signs and pathogenesis of eight major diseases — jvara, raktapitta, gulma, prameha, kuṣṭha, śoṣa, unmāda and apasmāra.",
+    "hi": "आठ प्रमुख रोगों — ज्वर, रक्तपित्त, गुल्म, प्रमेह, कुष्ठ, शोष, उन्माद, अपस्मार — के निदान, पूर्वरूप, रूप और सम्प्राप्ति।"
+   },
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.nidana.01",
+     "sa": "ज्वरनिदान",
+     "iast": "Jvaranidāna",
+     "notes": [
+      "note.sa2.ni01-jvara-nidana"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.nidana.02",
+     "sa": "रक्तपित्तनिदान",
+     "iast": "Raktapittanidāna",
+     "notes": [
+      "note.sa2.ni02-raktapitta-nidana"
+     ]
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.nidana.03",
+     "sa": "गुल्मनिदान",
+     "iast": "Gulmanidāna",
+     "notes": [
+      "note.sa2.ni03-gulma-nidana"
+     ]
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.nidana.04",
+     "sa": "प्रमेहनिदान",
+     "iast": "Pramehanidāna",
+     "notes": [
+      "note.sa2.ni04-prameha-nidana"
+     ]
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.nidana.05",
+     "sa": "कुष्ठनिदान",
+     "iast": "Kuṣṭhanidāna",
+     "notes": [
+      "note.sa2.ni05-kushtha-nidana"
+     ]
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.nidana.06",
+     "sa": "शोषनिदान",
+     "iast": "Śoṣanidāna",
+     "notes": [
+      "note.sa2.ni06-shosha-nidana"
+     ]
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.nidana.07",
+     "sa": "उन्मादनिदान",
+     "iast": "Unmādanidāna",
+     "notes": [
+      "note.sa2.ni07-unmada-nidana"
+     ]
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.nidana.08",
+     "sa": "अपस्मारनिदान",
+     "iast": "Apasmāranidāna",
+     "notes": [
+      "note.sa2.ni08-apasmara-nidana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vimanasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "विमानस्थान",
+    "en": "Vimānasthāna"
+   },
+   "gloss": {
+    "en": "Specific measures",
+    "hi": "विशिष्ट ज्ञान"
+   },
+   "intro": {
+    "en": "Specific knowledge: rasa and diet, the three parts of the stomach, epidemics (janapadodhvaṃsa), srotas, and the methods of examining the patient and of debate.",
+    "hi": "विशिष्ट ज्ञान: रस और आहार, कुक्षि के तीन भाग, जनपदोद्ध्वंस, स्रोतस् तथा रोगी-परीक्षा और वाद-विधि।"
+   },
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.vimana.01",
+     "sa": "रसविमान",
+     "iast": "Rasavimāna",
+     "notes": [
+      "note.sa2.vi01-rasa-vimana"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.vimana.02",
+     "sa": "त्रिविधकुक्षीयविमान",
+     "iast": "Trividhakukṣīyavimāna",
+     "notes": [
+      "note.sa2.vi02-trividha-kukshiya"
+     ]
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.vimana.03",
+     "sa": "जनपदोद्ध्वंसनीयविमान",
+     "iast": "Janapadoddhvaṃsanīyavimāna",
+     "notes": [
+      "note.sa2.vi03-janapadodhvamsaniya"
+     ]
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.vimana.04",
+     "sa": "त्रिविधरोगविशेषविज्ञानीयविमान",
+     "iast": "Trividharogaviśeṣavijñānīyavimāna",
+     "notes": [
+      "note.sa2.vi04-trividha-roga-vishesha-vijnaniya"
+     ]
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.vimana.05",
+     "sa": "स्रोतोविमान",
+     "iast": "Srotovimāna",
+     "notes": [
+      "note.sa2.vi05-sroto-vimana"
+     ]
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.vimana.06",
+     "sa": "रोगानीकविमान",
+     "iast": "Rogānīkavimāna",
+     "notes": [
+      "note.sa2.vi06-roganika-vimana"
+     ]
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.vimana.07",
+     "sa": "व्याधितरूपीयविमान",
+     "iast": "Vyādhitarūpīyavimāna",
+     "notes": [
+      "note.sa2.vi07-vyadhita-rupiya"
+     ]
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.vimana.08",
+     "sa": "रोगभिषग्जितीयविमान",
+     "iast": "Rogabhiṣagjitīyavimāna",
+     "notes": [
+      "note.sa2.vi08-rogabhishagjitiya"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sharirasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "शारीरस्थान",
+    "en": "Śārīrasthāna"
+   },
+   "gloss": {
+    "en": "Body and person",
+    "hi": "शरीर और पुरुष"
+   },
+   "intro": {
+    "en": "The person (puruṣa) and its constituents, embryology from conception to birth, body counts, and care of the pregnant woman and newborn.",
+    "hi": "पुरुष और उसके घटक, गर्भाधान से जन्म तक गर्भ-विकास, शरीर-संख्या तथा गर्भिणी और नवजात की परिचर्या।"
+   },
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.sharira.01",
+     "sa": "कतिधापुरुषीय",
+     "iast": "Katidhāpuruṣīya",
+     "notes": [
+      "note.sa2.sha01-katidhapurushiya-purusha-chaturvimshati-tattva"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.sharira.02",
+     "sa": "अतुल्यगोत्रीय",
+     "iast": "Atulyagotrīya",
+     "notes": [
+      "note.sa2.sha02-atulyagotriya-shukra-garbha-vikriti"
+     ]
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.sharira.03",
+     "sa": "खुड्डिकागर्भावक्रान्ति",
+     "iast": "Khuḍḍikāgarbhāvakrānti",
+     "notes": [
+      "note.sa2.sha03-khuddika-garbhavakranti-shad-garbhakara-bhava"
+     ]
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.sharira.04",
+     "sa": "महतीगर्भावक्रान्ति",
+     "iast": "Mahatīgarbhāvakrānti",
+     "notes": [
+      "note.sa2.sha04-mahati-garbhavakranti-masanumasika-vriddhi-sattva"
+     ]
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.sharira.05",
+     "sa": "पुरुषविचय",
+     "iast": "Puruṣavicaya",
+     "notes": [
+      "note.sa2.sha05-purushavichaya-loka-purusha-samya-moksha"
+     ]
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.sharira.06",
+     "sa": "शरीरविचय",
+     "iast": "Śarīravicaya",
+     "notes": [
+      "note.sa2.sha06-shariravichaya-sharira-dhatu-samya-garbha-poshana"
+     ]
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.sharira.07",
+     "sa": "शरीरसंख्या",
+     "iast": "Śarīrasaṃkhyā",
+     "notes": [
+      "note.sa2.sha07-sharirasankhya-tvak-asthi-pranayatana-anjali-pramana"
+     ]
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.sharira.08",
+     "sa": "जातिसूत्रीय",
+     "iast": "Jātisūtrīya",
+     "notes": [
+      "note.sa2.sha08-jatisutriya-garbhadhana-garbhini-paricharya-jatakarma"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indriyasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "इन्द्रियस्थान",
+    "en": "Indriyasthāna"
+   },
+   "gloss": {
+    "en": "Prognosis",
+    "hi": "अरिष्ट"
+   },
+   "intro": {
+    "en": "Fatal signs (ariṣṭa lakṣaṇa) seen in complexion, voice, smell, touch, the senses and dreams, used to judge prognosis.",
+    "hi": "वर्ण, स्वर, गन्ध, स्पर्श, इन्द्रिय और स्वप्न में दिखने वाले अरिष्ट लक्षण, जिनसे साध्यासाध्यता जानी जाती है।"
+   },
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.indriya.01",
+     "sa": "वर्णस्वरीय",
+     "iast": "Varṇasvarīya",
+     "notes": [
+      "note.sa2.in01-varnasvariya-prakriti-vikriti-varna-svara"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.indriya.02",
+     "sa": "पुष्पितक",
+     "iast": "Puṣpitaka",
+     "notes": [
+      "note.sa2.in02-pushpitaka-arishta-gandha-rasa"
+     ]
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.indriya.03",
+     "sa": "परिमर्शनीय",
+     "iast": "Parimarśanīya",
+     "notes": [
+      "note.sa2.in03-parimarshaniya-sparsha-arishta"
+     ]
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.indriya.04",
+     "sa": "इन्द्रियानीक",
+     "iast": "Indriyānīka",
+     "notes": [
+      "note.sa2.in04-indriyanika-indriya-arishta"
+     ]
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.indriya.05",
+     "sa": "पूर्वरूपीय",
+     "iast": "Pūrvarūpīya",
+     "notes": [
+      "note.sa2.in05-purvarupiya-asadhya-purvarupa-svapna"
+     ]
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.indriya.06",
+     "sa": "कतमानिशरीरीय",
+     "iast": "Katamāniśarīrīya",
+     "notes": [
+      "note.sa2.in06-katamanishaririya-asadhya-rogi-lakshana"
+     ]
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.indriya.07",
+     "sa": "पन्नरूपीय",
+     "iast": "Pannarūpīya",
+     "notes": [
+      "note.sa2.in07-pannarupiya-chaya-prabha-arishta"
+     ]
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.indriya.08",
+     "sa": "अवाक्शिरसीय",
+     "iast": "Avākśirasīya",
+     "notes": [
+      "note.sa2.in08-avakshirasiya-pratichhaya-mukha-chesta-arishta"
+     ]
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "charaka.indriya.09",
+     "sa": "यस्यश्यावनिमित्तीय",
+     "iast": "Yasyaśyāvanimittīya",
+     "notes": [
+      "note.sa2.in09-yasyashyavanimittiya-roga-arishta"
+     ]
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "charaka.indriya.10",
+     "sa": "सद्योमरणीय",
+     "iast": "Sadyomaraṇīya",
+     "notes": [
+      "note.sa2.in10-sadyomaraniya-sadyo-marana-lakshana"
+     ]
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "charaka.indriya.11",
+     "sa": "अणुज्योतीय",
+     "iast": "Aṇujyotīya",
+     "notes": [
+      "note.sa2.in11-anujyotiya-kala-maryada-arishta-paribhasha"
+     ]
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "charaka.indriya.12",
+     "sa": "गोमयचूर्णीय",
+     "iast": "Gomayacūrṇīya",
+     "notes": [
+      "note.sa2.in12-gomayachurniya-duta-shakuna-arogya-lakshana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chikitsasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "चिकित्सास्थान",
+    "en": "Cikitsāsthāna"
+   },
+   "gloss": {
+    "en": "Treatment",
+    "hi": "चिकित्सा"
+   },
+   "intro": {
+    "en": "Treatment of diseases, opening with Rasāyana and Vājīkaraṇa. Dṛḍhabala supplied 17 of its 30 chapters.",
+    "hi": "रोगों की चिकित्सा, रसायन और वाजीकरण से आरम्भ। इसके 30 में से 17 अध्याय दृढबल ने पूरे किए।"
+   },
+   "count": 30,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.chikitsa.01",
+     "sa": "रसायन",
+     "iast": "Rasāyana"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.chikitsa.02",
+     "sa": "वाजीकरण",
+     "iast": "Vājīkaraṇa"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.chikitsa.03",
+     "sa": "ज्वरचिकित्सित",
+     "iast": "Jvaracikitsita"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.chikitsa.04",
+     "sa": "रक्तपित्तचिकित्सित",
+     "iast": "Raktapittacikitsita"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.chikitsa.05",
+     "sa": "गुल्मचिकित्सित",
+     "iast": "Gulmacikitsita"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.chikitsa.06",
+     "sa": "प्रमेहचिकित्सित",
+     "iast": "Pramehacikitsita"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.chikitsa.07",
+     "sa": "कुष्ठचिकित्सित",
+     "iast": "Kuṣṭhacikitsita"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.chikitsa.08",
+     "sa": "राजयक्ष्मचिकित्सित",
+     "iast": "Rājayakṣmacikitsita"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "charaka.chikitsa.09",
+     "sa": "उन्मादचिकित्सित",
+     "iast": "Unmādacikitsita"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "charaka.chikitsa.10",
+     "sa": "अपस्मारचिकित्सित",
+     "iast": "Apasmāracikitsita"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "charaka.chikitsa.11",
+     "sa": "क्षतक्षीणचिकित्सित",
+     "iast": "Kṣatakṣīṇacikitsita"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "charaka.chikitsa.12",
+     "sa": "श्वयथुचिकित्सित",
+     "iast": "Śvayathucikitsita"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "charaka.chikitsa.13",
+     "sa": "उदरचिकित्सित",
+     "iast": "Udaracikitsita"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "charaka.chikitsa.14",
+     "sa": "अर्शश्चिकित्सित",
+     "iast": "Arśaścikitsita"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "charaka.chikitsa.15",
+     "sa": "ग्रहणीचिकित्सित",
+     "iast": "Grahaṇīcikitsita"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "charaka.chikitsa.16",
+     "sa": "पाण्डुरोगचिकित्सित",
+     "iast": "Pāṇḍurogacikitsita"
+    },
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "charaka.chikitsa.17",
+     "sa": "हिक्काश्वासचिकित्सित",
+     "iast": "Hikkāśvāsacikitsita"
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "charaka.chikitsa.18",
+     "sa": "कासचिकित्सित",
+     "iast": "Kāsacikitsita"
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "charaka.chikitsa.19",
+     "sa": "अतिसारचिकित्सित",
+     "iast": "Atisāracikitsita"
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "charaka.chikitsa.20",
+     "sa": "छर्दिचिकित्सित",
+     "iast": "Chardicikitsita"
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "charaka.chikitsa.21",
+     "sa": "विसर्पचिकित्सित",
+     "iast": "Visarpacikitsita"
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "charaka.chikitsa.22",
+     "sa": "तृष्णाचिकित्सित",
+     "iast": "Tṛṣṇācikitsita"
+    },
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "charaka.chikitsa.23",
+     "sa": "विषचिकित्सित",
+     "iast": "Viṣacikitsita"
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "charaka.chikitsa.24",
+     "sa": "मदात्ययचिकित्सित",
+     "iast": "Madātyayacikitsita"
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "charaka.chikitsa.25",
+     "sa": "द्विव्रणीयचिकित्सित",
+     "iast": "Dvivraṇīyacikitsita"
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "charaka.chikitsa.26",
+     "sa": "त्रिमर्मीयचिकित्सित",
+     "iast": "Trimarmīyacikitsita"
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "charaka.chikitsa.27",
+     "sa": "ऊरुस्तम्भचिकित्सित",
+     "iast": "Ūrustambhacikitsita"
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "charaka.chikitsa.28",
+     "sa": "वातव्याधिचिकित्सित",
+     "iast": "Vātavyādhicikitsita"
+    },
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "charaka.chikitsa.29",
+     "sa": "वातशोणितचिकित्सित",
+     "iast": "Vātaśoṇitacikitsita"
+    },
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "charaka.chikitsa.30",
+     "sa": "योनिव्यापच्चिकित्सित",
+     "iast": "Yonivyāpaccikitsita"
+    }
+   ]
+  },
+  {
+   "id": "kalpasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "कल्पस्थान",
+    "en": "Kalpasthāna"
+   },
+   "gloss": {
+    "en": "Pharmaceutics of śodhana drugs",
+    "hi": "शोधन द्रव्य कल्पना"
+   },
+   "intro": {
+    "en": "Preparations of emetic and purgative drugs, beginning with madanaphala — the pharmacy of śodhana.",
+    "hi": "वमन और विरेचन द्रव्यों की कल्पनाएँ, मदनफल से आरम्भ — शोधन की भैषज्य-कल्पना।"
+   },
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.kalpa.01",
+     "sa": "मदनकल्प",
+     "iast": "Madanakalpa"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.kalpa.02",
+     "sa": "जीमूतककल्प",
+     "iast": "Jīmūtakakalpa"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.kalpa.03",
+     "sa": "इक्ष्वाकुकल्प",
+     "iast": "Ikṣvākukalpa"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.kalpa.04",
+     "sa": "धामार्गवकल्प",
+     "iast": "Dhāmārgavakalpa"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.kalpa.05",
+     "sa": "वत्सककल्प",
+     "iast": "Vatsakakalpa"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.kalpa.06",
+     "sa": "कृतवेधनकल्प",
+     "iast": "Kṛtavedhanakalpa"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.kalpa.07",
+     "sa": "श्यामात्रिवृत्कल्प",
+     "iast": "Śyāmātrivṛtkalpa"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.kalpa.08",
+     "sa": "चतुरङ्गुलकल्प",
+     "iast": "Caturaṅgulakalpa"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "charaka.kalpa.09",
+     "sa": "तिल्वककल्प",
+     "iast": "Tilvakakalpa"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "charaka.kalpa.10",
+     "sa": "सुधाकल्प",
+     "iast": "Sudhākalpa"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "charaka.kalpa.11",
+     "sa": "सप्तलाशङ्खिनीकल्प",
+     "iast": "Saptalāśaṅkhinīkalpa"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "charaka.kalpa.12",
+     "sa": "दन्तीद्रवन्तीकल्प",
+     "iast": "Dantīdravantīkalpa"
+    }
+   ]
+  },
+  {
+   "id": "siddhisthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "सिद्धिस्थान",
+    "en": "Siddhisthāna"
+   },
+   "gloss": {
+    "en": "Pañcakarma",
+    "hi": "पञ्चकर्म"
+   },
+   "intro": {
+    "en": "Correct use of pañcakarma, especially basti, with the complications of each procedure and their management.",
+    "hi": "पञ्चकर्म, विशेषतः बस्ति, का सम्यक् प्रयोग तथा प्रत्येक कर्म की व्यापत् और उनकी चिकित्सा।"
+   },
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "charaka.siddhi.01",
+     "sa": "कल्पनासिद्धि",
+     "iast": "Kalpanāsiddhi"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "charaka.siddhi.02",
+     "sa": "पञ्चकर्मीयसिद्धि",
+     "iast": "Pañcakarmīyasiddhi"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "charaka.siddhi.03",
+     "sa": "बस्तिसूत्रीयसिद्धि",
+     "iast": "Bastisūtrīyasiddhi"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "charaka.siddhi.04",
+     "sa": "स्नेहव्यापत्सिद्धि",
+     "iast": "Snehavyāpatsiddhi"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "charaka.siddhi.05",
+     "sa": "नेत्रबस्तिव्यापत्सिद्धि",
+     "iast": "Netrabastivyāpatsiddhi"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "charaka.siddhi.06",
+     "sa": "वमनविरेचनव्यापत्सिद्धि",
+     "iast": "Vamanavirecanavyāpatsiddhi"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "charaka.siddhi.07",
+     "sa": "बस्तिव्यापत्सिद्धि",
+     "iast": "Bastivyāpatsiddhi"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "charaka.siddhi.08",
+     "sa": "प्रासृतयोगीयसिद्धि",
+     "iast": "Prāsṛtayogīyasiddhi"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "charaka.siddhi.09",
+     "sa": "त्रिमर्मीयसिद्धि",
+     "iast": "Trimarmīyasiddhi"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "charaka.siddhi.10",
+     "sa": "बस्तिसिद्धि",
+     "iast": "Bastisiddhi"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "charaka.siddhi.11",
+     "sa": "फलमात्रासिद्धि",
+     "iast": "Phalamātrāsiddhi"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "charaka.siddhi.12",
+     "sa": "उत्तरबस्तिसिद्धि",
+     "iast": "Uttarabastisiddhi"
+    }
+   ]
+  }
+ ]
+}

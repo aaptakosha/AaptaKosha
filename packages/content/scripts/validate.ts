@@ -8,6 +8,8 @@
  *     curriculum links, daily shloka set, chapter_ref, samhita_ref, provenance_path).
  *  6. src/generated/loaders.ts is up to date with the registry.
  *  7. Sanskrit/Hindi fields are non-empty; every MCQ has an explanation; scraped web text and English-in-Hindi fields are errors.
+ *  9. text structures (structure/<text>.json): schema, declared chapter counts, unique slugs/ids, every registry
+ *     samhita chapter listed with the same text and number, chapter notes resolve, chapter-links.json up to date.
  *  8. study-note images: every `![caption](/notes/img/name.svg)` line resolves to
  *     apps/web/public/notes/img/name.svg and its PNG twin name.png (used by the mobile app);
  *     any other line starting with `![` is an error (unsupported image syntax).
@@ -22,11 +24,14 @@ import {
   imageSources,
   pngTwin,
   linkedContentIds,
+  SamhitaStructure,
+  structureIssues,
   verseTierIssues,
   type AnyContent,
   type Curriculum,
 } from "@aaptakosha/core";
 import { renderLoaders } from "./generate-loaders";
+import { renderChapterLinks } from "./generate-chapter-links";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
@@ -286,6 +291,47 @@ const expectedLoaders = renderLoaders(registry.entries);
 const loadersPath = join(root, "src/generated/loaders.ts");
 if (!existsSync(loadersPath) || readFileSync(loadersPath, "utf8") !== expectedLoaders)
   err("src/generated/loaders.ts is out of date — run `pnpm content:generate`");
+
+// 9. text structures
+{
+  const structDir = join(root, "structure");
+  const placed = new Map<string, string>();
+  let total = 0;
+  let written = 0;
+  for (const f of readdirSync(structDir).filter((x) => x.endsWith(".json")).sort()) {
+    const parsed = SamhitaStructure.safeParse(JSON.parse(readFileSync(join(structDir, f), "utf8")));
+    if (!parsed.success) {
+      err(`structure/${f}: ${parsed.error.issues.slice(0, 5).map((i) => `${i.path.join(".")}: ${i.message}`).join("; ")}`);
+      continue;
+    }
+    const t = parsed.data;
+    if (`${t.text_id}.json` !== f) err(`structure/${f}: text_id ${t.text_id} does not match the file name`);
+    for (const m of structureIssues(t)) err(`structure: ${m}`);
+    for (const d of t.divisions)
+      for (const c of d.chapters) {
+        total++;
+        placed.set(c.id, `${t.text_id}/${d.id}`);
+        const reg = registry.entries.find((e) => e.content_id === c.id);
+        if (reg) {
+          written++;
+          if (reg.kind !== "samhita_chapter") err(`structure ${c.id}: registry kind is ${reg.kind}`);
+          if (reg.text_id !== t.text_id) err(`structure ${c.id}: registry text_id ${reg.text_id} ≠ ${t.text_id}`);
+          if (reg.chapter_no !== c.no) err(`structure ${c.id}: registry chapter_no ${reg.chapter_no} ≠ ${c.no}`);
+        }
+        for (const n of c.notes ?? []) {
+          const ne = registry.entries.find((e) => e.content_id === n);
+          if (!ne) err(`structure ${c.id}: note ${n} not in registry`);
+          else if (!["study_note", "study_module", "curriculum_chapter"].includes(ne.kind)) err(`structure ${c.id}: ${n} is a ${ne.kind}, not a note`);
+        }
+      }
+  }
+  for (const e of registry.entries)
+    if (e.kind === "samhita_chapter" && !placed.has(e.content_id)) err(`${e.content_id}: samhita chapter missing from structure/${e.text_id}.json`);
+  const linksPath = join(root, "src/generated/chapter-links.json");
+  if (!existsSync(linksPath) || readFileSync(linksPath, "utf8") !== renderChapterLinks())
+    err("src/generated/chapter-links.json is out of date — run `pnpm content:generate`");
+  console.log(`text structure: ${total} chapters, ${written} written`);
+}
 
 const counts = registry.entries.reduce<Record<string, number>>((a, e) => ((a[e.kind] = (a[e.kind] ?? 0) + 1), a), {});
 console.log(`registry: ${registry.entries.length} entries`, counts);

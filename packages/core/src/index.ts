@@ -20,3 +20,4 @@ export * from "./auth-url";
 export * from "./account";
 export * from "./explore";
 export * from "./review";
+export * from "./samhita-structure";

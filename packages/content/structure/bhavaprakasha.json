@@ -1,0 +1,1005 @@
+{
+ "text_id": "bhavaprakasha",
+ "order": 6,
+ "title": {
+  "sa": "भावप्रकाशः",
+  "en": "Bhavaprakasha"
+ },
+ "tagline": {
+  "en": "Nighaṇṭu and treatment",
+  "hi": "निघण्टु और चिकित्सा"
+ },
+ "review_status": "ai_drafted",
+ "intro": {
+  "lineage": [
+   {
+    "sa": "लटकन मिश्र",
+    "en": "Laṭakana Miśra",
+    "role": {
+     "en": "father",
+     "hi": "पिता"
+    }
+   },
+   {
+    "sa": "भावमिश्र",
+    "en": "Bhāvamiśra",
+    "role": {
+     "en": "author",
+     "hi": "रचयिता"
+    }
+   }
+  ],
+  "period": {
+   "en": "16th century CE.",
+   "hi": "ईसा की सोलहवीं शताब्दी।"
+  },
+  "structure": {
+   "en": "3 khaṇḍas. Pūrva: 7 prakaraṇas — the 6th (Miśra-prakaraṇa) holds the Nighaṇṭu of 23 vargas. Madhya: 71 adhikāras on treatment. Uttara: Vājīkaraṇa and Rasāyana (adhikāras 72–73).",
+   "hi": "3 खण्ड। पूर्व: 7 प्रकरण — छठे (मिश्रप्रकरण) में 23 वर्गों का निघण्टु। मध्य: चिकित्सा के 71 अधिकार। उत्तर: वाजीकरण और रसायन (अधिकार 72–73)।"
+  },
+  "importance": {
+   "en": "One of the Laghutrayī. Its Nighaṇṭu remains the standard dravyaguṇa reference, and it records drugs and diseases new in its time.",
+   "hi": "लघुत्रयी का ग्रन्थ। इसका निघण्टु आज भी द्रव्यगुण का मानक सन्दर्भ है, और इसमें अपने समय के नये द्रव्य और रोग वर्णित हैं।"
+  },
+  "commentaries": [
+   {
+    "name": {
+     "sa": "विद्योतिनी (हिन्दी)",
+     "en": "Vidyotinī (Hindi)"
+    },
+    "author": {
+     "en": "Brahmaśaṅkara Miśra",
+     "hi": "ब्रह्मशङ्कर मिश्र"
+    }
+   },
+   {
+    "name": {
+     "sa": "भावप्रकाशनिघण्टु व्याख्या",
+     "en": "Nighaṇṭu commentary"
+    },
+    "author": {
+     "en": "K. C. Chunekar (ed. G. S. Pandey)",
+     "hi": "कृष्णचन्द्र चुनेकर (सं. गङ्गासहाय पाण्डेय)"
+    }
+   }
+  ],
+  "exam_points": [
+   {
+    "en": "First classical description of phiraṅga roga (syphilis) and use of copacīnī.",
+    "hi": "फिरङ्ग रोग का प्रथम शास्त्रीय वर्णन और चोपचीनी का प्रयोग।"
+   },
+   {
+    "en": "Nighaṇṭu: 23 vargas, opening with Harītakyādi varga.",
+    "hi": "निघण्टु: 23 वर्ग, हरीतक्यादि वर्ग से आरम्भ।"
+   },
+   {
+    "en": "Madhya khaṇḍa: 71 adhikāras; Uttara khaṇḍa: Vājīkaraṇa, Rasāyana.",
+    "hi": "मध्यखण्ड: 71 अधिकार; उत्तरखण्ड: वाजीकरण, रसायन।"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "id": "purva",
+   "kind": "khanda",
+   "title": {
+    "sa": "पूर्वखण्ड",
+    "en": "Pūrva Khaṇḍa"
+   },
+   "gloss": {
+    "en": "Foundations and Nighaṇṭu",
+    "hi": "मूल विषय और निघण्टु"
+   },
+   "intro": {
+    "en": "Origin of Āyurveda, creation, embryology, childhood, daily regimen, the Miśra-prakaraṇa with the Nighaṇṭu of 23 vargas, and the Paribhāṣā-prakaraṇa on measures, pharmacy and examination.",
+    "hi": "आयुर्वेद-अवतरण, सृष्टि, गर्भ, बाल, दिनचर्या, 23 वर्गों के निघण्टु सहित मिश्रप्रकरण, और मान, भैषज्य तथा रोगी-परीक्षा पर परिभाषादिप्रकरण।"
+   },
+   "count": 30,
+   "groups": [
+    {
+     "title": {
+      "sa": "प्रकरण १–५",
+      "en": "Prakaraṇas 1–5"
+     },
+     "gloss": {
+      "en": "Prakaraṇas 1–5",
+      "hi": "प्रकरण 1–5"
+     },
+     "from": 1,
+     "to": 5
+    },
+    {
+     "title": {
+      "sa": "मिश्रप्रकरण · भावप्रकाशनिघण्टु",
+      "en": "Miśra-prakaraṇa · Bhāvaprakāśa Nighaṇṭu"
+     },
+     "gloss": {
+      "en": "Miśra-prakaraṇa · Bhāvaprakāśa Nighaṇṭu",
+      "hi": "मिश्रप्रकरण · भावप्रकाश निघण्टु"
+     },
+     "from": 6,
+     "to": 29
+    },
+    {
+     "title": {
+      "sa": "परिभाषादिप्रकरण",
+      "en": "Paribhāṣādi-prakaraṇa"
+     },
+     "gloss": {
+      "en": "Paribhāṣādi-prakaraṇa",
+      "hi": "परिभाषादि प्रकरण"
+     },
+     "from": 30,
+     "to": 30
+    }
+   ],
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "bhavaprakasha.purva.01",
+     "sa": "आयुर्वेदप्रवक्तृप्रादुर्भावप्रकरण",
+     "iast": "Āyurvedapravaktṛprādurbhāvaprakaraṇa"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "bhavaprakasha.purva.02",
+     "sa": "सृष्टिप्रकरण",
+     "iast": "Sṛṣṭiprakaraṇa"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "bhavaprakasha.purva.03",
+     "sa": "गर्भप्रकरण",
+     "iast": "Garbhaprakaraṇa"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "bhavaprakasha.purva.04",
+     "sa": "बालप्रकरण",
+     "iast": "Bālaprakaraṇa"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "bhavaprakasha.purva.05",
+     "sa": "दिनचर्यादिप्रकरण",
+     "iast": "Dinacaryādiprakaraṇa"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "bhavaprakasha.purva.06",
+     "sa": "मिश्रप्रकरण (मिश्रवर्ग)",
+     "iast": "Miśraprakaraṇa (Miśravarga)"
+    },
+    {
+     "no": 1,
+     "label": "6.1",
+     "slug": "nighantu-1",
+     "id": "bhavaprakasha.nighantu.01",
+     "sa": "हरीतक्यादिवर्ग",
+     "iast": "Harītakyādivarga",
+     "notes": [
+      "note.dg.bp-01-bhavaprakasha-nighantu-parichaya"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "6.2",
+     "slug": "nighantu-2",
+     "id": "bhavaprakasha.nighantu.02",
+     "sa": "कर्पूरादिवर्ग",
+     "iast": "Karpūrādivarga"
+    },
+    {
+     "no": 3,
+     "label": "6.3",
+     "slug": "nighantu-3",
+     "id": "bhavaprakasha.nighantu.03",
+     "sa": "गुडूच्यादिवर्ग",
+     "iast": "Guḍūcyādivarga"
+    },
+    {
+     "no": 4,
+     "label": "6.4",
+     "slug": "nighantu-4",
+     "id": "bhavaprakasha.nighantu.04",
+     "sa": "पुष्पवर्ग",
+     "iast": "Puṣpavarga"
+    },
+    {
+     "no": 5,
+     "label": "6.5",
+     "slug": "nighantu-5",
+     "id": "bhavaprakasha.nighantu.05",
+     "sa": "वटादिवर्ग",
+     "iast": "Vaṭādivarga"
+    },
+    {
+     "no": 6,
+     "label": "6.6",
+     "slug": "nighantu-6",
+     "id": "bhavaprakasha.nighantu.06",
+     "sa": "आम्रादिफलवर्ग",
+     "iast": "Āmrādiphalavarga"
+    },
+    {
+     "no": 7,
+     "label": "6.7",
+     "slug": "nighantu-7",
+     "id": "bhavaprakasha.nighantu.07",
+     "sa": "धात्वादिवर्ग",
+     "iast": "Dhātvādivarga"
+    },
+    {
+     "no": 8,
+     "label": "6.8",
+     "slug": "nighantu-8",
+     "id": "bhavaprakasha.nighantu.08",
+     "sa": "धान्यवर्ग",
+     "iast": "Dhānyavarga"
+    },
+    {
+     "no": 9,
+     "label": "6.9",
+     "slug": "nighantu-9",
+     "id": "bhavaprakasha.nighantu.09",
+     "sa": "शाकवर्ग",
+     "iast": "Śākavarga"
+    },
+    {
+     "no": 10,
+     "label": "6.10",
+     "slug": "nighantu-10",
+     "id": "bhavaprakasha.nighantu.10",
+     "sa": "मांसवर्ग",
+     "iast": "Māṃsavarga"
+    },
+    {
+     "no": 11,
+     "label": "6.11",
+     "slug": "nighantu-11",
+     "id": "bhavaprakasha.nighantu.11",
+     "sa": "कृतान्नवर्ग",
+     "iast": "Kṛtānnavarga"
+    },
+    {
+     "no": 12,
+     "label": "6.12",
+     "slug": "nighantu-12",
+     "id": "bhavaprakasha.nighantu.12",
+     "sa": "वारिवर्ग",
+     "iast": "Vārivarga"
+    },
+    {
+     "no": 13,
+     "label": "6.13",
+     "slug": "nighantu-13",
+     "id": "bhavaprakasha.nighantu.13",
+     "sa": "दुग्धवर्ग",
+     "iast": "Dugdhavarga"
+    },
+    {
+     "no": 14,
+     "label": "6.14",
+     "slug": "nighantu-14",
+     "id": "bhavaprakasha.nighantu.14",
+     "sa": "दधिवर्ग",
+     "iast": "Dadhivarga"
+    },
+    {
+     "no": 15,
+     "label": "6.15",
+     "slug": "nighantu-15",
+     "id": "bhavaprakasha.nighantu.15",
+     "sa": "तक्रवर्ग",
+     "iast": "Takravarga"
+    },
+    {
+     "no": 16,
+     "label": "6.16",
+     "slug": "nighantu-16",
+     "id": "bhavaprakasha.nighantu.16",
+     "sa": "नवनीतवर्ग",
+     "iast": "Navanītavarga"
+    },
+    {
+     "no": 17,
+     "label": "6.17",
+     "slug": "nighantu-17",
+     "id": "bhavaprakasha.nighantu.17",
+     "sa": "घृतवर्ग",
+     "iast": "Ghṛtavarga"
+    },
+    {
+     "no": 18,
+     "label": "6.18",
+     "slug": "nighantu-18",
+     "id": "bhavaprakasha.nighantu.18",
+     "sa": "मूत्रवर्ग",
+     "iast": "Mūtravarga"
+    },
+    {
+     "no": 19,
+     "label": "6.19",
+     "slug": "nighantu-19",
+     "id": "bhavaprakasha.nighantu.19",
+     "sa": "तैलवर्ग",
+     "iast": "Tailavarga"
+    },
+    {
+     "no": 20,
+     "label": "6.20",
+     "slug": "nighantu-20",
+     "id": "bhavaprakasha.nighantu.20",
+     "sa": "सन्धानवर्ग",
+     "iast": "Sandhānavarga"
+    },
+    {
+     "no": 21,
+     "label": "6.21",
+     "slug": "nighantu-21",
+     "id": "bhavaprakasha.nighantu.21",
+     "sa": "मधुवर्ग",
+     "iast": "Madhuvarga"
+    },
+    {
+     "no": 22,
+     "label": "6.22",
+     "slug": "nighantu-22",
+     "id": "bhavaprakasha.nighantu.22",
+     "sa": "इक्षुवर्ग",
+     "iast": "Ikṣuvarga"
+    },
+    {
+     "no": 23,
+     "label": "6.23",
+     "slug": "nighantu-23",
+     "id": "bhavaprakasha.nighantu.23",
+     "sa": "अनेकार्थनामवर्ग",
+     "iast": "Anekārthanāmavarga"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "bhavaprakasha.purva.07",
+     "sa": "परिभाषादिप्रकरण",
+     "iast": "Paribhāṣādiprakaraṇa"
+    }
+   ]
+  },
+  {
+   "id": "madhya",
+   "kind": "khanda",
+   "title": {
+    "sa": "मध्यखण्ड",
+    "en": "Madhya Khaṇḍa"
+   },
+   "gloss": {
+    "en": "Treatment",
+    "hi": "चिकित्सा"
+   },
+   "intro": {
+    "en": "71 adhikāras, each giving the nidāna and treatment of a disease, from jvara to bālaroga — including phiraṅga.",
+    "hi": "71 अधिकार, प्रत्येक में एक रोग का निदान और चिकित्सा, ज्वर से बालरोग तक — फिरङ्ग सहित।"
+   },
+   "count": 71,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "bhavaprakasha.madhya.01",
+     "sa": "ज्वराधिकार",
+     "iast": "Jvarādhikāra"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "bhavaprakasha.madhya.02",
+     "sa": "अतिसाराधिकार",
+     "iast": "Atisārādhikāra"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "bhavaprakasha.madhya.03",
+     "sa": "ज्वरातिसाराधिकार",
+     "iast": "Jvarātisārādhikāra"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "bhavaprakasha.madhya.04",
+     "sa": "ग्रहणीरोगाधिकार",
+     "iast": "Grahaṇīrogādhikāra"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "bhavaprakasha.madhya.05",
+     "sa": "अर्शोऽधिकार",
+     "iast": "Arśo'dhikāra"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "bhavaprakasha.madhya.06",
+     "sa": "जठराग्निविकाराधिकार",
+     "iast": "Jaṭharāgnivikārādhikāra"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "bhavaprakasha.madhya.07",
+     "sa": "कृमिरोगाधिकार",
+     "iast": "Kṛmirogādhikāra"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "bhavaprakasha.madhya.08",
+     "sa": "पाण्डुरोगकामलाहलीमकाधिकार",
+     "iast": "Pāṇḍurogakāmalāhalīmakādhikāra"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "bhavaprakasha.madhya.09",
+     "sa": "रक्तपित्ताधिकार",
+     "iast": "Raktapittādhikāra"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "bhavaprakasha.madhya.10",
+     "sa": "अम्लपित्ताधिकार",
+     "iast": "Amlapittādhikāra"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "bhavaprakasha.madhya.11",
+     "sa": "राजयक्ष्माधिकार",
+     "iast": "Rājayakṣmādhikāra"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "bhavaprakasha.madhya.12",
+     "sa": "कासाधिकार",
+     "iast": "Kāsādhikāra"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "bhavaprakasha.madhya.13",
+     "sa": "हिक्काधिकार",
+     "iast": "Hikkādhikāra"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "bhavaprakasha.madhya.14",
+     "sa": "श्वासाधिकार",
+     "iast": "Śvāsādhikāra"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "bhavaprakasha.madhya.15",
+     "sa": "स्वरभेदाधिकार",
+     "iast": "Svarabhedādhikāra"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "bhavaprakasha.madhya.16",
+     "sa": "अरोचकाधिकार",
+     "iast": "Arocakādhikāra"
+    },
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "bhavaprakasha.madhya.17",
+     "sa": "छर्द्यधिकार",
+     "iast": "Chardyadhikāra"
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "bhavaprakasha.madhya.18",
+     "sa": "तृष्णाधिकार",
+     "iast": "Tṛṣṇādhikāra"
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "bhavaprakasha.madhya.19",
+     "sa": "मूर्च्छाभ्रमनिद्रातन्द्रासंन्यासाधिकार",
+     "iast": "Mūrcchābhramanidrātandrāsaṃnyāsādhikāra"
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "bhavaprakasha.madhya.20",
+     "sa": "मदात्ययाधिकार",
+     "iast": "Madātyayādhikāra"
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "bhavaprakasha.madhya.21",
+     "sa": "दाहाधिकार",
+     "iast": "Dāhādhikāra"
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "bhavaprakasha.madhya.22",
+     "sa": "उन्मादाधिकार",
+     "iast": "Unmādādhikāra"
+    },
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "bhavaprakasha.madhya.23",
+     "sa": "अपस्माराधिकार",
+     "iast": "Apasmārādhikāra"
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "bhavaprakasha.madhya.24",
+     "sa": "वातव्याध्यधिकार",
+     "iast": "Vātavyādhyadhikāra"
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "bhavaprakasha.madhya.25",
+     "sa": "ऊरुस्तम्भाधिकार",
+     "iast": "Ūrustambhādhikāra"
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "bhavaprakasha.madhya.26",
+     "sa": "आमवाताधिकार",
+     "iast": "Āmavātādhikāra"
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "bhavaprakasha.madhya.27",
+     "sa": "पित्तव्याध्यधिकार",
+     "iast": "Pittavyādhyadhikāra"
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "bhavaprakasha.madhya.28",
+     "sa": "श्लेष्मव्याध्यधिकार",
+     "iast": "Śleṣmavyādhyadhikāra"
+    },
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "bhavaprakasha.madhya.29",
+     "sa": "वातरक्ताधिकार",
+     "iast": "Vātaraktādhikāra"
+    },
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "bhavaprakasha.madhya.30",
+     "sa": "शूलाधिकार",
+     "iast": "Śūlādhikāra"
+    },
+    {
+     "no": 31,
+     "label": "31",
+     "slug": "31",
+     "id": "bhavaprakasha.madhya.31",
+     "sa": "उदावर्तानाहाधिकार",
+     "iast": "Udāvartānāhādhikāra"
+    },
+    {
+     "no": 32,
+     "label": "32",
+     "slug": "32",
+     "id": "bhavaprakasha.madhya.32",
+     "sa": "गुल्माधिकार",
+     "iast": "Gulmādhikāra"
+    },
+    {
+     "no": 33,
+     "label": "33",
+     "slug": "33",
+     "id": "bhavaprakasha.madhya.33",
+     "sa": "प्लीहयकृदधिकार",
+     "iast": "Plīhayakṛdadhikāra"
+    },
+    {
+     "no": 34,
+     "label": "34",
+     "slug": "34",
+     "id": "bhavaprakasha.madhya.34",
+     "sa": "हृद्रोगाधिकार",
+     "iast": "Hṛdrogādhikāra"
+    },
+    {
+     "no": 35,
+     "label": "35",
+     "slug": "35",
+     "id": "bhavaprakasha.madhya.35",
+     "sa": "मूत्रकृच्छ्राधिकार",
+     "iast": "Mūtrakṛcchrādhikāra"
+    },
+    {
+     "no": 36,
+     "label": "36",
+     "slug": "36",
+     "id": "bhavaprakasha.madhya.36",
+     "sa": "मूत्राघाताधिकार",
+     "iast": "Mūtrāghātādhikāra"
+    },
+    {
+     "no": 37,
+     "label": "37",
+     "slug": "37",
+     "id": "bhavaprakasha.madhya.37",
+     "sa": "अश्मरीरोगाधिकार",
+     "iast": "Aśmarīrogādhikāra"
+    },
+    {
+     "no": 38,
+     "label": "38",
+     "slug": "38",
+     "id": "bhavaprakasha.madhya.38",
+     "sa": "प्रमेहपिडिकाधिकार",
+     "iast": "Pramehapiḍikādhikāra"
+    },
+    {
+     "no": 39,
+     "label": "39",
+     "slug": "39",
+     "id": "bhavaprakasha.madhya.39",
+     "sa": "स्थौल्याधिकार",
+     "iast": "Sthaulyādhikāra"
+    },
+    {
+     "no": 40,
+     "label": "40",
+     "slug": "40",
+     "id": "bhavaprakasha.madhya.40",
+     "sa": "कार्श्याधिकार",
+     "iast": "Kārśyādhikāra"
+    },
+    {
+     "no": 41,
+     "label": "41",
+     "slug": "41",
+     "id": "bhavaprakasha.madhya.41",
+     "sa": "उदराधिकार",
+     "iast": "Udarādhikāra"
+    },
+    {
+     "no": 42,
+     "label": "42",
+     "slug": "42",
+     "id": "bhavaprakasha.madhya.42",
+     "sa": "शोथाधिकार",
+     "iast": "Śothādhikāra"
+    },
+    {
+     "no": 43,
+     "label": "43",
+     "slug": "43",
+     "id": "bhavaprakasha.madhya.43",
+     "sa": "वृद्धिब्रध्नाधिकार",
+     "iast": "Vṛddhibradhnādhikāra"
+    },
+    {
+     "no": 44,
+     "label": "44",
+     "slug": "44",
+     "id": "bhavaprakasha.madhya.44",
+     "sa": "गलगण्डगण्डमालाग्रन्थ्यर्बुदाधिकार",
+     "iast": "Galagaṇḍagaṇḍamālāgranthyarbudādhikāra"
+    },
+    {
+     "no": 45,
+     "label": "45",
+     "slug": "45",
+     "id": "bhavaprakasha.madhya.45",
+     "sa": "श्लीपदाधिकार",
+     "iast": "Ślīpadādhikāra"
+    },
+    {
+     "no": 46,
+     "label": "46",
+     "slug": "46",
+     "id": "bhavaprakasha.madhya.46",
+     "sa": "विद्रध्यधिकार",
+     "iast": "Vidradhyadhikāra"
+    },
+    {
+     "no": 47,
+     "label": "47",
+     "slug": "47",
+     "id": "bhavaprakasha.madhya.47",
+     "sa": "व्रणशोथाधिकार",
+     "iast": "Vraṇaśothādhikāra"
+    },
+    {
+     "no": 48,
+     "label": "48",
+     "slug": "48",
+     "id": "bhavaprakasha.madhya.48",
+     "sa": "भग्नाधिकार",
+     "iast": "Bhagnādhikāra"
+    },
+    {
+     "no": 49,
+     "label": "49",
+     "slug": "49",
+     "id": "bhavaprakasha.madhya.49",
+     "sa": "नाडीव्रणाधिकार",
+     "iast": "Nāḍīvraṇādhikāra"
+    },
+    {
+     "no": 50,
+     "label": "50",
+     "slug": "50",
+     "id": "bhavaprakasha.madhya.50",
+     "sa": "भगन्दराधिकार",
+     "iast": "Bhagandarādhikāra"
+    },
+    {
+     "no": 51,
+     "label": "51",
+     "slug": "51",
+     "id": "bhavaprakasha.madhya.51",
+     "sa": "उपदंशाधिकार",
+     "iast": "Upadaṃśādhikāra"
+    },
+    {
+     "no": 52,
+     "label": "52",
+     "slug": "52",
+     "id": "bhavaprakasha.madhya.52",
+     "sa": "लिङ्गार्शोऽधिकार",
+     "iast": "Liṅgārśo'dhikāra"
+    },
+    {
+     "no": 53,
+     "label": "53",
+     "slug": "53",
+     "id": "bhavaprakasha.madhya.53",
+     "sa": "शूकदोषाधिकार",
+     "iast": "Śūkadoṣādhikāra"
+    },
+    {
+     "no": 54,
+     "label": "54",
+     "slug": "54",
+     "id": "bhavaprakasha.madhya.54",
+     "sa": "कुष्ठरोगाधिकार",
+     "iast": "Kuṣṭharogādhikāra"
+    },
+    {
+     "no": 55,
+     "label": "55",
+     "slug": "55",
+     "id": "bhavaprakasha.madhya.55",
+     "sa": "शीतपित्तोदर्दकोठाधिकार",
+     "iast": "Śītapittodardakoṭhādhikāra"
+    },
+    {
+     "no": 56,
+     "label": "56",
+     "slug": "56",
+     "id": "bhavaprakasha.madhya.56",
+     "sa": "विसर्पाधिकार",
+     "iast": "Visarpādhikāra"
+    },
+    {
+     "no": 57,
+     "label": "57",
+     "slug": "57",
+     "id": "bhavaprakasha.madhya.57",
+     "sa": "स्नायुरोगाधिकार",
+     "iast": "Snāyurogādhikāra"
+    },
+    {
+     "no": 58,
+     "label": "58",
+     "slug": "58",
+     "id": "bhavaprakasha.madhya.58",
+     "sa": "विस्फोटकाधिकार",
+     "iast": "Visphoṭakādhikāra"
+    },
+    {
+     "no": 59,
+     "label": "59",
+     "slug": "59",
+     "id": "bhavaprakasha.madhya.59",
+     "sa": "फिरङ्गरोगाधिकार",
+     "iast": "Phiraṅgarogādhikāra"
+    },
+    {
+     "no": 60,
+     "label": "60",
+     "slug": "60",
+     "id": "bhavaprakasha.madhya.60",
+     "sa": "मसूरिकाशीतलाधिकार",
+     "iast": "Masūrikāśītalādhikāra"
+    },
+    {
+     "no": 61,
+     "label": "61",
+     "slug": "61",
+     "id": "bhavaprakasha.madhya.61",
+     "sa": "क्षुद्ररोगाधिकार",
+     "iast": "Kṣudrarogādhikāra"
+    },
+    {
+     "no": 62,
+     "label": "62",
+     "slug": "62",
+     "id": "bhavaprakasha.madhya.62",
+     "sa": "शिरोरोगाधिकार",
+     "iast": "Śirorogādhikāra"
+    },
+    {
+     "no": 63,
+     "label": "63",
+     "slug": "63",
+     "id": "bhavaprakasha.madhya.63",
+     "sa": "नेत्ररोगाधिकार",
+     "iast": "Netrarogādhikāra"
+    },
+    {
+     "no": 64,
+     "label": "64",
+     "slug": "64",
+     "id": "bhavaprakasha.madhya.64",
+     "sa": "कर्णरोगाधिकार",
+     "iast": "Karṇarogādhikāra"
+    },
+    {
+     "no": 65,
+     "label": "65",
+     "slug": "65",
+     "id": "bhavaprakasha.madhya.65",
+     "sa": "नासारोगाधिकार",
+     "iast": "Nāsārogādhikāra"
+    },
+    {
+     "no": 66,
+     "label": "66",
+     "slug": "66",
+     "id": "bhavaprakasha.madhya.66",
+     "sa": "मुखरोगाधिकार",
+     "iast": "Mukharogādhikāra"
+    },
+    {
+     "no": 67,
+     "label": "67",
+     "slug": "67",
+     "id": "bhavaprakasha.madhya.67",
+     "sa": "विषाधिकार",
+     "iast": "Viṣādhikāra"
+    },
+    {
+     "no": 68,
+     "label": "68",
+     "slug": "68",
+     "id": "bhavaprakasha.madhya.68",
+     "sa": "स्त्रीरोगाधिकार",
+     "iast": "Strīrogādhikāra"
+    },
+    {
+     "no": 69,
+     "label": "69",
+     "slug": "69",
+     "id": "bhavaprakasha.madhya.69",
+     "sa": "सोमरोगाधिकार",
+     "iast": "Somarogādhikāra"
+    },
+    {
+     "no": 70,
+     "label": "70",
+     "slug": "70",
+     "id": "bhavaprakasha.madhya.70",
+     "sa": "योनिरोगाधिकार",
+     "iast": "Yonirogādhikāra"
+    },
+    {
+     "no": 71,
+     "label": "71",
+     "slug": "71",
+     "id": "bhavaprakasha.madhya.71",
+     "sa": "बालरोगाधिकार",
+     "iast": "Bālarogādhikāra"
+    }
+   ]
+  },
+  {
+   "id": "uttara",
+   "kind": "khanda",
+   "title": {
+    "sa": "उत्तरखण्ड",
+    "en": "Uttara Khaṇḍa"
+   },
+   "gloss": {
+    "en": "Vājīkaraṇa and Rasāyana",
+    "hi": "वाजीकरण और रसायन"
+   },
+   "intro": {
+    "en": "The closing khaṇḍa: Vājīkaraṇa (adhikāra 72) and Rasāyana (adhikāra 73).",
+    "hi": "अन्तिम खण्ड: वाजीकरण (अधिकार 72) और रसायन (अधिकार 73)।"
+   },
+   "count": 2,
+   "chapters": [
+    {
+     "no": 72,
+     "label": "72",
+     "slug": "72",
+     "id": "bhavaprakasha.uttara.72",
+     "sa": "वाजीकरणाधिकार",
+     "iast": "Vājīkaraṇādhikāra"
+    },
+    {
+     "no": 73,
+     "label": "73",
+     "slug": "73",
+     "id": "bhavaprakasha.uttara.73",
+     "sa": "रसायनाधिकार",
+     "iast": "Rasāyanādhikāra"
+    }
+   ]
+  }
+ ]
+}

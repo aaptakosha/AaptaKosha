@@ -12,7 +12,7 @@
   },
   "sideEffects": false,
   "scripts": {
-    "generate": "tsx scripts/generate-loaders.ts",
+    "generate": "tsx scripts/generate-loaders.ts && tsx scripts/generate-chapter-links.ts",
     "validate": "tsx scripts/validate.ts",
     "typecheck": "tsc -p tsconfig.json"
   },

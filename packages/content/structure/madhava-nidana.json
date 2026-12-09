@@ -1,0 +1,928 @@
+{
+ "text_id": "madhava-nidana",
+ "order": 4,
+ "title": {
+  "sa": "माधवनिदानम्",
+  "en": "Madhava Nidana"
+ },
+ "tagline": {
+  "en": "Roga-viniścaya — diagnosis",
+  "hi": "रोगविनिश्चय — निदान का ग्रन्थ"
+ },
+ "review_status": "ai_drafted",
+ "intro": {
+  "lineage": [
+   {
+    "sa": "इन्दुकर",
+    "en": "Indukara",
+    "role": {
+     "en": "father",
+     "hi": "पिता"
+    }
+   },
+   {
+    "sa": "माधवकर",
+    "en": "Mādhavakara",
+    "role": {
+     "en": "author",
+     "hi": "रचयिता"
+    }
+   }
+  ],
+  "period": {
+   "en": "Commonly placed around the 7th–8th century CE.",
+   "hi": "सामान्यतः ईसा की सातवीं–आठवीं शताब्दी।"
+  },
+  "structure": {
+   "en": "69 chapters, one for each disease or group of diseases, with no sthāna division. Here the chapters are grouped by body system for study — an AaptaKosha grouping, not the author's.",
+   "hi": "69 अध्याय, प्रत्येक एक रोग या रोग-समूह पर; स्थान-विभाग नहीं है। यहाँ अध्ययन हेतु अध्यायों को शरीर-तन्त्र के अनुसार समूहित किया गया है — यह AaptaKosha का वर्गीकरण है, ग्रन्थकार का नहीं।"
+  },
+  "importance": {
+   "en": "One of the Laghutrayī and the first classic devoted wholly to diagnosis. It gathers the nidāna of each disease from Caraka, Suśruta, Vāgbhaṭa and others.",
+   "hi": "लघुत्रयी का ग्रन्थ और पूर्णतः निदान को समर्पित प्रथम ग्रन्थ। प्रत्येक रोग का निदान चरक, सुश्रुत, वाग्भट आदि से संगृहीत है।"
+  },
+  "commentaries": [
+   {
+    "name": {
+     "sa": "मधुकोश",
+     "en": "Madhukośa"
+    },
+    "author": {
+     "en": "Vijayarakṣita and his pupil Śrīkaṇṭhadatta",
+     "hi": "विजयरक्षित और उनके शिष्य श्रीकण्ठदत्त"
+    },
+    "period": {
+     "en": "12th–13th c.",
+     "hi": "१२वीं–१३वीं शती"
+    }
+   },
+   {
+    "name": {
+     "sa": "आतङ्कदर्पण",
+     "en": "Ātaṅkadarpaṇa"
+    },
+    "author": {
+     "en": "Vācaspati",
+     "hi": "वाचस्पति"
+    }
+   }
+  ],
+  "exam_points": [
+   {
+    "en": "Also called Rugviniścaya.",
+    "hi": "अन्य नाम — रुग्विनिश्चय।"
+   },
+   {
+    "en": "Chapter 1: pañca nidāna — nidāna, pūrvarūpa, rūpa, upaśaya, samprāpti.",
+    "hi": "अध्याय १: पञ्चनिदान — निदान, पूर्वरूप, रूप, उपशय, सम्प्राप्ति।"
+   },
+   {
+    "en": "Madhukośa was begun by Vijayarakṣita and completed by Śrīkaṇṭhadatta.",
+    "hi": "मधुकोश का आरम्भ विजयरक्षित ने किया और पूर्ति श्रीकण्ठदत्त ने।"
+   },
+   {
+    "en": "Chapter numbering differs slightly between editions — follow your edition.",
+    "hi": "संस्करणों में अध्याय-क्रमाङ्क थोड़े भिन्न हैं — अपने संस्करण का अनुसरण करें।"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "id": "mula",
+   "kind": "group",
+   "title": {
+    "sa": "मूल",
+    "en": "Foundations"
+   },
+   "gloss": {
+    "en": "Foundations",
+    "hi": "आधार"
+   },
+   "intro": {
+    "en": "The five means of diagnosis (pañca nidāna) that every later chapter applies.",
+    "hi": "निदान के पाँच साधन (पञ्चनिदान), जिनका प्रयोग आगे हर अध्याय में होता है।"
+   },
+   "count": 1,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "madhava.nidana.01",
+     "sa": "पञ्चनिदानलक्षण",
+     "iast": "Pañcanidānalakṣaṇa"
+    }
+   ]
+  },
+  {
+   "id": "jvara",
+   "kind": "group",
+   "title": {
+    "sa": "ज्वर-दाह",
+    "en": "Fever and heat"
+   },
+   "gloss": {
+    "en": "Fever and heat",
+    "hi": "ज्वर और दाह"
+   },
+   "intro": {
+    "en": "Fever, thirst and burning sensation.",
+    "hi": "ज्वर, तृष्णा और दाह।"
+   },
+   "count": 3,
+   "chapters": [
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "madhava.nidana.02",
+     "sa": "ज्वरनिदान",
+     "iast": "Jvaranidāna"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "madhava.nidana.16",
+     "sa": "तृष्णानिदान",
+     "iast": "Tṛṣṇānidāna"
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "madhava.nidana.19",
+     "sa": "दाहनिदान",
+     "iast": "Dāhanidāna"
+    }
+   ]
+  },
+  {
+   "id": "annavaha",
+   "kind": "group",
+   "title": {
+    "sa": "अन्नवह-पुरीषवह",
+    "en": "Digestive system"
+   },
+   "gloss": {
+    "en": "Digestive system",
+    "hi": "पाचन तन्त्र"
+   },
+   "intro": {
+    "en": "Diseases of digestion and the gut, from atisāra and grahaṇī to gulma, udara and amlapitta.",
+    "hi": "पाचन और आन्त्र के रोग, अतिसार-ग्रहणी से गुल्म, उदर और अम्लपित्त तक।"
+   },
+   "count": 12,
+   "chapters": [
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "madhava.nidana.03",
+     "sa": "अतिसारनिदान",
+     "iast": "Atisāranidāna"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "madhava.nidana.04",
+     "sa": "ग्रहणीरोगनिदान",
+     "iast": "Grahaṇīroganidāna"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "madhava.nidana.05",
+     "sa": "अर्शोनिदान",
+     "iast": "Arśonidāna"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "madhava.nidana.06",
+     "sa": "अग्निमान्द्याजीर्णविसूचिकालसकविलम्बिकानिदान",
+     "iast": "Agnimāndyājīrṇavisūcikālasakavilambikānidāna"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "madhava.nidana.07",
+     "sa": "क्रिमिनिदान",
+     "iast": "Kriminidāna"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "madhava.nidana.14",
+     "sa": "अरोचकनिदान",
+     "iast": "Arocakanidāna"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "madhava.nidana.15",
+     "sa": "छर्दिनिदान",
+     "iast": "Chardinidāna"
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "madhava.nidana.26",
+     "sa": "शूलपरिणामशूलान्नद्रवशूलनिदान",
+     "iast": "Śūlapariṇāmaśūlānnadravaśūlanidāna"
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "madhava.nidana.27",
+     "sa": "उदावर्तानाहनिदान",
+     "iast": "Udāvartānāhanidāna"
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "madhava.nidana.28",
+     "sa": "गुल्मनिदान",
+     "iast": "Gulmanidāna"
+    },
+    {
+     "no": 35,
+     "label": "35",
+     "slug": "35",
+     "id": "madhava.nidana.35",
+     "sa": "उदररोगनिदान",
+     "iast": "Udararoganidāna"
+    },
+    {
+     "no": 51,
+     "label": "51",
+     "slug": "51",
+     "id": "madhava.nidana.51",
+     "sa": "अम्लपित्तनिदान",
+     "iast": "Amlapittanidāna"
+    }
+   ]
+  },
+  {
+   "id": "raktavaha",
+   "kind": "group",
+   "title": {
+    "sa": "रक्तवह",
+    "en": "Blood"
+   },
+   "gloss": {
+    "en": "Blood",
+    "hi": "रक्त"
+   },
+   "intro": {
+    "en": "Pāṇḍu with kāmalā and halīmaka, and raktapitta.",
+    "hi": "पाण्डु (कामला, हलीमक सहित) और रक्तपित्त।"
+   },
+   "count": 2,
+   "chapters": [
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "madhava.nidana.08",
+     "sa": "पाण्डुरोगकामलाकुम्भकामलाहलीमकनिदान",
+     "iast": "Pāṇḍurogakāmalākumbhakāmalāhalīmakanidāna"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "madhava.nidana.09",
+     "sa": "रक्तपित्तनिदान",
+     "iast": "Raktapittanidāna"
+    }
+   ]
+  },
+  {
+   "id": "pranavaha",
+   "kind": "group",
+   "title": {
+    "sa": "प्राणवह",
+    "en": "Respiratory system"
+   },
+   "gloss": {
+    "en": "Respiratory system",
+    "hi": "श्वसन तन्त्र"
+   },
+   "intro": {
+    "en": "Rājayakṣmā, kāsa, hikkā-śvāsa and svarabheda.",
+    "hi": "राजयक्ष्मा, कास, हिक्का-श्वास और स्वरभेद।"
+   },
+   "count": 4,
+   "chapters": [
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "madhava.nidana.10",
+     "sa": "राजयक्ष्मक्षतक्षीणनिदान",
+     "iast": "Rājayakṣmakṣatakṣīṇanidāna"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "madhava.nidana.11",
+     "sa": "कासनिदान",
+     "iast": "Kāsanidāna"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "madhava.nidana.12",
+     "sa": "हिक्काश्वासनिदान",
+     "iast": "Hikkāśvāsanidāna"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "madhava.nidana.13",
+     "sa": "स्वरभेदनिदान",
+     "iast": "Svarabhedanidāna"
+    }
+   ]
+  },
+  {
+   "id": "manovaha",
+   "kind": "group",
+   "title": {
+    "sa": "मनोवह-वातनाडी",
+    "en": "Mind and nervous system"
+   },
+   "gloss": {
+    "en": "Mind and nervous system",
+    "hi": "मन और वात-नाडी तन्त्र"
+   },
+   "intro": {
+    "en": "Mūrcchā and allied states, disorders of alcohol, unmāda, apasmāra and vātavyādhi.",
+    "hi": "मूर्च्छा आदि, पानात्यय, उन्माद, अपस्मार और वातव्याधि।"
+   },
+   "count": 5,
+   "chapters": [
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "madhava.nidana.17",
+     "sa": "मूर्च्छाभ्रमनिद्रातन्द्रासंन्यासनिदान",
+     "iast": "Mūrcchābhramanidrātandrāsaṃnyāsanidāna"
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "madhava.nidana.18",
+     "sa": "पानात्ययादिनिदान",
+     "iast": "Pānātyayādinidāna"
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "madhava.nidana.20",
+     "sa": "उन्मादनिदान",
+     "iast": "Unmādanidāna"
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "madhava.nidana.21",
+     "sa": "अपस्मारनिदान",
+     "iast": "Apasmāranidāna"
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "madhava.nidana.22",
+     "sa": "वातव्याधिनिदान",
+     "iast": "Vātavyādhinidāna"
+    }
+   ]
+  },
+  {
+   "id": "sandhi",
+   "kind": "group",
+   "title": {
+    "sa": "सन्धि-मांस",
+    "en": "Joints and muscles"
+   },
+   "gloss": {
+    "en": "Joints and muscles",
+    "hi": "सन्धि और मांसपेशी"
+   },
+   "intro": {
+    "en": "Vātarakta, ūrustambha and āmavāta.",
+    "hi": "वातरक्त, ऊरुस्तम्भ और आमवात।"
+   },
+   "count": 3,
+   "chapters": [
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "madhava.nidana.23",
+     "sa": "वातरक्तनिदान",
+     "iast": "Vātaraktanidāna"
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "madhava.nidana.24",
+     "sa": "ऊरुस्तम्भनिदान",
+     "iast": "Ūrustambhanidāna"
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "madhava.nidana.25",
+     "sa": "आमवातनिदान",
+     "iast": "Āmavātanidāna"
+    }
+   ]
+  },
+  {
+   "id": "hridaya",
+   "kind": "group",
+   "title": {
+    "sa": "हृदय",
+    "en": "Heart"
+   },
+   "gloss": {
+    "en": "Heart",
+    "hi": "हृदय"
+   },
+   "intro": {
+    "en": "Hṛdroga.",
+    "hi": "हृद्रोग।"
+   },
+   "count": 1,
+   "chapters": [
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "madhava.nidana.29",
+     "sa": "हृद्रोगनिदान",
+     "iast": "Hṛdroganidāna"
+    }
+   ]
+  },
+  {
+   "id": "mutravaha",
+   "kind": "group",
+   "title": {
+    "sa": "मूत्रवह-मेदोवह",
+    "en": "Urinary and metabolic"
+   },
+   "gloss": {
+    "en": "Urinary and metabolic",
+    "hi": "मूत्र और मेद"
+   },
+   "intro": {
+    "en": "Mūtrakṛcchra, mūtrāghāta, aśmarī, prameha and medoroga.",
+    "hi": "मूत्रकृच्छ्र, मूत्राघात, अश्मरी, प्रमेह और मेदोरोग।"
+   },
+   "count": 5,
+   "chapters": [
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "madhava.nidana.30",
+     "sa": "मूत्रकृच्छ्रनिदान",
+     "iast": "Mūtrakṛcchranidāna"
+    },
+    {
+     "no": 31,
+     "label": "31",
+     "slug": "31",
+     "id": "madhava.nidana.31",
+     "sa": "मूत्राघातनिदान",
+     "iast": "Mūtrāghātanidāna"
+    },
+    {
+     "no": 32,
+     "label": "32",
+     "slug": "32",
+     "id": "madhava.nidana.32",
+     "sa": "अश्मरीनिदान",
+     "iast": "Aśmarīnidāna"
+    },
+    {
+     "no": 33,
+     "label": "33",
+     "slug": "33",
+     "id": "madhava.nidana.33",
+     "sa": "प्रमेहनिदान",
+     "iast": "Pramehanidāna"
+    },
+    {
+     "no": 34,
+     "label": "34",
+     "slug": "34",
+     "id": "madhava.nidana.34",
+     "sa": "मेदोरोगनिदान",
+     "iast": "Medoroganidāna"
+    }
+   ]
+  },
+  {
+   "id": "shotha",
+   "kind": "group",
+   "title": {
+    "sa": "शोथ-ग्रन्थि",
+    "en": "Swellings and growths"
+   },
+   "gloss": {
+    "en": "Swellings and growths",
+    "hi": "शोथ और ग्रन्थि"
+   },
+   "intro": {
+    "en": "Śotha, vṛddhi, galagaṇḍa and allied growths, ślīpada and vidradhi.",
+    "hi": "शोथ, वृद्धि, गलगण्ड आदि, श्लीपद और विद्रधि।"
+   },
+   "count": 5,
+   "chapters": [
+    {
+     "no": 36,
+     "label": "36",
+     "slug": "36",
+     "id": "madhava.nidana.36",
+     "sa": "शोथनिदान",
+     "iast": "Śothanidāna"
+    },
+    {
+     "no": 37,
+     "label": "37",
+     "slug": "37",
+     "id": "madhava.nidana.37",
+     "sa": "वृद्धिनिदान",
+     "iast": "Vṛddhinidāna"
+    },
+    {
+     "no": 38,
+     "label": "38",
+     "slug": "38",
+     "id": "madhava.nidana.38",
+     "sa": "गलगण्डगण्डमालापचीग्रन्थ्यर्बुदनिदान",
+     "iast": "Galagaṇḍagaṇḍamālāpacīgranthyarbudanidāna"
+    },
+    {
+     "no": 39,
+     "label": "39",
+     "slug": "39",
+     "id": "madhava.nidana.39",
+     "sa": "श्लीपदनिदान",
+     "iast": "Ślīpadanidāna"
+    },
+    {
+     "no": 40,
+     "label": "40",
+     "slug": "40",
+     "id": "madhava.nidana.40",
+     "sa": "विद्रधिनिदान",
+     "iast": "Vidradhinidāna"
+    }
+   ]
+  },
+  {
+   "id": "vrana",
+   "kind": "group",
+   "title": {
+    "sa": "व्रण-शल्य",
+    "en": "Wounds and surgical"
+   },
+   "gloss": {
+    "en": "Wounds and surgical",
+    "hi": "व्रण और शल्य"
+   },
+   "intro": {
+    "en": "Inflammatory swelling, wounds, fractures, sinus, fistula-in-ano and genital diseases.",
+    "hi": "व्रणशोथ, व्रण, भग्न, नाडीव्रण, भगन्दर और गुह्य रोग।"
+   },
+   "count": 8,
+   "chapters": [
+    {
+     "no": 41,
+     "label": "41",
+     "slug": "41",
+     "id": "madhava.nidana.41",
+     "sa": "व्रणशोथनिदान",
+     "iast": "Vraṇaśothanidāna"
+    },
+    {
+     "no": 42,
+     "label": "42",
+     "slug": "42",
+     "id": "madhava.nidana.42",
+     "sa": "शारीरव्रणनिदान",
+     "iast": "Śārīravraṇanidāna"
+    },
+    {
+     "no": 43,
+     "label": "43",
+     "slug": "43",
+     "id": "madhava.nidana.43",
+     "sa": "सद्योव्रणनिदान",
+     "iast": "Sadyovraṇanidāna"
+    },
+    {
+     "no": 44,
+     "label": "44",
+     "slug": "44",
+     "id": "madhava.nidana.44",
+     "sa": "भग्ननिदान",
+     "iast": "Bhagnanidāna"
+    },
+    {
+     "no": 45,
+     "label": "45",
+     "slug": "45",
+     "id": "madhava.nidana.45",
+     "sa": "नाडीव्रणनिदान",
+     "iast": "Nāḍīvraṇanidāna"
+    },
+    {
+     "no": 46,
+     "label": "46",
+     "slug": "46",
+     "id": "madhava.nidana.46",
+     "sa": "भगन्दरनिदान",
+     "iast": "Bhagandaranidāna"
+    },
+    {
+     "no": 47,
+     "label": "47",
+     "slug": "47",
+     "id": "madhava.nidana.47",
+     "sa": "उपदंशनिदान",
+     "iast": "Upadaṃśanidāna"
+    },
+    {
+     "no": 48,
+     "label": "48",
+     "slug": "48",
+     "id": "madhava.nidana.48",
+     "sa": "शूकदोषनिदान",
+     "iast": "Śūkadoṣanidāna"
+    }
+   ]
+  },
+  {
+   "id": "tvak",
+   "kind": "group",
+   "title": {
+    "sa": "त्वक्",
+    "en": "Skin"
+   },
+   "gloss": {
+    "en": "Skin",
+    "hi": "त्वचा"
+   },
+   "intro": {
+    "en": "Kuṣṭha, śītapitta, visarpa, snāyuka, visphoṭa, masūrikā and kṣudraroga.",
+    "hi": "कुष्ठ, शीतपित्त, विसर्प, स्नायुक, विस्फोट, मसूरिका और क्षुद्ररोग।"
+   },
+   "count": 7,
+   "chapters": [
+    {
+     "no": 49,
+     "label": "49",
+     "slug": "49",
+     "id": "madhava.nidana.49",
+     "sa": "कुष्ठनिदान",
+     "iast": "Kuṣṭhanidāna"
+    },
+    {
+     "no": 50,
+     "label": "50",
+     "slug": "50",
+     "id": "madhava.nidana.50",
+     "sa": "शीतपित्तोदर्दकोठनिदान",
+     "iast": "Śītapittodardakoṭhanidāna"
+    },
+    {
+     "no": 52,
+     "label": "52",
+     "slug": "52",
+     "id": "madhava.nidana.52",
+     "sa": "विसर्पनिदान",
+     "iast": "Visarpanidāna"
+    },
+    {
+     "no": 53,
+     "label": "53",
+     "slug": "53",
+     "id": "madhava.nidana.53",
+     "sa": "स्नायुकनिदान",
+     "iast": "Snāyukanidāna"
+    },
+    {
+     "no": 54,
+     "label": "54",
+     "slug": "54",
+     "id": "madhava.nidana.54",
+     "sa": "विस्फोटनिदान",
+     "iast": "Visphoṭanidāna"
+    },
+    {
+     "no": 55,
+     "label": "55",
+     "slug": "55",
+     "id": "madhava.nidana.55",
+     "sa": "मसूरिकानिदान",
+     "iast": "Masūrikānidāna"
+    },
+    {
+     "no": 56,
+     "label": "56",
+     "slug": "56",
+     "id": "madhava.nidana.56",
+     "sa": "क्षुद्ररोगनिदान",
+     "iast": "Kṣudraroganidāna"
+    }
+   ]
+  },
+  {
+   "id": "urdhvajatru",
+   "kind": "group",
+   "title": {
+    "sa": "ऊर्ध्वजत्रु",
+    "en": "Eye, ENT and head"
+   },
+   "gloss": {
+    "en": "Eye, ENT and head",
+    "hi": "नेत्र, कर्ण-नासा-मुख और शिर"
+   },
+   "intro": {
+    "en": "Diseases of the mouth, ear, nose, eye and head.",
+    "hi": "मुख, कर्ण, नासा, नेत्र और शिर के रोग।"
+   },
+   "count": 5,
+   "chapters": [
+    {
+     "no": 57,
+     "label": "57",
+     "slug": "57",
+     "id": "madhava.nidana.57",
+     "sa": "मुखरोगनिदान",
+     "iast": "Mukharoganidāna"
+    },
+    {
+     "no": 58,
+     "label": "58",
+     "slug": "58",
+     "id": "madhava.nidana.58",
+     "sa": "कर्णरोगनिदान",
+     "iast": "Karṇaroganidāna"
+    },
+    {
+     "no": 59,
+     "label": "59",
+     "slug": "59",
+     "id": "madhava.nidana.59",
+     "sa": "नासारोगनिदान",
+     "iast": "Nāsāroganidāna"
+    },
+    {
+     "no": 60,
+     "label": "60",
+     "slug": "60",
+     "id": "madhava.nidana.60",
+     "sa": "नेत्ररोगनिदान",
+     "iast": "Netraroganidāna"
+    },
+    {
+     "no": 61,
+     "label": "61",
+     "slug": "61",
+     "id": "madhava.nidana.61",
+     "sa": "शिरोरोगनिदान",
+     "iast": "Śiroroganidāna"
+    }
+   ]
+  },
+  {
+   "id": "stri-bala",
+   "kind": "group",
+   "title": {
+    "sa": "स्त्री-बाल",
+    "en": "Women and children"
+   },
+   "gloss": {
+    "en": "Women and children",
+    "hi": "स्त्री और बाल"
+   },
+   "intro": {
+    "en": "Asṛgdara, yonivyāpat, obstructed labour, puerperal and breast diseases, and diseases of children.",
+    "hi": "असृग्दर, योनिव्यापत्, मूढगर्भ, सूतिका और स्तन रोग, तथा बालरोग।"
+   },
+   "count": 7,
+   "chapters": [
+    {
+     "no": 62,
+     "label": "62",
+     "slug": "62",
+     "id": "madhava.nidana.62",
+     "sa": "असृग्दरनिदान",
+     "iast": "Asṛgdaranidāna"
+    },
+    {
+     "no": 63,
+     "label": "63",
+     "slug": "63",
+     "id": "madhava.nidana.63",
+     "sa": "योनिव्यापन्निदान",
+     "iast": "Yonivyāpannidāna"
+    },
+    {
+     "no": 64,
+     "label": "64",
+     "slug": "64",
+     "id": "madhava.nidana.64",
+     "sa": "योनिकन्दनिदान",
+     "iast": "Yonikandanidāna"
+    },
+    {
+     "no": 65,
+     "label": "65",
+     "slug": "65",
+     "id": "madhava.nidana.65",
+     "sa": "मूढगर्भनिदान",
+     "iast": "Mūḍhagarbhanidāna"
+    },
+    {
+     "no": 66,
+     "label": "66",
+     "slug": "66",
+     "id": "madhava.nidana.66",
+     "sa": "सूतिकारोगनिदान",
+     "iast": "Sūtikāroganidāna"
+    },
+    {
+     "no": 67,
+     "label": "67",
+     "slug": "67",
+     "id": "madhava.nidana.67",
+     "sa": "स्तनरोगनिदान",
+     "iast": "Stanaroganidāna"
+    },
+    {
+     "no": 68,
+     "label": "68",
+     "slug": "68",
+     "id": "madhava.nidana.68",
+     "sa": "बालरोगनिदान",
+     "iast": "Bālaroganidāna"
+    }
+   ]
+  },
+  {
+   "id": "visha",
+   "kind": "group",
+   "title": {
+    "sa": "विष",
+    "en": "Toxicology"
+   },
+   "gloss": {
+    "en": "Toxicology",
+    "hi": "विष"
+   },
+   "intro": {
+    "en": "Poisons and their signs.",
+    "hi": "विष और उनके लक्षण।"
+   },
+   "count": 1,
+   "chapters": [
+    {
+     "no": 69,
+     "label": "69",
+     "slug": "69",
+     "id": "madhava.nidana.69",
+     "sa": "विषरोगनिदान",
+     "iast": "Viṣaroganidāna"
+    }
+   ]
+  }
+ ]
+}

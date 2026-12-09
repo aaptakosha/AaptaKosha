@@ -14,3 +14,4 @@ export function loadEntry(entry: RegistryEntry): Promise<unknown> {
 export const content = new ContentRepository(registry, loadEntry);
 
 export { LOADERS };
+export { samhitaStructures, chapterLinks } from "./structure";

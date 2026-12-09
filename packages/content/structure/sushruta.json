@@ -1,0 +1,1777 @@
+{
+ "text_id": "sushruta",
+ "order": 2,
+ "title": {
+  "sa": "सुश्रुतसंहिता",
+  "en": "Sushruta Samhita"
+ },
+ "tagline": {
+  "en": "Śalya tantra — surgery",
+  "hi": "शल्यतन्त्र का मूल ग्रन्थ"
+ },
+ "review_status": "ai_drafted",
+ "intro": {
+  "lineage": [
+   {
+    "sa": "दिवोदास धन्वन्तरि",
+    "en": "Divodāsa Dhanvantari",
+    "role": {
+     "en": "teacher, king of Kāśī",
+     "hi": "उपदेष्टा, काशिराज"
+    }
+   },
+   {
+    "sa": "सुश्रुत",
+    "en": "Suśruta",
+    "role": {
+     "en": "author",
+     "hi": "रचयिता"
+    }
+   },
+   {
+    "sa": "नागार्जुन",
+    "en": "Nāgārjuna",
+    "role": {
+     "en": "redactor (per Ḍalhaṇa)",
+     "hi": "प्रतिसंस्कर्ता (डल्हण के अनुसार)"
+    }
+   }
+  ],
+  "period": {
+   "en": "The core text is commonly dated to the last centuries BCE; the redacted form we read, with the Uttara Tantra, is placed in the early centuries CE. Exact dates are debated.",
+   "hi": "मूल ग्रन्थ सामान्यतः ईसा-पूर्व की अन्तिम शताब्दियों का माना जाता है; उत्तरतन्त्र सहित वर्तमान प्रतिसंस्कृत रूप ईसा की आरम्भिक शताब्दियों का। सटीक काल पर मतभेद है।"
+  },
+  "structure": {
+   "en": "5 sthānas, 120 chapters (Sūtra 46 · Nidāna 16 · Śārīra 10 · Cikitsā 40 · Kalpa 8), plus the Uttara Tantra of 66 chapters — 186 in all.",
+   "hi": "5 स्थान, 120 अध्याय (सूत्र 46 · निदान 16 · शारीर 10 · चिकित्सा 40 · कल्प 8) तथा 66 अध्यायों का उत्तरतन्त्र — कुल 186।"
+  },
+  "importance": {
+   "en": "Second of the Bṛhattrayī and the foundational text of Śalya tantra: surgical instruments and procedures, wound care, anatomy learnt by dissection, marma, and toxicology.",
+   "hi": "बृहत्त्रयी का द्वितीय ग्रन्थ और शल्यतन्त्र का आधार: यन्त्र-शस्त्र, शस्त्रकर्म, व्रण-चिकित्सा, शव-विच्छेदन से शारीर-ज्ञान, मर्म और विष-विज्ञान।"
+  },
+  "commentaries": [
+   {
+    "name": {
+     "sa": "निबन्धसंग्रह",
+     "en": "Nibandha Saṅgraha"
+    },
+    "author": {
+     "en": "Ḍalhaṇa",
+     "hi": "डल्हण"
+    },
+    "period": {
+     "en": "12th c.",
+     "hi": "१२वीं शती"
+    }
+   },
+   {
+    "name": {
+     "sa": "न्यायचन्द्रिका पञ्जिका",
+     "en": "Nyāyacandrikā Pañjikā"
+    },
+    "author": {
+     "en": "Gayadāsa (Nidāna survives)",
+     "hi": "गयदास (निदानस्थान उपलब्ध)"
+    }
+   },
+   {
+    "name": {
+     "sa": "भानुमती",
+     "en": "Bhānumatī"
+    },
+    "author": {
+     "en": "Cakrapāṇidatta (Sūtrasthāna survives)",
+     "hi": "चक्रपाणिदत्त (सूत्रस्थान उपलब्ध)"
+    }
+   }
+  ],
+  "exam_points": [
+   {
+    "en": "101 yantras (blunt instruments, Su. Sū. 7) and 20 śastras (sharp instruments, Su. Sū. 8).",
+    "hi": "101 यन्त्र (सु. सू. ७) और 20 शस्त्र (सु. सू. ८)।"
+   },
+   {
+    "en": "107 marmas — Śārīra 6; dissection method — Śārīra 5.",
+    "hi": "107 मर्म — शारीर ६; शव-विच्छेदन विधि — शारीर ५।"
+   },
+   {
+    "en": "Nose reconstruction (nāsā sandhāna) — Su. Sū. 16.",
+    "hi": "नासा-सन्धान — सु. सू. १६।"
+   },
+   {
+    "en": "Eight surgical procedures (aṣṭavidha śastrakarma) — Su. Sū. 5 and 25.",
+    "hi": "अष्टविध शस्त्रकर्म — सु. सू. ५ और २५।"
+   },
+   {
+    "en": "Uttara Tantra completes the eight branches: Śālākya, Kaumārabhṛtya, Kāyacikitsā, Bhūtavidyā.",
+    "hi": "उत्तरतन्त्र से अष्टाङ्ग पूर्ण होते हैं: शालाक्य, कौमारभृत्य, कायचिकित्सा, भूतविद्या।"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "id": "sutrasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "सूत्रस्थान",
+    "en": "Sūtrasthāna"
+   },
+   "gloss": {
+    "en": "Principles",
+    "hi": "सिद्धान्त"
+   },
+   "intro": {
+    "en": "Training of the surgeon, instruments, kṣāra, agnikarma, leeches, wounds, examination, drugs and diet — 46 chapters.",
+    "hi": "शल्य-वैद्य का प्रशिक्षण, यन्त्र-शस्त्र, क्षार, अग्निकर्म, जलौका, व्रण, परीक्षा, द्रव्य और आहार — 46 अध्याय।"
+   },
+   "count": 46,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sushruta.sutra.01",
+     "sa": "वेदोत्पत्ति",
+     "iast": "Vedotpatti"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sushruta.sutra.02",
+     "sa": "शिष्योपनयनीय",
+     "iast": "Śiṣyopanayanīya"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sushruta.sutra.03",
+     "sa": "अध्ययनसम्प्रदानीय",
+     "iast": "Adhyayanasampradānīya"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sushruta.sutra.04",
+     "sa": "प्रभाषणीय",
+     "iast": "Prabhāṣaṇīya"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sushruta.sutra.05",
+     "sa": "अग्रोपहरणीय",
+     "iast": "Agropaharaṇīya"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sushruta.sutra.06",
+     "sa": "ऋतुचर्या",
+     "iast": "Ṛtucaryā"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sushruta.sutra.07",
+     "sa": "यन्त्रविधि",
+     "iast": "Yantravidhi"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sushruta.sutra.08",
+     "sa": "शस्त्रावचारणीय",
+     "iast": "Śastrāvacāraṇīya"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sushruta.sutra.09",
+     "sa": "योग्यासूत्रीय",
+     "iast": "Yogyāsūtrīya"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sushruta.sutra.10",
+     "sa": "विशिखानुप्रवेशनीय",
+     "iast": "Viśikhānupraveśanīya"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "sushruta.sutra.11",
+     "sa": "क्षारपाकविधि",
+     "iast": "Kṣārapākavidhi"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "sushruta.sutra.12",
+     "sa": "अग्निकर्मविधि",
+     "iast": "Agnikarmavidhi"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "sushruta.sutra.13",
+     "sa": "जलौकावचारणीय",
+     "iast": "Jalaukāvacāraṇīya"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "sushruta.sutra.14",
+     "sa": "शोणितवर्णनीय",
+     "iast": "Śoṇitavarṇanīya"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "sushruta.sutra.15",
+     "sa": "दोषधातुमलक्षयवृद्धिविज्ञानीय",
+     "iast": "Doṣadhātumalakṣayavṛddhivijñānīya"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "sushruta.sutra.16",
+     "sa": "कर्णव्यधबन्धविधि",
+     "iast": "Karṇavyadhabandhavidhi"
+    },
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "sushruta.sutra.17",
+     "sa": "आमपक्वैषणीय",
+     "iast": "Āmapakvaiṣaṇīya"
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "sushruta.sutra.18",
+     "sa": "व्रणालेपनबन्धविधि",
+     "iast": "Vraṇālepanabandhavidhi"
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "sushruta.sutra.19",
+     "sa": "व्रणितोपासनीय",
+     "iast": "Vraṇitopāsanīya"
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "sushruta.sutra.20",
+     "sa": "हिताहितीय",
+     "iast": "Hitāhitīya"
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "sushruta.sutra.21",
+     "sa": "व्रणप्रश्न",
+     "iast": "Vraṇapraśna"
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "sushruta.sutra.22",
+     "sa": "व्रणास्रावविज्ञानीय",
+     "iast": "Vraṇāsrāvavijñānīya"
+    },
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "sushruta.sutra.23",
+     "sa": "कृत्याकृत्यविधि",
+     "iast": "Kṛtyākṛtyavidhi"
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "sushruta.sutra.24",
+     "sa": "व्याधिसमुद्देशीय",
+     "iast": "Vyādhisamuddeśīya"
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "sushruta.sutra.25",
+     "sa": "अष्टविधशस्त्रकर्मीय",
+     "iast": "Aṣṭavidhaśastrakarmīya"
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "sushruta.sutra.26",
+     "sa": "प्रनष्टशल्यविज्ञानीय",
+     "iast": "Pranaṣṭaśalyavijñānīya"
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "sushruta.sutra.27",
+     "sa": "शल्यापनयनीय",
+     "iast": "Śalyāpanayanīya"
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "sushruta.sutra.28",
+     "sa": "विपरीताविपरीतव्रणविज्ञानीय",
+     "iast": "Viparītāviparītavraṇavijñānīya"
+    },
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "sushruta.sutra.29",
+     "sa": "विपरीताविपरीतस्वप्ननिदर्शनीय",
+     "iast": "Viparītāviparītasvapnanidarśanīya"
+    },
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "sushruta.sutra.30",
+     "sa": "पञ्चेन्द्रियार्थविप्रतिपत्ति",
+     "iast": "Pañcendriyārthavipratipatti"
+    },
+    {
+     "no": 31,
+     "label": "31",
+     "slug": "31",
+     "id": "sushruta.sutra.31",
+     "sa": "छायाविप्रतिपत्ति",
+     "iast": "Chāyāvipratipatti"
+    },
+    {
+     "no": 32,
+     "label": "32",
+     "slug": "32",
+     "id": "sushruta.sutra.32",
+     "sa": "स्वभावविप्रतिपत्ति",
+     "iast": "Svabhāvavipratipatti"
+    },
+    {
+     "no": 33,
+     "label": "33",
+     "slug": "33",
+     "id": "sushruta.sutra.33",
+     "sa": "अवारणीय",
+     "iast": "Avāraṇīya"
+    },
+    {
+     "no": 34,
+     "label": "34",
+     "slug": "34",
+     "id": "sushruta.sutra.34",
+     "sa": "युक्तसेनीय",
+     "iast": "Yuktasenīya"
+    },
+    {
+     "no": 35,
+     "label": "35",
+     "slug": "35",
+     "id": "sushruta.sutra.35",
+     "sa": "आतुरोपक्रमणीय",
+     "iast": "Āturopakramaṇīya"
+    },
+    {
+     "no": 36,
+     "label": "36",
+     "slug": "36",
+     "id": "sushruta.sutra.36",
+     "sa": "भूमिप्रविभागीय",
+     "iast": "Bhūmipravibhāgīya"
+    },
+    {
+     "no": 37,
+     "label": "37",
+     "slug": "37",
+     "id": "sushruta.sutra.37",
+     "sa": "मिश्रक",
+     "iast": "Miśraka"
+    },
+    {
+     "no": 38,
+     "label": "38",
+     "slug": "38",
+     "id": "sushruta.sutra.38",
+     "sa": "द्रव्यसंग्रहणीय",
+     "iast": "Dravyasaṃgrahaṇīya"
+    },
+    {
+     "no": 39,
+     "label": "39",
+     "slug": "39",
+     "id": "sushruta.sutra.39",
+     "sa": "संशोधनसंशमनीय",
+     "iast": "Saṃśodhanasaṃśamanīya"
+    },
+    {
+     "no": 40,
+     "label": "40",
+     "slug": "40",
+     "id": "sushruta.sutra.40",
+     "sa": "द्रव्यरसगुणवीर्यविपाकविज्ञानीय",
+     "iast": "Dravyarasaguṇavīryavipākavijñānīya"
+    },
+    {
+     "no": 41,
+     "label": "41",
+     "slug": "41",
+     "id": "sushruta.sutra.41",
+     "sa": "द्रव्यविशेषविज्ञानीय",
+     "iast": "Dravyaviśeṣavijñānīya"
+    },
+    {
+     "no": 42,
+     "label": "42",
+     "slug": "42",
+     "id": "sushruta.sutra.42",
+     "sa": "रसविशेषविज्ञानीय",
+     "iast": "Rasaviśeṣavijñānīya"
+    },
+    {
+     "no": 43,
+     "label": "43",
+     "slug": "43",
+     "id": "sushruta.sutra.43",
+     "sa": "वमनद्रव्यविकल्पविज्ञानीय",
+     "iast": "Vamanadravyavikalpavijñānīya"
+    },
+    {
+     "no": 44,
+     "label": "44",
+     "slug": "44",
+     "id": "sushruta.sutra.44",
+     "sa": "विरेचनद्रव्यविकल्पविज्ञानीय",
+     "iast": "Virecanadravyavikalpavijñānīya"
+    },
+    {
+     "no": 45,
+     "label": "45",
+     "slug": "45",
+     "id": "sushruta.sutra.45",
+     "sa": "द्रवद्रव्यविधि",
+     "iast": "Dravadravyavidhi"
+    },
+    {
+     "no": 46,
+     "label": "46",
+     "slug": "46",
+     "id": "sushruta.sutra.46",
+     "sa": "अन्नपानविधि",
+     "iast": "Annapānavidhi"
+    }
+   ]
+  },
+  {
+   "id": "nidanasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "निदानस्थान",
+    "en": "Nidānasthāna"
+   },
+   "gloss": {
+    "en": "Aetiology",
+    "hi": "निदान"
+   },
+   "intro": {
+    "en": "Diagnosis of 16 groups of mainly surgical diseases, from vātavyādhi and arśas to fractures and diseases of the mouth.",
+    "hi": "मुख्यतः शल्य-रोगों के 16 समूहों का निदान — वातव्याधि, अर्श से भग्न और मुखरोग तक।"
+   },
+   "count": 16,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sushruta.nidana.01",
+     "sa": "वातव्याधिनिदान",
+     "iast": "Vātavyādhinidāna"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sushruta.nidana.02",
+     "sa": "अर्शोनिदान",
+     "iast": "Arśonidāna"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sushruta.nidana.03",
+     "sa": "अश्मरीनिदान",
+     "iast": "Aśmarīnidāna"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sushruta.nidana.04",
+     "sa": "भगन्दरनिदान",
+     "iast": "Bhagandaranidāna"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sushruta.nidana.05",
+     "sa": "कुष्ठनिदान",
+     "iast": "Kuṣṭhanidāna"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sushruta.nidana.06",
+     "sa": "प्रमेहनिदान",
+     "iast": "Pramehanidāna"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sushruta.nidana.07",
+     "sa": "उदरनिदान",
+     "iast": "Udaranidāna"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sushruta.nidana.08",
+     "sa": "मूढगर्भनिदान",
+     "iast": "Mūḍhagarbhanidāna"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sushruta.nidana.09",
+     "sa": "विद्रधिनिदान",
+     "iast": "Vidradhinidāna"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sushruta.nidana.10",
+     "sa": "विसर्पनाडीस्तनरोगनिदान",
+     "iast": "Visarpanāḍīstanaroganidāna"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "sushruta.nidana.11",
+     "sa": "ग्रन्थ्यपच्यर्बुदगलगण्डनिदान",
+     "iast": "Granthyapacyarbudagalagaṇḍanidāna"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "sushruta.nidana.12",
+     "sa": "वृद्ध्युपदंशश्लीपदनिदान",
+     "iast": "Vṛddhyupadaṃśaślīpadanidāna"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "sushruta.nidana.13",
+     "sa": "क्षुद्ररोगनिदान",
+     "iast": "Kṣudraroganidāna"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "sushruta.nidana.14",
+     "sa": "शूकदोषनिदान",
+     "iast": "Śūkadoṣanidāna"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "sushruta.nidana.15",
+     "sa": "भग्ननिदान",
+     "iast": "Bhagnanidāna"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "sushruta.nidana.16",
+     "sa": "मुखरोगनिदान",
+     "iast": "Mukharoganidāna"
+    }
+   ]
+  },
+  {
+   "id": "sharirasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "शारीरस्थान",
+    "en": "Śārīrasthāna"
+   },
+   "gloss": {
+    "en": "Anatomy",
+    "hi": "शारीर"
+   },
+   "intro": {
+    "en": "Creation, embryology, body counts, marma, sirā, dhamanī and venesection, and care in pregnancy — including the method of dissection.",
+    "hi": "सृष्टि, गर्भ, शरीर-संख्या, मर्म, सिरा, धमनी, सिराव्यध और गर्भिणी-परिचर्या — शव-विच्छेदन विधि सहित।"
+   },
+   "count": 10,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sushruta.sharira.01",
+     "sa": "सर्वभूतचिन्ताशारीर",
+     "iast": "Sarvabhūtacintāśārīra"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sushruta.sharira.02",
+     "sa": "शुक्रशोणितशुद्धिशारीर",
+     "iast": "Śukraśoṇitaśuddhiśārīra"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sushruta.sharira.03",
+     "sa": "गर्भावक्रान्तिशारीर",
+     "iast": "Garbhāvakrāntiśārīra"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sushruta.sharira.04",
+     "sa": "गर्भव्याकरणशारीर",
+     "iast": "Garbhavyākaraṇaśārīra"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sushruta.sharira.05",
+     "sa": "शरीरसंख्याव्याकरणशारीर",
+     "iast": "Śarīrasaṃkhyāvyākaraṇaśārīra"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sushruta.sharira.06",
+     "sa": "प्रत्येकमर्मनिर्देशशारीर",
+     "iast": "Pratyekamarmanirdeśaśārīra"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sushruta.sharira.07",
+     "sa": "सिरावर्णविभक्तिशारीर",
+     "iast": "Sirāvarṇavibhaktiśārīra"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sushruta.sharira.08",
+     "sa": "सिराव्यधविधिशारीर",
+     "iast": "Sirāvyadhavidhiśārīra"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sushruta.sharira.09",
+     "sa": "धमनीव्याकरणशारीर",
+     "iast": "Dhamanīvyākaraṇaśārīra"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sushruta.sharira.10",
+     "sa": "गर्भिणीव्याकरणशारीर",
+     "iast": "Garbhiṇīvyākaraṇaśārīra"
+    }
+   ]
+  },
+  {
+   "id": "chikitsasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "चिकित्सास्थान",
+    "en": "Cikitsāsthāna"
+   },
+   "gloss": {
+    "en": "Treatment",
+    "hi": "चिकित्सा"
+   },
+   "intro": {
+    "en": "Management of wounds (the sixty upakramas), fractures and surgical diseases, rasāyana, vājīkaraṇa and pañcakarma.",
+    "hi": "व्रण (षष्टि उपक्रम), भग्न और शल्य-रोगों की चिकित्सा, रसायन, वाजीकरण और पञ्चकर्म।"
+   },
+   "count": 40,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sushruta.chikitsa.01",
+     "sa": "द्विव्रणीयचिकित्सित",
+     "iast": "Dvivraṇīyacikitsita"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sushruta.chikitsa.02",
+     "sa": "सद्योव्रणचिकित्सित",
+     "iast": "Sadyovraṇacikitsita"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sushruta.chikitsa.03",
+     "sa": "भग्नचिकित्सित",
+     "iast": "Bhagnacikitsita"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sushruta.chikitsa.04",
+     "sa": "वातव्याधिचिकित्सित",
+     "iast": "Vātavyādhicikitsita"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sushruta.chikitsa.05",
+     "sa": "महावातव्याधिचिकित्सित",
+     "iast": "Mahāvātavyādhicikitsita"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sushruta.chikitsa.06",
+     "sa": "अर्शश्चिकित्सित",
+     "iast": "Arśaścikitsita"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sushruta.chikitsa.07",
+     "sa": "अश्मरीचिकित्सित",
+     "iast": "Aśmarīcikitsita"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sushruta.chikitsa.08",
+     "sa": "भगन्दरचिकित्सित",
+     "iast": "Bhagandaracikitsita"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sushruta.chikitsa.09",
+     "sa": "कुष्ठचिकित्सित",
+     "iast": "Kuṣṭhacikitsita"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sushruta.chikitsa.10",
+     "sa": "महाकुष्ठचिकित्सित",
+     "iast": "Mahākuṣṭhacikitsita"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "sushruta.chikitsa.11",
+     "sa": "प्रमेहचिकित्सित",
+     "iast": "Pramehacikitsita"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "sushruta.chikitsa.12",
+     "sa": "प्रमेहपिडकाचिकित्सित",
+     "iast": "Pramehapiḍakācikitsita"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "sushruta.chikitsa.13",
+     "sa": "मधुमेहचिकित्सित",
+     "iast": "Madhumehacikitsita"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "sushruta.chikitsa.14",
+     "sa": "उदरचिकित्सित",
+     "iast": "Udaracikitsita"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "sushruta.chikitsa.15",
+     "sa": "मूढगर्भचिकित्सित",
+     "iast": "Mūḍhagarbhacikitsita"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "sushruta.chikitsa.16",
+     "sa": "विद्रधिचिकित्सित",
+     "iast": "Vidradhicikitsita"
+    },
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "sushruta.chikitsa.17",
+     "sa": "विसर्पनाडीस्तनरोगचिकित्सित",
+     "iast": "Visarpanāḍīstanarogacikitsita"
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "sushruta.chikitsa.18",
+     "sa": "ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित",
+     "iast": "Granthyapacyarbudagalagaṇḍacikitsita"
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "sushruta.chikitsa.19",
+     "sa": "वृद्ध्युपदंशश्लीपदचिकित्सित",
+     "iast": "Vṛddhyupadaṃśaślīpadacikitsita"
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "sushruta.chikitsa.20",
+     "sa": "क्षुद्ररोगचिकित्सित",
+     "iast": "Kṣudrarogacikitsita"
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "sushruta.chikitsa.21",
+     "sa": "शूकदोषचिकित्सित",
+     "iast": "Śūkadoṣacikitsita"
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "sushruta.chikitsa.22",
+     "sa": "मुखरोगचिकित्सित",
+     "iast": "Mukharogacikitsita"
+    },
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "sushruta.chikitsa.23",
+     "sa": "शोफचिकित्सित",
+     "iast": "Śophacikitsita"
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "sushruta.chikitsa.24",
+     "sa": "अनागताबाधप्रतिषेध",
+     "iast": "Anāgatābādhapratiṣedha"
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "sushruta.chikitsa.25",
+     "sa": "मिश्रकचिकित्सित",
+     "iast": "Miśrakacikitsita"
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "sushruta.chikitsa.26",
+     "sa": "क्षीणबलीयवाजीकरणचिकित्सित",
+     "iast": "Kṣīṇabalīyavājīkaraṇacikitsita"
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "sushruta.chikitsa.27",
+     "sa": "सर्वोपघातशमनीयरसायनचिकित्सित",
+     "iast": "Sarvopaghātaśamanīyarasāyanacikitsita"
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "sushruta.chikitsa.28",
+     "sa": "मेधायुष्कामीयरसायनचिकित्सित",
+     "iast": "Medhāyuṣkāmīyarasāyanacikitsita"
+    },
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "sushruta.chikitsa.29",
+     "sa": "स्वभावव्याधिप्रतिषेधनीयरसायनचिकित्सित",
+     "iast": "Svabhāvavyādhipratiṣedhanīyarasāyanacikitsita"
+    },
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "sushruta.chikitsa.30",
+     "sa": "निवृत्तसन्तापीयरसायनचिकित्सित",
+     "iast": "Nivṛttasantāpīyarasāyanacikitsita"
+    },
+    {
+     "no": 31,
+     "label": "31",
+     "slug": "31",
+     "id": "sushruta.chikitsa.31",
+     "sa": "स्नेहोपयौगिकचिकित्सित",
+     "iast": "Snehopayaugikacikitsita"
+    },
+    {
+     "no": 32,
+     "label": "32",
+     "slug": "32",
+     "id": "sushruta.chikitsa.32",
+     "sa": "स्वेदावचारणीयचिकित्सित",
+     "iast": "Svedāvacāraṇīyacikitsita"
+    },
+    {
+     "no": 33,
+     "label": "33",
+     "slug": "33",
+     "id": "sushruta.chikitsa.33",
+     "sa": "वमनविरेचनसाध्योपद्रवचिकित्सित",
+     "iast": "Vamanavirecanasādhyopadravacikitsita"
+    },
+    {
+     "no": 34,
+     "label": "34",
+     "slug": "34",
+     "id": "sushruta.chikitsa.34",
+     "sa": "वमनविरेचनव्यापच्चिकित्सित",
+     "iast": "Vamanavirecanavyāpaccikitsita"
+    },
+    {
+     "no": 35,
+     "label": "35",
+     "slug": "35",
+     "id": "sushruta.chikitsa.35",
+     "sa": "नेत्रबस्तिप्रमाणप्रविभागचिकित्सित",
+     "iast": "Netrabastipramāṇapravibhāgacikitsita"
+    },
+    {
+     "no": 36,
+     "label": "36",
+     "slug": "36",
+     "id": "sushruta.chikitsa.36",
+     "sa": "नेत्रबस्तिव्यापच्चिकित्सित",
+     "iast": "Netrabastivyāpaccikitsita"
+    },
+    {
+     "no": 37,
+     "label": "37",
+     "slug": "37",
+     "id": "sushruta.chikitsa.37",
+     "sa": "अनुवासनोत्तरबस्तिचिकित्सित",
+     "iast": "Anuvāsanottarabasticikitsita"
+    },
+    {
+     "no": 38,
+     "label": "38",
+     "slug": "38",
+     "id": "sushruta.chikitsa.38",
+     "sa": "निरूहक्रमचिकित्सित",
+     "iast": "Nirūhakramacikitsita"
+    },
+    {
+     "no": 39,
+     "label": "39",
+     "slug": "39",
+     "id": "sushruta.chikitsa.39",
+     "sa": "आतुरोपद्रवचिकित्सित",
+     "iast": "Āturopadravacikitsita"
+    },
+    {
+     "no": 40,
+     "label": "40",
+     "slug": "40",
+     "id": "sushruta.chikitsa.40",
+     "sa": "धूमनस्यकवलग्रहचिकित्सित",
+     "iast": "Dhūmanasyakavalagrahacikitsita"
+    }
+   ]
+  },
+  {
+   "id": "kalpasthana",
+   "kind": "sthana",
+   "title": {
+    "sa": "कल्पस्थान",
+    "en": "Kalpasthāna"
+   },
+   "gloss": {
+    "en": "Toxicology",
+    "hi": "विष-विज्ञान"
+   },
+   "intro": {
+    "en": "Protection of food from poison, plant and animal poisons, snakebite and its treatment, rodents and insects.",
+    "hi": "अन्न-पान की विष से रक्षा, स्थावर-जङ्गम विष, सर्पदंश और उसकी चिकित्सा, मूषिक और कीट।"
+   },
+   "count": 8,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sushruta.kalpa.01",
+     "sa": "अन्नपानरक्षाकल्प",
+     "iast": "Annapānarakṣākalpa"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sushruta.kalpa.02",
+     "sa": "स्थावरविषविज्ञानीय",
+     "iast": "Sthāvaraviṣavijñānīya"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sushruta.kalpa.03",
+     "sa": "जङ्गमविषविज्ञानीय",
+     "iast": "Jaṅgamaviṣavijñānīya"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sushruta.kalpa.04",
+     "sa": "सर्पदष्टविषविज्ञानीय",
+     "iast": "Sarpadaṣṭaviṣavijñānīya"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sushruta.kalpa.05",
+     "sa": "सर्पदष्टविषचिकित्सित",
+     "iast": "Sarpadaṣṭaviṣacikitsita"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sushruta.kalpa.06",
+     "sa": "दुन्दुभिस्वनीय",
+     "iast": "Dundubhisvanīya"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sushruta.kalpa.07",
+     "sa": "मूषिककल्प",
+     "iast": "Mūṣikakalpa"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sushruta.kalpa.08",
+     "sa": "कीटकल्प",
+     "iast": "Kīṭakalpa"
+    }
+   ]
+  },
+  {
+   "id": "uttaratantra",
+   "kind": "sthana",
+   "title": {
+    "sa": "उत्तरतन्त्र",
+    "en": "Uttara Tantra"
+   },
+   "gloss": {
+    "en": "Supplement",
+    "hi": "परिशिष्ट तन्त्र"
+   },
+   "intro": {
+    "en": "The later supplement of 66 chapters that completes the eight branches: Śālākya (1–26), Kaumārabhṛtya (27–38), Kāyacikitsā (39–59), Bhūtavidyā (60–62) and the tantra-bhūṣaṇa chapters (63–66).",
+    "hi": "66 अध्यायों का परवर्ती तन्त्र जो अष्टाङ्ग पूर्ण करता है: शालाक्य (1–26), कौमारभृत्य (27–38), कायचिकित्सा (39–59), भूतविद्या (60–62) और तन्त्रभूषण अध्याय (63–66)।"
+   },
+   "count": 66,
+   "groups": [
+    {
+     "title": {
+      "sa": "शालाक्यतन्त्र",
+      "en": "Śālākya tantra"
+     },
+     "gloss": {
+      "en": "Śālākya tantra",
+      "hi": "शालाक्य तन्त्र"
+     },
+     "from": 1,
+     "to": 26
+    },
+    {
+     "title": {
+      "sa": "कौमारभृत्यतन्त्र",
+      "en": "Kaumārabhṛtya tantra"
+     },
+     "gloss": {
+      "en": "Kaumārabhṛtya tantra",
+      "hi": "कौमारभृत्य तन्त्र"
+     },
+     "from": 27,
+     "to": 38
+    },
+    {
+     "title": {
+      "sa": "कायचिकित्सातन्त्र",
+      "en": "Kāyacikitsā tantra"
+     },
+     "gloss": {
+      "en": "Kāyacikitsā tantra",
+      "hi": "कायचिकित्सा तन्त्र"
+     },
+     "from": 39,
+     "to": 59
+    },
+    {
+     "title": {
+      "sa": "भूतविद्यातन्त्र",
+      "en": "Bhūtavidyā tantra"
+     },
+     "gloss": {
+      "en": "Bhūtavidyā tantra",
+      "hi": "भूतविद्या तन्त्र"
+     },
+     "from": 60,
+     "to": 62
+    },
+    {
+     "title": {
+      "sa": "तन्त्रभूषणाध्याय",
+      "en": "Tantra-bhūṣaṇa chapters"
+     },
+     "gloss": {
+      "en": "Tantra-bhūṣaṇa chapters",
+      "hi": "तन्त्रभूषण अध्याय"
+     },
+     "from": 63,
+     "to": 66
+    }
+   ],
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sushruta.uttara.01",
+     "sa": "औपद्रविक",
+     "iast": "Aupadravika"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sushruta.uttara.02",
+     "sa": "सन्धिगतरोगविज्ञानीय",
+     "iast": "Sandhigatarogavijñānīya"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sushruta.uttara.03",
+     "sa": "वर्त्मगतरोगविज्ञानीय",
+     "iast": "Vartmagatarogavijñānīya"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sushruta.uttara.04",
+     "sa": "शुक्लगतरोगविज्ञानीय",
+     "iast": "Śuklagatarogavijñānīya"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sushruta.uttara.05",
+     "sa": "कृष्णगतरोगविज्ञानीय",
+     "iast": "Kṛṣṇagatarogavijñānīya"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sushruta.uttara.06",
+     "sa": "सर्वगतरोगविज्ञानीय",
+     "iast": "Sarvagatarogavijñānīya"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sushruta.uttara.07",
+     "sa": "दृष्टिगतरोगविज्ञानीय",
+     "iast": "Dṛṣṭigatarogavijñānīya"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sushruta.uttara.08",
+     "sa": "चिकित्सितप्रविभागविज्ञानीय",
+     "iast": "Cikitsitapravibhāgavijñānīya"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sushruta.uttara.09",
+     "sa": "वाताभिष्यन्दप्रतिषेध",
+     "iast": "Vātābhiṣyandapratiṣedha"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sushruta.uttara.10",
+     "sa": "पित्ताभिष्यन्दप्रतिषेध",
+     "iast": "Pittābhiṣyandapratiṣedha"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "sushruta.uttara.11",
+     "sa": "श्लेष्माभिष्यन्दप्रतिषेध",
+     "iast": "Śleṣmābhiṣyandapratiṣedha"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "sushruta.uttara.12",
+     "sa": "रक्ताभिष्यन्दप्रतिषेध",
+     "iast": "Raktābhiṣyandapratiṣedha"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "sushruta.uttara.13",
+     "sa": "लेख्यरोगप्रतिषेध",
+     "iast": "Lekhyarogapratiṣedha"
+    },
+    {
+     "no": 14,
+     "label": "14",
+     "slug": "14",
+     "id": "sushruta.uttara.14",
+     "sa": "भेद्यरोगप्रतिषेध",
+     "iast": "Bhedyarogapratiṣedha"
+    },
+    {
+     "no": 15,
+     "label": "15",
+     "slug": "15",
+     "id": "sushruta.uttara.15",
+     "sa": "छेद्यरोगप्रतिषेध",
+     "iast": "Chedyarogapratiṣedha"
+    },
+    {
+     "no": 16,
+     "label": "16",
+     "slug": "16",
+     "id": "sushruta.uttara.16",
+     "sa": "पक्ष्मकोपप्रतिषेध",
+     "iast": "Pakṣmakopapratiṣedha"
+    },
+    {
+     "no": 17,
+     "label": "17",
+     "slug": "17",
+     "id": "sushruta.uttara.17",
+     "sa": "दृष्टिगतरोगप्रतिषेध",
+     "iast": "Dṛṣṭigatarogapratiṣedha"
+    },
+    {
+     "no": 18,
+     "label": "18",
+     "slug": "18",
+     "id": "sushruta.uttara.18",
+     "sa": "क्रियाकल्प",
+     "iast": "Kriyākalpa"
+    },
+    {
+     "no": 19,
+     "label": "19",
+     "slug": "19",
+     "id": "sushruta.uttara.19",
+     "sa": "नयनाभिघातप्रतिषेध",
+     "iast": "Nayanābhighātapratiṣedha"
+    },
+    {
+     "no": 20,
+     "label": "20",
+     "slug": "20",
+     "id": "sushruta.uttara.20",
+     "sa": "कर्णगतरोगविज्ञानीय",
+     "iast": "Karṇagatarogavijñānīya"
+    },
+    {
+     "no": 21,
+     "label": "21",
+     "slug": "21",
+     "id": "sushruta.uttara.21",
+     "sa": "कर्णगतरोगप्रतिषेध",
+     "iast": "Karṇagatarogapratiṣedha"
+    },
+    {
+     "no": 22,
+     "label": "22",
+     "slug": "22",
+     "id": "sushruta.uttara.22",
+     "sa": "नासागतरोगविज्ञानीय",
+     "iast": "Nāsāgatarogavijñānīya"
+    },
+    {
+     "no": 23,
+     "label": "23",
+     "slug": "23",
+     "id": "sushruta.uttara.23",
+     "sa": "नासागतरोगप्रतिषेध",
+     "iast": "Nāsāgatarogapratiṣedha"
+    },
+    {
+     "no": 24,
+     "label": "24",
+     "slug": "24",
+     "id": "sushruta.uttara.24",
+     "sa": "प्रतिश्यायप्रतिषेध",
+     "iast": "Pratiśyāyapratiṣedha"
+    },
+    {
+     "no": 25,
+     "label": "25",
+     "slug": "25",
+     "id": "sushruta.uttara.25",
+     "sa": "शिरोरोगविज्ञानीय",
+     "iast": "Śirorogavijñānīya"
+    },
+    {
+     "no": 26,
+     "label": "26",
+     "slug": "26",
+     "id": "sushruta.uttara.26",
+     "sa": "शिरोरोगप्रतिषेध",
+     "iast": "Śirorogapratiṣedha"
+    },
+    {
+     "no": 27,
+     "label": "27",
+     "slug": "27",
+     "id": "sushruta.uttara.27",
+     "sa": "नवग्रहाकृतिविज्ञानीय",
+     "iast": "Navagrahākṛtivijñānīya"
+    },
+    {
+     "no": 28,
+     "label": "28",
+     "slug": "28",
+     "id": "sushruta.uttara.28",
+     "sa": "स्कन्दग्रहप्रतिषेध",
+     "iast": "Skandagrahapratiṣedha"
+    },
+    {
+     "no": 29,
+     "label": "29",
+     "slug": "29",
+     "id": "sushruta.uttara.29",
+     "sa": "स्कन्दापस्मारप्रतिषेध",
+     "iast": "Skandāpasmārapratiṣedha"
+    },
+    {
+     "no": 30,
+     "label": "30",
+     "slug": "30",
+     "id": "sushruta.uttara.30",
+     "sa": "शकुनीप्रतिषेध",
+     "iast": "Śakunīpratiṣedha"
+    },
+    {
+     "no": 31,
+     "label": "31",
+     "slug": "31",
+     "id": "sushruta.uttara.31",
+     "sa": "रेवतीप्रतिषेध",
+     "iast": "Revatīpratiṣedha"
+    },
+    {
+     "no": 32,
+     "label": "32",
+     "slug": "32",
+     "id": "sushruta.uttara.32",
+     "sa": "पूतनाप्रतिषेध",
+     "iast": "Pūtanāpratiṣedha"
+    },
+    {
+     "no": 33,
+     "label": "33",
+     "slug": "33",
+     "id": "sushruta.uttara.33",
+     "sa": "अन्धपूतनाप्रतिषेध",
+     "iast": "Andhapūtanāpratiṣedha"
+    },
+    {
+     "no": 34,
+     "label": "34",
+     "slug": "34",
+     "id": "sushruta.uttara.34",
+     "sa": "शीतपूतनाप्रतिषेध",
+     "iast": "Śītapūtanāpratiṣedha"
+    },
+    {
+     "no": 35,
+     "label": "35",
+     "slug": "35",
+     "id": "sushruta.uttara.35",
+     "sa": "मुखमण्डिकाप्रतिषेध",
+     "iast": "Mukhamaṇḍikāpratiṣedha"
+    },
+    {
+     "no": 36,
+     "label": "36",
+     "slug": "36",
+     "id": "sushruta.uttara.36",
+     "sa": "नैगमेषप्रतिषेध",
+     "iast": "Naigameṣapratiṣedha"
+    },
+    {
+     "no": 37,
+     "label": "37",
+     "slug": "37",
+     "id": "sushruta.uttara.37",
+     "sa": "ग्रहोत्पत्ति",
+     "iast": "Grahotpatti"
+    },
+    {
+     "no": 38,
+     "label": "38",
+     "slug": "38",
+     "id": "sushruta.uttara.38",
+     "sa": "योनिव्यापत्प्रतिषेध",
+     "iast": "Yonivyāpatpratiṣedha"
+    },
+    {
+     "no": 39,
+     "label": "39",
+     "slug": "39",
+     "id": "sushruta.uttara.39",
+     "sa": "ज्वरप्रतिषेध",
+     "iast": "Jvarapratiṣedha"
+    },
+    {
+     "no": 40,
+     "label": "40",
+     "slug": "40",
+     "id": "sushruta.uttara.40",
+     "sa": "अतीसारप्रतिषेध",
+     "iast": "Atīsārapratiṣedha"
+    },
+    {
+     "no": 41,
+     "label": "41",
+     "slug": "41",
+     "id": "sushruta.uttara.41",
+     "sa": "शोषप्रतिषेध",
+     "iast": "Śoṣapratiṣedha"
+    },
+    {
+     "no": 42,
+     "label": "42",
+     "slug": "42",
+     "id": "sushruta.uttara.42",
+     "sa": "गुल्मप्रतिषेध",
+     "iast": "Gulmapratiṣedha"
+    },
+    {
+     "no": 43,
+     "label": "43",
+     "slug": "43",
+     "id": "sushruta.uttara.43",
+     "sa": "हृद्रोगप्रतिषेध",
+     "iast": "Hṛdrogapratiṣedha"
+    },
+    {
+     "no": 44,
+     "label": "44",
+     "slug": "44",
+     "id": "sushruta.uttara.44",
+     "sa": "पाण्डुरोगप्रतिषेध",
+     "iast": "Pāṇḍurogapratiṣedha"
+    },
+    {
+     "no": 45,
+     "label": "45",
+     "slug": "45",
+     "id": "sushruta.uttara.45",
+     "sa": "रक्तपित्तप्रतिषेध",
+     "iast": "Raktapittapratiṣedha"
+    },
+    {
+     "no": 46,
+     "label": "46",
+     "slug": "46",
+     "id": "sushruta.uttara.46",
+     "sa": "मूर्च्छाप्रतिषेध",
+     "iast": "Mūrcchāpratiṣedha"
+    },
+    {
+     "no": 47,
+     "label": "47",
+     "slug": "47",
+     "id": "sushruta.uttara.47",
+     "sa": "पानात्ययप्रतिषेध",
+     "iast": "Pānātyayapratiṣedha"
+    },
+    {
+     "no": 48,
+     "label": "48",
+     "slug": "48",
+     "id": "sushruta.uttara.48",
+     "sa": "तृष्णाप्रतिषेध",
+     "iast": "Tṛṣṇāpratiṣedha"
+    },
+    {
+     "no": 49,
+     "label": "49",
+     "slug": "49",
+     "id": "sushruta.uttara.49",
+     "sa": "छर्दिप्रतिषेध",
+     "iast": "Chardipratiṣedha"
+    },
+    {
+     "no": 50,
+     "label": "50",
+     "slug": "50",
+     "id": "sushruta.uttara.50",
+     "sa": "हिक्काप्रतिषेध",
+     "iast": "Hikkāpratiṣedha"
+    },
+    {
+     "no": 51,
+     "label": "51",
+     "slug": "51",
+     "id": "sushruta.uttara.51",
+     "sa": "श्वासप्रतिषेध",
+     "iast": "Śvāsapratiṣedha"
+    },
+    {
+     "no": 52,
+     "label": "52",
+     "slug": "52",
+     "id": "sushruta.uttara.52",
+     "sa": "कासप्रतिषेध",
+     "iast": "Kāsapratiṣedha"
+    },
+    {
+     "no": 53,
+     "label": "53",
+     "slug": "53",
+     "id": "sushruta.uttara.53",
+     "sa": "स्वरभेदप्रतिषेध",
+     "iast": "Svarabhedapratiṣedha"
+    },
+    {
+     "no": 54,
+     "label": "54",
+     "slug": "54",
+     "id": "sushruta.uttara.54",
+     "sa": "क्रिमिरोगप्रतिषेध",
+     "iast": "Krimirogapratiṣedha"
+    },
+    {
+     "no": 55,
+     "label": "55",
+     "slug": "55",
+     "id": "sushruta.uttara.55",
+     "sa": "उदावर्तप्रतिषेध",
+     "iast": "Udāvartapratiṣedha"
+    },
+    {
+     "no": 56,
+     "label": "56",
+     "slug": "56",
+     "id": "sushruta.uttara.56",
+     "sa": "विसूचिकाप्रतिषेध",
+     "iast": "Visūcikāpratiṣedha"
+    },
+    {
+     "no": 57,
+     "label": "57",
+     "slug": "57",
+     "id": "sushruta.uttara.57",
+     "sa": "अरोचकप्रतिषेध",
+     "iast": "Arocakapratiṣedha"
+    },
+    {
+     "no": 58,
+     "label": "58",
+     "slug": "58",
+     "id": "sushruta.uttara.58",
+     "sa": "मूत्राघातप्रतिषेध",
+     "iast": "Mūtrāghātapratiṣedha"
+    },
+    {
+     "no": 59,
+     "label": "59",
+     "slug": "59",
+     "id": "sushruta.uttara.59",
+     "sa": "मूत्रकृच्छ्रप्रतिषेध",
+     "iast": "Mūtrakṛcchrapratiṣedha"
+    },
+    {
+     "no": 60,
+     "label": "60",
+     "slug": "60",
+     "id": "sushruta.uttara.60",
+     "sa": "अमानुषोपसर्गप्रतिषेध",
+     "iast": "Amānuṣopasargapratiṣedha"
+    },
+    {
+     "no": 61,
+     "label": "61",
+     "slug": "61",
+     "id": "sushruta.uttara.61",
+     "sa": "अपस्मारप्रतिषेध",
+     "iast": "Apasmārapratiṣedha"
+    },
+    {
+     "no": 62,
+     "label": "62",
+     "slug": "62",
+     "id": "sushruta.uttara.62",
+     "sa": "उन्मादप्रतिषेध",
+     "iast": "Unmādapratiṣedha"
+    },
+    {
+     "no": 63,
+     "label": "63",
+     "slug": "63",
+     "id": "sushruta.uttara.63",
+     "sa": "रसभेदविकल्प",
+     "iast": "Rasabhedavikalpa"
+    },
+    {
+     "no": 64,
+     "label": "64",
+     "slug": "64",
+     "id": "sushruta.uttara.64",
+     "sa": "स्वस्थवृत्त",
+     "iast": "Svasthavṛtta"
+    },
+    {
+     "no": 65,
+     "label": "65",
+     "slug": "65",
+     "id": "sushruta.uttara.65",
+     "sa": "तन्त्रयुक्ति",
+     "iast": "Tantrayukti"
+    },
+    {
+     "no": 66,
+     "label": "66",
+     "slug": "66",
+     "id": "sushruta.uttara.66",
+     "sa": "दोषभेदविकल्प",
+     "iast": "Doṣabhedavikalpa"
+    }
+   ]
+  }
+ ]
+}

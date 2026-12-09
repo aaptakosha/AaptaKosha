@@ -1,0 +1,440 @@
+{
+ "text_id": "sarangadhara",
+ "order": 5,
+ "title": {
+  "sa": "शार्ङ्गधरसंहिता",
+  "en": "Sharangadhara Samhita"
+ },
+ "tagline": {
+  "en": "Bhaiṣajya kalpanā — pharmaceutics",
+  "hi": "भैषज्यकल्पना का ग्रन्थ"
+ },
+ "review_status": "ai_drafted",
+ "intro": {
+  "lineage": [
+   {
+    "sa": "दामोदर",
+    "en": "Dāmodara",
+    "role": {
+     "en": "father",
+     "hi": "पिता"
+    }
+   },
+   {
+    "sa": "शार्ङ्गधर",
+    "en": "Śārṅgadhara",
+    "role": {
+     "en": "author",
+     "hi": "रचयिता"
+    }
+   }
+  ],
+  "period": {
+   "en": "Commonly placed around the 13th–14th century CE.",
+   "hi": "सामान्यतः ईसा की तेरहवीं–चौदहवीं शताब्दी।"
+  },
+  "structure": {
+   "en": "3 khaṇḍas, 32 chapters: Pūrva 7 · Madhyama 12 · Uttara 13.",
+   "hi": "3 खण्ड, 32 अध्याय: पूर्व 7 · मध्यम 12 · उत्तर 13।"
+  },
+  "importance": {
+   "en": "One of the Laghutrayī and the standard text for dosage forms, weights and measures, and the preparation of metals and minerals.",
+   "hi": "लघुत्रयी का ग्रन्थ; कल्पनाओं, मान-परिभाषा तथा धातु-खनिजों के शोधन-मारण का मानक ग्रन्थ।"
+  },
+  "commentaries": [
+   {
+    "name": {
+     "sa": "दीपिका",
+     "en": "Dīpikā"
+    },
+    "author": {
+     "en": "Āḍhamalla",
+     "hi": "आढमल्ल"
+    }
+   },
+   {
+    "name": {
+     "sa": "गूढार्थदीपिका",
+     "en": "Gūḍhārtha Dīpikā"
+    },
+    "author": {
+     "en": "Kāśīrāma",
+     "hi": "काशीराम"
+    }
+   }
+  ],
+  "exam_points": [
+   {
+    "en": "Earliest classical account of nāḍī parīkṣā (Pūrva 3).",
+    "hi": "नाडी-परीक्षा का प्राचीनतम शास्त्रीय वर्णन (पूर्व ३)।"
+   },
+   {
+    "en": "Pañcavidha kaṣāya kalpanā — Madhyama 1–5.",
+    "hi": "पञ्चविध कषाय कल्पना — मध्यम १–५।"
+   },
+   {
+    "en": "Māna paribhāṣā (weights and measures) — Pūrva 1.",
+    "hi": "मान-परिभाषा — पूर्व १।"
+   },
+   {
+    "en": "Uttara khaṇḍa covers pañcakarma and allied procedures.",
+    "hi": "उत्तरखण्ड में पञ्चकर्म और सम्बद्ध विधियाँ हैं।"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "id": "purva",
+   "kind": "khanda",
+   "title": {
+    "sa": "पूर्वखण्ड",
+    "en": "Pūrva Khaṇḍa"
+   },
+   "gloss": {
+    "en": "Fundamentals",
+    "hi": "मूल विषय"
+   },
+   "intro": {
+    "en": "Weights and measures, rules of medication, pulse examination, actions of drugs, anatomy and physiology of digestion, and the list of diseases.",
+    "hi": "मान-परिभाषा, भैषज्य-नियम, नाडी-परीक्षा, द्रव्य-कर्म, शरीर और आहार-परिणाम, तथा रोग-गणना।"
+   },
+   "count": 7,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sarangadhara.purva.01",
+     "sa": "परिभाषा",
+     "iast": "Paribhāṣā",
+     "notes": [
+      "note.dg.12-dravya-sangrahana-apamishrana",
+      "note.rb.01-mana-paribhasha"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sarangadhara.purva.02",
+     "sa": "भैषज्याख्यानक",
+     "iast": "Bhaiṣajyākhyānaka"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sarangadhara.purva.03",
+     "sa": "नाडीपरीक्षादिविधि",
+     "iast": "Nāḍīparīkṣādividhi"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sarangadhara.purva.04",
+     "sa": "दीपनपाचनादिकथन",
+     "iast": "Dīpanapācanādikathana",
+     "notes": [
+      "note.dg.09-karma-dipanadi"
+     ]
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sarangadhara.purva.05",
+     "sa": "कलादिकाख्यान",
+     "iast": "Kalādikākhyāna"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sarangadhara.purva.06",
+     "sa": "आहारादिगतिकथन",
+     "iast": "Āhārādigatikathana"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sarangadhara.purva.07",
+     "sa": "रोगगणना",
+     "iast": "Rogagaṇanā"
+    }
+   ]
+  },
+  {
+   "id": "madhyama",
+   "kind": "khanda",
+   "title": {
+    "sa": "मध्यमखण्ड",
+    "en": "Madhyama Khaṇḍa"
+   },
+   "gloss": {
+    "en": "Dosage forms",
+    "hi": "कल्पनाएँ"
+   },
+   "intro": {
+    "en": "The dosage forms in turn — svarasa, kvātha, phāṇṭa, hima, kalka, cūrṇa, vaṭī, avaleha, sneha, sandhāna — and purification and incineration of metals and mercury.",
+    "hi": "क्रमशः कल्पनाएँ — स्वरस, क्वाथ, फाण्ट, हिम, कल्क, चूर्ण, वटी, अवलेह, स्नेह, सन्धान — तथा धातु और पारद का शोधन-मारण।"
+   },
+   "count": 12,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sarangadhara.madhyama.01",
+     "sa": "स्वरसादिकल्पना",
+     "iast": "Svarasādikalpanā",
+     "notes": [
+      "note.rb.02-panchavidha-kashaya-swarasa"
+     ]
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sarangadhara.madhyama.02",
+     "sa": "क्वाथादिकल्पना",
+     "iast": "Kvāthādikalpanā",
+     "notes": [
+      "note.rb.04-kwatha-kalpana"
+     ]
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sarangadhara.madhyama.03",
+     "sa": "फाण्टादिकल्पना",
+     "iast": "Phāṇṭādikalpanā",
+     "notes": [
+      "note.rb.05-hima-phanta-mantha"
+     ]
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sarangadhara.madhyama.04",
+     "sa": "हिमकल्पना",
+     "iast": "Himakalpanā"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sarangadhara.madhyama.05",
+     "sa": "कल्ककल्पना",
+     "iast": "Kalkakalpanā",
+     "notes": [
+      "note.rb.03-kalka-kalpana"
+     ]
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sarangadhara.madhyama.06",
+     "sa": "चूर्णकल्पना",
+     "iast": "Cūrṇakalpanā",
+     "notes": [
+      "note.rb.06-churna-kalpana"
+     ]
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sarangadhara.madhyama.07",
+     "sa": "वटककल्पना",
+     "iast": "Vaṭakakalpanā",
+     "notes": [
+      "note.rb.07-vati-gutika-kalpana"
+     ]
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sarangadhara.madhyama.08",
+     "sa": "अवलेहकल्पना",
+     "iast": "Avalehakalpanā",
+     "notes": [
+      "note.rb.08-avaleha-kalpana"
+     ]
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sarangadhara.madhyama.09",
+     "sa": "स्नेहकल्पना",
+     "iast": "Snehakalpanā",
+     "notes": [
+      "note.rb.09-sneha-kalpana"
+     ]
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sarangadhara.madhyama.10",
+     "sa": "सन्धानकल्पना",
+     "iast": "Sandhānakalpanā",
+     "notes": [
+      "note.rb.10-sandhana-kalpana"
+     ]
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "sarangadhara.madhyama.11",
+     "sa": "धातुशोधनमारणकल्पना",
+     "iast": "Dhātuśodhanamāraṇakalpanā",
+     "notes": [
+      "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha"
+     ]
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "sarangadhara.madhyama.12",
+     "sa": "रसादिशोधनमारणकल्पना",
+     "iast": "Rasādiśodhanamāraṇakalpanā",
+     "notes": [
+      "note.rb.11-rasa-paribhasha-parada"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uttara",
+   "kind": "khanda",
+   "title": {
+    "sa": "उत्तरखण्ड",
+    "en": "Uttara Khaṇḍa"
+   },
+   "gloss": {
+    "en": "Procedures",
+    "hi": "कर्म-विधि"
+   },
+   "intro": {
+    "en": "Pañcakarma and allied procedures: snehana, svedana, vamana, virecana, the bastis, nasya, dhūmapāna, gaṇḍūṣa, lepa, bloodletting and eye care.",
+    "hi": "पञ्चकर्म और सम्बद्ध विधियाँ: स्नेहन, स्वेदन, वमन, विरेचन, बस्ति, नस्य, धूमपान, गण्डूष, लेप, रक्तमोक्षण और नेत्र-कर्म।"
+   },
+   "count": 13,
+   "chapters": [
+    {
+     "no": 1,
+     "label": "1",
+     "slug": "1",
+     "id": "sarangadhara.uttara.01",
+     "sa": "स्नेहपानविधि",
+     "iast": "Snehapānavidhi"
+    },
+    {
+     "no": 2,
+     "label": "2",
+     "slug": "2",
+     "id": "sarangadhara.uttara.02",
+     "sa": "स्वेदविधि",
+     "iast": "Svedavidhi"
+    },
+    {
+     "no": 3,
+     "label": "3",
+     "slug": "3",
+     "id": "sarangadhara.uttara.03",
+     "sa": "वमनविधि",
+     "iast": "Vamanavidhi"
+    },
+    {
+     "no": 4,
+     "label": "4",
+     "slug": "4",
+     "id": "sarangadhara.uttara.04",
+     "sa": "विरेचनविधि",
+     "iast": "Virecanavidhi"
+    },
+    {
+     "no": 5,
+     "label": "5",
+     "slug": "5",
+     "id": "sarangadhara.uttara.05",
+     "sa": "स्नेहबस्तिविधि",
+     "iast": "Snehabastividhi"
+    },
+    {
+     "no": 6,
+     "label": "6",
+     "slug": "6",
+     "id": "sarangadhara.uttara.06",
+     "sa": "निरूहबस्तिविधि",
+     "iast": "Nirūhabastividhi"
+    },
+    {
+     "no": 7,
+     "label": "7",
+     "slug": "7",
+     "id": "sarangadhara.uttara.07",
+     "sa": "उत्तरबस्तिविधि",
+     "iast": "Uttarabastividhi"
+    },
+    {
+     "no": 8,
+     "label": "8",
+     "slug": "8",
+     "id": "sarangadhara.uttara.08",
+     "sa": "नस्यविधि",
+     "iast": "Nasyavidhi"
+    },
+    {
+     "no": 9,
+     "label": "9",
+     "slug": "9",
+     "id": "sarangadhara.uttara.09",
+     "sa": "धूमपानविधि",
+     "iast": "Dhūmapānavidhi"
+    },
+    {
+     "no": 10,
+     "label": "10",
+     "slug": "10",
+     "id": "sarangadhara.uttara.10",
+     "sa": "गण्डूषादिविधि",
+     "iast": "Gaṇḍūṣādividhi"
+    },
+    {
+     "no": 11,
+     "label": "11",
+     "slug": "11",
+     "id": "sarangadhara.uttara.11",
+     "sa": "लेपादिविधि",
+     "iast": "Lepādividhi"
+    },
+    {
+     "no": 12,
+     "label": "12",
+     "slug": "12",
+     "id": "sarangadhara.uttara.12",
+     "sa": "शोणितस्रावविधि",
+     "iast": "Śoṇitasrāvavidhi"
+    },
+    {
+     "no": 13,
+     "label": "13",
+     "slug": "13",
+     "id": "sarangadhara.uttara.13",
+     "sa": "नेत्रप्रसादनविधि",
+     "iast": "Netraprasādanavidhi"
+    }
+   ]
+  }
+ ]
+}
