@@ -1,4 +1,34 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { NextConfig } from "next";
+
+type Redirect = { source: string; destination: string; permanent: boolean };
+
+/**
+ * Dotted content ids (`ashtanga.hridaya.sutra.06`) are the canonical URLs. People type and share them
+ * with hyphens (`ashtanga-hridaya-sutra-06`) or without the zero padding (`…sutra.6`), which used to 404.
+ * Every samhita chapter and assessment in the registry gets permanent redirects from those forms, so the
+ * rule is generic across texts and costs nothing at runtime (no middleware).
+ */
+function contentAliasRedirects(): Redirect[] {
+  const routes: Record<string, string> = { samhita_chapter: "/samhita", assessment: "/practice" };
+  let entries: { content_id: string; kind: string }[];
+  try {
+    entries = JSON.parse(readFileSync(join(process.cwd(), "../../packages/content/data/registry.json"), "utf8")).entries;
+  } catch {
+    return [];
+  }
+  const out = new Map<string, Redirect>();
+  for (const { content_id: id, kind } of entries) {
+    const base = routes[kind];
+    if (!base || !id.includes(".") || !/^[a-z0-9.]+$/.test(id)) continue;
+    const unpadded = id.replace(/\.0+(\d)/g, ".$1");
+    for (const alias of new Set([id.replaceAll(".", "-"), unpadded, unpadded.replaceAll(".", "-")])) {
+      if (alias !== id) out.set(alias, { source: `${base}/${alias}`, destination: `${base}/${id}`, permanent: true });
+    }
+  }
+  return [...out.values()];
+}
 
 /**
  * Content-Security-Policy. Pages are statically generated, so per-request nonces are not
@@ -36,6 +66,14 @@ const config: NextConfig = {
   transpilePackages: ["@aaptakosha/core", "@aaptakosha/content"],
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    return [
+      ...contentAliasRedirects(),
+      // NCISM BAMS has three professional years; the third is the final one. Old links to a 4th / "final" year.
+      { source: "/curriculum/4", destination: "/curriculum#year-3", permanent: true },
+      { source: "/curriculum/final", destination: "/curriculum#year-3", permanent: true },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

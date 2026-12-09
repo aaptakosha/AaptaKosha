@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { adjacentChapters, buildReaderGroups, chapterReviewSummary, showVerseBadge, sthanaTitle, verseReview, verseReviewBadgeFor, type VerseReview, type RegistryEntry, type Verse } from "@aaptakosha/core";
-import { T } from "@/components/providers";
+import { Count, T } from "@/components/providers";
 import { ReaderControls } from "@/components/reader-controls";
 import { ReadingTracker } from "@/components/reading-tracker";
 import { ReviewBadge } from "@/components/review-badge";
@@ -141,7 +141,7 @@ export default async function ReaderPage({ params }: Params) {
         <p className="eyebrow">{ch.text_title_hi} · {sthana?.hi ?? ch.section_title_hi} · {ch.chapter_no}</p>
         <h1>{ch.title_hi}</h1>
         {ch.title_en && <p className="muted">{ch.title_en}</p>}
-        <p className="muted small">{ch.verses.length} <T k="verses" /> · {ch.completeness === "full" ? <T k="completeness_full" /> : ch.completeness === "partial" ? <T k="completeness_partial" /> : <T k="completeness_outline" />}</p>
+        <p className="muted small"><Count n={ch.verses.length} noun="verses" /> · {ch.completeness === "full" ? <T k="completeness_full" /> : ch.completeness === "partial" ? <T k="completeness_partial" /> : <T k="completeness_outline" />}</p>
         {review.length > 0 && (
           <div className="review-row">
             {review.map((r) => <ReviewBadge key={r.review} badge={verseReviewBadgeFor(r.review)} count={r.count} />)}

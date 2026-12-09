@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
 import { Bi } from "./bi";
+import { Count } from "./providers";
 import { Icon, type IconName } from "./icons";
 import { KoshaMark } from "./kosha-mark";
 import { StoryObserver } from "./story-observer";
@@ -119,8 +120,11 @@ export function LandingStory({ verse, mcq, shelf }: { verse?: StoryVerse; mcq?: 
               <li key={s.text_id} className={`shelf-leaf ${accentClass(s.text_id)}`} style={{ "--i": i } as CSSProperties}>
                 <span className="shelf-abbr" aria-hidden>{SAMHITA_SHORT[s.text_id]?.hi}</span>
                 <span className="shelf-name" lang="sa">{s.title.hi}</span>
+                {/* sr-only separators: read as "चरकसंहिता, Charaka Samhita, 12 chapters", not run together */}
+                <span className="sr-only">, </span>
                 <span className="shelf-en" lang="en">{s.title.en}</span>
-                <span className="shelf-count">{s.chapters} <Bi hi="अध्याय" en={s.chapters === 1 ? "chapter" : "chapters"} /></span>
+                <span className="sr-only">, </span>
+                <span className="shelf-count"><Count n={s.chapters} noun="chapters" /></span>
               </li>
             ))}
           </ul>
@@ -308,7 +312,6 @@ export function ExploreGrid({ counts }: { counts: ExploreCounts }) {
       line: { hi: "NCISM पाठ्यक्रम, वर्षवार विषय और जुड़े अध्याय", en: "NCISM syllabus, year by year, linked to the chapters" },
       href: "/curriculum",
       links: counts.years.map((y) => ({ href: `/curriculum#year-${y.year}`, label: { hi: `${y.year} प्रोफ़ · ${y.subjects} विषय`, en: `${ordinal(y.year)} Prof · ${y.subjects} subjects` } })),
-      soon: [{ hi: "अंतिम प्रोफ़", en: "Final Prof" }],
     },
     {
       icon: "timer",

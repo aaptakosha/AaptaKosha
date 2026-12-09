@@ -441,6 +441,12 @@ th { background: var(--neem-soft); }
 .option.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .option:disabled { cursor: default; }
 .option-key { font-weight: 700; color: var(--muted); }
+.option-mark { margin-left: auto; padding-left: 8px; font-weight: 700; white-space: nowrap; font-size: 0.85em; }
+.option-mark.ok { color: var(--ok); } .option-mark.bad { color: var(--bad); }
+.option-mark-text { font-weight: 600; margin-left: 4px; }
+.paper-legend { margin: 6px 0 0; }
+.paper-review-meta { margin-top: 10px; }
+.paper-review-meta .refs { margin: 4px 0 0; padding-left: 18px; }
 .quiz-nav { display: flex; justify-content: space-between; gap: 8px; margin-top: 12px; }
 .feedback { border-radius: 10px; padding: 10px 14px; margin-top: 12px; }
 .feedback.ok { background: var(--ok-soft); } .feedback.bad { background: var(--bad-soft); }

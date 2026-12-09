@@ -1,7 +1,11 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { answerStatus, formatClock, optionLetter, remainingSeconds, scorePaper, type PaperScore, type PoolQuestion } from "@aaptakosha/core";
+import Link from "next/link";
 import { Bi } from "./bi";
+import { OptionMark } from "./option-mark";
+import { Count, T } from "./providers";
+import type { RefLink } from "@/lib/quiz-data";
 
 type Props = {
   questions: PoolQuestion[];
@@ -9,13 +13,15 @@ type Props = {
   marking: { correct: number; wrong: number };
   /** questions in the original paper (some may not be included yet) */
   totalInPaper: number;
+  /** ref id → link to the cited verse/chapter, for the answer review */
+  refLinks?: Record<string, RefLink>;
 };
 
 /**
  * Full previous-year paper in exam conditions: every question in the paper's own order, one
  * timer for the whole paper, free navigation, exam marking (+4 / −1), answers shown only at the end.
  */
-export function FullPaper({ questions, durationMinutes, marking, totalInPaper }: Props) {
+export function FullPaper({ questions, durationMinutes, marking, totalInPaper, refLinks = {} }: Props) {
   const [started, setStarted] = useState(false);
   const [startedAt, setStartedAt] = useState(0);
   const [now, setNow] = useState(0);
@@ -43,7 +49,7 @@ export function FullPaper({ questions, durationMinutes, marking, totalInPaper }:
     return (
       <div className="card center">
         <p className="lead">
-          {questions.length} <Bi hi="प्रश्न" en="questions" /> · {formatClock(seconds)} · +{marking.correct} / {marking.wrong}
+          <Count n={questions.length} noun="questions" /> · {formatClock(seconds)} · +{marking.correct} / {marking.wrong}
         </p>
         {questions.length < totalInPaper && (
           <p className="muted small">
@@ -75,7 +81,7 @@ export function FullPaper({ questions, durationMinutes, marking, totalInPaper }:
           </button>
         </div>
         <h2 className="section-title"><Bi hi="उत्तरों की समीक्षा" en="Review answers" /></h2>
-        {questions.map((q) => <PaperQuestion key={q.question_id} q={q} selected={answers[q.question_id] ?? null} review />)}
+        {questions.map((q) => <PaperQuestion key={q.question_id} q={q} selected={answers[q.question_id] ?? null} review refLinks={refLinks} />)}
       </div>
     );
 
@@ -95,18 +101,25 @@ export function FullPaper({ questions, durationMinutes, marking, totalInPaper }:
           <Bi hi="जमा करें" en="Submit" />
         </button>
       </div>
-      <nav className="paper-grid" aria-label="Questions">
+      <nav className="paper-grid" aria-label="Questions" aria-describedby="paper-legend">
         {questions.map((x, i) => (
-          <button type="button" key={x.question_id} className={["paper-cell", i === index ? "current" : "", answers[x.question_id] ? "done" : ""].join(" ")} onClick={() => setIndex(i)}>
+          <button
+            type="button"
+            key={x.question_id}
+            className={["paper-cell", i === index ? "current" : "", answers[x.question_id] ? "done" : ""].join(" ")}
+            aria-current={i === index ? "true" : undefined}
+            onClick={() => setIndex(i)}
+          >
             {x.source_number ?? i + 1}
           </button>
         ))}
       </nav>
+      {questions.length < totalInPaper && <p id="paper-legend" className="muted small paper-legend"><T k="pyq_numbers_legend" /></p>}
     </div>
   );
 }
 
-function PaperQuestion({ q, selected, onSelect, review }: { q: PoolQuestion; selected: string | null; onSelect?: (id: string) => void; review?: boolean }) {
+function PaperQuestion({ q, selected, onSelect, review, refLinks = {} }: { q: PoolQuestion; selected: string | null; onSelect?: (id: string) => void; review?: boolean; refLinks?: Record<string, RefLink> }) {
   const status = answerStatus(q);
   return (
     <div className="card question">
@@ -119,6 +132,7 @@ function PaperQuestion({ q, selected, onSelect, review }: { q: PoolQuestion; sel
           return (
             <button type="button" key={o.option_id} role="radio" aria-checked={selected === o.option_id} className={cls} disabled={!onSelect} onClick={() => onSelect?.(o.option_id)}>
               <span className="option-key">{optionLetter(i)}</span> {o.text_hi}
+              {review && status !== "not_published" && <OptionMark correct={correct} chosen={selected === o.option_id} />}
             </button>
           );
         })}
@@ -127,9 +141,25 @@ function PaperQuestion({ q, selected, onSelect, review }: { q: PoolQuestion; sel
         <p className="muted small">
           {status === "dropped" && <Bi hi="NTA ने यह प्रश्न ड्रॉप किया — सभी को पूरे अंक" en="Dropped by NTA — full marks to every candidate" />}
           {status === "not_published" && <Bi hi="उत्तर आधिकारिक रूप से प्रकाशित नहीं" en="Answer not officially published" />}
-          {status === "official" && (selected == null ? <Bi hi="छोड़ा" en="Skipped" /> : q.correct_option_ids.includes(selected) ? <Bi hi="सही" en="Correct" /> : <Bi hi="गलत" en="Wrong" />)}
+          {status === "official" && (selected == null ? <Bi hi="छोड़ा" en="Skipped" /> : q.correct_option_ids.includes(selected) ? <Bi hi="✓ सही" en="✓ Correct" /> : <Bi hi="✗ गलत" en="✗ Wrong" />)}
           {q.correct_option_ids.length > 1 && <> · <Bi hi="NTA ने एक से अधिक विकल्प सही माने" en="NTA accepted more than one option" /></>}
         </p>
+      )}
+      {review && (q.explanation_hi || (q.refs ?? []).some((r) => refLinks[r])) && (
+        <div className="paper-review-meta">
+          {q.explanation_hi && <p><b><T k="pyq_explanation" />:</b> {q.explanation_hi}</p>}
+          {(q.refs ?? []).some((r) => refLinks[r]) && (
+            <>
+              <p className="small"><b><T k="pyq_source" />:</b></p>
+              <ul className="refs small">
+                {(q.refs ?? []).flatMap((r) => {
+                  const l = refLinks[r];
+                  return l ? [<li key={r}><Link href={l.href} lang="hi">{l.label}</Link></li>] : [];
+                })}
+              </ul>
+            </>
+          )}
+        </div>
       )}
     </div>
   );

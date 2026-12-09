@@ -1,5 +1,5 @@
 import { StyleSheet, View } from "react-native";
-import { isPyqEntry } from "@aaptakosha/core";
+import { countLabel, isPyqEntry } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, H2, LinkRow, P, Screen, Tile } from "../../src/components/ui";
 import { titleOf } from "../../src/links";
@@ -12,11 +12,11 @@ const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0),
 
 /** Exams hub: mock tests, AIAPGET preparation, previous-year questions. */
 export default function ExamsScreen() {
-  const { t } = useApp();
+  const { t, locale } = useApp();
   return (
     <Screen>
       <View style={st.grid}>
-        <Tile href="/mock" icon="timer-outline" title={t("mock_test")} subtitle={`${totalQuestions} ${t("questions")}`} {...palette.sindoor} />
+        <Tile href="/mock" icon="timer-outline" title={t("mock_test")} subtitle={countLabel(locale, totalQuestions, "questions")} {...palette.sindoor} />
         <Tile href="/exams/aiapget" icon="ribbon-outline" title={t("aiapget_prep")} subtitle={t("aiapget_prep_sub")} {...palette.nila} />
       </View>
       <Card>

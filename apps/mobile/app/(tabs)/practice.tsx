@@ -1,5 +1,5 @@
 import { StyleSheet, View } from "react-native";
-import { isPyqEntry, subjectName } from "@aaptakosha/core";
+import { countLabel, isPyqEntry, subjectName } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, H2, LinkRow, P, Screen, Tile } from "../../src/components/ui";
 import { titleOf } from "../../src/links";
@@ -20,7 +20,7 @@ export default function PracticeTab() {
     <Screen>
       <View style={st.tiles}>
         <Tile href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} subtitle={t("daily_quiz_sub")} {...palette.nila} />
-        <Tile href="/mock" icon="timer-outline" title={t("mock_test")} subtitle={`${totalQuestions} ${t("questions")}`} {...palette.sindoor} />
+        <Tile href="/mock" icon="timer-outline" title={t("mock_test")} subtitle={countLabel(locale, totalQuestions, "questions")} {...palette.sindoor} />
         <Tile href="/flashcards" icon="albums-outline" title={t("nav_flashcards")} subtitle="SM-2" {...palette.plum} />
         <Tile href="/dravya" icon="leaf-outline" title={t("nav_dravya")} {...palette.neem} />
       </View>

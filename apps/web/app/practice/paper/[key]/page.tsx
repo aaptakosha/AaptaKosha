@@ -5,6 +5,7 @@ import { assemblePapers, isPyqEntry } from "@aaptakosha/core";
 import { T } from "@/components/providers";
 import { FullPaper } from "@/components/full-paper";
 import { content } from "@/lib/content";
+import { refLinksFor } from "@/lib/quiz-data";
 
 export const dynamicParams = false;
 
@@ -57,6 +58,7 @@ export default async function PaperPage({ params }: Params) {
         durationMinutes={p.paper.duration_minutes}
         totalInPaper={p.paper.total_questions}
         marking={{ correct: p.paper.marks_correct, wrong: p.paper.marks_wrong }}
+        refLinks={await refLinksFor(p.questions)}
       />
     </div>
   );

@@ -1,7 +1,7 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
-import { buildReaderGroups, chapterReviewSummary, readingPercent, recordProgress, adjacentChapters, showVerseBadge, verseReview, verseReviewBadgeFor, type VerseReview, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
+import { countLabel, buildReaderGroups, chapterReviewSummary, readingPercent, recordProgress, adjacentChapters, showVerseBadge, verseReview, verseReviewBadgeFor, type VerseReview, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, H1, Loading, Notice, P, Pill, Sanskrit, s } from "../../src/components/ui";
 import { ReviewBadge } from "../../src/components/review-badge";
@@ -82,7 +82,7 @@ function VerseCard({ v, chapterId, summary }: { v: Verse; chapterId: string; sum
 
 export default function Reader() {
   const { id, verse } = useLocalSearchParams<{ id: string; verse?: string }>();
-  const { t, update } = useApp();
+  const { t, locale, update } = useApp();
   const { doc: ch, error } = useContent(id, "samhita_chapter");
   const rows = useMemo(() => (ch ? rowsOf(ch) : []), [ch]);
   const review = useMemo(() => (ch ? chapterReviewSummary(ch.verses) : []), [ch]);
@@ -149,7 +149,7 @@ export default function Reader() {
                   <Text style={[st.eyebrow, { color: accent.ink }]}>{ch.text_title_hi} · {ch.section_title_hi} · {ch.chapter_no}</Text>
                   <H1>{ch.title_hi}</H1>
                   {ch.title_en ? <P muted>{ch.title_en}</P> : null}
-                  <P muted small>{ch.verses.length} {t("verses")} · {t(`completeness_${ch.completeness}`)}</P>
+                  <P muted small>{`${countLabel(locale, ch.verses.length, "verses")} · ${t(`completeness_${ch.completeness}`)}`}</P>
                   {review.length ? <View style={st.reviewRow}>{review.map((r) => <ReviewBadge key={r.review} badge={verseReviewBadgeFor(r.review)} count={r.count} />)}</View> : null}
                   {ch.academic_only ? <Notice>{t("academic_disclaimer")}</Notice> : null}
                   {ch.units.length ? (

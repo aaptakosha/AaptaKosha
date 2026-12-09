@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Duo } from "@/components/bi";
 import { notFound } from "next/navigation";
 import { questionPool, subjectName } from "@aaptakosha/core";
-import { T } from "@/components/providers";
+import { Count, T } from "@/components/providers";
 import { Quiz } from "@/components/quiz";
 import { content } from "@/lib/content";
 import { hintsFor } from "@/lib/quiz-data";
@@ -30,7 +30,7 @@ export default async function SubjectPractice({ params }: Params) {
     <div className="stack">
       <nav className="crumbs"><Link href="/practice"><T k="practice_title" /></Link></nav>
       <h1><Duo hi={subjectName(subject, "hi")} en={subjectName(subject, "en")} /></h1>
-      <p className="muted">{questions.length} <T k="questions" /></p>
+      <p className="muted"><Count n={questions.length} noun="questions" /></p>
       <Quiz questions={questions} hints={await hintsFor(questions)} mode="practice" subjectIds={[subject]} />
     </div>
   );
