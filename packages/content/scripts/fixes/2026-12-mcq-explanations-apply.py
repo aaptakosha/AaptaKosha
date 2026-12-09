@@ -46,6 +46,11 @@ def main():
                 if not vid: raise SystemExit(f"{q['question_id']}: no verse {ch} {label}")
                 if vid not in refs: refs.append(vid)
             if refs: q["refs"] = refs
+            for (qid, old), new in getattr(m, "OPTION_FIXES", {}).items():
+                if qid == q["question_id"]:
+                    hit = [o for o in q["options"] if o["text_hi"] == old]
+                    if len(hit) != 1: raise SystemExit(f"{qid}: option text not found: {old}")
+                    hit[0]["text_hi"] = new
             order = ["question_id", "legacy_id", "prompt_hi", "options", "correct_option_ids", "explanation_hi", "refs", "tags", "points"]
             items = [(k, q[k]) for k in order if k in q] + [(k, v) for k, v in q.items() if k not in order]
             q.clear(); q.update(items)
@@ -60,6 +65,11 @@ def main():
             d["provenance_note"] = new; d["questions"] = qs
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(d, fh, ensure_ascii=False, indent=2); fh.write("\n")
+    all_ids = set()
+    for f in glob.glob(os.path.join(ROOT, "data/assessments/*.json")):
+        all_ids |= {q["question_id"] for q in json.load(open(f, encoding="utf-8"))["questions"]}
+    for k in list(replace) + [qid for qid, _ in getattr(m, "OPTION_FIXES", {})] + list(getattr(m, "OVERWRITE", ())):
+        if k not in all_ids: raise SystemExit(f"unknown question id in module: {k}")
     print("filled", total)
 
 main()

@@ -10,6 +10,7 @@
   "curriculum_refs": [
     "AyUG-SA1"
   ],
+  "provenance_note": "Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
   "questions": [
     {
       "question_id": "charaka.sutra.02.q01",
@@ -35,9 +36,12 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Verses 3–5 list the शिरोविरेचन drugs (अपामार्ग seeds, पिप्पली, मरिच, विडङ्ग, शिग्रु, सर्षप …, “दद्याच्छीर्षविरेचने”), and verse 6 gives their uses: heaviness and pain of the head, पीनस, अर्धावभेदक, क्रिमि, अपस्मार and loss of smell (च. सू. २/३–६).",
       "refs": [
         "charaka.sutra.02.003",
-        "charaka.sutra.02.unit-02"
+        "charaka.sutra.02.unit-02",
+        "charaka.sutra.02.005",
+        "charaka.sutra.02.006"
       ],
       "points": 1
     },
@@ -65,9 +69,11 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "मदन, मधुक, निम्ब, जीमूत … are given “वमनार्थं” when श्लेष्मा and पित्त have collected in the आमाशय (च. सू. २/७–८). So verses 7–8 are the वमन group.",
       "refs": [
         "charaka.sutra.02.007",
-        "charaka.sutra.02.unit-03"
+        "charaka.sutra.02.unit-03",
+        "charaka.sutra.02.008"
       ],
       "points": 1
     },
@@ -95,9 +101,11 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "त्रिवृत्, त्रिफला, दन्ती, नीलिनी … are used “पक्वाशयगते दोषे विरेकार्थम्” — for purgation when the दोष is in the पक्वाशय (च. सू. २/९–१०). So verses 9–10 are the विरेचन group.",
       "refs": [
         "charaka.sutra.02.009",
-        "charaka.sutra.02.unit-04"
+        "charaka.sutra.02.unit-04",
+        "charaka.sutra.02.010"
       ],
       "points": 1
     },
@@ -125,9 +133,12 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Verses 11–13 list आस्थापन drugs (पाटला, अग्निमन्थ, बिल्व … for उदावर्त and constipation), verse 14 closes the पाञ्चकर्मिक collection with अनुवासन, and verses 15–16 teach doing पञ्चकर्म with attention to dose and time (मात्रा–काल), on which युक्ति rests (च. सू. २/११–१६).",
       "refs": [
         "charaka.sutra.02.011",
-        "charaka.sutra.02.unit-05"
+        "charaka.sutra.02.unit-05",
+        "charaka.sutra.02.013",
+        "charaka.sutra.02.014"
       ],
       "points": 1
     },
@@ -155,6 +166,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "“पञ्चकर्माणि कुर्वीत मात्राकालौ विचारयन्” — after स्नेहन and स्वेदन, perform the five procedures while weighing dose and time (च. सू. २/१५).",
       "refs": [
         "charaka.sutra.02.015",
         "charaka.sutra.02.unit-05"
@@ -185,6 +197,7 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "“मात्राकालाश्रया युक्तिः सिद्धिर्युक्तौ प्रतिष्ठिता। तिष्ठत्युपरि युक्तिज्ञो द्रव्यज्ञानवतां सदा” — युक्ति rests on dose and time, success rests on युक्ति, and the one who knows युक्ति stands above those who only know drugs (च. सू. २/१६).",
       "refs": [
         "charaka.sutra.02.016",
         "charaka.sutra.02.unit-05"
@@ -215,6 +228,7 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "“अष्टाविंशतिरित्येता यवाग्वः परिकीर्तिताः” — these are the 28 यवागू (च. सू. २/३४).",
       "refs": [
         "charaka.sutra.02.034",
         "charaka.sutra.02.unit-07"
@@ -245,9 +259,11 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "Each यवागू in verses 18–33 is named by its ingredients and the purpose the text gives, e.g. पिप्पली, पिप्पलीमूल, चव्य, चित्रक, नागर make a दीपनीया, शूलघ्नी यवागू (च. सू. २/१८). Learning them as ingredient → action pairs follows the text; they are not self-medication recipes.",
       "refs": [
         "charaka.sutra.02.017",
-        "charaka.sutra.02.unit-06"
+        "charaka.sutra.02.unit-06",
+        "charaka.sutra.02.018"
       ],
       "points": 1
     },
@@ -275,6 +291,7 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "Verse 34 closes the list — “अष्टाविंशतिरित्येता यवाग्वः” — and says the collection of medicines was taught with reference to पञ्चकर्म: “पञ्चकर्माणि चाश्रित्य प्रोक्तो भैषज्यसंग्रहः” (च. सू. २/३४).",
       "refs": [
         "charaka.sutra.02.034",
         "charaka.sutra.02.unit-07"
@@ -305,6 +322,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "“पूर्वं मूलफलज्ञानहेतोरुक्तं यदौषधम्। पञ्चकर्माश्रयज्ञानहेतोस्तत् कीर्तितं पुनः” — drugs first named in ch. 1 to teach roots and fruits are repeated here to teach their use in पञ्चकर्म (च. सू. २/३५).",
       "refs": [
         "charaka.sutra.02.035",
         "charaka.sutra.02.unit-07"
@@ -335,6 +353,7 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "“स्मृतिमान् हेतुयुक्तिज्ञो जितात्मा प्रतिपत्तिमान्। भिषगौषधसंयोगैश्चिकित्सां कर्तुमर्हति” — a physician with memory, knowledge of cause and युक्ति, self-control and presence of mind is fit to treat (च. सू. २/३६).",
       "refs": [
         "charaka.sutra.02.036",
         "charaka.sutra.02.unit-07"
@@ -365,9 +384,13 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "The chapter (and the NCISM topic list for it) has four drug groups: शिरोविरेचन (२/३–६), वमन (२/७–८), विरेचन (२/९–१०) and आस्थापन (२/११–१३).",
       "refs": [
         "charaka.sutra.02.003",
-        "charaka.sutra.02.unit-02"
+        "charaka.sutra.02.unit-02",
+        "charaka.sutra.02.007",
+        "charaka.sutra.02.009",
+        "charaka.sutra.02.011"
       ],
       "points": 1
     }

@@ -500,3 +500,15 @@ source preview matches the explanation: AH2 q18 (२/३४ → २/३५ स�
 q6 (→ ३/१८), q7 (→ ३/१९), q10 (→ ३/४२, ४४), q11 (→ ३/४५, ४७); extra verses added to AH2 q2, q14 and AH3 q1, q9, q14.
 Wording to check: AH3 q15's keyed option adds "देश/प्रकृति" to ३/५७, which speaks only of ऋतु; AH3 q7's option names धूम,
 which ३/१९ covers only under "वमननस्याद्यैः".
+
+### Charaka Su 2–12 revision sets (201 explanations)
+All keyed answers are supported by the repo verses; no key in doubt. Ch. Su. 12/8 and 12/13 are truncated ("…") in the repo
+witness, so those explanations quote carakasamhitaonline.com (checked 9 Dec 2026). Please check:
+- Option wording (key unchanged): Ch5 q17 keyed option glosses `अनृजु` as "अनृजु नहीं"; the text (च. सू. ५/७५) means tongue
+  scrapers should be blunt **and curved** — the option should read "अतीक्ष्ण और अनृजु (मुड़े हुए)". Ch12 q04's keyed list omits
+  `शुषिर` from १२/७. Ch3 q11's keyed triad प्रलेप/प्रदेह/आलेप is Sushruta's (सु. सू. १८), not Charaka's own wording.
+- Questions that test the app rather than the text (suggest rewriting): Ch3 q14 (self-treatment policy), Ch3 q15 (content id
+  `charaka.sutra.03`), Ch12 q20 (prose vs verse), and the "which verse number" items Ch5 q09, q11, q13, q15, q20 and Ch4 q12.
+- Fixed stray characters in option text (no key change): Ch3 q11 `प्रलেপ` (Bengali) → `प्रलेप`; Ch5 q14 `בלבד` (Hebrew) → `मात्र`.
+- Refs: Ch5 q10 pointed at ५/३८ (excess smoking); now ५/३७ (सम्यक् धूमपान). Extra verses added where the explanation cites them.
+- Question ids in Ch 2, 3, 4, 11 and 12 sets lack the `.revision` segment (`charaka.sutra.03.q11`); left as is.
