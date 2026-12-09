@@ -6,20 +6,44 @@ export function deckCards(deck: FlashcardDeck): Flashcard[] {
   return deck.cards.map((c) => ({ ...c, deck_id: deck.content_id }));
 }
 
-/** Turns each dravya into recall cards (paryaya, rasa / guna / virya / vipaka, karma, dose, kalpa). */
+/**
+ * Turns each dravya into recall cards (rasa / guna / virya-vipaka, karma, paryaya, dose + kalpa).
+ * A card is made only when its answer exists; card ids are stable so review history survives edits.
+ */
 export function dravyaCards(set: DravyaSet): Flashcard[] {
   const deck_id = `deck.${set.content_id}`;
   return set.items.flatMap((d: Dravya) => {
     const base = `${deck_id}.${d.dravya_id}`;
     const name = `${d.name_sa} (${d.name_en})`;
-    return [
-      { card_id: `${base}.rasa`, front: `${name} — रस?`, back: d.rasa.join(", ") },
-      { card_id: `${base}.guna`, front: `${name} — गुण?`, back: d.guna.join(", ") },
-      { card_id: `${base}.virya-vipaka`, front: `${name} — वीर्य / विपाक?`, back: `वीर्य: ${d.virya} · विपाक: ${d.vipaka}` },
-      { card_id: `${base}.karma`, front: `${name} — कर्म?`, back: `${d.karma.join(", ")} · ${d.dosha_karma}` },
-      { card_id: `${base}.paryaya`, front: `${name} — पर्याय?`, back: d.paryaya.join(", ") },
-      { card_id: `${base}.matra-kalpa`, front: `${name} — मात्रा / प्रमुख कल्प?`, back: `${d.matra.join("; ")} · ${d.kalpa.join(", ")}` },
-    ].map((c) => ({ ...c, deck_id, source_ref: set.content_id }));
+    const list = (v: readonly string[] | undefined, sep = ", ") => (v && v.length ? v.join(sep) : "");
+    const vv = [d.virya ? `वीर्य: ${d.virya}` : "", d.vipaka ? `विपाक: ${d.vipaka}` : ""].filter(Boolean).join(" · ");
+    const karma = [list(d.karma), d.dosha_karma ?? ""].filter(Boolean).join(" · ");
+    const mk = [list(d.matra, "; "), list(d.kalpa)].filter(Boolean).join(" · ");
+    const cards: Omit<Flashcard, "deck_id">[] = [
+      { card_id: `${base}.rasa`, front: `${name} — रस?`, back: list(d.rasa) },
+      { card_id: `${base}.guna`, front: `${name} — गुण?`, back: list(d.guna) },
+      { card_id: `${base}.virya-vipaka`, front: `${name} — वीर्य / विपाक?`, back: vv },
+      { card_id: `${base}.karma`, front: `${name} — कर्म?`, back: karma },
+      { card_id: `${base}.paryaya`, front: `${name} — पर्याय?`, back: list(d.paryaya) },
+      { card_id: `${base}.matra-kalpa`, front: `${name} — मात्रा / प्रमुख कल्प?`, back: mk },
+    ];
+    return cards.filter((c) => c.back).map((c) => ({ ...c, deck_id, source_ref: set.content_id }));
+  });
+}
+
+/** The dravya a generated card belongs to ("deck.dravya.starter.amalaki.rasa" → "amalaki"), if any. */
+export function dravyaIdOfCard(card: Flashcard): string | undefined {
+  if (!card.deck_id.startsWith("deck.") || !card.card_id.startsWith(`${card.deck_id}.`)) return undefined;
+  return card.card_id.slice(card.deck_id.length + 1).split(".")[0];
+}
+
+/** Only the cards of the chosen dravya ("Revise these"); all cards when `ids` is empty. */
+export function cardsForDravya(cards: readonly Flashcard[], ids: readonly string[]): Flashcard[] {
+  if (!ids.length) return [...cards];
+  const want = new Set(ids);
+  return cards.filter((c) => {
+    const id = dravyaIdOfCard(c);
+    return id !== undefined && want.has(id);
   });
 }
 

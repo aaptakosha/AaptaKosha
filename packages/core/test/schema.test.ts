@@ -80,16 +80,39 @@ describe("dravya schema", () => {
   it("accepts a complete card", () => {
     expect(DravyaSet.safeParse(set).success).toBe(true);
   });
-  it("requires paryaya, dose, kalpa, indications and source", () => {
-    for (const k of ["paryaya", "matra", "kalpa", "amayika_prayoga", "source", "dosha_karma"] as const) {
+  it("requires names, botanical name and source", () => {
+    for (const k of ["name_sa", "name_en", "botanical_name", "source"] as const) {
       const { [k]: _omit, ...rest } = guduchi;
       void _omit;
       expect(DravyaSet.safeParse({ ...set, items: [rest] }).success, k).toBe(false);
     }
   });
+  it("lets properties be missing (shown as Coming soon) but never empty", () => {
+    for (const k of ["paryaya", "matra", "kalpa", "amayika_prayoga", "dosha_karma", "rasa", "virya"] as const) {
+      const { [k]: _omit, ...rest } = guduchi;
+      void _omit;
+      expect(DravyaSet.safeParse({ ...set, items: [rest] }).success, k).toBe(true);
+    }
+    expect(DravyaSet.safeParse({ ...set, items: [{ ...guduchi, rasa: [] }] }).success).toBe(false);
+  });
+  it("only accepts credited photos under /img/dravya", () => {
+    const img = { src: "/img/dravya/guduchi/leaf.webp", part: "Leaf", author: "A. Person", licence: "CC BY 4.0", licence_url: "https://creativecommons.org/licenses/by/4.0/", source_url: "https://commons.wikimedia.org/wiki/File:x.jpg", source_name: "Wikimedia Commons" };
+    expect(DravyaSet.safeParse({ ...set, items: [{ ...guduchi, images: [img] }] }).success).toBe(true);
+    expect(DravyaSet.safeParse({ ...set, items: [{ ...guduchi, images: [{ ...img, src: "https://example.com/a.jpg" }] }] }).success).toBe(false);
+    const { author: _a, ...noAuthor } = img;
+    void _a;
+    expect(DravyaSet.safeParse({ ...set, items: [{ ...guduchi, images: [noAuthor] }] }).success).toBe(false);
+  });
   it("makes recall cards for paryaya and dose/kalpa", () => {
     const cards = dravyaCards(DravyaSet.parse(set));
     expect(cards.map((c) => c.card_id)).toContain("deck.dravya.starter.guduchi.paryaya");
     expect(cards.find((c) => c.card_id.endsWith(".matra-kalpa"))?.back).toContain("Guduci Sattva");
+  });
+  it("skips recall cards whose answer is missing, keeping the other ids", () => {
+    const { paryaya: _p, ...rest } = guduchi;
+    void _p;
+    const cards = dravyaCards(DravyaSet.parse({ ...set, items: [rest] }));
+    expect(cards.map((c) => c.card_id)).not.toContain("deck.dravya.starter.guduchi.paryaya");
+    expect(cards.map((c) => c.card_id)).toContain("deck.dravya.starter.guduchi.rasa");
   });
 });

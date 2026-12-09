@@ -52,6 +52,8 @@ if (!regParsed.success) {
 const registry = regParsed.data;
 
 const ids = new Set<string>();
+const WEB_PUBLIC = join(root, "..", "..", "apps", "web", "public");
+const ncismOrders = new Map<number, string>();
 for (const e of registry.entries) {
   if (ids.has(e.content_id)) err(`duplicate content_id in registry: ${e.content_id}`);
   ids.add(e.content_id);
@@ -231,7 +233,23 @@ for (const [cid, doc] of loaded) {
     for (const d of doc.items) {
       claim(`${cid}.${d.dravya_id}`, cid);
       // Every card names the reference it was compiled from; unreviewed sets must not mark cards reviewed.
-      if (!/API|Bhavaprakasha|Pharmacopoeia/.test(d.source)) err(`${cid}.${d.dravya_id}: source must cite API / Bhavaprakasha Nighantu`);
+      const fromDg97 = d.provenance?.includes("author_dravyaguna97") ?? false;
+      if (!/API|Bhavaprakasha|Pharmacopoeia/.test(d.source) && !(fromDg97 && /Dravyaguna 97/.test(d.source)))
+        err(`${cid}.${d.dravya_id}: source must cite API / Bhavaprakasha Nighantu (or the author's Dravyaguna 97 project)`);
+      if (fromDg97 && !d.provenance?.length) err(`${cid}.${d.dravya_id}: missing provenance`);
+      // Photos: credited, openly licensed, and the files must exist in apps/web/public.
+      for (const img of d.images ?? []) {
+        for (const p of [img.src, img.thumb].filter(Boolean) as string[])
+          if (!existsSync(join(WEB_PUBLIC, p))) err(`${cid}.${d.dravya_id}: missing image file ${p}`);
+        if (!/^(CC0|Public domain|CC BY(-SA)? \d\.\d( US)?)$/.test(img.licence)) err(`${cid}.${d.dravya_id}: unclear image licence ${img.licence}`);
+      }
+      if (d.images?.length && !d.images[0]?.thumb) err(`${cid}.${d.dravya_id}: cover photo needs a thumbnail`);
+      // NCISM list positions are unique.
+      if (d.ncism_order != null) {
+        const prev = ncismOrders.get(d.ncism_order);
+        if (prev) err(`${cid}.${d.dravya_id}: NCISM order ${d.ncism_order} also used by ${prev}`);
+        ncismOrders.set(d.ncism_order, d.dravya_id);
+      }
       if (doc.review_status === "needs_expert_review" && d.review_status === "reviewed" && !d.reviewed_by) err(`${cid}.${d.dravya_id}: reviewed without reviewed_by`);
     }
   if (doc.kind === "curriculum") for (const id of linkedContentIds(doc as Curriculum)) if (!ids.has(id)) err(`${cid}: links unknown ${id}`);

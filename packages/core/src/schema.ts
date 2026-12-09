@@ -432,33 +432,86 @@ export type StudyModule = z.infer<typeof StudyModule>;
 
 export const ReviewStatus = z.enum(["needs_expert_review", "reviewed"]);
 
+/** Effect on one dosha: pacifies (शामक) or aggravates (वर्धक). */
+export const DoshaEffect = z.enum(["shamaka", "vardhaka"]);
+
+/** Where a card's data came from. */
+export const DravyaProvenance = z.enum([
+  /** AaptaKosha editorial compilation from API Part I / Bhavaprakasha Nighantu */
+  "aaptakosha_compilation",
+  /** the author's earlier Dravyaguna project, "Dravyaguna 97" (github.com/aanandkumar799/Dravyaguna-97) */
+  "author_dravyaguna97",
+]);
+
+/** A photo with its credit. Only openly licensed photos with a named author (or CC0 / public domain). */
+export const DravyaImage = z.strictObject({
+  /** site-relative path, e.g. "/img/dravya/amalaki/fruit.webp" */
+  src: z.string().regex(/^\/img\/dravya\/[a-z0-9-]+\/[a-z_]+\.webp$/),
+  /** small version for the card grid (cover photo only) */
+  thumb: z.string().regex(/^\/img\/dravya\/[a-z0-9-]+\/[a-z_]+-sm\.webp$/).optional(),
+  /** plant part shown, e.g. "Leaf" */
+  part: Str,
+  author: Str,
+  licence: Str,
+  licence_url: z.string().url(),
+  source_url: z.string().url(),
+  source_name: Str,
+});
+export type DravyaImage = z.infer<typeof DravyaImage>;
+
+/**
+ * One dravya. Name, identity, source and review fields are always present; every property may be
+ * missing (the UI shows "Coming soon" rather than a guess). Lists are never empty when present.
+ */
 export const Dravya = z.strictObject({
   dravya_id: ContentId,
+  /** position in the NCISM II BAMS Dravyaguna list of 97 drugs */
+  ncism_order: z.number().int().min(1).max(97).optional(),
+  /** ncism_97 = in the NCISM list; supplementary = non-syllabus reference drug */
+  syllabus: z.enum(["ncism_97", "supplementary"]).optional(),
   name_sa: Str,
   name_hi: Str,
   name_en: Str,
+  /** IAST transliteration, e.g. "Aśvagandhā" */
+  name_iast: Str.optional(),
   botanical_name: Str,
   family: Str.optional(),
-  rasa: z.array(Str).min(1),
-  guna: z.array(Str).min(1),
-  virya: Str,
-  vipaka: Str,
-  karma: z.array(Str).min(1),
-  useful_part: z.array(Str).optional(),
   /** पर्याय (Sanskrit synonyms) */
-  paryaya: z.array(Str).min(1),
+  paryaya: z.array(Str).min(1).optional(),
+  rasa: z.array(Str).min(1).optional(),
+  guna: z.array(Str).min(1).optional(),
+  virya: Str.optional(),
+  vipaka: Str.optional(),
+  prabhava: z.array(Str).min(1).optional(),
+  karma: z.array(Str).min(1).optional(),
+  /** दोषकर्म, e.g. "कफपित्तशामक" */
+  dosha_karma: Str.optional(),
+  /** the same, structured for filters; only doshas the source states plainly */
+  dosha: z.strictObject({ vata: DoshaEffect.optional(), pitta: DoshaEffect.optional(), kapha: DoshaEffect.optional() }).optional(),
+  useful_part: z.array(Str).min(1).optional(),
   /** classical gana membership, e.g. Charaka mahakashaya (Ch. Su. 4) and Sushruta gana (Su. Su. 38) */
   gana: z.strictObject({ charaka: z.array(Str).min(1).optional(), sushruta: z.array(Str).min(1).optional() }).optional(),
-  /** दोषकर्म, e.g. "कफपित्तशामक" */
-  dosha_karma: Str,
-  /** आमयिक प्रयोग (main indications) */
-  amayika_prayoga: z.array(Str).min(1),
-  /** मात्रा by form, e.g. "Churna: 3–6 g" */
-  matra: z.array(Str).min(1),
+  /** आमयिक प्रयोग (main indications, classical study) */
+  amayika_prayoga: z.array(Str).min(1).optional(),
+  /** मात्रा by form, e.g. "Churna: 3–6 g" (study only) */
+  matra: z.array(Str).min(1).optional(),
   /** important kalpa / yoga */
-  kalpa: z.array(Str).min(1),
+  kalpa: z.array(Str).min(1).optional(),
+  /** practical identification (pharmacognosy) */
+  identification: z.strictObject({ description_en: Str.optional(), points_en: z.array(Str).min(1).optional() }).optional(),
+  exam_points_en: z.array(Str).min(1).optional(),
+  viva_en: z.array(Str).min(1).optional(),
+  /** main chemical constituents */
+  constituents_en: z.array(Str).min(1).optional(),
+  /** nighantu verses, each with its reference and a verification flag */
+  shlokas: z
+    .array(z.strictObject({ text_sa: Str, ref: Str, status: z.enum(["needs_text_verification", "verified"]) }))
+    .min(1)
+    .optional(),
+  images: z.array(DravyaImage).min(1).optional(),
   /** reference the card was compiled from, e.g. "API Part I Vol I — Guduci (stem)" */
   source: Str,
+  provenance: z.array(DravyaProvenance).min(1).optional(),
   review_status: ReviewStatus,
   reviewed_by: Str.optional(),
 });

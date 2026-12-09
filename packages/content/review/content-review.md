@@ -1,5 +1,34 @@
 
 
+
+## Dravya cards — merged with the author's Dravyaguna 97 project (Dec 9 2026)
+140 cards (was 65), all still `needs_expert_review`. Source for the additions: the author's own earlier
+project **Dravyaguna 97** (https://github.com/aanandkumar799/Dravyaguna-97, site
+https://aanandkumar799.github.io/Dravyaguna-97/; author confirmed it is theirs and free to reuse). Applied by
+`scripts/fixes/2026-12-dravya-dg97-merge.py`; every touched card has `provenance` including
+`author_dravyaguna97` and the dossier says "From the author's earlier Dravyaguna project".
+- 62 existing cards matched (9 by spelling alias, e.g. bibhitaki = vibhitaki); existing API/Bhavaprakasha
+  values were kept on every field they had. Dravyaguna 97 only filled gaps (IAST name, prabhava, identification,
+  exam/viva points, constituents, nighantu verse, photos); lists the card already had (paryaya, kalpa) were not merged because the two sources spell the same names differently.
+- 75 dravyas added (41 NCISM-97 drugs the set lacked, incl. Bala; 34 marked `supplementary`, i.e. non-syllabus
+  reference drugs the earlier project kept apart). shyonaka, patala and danti remain API-only.
+- Rasa/guna/virya/vipaka/useful part were mapped from romanised terms to Devanagari with a closed vocabulary;
+  karma, indications, formulations and some paryaya of added cards stay romanised as in the source (no machine
+  transliteration). Charaka/Sushruta gana is missing for nearly all added cards ("Coming soon").
+- Dosha effect kept only where stated plainly (pacified/aggravated); hedged wording dropped.
+- Not imported: the earlier project's clinical sections (doctor quick reference, precautions, contraindications,
+  drug interactions) — AaptaKosha is for classical study only.
+- **26 disagreements** between the two sources on rasa/virya/vipaka are listed in
+  `review/dravya-dg97-conflicts.md` (card value kept) — e.g. Bilva virya/vipaka, Katuki virya, Kapikacchu virya,
+  Shankhapushpi and Kumari vipaka. Faculty check needed.
+- Nighantu verses (58 cards) are shown with the earlier project's reference and a "verse text and numbering still
+  need checking" note; none is marked verified.
+- Photos: 255 photos for 95 dravyas, taken only from the earlier project's image registry entries marked
+  `verified-local` with an explicit licence (CC0, public domain, CC BY / CC BY-SA with a version) and a named
+  author; unversioned "CC BY"/"CC BY-SA" entries were skipped. Each photo shows author, licence (linked) and
+  source page. Resized WebP copies in `apps/web/public/img/dravya/`. Species/part identification was the
+  earlier project's check; a faculty glance at a few is still worthwhile.
+
 ## Dravya cards — `dravya/dravya.starter.json` (expanded Dec 2026)
 65 cards (was 12), all `needs_expert_review`. AaptaKosha editorial compilation:
 - Rasa, guna, virya, vipaka, karma, therapeutic uses (amayika prayoga), important

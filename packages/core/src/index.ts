@@ -9,6 +9,7 @@ export * from "./reader";
 export * from "./daily";
 export * from "./curriculum";
 export * from "./flashcards";
+export * from "./dravya";
 export * from "./dashboard";
 export * from "./markdown";
 export * from "./i18n";
