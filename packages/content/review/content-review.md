@@ -303,3 +303,52 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rs-paper2-no
 - **Editorial correlations** to verify by a Rachana faculty: चरक ८४ vs सुश्रुत १२० explained as a unit difference; कोष्ठाङ्ग table (नाभि = mesentery?, क्लोम disputed, वपावहन = omentum), आशय locations, कला ↔ membranes, त्वचा layers ↔ epidermal strata/dermis (layer-to-disease equations are literature proposals), धमनी (incl. sense/sleep functions) vs arteries, मर्म ↔ modern structures.
 - Su Sha verse numbers are the Wikisource page's own sequential numbers (e.g. kalā 4/5–21, marma 6/3–43); some printed editions differ by one or two.
 - MCQ answers in set-3/4 are spread a–d by seeded shuffle; one set-4 item ("जिह्वा counted twice") is an editorial inference from च. शा. ७/७ rather than a direct quote.
+
+## [Format sample] Kriya Sharir Paper I ch 5 — पित्त दोष (KS-05, drafted 5 Dec 2026 on content/ks-05-pitta; added to PR #1 on 9 Dec 2026 as `note.kriya-sharir.05-pitta-dosha.sample-format`)
+
+AI-drafted study note (shipped here only as the format sample `note.kriya-sharir.05-pitta-dosha.sample-format`; the existing
+`note.kriya-sharir.03-vata-pitta-kapha-bheda` is unchanged) with three infographics
+(`apps/web/public/notes/img/ks-05-pitta-types|pitta-gunas|agni-pitta.svg` + 2x PNG). Needs expert review.
+
+श्लोक quoted, by source:
+- From the app's own data: अ. हृ. सू. १/११ पित्त line (`ashtanga.hridaya.sutra.01`); अ. हृ. सू. ११/२–३
+  (पित्त part), ११/७ (पित्त part), ११/१६ (पित्त part), १२/२ (`ncism.y1.ayug-sa1.ah-su-11`, `-12`);
+  च. सू. १/६० (`charaka.sutra.01`). All cross-checked against sa.wikisource अष्टाङ्गहृदयम् (same readings).
+- From sa.wikisource (fetched 2026-12-05): अ. हृ. सू. १२/१०–१४ (five types); सु. सू. २१/५, २१/६–७
+  extracts, २१/९ extract, २१/१० extracts, २१/११ (सुश्रुतसंहिता/सूत्रस्थानम्/अध्याय १६-३०).
+- From carakasamhitaonline.com (fetched 2026-12-05): च. सू. १२/११ (full), १८/५०, २०/१५ (extracts);
+  च. सू. २०/१४ (40 पित्त विकार) and २०/१६ (विरेचन) used in prose only.
+- Mechanical cleanup only: sandhi-split spacing of Wikisource AH text joined (`पचत्य् अन्नं` → `पचत्यन्नं`);
+  line-break hyphens and stray spaces in the Wikisource Suśruta OCR closed up (`य-कृत्प्लीहानौ`,
+  `द्र वं`, `अभ्यङ्ग-परिषेक`, `क्रियाद्र व्याणां`); missing word spaces added in carakasamhitaonline text
+  (`दर्शनमदर्शनं मात्रा…`, `…वर्जो गन्धश्च`, `पित्तस्य कर्माणि`). Collate with a print before marking verified.
+
+Open items:
+- **App AH Su 12 vv 10–16 (`ncism.y1.ayug-sa1.ah-su-12`) do not match the standard text** of the five-पित्त
+  passage: the half-line `पित्तं पञ्चात्मकं तत्र` is missing, and the रञ्जक/साधक/आलोचक/भ्राजक lines are
+  reworded and split (`आमाशयस्थं तु रञ्जकम् । रसस्य रञ्जनाद्रञ्जकम् ॥१३॥`, `हृदयस्थं साधकं …॥१४॥`,
+  `दृक्स्थमालोचकं रूपालोचनात् ॥१५॥`, `त्वक्स्थं भ्राजकं भ्राजनात्त्वचः ॥१६॥`). The note quotes the
+  Wikisource text (standard numbering 12/10–14) instead. App numbering after v9 also runs ahead of
+  Wikisource (e.g. पित्त कर्म = app 12/54–55, Wikisource 12/51–52). Please check the app chapter.
+- अ. हृ. सू. १२/११: Wikisource reads `त्यक्त-द्रव्य-त्वं`; the app (and the usual reading) has
+  `त्यक्तद्रवत्वं`. The note uses `त्यक्तद्रवत्वं`.
+- `charaka.sutra.12` v12.011 is truncated with "…" and reads `मरीचिरूवाच` (should be `मरीचिरुवाच`);
+  the note quotes the full passage from carakasamhitaonline.
+- Suśruta Sū 21/9–10 on Wikisource has OCR errors (`अर्निगवदुपचारः`, `तस्मिन्नालोचकोऽन्निगरिति`, `दह-नपचनादिष्व`,
+  `रागकृदुक्ताः`, `अन्योऽग्नि` without visarga); only clean extracts were quoted.
+- सु. सू. २१/११ reads `उष्णं कटुरसं चैव विदग्धं चाम्लमेव च` — kept as in the source.
+- Cited without a verse (teaching lines, not संहिता quotes): निरुक्ति `तपति इति पित्तम्`; पित्त = अग्नि + जल;
+  आधार–आधेय reading of च. सू. १२/११; the घृत example (raises अग्नि, calms पित्त); per-type specific गुण
+  of रञ्जक/साधक/आलोचक/भ्राजक; per-author reconciliation of रञ्जक site.
+- Exam marks: the note states topics 4–8 share 26 marks, reading the merged "26" cell in Table 2
+  (positioned against rows 4–8 in the PDF). Confirm against the official PDF layout.
+- Infographics: text is converted to outlined paths (HarfBuzz-shaped Noto Sans Devanagari) so Devanagari
+  renders correctly everywhere; each path carries a `<title>` with its text. Image lines render with the
+  PR #1 markdown support (web `<figure>`, mobile PNG twin).
+
+## [Format sample] Kriya Sharir Paper I ch 3 — त्रिदोष (`note.kriya-sharir.03-tridosha.sample-format`, added to PR #1 on 9 Dec 2026)
+
+Restyled (style v2) copy of the Tridosha note from branch content/bams-notes (d0f6d3f), with infographics
+`ks-03-tridosha-zones` and `ks-03-ritu-dosha-cycle` (SVG + PNG). Shown only for format review; the existing
+`note.kriya-sharir.02-tridosha` is unchanged. Same review status as the other AI-drafted notes: expert review pending.
+
