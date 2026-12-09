@@ -53,6 +53,9 @@ const pages = [
   ["/samhita/bhavaprakasha.nighantu.01", "पदच्छेद · अन्वय"],
   ["/samhita/bhavaprakasha.nighantu.03", "गुडूची"],
   ["/samhita", "भावप्रकाश"],
+  ["/samhita/ashtanga.hridaya.sutra.06", "पदच्छेद · अन्वय"],
+  ["/samhita/ashtanga.hridaya.sutra.06", "एकयोनींल्लघून्"],
+  ["/samhita/ashtanga.hridaya.sutra.08", "प्रयुञ्जीताहारं"],
   ["/study/note.dg.bp-01-bhavaprakasha-nighantu-parichaya", "भा. प्र. नि., हरीतक्यादि वर्ग ३४"],
   ["/practice/dg.bhavaprakasha-nighantu.set-1", "भावप्रकाश"],
   // Year 1: Kriya Sharir 10–16 and Sanskrit/Itihas notes (Dec 2026)
