@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
-import { DAILY_NEW_CARDS, deckCards, nextDueAt, studyQueue, dravyaCards, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
+import { allDecks, DAILY_NEW_CARDS, nextDueAt, studyQueue, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, Loading, P, Screen } from "../src/components/ui";
 import { useApp } from "../src/providers";
@@ -18,10 +18,7 @@ export default function FlashcardsScreen() {
   const decks = useAsync<Deck[]>(async () => {
     const ds = await content.decks();
     const dravya = await content.getMany("dravya_set");
-    return [
-      ...ds.map((d) => ({ deck_id: d.content_id, title: d.title_hi, cards: deckCards(d) })),
-      ...dravya.map((s) => ({ deck_id: `deck.${s.content_id}`, title: `${s.title_hi} ⚠`, cards: dravyaCards(s) })),
-    ];
+    return allDecks(ds, dravya);
   }, []);
   if (!decks) return <Loading />;
   return <Review decks={decks} initialDeck={deck} />;

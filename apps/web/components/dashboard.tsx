@@ -30,7 +30,11 @@ export function DashboardView({ chapters, cardIds, titles }: { chapters: Registr
       <section className="stat-grid">
         <Stat value={`🔥 ${d.streak.current}`} label={t("streak_days")} sub={`${t("longest_streak")}: ${d.streak.longest}`} />
         <Stat value={`${d.chapters.completed}/${d.chapters.total}`} label={t("chapters_completed")} />
-        <Stat value={`${d.quizzes.average_percent}%`} label={t("quiz_average")} sub={`${d.quizzes.attempts} × · best ${d.quizzes.best_percent}%`} />
+        <Stat
+          value={d.quizzes.attempts ? `${d.quizzes.average_percent}%` : "—"}
+          label={t("quiz_average")}
+          sub={d.quizzes.attempts ? `${d.quizzes.attempts} × · ${t("quiz_best")} ${d.quizzes.best_percent}%` : t("no_attempts")}
+        />
         <Stat value={`${d.cards.mature}`} label={t("cards_learned")} sub={`${d.cards.due_now} ${t("due_today")}`} />
         <Stat value={`${d.minutes_this_week}`} label={t("minutes_week")} />
         <Stat value={`${d.bookmarks} · ${d.notes}`} label={`${t("nav_bookmarks")} · ${t("nav_notes")}`} />
