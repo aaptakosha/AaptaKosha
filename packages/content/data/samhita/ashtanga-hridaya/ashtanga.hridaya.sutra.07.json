@@ -1,0 +1,1861 @@
+{
+ "schema_version": 1,
+ "content_id": "ashtanga.hridaya.sutra.07",
+ "kind": "samhita_chapter",
+ "text_id": "ashtanga-hridaya",
+ "text_title_hi": "अष्टाङ्गहृदय",
+ "section_id": "sutrasthana",
+ "section_title_hi": "सूत्रस्थान",
+ "chapter_no": 7,
+ "title_hi": "अन्नरक्षाध्यायः",
+ "title_sa": "अन्नरक्षाध्यायः",
+ "title_en": "Annarakṣā Adhyāya",
+ "completeness": "full",
+ "curriculum_refs": [
+  "AyUG-SA1"
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ७ (rev. 70937)",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=70937",
+   "role": "Sanskrit text (primary witness; Das–Emmerick transcription)"
+  },
+  {
+   "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+   "role": "cross-check witness (identical after normalisation)"
+  }
+ ],
+ "editorial_notes": [
+  "Sanskrit verbatim from Sanskrit Wikisource rev. 70937; spacing-only normalisation (compound hyphens and split-sandhi gaps closed). Cross-checked verse by verse against GRETIL — no differences. Variant-reading lines (…v) of the edition are not shown; they stay in the saved source copy. Opening/closing prose formulae (अथातो… / इति…) are absent in this witness and are not supplied.",
+  "Verse numbers follow the Das–Emmerick edition; verses marked '+' are extra readings of that edition and are shown as supplementary. Printed Hindi editions may number some verses differently.",
+  "Hindi अनुवाद and व्याख्या, units, importance tiers (20 important shlokas with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box): AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Not a classical टीका (अरुणदत्त/हेमाद्रि not yet translated). Words in [ ] are the translator's additions. Classical therapeutic statements are for academic study only, not self-treatment advice."
+ ],
+ "units": [
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-01",
+   "title_hi": "प्राणाचार्य और अन्नरक्षा का प्रयोजन",
+   "range": "1–2",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.01",
+    "ashtanga.hridaya.sutra.07.02"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-02",
+   "title_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "range": "3–12",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.03",
+    "ashtanga.hridaya.sutra.07.04",
+    "ashtanga.hridaya.sutra.07.05",
+    "ashtanga.hridaya.sutra.07.06",
+    "ashtanga.hridaya.sutra.07.07",
+    "ashtanga.hridaya.sutra.07.08",
+    "ashtanga.hridaya.sutra.07.09",
+    "ashtanga.hridaya.sutra.07.10",
+    "ashtanga.hridaya.sutra.07.11",
+    "ashtanga.hridaya.sutra.07.12"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-03",
+   "title_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "range": "13–18",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.13",
+    "ashtanga.hridaya.sutra.07.14",
+    "ashtanga.hridaya.sutra.07.15",
+    "ashtanga.hridaya.sutra.07.16",
+    "ashtanga.hridaya.sutra.07.17",
+    "ashtanga.hridaya.sutra.07.18"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-04",
+   "title_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "range": "19–28",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.19",
+    "ashtanga.hridaya.sutra.07.20",
+    "ashtanga.hridaya.sutra.07.21",
+    "ashtanga.hridaya.sutra.07.22",
+    "ashtanga.hridaya.sutra.07.23",
+    "ashtanga.hridaya.sutra.07.24",
+    "ashtanga.hridaya.sutra.07.25",
+    "ashtanga.hridaya.sutra.07.26",
+    "ashtanga.hridaya.sutra.07.27",
+    "ashtanga.hridaya.sutra.07.28"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-05",
+   "title_hi": "विरुद्ध आहार",
+   "range": "29–45",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.29",
+    "ashtanga.hridaya.sutra.07.30",
+    "ashtanga.hridaya.sutra.07.31",
+    "ashtanga.hridaya.sutra.07.32",
+    "ashtanga.hridaya.sutra.07.33",
+    "ashtanga.hridaya.sutra.07.34",
+    "ashtanga.hridaya.sutra.07.35",
+    "ashtanga.hridaya.sutra.07.36",
+    "ashtanga.hridaya.sutra.07.37",
+    "ashtanga.hridaya.sutra.07.38",
+    "ashtanga.hridaya.sutra.07.39",
+    "ashtanga.hridaya.sutra.07.40",
+    "ashtanga.hridaya.sutra.07.41",
+    "ashtanga.hridaya.sutra.07.42",
+    "ashtanga.hridaya.sutra.07.43",
+    "ashtanga.hridaya.sutra.07.44",
+    "ashtanga.hridaya.sutra.07.45"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-06",
+   "title_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "range": "46–51",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.46",
+    "ashtanga.hridaya.sutra.07.47",
+    "ashtanga.hridaya.sutra.07.48",
+    "ashtanga.hridaya.sutra.07.49",
+    "ashtanga.hridaya.sutra.07.50",
+    "ashtanga.hridaya.sutra.07.51"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-07",
+   "title_hi": "त्रय उपस्तम्भ और निद्रा",
+   "range": "52–68",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.52",
+    "ashtanga.hridaya.sutra.07.53",
+    "ashtanga.hridaya.sutra.07.54",
+    "ashtanga.hridaya.sutra.07.55",
+    "ashtanga.hridaya.sutra.07.56",
+    "ashtanga.hridaya.sutra.07.57",
+    "ashtanga.hridaya.sutra.07.58",
+    "ashtanga.hridaya.sutra.07.59",
+    "ashtanga.hridaya.sutra.07.60",
+    "ashtanga.hridaya.sutra.07.61",
+    "ashtanga.hridaya.sutra.07.62",
+    "ashtanga.hridaya.sutra.07.63",
+    "ashtanga.hridaya.sutra.07.64",
+    "ashtanga.hridaya.sutra.07.64-x1",
+    "ashtanga.hridaya.sutra.07.64-x2",
+    "ashtanga.hridaya.sutra.07.64-x3",
+    "ashtanga.hridaya.sutra.07.65",
+    "ashtanga.hridaya.sutra.07.66",
+    "ashtanga.hridaya.sutra.07.67",
+    "ashtanga.hridaya.sutra.07.68"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-08",
+   "title_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "range": "69–76",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.69",
+    "ashtanga.hridaya.sutra.07.70",
+    "ashtanga.hridaya.sutra.07.71",
+    "ashtanga.hridaya.sutra.07.72",
+    "ashtanga.hridaya.sutra.07.73",
+    "ashtanga.hridaya.sutra.07.74",
+    "ashtanga.hridaya.sutra.07.75",
+    "ashtanga.hridaya.sutra.07.76"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.07.unit-09",
+   "title_hi": "उपसंहार — योग्य वैद्य",
+   "range": "77–77",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.07.77"
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.01",
+   "label": "1",
+   "kind": "verse",
+   "section_hi": "प्राणाचार्य और अन्नरक्षा का प्रयोजन",
+   "sanskrit": "राजा राजगृहासन्ने प्राणाचार्यं निवेशयेत् । सर्वदा स भवत्येवं सर्वत्र प्रतिजागृविः ॥ १ ॥",
+   "anuvad_hi": "राजा अपने राजभवन के निकट प्राणाचार्य [वैद्य] को बसाए; इस प्रकार वह सदा और सर्वत्र सावधान [प्रतिजागरूक] रहता है।",
+   "vyakhya_hi": "राजवैद्य की नियुक्ति — रक्षा का पहला उपाय वैद्य की निकटता।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 1; GRETIL Das–Emmerick 7.1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "राजा राजगृहासन्ने प्राणाचार्यं निवेशयेत् सर्वदा सः भवति एवं सर्वत्र प्रतिजागृविः",
+   "anvaya_sa": "राजा राजगृहासन्ने प्राणाचार्यं निवेशयेत्; एवं सः सर्वदा सर्वत्र प्रतिजागृविः भवति",
+   "shabdartha": [
+    {
+     "pada": "राजगृहासन्ने",
+     "artha_hi": "राजभवन के पास"
+    },
+    {
+     "pada": "प्राणाचार्यम्",
+     "artha_hi": "प्राणरक्षक वैद्य को"
+    },
+    {
+     "pada": "निवेशयेत्",
+     "artha_hi": "बसाए"
+    },
+    {
+     "pada": "प्रतिजागृविः",
+     "artha_hi": "सदा सजग"
+    }
+   ],
+   "bhavartha_hi": "राजा प्राणाचार्य को अपने भवन के पास रखे ताकि वह सदा सजग रहे।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अध्याय का आरम्भ — 'प्राणाचार्य' शब्द और राजवैद्य की भूमिका।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "आधुनिक संदर्भ में VIP के साथ चिकित्सक दल और food-tasting/food-safety प्रोटोकॉल इसी विचार के समान हैं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.02",
+   "label": "2",
+   "kind": "verse",
+   "section_hi": "प्राणाचार्य और अन्नरक्षा का प्रयोजन",
+   "sanskrit": "अन्नपानं विषाद्रक्षेद्विशेषेण महीपतेः । योगक्षेमौ तदायत्तौ धर्माद्या यन्निबन्धनाः ॥ २ ॥",
+   "anuvad_hi": "विशेषकर राजा के अन्न-पान को विष से बचाना चाहिए, क्योंकि योग-क्षेम उसी के अधीन हैं और धर्म आदि [पुरुषार्थ] उसी पर आधारित हैं।",
+   "vyakhya_hi": "अन्नरक्षा का प्रयोजन — राजा का स्वास्थ्य प्रजा के योगक्षेम का आधार।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 2; GRETIL Das–Emmerick 7.2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "अन्नपानं विषात् रक्षेत् विशेषेण महीपतेः योगक्षेमौ तदायत्तौ धर्माद्याः यन्निबन्धनाः",
+   "anvaya_sa": "महीपतेः अन्नपानं विशेषेण विषात् रक्षेत्; (यतः) योगक्षेमौ तदायत्तौ, धर्माद्याः (च) यन्निबन्धनाः",
+   "shabdartha": [
+    {
+     "pada": "महीपतेः",
+     "artha_hi": "राजा के"
+    },
+    {
+     "pada": "योगक्षेमौ",
+     "artha_hi": "प्राप्ति और रक्षा"
+    },
+    {
+     "pada": "तदायत्तौ",
+     "artha_hi": "उसके अधीन"
+    },
+    {
+     "pada": "निबन्धनाः",
+     "artha_hi": "आधारित"
+    }
+   ],
+   "bhavartha_hi": "राजा का अन्न-पान विष से बचाएँ, क्योंकि प्रजा का योगक्षेम उसी पर निर्भर है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'अन्नरक्षा' नाम का कारण — short answer।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "Food safety और contamination-prevention का शास्त्रीय रूप।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.03",
+   "label": "3",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "ओदनो विषवान्सान्द्रो यात्यविस्राव्यतामिव । चिरेण पच्यते पक्वो भवेत्पर्युषितोपमः ॥ ३ ॥",
+   "anuvad_hi": "विषयुक्त ओदन [भात] सान्द्र होता है, मानो माँड न निकल पाए ऐसा हो जाता है, देर से पकता है और पकने पर बासी के समान लगता है।",
+   "vyakhya_hi": "विषयुक्त भात के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 3; GRETIL Das–Emmerick 7.3",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.04",
+   "label": "4",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "मयूरकण्ठतुल्योष्मा मोहमूर्छाप्रसेककृत् । हीयते वर्णगन्धाद्यैः क्लिद्यते चन्द्रिकाचितः ॥ ४ ॥",
+   "anuvad_hi": "[उसकी] भाप मोर के कण्ठ के रंग जैसी होती है, [वह] मोह, मूर्छा और लालास्राव करता है; उसका वर्ण, गन्ध आदि घटते हैं, वह गीला-सा हो जाता है और चन्द्रिकाओं [चमकीले धब्बों] से भर जाता है।",
+   "vyakhya_hi": "विषान्न की भाप और रूप-परिवर्तन।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 4; GRETIL Das–Emmerick 7.4",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.05",
+   "label": "5",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "व्यञ्जनान्याशु शुष्यन्ति ध्यामक्वाथानि तत्र च । हीनातिरिक्ता विकृता छाया दृश्येत नैव वा ॥ ५ ॥",
+   "anuvad_hi": "व्यञ्जन [सब्ज़ी-दाल आदि] शीघ्र सूख जाते हैं और उनके क्वाथ धूमिल हो जाते हैं; उनमें [दिखने वाली] छाया हीन, अधिक, विकृत दिखती है या दिखती ही नहीं।",
+   "vyakhya_hi": "व्यञ्जनों में विष के लक्षण — छाया-परीक्षा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 5; GRETIL Das–Emmerick 7.5",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.06",
+   "label": "6",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "फेनोर्ध्वराजिसीमन्ततन्तुबुद्बुदसंभवः । विच्छिन्नविरसाः रागाः खाण्डवाः शाकमामिषम् ॥ ६ ॥",
+   "anuvad_hi": "[उनमें] झाग, ऊपर रेखाएँ, माँग-जैसी रेखा, तन्तु और बुलबुले उत्पन्न होते हैं; राग, खाण्डव, शाक और मांस विच्छिन्न [फटे] और विरस हो जाते हैं।",
+   "vyakhya_hi": "चटनी, शाक, मांस आदि में विष के चिह्न।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 6; GRETIL Das–Emmerick 7.6",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.07",
+   "label": "7",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "नीला राजी रसे ताम्रा क्षीरे दधनि दृश्यते । श्यावापीतासिता तक्रे घृते पानीयसंनिभा ॥ ७ ॥",
+   "anuvad_hi": "रस [मांसरस] में नीली रेखा, दूध और दही में ताम्र-वर्ण रेखा दिखती है; तक्र में श्याव-पीत-काली, घी में जल के समान —",
+   "vyakhya_hi": "द्रव पदार्थों में विष की रंगीन रेखाएँ (भाग १)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 7; GRETIL Das–Emmerick 7.7",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.08",
+   "label": "8",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "मस्तुनि स्यात्कपोताभा राजी कृष्णा तुषोदके । काली मद्याम्भसोः क्षौद्रे हरित्तैलेऽरुणोपमा ॥ ८ ॥",
+   "anuvad_hi": "— मस्तु में कबूतर के रंग की, तुषोदक में काली, मद्य और जल में काली, मधु में हरी और तैल में अरुण [लाल] रेखा होती है।",
+   "vyakhya_hi": "द्रव पदार्थों में विष की रंगीन रेखाएँ (भाग २)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 8; GRETIL Das–Emmerick 7.8",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.09",
+   "label": "9",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "पाकः फलानामामानां पक्वानां परिकोथनम् । द्रव्याणामार्द्रशुष्काणां स्यातां म्लानिविवर्णते ॥ ९ ॥",
+   "anuvad_hi": "कच्चे फल [शीघ्र] पक जाते हैं, पके फल सड़ जाते हैं; गीले और सूखे द्रव्यों में म्लानता और विवर्णता होती है।",
+   "vyakhya_hi": "फल और द्रव्यों पर विष का प्रभाव।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 9; GRETIL Das–Emmerick 7.9",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.10",
+   "label": "10",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "मृदूनां कठिनानां च भवेत्स्पर्शविपर्ययः । माल्यस्य स्फुटिताग्रत्वं म्लानिर्गन्धान्तरोद्भवः ॥ १० ॥",
+   "anuvad_hi": "कोमल और कठोर [वस्तुओं] का स्पर्श उलट जाता है; माला के अग्रभाग फट जाते हैं, म्लानता और दूसरी गन्ध उत्पन्न होती है।",
+   "vyakhya_hi": "स्पर्श-विपर्यय और माला में विष के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 10; GRETIL Das–Emmerick 7.10",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.11",
+   "label": "11",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "ध्याममण्डलता वस्त्रे शदनं तन्तुपक्ष्मणाम् । धातुमौक्तिककाष्ठाश्मरत्नादिषु मलाक्तता ॥ ११ ॥",
+   "anuvad_hi": "वस्त्र में धूमिल धब्बे, तन्तु और रोएँ झड़ना; धातु, मोती, काष्ठ, पत्थर और रत्न आदि पर मैल-सा लेप —",
+   "vyakhya_hi": "वस्त्र, धातु और रत्नों पर विष के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 11; GRETIL Das–Emmerick 7.11",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.12",
+   "label": "12",
+   "kind": "verse",
+   "section_hi": "विषयुक्त अन्न-पान और वस्तुओं के लक्षण",
+   "sanskrit": "स्नेहस्पर्शप्रभाहानिः सप्रभत्वं तु मृन्मये । विषदः श्यावशुष्कास्यो विलक्षो वीक्षते दिशः ॥ १२ ॥",
+   "anuvad_hi": "— स्निग्धता, स्पर्श और प्रभा की हानि होती है, परन्तु मिट्टी के पात्र में चमक आ जाती है। विष देने वाले का मुख श्याव और सूखा होता है, वह लक्ष्यहीन होकर दिशाओं में देखता है।",
+   "vyakhya_hi": "पात्रों पर प्रभाव; विषदाता (विषद) के लक्षण आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 12; GRETIL Das–Emmerick 7.12",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.13",
+   "label": "13",
+   "kind": "verse",
+   "section_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "sanskrit": "स्वेदवेपथुमांस्त्रस्तो भीतः स्खलति जृम्भते । प्राप्यान्नं सविषं त्वग्निरेकावर्तः स्फुटत्यति ॥ १३ ॥",
+   "anuvad_hi": "[वह] पसीने और कम्पन से युक्त, त्रस्त, भयभीत होता है, लड़खड़ाता और जम्हाई लेता है। विषयुक्त अन्न पाकर अग्नि एक ही लपट वाली होकर बहुत चटकती है —",
+   "vyakhya_hi": "विषदाता का व्यवहार; अग्नि-परीक्षा आरम्भ।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 13; GRETIL Das–Emmerick 7.13",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.14",
+   "label": "14",
+   "kind": "verse",
+   "section_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "sanskrit": "शिखिकण्ठाभधूमार्चिरनर्चिर्वोग्रगन्धवान् । म्रियन्ते मक्षिकाः प्राश्य काकः क्षामस्वरो भवेत् ॥ १४ ॥",
+   "anuvad_hi": "— उसका धुआँ और ज्वाला मोर के कण्ठ जैसी होती है, या ज्वाला नहीं होती और उग्र गन्ध होती है। [उसे] खाकर मक्खियाँ मर जाती हैं, कौए का स्वर क्षीण हो जाता है।",
+   "vyakhya_hi": "अग्नि, मक्षिका और काक द्वारा विष-परीक्षा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 14; GRETIL Das–Emmerick 7.14",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.15",
+   "label": "15",
+   "kind": "verse",
+   "section_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "sanskrit": "उत्क्रोशन्ति च दृष्ट्वैतच्छुकदात्यूहसारिकाः । हंसः प्रस्खलति ग्लानिर्जीवञ्जीवस्य जायते ॥ १५ ॥",
+   "anuvad_hi": "इसे देखकर शुक, दात्यूह और सारिका चिल्लाते हैं; हंस लड़खड़ाता है और जीवञ्जीव में ग्लानि उत्पन्न होती है।",
+   "vyakhya_hi": "पक्षियों द्वारा विष-परीक्षा (भाग १)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 15; GRETIL Das–Emmerick 7.15",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.16",
+   "label": "16",
+   "kind": "verse",
+   "section_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "sanskrit": "चकोरस्याक्षिवैराग्यं क्रौञ्चस्य स्यान्मदोदयः । कपोतपरभृद्दक्षचक्रवाका जहत्यसून् ॥ १६ ॥",
+   "anuvad_hi": "चकोर की आँखों का रंग बदल जाता है, क्रौञ्च को मद होता है; कबूतर, कोयल, दक्ष और चक्रवाक प्राण त्याग देते हैं।",
+   "vyakhya_hi": "पक्षियों द्वारा विष-परीक्षा (भाग २)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 16; GRETIL Das–Emmerick 7.16",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.17",
+   "label": "17",
+   "kind": "verse",
+   "section_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "sanskrit": "उद्वेगं याति मार्जारः शकृन्मुञ्चति वानरः । हृष्येन्मयूरस्तद्दृष्ट्या मन्दतेजो भवेद्विषम् ॥ १७ ॥",
+   "anuvad_hi": "बिल्ली उद्विग्न हो जाती है, बन्दर मल त्याग देता है, मोर [उसे] देखकर प्रसन्न होता है और उसकी दृष्टि से विष मन्द तेज वाला हो जाता है।",
+   "vyakhya_hi": "पशुओं द्वारा विष-परीक्षा; मयूर की दृष्टि से विष मन्द।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 17; GRETIL Das–Emmerick 7.17",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.18",
+   "label": "18",
+   "kind": "verse",
+   "section_hi": "विषदाता, अग्नि और पशु-पक्षियों द्वारा विष-परीक्षा",
+   "sanskrit": "इत्यन्नं विषवज्ज्ञात्वा त्यजेदेवं प्रयत्नतः । यथा तेन विपद्येरन्नपि न क्षुद्रजन्तवः ॥ १८ ॥",
+   "anuvad_hi": "इस प्रकार अन्न को विषयुक्त जानकर उसे प्रयत्नपूर्वक ऐसे त्यागें कि उससे छोटे जीव भी न मरें।",
+   "vyakhya_hi": "विषान्न का सुरक्षित निपटान।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 18; GRETIL Das–Emmerick 7.18",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.19",
+   "label": "19",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "स्पृष्टे तु कण्डूदाहोषाज्वरार्तिस्फोटसुप्तयः । नखरोमच्युतिः शोफः सेकाद्या विषनाशनाः ॥ १९ ॥",
+   "anuvad_hi": "[विषान्न के] स्पर्श से कण्डू, दाह, ऊष्मा, ज्वर, पीड़ा, फफोले, सुन्नता, नख-रोम का गिरना और शोफ होते हैं; [तब] सेक आदि विषनाशक [उपाय करें] —",
+   "vyakhya_hi": "स्पर्शज विष के लक्षण और चिकित्सा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 19; GRETIL Das–Emmerick 7.19",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.20",
+   "label": "20",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "शस्तास्तत्र प्रलेपाश्च सेव्यचन्दनपद्मकैः । ससोमवल्कतालीशपत्त्रकुष्ठामृतानतैः ॥ २० ॥",
+   "anuvad_hi": "— वहाँ सेव्य [उशीर], चन्दन, पद्मक, सोमवल्क, तालीश, पत्र, कुष्ठ, अमृता और नत से बने प्रलेप प्रशस्त हैं।",
+   "vyakhya_hi": "स्पर्शविष में लेप-द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 20; GRETIL Das–Emmerick 7.20",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.21",
+   "label": "21",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "लाला जिह्वौष्ठयोर्जाड्यमूषा चिमिचिमायनम् । दन्तहर्षो रसाज्ञत्वं हनुस्तम्भश्च वक्त्रगे ॥ २१ ॥",
+   "anuvad_hi": "मुख में [विष] पहुँचने पर लाला, जीभ और होंठों की जड़ता, ऊष्मा, चिमचिमाहट, दाँतों का खट्टापन, रस का ज्ञान न होना और हनुस्तम्भ होते हैं।",
+   "vyakhya_hi": "मुखगत विष के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 21; GRETIL Das–Emmerick 7.21",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.22",
+   "label": "22",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "सेव्याद्यैस्तत्र गण्डूषाः सर्वं च विषजिद्धितम् । आमाशयगते स्वेदमूर्छाध्मानमदभ्रमाः ॥ २२ ॥",
+   "anuvad_hi": "वहाँ सेव्य आदि से गण्डूष और सभी विषनाशक [उपाय] हितकर हैं। आमाशय में पहुँचने पर स्वेद, मूर्छा, आध्मान, मद, भ्रम —",
+   "vyakhya_hi": "मुखगत विष की चिकित्सा; आमाशयगत विष के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 22; GRETIL Das–Emmerick 7.22",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.23",
+   "label": "23",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "रोमहर्षो वमिर्दाहश्चक्षुर्हृदयरोधनम् । बिन्दुभिश्चाचयोऽङ्गानां पक्वाशयगते पुनः ॥ २३ ॥",
+   "anuvad_hi": "— रोमहर्ष, वमन, दाह, आँखों और हृदय का अवरोध तथा अङ्गों पर बिन्दुओं [चकत्तों] का उभरना। पक्वाशय में पहुँचने पर —",
+   "vyakhya_hi": "आमाशयगत विष के लक्षण पूर्ण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 23; GRETIL Das–Emmerick 7.23",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.24",
+   "label": "24",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "अनेकवर्णं वमति मूत्रयत्यतिसार्यते । तन्द्रा कृशत्वं पाण्डुत्वमुदरं बलसंक्षयः ॥ २४ ॥",
+   "anuvad_hi": "— [रोगी] अनेक वर्णों का वमन करता है, बहुत मूत्र करता है, अतिसार होता है; तन्द्रा, कृशता, पाण्डुता, उदर और बल का क्षय होता है।",
+   "vyakhya_hi": "पक्वाशयगत विष के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 24; GRETIL Das–Emmerick 7.24",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.25",
+   "label": "25",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "तयोर्वान्तविरिक्तस्य हरिद्रे कटभीं गुडम् । सिन्धुवारितनिष्पावबाष्पिकाशतपर्विकाः ॥ २५ ॥",
+   "anuvad_hi": "उन दोनों [अवस्थाओं] में वमन-विरेचन कराए व्यक्ति को दोनों हरिद्रा, कटभी, गुड़, सिन्धुवार, निष्पाव, बाष्पिका, शतपर्विका —",
+   "vyakhya_hi": "वमन-विरेचन के बाद विषशामक द्रव्य (भाग १)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 25; GRETIL Das–Emmerick 7.25",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.26",
+   "label": "26",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "तण्डुलीयकमूलानि कुक्कुटाण्डमवल्गुजम् । नावनाञ्जनपानेषु योजयेद्विषशान्तये ॥ २६ ॥",
+   "anuvad_hi": "— तण्डुलीयक की जड़ें, मुर्गी का अण्डा और अवल्गुज — इन्हें नस्य, अञ्जन और पान में विष-शान्ति के लिए प्रयोग करें।",
+   "vyakhya_hi": "विषघ्न द्रव्यों के नस्य-अञ्जन-पान रूप।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 26; GRETIL Das–Emmerick 7.26",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.27",
+   "label": "27",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "विषभुक्ताय दद्याच्च शुद्धायोर्ध्वमधस्तथा । सूक्ष्मं ताम्ररजः काले सक्षौद्रं हृद्विशोधनम् ॥ २७ ॥",
+   "anuvad_hi": "विष खाए हुए को, ऊर्ध्व और अधः [वमन-विरेचन] से शुद्ध होने पर, उचित समय पर मधु सहित सूक्ष्म ताम्र-रज हृदय-शोधन के लिए दें।",
+   "vyakhya_hi": "शोधन के बाद ताम्र भस्म — हृद्विशोधन (शास्त्रीय वर्णन, स्वप्रयोग नहीं)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 27; GRETIL Das–Emmerick 7.27",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.28",
+   "label": "28",
+   "kind": "verse",
+   "section_hi": "स्पर्श, मुख, आमाशय और पक्वाशय में विष — लक्षण और चिकित्सा",
+   "sanskrit": "शुद्धे हृदि ततः शाणं हेमचूर्णस्य दापयेत् । न सज्जते हेमपाङ्गे पद्मपत्त्रेऽम्बुवद्विषम् ॥ २८ ॥",
+   "anuvad_hi": "हृदय शुद्ध होने पर फिर एक शाण [मात्रा] स्वर्ण-चूर्ण दिलवाएँ; स्वर्ण-सेवी में विष वैसे ही नहीं चिपकता जैसे कमल-पत्र पर जल।",
+   "vyakhya_hi": "स्वर्ण-सेवन का विषरक्षक प्रभाव — उपमा याद रखें।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 28; GRETIL Das–Emmerick 7.28",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.29",
+   "label": "29",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "जायते विपुलं चायुर्गरेऽप्येष विधिः स्मृतः । विरुद्धमपि चाहारं विद्याद्विषगरोपमम् ॥ २९ ॥",
+   "anuvad_hi": "और आयु विपुल होती है; गरविष में भी यही विधि कही गई है। विरुद्ध आहार को भी विष और गर के समान जानें।",
+   "vyakhya_hi": "विरुद्ध आहार = विष/गर के समान — अध्याय का केन्द्रीय सूत्र।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 29; GRETIL Das–Emmerick 7.29",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "जायते विपुलं च आयुः गरे अपि एषः विधिः स्मृतः विरुद्धम् अपि च आहारं विद्यात् विषगरोपमम्",
+   "anvaya_sa": "आयुः च विपुलं जायते; गरे अपि एषः विधिः स्मृतः; विरुद्धम् आहारम् अपि च विषगरोपमं विद्यात्",
+   "shabdartha": [
+    {
+     "pada": "विपुलम्",
+     "artha_hi": "दीर्घ"
+    },
+    {
+     "pada": "गरे",
+     "artha_hi": "गरविष (कृत्रिम विष) में"
+    },
+    {
+     "pada": "विरुद्धम्",
+     "artha_hi": "विरोधी, असंगत"
+    },
+    {
+     "pada": "विषगरोपमम्",
+     "artha_hi": "विष और गर के समान"
+    }
+   ],
+   "bhavartha_hi": "विरुद्ध आहार को विष और गरविष के समान जानें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "विरुद्ध आहार की परिभाषा-भूमिका — long answer का पहला वाक्य (च. सू. २६ से तुलना करें)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "विरुद्ध आहार की अवधारणा को आधुनिक food-incompatibility, food allergy और drug-food interaction के साथ तुलनात्मक रूप से पढ़ें — सभी शास्त्रीय संयोगों का आधुनिक प्रमाण नहीं है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.30",
+   "label": "30",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "आनूपमामिषं माषक्षौद्रक्षीरविरूढकैः । विरुध्यते सह बिसैर्मूलकेन गुडेन वा ॥ ३० ॥",
+   "anuvad_hi": "आनूप [जलप्राय देश के जीवों का] मांस उड़द, मधु, दूध, अंकुरित अन्न, बिस [कमलनाल], मूली या गुड़ के साथ विरुद्ध है।",
+   "vyakhya_hi": "संयोग विरुद्ध — आनूप मांस के साथ।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 30; GRETIL Das–Emmerick 7.30",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "आनूपम् आमिषं माष क्षौद्र क्षीर विरूढकैः विरुध्यते सह बिसैः मूलकेन गुडेन वा",
+   "anvaya_sa": "आनूपम् आमिषं माषक्षौद्रक्षीरविरूढकैः बिसैः मूलकेन गुडेन वा सह विरुध्यते",
+   "shabdartha": [
+    {
+     "pada": "आनूपम्",
+     "artha_hi": "जलप्राय देश का"
+    },
+    {
+     "pada": "आमिषम्",
+     "artha_hi": "मांस"
+    },
+    {
+     "pada": "माष",
+     "artha_hi": "उड़द"
+    },
+    {
+     "pada": "विरूढक",
+     "artha_hi": "अंकुरित अन्न"
+    },
+    {
+     "pada": "बिस",
+     "artha_hi": "कमलनाल"
+    }
+   ],
+   "bhavartha_hi": "आनूप मांस उड़द, मधु, दूध, अंकुरित अन्न, कमलनाल, मूली या गुड़ के साथ विरुद्ध है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "संयोग-विरुद्ध का पहला उदाहरण।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "गुरु-अभिष्यन्दि पदार्थों का संयोग पाचन पर भार डालता है — शास्त्रीय तर्क।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.31",
+   "label": "31",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "विशेषात्पयसा मत्स्या मत्स्येष्वपि चिलीचिमः । विरुद्धमम्लं पयसा सह सर्वं फलं तथा ॥ ३१ ॥",
+   "anuvad_hi": "विशेषकर दूध के साथ मछलियाँ [विरुद्ध हैं], मछलियों में भी चिलिचिम; दूध के साथ सभी अम्ल और वैसे ही सभी फल विरुद्ध हैं।",
+   "vyakhya_hi": "क्षीर-मत्स्य और क्षीर-अम्ल विरोध — सबसे अधिक पूछा जाने वाला उदाहरण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 31; GRETIL Das–Emmerick 7.31",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "विशेषात् पयसा मत्स्याः मत्स्येषु अपि चिलीचिमः विरुद्धम् अम्लं पयसा सह सर्वं फलं तथा",
+   "anvaya_sa": "विशेषात् मत्स्याः पयसा (विरुध्यन्ते), मत्स्येषु अपि चिलीचिमः; अम्लं पयसा सह विरुद्धं, तथा सर्वं फलम्",
+   "shabdartha": [
+    {
+     "pada": "पयसा",
+     "artha_hi": "दूध के साथ"
+    },
+    {
+     "pada": "मत्स्याः",
+     "artha_hi": "मछलियाँ"
+    },
+    {
+     "pada": "चिलीचिमः",
+     "artha_hi": "एक मत्स्य-विशेष"
+    },
+    {
+     "pada": "अम्लम्",
+     "artha_hi": "खट्टा पदार्थ"
+    }
+   ],
+   "bhavartha_hi": "दूध के साथ मछली, खट्टे पदार्थ और फल विरुद्ध हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "क्षीर-मत्स्य विरोध — सबसे अधिक पूछा जाने वाला उदाहरण।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दूध में अम्ल मिलाने से casein जम जाता है; मछली-दूध संयोग से त्वचा-रोग की लोक-धारणा का प्रमाण सीमित है — परीक्षा में शास्त्रीय कथन ही लिखें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.32",
+   "label": "32",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "तद्वत्कुलत्थचणककङ्गुवल्लमकुष्टकाः । भक्षयित्वा हरितकं मूलकादि पयस्त्यजेत् ॥ ३२ ॥",
+   "anuvad_hi": "उसी प्रकार कुलत्थ, चणक, कङ्गु, वल्ल, मकुष्ठक [दूध के साथ विरुद्ध]; हरी सब्ज़ी और मूली आदि खाकर दूध त्यागें।",
+   "vyakhya_hi": "धान्य-शिम्बी और हरित शाक के बाद दूध निषेध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 32; GRETIL Das–Emmerick 7.32",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.33",
+   "label": "33",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "वाराहं श्वाविधा नाद्याद्दध्ना पृषतकुक्कुटौ । आममांसानि पित्तेन माषसूपेन मूलकम् ॥ ३३ ॥",
+   "anuvad_hi": "सूअर का मांस श्वाविध [साही] के साथ न खाएँ, पृषत [हिरण] और मुर्गे का मांस दही के साथ, कच्चे मांस पित्त के साथ और मूली उड़द के यूष के साथ।",
+   "vyakhya_hi": "मांस-दधि आदि संयोग विरुद्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 33; GRETIL Das–Emmerick 7.33",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.34",
+   "label": "34",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "अविं कुसुम्भशाकेन बिसैः सह विरूढकम् । माषसूपगुडक्षीरदध्याज्यैर्लाकुचं फलम् ॥ ३४ ॥",
+   "anuvad_hi": "भेड़ का मांस कुसुम्भ-शाक के साथ, अंकुरित अन्न बिस के साथ, और लकुच फल उड़द-यूष, गुड़, दूध, दही और घी के साथ [विरुद्ध है]।",
+   "vyakhya_hi": "लकुच फल के अनेक विरोधी।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 34; GRETIL Das–Emmerick 7.34",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.35",
+   "label": "35",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "फलं कदल्यास्तक्रेण दध्ना तालफलेन वा । कणोषणाभ्यां मधुना काकमाचीं गुडेन वा ॥ ३५ ॥",
+   "anuvad_hi": "केले का फल तक्र, दही या ताल-फल के साथ; काकमाची पिप्पली-मरिच, मधु या गुड़ के साथ —",
+   "vyakhya_hi": "कदली-तक्र, कदली-दधि और काकमाची संयोग।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 35; GRETIL Das–Emmerick 7.35",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.36",
+   "label": "36",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "सिद्धां वा मत्स्यपचने पचने नागरस्य वा । सिद्धामन्यत्र वा पात्रे कामात्तामुषितां निशाम् ॥ ३६ ॥",
+   "anuvad_hi": "— या मछली पकाए पात्र में या सोंठ पकाए पात्र में पकाई गई, या दूसरे पात्र में पकाकर रात भर रखी हुई [काकमाची विरुद्ध है]।",
+   "vyakhya_hi": "संस्कार और पात्र से विरुद्ध — काकमाची।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 36; GRETIL Das–Emmerick 7.36",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.37",
+   "label": "37",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "मत्स्यनिस्तलनस्नेहे साधिताः पिप्पलीस्त्यजेत् । कांस्ये दशाहमुषितं सर्पिरुष्णं त्वरुष्करे ॥ ३७ ॥",
+   "anuvad_hi": "मछली तलने के स्नेह में पकाई पिप्पली त्यागें; काँसे के पात्र में दस दिन रखा घी, और भल्लातक के साथ उष्ण [पदार्थ विरुद्ध हैं]।",
+   "vyakhya_hi": "कांस्य पात्र में दस दिन रखा घृत — पात्र-काल विरुद्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 37; GRETIL Das–Emmerick 7.37",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.38",
+   "label": "38",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "भासो विरुध्यते शूल्यः कम्पिल्लस्तक्रसाधितः । ऐकध्यं पायससुराकृशराः परिवर्जयेत् ॥ ३८ ॥",
+   "anuvad_hi": "शूल पर भूना भास पक्षी और तक्र में पकाया कम्पिल्लक विरुद्ध है; पायस, सुरा और कृशरा को एक साथ न लें।",
+   "vyakhya_hi": "पाक-विधि और संयोग विरुद्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 38; GRETIL Das–Emmerick 7.38",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.39",
+   "label": "39",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "मधुसर्पिर्वसातैलपानीयानि द्विशश्त्रिशः । एकत्र वा समांशानि विरुध्यन्ते परस्परम् ॥ ३९ ॥",
+   "anuvad_hi": "मधु, घृत, वसा, तैल और जल — इनमें से दो-दो या तीन-तीन, या सब एक साथ समान मात्रा में परस्पर विरुद्ध हैं।",
+   "vyakhya_hi": "मान-विरुद्ध — समान मात्रा में मधु-घृत का प्रसिद्ध उदाहरण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 39; GRETIL Das–Emmerick 7.39",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "मधु सर्पिः वसा तैल पानीयानि द्विशः त्रिशः एकत्र वा समांशानि विरुध्यन्ते परस्परम्",
+   "anvaya_sa": "मधुसर्पिर्वसातैलपानीयानि द्विशः त्रिशः एकत्र वा समांशानि (सन्ति चेत्) परस्परं विरुध्यन्ते",
+   "shabdartha": [
+    {
+     "pada": "सर्पिः",
+     "artha_hi": "घृत"
+    },
+    {
+     "pada": "वसा",
+     "artha_hi": "चर्बी"
+    },
+    {
+     "pada": "द्विशः त्रिशः",
+     "artha_hi": "दो-दो, तीन-तीन"
+    },
+    {
+     "pada": "समांशानि",
+     "artha_hi": "समान मात्रा में"
+    }
+   ],
+   "bhavartha_hi": "मधु, घृत, वसा, तैल और जल समान मात्रा में मिलाने पर परस्पर विरुद्ध हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'मान-विरुद्ध' — मधु-घृत समान मात्रा (PYQ)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "शास्त्रीय मान-विरुद्ध का आधुनिक प्रमाण स्पष्ट नहीं; इसे शास्त्रीय सिद्धान्त के रूप में पढ़ें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.40",
+   "label": "40",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "भिन्नांशे अपि मध्वाज्ये दिव्यवार्यनुपानतः । मधुपुष्करबीजं च मधुमैरेयशार्करम् ॥ ४० ॥",
+   "anuvad_hi": "भिन्न मात्रा में भी मधु और घृत के बाद दिव्य जल का अनुपान [विरुद्ध है]; मधु के साथ पुष्कर-बीज, तथा मधु, मैरेय और शार्कर [एक साथ विरुद्ध हैं]।",
+   "vyakhya_hi": "अनुपान विरुद्ध — मधु-घृत के बाद वर्षाजल।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 40; GRETIL Das–Emmerick 7.40",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.41",
+   "label": "41",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "मन्थानुपानः क्षैरेयो हारिद्रः कटुतैलवान् । उपोदकातिसाराय तिलकल्केन साधिता ॥ ४१ ॥",
+   "anuvad_hi": "मन्थ के अनुपान के साथ क्षैरेय [खीर], कटु तैल में बना हारिद्र [पक्षी-मांस], और तिल-कल्क से पकाई उपोदका अतिसार करती है।",
+   "vyakhya_hi": "अनुपान और पाक से विरुद्ध — अतिसार कारक।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 41; GRETIL Das–Emmerick 7.41",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.42",
+   "label": "42",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "बलाका वारुणीयुक्ता कुल्माषैश्च विरुध्यते । भृष्टा वराहवसया सैव सद्यो निहन्त्यसून् ॥ ४२ ॥",
+   "anuvad_hi": "बलाका [बगुला] वारुणी और कुल्माष के साथ विरुद्ध है; सूअर की वसा में भुनी वही तुरन्त प्राण हर लेती है।",
+   "vyakhya_hi": "बलाका संयोग — घातक विरुद्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 42; GRETIL Das–Emmerick 7.42",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.43",
+   "label": "43",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "तद्वत्तित्तिरिपत्त्राढ्यगोधालावकपिञ्जलाः । ऐरण्डेनाग्निना सिद्धास्तत्तैलेन विमूर्छिताः ॥ ४३ ॥",
+   "anuvad_hi": "उसी प्रकार तित्तिर, मोर, गोधा, लावा और कपिञ्जल — एरण्ड की आग पर पकाए और एरण्ड तैल से छौंके हुए [घातक हैं]।",
+   "vyakhya_hi": "एरण्ड की अग्नि और तैल से पकाए मांस विरुद्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 43; GRETIL Das–Emmerick 7.43",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.44",
+   "label": "44",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "हारीतमांसं हारिद्रशूलकप्रोतपाचितम् । हरिद्रावह्निना सद्यो व्यापादयति जीवितम् ॥ ४४ ॥",
+   "anuvad_hi": "हारीत पक्षी का मांस हरिद्रा की सलाई पर पिरोकर, हरिद्रा की आग पर पकाया जाए तो तुरन्त जीवन नष्ट कर देता है।",
+   "vyakhya_hi": "हारीत-मांस हरिद्रा संयोग — तत्काल घातक।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 44; GRETIL Das–Emmerick 7.44",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.45",
+   "label": "45",
+   "kind": "verse",
+   "section_hi": "विरुद्ध आहार",
+   "sanskrit": "भस्मपांसुपरिध्वस्तं तदेव च समाक्षिकम् । यत्किञ्चिद्दोषमुत्क्लेश्य न हरेत्तत्समासतः ॥ ४५ ॥",
+   "anuvad_hi": "राख-धूल से लिपटा वही [मांस] मधु सहित [भी विरुद्ध है]। संक्षेप में, जो कुछ दोष को उत्क्लिष्ट करे पर बाहर न निकाले, [वह विरुद्ध है]।",
+   "vyakhya_hi": "विरुद्ध की परिभाषा — 'यत्किञ्चिद्दोषमुत्क्लेश्य न हरेत्' (अत्यन्त महत्त्वपूर्ण)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 45; GRETIL Das–Emmerick 7.45",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "भस्मपांसुपरिध्वस्तं तत् एव च समाक्षिकम् यत् किञ्चित् दोषम् उत्क्लेश्य न हरेत् तत् समासतः",
+   "anvaya_sa": "भस्मपांसुपरिध्वस्तं समाक्षिकं च तत् एव (विरुद्धम्); समासतः यत् किञ्चित् दोषम् उत्क्लेश्य न हरेत् तत् (विरुद्धम्)",
+   "shabdartha": [
+    {
+     "pada": "भस्मपांसु",
+     "artha_hi": "राख और धूल"
+    },
+    {
+     "pada": "परिध्वस्तम्",
+     "artha_hi": "लिपटा हुआ"
+    },
+    {
+     "pada": "समाक्षिकम्",
+     "artha_hi": "मधु सहित"
+    },
+    {
+     "pada": "उत्क्लेश्य",
+     "artha_hi": "उभारकर"
+    },
+    {
+     "pada": "समासतः",
+     "artha_hi": "संक्षेप में"
+    }
+   ],
+   "bhavartha_hi": "जो दोषों को उभारे पर बाहर न निकाले — वह सब विरुद्ध है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "विरुद्ध आहार की संक्षिप्त परिभाषा — अत्यन्त महत्त्वपूर्ण (शब्दशः लिखें)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "ऐसे आहार जो पाचन-तन्त्र को उत्तेजित करें पर पूरी तरह पचें/निकलें नहीं — अपच, एलर्जी जैसे लक्षणों से तुलनीय।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.46",
+   "label": "46",
+   "kind": "verse",
+   "section_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "sanskrit": "विरुद्धं शुद्धिरत्रेष्टा शमो वा तद्विरोधिभिः । द्रव्यैस्तैरेव वा पूर्वं शरीरस्याभिसंस्कृतिः ॥ ४६ ॥",
+   "anuvad_hi": "विरुद्ध [आहार से हुए रोग] में शोधन इष्ट है, या उसके विरोधी द्रव्यों से शमन; या पहले से उन्हीं द्रव्यों से शरीर का अभिसंस्कार [अभ्यास कराना]।",
+   "vyakhya_hi": "विरुद्धाहारजन्य रोग की त्रिविध चिकित्सा: शोधन, शमन, पूर्व-अभिसंस्कार।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 46; GRETIL Das–Emmerick 7.46",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "विरुद्धं शुद्धिः अत्र इष्टा शमः वा तद्विरोधिभिः द्रव्यैः तैः एव वा पूर्वं शरीरस्य अभिसंस्कृतिः",
+   "anvaya_sa": "अत्र विरुद्धे शुद्धिः इष्टा, तद्विरोधिभिः (द्रव्यैः) शमः वा, तैः एव द्रव्यैः वा शरीरस्य पूर्वम् अभिसंस्कृतिः",
+   "shabdartha": [
+    {
+     "pada": "शुद्धिः",
+     "artha_hi": "शोधन"
+    },
+    {
+     "pada": "शमः",
+     "artha_hi": "शमन"
+    },
+    {
+     "pada": "तद्विरोधिभिः",
+     "artha_hi": "उसके विपरीत द्रव्यों से"
+    },
+    {
+     "pada": "अभिसंस्कृतिः",
+     "artha_hi": "पूर्व-अभ्यास/संस्कार"
+    }
+   ],
+   "bhavartha_hi": "विरुद्धाहारजन्य विकार में शोधन, शमन या पूर्व-अभिसंस्कार करें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "विरुद्धाहार चिकित्सा — तीन उपाय (PYQ)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "आधुनिक रूप में: विषाक्त भोजन में gastric lavage/वमन, लक्षणानुसार शमन और desensitisation की अवधारणा से तुलना।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.47",
+   "label": "47",
+   "kind": "verse",
+   "section_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "sanskrit": "व्यायामस्निग्धदीप्ताग्निवयःस्थबलशालिनाम् । विरोध्यपि न पीडायै सात्म्यमल्पं च भोजनम् ॥ ४७ ॥",
+   "anuvad_hi": "व्यायाम करने वाले, स्निग्ध, दीप्ताग्नि, युवा और बलवान लोगों के लिए विरोधी [आहार] भी पीड़ा नहीं करता; [इसी प्रकार] सात्म्य और अल्प भोजन भी।",
+   "vyakhya_hi": "विरुद्ध आहार के अपवाद — व्यायामी, दीप्ताग्नि, युवा, बलवान; सात्म्य और अल्पमात्रा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 47; GRETIL Das–Emmerick 7.47",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "व्यायाम स्निग्ध दीप्ताग्नि वयःस्थ बलशालिनाम् विरोधि अपि न पीडायै सात्म्यम् अल्पं च भोजनम्",
+   "anvaya_sa": "व्यायामस्निग्धदीप्ताग्निवयःस्थबलशालिनां विरोधि अपि (भोजनं) पीडायै न (भवति); सात्म्यम् अल्पं च भोजनं (अपि न पीडायै)",
+   "shabdartha": [
+    {
+     "pada": "दीप्ताग्नि",
+     "artha_hi": "तीव्र पाचनाग्नि वाले"
+    },
+    {
+     "pada": "वयःस्थ",
+     "artha_hi": "युवा"
+    },
+    {
+     "pada": "बलशालिनाम्",
+     "artha_hi": "बलवानों के लिए"
+    },
+    {
+     "pada": "सात्म्यम्",
+     "artha_hi": "अभ्यस्त/अनुकूल"
+    }
+   ],
+   "bhavartha_hi": "व्यायामी, स्निग्ध, दीप्ताग्नि, युवा और बलवान को, तथा सात्म्य और अल्प मात्रा में, विरुद्ध आहार पीड़ा नहीं देता।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "विरुद्ध आहार के अपवाद — सूची के रूप में लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "मात्रा (dose) और व्यक्ति की सहनशक्ति (tolerance) से प्रभाव बदलता है — आधुनिक dose-response सिद्धान्त से तुलना।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.48",
+   "label": "48",
+   "kind": "verse",
+   "section_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "sanskrit": "पादेनापथ्यमभ्यस्तं पादपादेन वा त्यजेत् । निषेवेत हितं तद्वदेकद्वित्र्यन्तरीकृतम् ॥ ४८ ॥",
+   "anuvad_hi": "अभ्यस्त अपथ्य को एक-चौथाई या चौथाई का चौथाई करके त्यागें; उसी प्रकार हित [आहार] को एक, दो या तीन [दिन के] अन्तर से अपनाएँ।",
+   "vyakhya_hi": "पादांश क्रम — अपथ्य छोड़ने और पथ्य अपनाने की क्रमिक विधि।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 48; GRETIL Das–Emmerick 7.48",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "पादेन अपथ्यम् अभ्यस्तं पादपादेन वा त्यजेत् निषेवेत हितं तद्वत् एकद्वित्र्यन्तरीकृतम्",
+   "anvaya_sa": "अभ्यस्तम् अपथ्यं पादेन पादपादेन वा त्यजेत्; हितं तद्वत् एकद्वित्र्यन्तरीकृतं निषेवेत",
+   "shabdartha": [
+    {
+     "pada": "पादेन",
+     "artha_hi": "एक-चौथाई से"
+    },
+    {
+     "pada": "अभ्यस्तम्",
+     "artha_hi": "आदत बना"
+    },
+    {
+     "pada": "पादपादेन",
+     "artha_hi": "चौथाई के चौथाई से"
+    },
+    {
+     "pada": "अन्तरीकृतम्",
+     "artha_hi": "अन्तराल देकर"
+    }
+   ],
+   "bhavartha_hi": "अपथ्य को धीरे-धीरे चौथाई-चौथाई छोड़ें और पथ्य को अन्तराल से अपनाएँ।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पादांश क्रम — अत्यन्त महत्त्वपूर्ण (च. सू. ७/३६-३८ से तुलना करें)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "आदतें बदलने में gradual tapering (जैसे नशा-मुक्ति, आहार-परिवर्तन) का आधुनिक सिद्धान्त।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.49",
+   "label": "49",
+   "kind": "verse",
+   "section_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "sanskrit": "अपथ्यमपि हि त्यक्तं शीलितं पथ्यमेव वा । सात्म्यासात्म्यविकाराय जायते सहसान्यथा ॥ ४९ ॥",
+   "anuvad_hi": "क्योंकि अचानक त्यागा अपथ्य और अचानक अपनाया पथ्य भी असात्म्यजन्य विकार उत्पन्न करता है; अन्यथा [क्रम से करने पर] नहीं।",
+   "vyakhya_hi": "सहसा परिवर्तन से असात्म्य-विकार।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 49; GRETIL Das–Emmerick 7.49",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "अपथ्यम् अपि हि त्यक्तं शीलितं पथ्यम् एव वा सात्म्यासात्म्यविकाराय जायते सहसा अन्यथा",
+   "anvaya_sa": "सहसा त्यक्तम् अपथ्यम् अपि, सहसा शीलितं पथ्यम् एव वा, सात्म्यासात्म्यविकाराय जायते; अन्यथा (न)",
+   "shabdartha": [
+    {
+     "pada": "त्यक्तम्",
+     "artha_hi": "छोड़ा गया"
+    },
+    {
+     "pada": "शीलितम्",
+     "artha_hi": "अपनाया गया"
+    },
+    {
+     "pada": "सहसा",
+     "artha_hi": "अचानक"
+    },
+    {
+     "pada": "असात्म्यविकार",
+     "artha_hi": "अनभ्यस्तता से विकार"
+    }
+   ],
+   "bhavartha_hi": "अचानक छोड़ा गया अपथ्य या अचानक अपनाया पथ्य भी विकार करता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पादांश क्रम का कारण — श्लोक ४८ के साथ।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अचानक आदत छोड़ने पर withdrawal लक्षण (जैसे कैफ़ीन, शराब) — आधुनिक उदाहरण।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.50",
+   "label": "50",
+   "kind": "verse",
+   "section_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "sanskrit": "क्रमेणापचिता दोषाः क्रमेणोपचिता गुणाः । सन्तो यान्त्यपुनर्भावमप्रकम्प्या भवन्ति च ॥ ५० ॥",
+   "anuvad_hi": "क्रम से घटाए गए दोष और क्रम से बढ़ाए गए गुण फिर पुनर्भव [लौटना] को प्राप्त नहीं होते और [गुण] अडिग हो जाते हैं।",
+   "vyakhya_hi": "क्रमिक परिवर्तन स्थायी होता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 50; GRETIL Das–Emmerick 7.50",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.51",
+   "label": "51",
+   "kind": "verse",
+   "section_hi": "विरुद्धाहार-चिकित्सा, सात्म्य और पादांश क्रम",
+   "sanskrit": "अत्यन्तसंनिधानानां दोषाणां दूषणात्मनाम् । अहितैर्दूषणं भूयो न विद्वान्कर्तुमर्हति ॥ ५१ ॥",
+   "anuvad_hi": "अत्यन्त निकट रहने वाले, दूषित करने के स्वभाव वाले दोषों को अहित [आहार-विहार] से फिर दूषित करना विद्वान को उचित नहीं।",
+   "vyakhya_hi": "दोषों को अहित से बार-बार कुपित न करें।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 51; GRETIL Das–Emmerick 7.51",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.52",
+   "label": "52",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "आहारशयनाब्रह्मचर्यैर्युक्त्या प्रयोजितैः । शरीरं धार्यते नित्यमागारमिव धारणैः ॥ ५२ ॥",
+   "anuvad_hi": "युक्तिपूर्वक प्रयोग किए आहार, शयन [निद्रा] और अब्रह्मचर्य से शरीर सदा वैसे ही धारण होता है जैसे खम्भों से घर।",
+   "vyakhya_hi": "त्रय उपस्तम्भ — आहार, निद्रा, ब्रह्मचर्य/अब्रह्मचर्य (अत्यन्त महत्त्वपूर्ण)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 52; GRETIL Das–Emmerick 7.52",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "आहार शयन अब्रह्मचर्यैः युक्त्या प्रयोजितैः शरीरं धार्यते नित्यम् आगारम् इव धारणैः",
+   "anvaya_sa": "युक्त्या प्रयोजितैः आहारशयनाब्रह्मचर्यैः शरीरं नित्यं धार्यते, धारणैः आगारम् इव",
+   "shabdartha": [
+    {
+     "pada": "शयन",
+     "artha_hi": "निद्रा"
+    },
+    {
+     "pada": "अब्रह्मचर्य",
+     "artha_hi": "संयमित गृहस्थ मैथुन"
+    },
+    {
+     "pada": "युक्त्या",
+     "artha_hi": "उचित रीति से"
+    },
+    {
+     "pada": "आगारम्",
+     "artha_hi": "घर"
+    },
+    {
+     "pada": "धारणैः",
+     "artha_hi": "खम्भों से"
+    }
+   ],
+   "bhavartha_hi": "आहार, निद्रा और संयमित मैथुन — ये तीन खम्भों की तरह शरीर को धारण करते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "त्रय उपस्तम्भ — long/short दोनों में (चरक सू. ११/३५ में 'ब्रह्मचर्य' पाठ से तुलना करें)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पोषण, नींद और स्वस्थ यौन/जीवनशैली — आधुनिक lifestyle medicine के तीन स्तम्भों से तुलनीय।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.53",
+   "label": "53",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "आहारो वर्णितस्तत्र तत्र तत्र च वक्ष्यते । निद्रायत्तं सुखं दुःखं पुष्टिः कार्श्यं बलाबलम् ॥ ५३ ॥",
+   "anuvad_hi": "आहार का वर्णन [अन्य स्थानों में] हो चुका है और आगे भी होगा। सुख-दुःख, पुष्टि-कार्श्य, बल-अबल —",
+   "vyakhya_hi": "निद्रा के अधीन विषय (भाग १)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 53; GRETIL Das–Emmerick 7.53",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "आहारः वर्णितः तत्र तत्र तत्र च वक्ष्यते निद्रायत्तं सुखं दुःखं पुष्टिः कार्श्यं बलाबलम्",
+   "anvaya_sa": "आहारः तत्र तत्र वर्णितः तत्र च वक्ष्यते; सुखं दुःखं पुष्टिः कार्श्यं बलाबलं (च) निद्रायत्तम्",
+   "shabdartha": [
+    {
+     "pada": "निद्रायत्तम्",
+     "artha_hi": "निद्रा के अधीन"
+    },
+    {
+     "pada": "पुष्टिः",
+     "artha_hi": "पोषण"
+    },
+    {
+     "pada": "कार्श्यम्",
+     "artha_hi": "दुबलापन"
+    },
+    {
+     "pada": "बलाबलम्",
+     "artha_hi": "बल और दुर्बलता"
+    }
+   ],
+   "bhavartha_hi": "सुख-दुःख, पुष्टि-कृशता, बल-अबल निद्रा पर निर्भर हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "निद्रा का महत्त्व (५३-५४) — 'निद्रायत्तं' सूची लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "नींद का चयापचय, प्रतिरक्षा, स्मृति और मनोदशा पर प्रभाव आधुनिक शोध से सुस्थापित है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.54",
+   "label": "54",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "वृषता क्लीबता ज्ञानमज्ञानं जीवितं न च । अकालेऽतिप्रसङ्गाच्च न च निद्रा निषेविता ॥ ५४ ॥",
+   "anuvad_hi": "— वृषता-क्लीबता, ज्ञान-अज्ञान, जीवन और मृत्यु — [ये] निद्रा के अधीन हैं। अकाल में, अति मात्रा में या बिल्कुल न सेवन की गई निद्रा —",
+   "vyakhya_hi": "निद्रा के अधीन विषय (भाग २) और निद्रा के तीन मिथ्यायोग।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 54; GRETIL Das–Emmerick 7.54",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.55",
+   "label": "55",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "सुखायुषी पराकुर्यात्कालरात्रिरिवापरा । रात्रौ जागरणं रूक्षं स्निग्धं प्रस्वपनं दिवा ॥ ५५ ॥",
+   "anuvad_hi": "— दूसरी कालरात्रि की तरह सुख और आयु को हर लेती है। रात्रि-जागरण रूक्ष है और दिन में सोना स्निग्ध है —",
+   "vyakhya_hi": "रात्रिजागरण रूक्ष, दिवास्वाप स्निग्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 55; GRETIL Das–Emmerick 7.55",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "सुख आयुषी पराकुर्यात् कालरात्रिः इव अपरा रात्रौ जागरणं रूक्षं स्निग्धं प्रस्वपनं दिवा",
+   "anvaya_sa": "(अयुक्ता निद्रा) अपरा कालरात्रिः इव सुखायुषी पराकुर्यात्; रात्रौ जागरणं रूक्षं, दिवा प्रस्वपनं स्निग्धम्",
+   "shabdartha": [
+    {
+     "pada": "पराकुर्यात्",
+     "artha_hi": "नष्ट कर देती है"
+    },
+    {
+     "pada": "कालरात्रिः",
+     "artha_hi": "मृत्यु की रात"
+    },
+    {
+     "pada": "जागरणम्",
+     "artha_hi": "जागना"
+    },
+    {
+     "pada": "प्रस्वपनम्",
+     "artha_hi": "सोना"
+    }
+   ],
+   "bhavartha_hi": "अनुचित निद्रा आयु और सुख हरती है; रात्रि-जागरण रूक्ष और दिवास्वाप स्निग्ध है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'रात्रौ जागरणं रूक्षम्…' — MCQ में बहुत।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "रात्रि-पाली (night shift) से circadian disruption और metabolic रोगों का जोखिम बढ़ता है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.56",
+   "label": "56",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "अरूक्षमनभिष्यन्दि त्वासीनप्रचलायितम् । ग्रीष्मे वायुचयादानरौक्ष्यरात्र्यल्पभावतः ॥ ५६ ॥",
+   "anuvad_hi": "— और बैठे-बैठे ऊँघना न रूक्ष है न अभिष्यन्दि। ग्रीष्म में वायु के संचय, आदानकाल की रूक्षता और रात्रि छोटी होने से —",
+   "vyakhya_hi": "आसीन-प्रचलायित निद्रा; ग्रीष्म में दिवास्वाप के कारण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 56; GRETIL Das–Emmerick 7.56",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "अरूक्षम् अनभिष्यन्दि तु आसीनप्रचलायितम् ग्रीष्मे वायुचय आदान रौक्ष्य रात्रि अल्पभावतः",
+   "anvaya_sa": "आसीनप्रचलायितं तु अरूक्षम् अनभिष्यन्दि; ग्रीष्मे वायुचयादानरौक्ष्यरात्र्यल्पभावतः (दिवास्वप्नः हितः)",
+   "shabdartha": [
+    {
+     "pada": "आसीनप्रचलायितम्",
+     "artha_hi": "बैठे-बैठे ऊँघना"
+    },
+    {
+     "pada": "वायुचय",
+     "artha_hi": "वात का संचय"
+    },
+    {
+     "pada": "आदान",
+     "artha_hi": "आदानकाल"
+    },
+    {
+     "pada": "रात्र्यल्पभावतः",
+     "artha_hi": "रात छोटी होने से"
+    }
+   ],
+   "bhavartha_hi": "बैठे-बैठे की झपकी न रूक्ष न अभिष्यन्दि; ग्रीष्म में दिवास्वाप के तीन-चार कारण हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "ग्रीष्म में दिवास्वाप के कारण — सूची के रूप में।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "गर्मी में छोटी रातें और थकान — छोटी दोपहर की झपकी (power nap) से तुलना।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.57",
+   "label": "57",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "दिवास्वप्नो हितोऽन्यस्मिन्कफपित्तकरो हि सः । मुक्त्वा तु भाष्ययानाध्वमद्यस्त्रीभारकर्मभिः ॥ ५७ ॥",
+   "anuvad_hi": "— दिवास्वप्न हितकर है; दूसरी [ऋतुओं] में वह कफ-पित्त करता है। परन्तु भाषण, यान, मार्गगमन, मद्य, स्त्री, भार-वहन और [अधिक] कर्म से —",
+   "vyakhya_hi": "ग्रीष्म में दिवास्वाप हित; अन्य ऋतुओं में अपवाद-सहित निषेध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 57; GRETIL Das–Emmerick 7.57",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "दिवास्वप्नः हितः अन्यस्मिन् कफपित्तकरः हि सः मुक्त्वा तु भाष्य यान अध्व मद्य स्त्री भार कर्मभिः",
+   "anvaya_sa": "(ग्रीष्मे) दिवास्वप्नः हितः; अन्यस्मिन् (काले) सः हि कफपित्तकरः; भाष्ययानाध्वमद्यस्त्रीभारकर्मभिः (क्लान्तान्) तु मुक्त्वा",
+   "shabdartha": [
+    {
+     "pada": "दिवास्वप्नः",
+     "artha_hi": "दिन में सोना"
+    },
+    {
+     "pada": "भाष्य",
+     "artha_hi": "अधिक बोलना"
+    },
+    {
+     "pada": "यान",
+     "artha_hi": "सवारी"
+    },
+    {
+     "pada": "अध्व",
+     "artha_hi": "मार्ग-गमन"
+    },
+    {
+     "pada": "भार",
+     "artha_hi": "बोझ"
+    }
+   ],
+   "bhavartha_hi": "ग्रीष्म में दिवास्वाप हित; अन्य ऋतुओं में कफ-पित्तकर, पर थके लोगों के लिए अपवाद।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दिवास्वाप के योग्य व्यक्ति (५७-५९) सूची — PYQ।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दिन की लम्बी नींद से रात की नींद और चयापचय प्रभावित; थके/बीमार में विश्राम उपयोगी।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.58",
+   "label": "58",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "क्रोधशोकभयैः क्लान्तान्श्वासहिध्मातिसारिणः । वृद्धबालाबलक्षीणक्षततृट्शूलपीडितान् ॥ ५८ ॥",
+   "anuvad_hi": "— तथा क्रोध, शोक और भय से थके, श्वास, हिध्मा और अतिसार के रोगी, वृद्ध, बालक, अबल, क्षीण, क्षत, तृष्णा और शूल से पीड़ित —",
+   "vyakhya_hi": "दिवास्वाप के योग्य व्यक्ति (भाग १)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 58; GRETIL Das–Emmerick 7.58",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.59",
+   "label": "59",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "अजीर्ण्यभिहतोन्मत्तान्दिवास्वप्नोचितानपि । धातुसाम्यं तथा ह्येषां श्लेष्मा चाङ्गानि पुष्यति ॥ ५९ ॥",
+   "anuvad_hi": "— अजीर्ण वाले, अभिघात से पीड़ित, उन्मत्त और दिवास्वप्न के अभ्यस्त [लोगों को छोड़कर]; क्योंकि इनमें इससे धातुसाम्य होता है और श्लेष्मा अङ्गों को पुष्ट करता है।",
+   "vyakhya_hi": "दिवास्वाप के योग्य व्यक्ति (भाग २) — कारण: धातुसाम्य और कफ से पोषण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 59; GRETIL Das–Emmerick 7.59",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.60",
+   "label": "60",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "बहुमेदःकफाः स्वप्युः स्नेहनित्याश्च नाहनि । विषार्तः कण्ठरोगी च नैव जातु निशास्वपि ॥ ६० ॥",
+   "anuvad_hi": "बहुत मेद और कफ वाले और नित्य स्नेह-सेवी दिन में न सोएँ; विष से पीड़ित और कण्ठरोगी तो रात में भी कभी न सोएँ।",
+   "vyakhya_hi": "दिवास्वाप निषेध; विषार्त और कण्ठरोगी के लिए रात्रि-निद्रा भी निषिद्ध।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 60; GRETIL Das–Emmerick 7.60",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.61",
+   "label": "61",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "अकालशयनान्मोहज्वरस्तैमित्यपीनसाः । शिरोरुक्शोफहृल्लासस्रोतोरोधाग्निमन्दताः ॥ ६१ ॥",
+   "anuvad_hi": "अकाल शयन से मोह, ज्वर, स्तैमित्य, पीनस, शिरःशूल, शोफ, हृल्लास, स्रोतोरोध और अग्निमान्द्य होते हैं।",
+   "vyakhya_hi": "अकाल-निद्रा के दुष्परिणाम।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 61; GRETIL Das–Emmerick 7.61",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "अकालशयनात् मोह ज्वर स्तैमित्य पीनसाः शिरोरुक् शोफ हृल्लास स्रोतोरोध अग्निमन्दताः",
+   "anvaya_sa": "अकालशयनात् मोहज्वरस्तैमित्यपीनसाः शिरोरुक्शोफहृल्लासस्रोतोरोधाग्निमन्दताः (भवन्ति)",
+   "shabdartha": [
+    {
+     "pada": "अकालशयन",
+     "artha_hi": "अनुचित समय पर सोना"
+    },
+    {
+     "pada": "स्तैमित्य",
+     "artha_hi": "शरीर का भीगा-सा भारीपन"
+    },
+    {
+     "pada": "हृल्लास",
+     "artha_hi": "जी मिचलाना"
+    },
+    {
+     "pada": "स्रोतोरोध",
+     "artha_hi": "स्रोतों का अवरोध"
+    }
+   ],
+   "bhavartha_hi": "अकाल-निद्रा से मोह, ज्वर, भारीपन, पीनस, शिरःशूल, शोफ, जी मिचलाना, स्रोतोरोध और अग्निमान्द्य होते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अकाल शयन के दुष्परिणाम — सूची।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "भोजन के तुरन्त बाद या दिन में लम्बी नींद से अपच, सुस्ती, सिरदर्द — आधुनिक अनुभव से संगत।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.62",
+   "label": "62",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "तत्रोपवासवमनस्वेदनावनमौषधम् । योजयेदतिनिद्रायां तीक्ष्णं प्रच्छर्दनाञ्जनम् ॥ ६२ ॥",
+   "anuvad_hi": "वहाँ उपवास, वमन, स्वेदन और नस्य औषध प्रयोग करें। अतिनिद्रा में तीक्ष्ण प्रच्छर्दन [वमन] और अञ्जन —",
+   "vyakhya_hi": "अकाल-निद्रा और अतिनिद्रा की चिकित्सा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 62; GRETIL Das–Emmerick 7.62",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.63",
+   "label": "63",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "नावनं लङ्घनं चिन्तां व्यवायं शोकभीक्रुधः । एभिरेव च निद्राया नाशः श्लेष्मातिसंक्षयात् ॥ ६३ ॥",
+   "anuvad_hi": "— नस्य, लङ्घन, चिन्ता, व्यवाय, शोक, भय और क्रोध [का प्रयोग करें]। इन्हीं से तथा कफ के अत्यधिक क्षय से निद्रा का नाश होता है।",
+   "vyakhya_hi": "अतिनिद्रा-चिकित्सा पूर्ण; निद्रानाश के कारण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 63; GRETIL Das–Emmerick 7.63",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.64",
+   "label": "64",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "निद्रानाशादङ्गमर्दशिरोगौरवजृम्भिकाः । जाड्यग्लानिभ्रमापक्तितन्द्रा रोगाश्च वातजाः ॥ ६४ ॥",
+   "anuvad_hi": "निद्रानाश से अङ्गमर्द, शिर का भारीपन, जम्हाई, जड़ता, ग्लानि, भ्रम, अपक्ति [अपच], तन्द्रा और वातज रोग होते हैं।",
+   "vyakhya_hi": "निद्रानाश (अनिद्रा) के लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 64; GRETIL Das–Emmerick 7.64",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.64-x1",
+   "label": "64+1",
+   "kind": "supplementary",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "कफोऽल्पो वायुनोद्धूतो धमनीः संनिरुध्य तु । कुर्यात्संज्ञापहां तन्द्रां दारुणां मोहकारिणीम् ॥ ६४+१ ॥",
+   "anuvad_hi": "वायु से उभारा गया अल्प कफ धमनियों को अवरुद्ध करके संज्ञा हरने वाली, दारुण और मोहकारी तन्द्रा उत्पन्न करता है।",
+   "vyakhya_hi": "कुछ पाठों में मिलने वाला अतिरिक्त श्लोक — दारुण तन्द्रा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 64+1; GRETIL Das–Emmerick 7.64+1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.64-x2",
+   "label": "64+2",
+   "kind": "supplementary",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "उन्मीलितविनिर्भुग्ने परिवर्तिततारके । भवतस्तत्र नयने स्रुते लुलितपक्ष्मणी ॥ ६४+२ ॥",
+   "anuvad_hi": "उसमें आँखें खुली, टेढ़ी, घूमी हुई पुतलियों वाली, बहती हुई और अस्त-व्यस्त पलकों वाली हो जाती हैं।",
+   "vyakhya_hi": "अतिरिक्त श्लोक — तन्द्रा में नेत्र-लक्षण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 64+2; GRETIL Das–Emmerick 7.64+2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.64-x3",
+   "label": "64+3ab",
+   "kind": "half_verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "अर्धत्रिरात्रात्सा साध्या न सा साध्या ततः परम् ॥ ६४+३अब् ॥",
+   "anuvad_hi": "डेढ़ त्रिरात्र [साढ़े चार दिन] तक वह साध्य है, उसके बाद साध्य नहीं।",
+   "vyakhya_hi": "अतिरिक्त अर्धश्लोक — तन्द्रा की साध्यता-सीमा।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 64+3ab; GRETIL Das–Emmerick 7.64+3ab",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.65",
+   "label": "65",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "यथाकालमतो निद्रां रात्रौ सेवेत सात्म्यतः । असात्म्याज्जागरादर्धं प्रातः स्वप्यादभुक्तवान् ॥ ६५ ॥",
+   "anuvad_hi": "अतः सात्म्य के अनुसार यथासमय रात में निद्रा लें। असात्म्य जागरण हुआ हो तो उसका आधा [समय] प्रातः बिना भोजन किए सोएँ।",
+   "vyakhya_hi": "निद्रा-नियम; रात्रिजागरण के बाद अर्धकाल प्रातः शयन, भोजन से पहले।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 65; GRETIL Das–Emmerick 7.65",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "यथाकालम् अतः निद्रां रात्रौ सेवेत सात्म्यतः असात्म्यात् जागरात् अर्धं प्रातः स्वप्यात् अभुक्तवान्",
+   "anvaya_sa": "अतः रात्रौ यथाकालं सात्म्यतः निद्रां सेवेत; असात्म्यात् जागरात् अर्धं (कालं) अभुक्तवान् प्रातः स्वप्यात्",
+   "shabdartha": [
+    {
+     "pada": "यथाकालम्",
+     "artha_hi": "उचित समय पर"
+    },
+    {
+     "pada": "सात्म्यतः",
+     "artha_hi": "अभ्यास के अनुसार"
+    },
+    {
+     "pada": "जागरात्",
+     "artha_hi": "जागरण से"
+    },
+    {
+     "pada": "अभुक्तवान्",
+     "artha_hi": "बिना खाए"
+    }
+   ],
+   "bhavartha_hi": "रात में समय पर सोएँ; रात्रि-जागरण हुआ हो तो उसका आधा समय सुबह भोजन से पहले सो लें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "रात्रिजागरण की पूर्ति का नियम — MCQ।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "नींद की कमी (sleep debt) की आंशिक पूर्ति और नियमित sleep schedule — sleep hygiene से तुलना।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.66",
+   "label": "66",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "शीलयेन्मन्दनिद्रस्तु क्षीरमद्यरसान्दधि । अभ्यङ्गोद्वर्तनस्नानमूर्धकर्णाक्षितर्पणम् ॥ ६६ ॥",
+   "anuvad_hi": "मन्द निद्रा वाला दूध, मद्य, मांसरस और दही का सेवन करे; अभ्यङ्ग, उद्वर्तन, स्नान, और शिर, कान और आँखों का तर्पण करे।",
+   "vyakhya_hi": "अनिद्रा की चिकित्सा (भाग १) — आहार व बाह्य उपक्रम।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 66; GRETIL Das–Emmerick 7.66",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "शीलयेत् मन्दनिद्रः तु क्षीर मद्य रसान् दधि अभ्यङ्ग उद्वर्तन स्नान मूर्ध कर्ण अक्षि तर्पणम्",
+   "anvaya_sa": "मन्दनिद्रः तु क्षीरमद्यरसान् दधि अभ्यङ्गोद्वर्तनस्नानमूर्धकर्णाक्षितर्पणं (च) शीलयेत्",
+   "shabdartha": [
+    {
+     "pada": "मन्दनिद्रः",
+     "artha_hi": "कम नींद वाला"
+    },
+    {
+     "pada": "रस",
+     "artha_hi": "मांसरस"
+    },
+    {
+     "pada": "अभ्यङ्ग",
+     "artha_hi": "तैल-मालिश"
+    },
+    {
+     "pada": "उद्वर्तन",
+     "artha_hi": "उबटन"
+    },
+    {
+     "pada": "तर्पण",
+     "artha_hi": "पोषक प्रयोग"
+    }
+   ],
+   "bhavartha_hi": "अनिद्रा में दूध, मांसरस, दही, अभ्यङ्ग, स्नान और शिर-कर्ण-नेत्र तर्पण करें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "अनिद्रा-चिकित्सा (६६-६७) — long answer।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "गुनगुना दूध, मालिश और गर्म स्नान sleep hygiene में सहायक; अनिद्रा में मद्य आधुनिक दृष्टि से नींद की गुणवत्ता बिगाड़ता है — इसे सलाह न मानें।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.67",
+   "label": "67",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "कान्ताबाहुलताश्लेषो निर्वृतिः कृतकृत्यता । मनोऽनुकूला विषयाः कामं निद्रासुखप्रदाः ॥ ६७ ॥",
+   "anuvad_hi": "प्रिया की बाहुलताओं का आलिङ्गन, संतोष, कृतकृत्यता और मन के अनुकूल विषय — ये भरपूर निद्रा-सुख देते हैं।",
+   "vyakhya_hi": "अनिद्रा की चिकित्सा (भाग २) — मानसिक उपाय।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 67; GRETIL Das–Emmerick 7.67",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.68",
+   "label": "68",
+   "kind": "verse",
+   "section_hi": "त्रय उपस्तम्भ और निद्रा",
+   "sanskrit": "ब्रह्मचर्यरतेर्ग्राम्यसुखनिःस्पृहचेतसः । निद्रा संतोषतृप्तस्य स्वं कालं नातिवर्तते ॥ ६८ ॥",
+   "anuvad_hi": "ब्रह्मचर्य में रत, ग्राम्य सुख से निःस्पृह चित्त वाले और संतोष से तृप्त व्यक्ति की निद्रा अपने समय का अतिक्रमण नहीं करती।",
+   "vyakhya_hi": "संतोषी, ब्रह्मचारी की निद्रा समय पर।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 68; GRETIL Das–Emmerick 7.68",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.69",
+   "label": "69",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "ग्राम्यधर्मे त्यजेन्नारीमनुत्तानां रजस्वलाम् । अप्रियामप्रियाचारां दुष्टसंकीर्णमेहनाम् ॥ ६९ ॥",
+   "anuvad_hi": "मैथुन में [ऐसी] स्त्री को त्यागें जो उत्तान [पीठ के बल] न हो, रजस्वला हो, अप्रिय हो, अप्रिय आचरण वाली हो, जिसके जननाङ्ग दूषित या संकीर्ण हों —",
+   "vyakhya_hi": "मैथुन-निषेध — स्त्री-सम्बन्धी परिस्थितियाँ (शास्त्रीय संदर्भ)।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 69; GRETIL Das–Emmerick 7.69",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.70",
+   "label": "70",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "अतिस्थूलकृशाम्सूतां गर्भिणीमन्ययोषितम् । वर्णिनीमन्ययोनिं च गुरुदेवनृपालयम् ॥ ७० ॥",
+   "anuvad_hi": "— अति स्थूल, अति कृश, प्रसूता, गर्भिणी, दूसरे की पत्नी, वर्णिनी [व्रतधारिणी] और अन्य योनि; तथा गुरु, देवता और राजा के स्थान —",
+   "vyakhya_hi": "मैथुन-निषेध — व्यक्ति और स्थान।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 70; GRETIL Das–Emmerick 7.70",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.71",
+   "label": "71",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "चैत्यश्मशानायतनचत्वराम्बुचतुष्पथम् । पर्वाण्यनङ्गं दिवसं शिरोहृदयताडनम् ॥ ७१ ॥",
+   "anuvad_hi": "— चैत्य, श्मशान, आयतन, चौक, जलाशय, चौराहा; पर्व-दिन, अनङ्ग [अप्राकृतिक मार्ग], दिन और शिर-हृदय पर आघात [त्यागें]।",
+   "vyakhya_hi": "मैथुन-निषेध — स्थान, काल और विधि।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 71; GRETIL Das–Emmerick 7.71",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.72",
+   "label": "72",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "अत्याशितोऽधृतिः क्षुद्वान्दुःस्थिताङ्गः पिपासितः । बालो वृद्धोऽन्यवेगार्तस्त्यजेद्रोगी च मैथुनम् ॥ ७२ ॥",
+   "anuvad_hi": "अधिक भोजन किया, अधीर, भूखा, अस्वस्थ अङ्गों वाला, प्यासा, बालक, वृद्ध, अन्य वेगों से पीड़ित और रोगी मैथुन त्यागे।",
+   "vyakhya_hi": "मैथुन-निषेध — पुरुष की अवस्थाएँ।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 72; GRETIL Das–Emmerick 7.72",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.73",
+   "label": "73",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "सेवेत कामतः कामं तृप्तो वाजीकृताम्हिमे । त्र्यहाद्वसन्तशरदोः पक्षाद्वर्षानिदाघयोः ॥ ७३ ॥",
+   "anuvad_hi": "हेमन्त में वाजीकरण से तृप्त होकर इच्छानुसार [मैथुन] करे; वसन्त और शरद् में तीन दिन के अन्तर पर, वर्षा और ग्रीष्म में पन्द्रह दिन के अन्तर पर।",
+   "vyakhya_hi": "ऋतु अनुसार मैथुन-आवृत्ति — हेमन्त: इच्छानुसार; वसन्त-शरद्: ३ दिन; वर्षा-ग्रीष्म: १५ दिन।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 73; GRETIL Das–Emmerick 7.73",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "सेवेत कामतः कामं तृप्तः वाजीकृताम् हिमे त्र्यहात् वसन्तशरदोः पक्षात् वर्षानिदाघयोः",
+   "anvaya_sa": "हिमे वाजीकृतां (सेवनेन) तृप्तः कामतः कामं सेवेत; वसन्तशरदोः त्र्यहात्, वर्षानिदाघयोः पक्षात्",
+   "shabdartha": [
+    {
+     "pada": "हिमे",
+     "artha_hi": "हेमन्त/शीत ऋतु में"
+    },
+    {
+     "pada": "वाजीकृताम्",
+     "artha_hi": "वाजीकरण द्रव्यों से"
+    },
+    {
+     "pada": "त्र्यहात्",
+     "artha_hi": "तीन दिन के अन्तर पर"
+    },
+    {
+     "pada": "पक्षात्",
+     "artha_hi": "पन्द्रह दिन पर"
+    }
+   ],
+   "bhavartha_hi": "ऋतु के अनुसार मैथुन — शीत में इच्छानुसार, वसन्त-शरद् में तीन दिन, वर्षा-ग्रीष्म में पन्द्रह दिन के अन्तर पर।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "ऋतु अनुसार मैथुन-आवृत्ति — तालिका के रूप में (PYQ)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "शास्त्रीय ऋतु-संयम का सिद्धान्त; आधुनिक चिकित्सा में आवृत्ति के लिए कोई निश्चित नियम नहीं — व्यक्ति की ऊर्जा और स्वास्थ्य पर निर्भर।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.74",
+   "label": "74",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "भ्रमक्लमोरुदौर्बल्यबलधात्विन्द्रियक्षयाः । अपर्वमरणं च स्यादन्यथा गच्छतः स्त्रियम् ॥ ७४ ॥",
+   "anuvad_hi": "अन्यथा स्त्री-गमन करने वाले को भ्रम, क्लम, ऊरु-दौर्बल्य, बल-धातु-इन्द्रियों का क्षय और अकाल मृत्यु होती है।",
+   "vyakhya_hi": "अतिमैथुन के दुष्परिणाम।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 74; GRETIL Das–Emmerick 7.74",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.75",
+   "label": "75",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "स्मृतिमेधायुरारोग्यपुष्टीन्द्रिययशोबलैः । अधिका मन्दजरसो भवन्ति स्त्रीषु संयताः ॥ ७५ ॥",
+   "anuvad_hi": "स्त्रियों में संयमी व्यक्ति स्मृति, मेधा, आयु, आरोग्य, पुष्टि, इन्द्रिय, यश और बल से अधिक होते हैं और देर से बूढ़े होते हैं।",
+   "vyakhya_hi": "संयम के लाभ।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 75; GRETIL Das–Emmerick 7.75",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.76",
+   "label": "76",
+   "kind": "verse",
+   "section_hi": "मैथुन-विधि और ब्रह्मचर्य",
+   "sanskrit": "स्नानानुलेपनहिमानिलखण्डखाद्यशीताम्बुदुग्धरसयूषसुराप्रसन्नाः । सेवेत चानु शयनं विरतौ रतस्य तस्यैवमाशु वपुषः पुनरेति धाम ॥ ७६ ॥",
+   "anuvad_hi": "रति के बाद स्नान, अनुलेपन, शीतल वायु, खाँड़ के खाद्य, शीतल जल, दूध, मांसरस, यूष, सुरा और प्रसन्ना का सेवन करे और फिर सो जाए; ऐसा करने वाले के शरीर में शीघ्र फिर तेज लौट आता है।",
+   "vyakhya_hi": "मैथुन के बाद का पुनर्बलकारी आचरण।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 76; GRETIL Das–Emmerick 7.76",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.07.77",
+   "label": "77",
+   "kind": "verse",
+   "section_hi": "उपसंहार — योग्य वैद्य",
+   "sanskrit": "श्रुतचरितसमृद्धे कर्मदक्षे दयालौ भिषजि निरनुबन्धं देहरक्षां निवेश्य । भवति विपुलतेजःस्वास्थ्यकीर्तिप्रभावः स्वकुशलफलभोगी भूमिपालश्चिरायुः ॥ ७७ ॥",
+   "anuvad_hi": "शास्त्रज्ञान और आचरण से समृद्ध, कर्मकुशल और दयालु वैद्य को अपनी देहरक्षा पूरी तरह सौंपकर राजा विपुल तेज, स्वास्थ्य, कीर्ति और प्रभाव वाला, अपने पुण्य-फल का भोक्ता और चिरायु होता है।",
+   "vyakhya_hi": "उपसंहार — योग्य वैद्य के चार गुण (श्रुत, चरित, कर्मदक्षता, दया) और उसका फल।",
+   "source_locator": "Sanskrit Wikisource rev. 70937, अष्टाङ्गहृदय सूत्रस्थान 7, श्लोक 77; GRETIL Das–Emmerick 7.77",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70937_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  }
+ ]
+}

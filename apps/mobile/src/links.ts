@@ -2,6 +2,7 @@
 import type { Href } from "expo-router";
 import type { RegistryEntry } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
+import { SITE_URL } from "./site";
 
 export function titleOf(e: RegistryEntry | undefined): string {
   if (!e) return "";
@@ -34,4 +35,4 @@ export function hrefForId(contentId: string, verseId?: string): Href | undefined
 }
 
 /** The public website (privacy policy etc.). */
-export const WEB_URL = "https://aaptakosha.vercel.app";
+export const WEB_URL = SITE_URL;

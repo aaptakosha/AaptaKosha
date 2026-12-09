@@ -28,7 +28,6 @@
       "role": "publisher"
     }
   ],
-  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 19 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted, options not cleanly extracted, table/figure question (not extracted)).",
   "paper": {
     "exam": "AIAPGET",
     "year": 2025,
@@ -43,6 +42,7 @@
     "attribution": "Question paper published by NTA; answers from NTA final answer key",
     "answer_key": "final"
   },
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 19 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted, options not cleanly extracted, table/figure question (not extracted)). Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
   "questions": [
     {
       "question_id": "aiapget.2025.ayurveda.02.q061",
@@ -68,9 +68,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Kashyapa gives gold (सुवर्ण प्राशन) to infants rubbed into मधु and घृत (Kashyapa Samhita, लेहाध्याय).",
+      "points": 1,
       "source_question_id": "4061",
-      "source_number": 61,
-      "points": 1
+      "source_number": 61
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q062",
@@ -96,9 +97,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka's पुरीषज कृमि are ककेरुक, मकेरुक, सौसुराद, सलून and लेलिह (च. वि. ७). महागुद and सौगन्धिक are कफज.",
+      "points": 1,
       "source_question_id": "4062",
-      "source_number": 62,
-      "points": 1
+      "source_number": 62
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q064",
@@ -124,9 +126,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Kashyapa's चतुरङ्गिका धूप is made of घृत, मज्जा, वसा and लाक्षा, as keyed by NTA.",
+      "points": 1,
       "source_question_id": "4064",
-      "source_number": 64,
-      "points": 1
+      "source_number": 64
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q067",
@@ -152,9 +155,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "At three months a baby has a social smile, neck holding and follows objects; voluntary reaching and grasping comes next (around 4–5 months), before rolling over, monosyllables and crawling (Ghai).",
+      "points": 1,
       "source_question_id": "4067",
-      "source_number": 67,
-      "points": 1
+      "source_number": 67
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q068",
@@ -180,9 +184,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "A total serum bilirubin of 14 mg/dl at 36 hours in a term baby is above the phototherapy line on standard hour-specific charts. Phototherapy lowers bilirubin and so prevents kernicterus. Both statements are correct.",
+      "points": 1,
       "source_question_id": "4068",
-      "source_number": 68,
-      "points": 1
+      "source_number": 68
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q069",
@@ -208,9 +213,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "In राजयक्ष्मा Charaka has unusual meats (crow, cat, owl and others) served disguised as common meat so the patient does not feel disgust (जुगुप्सा) (च. चि. ८).",
+      "points": 1,
       "source_question_id": "4069",
-      "source_number": 69,
-      "points": 1
+      "source_number": 69
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q070",
@@ -236,9 +242,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka: पाण्डु patients are cleansed with strong (तीक्ष्ण) emetics and purgatives, but the कामला patient is purged with mild (मृदु), bitter drugs (च. चि. १६). So Statement I is correct and II incorrect.",
+      "points": 1,
       "source_question_id": "4070",
-      "source_number": 70,
-      "points": 1
+      "source_number": 70
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q071",
@@ -264,9 +271,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Charaka gives अष्टाङ्ग लवण in मदात्यय (च. चि. २४), especially for कफज मदात्यय.",
+      "points": 1,
       "source_question_id": "4071",
-      "source_number": 71,
-      "points": 1
+      "source_number": 71
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q074",
@@ -292,9 +300,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "In वातज गुल्म with कफ, Charaka gives एरण्ड तैल with वारुणी मण्ड (च. चि. ५).",
+      "points": 1,
       "source_question_id": "4074",
-      "source_number": 74,
-      "points": 1
+      "source_number": 74
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q077",
@@ -320,9 +329,13 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka: “पिप्पलीपिप्पलीमूलचव्यचित्रकनागरैः। यवागूर्दीपनीया स्याच्छूलघ्नी” — पिप्पली, पिप्पलीमूल, चव्य, चित्रक and नागर; मरिच is not included (च. सू. २/१८).",
+      "refs": [
+        "charaka.sutra.02.018"
+      ],
+      "points": 1,
       "source_question_id": "4077",
-      "source_number": 77,
-      "points": 1
+      "source_number": 77
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q078",
@@ -348,9 +361,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta gives धान्वन्तर घृत in the treatment of प्रमेह पिडका (सु. चि. १२).",
+      "points": 1,
       "source_question_id": "4078",
-      "source_number": 78,
-      "points": 1
+      "source_number": 78
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q079",
@@ -376,9 +390,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka's वाजीकरण chapter has four पाद; the वृष्य गुटिका is in the fourth, पुमाञ्जातबलादिक पाद (च. चि. २).",
+      "points": 1,
       "source_question_id": "4079",
-      "source_number": 79,
-      "points": 1
+      "source_number": 79
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q082",
@@ -404,9 +419,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka: in सान्निपातिक मूत्रकृच्छ्र treat “वातस्थानानुपूर्व्या” (च. चि. २६), and in सन्निपात ज्वर first remove आम and कफ (च. चि. ३). So (A) and (D).",
+      "points": 1,
       "source_question_id": "4082",
-      "source_number": 82,
-      "points": 1
+      "source_number": 82
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q084",
@@ -432,9 +448,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "In कफज हृद्रोग Charaka advises शिलाजतु and आमलक रसायन (च. चि. २६).",
+      "points": 1,
       "source_question_id": "4084",
-      "source_number": 84,
-      "points": 1
+      "source_number": 84
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q086",
@@ -460,9 +477,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Charaka bars snehapana during नस्य and बस्ति, and gives the उत्तम मात्रा of sneha in serious conditions such as snake bite (च. सू. १३). Both statements are correct.",
+      "points": 1,
       "source_question_id": "4086",
-      "source_number": 86,
-      "points": 1
+      "source_number": 86
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q087",
@@ -488,9 +506,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka: the पाण्डु patient is cleansed with strong emetics and purgatives (ऊर्ध्वानुलोमिक संशोधन) (च. चि. १६), so वमन is indicated in पाण्डु.",
+      "points": 1,
       "source_question_id": "4087",
-      "source_number": 87,
-      "points": 1
+      "source_number": 87
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q088",
@@ -516,9 +535,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka gives an 8-अङ्गुल बस्ति नेत्र for a twelve-year-old (च. सि. ३). NTA keys the second statement (eight बस्तिदाता दोष) as incorrect.",
+      "points": 1,
       "source_question_id": "4088",
-      "source_number": 88,
-      "points": 1
+      "source_number": 88
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q090",
@@ -544,9 +564,13 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Charaka: “प्रावृट्शरद्वसन्तेषु गतमेघे नभस्तले नस्यकर्म यथाकालं यो यथोक्तं निषेवते” — नस्य in प्रावृट्, शरद् and वसन्त (च. सू. ५/५७).",
+      "refs": [
+        "charaka.sutra.05.057"
+      ],
+      "points": 1,
       "source_question_id": "4090",
-      "source_number": 90,
-      "points": 1
+      "source_number": 90
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q091",
@@ -572,9 +596,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Statement I is incorrect: Charaka uses मन्दविभ्रंशा (with little risk of complications) for the मध्यम मात्रा of sneha, not the ह्रस्व (च. सू. १३). Statement II is correct: स्वेदन is contraindicated in प्रमेह (च. सू. १४).",
+      "points": 1,
       "source_question_id": "4091",
-      "source_number": 91,
-      "points": 1
+      "source_number": 91
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q092",
@@ -600,9 +625,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka's निरूह dose: ½ प्रसृत at one year, rising ½ प्रसृत a year to 6 प्रसृत at twelve, then 1 प्रसृत a year to 12 at eighteen (च. सि. ३). At fourteen that is 8 प्रसृत.",
+      "points": 1,
       "source_question_id": "4092",
-      "source_number": 92,
-      "points": 1
+      "source_number": 92
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q093",
@@ -628,9 +654,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka: “अपामार्गः शिरोविरेचनानाम्” — अपामार्ग (प्रत्यक्पुष्पा) is the best drug for शिरोविरेचन (च. सू. २५).",
+      "points": 1,
       "source_question_id": "4093",
-      "source_number": 93,
-      "points": 1
+      "source_number": 93
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q094",
@@ -656,9 +683,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Sushruta: in कुम्भीका शूकदोष the pidakas are dark like jamun seeds (जाम्बवास्थिनिभा) (सु. नि. १४).",
+      "points": 1,
       "source_question_id": "4094",
-      "source_number": 94,
-      "points": 1
+      "source_number": 94
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q095",
@@ -684,9 +712,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta's प्रच्छान strokes must be straight, separate (असंकीर्ण), fine (सूक्ष्म), not deep (अनवगाढ) and not too shallow (अनुत्तान). Only अनुत्तान is a correct feature.",
+      "points": 1,
       "source_question_id": "4095",
-      "source_number": 95,
-      "points": 1
+      "source_number": 95
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q096",
@@ -712,9 +741,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Sushruta describes an incurable wound with fibres like a mass of hemp (शणतूलवत्) and a net of tendons (स्नायुजाल) (सु. सू. २३), as keyed by NTA.",
+      "points": 1,
       "source_question_id": "4096",
-      "source_number": 96,
-      "points": 1
+      "source_number": 96
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q097",
@@ -740,9 +770,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "NTA keys that for prolapsed rectum (भ्रष्टगुद) Sushruta does क्षार and other procedures directly, without a यन्त्र (सु. चि. ६).",
+      "points": 1,
       "source_question_id": "4097",
-      "source_number": 97,
-      "points": 1
+      "source_number": 97
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q098",
@@ -768,9 +799,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Sushruta's अर्शोयन्त्र is four अङ्गुल long and as wide as the thumb, with an opening (छिद्र) three अङ्गुल long and as wide as the thumb (सु. चि. ६).",
+      "points": 1,
       "source_question_id": "4098",
-      "source_number": 98,
-      "points": 1
+      "source_number": 98
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q099",
@@ -796,9 +828,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Sushruta: discharge from a wound reaching मांस is like ghee (सर्पिःप्रकाश) (सु. सू. २२).",
+      "points": 1,
       "source_question_id": "4099",
-      "source_number": 99,
-      "points": 1
+      "source_number": 99
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q101",
@@ -824,9 +857,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "वातकुण्डलिका is one of Sushruta's मूत्राघात (सु. उ. ५८), and NTA keys the statement that Sushruta counts it as याप्य as correct too.",
+      "points": 1,
       "source_question_id": "4101",
-      "source_number": 101,
-      "points": 1
+      "source_number": 101
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q103",
@@ -852,9 +886,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "For दीपिका तैल in कर्णशूल Sushruta takes a piece of बृहत् पञ्चमूल stem, wraps it in cloth soaked in oil and sets it alight to collect the dripping oil (सु. उ. २१). NTA keys the length as 18 अङ्गुल.",
+      "points": 1,
       "source_question_id": "4103",
-      "source_number": 103,
-      "points": 1
+      "source_number": 103
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q104",
@@ -880,9 +915,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Vagbhata: in सूर्यावर्त the pain rises and falls with the sun; it arises from वात associated with पित्त (अ. हृ. उ. २३).",
+      "points": 1,
       "source_question_id": "4104",
-      "source_number": 104,
-      "points": 1
+      "source_number": 104
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q107",
@@ -908,9 +944,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Statement I is incorrect: a nasal mass in a two-year-old must be imaged first to exclude an encephalocele or meningocele. Statement II is incorrect: migraine is a clinical diagnosis and imaging is needed only with red flags.",
+      "points": 1,
       "source_question_id": "4107",
-      "source_number": 107,
-      "points": 1
+      "source_number": 107
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q108",
@@ -936,9 +973,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Vagbhata describes अपीनस with features like पीनस but with more pain (पीनसाधिकवेदनम्) (अ. हृ. उ. १९), as keyed by NTA.",
+      "points": 1,
       "source_question_id": "4108",
-      "source_number": 108,
-      "points": 1
+      "source_number": 108
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q110",
@@ -964,9 +1002,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Sushruta's तर्पण holding time for a healthy eye is 500 वाक्मात्रा (सु. उ. १८).",
+      "points": 1,
       "source_question_id": "4110",
-      "source_number": 110,
-      "points": 1
+      "source_number": 110
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q111",
@@ -992,9 +1031,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "NTA keys पक्वजाम्बूनिभ (like a ripe jamun) as the sign of the first layer in क्षतज शुक्र (अ. हृ. उ. ११).",
+      "points": 1,
       "source_question_id": "4111",
-      "source_number": 111,
-      "points": 1
+      "source_number": 111
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q112",
@@ -1020,9 +1060,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "A hypothesis is a statement about the relation between variables that can be tested by data.",
+      "points": 1,
       "source_question_id": "4112",
-      "source_number": 112,
-      "points": 1
+      "source_number": 112
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q113",
@@ -1048,9 +1089,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "ICMR's 2017 ethics guidelines say the Institutional Ethics Committee chairperson should be a senior, respected person from outside the institution, to keep the committee independent.",
+      "points": 1,
       "source_question_id": "4113",
-      "source_number": 113,
-      "points": 1
+      "source_number": 113
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q114",
@@ -1076,9 +1118,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Experimental studies (randomised controlled trials) are the strongest design for proving cause and effect, because the investigator assigns the exposure.",
+      "points": 1,
       "source_question_id": "4114",
-      "source_number": 114,
-      "points": 1
+      "source_number": 114
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q115",
@@ -1104,9 +1147,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "In y = a + bx the line passes through the origin when the intercept a is zero.",
+      "points": 1,
       "source_question_id": "4115",
-      "source_number": 115,
-      "points": 1
+      "source_number": 115
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q117",
@@ -1132,9 +1176,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "The Ministry of AYUSH was formed on 9 November 2014; before that it was a Department under the Ministry of Health.",
+      "points": 1,
       "source_question_id": "4117",
-      "source_number": 117,
-      "points": 1
+      "source_number": 117
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q118",
@@ -1160,9 +1205,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "The Department of Indian Systems of Medicine and Homoeopathy (ISM&H) was created in March 1995 and renamed the Department of AYUSH in November 2003.",
+      "points": 1,
       "source_question_id": "4118",
-      "source_number": 118,
-      "points": 1
+      "source_number": 118
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q119",
@@ -1188,9 +1234,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "The UN General Assembly adopted resolution 69/131 declaring 21 June as International Day of Yoga on 11 December 2014.",
+      "points": 1,
       "source_question_id": "4119",
-      "source_number": 119,
-      "points": 1
+      "source_number": 119
     }
   ]
 }

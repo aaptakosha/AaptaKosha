@@ -382,6 +382,16 @@ export type FlashcardDeck = z.infer<typeof FlashcardDeck>;
 
 // ------------------------------------------------------------ notes/modules
 
+/**
+ * How far a study note has been checked (shown as a badge on the note and in note lists).
+ *  - ai_drafted: AaptaKosha editorial, AI-drafted; nothing beyond the build checks — the default.
+ *  - source_checked: every quoted shloka line was asserted verbatim against a saved source witness
+ *    when the note was built; the prose is still AI-drafted and awaits expert review.
+ *  - expert_reviewed: a named subject expert has reviewed the whole note (needs reviewed_by).
+ */
+export const NoteReviewStatus = z.enum(["ai_drafted", "source_checked", "expert_reviewed"]);
+export type NoteReviewStatus = z.infer<typeof NoteReviewStatus>;
+
 export const StudyNote = z.strictObject({
   schema_version: z.literal(SCHEMA_VERSION),
   content_id: ContentId,
@@ -392,6 +402,10 @@ export const StudyNote = z.strictObject({
   legacy_path: Str.optional(),
   /** Linked content shown as buttons under the note: samhita (chapter), assessment (practice set). */
   related: z.record(z.string(), ContentId).optional(),
+  /** Review state shown as a badge; see NoteReviewStatus. */
+  review_status: NoteReviewStatus.default("ai_drafted"),
+  /** Who reviewed the note (required for expert_reviewed). */
+  reviewed_by: Str.optional(),
 });
 export type StudyNote = z.infer<typeof StudyNote>;
 

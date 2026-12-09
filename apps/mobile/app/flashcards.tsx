@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from "expo-router";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
-import { buildQueue, deckCards, dravyaCards, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
+import { allDecks, DAILY_NEW_CARDS, nextDueAt, studyQueue, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, Loading, P, Screen } from "../src/components/ui";
 import { useApp } from "../src/providers";
@@ -18,10 +18,7 @@ export default function FlashcardsScreen() {
   const decks = useAsync<Deck[]>(async () => {
     const ds = await content.decks();
     const dravya = await content.getMany("dravya_set");
-    return [
-      ...ds.map((d) => ({ deck_id: d.content_id, title: d.title_hi, cards: deckCards(d) })),
-      ...dravya.map((s) => ({ deck_id: `deck.${s.content_id}`, title: `${s.title_hi} ⚠`, cards: dravyaCards(s) })),
-    ];
+    return allDecks(ds, dravya);
   }, []);
   if (!decks) return <Loading />;
   return <Review decks={decks} initialDeck={deck} />;
@@ -31,14 +28,26 @@ function Review({ decks, initialDeck }: { decks: Deck[]; initialDeck?: string })
   const { t, data, update } = useApp();
   const [deckId, setDeckId] = useState<string>(initialDeck && decks.some((d) => d.deck_id === initialDeck) ? initialDeck : "all");
   const [flipped, setFlipped] = useState(false);
-  // Freeze "now" per step so the queue does not reshuffle while a card is open.
+  // "now" moves on each grade (and when a relearning card comes due), never while a card is open.
   const [now, setNow] = useState(() => new Date());
 
   const cards = useMemo(() => (deckId === "all" ? decks.flatMap((d) => d.cards) : (decks.find((d) => d.deck_id === deckId)?.cards ?? [])), [decks, deckId]);
   const byId = useMemo(() => new Map(cards.map((c) => [c.card_id, c])), [cards]);
-  const queue = useMemo(() => buildQueue(cards.map((c) => c.card_id), data.cards, { now, newLimit: 20 }), [cards, data.cards, now]);
-  const dueCount = queue.filter((id) => data.cards[id]).length;
+  // New cards are a daily cap (20 per local day, all decks); "now" is re-read on every grade.
+  const { queue, due: dueCount, fresh: newCount } = useMemo(
+    () => studyQueue(cards.map((c) => c.card_id), data.cards, { now, newLimit: DAILY_NEW_CARDS }),
+    [cards, data.cards, now],
+  );
   const current = queue[0] ? byId.get(queue[0]) : undefined;
+  // With nothing to show, wake up when the next relearning card ("Again", a few minutes) comes due.
+  const wakeAt = useMemo(() => (current ? undefined : nextDueAt(cards.map((c) => c.card_id), data.cards, now)), [current, cards, data.cards, now]);
+  useEffect(() => {
+    if (!wakeAt) return;
+    const ms = wakeAt.getTime() - Date.now();
+    if (ms > 30 * 60 * 1000) return;
+    const id = setTimeout(() => setNow(new Date()), Math.max(0, ms) + 500);
+    return () => clearTimeout(id);
+  }, [wakeAt]);
 
   const grade = (key: ReviewButton) => {
     if (!current) return;
@@ -63,7 +72,7 @@ function Review({ decks, initialDeck }: { decks: Deck[]; initialDeck?: string })
           </Pressable>
         ))}
       </ScrollView>
-      <P muted small>{dueCount} {t("due_today")} · {queue.length - dueCount} {t("new_cards")} · SM-2</P>
+      <P muted small>{dueCount} {t("due_today")} · {newCount} {t("new_cards")} · SM-2</P>
       {current ? (
         <>
           <Pressable accessibilityRole="button" accessibilityLiveRegion="polite" onPress={() => setFlipped((f) => !f)} style={[st.card, flipped && { backgroundColor: colors.forestSoft }]}>

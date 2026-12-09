@@ -1,0 +1,1620 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.hridaya.sutra.12",
+  "kind": "samhita_chapter",
+  "text_id": "ashtanga-hridaya",
+  "text_title_hi": "अष्टाङ्गहृदय",
+  "section_id": "sutrasthana",
+  "section_title_hi": "सूत्रस्थान",
+  "chapter_no": 12,
+  "title_hi": "दोषभेदीय अध्याय",
+  "title_sa": "दोषभेदीयाध्यायः",
+  "title_en": "Doṣabhedīya Adhyāya",
+  "completeness": "full",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः १२ (rev. 70945)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=70945",
+      "role": "Sanskrit text (primary witness)"
+    },
+    {
+      "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+      "role": "cross-check witness"
+    },
+    {
+      "name": "e-Vāgbhaṭa — 1939 Nirṇayasāgara edition with Sarvāṅgasundarī and Āyurvedarasāyana",
+      "url": "https://sushrutaproject.github.io/eTexts/eHrdaya/sutrasthana/",
+      "role": "second witness for doubtful readings only"
+    }
+  ],
+  "editorial_notes": [
+    "Sanskrit verbatim from Sanskrit Wikisource rev. 70945 (Das–Emmerick text with hyphenated compounds); only spacing closed up (hyphens, split sandhi, virama + vowel written as matra). Cross-checked verse by verse against GRETIL (Das & Emmerick): no textual difference. Doubtful readings are flagged and listed in content-review.md with the 1939 Nirṇayasāgara (e-Vāgbhaṭa) reading.",
+    "Verse numbers follow the witness. Verses labelled like 26+1 or 39.1+1 are extra verses of the Das–Emmerick text that are absent from the 1939 Nirṇayasāgara edition; they are kept, marked 'supplementary'. The adhyāya-opening prose line and colophon are not in the witness and are not added.",
+    "Hindi अनुवाद, units, tiers, पदच्छेद/अन्वय/शब्दार्थ/भावार्थ, अध्ययन-टिप्पणी and 🩺 clinical notes: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Translator's additions are in [square brackets]. Sarvāṅgasundarī/Āyurvedarasāyana translation for unimportant verses is not yet added.",
+    "The curriculum layer (ncism.y1.ayug-sa1.ah-su-12) groups and numbers lines differently (pitta/kapha subtypes split, 74-77 missing, +4 offset from 44); this file follows the witness numbering."
+  ],
+  "units": [
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-01",
+      "title_hi": "दोषों के स्थान",
+      "summary_hi": "वात, पित्त, कफ के स्थान और प्रत्येक का विशेष स्थान।",
+      "range": "1–3",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.01",
+        "ashtanga.hridaya.sutra.12.02",
+        "ashtanga.hridaya.sutra.12.03"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-02",
+      "title_hi": "पञ्चविध वात",
+      "summary_hi": "प्राण, उदान, व्यान, समान, अपान — स्थान और कर्म।",
+      "range": "4–9",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.04",
+        "ashtanga.hridaya.sutra.12.05",
+        "ashtanga.hridaya.sutra.12.06",
+        "ashtanga.hridaya.sutra.12.07",
+        "ashtanga.hridaya.sutra.12.08",
+        "ashtanga.hridaya.sutra.12.09"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-03",
+      "title_hi": "पञ्चविध पित्त",
+      "summary_hi": "पाचक, रञ्जक, साधक, आलोचक, भ्राजक — स्थान और कर्म।",
+      "range": "10–14",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.10",
+        "ashtanga.hridaya.sutra.12.11",
+        "ashtanga.hridaya.sutra.12.12",
+        "ashtanga.hridaya.sutra.12.13",
+        "ashtanga.hridaya.sutra.12.14"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-04",
+      "title_hi": "पञ्चविध कफ",
+      "summary_hi": "अवलम्बक, क्लेदक, बोधक, तर्पक, श्लेषक — स्थान और कर्म।",
+      "range": "15–18",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.15",
+        "ashtanga.hridaya.sutra.12.16",
+        "ashtanga.hridaya.sutra.12.17",
+        "ashtanga.hridaya.sutra.12.18"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-05",
+      "title_hi": "गुण-संयोग से चय-प्रकोप-शम और उनके लक्षण",
+      "summary_hi": "किस गुण-युग्म से दोष का चय, प्रकोप, शम; चय, प्रकोप, शम की परिभाषाएँ।",
+      "range": "19–23",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.19",
+        "ashtanga.hridaya.sutra.12.20",
+        "ashtanga.hridaya.sutra.12.21",
+        "ashtanga.hridaya.sutra.12.22",
+        "ashtanga.hridaya.sutra.12.23"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-06",
+      "title_hi": "ऋतु और दोष",
+      "summary_hi": "ऋतु-क्रम से चय-प्रकोप-प्रशम; काल-स्वभाव और आहार का प्रभाव।",
+      "range": "24–28",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.24",
+        "ashtanga.hridaya.sutra.12.25",
+        "ashtanga.hridaya.sutra.12.26",
+        "ashtanga.hridaya.sutra.12.27",
+        "ashtanga.hridaya.sutra.12.28"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-07",
+      "title_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "summary_hi": "कुपित दोष का प्रसार; दोष ही सब रोगों का एक कारण।",
+      "range": "29–34",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.29",
+        "ashtanga.hridaya.sutra.12.30",
+        "ashtanga.hridaya.sutra.12.31",
+        "ashtanga.hridaya.sutra.12.32",
+        "ashtanga.hridaya.sutra.12.33",
+        "ashtanga.hridaya.sutra.12.34"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-08",
+      "title_hi": "त्रिविध रोग-कारण",
+      "summary_hi": "असात्म्येन्द्रियार्थ-संयोग, काल, कर्म — हीन, अति, मिथ्या योग।",
+      "range": "35–43",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.35",
+        "ashtanga.hridaya.sutra.12.36",
+        "ashtanga.hridaya.sutra.12.37",
+        "ashtanga.hridaya.sutra.12.38",
+        "ashtanga.hridaya.sutra.12.39",
+        "ashtanga.hridaya.sutra.12.40",
+        "ashtanga.hridaya.sutra.12.41",
+        "ashtanga.hridaya.sutra.12.42",
+        "ashtanga.hridaya.sutra.12.43"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-09",
+      "title_hi": "त्रिविध रोगमार्ग",
+      "summary_hi": "शाखा (बाह्य), कोष्ठ (अन्तः), मर्म-अस्थि-सन्धि (मध्यम) और उनके रोग।",
+      "range": "44–48",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.44",
+        "ashtanga.hridaya.sutra.12.45",
+        "ashtanga.hridaya.sutra.12.46",
+        "ashtanga.hridaya.sutra.12.47",
+        "ashtanga.hridaya.sutra.12.48"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-10",
+      "title_hi": "दोषों के कर्म (लक्षण)",
+      "summary_hi": "विकृत वात, पित्त, कफ के कर्म, रस और वर्ण।",
+      "range": "49–54",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.49",
+        "ashtanga.hridaya.sutra.12.50",
+        "ashtanga.hridaya.sutra.12.51",
+        "ashtanga.hridaya.sutra.12.52",
+        "ashtanga.hridaya.sutra.12.53",
+        "ashtanga.hridaya.sutra.12.54"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-11",
+      "title_hi": "परीक्षा में अभ्यास",
+      "summary_hi": "दर्शन आदि से दोष-लक्षण की पहचान; अभ्यास से दृष्टि।",
+      "range": "55–56",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.55",
+        "ashtanga.hridaya.sutra.12.56"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-12",
+      "title_hi": "व्याधि-वर्गीकरण",
+      "summary_hi": "दोषज, कर्मज, दोषकर्मज; स्वतन्त्र-परतन्त्र, पूर्वरूप, उपद्रव।",
+      "range": "57–63",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.57",
+        "ashtanga.hridaya.sutra.12.58",
+        "ashtanga.hridaya.sutra.12.59",
+        "ashtanga.hridaya.sutra.12.60",
+        "ashtanga.hridaya.sutra.12.61",
+        "ashtanga.hridaya.sutra.12.62",
+        "ashtanga.hridaya.sutra.12.63"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-13",
+      "title_hi": "चिकित्सा-विवेक",
+      "summary_hi": "रोग-नाम से अधिक दोष-प्रकृति-अधिष्ठान; दूष्य, देश, बल आदि की परीक्षा; गुरु-लघु व्याधि का भ्रम।",
+      "range": "64–73",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.64",
+        "ashtanga.hridaya.sutra.12.65",
+        "ashtanga.hridaya.sutra.12.66",
+        "ashtanga.hridaya.sutra.12.67",
+        "ashtanga.hridaya.sutra.12.68",
+        "ashtanga.hridaya.sutra.12.69",
+        "ashtanga.hridaya.sutra.12.70",
+        "ashtanga.hridaya.sutra.12.71",
+        "ashtanga.hridaya.sutra.12.72",
+        "ashtanga.hridaya.sutra.12.73"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.12.unit-14",
+      "title_hi": "दोष-भेदों की संख्या",
+      "summary_hi": "वृद्धि-क्षय से ६२ दोष-भेद, ६३वाँ स्वास्थ्य; धातु-संसर्ग से अनन्त भेद।",
+      "range": "74–78-1/2",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.12.74",
+        "ashtanga.hridaya.sutra.12.75",
+        "ashtanga.hridaya.sutra.12.76",
+        "ashtanga.hridaya.sutra.12.77",
+        "ashtanga.hridaya.sutra.12.78",
+        "ashtanga.hridaya.sutra.12.78-half"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "दोषों के स्थान",
+      "sanskrit": "पक्वाशयकटीसक्थिश्रोत्रास्थिस्पर्शनेन्द्रियम् ।\nस्थानं वातस्य तत्रापि पक्वाधानं विशेषतः ॥ १ ॥",
+      "anuvad_hi": "पक्वाशय, कटि, सक्थि (जाँघ), श्रोत्र, अस्थि और स्पर्शनेन्द्रिय (त्वचा) वात के स्थान हैं; उनमें भी पक्वाधान (पक्वाशय) विशेष रूप से।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 1 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "पक्वाशय-कटी-सक्थि-श्रोत्र-अस्थि-स्पर्शन-इन्द्रियम् । स्थानं वातस्य तत्र अपि पक्वाधानं विशेषतः",
+      "anvaya_sa": "पक्वाशयकटीसक्थिश्रोत्रास्थिस्पर्शनेन्द्रियं वातस्य स्थानम्; तत्र अपि विशेषतः पक्वाधानम्।",
+      "shabdartha": [
+        {
+          "pada": "पक्वाशय",
+          "artha_hi": "बड़ी आँत का प्रदेश"
+        },
+        {
+          "pada": "कटी",
+          "artha_hi": "कमर"
+        },
+        {
+          "pada": "सक्थि",
+          "artha_hi": "जाँघ"
+        },
+        {
+          "pada": "श्रोत्र",
+          "artha_hi": "कान"
+        },
+        {
+          "pada": "स्पर्शनेन्द्रियम्",
+          "artha_hi": "त्वचा"
+        },
+        {
+          "pada": "पक्वाधानम्",
+          "artha_hi": "पक्वाशय"
+        },
+        {
+          "pada": "विशेषतः",
+          "artha_hi": "विशेष रूप से"
+        }
+      ],
+      "bhavartha_hi": "वात के स्थान: पक्वाशय, कटि, सक्थि, श्रोत्र, अस्थि, त्वचा — प्रधान स्थान पक्वाशय।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "दोष-स्थान (श्लो. १-३) PYQ में सबसे अधिक; प्रत्येक दोष का 'विशेष स्थान' (वात—पक्वाशय, पित्त—नाभि, कफ—उरस्) अलग से याद करें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "वातव्याधि की चिकित्सा में पक्वाशय पर कार्य करने वाली वस्ति को श्रेष्ठ मानने का आधार यही स्थान-सिद्धान्त है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "दोषों के स्थान",
+      "sanskrit": "नाभिरामाशयः स्वेदो लसीका रुधिरं रसः ।\nदृक्स्पर्शनं च पित्तस्य नाभिरत्र विशेषतः ॥ २ ॥",
+      "anuvad_hi": "नाभि, आमाशय, स्वेद, लसीका, रुधिर, रस, दृक् (नेत्र) और स्पर्शन (त्वचा) पित्त के [स्थान] हैं; इनमें नाभि विशेष रूप से।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 2 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "नाभिः आमाशयः स्वेदः लसीका रुधिरं रसः । दृक् स्पर्शनं च पित्तस्य नाभिः अत्र विशेषतः",
+      "anvaya_sa": "नाभिः आमाशयः स्वेदः लसीका रुधिरं रसः दृक् स्पर्शनं च पित्तस्य (स्थानानि); अत्र नाभिः विशेषतः।",
+      "shabdartha": [
+        {
+          "pada": "नाभिः",
+          "artha_hi": "नाभि-प्रदेश"
+        },
+        {
+          "pada": "आमाशयः",
+          "artha_hi": "आमाशय"
+        },
+        {
+          "pada": "लसीका",
+          "artha_hi": "लसीका (ऊतक-द्रव)"
+        },
+        {
+          "pada": "दृक्",
+          "artha_hi": "नेत्र"
+        },
+        {
+          "pada": "स्पर्शनम्",
+          "artha_hi": "त्वचा"
+        }
+      ],
+      "bhavartha_hi": "पित्त के स्थान: नाभि, आमाशय, स्वेद, लसीका, रक्त, रस, नेत्र, त्वचा — प्रधान स्थान नाभि।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "पित्त का विशेष स्थान नाभि (वाग्भट); चरक में पित्त का विशेष स्थान अलग शब्दों में आता है — तुलना पाठ्यपुस्तक से।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "पित्तज रोगों में विरेचन (आमाशय-ग्रहणी प्रदेश से पित्त-निर्हरण) को श्रेष्ठ मानने का स्थान-आधार।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "दोषों के स्थान",
+      "sanskrit": "उरःकण्ठशिरःक्लोमपर्वाण्यामाशयो रसः ।\nमेदो घ्राणं च जिह्वा च कफस्य सुतरामुरः ॥ ३ ॥",
+      "anuvad_hi": "उरस्, कण्ठ, शिरस्, क्लोम, पर्व (सन्धियाँ), आमाशय, रस, मेद, घ्राण और जिह्वा कफ के [स्थान] हैं; उरस् विशेष रूप से।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 3 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "उरः-कण्ठ-शिरः-क्लोम-पर्वाणि आमाशयः रसः । मेदः घ्राणं च जिह्वा च कफस्य सुतराम् उरः",
+      "anvaya_sa": "उरःकण्ठशिरःक्लोमपर्वाणि आमाशयः रसः मेदः घ्राणं जिह्वा च कफस्य (स्थानानि); सुतराम् उरः।",
+      "shabdartha": [
+        {
+          "pada": "उरः",
+          "artha_hi": "छाती"
+        },
+        {
+          "pada": "क्लोम",
+          "artha_hi": "क्लोम (टीकाकारों में मतभेद)"
+        },
+        {
+          "pada": "पर्वाणि",
+          "artha_hi": "सन्धियाँ"
+        },
+        {
+          "pada": "घ्राणम्",
+          "artha_hi": "नासिका"
+        },
+        {
+          "pada": "सुतराम्",
+          "artha_hi": "विशेषतः"
+        }
+      ],
+      "bhavartha_hi": "कफ के स्थान: उरस्, कण्ठ, शिर, क्लोम, सन्धियाँ, आमाशय, रस, मेद, नासिका, जिह्वा — प्रधान स्थान उरस्।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आमाशय पित्त और कफ दोनों का स्थान है — MCQ में यह जाल बनता है। 'क्लोम' की पहचान पर टीकाकारों में मतभेद लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "कफज श्वास-कास में वमन से उरस्थ कफ-निर्हरण — 'सुतरामुरः' का व्यावहारिक अर्थ।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "पञ्चविध वात",
+      "sanskrit": "प्राणादिभेदात्पञ्चात्मा वायुः प्राणोऽत्र मूर्धगः ।\nउरःकण्ठचरो बुद्धिहृदयेन्द्रियचित्तधृक् ॥ ४ ॥",
+      "anuvad_hi": "प्राण आदि भेद से वायु पञ्चात्मा (पाँच प्रकार का) है। उनमें प्राण मूर्धा में स्थित, उरस् और कण्ठ में विचरने वाला, बुद्धि, हृदय, इन्द्रिय और चित्त को धारण करने वाला,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 4 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "प्राण-आदि-भेदात् पञ्च-आत्मा वायुः प्राणः अत्र मूर्ध-गः । उरः-कण्ठ-चरः बुद्धि-हृदय-इन्द्रिय-चित्त-धृक्",
+      "anvaya_sa": "वायुः प्राणादिभेदात् पञ्चात्मा। अत्र प्राणः मूर्धगः, उरःकण्ठचरः, बुद्धिहृदयेन्द्रियचित्तधृक् (च)।",
+      "shabdartha": [
+        {
+          "pada": "पञ्चात्मा",
+          "artha_hi": "पाँच प्रकार का"
+        },
+        {
+          "pada": "मूर्धगः",
+          "artha_hi": "सिर में स्थित"
+        },
+        {
+          "pada": "उरःकण्ठचरः",
+          "artha_hi": "छाती-गले में विचरने वाला"
+        },
+        {
+          "pada": "धृक्",
+          "artha_hi": "धारण करने वाला"
+        },
+        {
+          "pada": "चित्त",
+          "artha_hi": "मन"
+        }
+      ],
+      "bhavartha_hi": "वात पाँच प्रकार का है; प्राण सिर में स्थित, उरस्-कण्ठ में विचरता और बुद्धि, हृदय, इन्द्रिय व मन को धारण करता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "पञ्चविध वात (श्लो. ४-९) — स्थान, संचार-क्षेत्र और कर्म की सारणी बनाकर याद करें; प्राण का स्थान 'मूर्धा' (हृदय नहीं) पर MCQ आता है।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "प्राणवायु-कर्मों (श्वसन, निगलना, छींक, चेतना-धारण) को मस्तिष्क-स्तम्भ के नियन्त्रण से जोड़कर पढ़ाया जाता है (editorial correlation)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "पञ्चविध वात",
+      "sanskrit": "ष्ठीवनक्षवथूद्गारनिःश्वासान्नप्रवेशकृत् ।\nउरः स्थानमुदानस्य नासानाभिगलांश्चरेत् ॥ ५ ॥",
+      "anuvad_hi": "तथा ष्ठीवन (थूकना), क्षवथु (छींक), उद्गार (डकार), निःश्वास और अन्न-प्रवेश करने वाला है। उदान का स्थान उरस् है; वह नासा, नाभि और गले में विचरता है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 5 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "पञ्चविध वात",
+      "sanskrit": "वाक्प्रवृत्तिप्रयत्नोर्जाबलवर्णस्मृतिक्रियः ।\nव्यानो हृदि स्थितः कृत्स्नदेहचारी महाजवः ॥ ६ ॥",
+      "anuvad_hi": "वाक्-प्रवृत्ति, प्रयत्न, ऊर्जा, बल, वर्ण और स्मृति उसकी क्रियाएँ हैं। व्यान हृदय में स्थित, कृत्स्न (सम्पूर्ण) देह में विचरने वाला और महावेगवान् है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 6 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "पञ्चविध वात",
+      "sanskrit": "गत्यपक्षेपणोत्क्षेपनिमेषोन्मेषणादिकाः ।\nप्रायः सर्वाः क्रियास्तस्मिन्प्रतिबद्धाः शरीरिणाम् ॥ ७ ॥",
+      "anuvad_hi": "गति, अपक्षेपण, उत्क्षेपण, निमेष, उन्मेष आदि—शरीरधारियों की प्रायः सभी क्रियाएँ उसी में प्रतिबद्ध (उसी पर निर्भर) हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 7 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "पञ्चविध वात",
+      "sanskrit": "समानोऽग्निसमीपस्थः कोष्ठे चरति सर्वतः ।\nअन्नं गृह्णाति पचति विवेचयति मुञ्चति ॥ ८ ॥",
+      "anuvad_hi": "समान अग्नि के समीप स्थित है और कोष्ठ में सर्वत्र विचरता है; वह अन्न को ग्रहण करता, पचाता, विवेचन (सार-किट्ट का पृथक्करण) करता और मुक्त करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 8 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "पञ्चविध वात",
+      "sanskrit": "अपानोऽपानगः श्रोणिवस्तिमेढ्रोरुगोचरः ।\nशुक्रार्तवशकृन्मूत्रगर्भनिष्क्रमणक्रियः ॥ ९ ॥",
+      "anuvad_hi": "अपान अपान (गुद-प्रदेश) में स्थित है; श्रोणि, वस्ति, मेढ्र और ऊरु इसके गोचर हैं; शुक्र, आर्तव, शकृत्, मूत्र और गर्भ का निष्क्रमण इसकी क्रिया है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 9 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "पञ्चविध पित्त",
+      "sanskrit": "पित्तं पञ्चात्मकं तत्र पक्वामाशयमध्यगम् ।\nपञ्चभूतात्मकत्वेऽपि यत्तैजसगुणोदयात् ॥ १० ॥",
+      "anuvad_hi": "पित्त पाँच प्रकार का है। उनमें पक्वाशय-आमाशय के मध्य स्थित जो [पित्त] पञ्चभूतात्मक होते हुए भी तैजस गुण के उदय (प्रधानता) से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 10 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "पञ्चविध पित्त",
+      "sanskrit": "त्यक्तद्रव्यत्वं पाकादिकर्मणानलशब्दितम् ।\nपचत्यन्नं विभजते सारकिट्टौ पृथक्तथा ॥ ११ ॥",
+      "anuvad_hi": "द्रवत्व त्याग देने [स्रोत-पाठ 'द्रव्यत्व'] और पाक आदि कर्म के कारण 'अनल' कहलाता है—वह अन्न को पचाता है, सार और किट्ट को पृथक् करता है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 11 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "पञ्चविध पित्त",
+      "sanskrit": "तत्रस्थमेव पित्तानां शेषाणामप्यनुग्रहम् ।\nकरोति बलदानेन पाचकं नाम तत्स्मृतम् ॥ १२ ॥",
+      "anuvad_hi": "और वहीं स्थित रहकर शेष पित्तों पर भी बल-दान द्वारा अनुग्रह करता है; वह पाचक नाम से कहा गया है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 12 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "तत्र-स्थम् एव पित्तानां शेषाणाम् अपि अनुग्रहम् । करोति बल-दानेन पाचकं नाम तत् स्मृतम्",
+      "anvaya_sa": "तत्रस्थम् एव (तत् पित्तं) बलदानेन शेषाणां पित्तानाम् अपि अनुग्रहं करोति; तत् पाचकं नाम स्मृतम्।",
+      "shabdartha": [
+        {
+          "pada": "तत्रस्थम् एव",
+          "artha_hi": "वहीं (पक्वामाशय-मध्य में) रहकर"
+        },
+        {
+          "pada": "शेषाणां पित्तानाम्",
+          "artha_hi": "बाकी चार पित्तों का"
+        },
+        {
+          "pada": "अनुग्रहम्",
+          "artha_hi": "उपकार"
+        },
+        {
+          "pada": "बलदानेन",
+          "artha_hi": "शक्ति देकर"
+        },
+        {
+          "pada": "पाचकम्",
+          "artha_hi": "पाचक पित्त"
+        }
+      ],
+      "bhavartha_hi": "पक्वामाशय-मध्य में रहकर अन्न पचाने वाला और शेष पित्तों को बल देने वाला पित्त पाचक है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "पाचक पित्त की परिभाषा श्लो. १०-१२ में फैली है — स्थान (पक्वामाशयमध्य), 'त्यक्तद्रवत्व', 'अनल' नाम, सार-किट्ट विभाजन, शेष पित्तों का अनुग्रह — पाँचों बिन्दु लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "पाचक पित्त को पाचक एन्ज़ाइम/स्रावों के समूह-कर्म से जोड़ा जाता है; 'शेष पित्तों का अनुग्रह' = जठराग्नि ही धात्वग्नि का आधार (सू. ११/३४)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "पञ्चविध पित्त",
+      "sanskrit": "आमाशयाश्रयं पित्तं रञ्जकं रसरञ्जनात् ।\nबुद्धिमेधाभिमानाद्यैरभिप्रेतार्थसाधनात् ॥ १३ ॥",
+      "anuvad_hi": "आमाशय में आश्रित पित्त रस के रञ्जन से रञ्जक है। बुद्धि, मेधा, अभिमान आदि द्वारा अभिप्रेत (इच्छित) अर्थ को साधने से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 13 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "पञ्चविध पित्त",
+      "sanskrit": "साधकं हृद्गतं पित्तं रूपालोचनतः स्मृतम् ।\nदृक्स्थमालोचकं त्वक्स्थं भ्राजकं भ्राजनात्त्वचः ॥ १४ ॥",
+      "anuvad_hi": "हृदय में स्थित पित्त साधक कहा गया है। दृक् (नेत्र) में स्थित [पित्त] रूप-आलोचन से आलोचक, और त्वचा में स्थित [पित्त] त्वचा के भ्राजन (कान्ति देने) से भ्राजक है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 14 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "पञ्चविध कफ",
+      "sanskrit": "श्लेष्मा तु पञ्चधोरःस्थः स त्रिकस्य स्ववीर्यतः ।\nहृदयस्यान्नवीर्याच्च तत्स्थ एवाम्बुकर्मणा ॥ १५ ॥",
+      "anuvad_hi": "श्लेष्मा पाँच प्रकार का है। उरस् में स्थित वह अपने वीर्य से त्रिक का, और अन्नवीर्य से हृदय का [अवलम्बन करता है]; वहीं स्थित रहकर अम्बु-कर्म से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 15 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "पञ्चविध कफ",
+      "sanskrit": "कफधाम्नां च शेषाणां यत्करोत्यवलम्बनम् ।\nअतोऽवलम्बकः श्लेष्मा यस्त्वामाशयसंस्थितः ॥ १६ ॥",
+      "anuvad_hi": "शेष कफ-स्थानों का जो अवलम्बन करता है, इसलिए वह अवलम्बक श्लेष्मा है। जो आमाशय में स्थित है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 16 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.17",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "पञ्चविध कफ",
+      "sanskrit": "क्लेदकः सोऽन्नसंघातक्लेदनाद्रसबोधनात् ।\nबोधको रसनास्थायी शिरःसंस्थोऽक्षतर्पणात् ॥ १७ ॥",
+      "anuvad_hi": "वह अन्न-संघात के क्लेदन से क्लेदक है; रसना में रहने वाला [श्लेष्मा] रस-बोधन से बोधक है; शिर में स्थित [श्लेष्मा] अक्ष (इन्द्रियों) के तर्पण से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 17 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.18",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "पञ्चविध कफ",
+      "sanskrit": "तर्पकः संधिसंश्लेषाच्छ्लेषकः संधिषु स्थितः ।\nइति प्रायेण दोषाणां स्थानान्यविकृतात्मनाम् ॥ १८ ॥",
+      "anuvad_hi": "तर्पक है; और सन्धियों में स्थित [श्लेष्मा] सन्धि-संश्लेषण से श्लेषक है। इस प्रकार अविकृत दोषों के प्रायः स्थान [कहे गए]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 18 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.19",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "गुण-संयोग से चय-प्रकोप-शम और उनके लक्षण",
+      "sanskrit": "व्यापिनामपि जानीयात्कर्माणि च पृथक्पृथक् ।\nउष्णेन युक्ता रूक्षाद्या वायोः कुर्वन्ति संचयम् ॥ १९ ॥",
+      "anuvad_hi": "[दोष] व्यापी होते हुए भी [उनके] कर्म पृथक्-पृथक् जानें। उष्ण से युक्त रूक्ष आदि [गुण] वायु का संचय करते हैं,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 19 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.20",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "गुण-संयोग से चय-प्रकोप-शम और उनके लक्षण",
+      "sanskrit": "शीतेन कोपमुष्णेन शमं स्निग्धादयो गुणाः ।\nशीतेन युक्तास्तीक्ष्णाद्याश्चयं पित्तस्य कुर्वते ॥ २० ॥",
+      "anuvad_hi": "शीत से [युक्त होकर] प्रकोप, और उष्ण से [युक्त] स्निग्ध आदि गुण शम करते हैं। शीत से युक्त तीक्ष्ण आदि [गुण] पित्त का चय करते हैं,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 20 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.21",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "गुण-संयोग से चय-प्रकोप-शम और उनके लक्षण",
+      "sanskrit": "उष्णेन कोपं मन्दाद्याः शमं शीतोपसंहिताः ।\nशीतेन युक्ताः स्निग्धाद्याः कुर्वते श्लेष्मणश्चयम् ॥ २१ ॥",
+      "anuvad_hi": "उष्ण से [युक्त होकर] प्रकोप, और शीत से युक्त मन्द आदि [गुण] शम करते हैं। शीत से युक्त स्निग्ध आदि [गुण] श्लेष्मा का चय करते हैं,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 21 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.22",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "गुण-संयोग से चय-प्रकोप-शम और उनके लक्षण",
+      "sanskrit": "उष्णेन कोपं तेनैव गुणा रूक्षादयः शमम् ।\nचयो वृद्धिः स्वधाम्न्येव प्रद्वेषो वृद्धिहेतुषु ॥ २२ ॥",
+      "anuvad_hi": "उष्ण से [युक्त होकर] प्रकोप, और उसी (उष्ण) से युक्त रूक्ष आदि गुण शम करते हैं। चय = अपने धाम (स्थान) में ही वृद्धि, वृद्धि के हेतुओं के प्रति प्रद्वेष",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 22 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "उष्णेन कोपं तेन एव गुणाः रूक्ष-आदयः शमम् । चयः वृद्धिः स्व-धाम्नि एव प्रद्वेषः वृद्धि-हेतुषु",
+      "anvaya_sa": "(स्निग्धाद्याः) उष्णेन कोपं, तेन एव (युक्ताः) रूक्षादयः गुणाः शमम् (कुर्वते)। चयः (नाम) स्वधाम्नि एव वृद्धिः, वृद्धिहेतुषु प्रद्वेषः …",
+      "shabdartha": [
+        {
+          "pada": "चयः",
+          "artha_hi": "संचय"
+        },
+        {
+          "pada": "स्वधाम्नि एव",
+          "artha_hi": "अपने ही स्थान में"
+        },
+        {
+          "pada": "प्रद्वेषः",
+          "artha_hi": "अरुचि, द्वेष"
+        },
+        {
+          "pada": "वृद्धिहेतुषु",
+          "artha_hi": "बढ़ाने वाले कारणों के प्रति"
+        }
+      ],
+      "bhavartha_hi": "चय का अर्थ है दोष का अपने ही स्थान में बढ़ना, साथ में उसके बढ़ाने वाले कारणों से अरुचि (और विपरीत गुणों की चाह)।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "षट्क्रियाकाल के पहले तीन चरण (चय, प्रकोप, प्रशम) की वाग्भटीय परिभाषा श्लो. २२-२४ में; चय-लक्षण 'प्रद्वेष + विपरीतगुणेच्छा' शब्दशः लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "चय-अवस्था में ही ऋतु-अनुसार आहार-विहार बदलना निवारक चिकित्सा (preventive care) का प्रारम्भिक अवसर है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.23",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "गुण-संयोग से चय-प्रकोप-शम और उनके लक्षण",
+      "sanskrit": "विपरीतगुणेच्छा च कोपस्तून्मार्गगमिता ।\nलिङ्गानां दर्शनं स्वेषामस्वास्थ्यं रोगसंभवः ॥ २३ ॥",
+      "anuvad_hi": "और विपरीत गुणों की इच्छा; कोप = उन्मार्ग-गमन, अपने लक्षणों का दर्शन, अस्वास्थ्य और रोग-सम्भव।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 23 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "विपरीत-गुण-इच्छा च कोपः तु उन्मार्ग-गमिता । लिङ्गानां दर्शनं स्वेषाम् अस्वास्थ्यं रोग-संभवः",
+      "anvaya_sa": "विपरीतगुणेच्छा च (चय-लक्षणम्)। कोपः तु उन्मार्गगमिता, स्वेषां लिङ्गानां दर्शनम्, अस्वास्थ्यं, रोगसंभवः (च)।",
+      "shabdartha": [
+        {
+          "pada": "विपरीतगुणेच्छा",
+          "artha_hi": "विपरीत गुणों की इच्छा"
+        },
+        {
+          "pada": "कोपः",
+          "artha_hi": "प्रकोप"
+        },
+        {
+          "pada": "उन्मार्गगमिता",
+          "artha_hi": "गलत मार्ग में जाना"
+        },
+        {
+          "pada": "लिङ्गानाम्",
+          "artha_hi": "लक्षणों का"
+        },
+        {
+          "pada": "रोगसंभवः",
+          "artha_hi": "रोग की उत्पत्ति"
+        }
+      ],
+      "bhavartha_hi": "प्रकोप = दोष का अपने मार्ग से हटना, अपने लक्षण प्रकट होना, अस्वस्थता और रोग की उत्पत्ति।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "वाग्भट 'कोप' में ही उन्मार्गगमन (प्रसर-सदृश) शामिल करते हैं — सुश्रुत के छह क्रियाकाल से तुलना-प्रश्न आता है।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "प्रकोप-अवस्था में शमन/शोधन शुरू करना चिकित्सा का दूसरा अवसर है (क्रियाकाल-सिद्धान्त)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.24",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "ऋतु और दोष",
+      "sanskrit": "स्वस्थानस्थस्य समता विकारासंभवः शमः ।\nचयप्रकोपप्रशमा वायोर्ग्रीष्मादिषु त्रिषु ॥ २४ ॥",
+      "anuvad_hi": "अपने स्थान में स्थित [दोष] की समता और विकार का असम्भव = शम। वायु का चय, प्रकोप और प्रशम ग्रीष्म आदि तीन [ऋतुओं] में होता है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 24 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "स्व-स्थान-स्थस्य समता विकार-असंभवः शमः । चय-प्रकोप-प्रशमाः वायोः ग्रीष्म-आदिषु त्रिषु",
+      "anvaya_sa": "स्वस्थानस्थस्य (दोषस्य) समता विकारासंभवः (च) शमः। वायोः चयप्रकोपप्रशमाः ग्रीष्मादिषु त्रिषु (ऋतुषु)।",
+      "shabdartha": [
+        {
+          "pada": "स्वस्थानस्थस्य",
+          "artha_hi": "अपने स्थान में स्थित का"
+        },
+        {
+          "pada": "समता",
+          "artha_hi": "साम्य"
+        },
+        {
+          "pada": "विकारासंभवः",
+          "artha_hi": "रोग न होना"
+        },
+        {
+          "pada": "शमः",
+          "artha_hi": "प्रशम"
+        },
+        {
+          "pada": "ग्रीष्मादिषु त्रिषु",
+          "artha_hi": "ग्रीष्म, वर्षा, शरद में"
+        }
+      ],
+      "bhavartha_hi": "शम = दोष का अपने स्थान में सम रहना और विकार न होना; वात का चय-प्रकोप-प्रशम क्रमशः ग्रीष्म, वर्षा, शरद में।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ऋतु-दोष सारणी (श्लो. २४-२५): वात — ग्रीष्म/वर्षा/शरद; पित्त — वर्षा/शरद/हेमन्त; कफ — शिशिर/वसन्त/ग्रीष्म। PYQ में बहुत।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ऋतु-शोधन (वसन्त में वमन, शरद में विरेचन, वर्षा में वस्ति) इसी चय-प्रकोप चक्र पर आधारित है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.25",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "ऋतु और दोष",
+      "sanskrit": "वर्षादिषु तु पित्तस्य श्लेष्मणः शिशिरादिषु ।\nचीयते लघुरूक्षाभिरोषधिभिः समीरणः ॥ २५ ॥",
+      "anuvad_hi": "पित्त का वर्षा आदि [तीन] में और श्लेष्मा का शिशिर आदि [तीन] में। लघु-रूक्ष ओषधियों से समीरण (वायु)",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 25 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.26",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "ऋतु और दोष",
+      "sanskrit": "तद्विधस्तद्विधे देहे कालस्यौष्ण्यान्न कुप्यति ।\nअद्भिरम्लविपाकाभिरोषधिभिश्च तादृशम् ॥ २६ ॥",
+      "anuvad_hi": "उसी प्रकार के (लघु-रूक्ष) देह में संचित होता है, [पर] काल की उष्णता के कारण कुपित नहीं होता। अम्लविपाकी जल और ओषधियों से वैसा (अम्ल-प्रधान)",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 26 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.27",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "ऋतु और दोष",
+      "sanskrit": "पित्तं याति चयं कोपं न तु कालस्य शैत्यतः ।\nचीयते स्निग्धशीताभिरुदकौषधिभिः कफः ॥ २७ ॥",
+      "anuvad_hi": "पित्त चय को प्राप्त होता है, परन्तु काल की शीतता के कारण कोप को नहीं। स्निग्ध-शीत जल और ओषधियों से कफ संचित होता है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 27 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.28",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "ऋतु और दोष",
+      "sanskrit": "तुल्येऽपि काले देहे च स्कन्नत्वान्न प्रकुप्यति ।\nइति कालस्वभावोऽयमाहारादिवशात्पुनः ॥ २८ ॥",
+      "anuvad_hi": "[और] काल तथा देह तुल्य (शीत) होने पर भी स्कन्न (घनीभूत) होने से प्रकुपित नहीं होता। यह काल-स्वभाव है; किन्तु आहार आदि के वश से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 28 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.29",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "sanskrit": "चयादीन्यान्ति सद्योऽपि दोषाः कालेऽपि वा न तु ।\nव्याप्नोति सहसा देहमापादतलमस्तकम् ॥ २९ ॥",
+      "anuvad_hi": "दोष तुरन्त भी चय आदि को प्राप्त हो जाते हैं, अथवा [उचित] काल में भी नहीं होते। कुपित [दोष] सहसा पैर के तलवे से मस्तक तक देह में व्याप्त हो जाता है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 29 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.30",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "sanskrit": "निवर्तते तु कुपितो मलोऽल्पाल्पं जलौघवत् ।\nनानारूपैरसंख्येयैर्विकारैः कुपिता मलाः ॥ ३० ॥",
+      "anuvad_hi": "परन्तु कुपित मल (दोष) जलौघ (बाढ़) की तरह थोड़ा-थोड़ा करके लौटता है। कुपित मल (दोष) नाना रूपों वाले असंख्य विकारों से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 30 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.31",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "sanskrit": "तापयन्ति तनुं तस्मात्तद्धेत्वाकृतिसाधनम् ।\nशक्यं नैकैकशो वक्तुमतः सामान्यमुच्यते ॥ ३१ ॥",
+      "anuvad_hi": "तनु (शरीर) को तपाते हैं; इसलिए उनके हेतु, आकृति और साधन एक-एक करके कहना सम्भव नहीं, अतः सामान्य [सिद्धान्त] कहा जाता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 31 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.32",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "sanskrit": "दोषा एव हि सर्वेषां रोगाणामेककारणम् ।\nयथा पक्षी परिपतन्सर्वतः सर्वमप्यहः ॥ ३२ ॥",
+      "anuvad_hi": "दोष ही सब रोगों का एकमात्र कारण हैं। जैसे पक्षी सारे दिन सब ओर उड़ता हुआ भी",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 32 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "दोषाः एव हि सर्वेषां रोगाणाम् एक-कारणम् । यथा पक्षी परिपतन् सर्वतः सर्वम् अपि अहः",
+      "anvaya_sa": "दोषाः एव हि सर्वेषां रोगाणाम् एककारणम्। यथा पक्षी सर्वम् अहः अपि सर्वतः परिपतन् …",
+      "shabdartha": [
+        {
+          "pada": "एककारणम्",
+          "artha_hi": "एकमात्र कारण"
+        },
+        {
+          "pada": "पक्षी",
+          "artha_hi": "पक्षी"
+        },
+        {
+          "pada": "परिपतन्",
+          "artha_hi": "उड़ता हुआ"
+        },
+        {
+          "pada": "सर्वम् अहः",
+          "artha_hi": "पूरे दिन"
+        }
+      ],
+      "bhavartha_hi": "दोष ही सब रोगों का एकमात्र कारण हैं — जैसे पक्षी दिन भर उड़कर भी अपनी छाया से बाहर नहीं जाता।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "'दोषा एव हि सर्वेषां रोगाणामेककारणम्' — उद्धरण-योग्य; श्लो. ३३-३४ की दोनों उपमाएँ (पक्षी-छाया, त्रिगुण) साथ लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अज्ञात-नाम रोग में भी दोष-निर्णय से चिकित्सा सम्भव है (श्लो. ६४) — यही सिद्धान्त का क्लिनिकल महत्त्व।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.33",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "sanskrit": "छायामत्येति नात्मीयां यथा वा कृत्स्नमप्यदः ।\nविकारजातं विविधं त्रीन्गुणान्नातिवर्तते ॥ ३३ ॥",
+      "anuvad_hi": "अपनी छाया का अतिक्रमण नहीं करता, अथवा जैसे यह सम्पूर्ण विविध विकार-समूह तीन गुणों (सत्त्व, रज, तम) का अतिक्रमण नहीं करता,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 33 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.34",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "दोष-प्रसर और सर्वरोग-कारणत्व",
+      "sanskrit": "तथा स्वधातुवैषम्यनिमित्तमपि सर्वदा ।\nविकारजातं त्रीन्दोषान्तेषां कोपे तु कारणम् ॥ ३४ ॥",
+      "anuvad_hi": "वैसे ही अपने धातु-वैषम्य से उत्पन्न होने वाला सारा विकार-समूह भी सदा तीन दोषों का [अतिक्रमण नहीं करता]। उनके कोप में कारण तो",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 34 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.35",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "अर्थैरसात्म्यैः संयोगः कालः कर्म च दुष्कृतम् ।\nहीनातिमिथ्यायोगेन भिद्यते तत्पुनस्त्रिधा ॥ ३५ ॥",
+      "anuvad_hi": "अर्थों (इन्द्रिय-विषयों) का असात्म्य संयोग, काल और दुष्कृत कर्म हैं; वह (प्रत्येक) हीन, अति और मिथ्या योग से पुनः तीन प्रकार का होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 35 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "अर्थैः असात्म्यैः संयोगः कालः कर्म च दुष्कृतम् । हीन-अति-मिथ्या-योगेन भिद्यते तत् पुनः त्रिधा",
+      "anvaya_sa": "(दोषकोपे कारणम्) असात्म्यैः अर्थैः संयोगः, कालः, दुष्कृतं कर्म च। तत् पुनः हीनातिमिथ्यायोगेन त्रिधा भिद्यते।",
+      "shabdartha": [
+        {
+          "pada": "अर्थैः असात्म्यैः संयोगः",
+          "artha_hi": "इन्द्रिय-विषयों का अहितकर संयोग"
+        },
+        {
+          "pada": "कालः",
+          "artha_hi": "ऋतु/समय"
+        },
+        {
+          "pada": "दुष्कृतं कर्म",
+          "artha_hi": "गलत कर्म (प्रज्ञापराध)"
+        },
+        {
+          "pada": "हीनातिमिथ्यायोगेन",
+          "artha_hi": "हीन, अति, मिथ्या योग से"
+        },
+        {
+          "pada": "त्रिधा",
+          "artha_hi": "तीन प्रकार से"
+        }
+      ],
+      "bhavartha_hi": "दोष-कोप के तीन कारण: असात्म्येन्द्रियार्थ-संयोग, काल और दुष्कृत कर्म — प्रत्येक हीन, अति, मिथ्या योग से तीन-तीन प्रकार का।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "त्रिविध रोग-हेतु (चरक के असात्म्येन्द्रियार्थसंयोग, प्रज्ञापराध, परिणाम के समान) — ९ उपभेदों की सारणी बनाएँ।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "जीवनशैली-जन्य रोगों में 'दुष्कृत कर्म' (गलत आहार-विहार, वेगधारण) और 'असात्म्य इन्द्रियार्थ' (अति स्क्रीन, शोर) — आधुनिक risk-factor चिन्तन से तुलनीय (editorial)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.36",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "हीनोऽर्थेनेन्द्रियस्याल्पः संयोगः स्वेन नैव वा ।\nअतियोगोऽतिसंसर्गः सूक्ष्मभासुरभैरवम् ॥ ३६ ॥",
+      "anuvad_hi": "इन्द्रिय का अपने अर्थ से अल्प संयोग या बिल्कुल संयोग न होना हीनयोग है; अतिसंसर्ग अतियोग है; सूक्ष्म, भासुर, भैरव,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 36 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.37",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "अत्यासन्नातिदूरस्थं विप्रियं विकृतादि च ।\nयदक्ष्णा वीक्ष्यते रूपं मिथ्यायोगः स दारुणः ॥ ३७ ॥",
+      "anuvad_hi": "अति समीप या अति दूर स्थित, अप्रिय, विकृत आदि जो रूप आँख से देखा जाता है—वह दारुण मिथ्यायोग है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 37 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.38",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "एवमत्युच्चपूत्यादीनिन्द्रियार्थान्यथायथम् ।\nविद्यात्कालस्तु शीतोष्णवर्षाभेदात्त्रिधा मतः ॥ ३८ ॥",
+      "anuvad_hi": "इसी प्रकार अति उच्च [शब्द], पूति (दुर्गन्ध) आदि इन्द्रियार्थों को यथायोग्य जाने। काल शीत, उष्ण और वर्षा के भेद से तीन प्रकार का माना गया है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 38 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.39",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "स हीनो हीनशीतादिरतियोगोऽतिलक्षणः ।\nमिथ्यायोगस्तु निर्दिष्टो विपरीतस्वलक्षणः ॥ ३९ ॥",
+      "anuvad_hi": "उसका हीनयोग = हीन शीत आदि, अतियोग = [शीत आदि के] अति लक्षण, और मिथ्यायोग = अपने लक्षणों से विपरीत—ऐसा कहा गया है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 39 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.40",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "कायवाक्चित्तभेदेन कर्मापि विभजेत्त्रिधा ।\nकायादिकर्मणो हीना प्रवृत्तिर्हीनसंज्ञकः ॥ ४० ॥",
+      "anuvad_hi": "काय, वाक् और चित्त के भेद से कर्म को भी तीन प्रकार से विभाजित करे। काय आदि कर्म की हीन प्रवृत्ति हीन[योग] कहलाती है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 40 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.41",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "अतियोगोऽतिवृत्तिस्तु वेगोदीरणधारणम् ।\nविषमाङ्गक्रियारम्भपतनस्खलनादिकम् ॥ ४१ ॥",
+      "anuvad_hi": "अतिवृत्ति अतियोग है। वेगों का उदीरण और धारण, विषम अंग-क्रिया का आरम्भ, पतन, स्खलन आदि,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 41 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.42",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "भाषणं सामिभुक्तस्य रागद्वेषभयादि च ।\nकर्म प्राणातिपातादि दशधा यच्च निन्दितम् ॥ ४२ ॥",
+      "anuvad_hi": "सामिभुक्त (अधखाया) होकर भाषण, राग, द्वेष, भय आदि, और प्राणातिपात आदि दस प्रकार का जो निन्दित कर्म है—",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 42 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.43",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोग-कारण",
+      "sanskrit": "मिथ्यायोगः समस्तोऽसाविह वामुत्र वा कृतम् ।\nनिदानमेतद्दोषाणां कुपितास्तेन नैकधा ॥ ४३ ॥",
+      "anuvad_hi": "यह सब मिथ्यायोग है, चाहे यहाँ (इस जन्म में) किया हो या अमुत्र (पूर्व जन्म में)। यह दोषों का निदान है; उससे कुपित [दोष] अनेक प्रकार से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 43 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.44",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोगमार्ग",
+      "sanskrit": "कुर्वन्ति विविधान्व्याधीन्शाखाकोष्ठास्थिसंधिषु ।\nशाखा रक्तादयस्त्वक्च बाह्यरोगायनं हि तत् ॥ ४४ ॥",
+      "anuvad_hi": "शाखा, कोष्ठ और अस्थि-सन्धियों में विविध व्याधियाँ करते हैं। शाखा = रक्त आदि [धातुएँ] और त्वचा; वह बाह्य रोगमार्ग है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 44 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "कुर्वन्ति विविधान् व्याधीन् शाखा-कोष्ठ-अस्थि-संधिषु । शाखाः रक्त-आदयः त्वक् च बाह्य-रोग-अयनं हि तत्",
+      "anvaya_sa": "(कुपिताः दोषाः) शाखाकोष्ठास्थिसंधिषु विविधान् व्याधीन् कुर्वन्ति। रक्तादयः त्वक् च शाखाः; तत् हि बाह्यरोगायनम्।",
+      "shabdartha": [
+        {
+          "pada": "शाखा",
+          "artha_hi": "रक्त आदि धातु और त्वचा"
+        },
+        {
+          "pada": "कोष्ठ",
+          "artha_hi": "महास्रोत (आमाशय-पक्वाशय)"
+        },
+        {
+          "pada": "अस्थिसंधिषु",
+          "artha_hi": "अस्थि-सन्धि-मर्म (मध्यम मार्ग)"
+        },
+        {
+          "pada": "बाह्यरोगायनम्",
+          "artha_hi": "बाहरी रोगमार्ग"
+        }
+      ],
+      "bhavartha_hi": "कुपित दोष तीन रोगमार्गों में रोग करते हैं — शाखा (रक्त आदि धातु व त्वचा) बाह्य मार्ग है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "त्रिविध रोगमार्ग (श्लो. ४४-४८) — हर मार्ग के अवयव और उदाहरण-रोग सारणी में; मध्यम मार्ग के रोग (यक्ष्मा, पक्षवध, अर्दित) कष्टसाध्यता के कारण महत्त्वपूर्ण।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रोगमार्ग से साध्यासाध्यता और चिकित्सा-मार्ग तय होता है—बाह्य मार्ग के रोगों में लेप-रक्तमोक्षण, कोष्ठगत में शोधन, मध्यम मार्ग के रोग प्रायः कृच्छ्रसाध्य।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.45",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोगमार्ग",
+      "sanskrit": "तदाश्रया मषव्यङ्गगण्डालज्यर्बुदादयः ।\nबहिर्भागाश्च दुर्नामगुल्मशोफादयो गदाः ॥ ४५ ॥",
+      "anuvad_hi": "उसके आश्रित मष, व्यङ्ग, गण्ड, अलजी, अर्बुद आदि और दुर्नाम (अर्श), गुल्म, शोफ आदि के बहिर्भाग [वाले] रोग हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 45 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.46",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोगमार्ग",
+      "sanskrit": "अन्तः कोष्ठो महास्रोत आमपक्वाशयाश्रयः ।\nतत्स्थानाः छर्द्यतीसारकासश्वासोदरज्वराः ॥ ४६ ॥",
+      "anuvad_hi": "अन्तः [रोगमार्ग] कोष्ठ है—आमाशय-पक्वाशय पर आश्रित महास्रोत। उस स्थान के रोग: छर्दि, अतिसार, कास, श्वास, उदर, ज्वर,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 46 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.47",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोगमार्ग",
+      "sanskrit": "अन्तर्भागं च शोफार्शोगुल्मविसर्पविद्रधि ।\nशिरोहृदयवस्त्यादिमर्माण्यस्थ्नां च संधयः ॥ ४७ ॥",
+      "anuvad_hi": "और शोफ, अर्श, गुल्म, विसर्प, विद्रधि का अन्तर्भाग। शिर, हृदय, वस्ति आदि मर्म, अस्थियों की सन्धियाँ,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 47 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.48",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "त्रिविध रोगमार्ग",
+      "sanskrit": "तन्निबद्धाः सिरास्नायुकण्डराद्याश्च मध्यमः ।\nरोगमार्गः स्थितास्तत्र यक्ष्मपक्षवधार्दिताः ॥ ४८ ॥",
+      "anuvad_hi": "और उनसे बँधी सिरा, स्नायु, कण्डरा आदि—यह मध्यम रोगमार्ग है। उसमें स्थित [रोग]: यक्ष्मा, पक्षवध, अर्दित,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 48 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.49",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "दोषों के कर्म (लक्षण)",
+      "sanskrit": "मूर्धादिरोगाः संध्यस्थित्रिकशूलग्रहादयः ।\nस्रंसव्यासव्यधस्वापसादरुक्तोदभेदनम् ॥ ४९ ॥",
+      "anuvad_hi": "मूर्धा आदि के रोग, सन्धि-अस्थि-त्रिक में शूल, ग्रह आदि। [वात के कर्म:] स्रंस, व्यास, व्यध, स्वाप, साद, रुक्, तोद, भेदन,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 49 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.50",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "दोषों के कर्म (लक्षण)",
+      "sanskrit": "सङ्गाङ्गभङ्गसंकोचवर्तहर्षणतर्पणम् ।\nकम्पपारुष्यसौषिर्यशोषस्पन्दनवेष्टनम् ॥ ५० ॥",
+      "anuvad_hi": "सङ्ग, अङ्गभङ्ग, संकोच, वर्त, हर्षण, तर्षण [स्रोत-पाठ 'तर्पण'], कम्प, पारुष्य, सौषिर्य, शोष, स्पन्दन, वेष्टन,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 50 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.51",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "दोषों के कर्म (लक्षण)",
+      "sanskrit": "स्तम्भः कषायरसता वर्णः श्यावोऽरुणोऽपि वा ।\nकर्माणि वायोः पित्तस्य दाहरागोष्मपाकिताः ॥ ५१ ॥",
+      "anuvad_hi": "स्तम्भ, कषाय-रसता और श्याव या अरुण वर्ण—ये वायु के कर्म हैं। पित्त के [कर्म]: दाह, राग, ऊष्मा, पाकिता,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 51 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.52",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "दोषों के कर्म (लक्षण)",
+      "sanskrit": "स्वेदः क्लेदः स्रुतिः कोथः सदनं मूर्छनं मदः ।\nकटुकाम्लौ रसौ वर्णः पाण्डुरारुणवर्जितः ॥ ५२ ॥",
+      "anuvad_hi": "स्वेद, क्लेद, स्रुति (स्राव), कोथ, सदन, मूर्छन, मद, कटु और अम्ल रस, और पाण्डु तथा अरुण को छोड़कर [अन्य] वर्ण।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 52 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.53",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "दोषों के कर्म (लक्षण)",
+      "sanskrit": "श्लेष्मणः स्नेहकाठिन्यकण्डूशीतत्वगौरवम् ।\nबन्धोपलेपस्तैमित्यशोफापक्त्यतिनिद्रताः ॥ ५३ ॥",
+      "anuvad_hi": "श्लेष्मा के [कर्म]: स्नेह, काठिन्य, कण्डू, शीतत्व, गौरव, बन्ध, उपलेप, स्तैमित्य, शोफ, अपक्ति, अतिनिद्रा,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 53 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.54",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "दोषों के कर्म (लक्षण)",
+      "sanskrit": "वर्णः श्वेतो रसौ स्वादुलवणौ चिरकारिता ।\nइत्यशेषामयव्यापि यदुक्तं दोषलक्षणम् ॥ ५४ ॥",
+      "anuvad_hi": "श्वेत वर्ण, स्वादु और लवण रस, और चिरकारिता। इस प्रकार सब रोगों में व्याप्त जो दोष-लक्षण कहा गया है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 54 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.55",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "परीक्षा में अभ्यास",
+      "sanskrit": "दर्शनाद्यैरवहितस्तत्सम्यगुपलक्षयेत् ।\nव्याध्यवस्थाविभागज्ञः पश्यन्नार्तान्प्रतिक्षणम् ॥ ५५ ॥",
+      "anuvad_hi": "उसे दर्शन आदि [परीक्षाओं] से सावधान होकर सम्यक् लक्षित करे। व्याधि की अवस्थाओं के विभाग को जानने वाला, प्रतिक्षण आर्तों (रोगियों) को देखते हुए",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 55 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.56",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "परीक्षा में अभ्यास",
+      "sanskrit": "अभ्यासात्प्राप्यते दृष्टिः कर्मसिद्धिप्रकाशिनी ।\nरत्नादिसदसज्ज्ञानं न शास्त्रादेव जायते ॥ ५६ ॥",
+      "anuvad_hi": "अभ्यास से वह दृष्टि प्राप्त करता है जो कर्म-सिद्धि को प्रकाशित करती है; [जैसे] रत्न आदि के सत्-असत् (खरे-खोटे) का ज्ञान केवल शास्त्र से ही उत्पन्न नहीं होता।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 56 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.57",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "दृष्टापचारजः कश्चित्कश्चित्पूर्वापराधजः ।\nतत्संकराद्भवत्यन्यो व्याधिरेवं त्रिधा स्मृतः ॥ ५७ ॥",
+      "anuvad_hi": "कोई [व्याधि] दृष्ट अपचार (प्रत्यक्ष कुपथ्य) से उत्पन्न होती है, कोई पूर्व अपराध (पूर्वकर्म) से, और उनके संकर से अन्य; इस प्रकार व्याधि तीन प्रकार की कही गई है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 57 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.58",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "यथानिदानं दोषोत्थः कर्मजो हेतुभिर्विना ।\nमहारम्भोऽल्पके हेतावातङ्को दोषकर्मजः ॥ ५८ ॥",
+      "anuvad_hi": "जो निदान के अनुरूप हो वह दोषोत्थ (दोषज) है; जो हेतुओं के बिना हो वह कर्मज है; जो अल्प हेतु पर महान् आरम्भ वाला आतङ्क (रोग) हो वह दोषकर्मज है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 58 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.59",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "विपक्षशीलनात्पूर्वः कर्मजः कर्मसंक्षयात् ।\nगच्छत्युभयजन्मा तु दोषकर्मक्षयात्क्षयम् ॥ ५९ ॥",
+      "anuvad_hi": "पहला (दोषज) विपक्ष (विपरीत उपचार) के शीलन से, कर्मज कर्म के संक्षय से, और उभयज दोष व कर्म के क्षय से क्षय (शान्ति) को प्राप्त होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 59 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.60",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "द्विधा स्वपरतन्त्रत्वाद्व्याधयोऽन्त्याः पुनर्द्विधा ।\nपूर्वजाः पूर्वरूपाख्या जाताः पश्चादुपद्रवाः ॥ ६० ॥",
+      "anuvad_hi": "स्वतन्त्र और परतन्त्र होने से व्याधियाँ दो प्रकार की हैं; अन्तिम (परतन्त्र) पुनः दो प्रकार की—पहले होने वाली पूर्वरूप कहलाती हैं और बाद में होने वाली उपद्रव।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 60 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.61",
+      "label": "61",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "यथास्वजन्मोपशयाः स्वतन्त्राः स्पष्टलक्षणाः ।\nविपरीतास्ततोऽन्ये तु विद्यादेवं मलानपि ॥ ६१ ॥",
+      "anuvad_hi": "स्वतन्त्र [व्याधियाँ] अपने जन्म (निदान) और उपशय के अनुरूप तथा स्पष्ट लक्षण वाली होती हैं; अन्य (परतन्त्र) उनके विपरीत। इसी प्रकार मलों (दोषों) को भी जाने।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 61 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.62",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "तांल्लक्षयेदवहितो विकुर्वाणान्प्रतिज्वरम् ।\nतेषां प्रधानप्रशमे प्रशमोऽशाम्यतस्तथा ॥ ६२ ॥",
+      "anuvad_hi": "प्रत्येक ज्वर (रोग) में विकार उत्पन्न करते हुए उन्हें सावधान होकर लक्षित करे। उनमें प्रधान के प्रशमन से [परतन्त्र का भी] प्रशमन होता है; जो शान्त न हो उसकी",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 62 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.63",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "व्याधि-वर्गीकरण",
+      "sanskrit": "पश्चाच्चिकित्सेत्तूर्णं वा बलवन्तमुपद्रवम् ।\nव्याधिक्लिष्टशरीरस्य पीडाकरतरो हि सः ॥ ६३ ॥",
+      "anuvad_hi": "बाद में चिकित्सा करे, अथवा बलवान उपद्रव की तुरन्त [चिकित्सा करे], क्योंकि व्याधि से क्लिष्ट शरीर वाले के लिए वह अधिक पीड़ाकर होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 63 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.64",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "विकारनामाकुशलो न जिह्रीयात्कदाचन ।\nन हि सर्वविकाराणां नामतोऽस्ति ध्रुवा स्थितिः ॥ ६४ ॥",
+      "anuvad_hi": "विकार का नाम न जानने वाला [वैद्य] कभी लज्जित न हो, क्योंकि सब विकारों की नाम से ध्रुव (निश्चित) स्थिति नहीं है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 64 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.65",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "स एव कुपितो दोषः समुत्थानविशेषतः ।\nस्थानान्तराणि च प्राप्य विकारान्कुरुते बहून् ॥ ६५ ॥",
+      "anuvad_hi": "वही कुपित दोष समुत्थान (कारण) की विशेषता से और अन्य स्थानों को प्राप्त करके बहुत से विकार करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 65 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.66",
+      "label": "66",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "तस्माद्विकारप्रकृतीरधिष्ठानान्तराणि च ।\nबुद्ध्वा हेतुविशेषांश्च शीघ्रं कुर्यादुपक्रमम् ॥ ६६ ॥",
+      "anuvad_hi": "इसलिए विकार की प्रकृति (दोष), अधिष्ठान-भेद और हेतु-विशेषों को समझकर शीघ्र उपक्रम (चिकित्सा) करे।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 66 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.67",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "दूष्यं देशं बलं कालमनलं प्रकृतिं वयः ।\nसत्त्वं सात्म्यं तथाहारमवस्थाश्च पृथग्विधाः ॥ ६७ ॥",
+      "anuvad_hi": "दूष्य, देश, बल, काल, अनल (अग्नि), प्रकृति, वय, सत्त्व, सात्म्य, आहार और पृथक् प्रकार की अवस्थाएँ—",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 67 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "दूष्यं देशं बलं कालम् अनलं प्रकृतिं वयः । सत्त्वं सात्म्यं तथा आहारम् अवस्थाः च पृथक्-विधाः",
+      "anvaya_sa": "दूष्यं देशं बलं कालम् अनलं प्रकृतिं वयः सत्त्वं सात्म्यं तथा आहारं पृथग्विधाः अवस्थाः च (समीक्ष्य) …",
+      "shabdartha": [
+        {
+          "pada": "दूष्यम्",
+          "artha_hi": "दूषित होने वाले धातु-मल"
+        },
+        {
+          "pada": "देशम्",
+          "artha_hi": "भूमि-देश और देह"
+        },
+        {
+          "pada": "अनलम्",
+          "artha_hi": "अग्नि"
+        },
+        {
+          "pada": "प्रकृतिम्",
+          "artha_hi": "देह-प्रकृति"
+        },
+        {
+          "pada": "सत्त्वम्",
+          "artha_hi": "मनोबल"
+        },
+        {
+          "pada": "सात्म्यम्",
+          "artha_hi": "अभ्यस्त अनुकूलता"
+        },
+        {
+          "pada": "अवस्थाः",
+          "artha_hi": "रोग की अवस्थाएँ"
+        }
+      ],
+      "bhavartha_hi": "दूष्य, देश, बल, काल, अग्नि, प्रकृति, वय, सत्त्व, सात्म्य, आहार और अवस्थाओं की सूक्ष्म परीक्षा करके चिकित्सा करनी चाहिए।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "रोगी-परीक्षा के दस/ग्यारह भाव — चरक के दशविध परीक्ष्य से तुलना; श्लो. ६८ का निष्कर्ष 'न स स्खलति जातुचित्' साथ लिखें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "यह सूची individualised treatment का शास्त्रीय रूप है—एक ही रोग में रोगी की अग्नि, बल, आयु, प्रकृति के अनुसार औषध-मात्रा व शोधन बदलता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.68",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "सूक्ष्मसूक्ष्माः समीक्ष्यैषां दोषौषधनिरूपणे ।\nयो वर्तते चिकित्सायां न स स्खलति जातु चित् ॥ ६८ ॥",
+      "anuvad_hi": "इनकी सूक्ष्म-से-सूक्ष्म समीक्षा करके दोष और औषध के निरूपण में जो चिकित्सा करता है, वह कभी स्खलित (चूकता) नहीं होता।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 68 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.69",
+      "label": "69",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "गुर्वल्पव्याधिसंस्थानं सत्त्वदेहबलाबलात् ।\nदृश्यतेऽप्यन्यथाकारं तस्मिन्नवहितो भवेत् ॥ ६९ ॥",
+      "anuvad_hi": "सत्त्व और देह के बलाबल के कारण गुरु या अल्प व्याधि का संस्थान (रूप) अन्यथा (उलटा) भी दिखाई देता है; उसमें सावधान रहे।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 69 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.70",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "गुरुं लघुमिति व्याधिं कल्पयंस्तु भिषग्ब्रुवः ।\nअल्पदोषाकलनया पथ्ये विप्रतिपद्यते ॥ ७० ॥",
+      "anuvad_hi": "गुरु व्याधि को लघु समझने वाला भिषग्ब्रुव (नाममात्र का वैद्य) अल्प दोष के आकलन से पथ्य (उपचार) में भूल करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 70 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.71",
+      "label": "71",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "ततोऽल्पमल्पवीर्यं वा गुरुव्याधौ प्रयोजितम् ।\nउदीरयेत्तरां रोगान्संशोधनमयोगतः ॥ ७१ ॥",
+      "anuvad_hi": "तब गुरु व्याधि में प्रयोग किया गया अल्प या अल्पवीर्य [औषध] रोगों को और अधिक उभार देता है; [वैसे ही] संशोधन अयोग से [दोषों को उभारता है]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 71 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.72",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "शोधनं त्वतियोगेन विपरीतं विपर्यये ।\nक्षिणुयान्न मलानेव केवलं वपुरस्यति ॥ ७२ ॥",
+      "anuvad_hi": "और विपर्यय में (लघु को गुरु समझने पर) अतियोग से शोधन केवल मलों का ही क्षय नहीं करता, शरीर को भी नष्ट कर देता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 72 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.73",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "चिकित्सा-विवेक",
+      "sanskrit": "अतोऽभियुक्तः सततं सर्वमालोच्य सर्वथा ।\nतथा युञ्जीत भैषज्यमारोग्याय यथा ध्रुवम् ॥ ७३ ॥",
+      "anuvad_hi": "इसलिए सदा अभियुक्त (सावधान) होकर, सब प्रकार से सबका आलोचन करके भैषज्य का प्रयोग ऐसा करे कि आरोग्य ध्रुव (निश्चित) हो।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 73 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.74",
+      "label": "74",
+      "kind": "verse",
+      "section_hi": "दोष-भेदों की संख्या",
+      "sanskrit": "वक्ष्यन्तेऽतः परं दोषा वृद्धिक्षयविभेदतः ।\nपृथक्त्रीन्विद्धि संसर्गस्त्रिधा तत्र तु तान्नव ॥ ७४ ॥",
+      "anuvad_hi": "इसके बाद वृद्धि-क्षय के भेद से दोष कहे जाएँगे। पृथक् [वृद्धि के] तीन जानो; संसर्ग तीन प्रकार का है, उनमें वे नौ होते हैं—",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 74 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.75",
+      "label": "75",
+      "kind": "verse",
+      "section_hi": "दोष-भेदों की संख्या",
+      "sanskrit": "त्रीनेव समया वृद्ध्या षडेकस्यातिशायने ।\nत्रयोदश समस्तेषु षड्द्व्येकातिशयेन तु ॥ ७५ ॥",
+      "anuvad_hi": "समान वृद्धि से तीन ही, और एक की अधिकता से छह। समस्त (तीनों के संसर्ग, सन्निपात) में तेरह—दो-एक की अधिकता से छह,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 75 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.76",
+      "label": "76",
+      "kind": "verse",
+      "section_hi": "दोष-भेदों की संख्या",
+      "sanskrit": "एकं तुल्याधिकैः षट्च तारतम्यविकल्पनात् ।\nपञ्चविंशतिमित्येवं वृद्धैः क्षीणैश्च तावतः ॥ ७६ ॥",
+      "anuvad_hi": "तुल्य-अधिक से एक, और तारतम्य की विकल्पना से छह। इस प्रकार वृद्ध [दोषों] से पच्चीस, और क्षीणों से भी उतने ही।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 76 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.77",
+      "label": "77",
+      "kind": "verse",
+      "section_hi": "दोष-भेदों की संख्या",
+      "sanskrit": "एकैकवृद्धिसमताक्षयैः षट्ते पुनश्च षट् ।\nएकक्षयद्वन्द्ववृद्ध्या सविपर्यययापि ते ॥ ७७ ॥",
+      "anuvad_hi": "एक-एक की वृद्धि, समता और क्षय से छह, और पुनः छह—एक के क्षय और दो की वृद्धि से तथा उसके विपर्यय से भी—",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 77 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.78",
+      "label": "78",
+      "kind": "half_verse",
+      "section_hi": "दोष-भेदों की संख्या",
+      "sanskrit": "भेदा द्विषष्टिर्निर्दिष्टास्त्रिषष्टिः स्वास्थ्यकारणम् ॥ ७८ ॥",
+      "anuvad_hi": "[इस प्रकार] बासठ भेद बताए गए हैं; तिरसठवाँ [दोष-साम्य] स्वास्थ्य का कारण है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 78 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "भेदाः द्वि-षष्टिः निर्दिष्टाः त्रि-षष्टिः स्वास्थ्य-कारणम्",
+      "anvaya_sa": "(दोषाणां) द्विषष्टिः भेदाः निर्दिष्टाः; त्रिषष्टिः (समता) स्वास्थ्यकारणम्।",
+      "shabdartha": [
+        {
+          "pada": "द्विषष्टिः",
+          "artha_hi": "बासठ"
+        },
+        {
+          "pada": "निर्दिष्टाः",
+          "artha_hi": "बताए गए"
+        },
+        {
+          "pada": "त्रिषष्टिः",
+          "artha_hi": "तिरसठवाँ"
+        },
+        {
+          "pada": "स्वास्थ्यकारणम्",
+          "artha_hi": "स्वास्थ्य का कारण"
+        }
+      ],
+      "bhavartha_hi": "वृद्धि-क्षय से दोषों के ६२ भेद रोगकारक हैं; ६३वाँ (त्रिदोष-साम्य) स्वास्थ्य का कारण है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "६२ = २५ (वृद्धि) + २५ (क्षय) + १२ (वृद्धि-क्षय मिश्र) — गणना श्लो. ७४-७७ से; PYQ में 'दोषभेद कितने' का उत्तर।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "दोष-भेद-गणना का उद्देश्य यह दिखाना है कि दोषों की मिश्र अवस्थाएँ अनेक हैं, इसलिए चिकित्सा हर रोगी में वृद्धि/क्षय के सटीक निर्णय पर आधारित हो।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.12.78-half",
+      "label": "78-1/2",
+      "kind": "verse",
+      "section_hi": "दोष-भेदों की संख्या",
+      "sanskrit": "संसर्गाद्रसरुधिरादिभिस्तथैषां\nदोषांस्तु क्षयसमताविवृद्धिभेदैः\nआनन्त्यं तरतमयोगतश्च यातान्\nजानीयादवहितमानसो यथास्वम् ॥ ७८½ ॥",
+      "anuvad_hi": "इसी प्रकार रस, रुधिर आदि के संसर्ग से तथा क्षय, समता और विवृद्धि के भेदों और तर-तम योग से अनन्तता को प्राप्त इन दोषों को सावधान-चित्त होकर यथास्व जाने।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 12, श्लोक 78-1/2 (Sanskrit Wikisource rev. 70945; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70945_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    }
+  ]
+}

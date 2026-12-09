@@ -7,14 +7,20 @@
  *  5. cross references resolve (units → verses, questions → verses/units/content,
  *     curriculum links, daily shloka set, chapter_ref, samhita_ref, provenance_path).
  *  6. src/generated/loaders.ts is up to date with the registry.
- *  7. Sanskrit/Hindi fields are non-empty; scraped web text and English-in-Hindi fields are errors.
+ *  7. Sanskrit/Hindi fields are non-empty; every MCQ has an explanation; scraped web text and English-in-Hindi fields are errors.
+ *  8. study-note images: every `![caption](/notes/img/name.svg)` line resolves to
+ *     apps/web/public/notes/img/name.svg and its PNG twin name.png (used by the mobile app);
+ *     any other line starting with `![` is an error (unsupported image syntax).
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  IMAGE_LINE_RE,
   Registry,
   SCHEMAS_BY_KIND,
+  imageSources,
+  pngTwin,
   linkedContentIds,
   verseTierIssues,
   type AnyContent,
@@ -24,6 +30,7 @@ import { renderLoaders } from "./generate-loaders";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
+const webPublic = join(root, "../../apps/web/public");
 const errors: string[] = [];
 const warnings: string[] = [];
 const err = (m: string) => errors.push(m);
@@ -68,6 +75,7 @@ const claim = (id: string, owner: string) => {
 };
 
 const loaded = new Map<string, AnyContent>();
+const noteReviewCounts: Record<string, number> = {};
 for (const e of registry.entries) {
   if (!existsSync(join(dataDir, e.path))) continue;
   const res = SCHEMAS_BY_KIND[e.kind].safeParse(read(e.path));
@@ -205,6 +213,8 @@ for (const [cid, doc] of loaded) {
       if (q.figure && !existsSync(join(root, "../../apps/web/public", q.figure.src))) err(`${q.question_id}: figure ${q.figure.src} missing in apps/web/public`);
       for (const c of q.correct_option_ids) if (!q.options.some((o) => o.option_id === c)) err(`${q.question_id}: correct option ${c} is not an option`);
       for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
+      // Every MCQ explains its keyed answer (Dec 2026: all 709 filled; new sets must ship with explanations).
+      if (!q.explanation_hi?.trim()) err(`${q.question_id}: no explanation — every MCQ needs explanation_hi justifying the keyed answer`);
     }
   }
   if (doc.kind === "flashcard_deck") {
@@ -232,6 +242,25 @@ for (const [cid, doc] of loaded) {
       else if (!ch.verses.some((v) => v.verse_id === it.verse_id && v.anuvad_hi)) err(`daily: ${it.verse_id} missing or has no anuvad`);
     }
   }
+  if (doc.kind === "study_note") {
+    // Review badge (audit C1): the field must be written explicitly, so a re-run note builder that drops it
+    // fails here instead of silently downgrading a checked note (re-run scripts/fixes/2026-12-note-review-status.py).
+    const reg = registry.entries.find((x) => x.content_id === cid);
+    const raw = reg ? (read(reg.path) as { review_status?: unknown }) : {};
+    if (raw.review_status === undefined) err(`${cid}: missing review_status — run scripts/fixes/2026-12-note-review-status.py`);
+    noteReviewCounts[doc.review_status] = (noteReviewCounts[doc.review_status] ?? 0) + 1;
+    if (doc.review_status === "expert_reviewed") {
+      if (!doc.reviewed_by) err(`${cid}: expert_reviewed needs reviewed_by`);
+      if (/expert review pending|review pending/i.test(doc.body_md)) err(`${cid}: expert_reviewed but the note still says "expert review pending"`);
+    }
+    if (doc.review_status === "source_checked" && (/No shloka is quoted/i.test(doc.body_md) || !/SHLOKA|श्लोक/.test(doc.body_md)))
+      err(`${cid}: source_checked but the note quotes no shloka`);
+    for (const line of doc.body_md.split("\n"))
+      if (line.trim().startsWith("![") && !IMAGE_LINE_RE.test(line))
+        err(`${cid}: unsupported image line "${line.trim().slice(0, 80)}" — use ![caption](/notes/img/<name>.svg) on its own line`);
+    for (const src of imageSources(doc.body_md))
+      for (const f of [src, pngTwin(src)]) if (!existsSync(join(webPublic, f))) err(`${cid}: image ${f} not found in apps/web/public`);
+  }
   if (doc.kind === "study_module" || doc.kind === "study_note") for (const id of Object.values(doc.related ?? {})) if (!ids.has(id)) err(`${cid}: related ${id} unknown`);
 }
 
@@ -243,6 +272,7 @@ if (!existsSync(loadersPath) || readFileSync(loadersPath, "utf8") !== expectedLo
 const counts = registry.entries.reduce<Record<string, number>>((a, e) => ((a[e.kind] = (a[e.kind] ?? 0) + 1), a), {});
 console.log(`registry: ${registry.entries.length} entries`, counts);
 console.log(`ids checked: ${globalIds.size}`);
+console.log("study notes by review_status:", noteReviewCounts);
 for (const w of warnings) console.warn(`warning: ${w}`);
 if (errors.length) {
   for (const e of errors.slice(0, 100)) console.error(`error: ${e}`);

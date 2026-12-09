@@ -23,7 +23,6 @@
       "role": "publisher"
     }
   ],
-  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 15 October 2022 (Shift 1). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 26 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, question or options cut short in extraction, garbled Devanagari quote (Sanskrit text in the question did not extract), Hindi text mixed into the English question, question or options not cleanly extracted).",
   "paper": {
     "exam": "AIAPGET",
     "year": 2022,
@@ -38,6 +37,7 @@
     "attribution": "Question paper published by NTA; answers from NTA final answer key",
     "answer_key": "final"
   },
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 15 October 2022 (Shift 1). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 26 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, question or options cut short in extraction, garbled Devanagari quote (Sanskrit text in the question did not extract), Hindi text mixed into the English question, question or options not cleanly extracted). Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
   "questions": [
     {
       "question_id": "aiapget.2022.ayurveda.02.q064",
@@ -63,9 +63,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Vagbhata: “कुकूणकः शिशोरेव दन्तोत्पत्तिनिमित्तजः” — he links कुकूणक with teething (अ. हृ. उ. ८). Sushruta attributes it to vitiated breast milk (क्षीरदोष) (सु. उ. १९), so Statement II is false.",
+      "points": 1,
       "source_question_id": "64",
-      "source_number": 64,
-      "points": 1
+      "source_number": 64
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q065",
@@ -91,9 +92,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "NTA keys अरिकिलिका, a disease Kashyapa describes in children, as the one he treats with क्षारसूत्र (Kashyapa Samhita, खिल स्थान).",
+      "points": 1,
       "source_question_id": "65",
-      "source_number": 65,
-      "points": 1
+      "source_number": 65
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q066",
@@ -119,9 +121,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "उपवेशन संस्कार is done in the sixth month, and the child is not kept seated for long because the spine and hips are still weak and fatigue can bring on illness. NTA keys R as the correct explanation of A.",
+      "points": 1,
       "source_question_id": "66",
-      "source_number": 66,
-      "points": 1
+      "source_number": 66
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q068",
@@ -147,9 +150,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Sushruta: dirt collecting on the scrotum of a person who does not bathe or cleanse causes itching and oozing — वृषणकच्छू, due to श्लेष्मा and रक्त (सु. नि. १३, क्षुद्र रोग).",
+      "points": 1,
       "source_question_id": "68",
-      "source_number": 68,
-      "points": 1
+      "source_number": 68
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q069",
@@ -175,9 +179,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Ayurveda starts other food (अन्नप्राशन) around the sixth month, when teeth begin to erupt, so Statement I is true. Waiting until one year is not the classical rule, so Statement II is false.",
+      "points": 1,
       "source_question_id": "69",
-      "source_number": 69,
-      "points": 1
+      "source_number": 69
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q072",
@@ -203,9 +208,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "When वायु is covered by पुरीष, Charaka treats it as उदावर्त — with उदावर्तहर measures that move stool and वात downwards (च. चि. २८, आवरण).",
+      "points": 1,
       "source_question_id": "72",
-      "source_number": 72,
-      "points": 1
+      "source_number": 72
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q075",
@@ -231,9 +237,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Statement I is false: रक्तमोक्षण is not contraindicated in अवबाहुक. Statement II is true: रक्तमोक्षण is the treatment when रक्त is involved in the disease (Sushruta).",
+      "points": 1,
       "source_question_id": "75",
-      "source_number": 75,
-      "points": 1
+      "source_number": 75
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q076",
@@ -259,9 +266,13 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Vagbhata: “ताम्बूलं क्षतपित्तास्ररूक्षोत्कुपितचक्षुषाम्। विषमूर्च्छामदार्तानामपथ्यं शोषिणामपि” — ताम्बूल is unsuitable in मूर्च्छा, poisoning, मद, wasting and रक्तपित्त (अ. हृ. सू. २/७).",
+      "refs": [
+        "ashtanga.hridaya.sutra.02.7"
+      ],
+      "points": 1,
       "source_question_id": "76",
-      "source_number": 76,
-      "points": 1
+      "source_number": 76
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q077",
@@ -287,9 +298,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta's sixth layer of skin, रोहिणी, is the seat of ग्रन्थि, अपची, अर्बुद, श्लीपद and गलगण्ड (सु. शा. ४).",
+      "points": 1,
       "source_question_id": "77",
-      "source_number": 77,
-      "points": 1
+      "source_number": 77
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q081",
@@ -315,9 +327,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Vagbhata: in हनुस्रंस the jaw drops loose, so chewing and speaking become difficult (कृच्छ्राच्चर्वणभाषणम्) (अ. हृ. नि. १५, वातव्याधि).",
+      "points": 1,
       "source_question_id": "81",
-      "source_number": 81,
-      "points": 1
+      "source_number": 81
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q083",
@@ -343,9 +356,13 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Sharangadhara: “…कासश्वासप्रतिश्यायस्वरभङ्गाञ्जयेत्ततः” — बिभीतक पुटपाक treats कास, श्वास, प्रतिश्याय and स्वरभङ्ग (शा. म. १/३७). राजयक्ष्मा is not named.",
+      "refs": [
+        "sarangadhara.madhyama.01.37"
+      ],
+      "points": 1,
       "source_question_id": "83",
-      "source_number": 83,
-      "points": 1
+      "source_number": 83
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q084",
@@ -371,9 +388,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Vagbhata sets the उत्तरबस्ति sneha dose for men at one शुक्ति (अ. हृ. सू. १९), as keyed by NTA.",
+      "points": 1,
       "source_question_id": "84",
-      "source_number": 84,
-      "points": 1
+      "source_number": 84
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q087",
@@ -399,9 +417,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "After शोधन, when कफ and पित्त are only slightly cleared (अल्पविशुद्धि), Charaka prescribes तर्पणादि क्रम instead of the full पेयादि क्रम (च. सि. १). Both statements are true, but quick nourishment is not why it suits slight cleansing.",
+      "points": 1,
       "source_question_id": "87",
-      "source_number": 87,
-      "points": 1
+      "source_number": 87
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q089",
@@ -427,9 +446,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta's युक्तरथ बस्ति is made with एरण्डमूल क्वाथ (सु. चि. ३८); it can be given even to people travelling (on a chariot), hence the name.",
+      "points": 1,
       "source_question_id": "89",
-      "source_number": 89,
-      "points": 1
+      "source_number": 89
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q090",
@@ -455,9 +475,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka calls the largest dose of sneha (उत्तम मात्रा, digested in a day and night) the one that draws out दोष — दोषानुकर्षिणी (च. सू. १३).",
+      "points": 1,
       "source_question_id": "90",
-      "source_number": 90,
-      "points": 1
+      "source_number": 90
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q093",
@@ -483,9 +504,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta: burns reaching सिरा and स्नायु leave a black, raised wound and stop the discharge — “कृष्णोन्नतव्रणता स्रावसन्निरोधश्च” (सु. सू. १२).",
+      "points": 1,
       "source_question_id": "93",
-      "source_number": 93,
-      "points": 1
+      "source_number": 93
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q095",
@@ -511,9 +533,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "A pelvic appendix gives atypical signs (diarrhoea, urinary symptoms, little guarding), so diagnosis is late, and when it perforates pus collects in the pelvis. NTA keys it as the most dangerous position.",
+      "points": 1,
       "source_question_id": "95",
-      "source_number": 95,
-      "points": 1
+      "source_number": 95
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q096",
@@ -539,9 +562,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Carcinoma of the rectum causes 'spurious morning diarrhoea': the patient passes blood and mucus with a sense of incomplete evacuation on waking (Bailey & Love).",
+      "points": 1,
       "source_question_id": "96",
-      "source_number": 96,
-      "points": 1
+      "source_number": 96
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q097",
@@ -567,9 +591,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Sushruta lists wounds on mobile joints (चलसन्धिव्यपाश्रित) among those to be sutured. Wounds from क्षार, fire or poison, wounds with air escaping and wounds with a retained shalya or blood inside are not sutured (सु. सू. २५).",
+      "points": 1,
       "source_question_id": "97",
-      "source_number": 97,
-      "points": 1
+      "source_number": 97
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q099",
@@ -595,9 +620,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Before सिरावेध Sushruta has the patient oiled, sweated and given यवागू suited to the दोष (सु. शा. ८).",
+      "points": 1,
       "source_question_id": "99",
-      "source_number": 99,
-      "points": 1
+      "source_number": 99
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q100",
@@ -623,9 +649,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Sushruta: “मण्डलाग्रकरपत्रे स्यातां छेदने लेखने तथा” — the मण्डलाग्र is used for लेखन (and छेदन) (सु. सू. ८).",
+      "points": 1,
       "source_question_id": "100",
-      "source_number": 100,
-      "points": 1
+      "source_number": 100
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q101",
@@ -651,9 +678,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta: blood vitiated by कफ looks like red-ochre water (गैरिकोदकप्रतिकाश), is unctuous, cool, thick and slimy, and clots slowly (सु. सू. १४).",
+      "points": 1,
       "source_question_id": "101",
-      "source_number": 101,
-      "points": 1
+      "source_number": 101
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q102",
@@ -679,9 +707,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "For कृमिदन्त Vagbhata advises burning the cavity with a heated शलाका (अ. हृ. उ. २२). Burning kills the existing कृमि and stops further spread, so R explains A.",
+      "points": 1,
       "source_question_id": "102",
-      "source_number": 102,
-      "points": 1
+      "source_number": 102
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q104",
@@ -707,9 +736,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta: when तिमिर reaches the stage of राग, सिरावेध is not to be done; leech application is not barred there (सु. उ. १७). So Statement I is true and II false.",
+      "points": 1,
       "source_question_id": "104",
-      "source_number": 104,
-      "points": 1
+      "source_number": 104
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q107",
@@ -735,9 +765,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "For सशोफ and अशोफ अक्षिपाक Sushruta advises स्नेहन, स्वेदन, सिरावेध, सेक, आश्च्योतन and अञ्जन (सु. उ. ९); बस्ति is not part of it.",
+      "points": 1,
       "source_question_id": "107",
-      "source_number": 107,
-      "points": 1
+      "source_number": 107
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q108",
@@ -763,9 +794,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Both definitions are standard (Khurana, Comprehensive Ophthalmology): in emmetropia parallel rays focus on the retina with accommodation at rest; in ametropia they focus in front of or behind it.",
+      "points": 1,
       "source_question_id": "108",
-      "source_number": 108,
-      "points": 1
+      "source_number": 108
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q112",
@@ -791,9 +823,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "IMRAD is the standard structure of a research article: Introduction, Methods, Results and Discussion.",
+      "points": 1,
       "source_question_id": "112",
-      "source_number": 112,
-      "points": 1
+      "source_number": 112
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q113",
@@ -819,9 +852,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka's सर्वतन्त्र सिद्धान्त, accepted by every school, is that causes of disease exist, diseases exist, and remedies for curable diseases exist (च. वि. ८).",
+      "points": 1,
       "source_question_id": "113",
-      "source_number": 113,
-      "points": 1
+      "source_number": 113
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q114",
@@ -847,9 +881,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Quota sampling is non-probability: units are chosen by the investigator until a quota is filled. Systematic, stratified and cluster sampling are probability methods.",
+      "points": 1,
       "source_question_id": "114",
-      "source_number": 114,
-      "points": 1
+      "source_number": 114
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q115",
@@ -875,9 +910,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "The t-test compares two means in small samples, and its conditions are random samples, quantitative data, a normally distributed variable and a sample under 30. NTA keys R as the explanation of A.",
+      "points": 1,
       "source_question_id": "115",
-      "source_number": 115,
-      "points": 1
+      "source_number": 115
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q116",
@@ -903,9 +939,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "AYUSH-64, a polyherbal formulation first developed for malaria, was developed by the Central Council for Research in Ayurvedic Sciences (CCRAS).",
+      "points": 1,
       "source_question_id": "116",
-      "source_number": 116,
-      "points": 1
+      "source_number": 116
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q117",
@@ -931,9 +968,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Aarogya Setu is the Government of India's COVID-19 contact-tracing app built by the National Informatics Centre under MeitY, not a Ministry of Ayush app. Y-Break, Ayush Sanjivani and Namaste Yoga are Ayush apps.",
+      "points": 1,
       "source_question_id": "117",
-      "source_number": 117,
-      "points": 1
+      "source_number": 117
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q118",
@@ -959,9 +997,10 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Sarbananda Sonowal became the first Cabinet Minister of Ayush in July 2021. Shripad Naik earlier held the ministry as Minister of State (Independent Charge).",
+      "points": 1,
       "source_question_id": "118",
-      "source_number": 118,
-      "points": 1
+      "source_number": 118
     },
     {
       "question_id": "aiapget.2022.ayurveda.02.q119",
@@ -987,9 +1026,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "NCISM was set up under the National Commission for Indian System of Medicine Act, 2020, which replaced the CCIM. The commission itself was notified in 2021, so this key is on the review list.",
+      "points": 1,
       "source_question_id": "119",
-      "source_number": 119,
-      "points": 1
+      "source_number": 119
     }
   ]
 }

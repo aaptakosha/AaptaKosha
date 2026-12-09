@@ -1,9 +1,10 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
-import { buildReaderGroups, readingPercent, recordProgress, siblingChapters, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
+import { buildReaderGroups, chapterReviewSummary, readingPercent, recordProgress, adjacentChapters, showVerseBadge, verseReview, verseReviewBadgeFor, type VerseReview, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, H1, Loading, Notice, P, Pill, Sanskrit, s } from "../../src/components/ui";
+import { ReviewBadge } from "../../src/components/review-badge";
 import { VerseActions } from "../../src/components/verse-actions";
 import { useApp } from "../../src/providers";
 import { colors, samhitaAccent } from "../../src/theme";
@@ -41,17 +42,20 @@ function Collapsible({ title, children }: { title: string; children: React.React
   );
 }
 
-function VerseCard({ v, chapterId }: { v: Verse; chapterId: string }) {
+function VerseCard({ v, chapterId, summary }: { v: Verse; chapterId: string; summary: { review: VerseReview; count: number }[] }) {
   const { t } = useApp();
+  // The chapter head shows per-state counts; a verse repeats only what differs from the majority (and doubtful readings).
+  const r = verseReview(v);
+  const review = r && showVerseBadge(r, summary) ? verseReviewBadgeFor(r) : undefined;
   return (
     <Card style={[st.verse, v.kind === "editorial" && { borderStyle: "dashed" }]}>
       <View style={st.verseHead}>
         <Text style={st.label}>{v.label || "•"}</Text>
         {v.section_hi ? <Text style={[s.small, s.muted]}>{v.section_hi}</Text> : null}
         {v.recitation ? <Pill text={t("recitation")} /> : null}
-        {v.quality_flags?.length ? <Pill warn text="⚠ source check" /> : null}
+        {v.quality_flags?.some((f) => !f.startsWith("reading_doubtful")) && r !== "doubtful" ? <Pill warn text="⚠ source check" /> : null}
         {v.tier === "important" ? <Pill text="★ महत्त्वपूर्ण" /> : null}
-        {v.verification_status?.startsWith("ai_drafted") ? <Pill text="AI-drafted" /> : null}
+        {review ? <ReviewBadge badge={review} /> : null}
       </View>
       {/* Study order: श्लोक → हिन्दी अनुवाद → व्याख्या → टीका */}
       <Sanskrit>{v.sanskrit}</Sanskrit>
@@ -81,6 +85,7 @@ export default function Reader() {
   const { t, update } = useApp();
   const { doc: ch, error } = useContent(id, "samhita_chapter");
   const rows = useMemo(() => (ch ? rowsOf(ch) : []), [ch]);
+  const review = useMemo(() => (ch ? chapterReviewSummary(ch.verses) : []), [ch]);
   const listRef = useRef<FlatList<Row>>(null);
   const furthest = useRef(-1);
   const scrolled = useRef(false);
@@ -110,7 +115,7 @@ export default function Reader() {
   const target = verse ? rows.findIndex((r) => r.type === "verse" && (r.verse.verse_id === verse || r.verse.legacy_id === verse)) : -1;
 
   const accent = samhitaAccent(ch.text_id);
-  const { prev, next } = siblingChapters(ch.content_id, allChapters);
+  const { prev, next } = adjacentChapters(ch.content_id, allChapters);
   const open = (id: string) => router.replace({ pathname: "/samhita/[id]", params: { id } });
 
   return (
@@ -145,6 +150,7 @@ export default function Reader() {
                   <H1>{ch.title_hi}</H1>
                   {ch.title_en ? <P muted>{ch.title_en}</P> : null}
                   <P muted small>{ch.verses.length} {t("verses")} · {t(`completeness_${ch.completeness}`)}</P>
+                  {review.length ? <View style={st.reviewRow}>{review.map((r) => <ReviewBadge key={r.review} badge={verseReviewBadgeFor(r.review)} count={r.count} />)}</View> : null}
                   {ch.academic_only ? <Notice>{t("academic_disclaimer")}</Notice> : null}
                   {ch.units.length ? (
                     <Collapsible title={`${t("units")} (${ch.units.length})`}>
@@ -179,7 +185,7 @@ export default function Reader() {
                 </View>
               );
             case "verse":
-              return <VerseCard v={item.verse} chapterId={ch.content_id} />;
+              return <VerseCard v={item.verse} chapterId={ch.content_id} summary={review} />;
             case "block":
               return (
                 <View style={st.block}>
@@ -230,6 +236,7 @@ export default function Reader() {
 }
 
 const st = StyleSheet.create({
+  reviewRow: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
   verse: { gap: 4 },
   verseHead: { flexDirection: "row", gap: 8, alignItems: "center", flexWrap: "wrap" },
   label: { fontWeight: "700", color: colors.turmeric },

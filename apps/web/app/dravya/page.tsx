@@ -13,12 +13,13 @@ export default async function DravyaPage() {
       <h1><T k="dravya_title" /></h1>
       {sets.map((set) => (
         <section key={set.content_id} className="stack">
-          {set.review_status === "needs_expert_review" && (
-            <div className="notice">
-              <p><b>⚠ <T k="needs_review" /></b></p>
+          {/* One small page-level note instead of a badge on every card. */}
+          {(set.review_status === "needs_expert_review" || set.items.some((d) => d.review_status === "needs_expert_review")) && (
+            <details className="notice small">
+              <summary><T k="starter_note" /></summary>
               <p lang="hi">{set.disclaimer_hi}</p>
-              <p lang="en" className="small">{set.disclaimer_en}</p>
-            </div>
+              <p lang="en">{set.disclaimer_en}</p>
+            </details>
           )}
           <div className="dravya-grid">
             {set.items.map((d) => (
@@ -49,7 +50,6 @@ export default async function DravyaPage() {
                   <div><dt><T k="kalpa" /></dt><dd>{d.kalpa.join(", ")}</dd></div>
                 </dl>
                 <p className="muted small"><T k="source" />: {d.source}</p>
-                {d.review_status === "needs_expert_review" && <span className="pill warn"><T k="needs_review" /></span>}
                 <VerseActions contentId={set.content_id} verseId={`${set.content_id}.${d.dravya_id}`} label={d.name_sa} />
               </article>
             ))}

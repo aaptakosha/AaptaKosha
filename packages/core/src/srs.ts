@@ -4,7 +4,7 @@
  * Grades follow SM-2: 0–5, where < 3 is a failed recall. The UI exposes four
  * buttons that map to grades via REVIEW_BUTTONS.
  */
-import { addDaysToDate } from "./dates";
+import { addDaysToDate, dayKey } from "./dates";
 
 export type CardState = {
   card_id: string;
@@ -18,6 +18,11 @@ export type CardState = {
   /** ISO timestamp */
   due_at: string;
   last_reviewed_at?: string;
+  /**
+   * ISO timestamp of the card's first ever review (when it stopped being "new").
+   * Local only: used for the daily new-card cap, not synced to the server.
+   */
+  introduced_at?: string;
   updated_at: string;
 };
 
@@ -27,6 +32,8 @@ export const MIN_EASE = 1.3;
 export const DEFAULT_EASE = 2.5;
 /** Failed cards come back after this many minutes within the session. */
 export const RELEARN_MINUTES = 10;
+/** Default daily cap on new (never studied) cards. */
+export const DAILY_NEW_CARDS = 20;
 
 export const REVIEW_BUTTONS = [
   { key: "again", grade: 1 },
@@ -69,6 +76,8 @@ export function review(prev: CardState | undefined, cardId: string, grade: Grade
     due = addDaysToDate(now, interval);
   }
   const iso = now.toISOString();
+  // A card seen for the first time is "introduced" now; keep the original moment afterwards.
+  const introduced_at = prev ? prev.introduced_at : iso;
   return {
     card_id: cardId,
     ease,
@@ -77,6 +86,7 @@ export function review(prev: CardState | undefined, cardId: string, grade: Grade
     lapses,
     due_at: due.toISOString(),
     last_reviewed_at: iso,
+    ...(introduced_at ? { introduced_at } : {}),
     updated_at: iso,
   };
 }
@@ -91,26 +101,99 @@ export function isDue(state: CardState | undefined, now: Date = new Date()): boo
   return !state || new Date(state.due_at).getTime() <= now.getTime();
 }
 
-export type QueueOptions = { now?: Date; newLimit?: number; reviewLimit?: number };
+export type QueueOptions = {
+  now?: Date;
+  /** Daily cap on new cards: at most this many unseen cards are introduced per local calendar day. */
+  newLimit?: number;
+  reviewLimit?: number;
+};
+
+/**
+ * Was this card first studied on the same local calendar day as `now`?
+ * States synced from the server have no `introduced_at`; for those, a card whose
+ * only history is today's first review (no lapses, at most one success) counts.
+ */
+export function introducedOn(state: CardState | undefined, now: Date = new Date()): boolean {
+  if (!state) return false;
+  const today = dayKey(now);
+  if (state.introduced_at) return dayKey(new Date(state.introduced_at)) === today;
+  return (
+    !!state.last_reviewed_at &&
+    dayKey(new Date(state.last_reviewed_at)) === today &&
+    state.lapses === 0 &&
+    state.repetitions <= 1 &&
+    state.interval_days <= 1
+  );
+}
+
+/** How many cards were introduced (first reviewed) today, across every state given. */
+export function newCardsIntroducedToday(states: Readonly<Record<string, CardState | undefined>>, now: Date = new Date()): number {
+  let n = 0;
+  for (const s of Object.values(states)) if (introducedOn(s, now)) n++;
+  return n;
+}
+
+export type StudyQueue = {
+  /** Card ids in study order: due reviews first (most overdue first), then new cards. */
+  queue: string[];
+  /** Reviews due now (includes relearning cards whose short delay has passed). */
+  due: number;
+  /** New cards still allowed today under the daily cap. */
+  fresh: number;
+  /** New cards already introduced today (counted against the cap). */
+  introducedToday: number;
+};
+
+/**
+ * Today's study queue with counts. New cards are a daily cap: cards already
+ * introduced today (anywhere in `states`, all decks) use up `newLimit`.
+ */
+export function studyQueue(
+  cardIds: readonly string[],
+  states: Readonly<Record<string, CardState | undefined>>,
+  { now = new Date(), newLimit = DAILY_NEW_CARDS, reviewLimit = 200 }: QueueOptions = {},
+): StudyQueue {
+  const due: CardState[] = [];
+  const unseen: string[] = [];
+  for (const id of cardIds) {
+    const s = states[id];
+    if (!s) unseen.push(id);
+    else if (isDue(s, now)) due.push(s);
+  }
+  due.sort((a, b) => a.due_at.localeCompare(b.due_at));
+  const introducedToday = newCardsIntroducedToday(states, now);
+  const allowed = Math.max(0, newLimit - introducedToday);
+  const dueIds = due.slice(0, reviewLimit).map((s) => s.card_id);
+  const freshIds = unseen.slice(0, allowed);
+  return { queue: [...dueIds, ...freshIds], due: dueIds.length, fresh: freshIds.length, introducedToday };
+}
 
 /**
  * Build today's study queue: due review cards first (most overdue first),
- * then up to `newLimit` unseen cards in deck order.
+ * then unseen cards in deck order, up to what is left of today's `newLimit`.
  */
 export function buildQueue(
   cardIds: readonly string[],
   states: Readonly<Record<string, CardState | undefined>>,
-  { now = new Date(), newLimit = 20, reviewLimit = 200 }: QueueOptions = {},
+  options: QueueOptions = {},
 ): string[] {
-  const due: CardState[] = [];
-  const fresh: string[] = [];
+  return studyQueue(cardIds, states, options).queue;
+}
+
+/** When the next card not yet due will become due (e.g. a relearning card), if any. */
+export function nextDueAt(
+  cardIds: readonly string[],
+  states: Readonly<Record<string, CardState | undefined>>,
+  now: Date = new Date(),
+): Date | undefined {
+  let best: number | undefined;
   for (const id of cardIds) {
     const s = states[id];
-    if (!s) fresh.push(id);
-    else if (isDue(s, now)) due.push(s);
+    if (!s) continue;
+    const t = new Date(s.due_at).getTime();
+    if (t > now.getTime() && (best === undefined || t < best)) best = t;
   }
-  due.sort((a, b) => a.due_at.localeCompare(b.due_at));
-  return [...due.slice(0, reviewLimit).map((s) => s.card_id), ...fresh.slice(0, newLimit)];
+  return best === undefined ? undefined : new Date(best);
 }
 
 /** A card counts as "learned" once its interval reaches 21 days (common SRS convention). */

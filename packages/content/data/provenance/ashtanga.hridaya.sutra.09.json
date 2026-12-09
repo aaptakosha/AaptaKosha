@@ -1,0 +1,28 @@
+{
+  "content_id": "ashtanga.hridaya.sutra.09",
+  "built_by": "packages/content/scripts/fixes/2026-12-ah-su-09-12.py (8 Dec 2026)",
+  "sanskrit_witness": {
+    "name": "Sanskrit Wikisource",
+    "page": "https://sa.wikisource.org/wiki/अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः_९",
+    "revision": "70940",
+    "revision_timestamp": "2016-06-08T07:25:54Z",
+    "saved_copy": "scripts/fixes/sources/ashtanga.hridaya.sutra.09.sa-wikisource.json"
+  },
+  "cross_checks": [
+    {
+      "witness": "GRETIL Das & Emmerick",
+      "saved_copy": "scripts/fixes/sources/ashtanga.hridaya.sutra.09-12.gretil.txt",
+      "result": "identical verse text (ignoring hyphens/spaces); only GRETIL line-wrapping artefacts at 11.41dv and 12.78"
+    },
+    {
+      "witness": "e-Vāgbhaṭa (1939 Nirṇayasāgara)",
+      "saved_copy": "scripts/fixes/sources/ashtanga.hridaya.sutra.09-12.e-vagbhata.txt",
+      "result": "used for doubtful readings only; see review/content-review.md"
+    }
+  ],
+  "normalisation": "spacing only: hyphens removed, gaps after virama and before avagraha closed, virama + independent vowel written as matra; 12.62 'ताō̃' encoding artefact repaired to 'तांल्'",
+  "curriculum_comparison": "compared with data/curriculum/chapters/ncism.y1.ayug-sa1.ah-su-9.json (unsourced); differences in review/content-review.md",
+  "verse_count": 29,
+  "important_count": 8,
+  "editorial": "Hindi anuvad and study layers: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending"
+}

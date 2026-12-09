@@ -174,6 +174,8 @@ export async function pushUserData(client: SupabaseLike, userId: string, data: U
   for (const p of PARTS) {
     const rows = Object.values(data[p] as Record<string, { updated_at?: string; completed_at?: string }>)
       .filter((r) => !since || recordStamp(r) > since)
+      // introduced_at is local only (daily new-card cap); flashcard_reviews has no such column.
+      .map((r) => (p === "cards" ? Object.fromEntries(Object.entries(r).filter(([k]) => k !== "introduced_at")) : r))
       .map(nul);
     sent += rows.length;
     await upsert(client, p, rows);

@@ -1,0 +1,19 @@
+{
+  "content_id": "ashtanga.hridaya.sutra.06",
+  "build_script": "packages/content/scripts/fixes/2026-12-ah-su-06-08.py",
+  "editorial_data": "packages/content/scripts/fixes/ah_su6_data.py",
+  "source_snapshots": [
+    "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.06.sa-wikisource.json",
+    "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.06-08.gretil.txt",
+    "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.06-08.e-vagbhata.json"
+  ],
+  "sanskrit_policy": "verbatim from the primary witness; spacing-only normalisation plus the documented encoding repair",
+  "verse_count": {
+    "numbered": 172,
+    "supplementary": 14,
+    "entries": 186
+  },
+  "important_verses": 26,
+  "editorial_layers": "AaptaKosha editorial, AI-drafted Dec 2026, expert review pending",
+  "review_log": "packages/content/review/content-review.md"
+}

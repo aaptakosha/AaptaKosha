@@ -1,5 +1,15 @@
-import { parseMarkdown, type Span } from "@aaptakosha/core";
-import { Fragment } from "react";
+import { groupSections, isShlokaGlossLine, parseMarkdown, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
+import { Fragment, type ReactNode } from "react";
+import { NoteExpandAll } from "./note-expand-all";
+
+const CALLOUT_LABEL: Record<CalloutKind, { icon: string; label: string }> = {
+  shloka: { icon: "ॐ", label: "श्लोक" },
+  key: { icon: "★", label: "Key point" },
+  memory: { icon: "◆", label: "Memory aid" },
+  mistake: { icon: "⚠", label: "Common mistake" },
+  exam: { icon: "✎", label: "Exam" },
+  clinical: { icon: "✚", label: "Clinical" },
+};
 
 function Spans({ spans }: { spans: Span[] }) {
   return (
@@ -11,26 +21,73 @@ function Spans({ spans }: { spans: Span[] }) {
             {j < arr.length - 1 ? <br /> : null}
           </Fragment>
         ));
-        if (s.code) return <code key={i}>{s.text}</code>;
-        if (s.bold && s.italic) return <strong key={i}><em>{text}</em></strong>;
-        if (s.bold) return <strong key={i}>{text}</strong>;
-        if (s.italic) return <em key={i}>{text}</em>;
-        return <Fragment key={i}>{text}</Fragment>;
+        let node: ReactNode = text;
+        if (s.code) node = <code>{s.text}</code>;
+        else {
+          if (s.italic) node = <em>{node}</em>;
+          if (s.bold) node = <strong>{node}</strong>;
+        }
+        if (s.highlight) node = <mark className="md-mark">{node}</mark>;
+        return <Fragment key={i}>{node}</Fragment>;
       })}
     </>
   );
 }
 
-/** Renders a study note with the shared core Markdown parser (same output as the mobile app). */
+const LABEL_TEXT: Record<SectionLabel, string> = { must: "Must know", good: "Good to know" };
+
+function Label({ label }: { label?: SectionLabel }) {
+  return label ? <span className={`md-label md-label-${label}`}>{LABEL_TEXT[label]}</span> : null;
+}
+
+function headingTag(level: number) {
+  return (`h${Math.min(level + 1, 6)}`) as "h2";
+}
+
+/**
+ * Renders a study note with the shared core Markdown parser (same output as the mobile app).
+ * Notes with 3+ `## ` sections fold each section into a native <details> (first / "In one look" open),
+ * with an "Expand all" toggle; shorter notes render flat as before.
+ */
 export function Markdown({ source }: { source: string }) {
-  const blocks = parseMarkdown(source);
+  const layout = groupSections(parseMarkdown(source));
+  if (!layout.collapsible) return <div className="prose"><BlockList blocks={layout.head} /></div>;
   return (
     <div className="prose">
+      <BlockList blocks={layout.head} />
+      <NoteExpandAll />
+      {layout.sections.map((s, i) => {
+        const H = headingTag(s.heading.level);
+        return (
+          <details key={i} className="note-section" open={s.open}>
+            <summary><H><Spans spans={s.heading.spans} /></H><Label label={s.heading.label} /></summary>
+            <div className="note-section-body"><BlockList blocks={s.blocks} /></div>
+          </details>
+        );
+      })}
+    </div>
+  );
+}
+
+function Table({ b }: { b: TableBlock }) {
+  return (
+    <div className="table-wrap">
+      <table>
+        <thead><tr>{b.header.map((h, j) => <th key={j}><Spans spans={h} /></th>)}</tr></thead>
+        <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}><Spans spans={c} /></td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  );
+}
+
+function BlockList({ blocks }: { blocks: Block[] }) {
+  return (
+    <>
       {blocks.map((b, i) => {
         switch (b.type) {
           case "heading": {
-            const H = (`h${Math.min(b.level + 1, 6)}`) as "h2";
-            return <H key={i}><Spans spans={b.spans} /></H>;
+            const H = headingTag(b.level);
+            return <H key={i}><Spans spans={b.spans} />{b.label && <> <Label label={b.label} /></>}</H>;
           }
           case "paragraph":
             return <p key={i}><Spans spans={b.spans} /></p>;
@@ -39,22 +96,47 @@ export function Markdown({ source }: { source: string }) {
             return <L key={i}>{b.items.map((it, j) => <li key={j}><Spans spans={it} /></li>)}</L>;
           }
           case "quote":
-            return <blockquote key={i} className="sanskrit-quote">{b.lines.map((l, j) => <p key={j}><Spans spans={l} /></p>)}</blockquote>;
-          case "table":
             return (
-              <div key={i} className="table-wrap">
-                <table>
-                  <thead><tr>{b.header.map((h, j) => <th key={j}><Spans spans={h} /></th>)}</tr></thead>
-                  <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => <td key={k}><Spans spans={c} /></td>)}</tr>)}</tbody>
-                </table>
-              </div>
+              <blockquote key={i} className="sanskrit-quote">
+                {b.body
+                  ? b.body.map((x, j) => (x.type === "table" ? <Table key={j} b={x} /> : <p key={j}><Spans spans={x.spans} /></p>))
+                  : b.lines.map((l, j) => <p key={j}><Spans spans={l} /></p>)}
+              </blockquote>
             );
+          case "callout": {
+            const meta = CALLOUT_LABEL[b.kind];
+            const shloka = b.kind === "shloka";
+            return (
+              <aside key={i} className={`callout callout-${b.kind}`} role="note">
+                <div className="callout-head">
+                  <span className="callout-icon" aria-hidden="true">{meta.icon}</span>
+                  <span className="callout-label">{meta.label}</span>
+                  {b.title && <span className="callout-title"><Spans spans={b.title} /></span>}
+                </div>
+                {(b.body ?? b.lines.map((spans) => ({ type: "paragraph" as const, spans }))).map((x, j) => {
+                  if (x.type === "table") return <Table key={j} b={x} />;
+                  const verse = shloka && !isShlokaGlossLine(x.spans);
+                  return <p key={j} className={verse ? "callout-verse" : shloka ? "callout-gloss" : undefined} lang={verse ? "sa" : undefined}><Spans spans={x.spans} /></p>;
+                })}
+              </aside>
+            );
+          }
+          case "table":
+            return <Table key={i} b={b} />;
           case "code":
             return <pre key={i}><code>{b.text}</code></pre>;
+          case "image":
+            // Plain <img>: note infographics are static SVGs in public/notes/img/ (no optimisation needed).
+            return (
+              <figure key={i} className="note-figure">
+                <img src={b.src} alt={b.alt} loading="lazy" decoding="async" />
+                {b.alt && <figcaption>{b.alt}</figcaption>}
+              </figure>
+            );
           case "hr":
             return <hr key={i} />;
         }
       })}
-    </div>
+    </>
   );
 }

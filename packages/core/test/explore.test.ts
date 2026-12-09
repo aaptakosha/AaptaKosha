@@ -9,6 +9,8 @@ import {
   pickDailyQuestions,
   samhitaSthanas,
   siblingChapters,
+  adjacentChapters,
+  sthanaTitle,
   subjectPapers,
   todayActivities,
 } from "../src/explore";
@@ -100,6 +102,14 @@ describe("Samhita sthanas", () => {
   it("finds previous and next chapters in the same sthana", () => {
     expect(siblingChapters("c.su.1", chapters)).toEqual({ prev: undefined, next: chapters[0] });
     expect(siblingChapters("c.su.2", chapters).prev?.content_id).toBe("c.su.1");
+  });
+  it("walks chapters across khandas within the same text, in order", () => {
+    const sg = [ch("s.m.1", "sarangadhara", "madhyama", 1), ch("s.p.7", "sarangadhara", "purva", 7), ch("s.p.6", "sarangadhara", "purva", 6), ch("c", "charaka", "sutrasthana", 1)];
+    expect(adjacentChapters("s.p.7", sg)).toEqual({ prev: sg[2], next: sg[0] });
+    expect(adjacentChapters("s.m.1", sg).next).toBeUndefined();
+    expect(adjacentChapters("s.p.6", sg).prev).toBeUndefined();
+    expect(adjacentChapters("missing", sg)).toEqual({});
+    expect(sthanaTitle("sarangadhara", "madhyama")?.en).toBe("Madhyama Khanda");
   });
 });
 

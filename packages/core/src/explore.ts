@@ -205,6 +205,25 @@ export function samhitaSthanas(textId: string, chapters: readonly RegistryEntry[
   return out;
 }
 
+/**
+ * Previous / next chapter within the same text, in reading order: Sthanas in canonical order,
+ * chapters by number inside each (so Sharangadhara Purva 7 → Madhyama 1).
+ */
+export function adjacentChapters(chapterId: string, chapters: readonly RegistryEntry[]): { prev?: RegistryEntry; next?: RegistryEntry } {
+  const me = chapters.find((c) => c.content_id === chapterId);
+  if (!me?.text_id) return {};
+  const list = samhitaSthanas(me.text_id, chapters).flatMap((s) => s.chapters);
+  const i = list.findIndex((c) => c.content_id === chapterId);
+  if (i < 0) return {};
+  return { prev: i > 0 ? list[i - 1] : undefined, next: i < list.length - 1 ? list[i + 1] : undefined };
+}
+
+/** Sthana title for a chapter's section, from the canonical list (falls back to undefined). */
+export function sthanaTitle(textId: string | undefined, sectionId: string | undefined): Bi | undefined {
+  if (!textId || !sectionId) return undefined;
+  return SAMHITA_STHANAS[textId]?.find((d) => d.section_id === sectionId)?.title;
+}
+
 /** Previous / next chapter within the same Sthana (for reader navigation). */
 export function siblingChapters(chapterId: string, chapters: readonly RegistryEntry[]): { prev?: RegistryEntry; next?: RegistryEntry } {
   const me = chapters.find((c) => c.content_id === chapterId);

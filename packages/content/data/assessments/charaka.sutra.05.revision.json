@@ -10,6 +10,7 @@
   "curriculum_refs": [
     "AyUG-SA1"
   ],
+  "provenance_note": "Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
   "questions": [
     {
       "question_id": "charaka.sutra.05.revision.q01",
@@ -36,6 +37,7 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "“मात्राशी स्यात्। आहारमात्रा पुनरग्निबलापेक्षिणी” — eat in proper measure, and that measure depends on the strength of अग्नि (च. सू. ५/३).",
       "refs": [
         "charaka.sutra.05.003",
         "charaka.sutra.05.unit-01"
@@ -67,6 +69,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "“त्रिभागसौहित्यमर्धसौहित्यं वा गुरूणामुपदिश्यते” — heavy foods are taken to a third or half of fullness, and even light food not to excess (च. सू. ५/७).",
       "refs": [
         "charaka.sutra.05.007",
         "charaka.sutra.05.unit-01"
@@ -98,6 +101,7 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "“मात्रावद्ध्यशनमशितमनुपहत्य प्रकृतिं बलवर्णसुखायुषा योजयत्युपयोक्तारमवश्यम्” — food in proper quantity, without harming प्रकृति, surely gives strength, complexion, happiness and life (च. सू. ५/८).",
       "refs": [
         "charaka.sutra.05.008",
         "charaka.sutra.05.unit-01"
@@ -129,6 +133,7 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "“षष्टिकाञ्छालिमुद्गांश्च सैन्धवामलके यवान्। आन्तरीक्षं पयः सर्पिर्जाङ्गलं मधु चाभ्यसेत्” — these are for daily use (च. सू. ५/१२).",
       "refs": [
         "charaka.sutra.05.012",
         "charaka.sutra.05.unit-01"
@@ -160,6 +165,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "“सौवीरमञ्जनं नित्यं हितमक्ष्णोः प्रयोजयेत्” — सौवीर अञ्जन is used daily; रसाञ्जन only every 5th or 8th night for drainage (च. सू. ५/१५).",
       "refs": [
         "charaka.sutra.05.015",
         "charaka.sutra.05.unit-02"
@@ -191,6 +197,7 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "“विरेकदुर्बला दृष्टिरादित्यं प्राप्य सीदति” — sight weakened by the draining (तीक्ष्ण) अञ्जन suffers in sunlight, so it is not applied by day (च. सू. ५/१७).",
       "refs": [
         "charaka.sutra.05.017",
         "charaka.sutra.05.unit-02"
@@ -222,6 +229,7 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "“…पिष्ट्वा लिम्पेच्छरेषीकां तां वर्तिं यवसन्निभाम्” — the drugs are ground into a paste and smeared on a reed to make the barley-shaped धूमवर्ति (च. सू. ५/२३).",
       "refs": [
         "charaka.sutra.05.023",
         "charaka.sutra.05.unit-03"
@@ -253,9 +261,12 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Charaka describes प्रायोगिकी (routine) धूम (५/२५), स्नैहिकी (unctuous) धूम (५/२६) and धूम for मूर्धविरेचन (वैरेचनिक, ५/२७).",
       "refs": [
         "charaka.sutra.05.025",
-        "charaka.sutra.05.unit-03"
+        "charaka.sutra.05.unit-03",
+        "charaka.sutra.05.026",
+        "charaka.sutra.05.027"
       ],
       "points": 1
     },
@@ -284,6 +295,7 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "“प्रयोगपाने तस्याष्टौ कालाः संपरिकीर्तिताः” — eight times are named for routine smoking (च. सू. ५/३३).",
       "refs": [
         "charaka.sutra.05.033",
         "charaka.sutra.05.unit-04"
@@ -315,9 +327,9 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "“हृत्कण्ठेन्द्रियसंशुद्धिर्लघुत्वं शिरसः शमः” — clearing of heart, throat and senses, lightness of the head and calming of the दोष mark proper धूमपान (च. सू. ५/३७). The old ref (५/३८) is the next verse, on complications of excess.",
       "refs": [
-        "charaka.sutra.05.038",
-        "charaka.sutra.05.unit-04"
+        "charaka.sutra.05.037"
       ],
       "points": 1
     },
@@ -346,6 +358,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "“परं त्वतः प्रवक्ष्यामि धूमो येषां विगर्हितः” — from verse 41 the text lists who must not smoke, e.g. after विरेचन or बस्ति (च. सू. ५/४१ ff.).",
       "refs": [
         "charaka.sutra.05.041",
         "charaka.sutra.05.unit-05"
@@ -377,9 +390,11 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "The धूमनेत्र is measured in the user's own finger-widths: 24 अङ्गुल for विरेचन धूम (५/४९), 32 for स्नैहिक and 36 (one and a half) for प्रायोगिक (५/५०).",
       "refs": [
         "charaka.sutra.05.049",
-        "charaka.sutra.05.unit-05"
+        "charaka.sutra.05.unit-05",
+        "charaka.sutra.05.050"
       ],
       "points": 1
     },
@@ -408,6 +423,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "“यदा चोरश्च कण्ठश्च शिरश्च लघुतां व्रजेत्। कफश्च तनुतां प्राप्तः सुपीतं धूममादिशेत्” — lightness of chest, throat and head and thinned कफ show correct smoking (च. सू. ५/५२–५३).",
       "refs": [
         "charaka.sutra.05.052",
         "charaka.sutra.05.unit-05"
@@ -421,7 +437,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हेमन्त और शिशिर בלבד"
+          "text_hi": "हेमन्त और शिशिर मात्र"
         },
         {
           "option_id": "b",
@@ -439,6 +455,7 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "“प्रावृट्शरद्वसन्तेषु गतमेघे नभस्तले” — नस्य with अणु तैल is taken in प्रावृट्, शरद and वसन्त, when the sky is clear (च. सू. ५/५७).",
       "refs": [
         "charaka.sutra.05.057",
         "charaka.sutra.05.unit-06"
@@ -470,6 +487,7 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "“अस्य मात्रां प्रयुञ्जीत तैलस्यार्धपलोन्मिताम्” — the dose of अणु तैल is given in verse 68 (च. सू. ५/६८).",
       "refs": [
         "charaka.sutra.05.068",
         "charaka.sutra.05.unit-06"
@@ -501,6 +519,7 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "“निहन्ति गन्धं वैरस्यं जिह्वादन्तास्यजं मलम्” — the tooth-stick removes bad odour, distaste and dirt of tongue, teeth and mouth (च. सू. ५/७२).",
       "refs": [
         "charaka.sutra.05.072",
         "charaka.sutra.05.unit-07"
@@ -532,6 +551,7 @@
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "“जिह्वानिर्लेखनानि स्युरतीक्ष्णान्यनृजूनि च” — tongue scrapers should be blunt (अतीक्ष्ण) and curved (अनृजु), to remove the breath-blocking dirt at the root of the tongue (च. सू. ५/७५). Note: अनृजु means curved; the keyed option's gloss is on the review list.",
       "refs": [
         "charaka.sutra.05.075",
         "charaka.sutra.05.unit-07"
@@ -563,6 +583,7 @@
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Holding oil in the mouth (तैलगण्डूष) makes teeth firm: they do not ache, are not set on edge by sour food and can chew even hard food (च. सू. ५/८०).",
       "refs": [
         "charaka.sutra.05.080",
         "charaka.sutra.05.unit-07"
@@ -594,6 +615,7 @@
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "“शरीरमभ्यङ्गाद् दृढं सुत्वक् च जायते। प्रशान्तमारुताबाधं क्लेशव्यायामसंसहम्” — अभ्यङ्ग makes the body firm, the skin good and the body able to bear strain and exercise (च. सू. ५/८६).",
       "refs": [
         "charaka.sutra.05.086",
         "charaka.sutra.05.unit-08"
@@ -625,6 +647,7 @@
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "“खरत्वं स्तब्धता रौक्ष्यं श्रमः सुप्तिश्च पादयोः। सद्य एवोपशाम्यन्ति पादाभ्यङ्गनिषेवणात्” — the benefits of foot massage begin at verse 90 (च. सू. ५/९०–९२).",
       "refs": [
         "charaka.sutra.05.090",
         "charaka.sutra.05.unit-08"

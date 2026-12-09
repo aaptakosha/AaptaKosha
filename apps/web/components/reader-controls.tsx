@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
 import { DEFAULTS, LAYERS, READER_KEY, TINTS, type Layer, type Settings, type Tint } from "@/lib/reader-settings";
+import type { MessageKey } from "@aaptakosha/core";
 import { useLocale } from "./providers";
 
 /**
- * Sticky layer switcher (श्लोक | + अनुवाद | + व्याख्या | + टीका) and reading settings for the whole chapter.
+ * Sticky layer switcher (Shloka | + Translation | + Explanation | + Commentary, Hindi in Hindi mode) and reading settings for the whole chapter.
  * Settings live in localStorage and are applied as data attributes / CSS variables on #reader,
  * so the server-rendered chapter never re-renders.
  */
@@ -35,10 +36,10 @@ function apply(s: Settings) {
   el.style.setProperty("--reader-lh", String(s.lh));
 }
 
-const LAYER_LABEL: Record<Layer, string> = { shloka: "श्लोक", anuvad: "+ अनुवाद", vyakhya: "+ व्याख्या", tika: "+ टीका" };
+const LAYER_KEY = { shloka: "layer_shloka", anuvad: "layer_anuvad", vyakhya: "layer_vyakhya", tika: "layer_tika" } as const satisfies Record<Layer, MessageKey>;
 
 export function ReaderControls({ available }: { available: Record<Layer, boolean> }) {
-  const { locale } = useLocale();
+  const { locale, t } = useLocale();
   const hi = locale === "hi";
   const [s, setS] = useState<Settings>(DEFAULTS);
   const [loaded, setLoaded] = useState(false);
@@ -70,14 +71,14 @@ export function ReaderControls({ available }: { available: Record<Layer, boolean
           <button
             key={l}
             type="button"
-            lang="hi"
+            lang={locale}
             className={effective === l ? "seg-btn on" : "seg-btn"}
             aria-pressed={effective === l}
             disabled={!available[l]}
             title={!available[l] ? (hi ? "इस अध्याय में उपलब्ध नहीं" : "Not available in this chapter") : undefined}
             onClick={() => set({ layer: l })}
           >
-            {LAYER_LABEL[l]}
+            {t(LAYER_KEY[l])}
           </button>
         ))}
       </div>

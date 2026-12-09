@@ -1,0 +1,1064 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.hridaya.sutra.11",
+  "kind": "samhita_chapter",
+  "text_id": "ashtanga-hridaya",
+  "text_title_hi": "अष्टाङ्गहृदय",
+  "section_id": "sutrasthana",
+  "section_title_hi": "सूत्रस्थान",
+  "chapter_no": 11,
+  "title_hi": "दोषादिविज्ञानीय अध्याय",
+  "title_sa": "दोषादिविज्ञानीयाध्यायः",
+  "title_en": "Doṣādivijñānīya Adhyāya",
+  "completeness": "full",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "sources": [
+    {
+      "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः ११ (rev. 70943)",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=70943",
+      "role": "Sanskrit text (primary witness)"
+    },
+    {
+      "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+      "role": "cross-check witness"
+    },
+    {
+      "name": "e-Vāgbhaṭa — 1939 Nirṇayasāgara edition with Sarvāṅgasundarī and Āyurvedarasāyana",
+      "url": "https://sushrutaproject.github.io/eTexts/eHrdaya/sutrasthana/",
+      "role": "second witness for doubtful readings only"
+    }
+  ],
+  "editorial_notes": [
+    "Sanskrit verbatim from Sanskrit Wikisource rev. 70943 (Das–Emmerick text with hyphenated compounds); only spacing closed up (hyphens, split sandhi, virama + vowel written as matra). Cross-checked verse by verse against GRETIL (Das & Emmerick): no textual difference. Doubtful readings are flagged and listed in content-review.md with the 1939 Nirṇayasāgara (e-Vāgbhaṭa) reading.",
+    "Verse numbers follow the witness. Verses labelled like 26+1 or 39.1+1 are extra verses of the Das–Emmerick text that are absent from the 1939 Nirṇayasāgara edition; they are kept, marked 'supplementary'. The adhyāya-opening prose line and colophon are not in the witness and are not added.",
+    "Hindi अनुवाद, units, tiers, पदच्छेद/अन्वय/शब्दार्थ/भावार्थ, अध्ययन-टिप्पणी and 🩺 clinical notes: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Translator's additions are in [square brackets]. Sarvāṅgasundarī/Āyurvedarasāyana translation for unimportant verses is not yet added."
+  ],
+  "units": [
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-01",
+      "title_hi": "देह-मूल और प्राकृत दोष-कर्म",
+      "summary_hi": "दोष-धातु-मल देह के मूल; अविकृत वात, पित्त, कफ के कर्म।",
+      "range": "1–3",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.01",
+        "ashtanga.hridaya.sutra.11.02",
+        "ashtanga.hridaya.sutra.11.03"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-02",
+      "title_hi": "धातु और मल के कर्म",
+      "summary_hi": "रस से शुक्र तक सात धातुओं के श्रेष्ठ कर्म; पुरीष, मूत्र, स्वेद के कर्म।",
+      "range": "4–5",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.04",
+        "ashtanga.hridaya.sutra.11.05"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-03",
+      "title_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "summary_hi": "वृद्ध वात, पित्त, कफ, सात धातुओं और मलों के लक्षण।",
+      "range": "6–14",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.06",
+        "ashtanga.hridaya.sutra.11.07",
+        "ashtanga.hridaya.sutra.11.08",
+        "ashtanga.hridaya.sutra.11.09",
+        "ashtanga.hridaya.sutra.11.10",
+        "ashtanga.hridaya.sutra.11.11",
+        "ashtanga.hridaya.sutra.11.12",
+        "ashtanga.hridaya.sutra.11.13",
+        "ashtanga.hridaya.sutra.11.14"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-04",
+      "title_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "summary_hi": "क्षीण दोष, धातु और मलों के लक्षण।",
+      "range": "15–23",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.15",
+        "ashtanga.hridaya.sutra.11.16",
+        "ashtanga.hridaya.sutra.11.17",
+        "ashtanga.hridaya.sutra.11.18",
+        "ashtanga.hridaya.sutra.11.19",
+        "ashtanga.hridaya.sutra.11.20",
+        "ashtanga.hridaya.sutra.11.21",
+        "ashtanga.hridaya.sutra.11.22",
+        "ashtanga.hridaya.sutra.11.23"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-05",
+      "title_hi": "वृद्धि-क्षय का निर्णय",
+      "summary_hi": "गुणों के आधार पर वृद्धि-क्षय का अनुमान; मल-क्षय अधिक पीड़ाकर।",
+      "range": "24–25",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.24",
+        "ashtanga.hridaya.sutra.11.25"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-06",
+      "title_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "summary_hi": "दोष-धातु आश्रय-आश्रयी; अस्थि-वात अपवाद; वृद्धि-क्षयज रोगों की चिकित्सा।",
+      "range": "26–33",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.26",
+        "ashtanga.hridaya.sutra.11.27",
+        "ashtanga.hridaya.sutra.11.28",
+        "ashtanga.hridaya.sutra.11.29",
+        "ashtanga.hridaya.sutra.11.30",
+        "ashtanga.hridaya.sutra.11.31",
+        "ashtanga.hridaya.sutra.11.31-1",
+        "ashtanga.hridaya.sutra.11.32",
+        "ashtanga.hridaya.sutra.11.33"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-07",
+      "title_hi": "धात्वग्नि, धातु-पोषण और मलायन",
+      "summary_hi": "धातुओं में कायाग्नि के अंश; पूर्व धातु से पर धातु; मलायन।",
+      "range": "34–36",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.34",
+        "ashtanga.hridaya.sutra.11.35",
+        "ashtanga.hridaya.sutra.11.36"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-08",
+      "title_hi": "ओज",
+      "summary_hi": "ओज का स्वरूप, स्थान, क्षय के कारण-लक्षण और चिकित्सा।",
+      "range": "37–41",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.37",
+        "ashtanga.hridaya.sutra.11.38",
+        "ashtanga.hridaya.sutra.11.39",
+        "ashtanga.hridaya.sutra.11.40",
+        "ashtanga.hridaya.sutra.11.41"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.hridaya.sutra.11.unit-09",
+      "title_hi": "आहार-रुचि से दोष-परीक्षा और उपसंहार",
+      "summary_hi": "द्वेष-प्रार्थना से वृद्धि-क्षय का शमन; सम दोष स्वास्थ्य, विषम दोष वध।",
+      "range": "42–45",
+      "verse_ids": [
+        "ashtanga.hridaya.sutra.11.42",
+        "ashtanga.hridaya.sutra.11.43",
+        "ashtanga.hridaya.sutra.11.44",
+        "ashtanga.hridaya.sutra.11.45"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "देह-मूल और प्राकृत दोष-कर्म",
+      "sanskrit": "दोषधातुमला मूलं सदा देहस्य तं चलः ।\nउत्साहोच्छ्वासनिश्वासचेष्टावेगप्रवर्तनैः ॥ १ ॥",
+      "anuvad_hi": "दोष, धातु और मल सदा देह के मूल हैं। उनमें अविकृत चल (वात) उत्साह, उच्छ्वास, निःश्वास, चेष्टा और वेग-प्रवर्तन द्वारा,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 1 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "दोष-धातु-मलाः मूलं सदा देहस्य तं चलः । उत्साह-उच्छ्वास-निश्वास-चेष्टा-वेग-प्रवर्तनैः",
+      "anvaya_sa": "दोषधातुमलाः सदा देहस्य मूलम्। (तेषु) अविकृतः चलः उत्साहोच्छ्वासनिश्वासचेष्टावेगप्रवर्तनैः तं (देहम् अनुगृह्णाति)।",
+      "shabdartha": [
+        {
+          "pada": "मूलम्",
+          "artha_hi": "जड़, आधार"
+        },
+        {
+          "pada": "चलः",
+          "artha_hi": "वात"
+        },
+        {
+          "pada": "उत्साह",
+          "artha_hi": "उद्यम-शक्ति"
+        },
+        {
+          "pada": "उच्छ्वास-निश्वास",
+          "artha_hi": "श्वास लेना-छोड़ना"
+        },
+        {
+          "pada": "चेष्टा",
+          "artha_hi": "गति/क्रिया"
+        },
+        {
+          "pada": "वेगप्रवर्तन",
+          "artha_hi": "मल-मूत्र आदि वेगों को चलाना"
+        }
+      ],
+      "bhavartha_hi": "दोष-धातु-मल देह के मूल हैं; प्राकृत वात उत्साह, श्वास-प्रश्वास, चेष्टा और वेगों के प्रवर्तन से देह को धारण करता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "'दोषधातुमलमूलं हि शरीरम्' सिद्धान्त का वाग्भटीय रूप; प्राकृत वात-कर्म (श्लो. १-२) बिन्दुवार।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "प्राकृत वात-कर्म को श्वसन, तंत्रिका-पेशी गति और मल-मूत्र प्रवर्तन जैसे शारीरिक कर्मों से समझाया जाता है (editorial correlation, एक-से-एक बराबरी नहीं)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "देह-मूल और प्राकृत दोष-कर्म",
+      "sanskrit": "सम्यग्गत्या च धातूनामक्षाणां पाटवेन च ।\nअनुगृह्णात्यविकृतः पित्तं पक्त्यूष्मदर्शनैः ॥ २ ॥",
+      "anuvad_hi": "धातुओं की सम्यक् गति और अक्षों (इन्द्रियों) की पटुता द्वारा [देह पर] अनुग्रह करता है। पित्त पक्ति (पाचन), ऊष्मा, दर्शन,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 2 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "सम्यक् गत्या च धातूनाम् अक्षाणां पाटवेन च । अनुगृह्णाति अविकृतः पित्तं पक्ति-ऊष्म-दर्शनैः",
+      "anvaya_sa": "अविकृतः (वायुः) धातूनां सम्यक् गत्या अक्षाणां पाटवेन च (देहम्) अनुगृह्णाति। पित्तं पक्त्यूष्मदर्शनैः …",
+      "shabdartha": [
+        {
+          "pada": "सम्यक् गत्या",
+          "artha_hi": "उचित संचार से"
+        },
+        {
+          "pada": "अक्षाणाम्",
+          "artha_hi": "इन्द्रियों की"
+        },
+        {
+          "pada": "पाटवेन",
+          "artha_hi": "कुशलता से"
+        },
+        {
+          "pada": "अनुगृह्णाति",
+          "artha_hi": "उपकार करता है"
+        },
+        {
+          "pada": "पक्ति",
+          "artha_hi": "पाचन"
+        },
+        {
+          "pada": "ऊष्म",
+          "artha_hi": "शरीर-ताप"
+        },
+        {
+          "pada": "दर्शन",
+          "artha_hi": "देखना"
+        }
+      ],
+      "bhavartha_hi": "अविकृत वात धातु-संचार और इन्द्रिय-पटुता से उपकार करता है; पित्त पाचन, ऊष्मा और दृष्टि से।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "प्राकृत पित्त-कर्म श्लो. २-३ में फैले हैं — पक्ति, ऊष्मा, दर्शन, क्षुधा, तृष्णा, रुचि, प्रभा, मेधा, धी, शौर्य, तनुमार्दव।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "पाचन, ताप-नियमन, दृष्टि और त्वचा-कान्ति—पित्त के इन कर्मों को चयापचय और पाचक स्रावों से जोड़कर पढ़ाया जाता है (editorial correlation)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "देह-मूल और प्राकृत दोष-कर्म",
+      "sanskrit": "क्षुत्तृड्रुचिप्रभामेधाधीशौर्यतनुमार्दवैः ।\nश्लेष्मा स्थिरत्वस्निग्धत्वसंधिबन्धक्षमादिभिः ॥ ३ ॥",
+      "anuvad_hi": "क्षुधा, तृष्णा, रुचि, प्रभा, मेधा, धी, शौर्य और तनु-मार्दव (शरीर की कोमलता) द्वारा; और श्लेष्मा स्थिरत्व, स्निग्धत्व, सन्धिबन्ध, क्षमा आदि द्वारा [अनुग्रह करता है]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 3 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "क्षुत्-तृट्-रुचि-प्रभा-मेधा-धी-शौर्य-तनु-मार्दवैः । श्लेष्मा स्थिरत्व-स्निग्धत्व-संधि-बन्ध-क्षमा-आदिभिः",
+      "anvaya_sa": "(पित्तं) क्षुत्तृड्रुचिप्रभामेधाधीशौर्यतनुमार्दवैः (अनुगृह्णाति); श्लेष्मा स्थिरत्वस्निग्धत्वसंधिबन्धक्षमादिभिः (अनुगृह्णाति)।",
+      "shabdartha": [
+        {
+          "pada": "क्षुत्-तृट्",
+          "artha_hi": "भूख-प्यास"
+        },
+        {
+          "pada": "प्रभा",
+          "artha_hi": "कान्ति"
+        },
+        {
+          "pada": "मेधा-धी",
+          "artha_hi": "धारणा-बुद्धि"
+        },
+        {
+          "pada": "शौर्य",
+          "artha_hi": "साहस"
+        },
+        {
+          "pada": "तनुमार्दव",
+          "artha_hi": "शरीर की कोमलता"
+        },
+        {
+          "pada": "संधिबन्ध",
+          "artha_hi": "सन्धियों का जोड़"
+        },
+        {
+          "pada": "क्षमा",
+          "artha_hi": "सहनशीलता"
+        }
+      ],
+      "bhavartha_hi": "पित्त भूख-प्यास, रुचि, कान्ति, मेधा, बुद्धि, शौर्य और कोमलता देता है; कफ स्थिरता, स्निग्धता, सन्धि-बन्धन और क्षमा।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "प्राकृत कफ-कर्म: स्थिरत्व, स्निग्धत्व, सन्धिबन्ध, क्षमा — short answer के लिए तीनों दोषों की सारणी बनाएँ।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "कफ के स्थिरत्व-सन्धिबन्ध को संयोजी ऊतक और श्लेष्मल स्नेहन से जोड़ा जाता है; मानसिक 'क्षमा' भी कफ-सत्त्व का गुण माना गया है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "धातु और मल के कर्म",
+      "sanskrit": "प्रीणनं जीवनं लेपः स्नेहो धारणपूरणे ।\nगर्भोत्पादश्च धातूनां श्रेष्ठं कर्म क्रमात्स्मृतम् ॥ ४ ॥",
+      "anuvad_hi": "प्रीणन, जीवन, लेप, स्नेह, धारण, पूरण और गर्भोत्पाद—ये क्रमशः [रस से शुक्र तक] धातुओं के श्रेष्ठ कर्म कहे गए हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 4 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "प्रीणनं जीवनं लेपः स्नेहः धारण-पूरणे । गर्भ-उत्पादः च धातूनां श्रेष्ठं कर्म क्रमात् स्मृतम्",
+      "anvaya_sa": "प्रीणनं जीवनं लेपः स्नेहः धारणपूरणे गर्भोत्पादः च—(इति) क्रमात् धातूनां श्रेष्ठं कर्म स्मृतम्।",
+      "shabdartha": [
+        {
+          "pada": "प्रीणनम्",
+          "artha_hi": "तृप्ति (रस)"
+        },
+        {
+          "pada": "जीवनम्",
+          "artha_hi": "जीवन-धारण (रक्त)"
+        },
+        {
+          "pada": "लेपः",
+          "artha_hi": "आवरण/लेपन (मांस)"
+        },
+        {
+          "pada": "स्नेहः",
+          "artha_hi": "स्निग्धता (मेद)"
+        },
+        {
+          "pada": "धारणम्",
+          "artha_hi": "धारण (अस्थि)"
+        },
+        {
+          "pada": "पूरणम्",
+          "artha_hi": "भरना (मज्जा)"
+        },
+        {
+          "pada": "गर्भोत्पादः",
+          "artha_hi": "गर्भ उत्पत्ति (शुक्र)"
+        }
+      ],
+      "bhavartha_hi": "रस प्रीणन, रक्त जीवन, मांस लेप, मेद स्नेह, अस्थि धारण, मज्जा पूरण और शुक्र गर्भोत्पादन करता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "सप्तधातु-कर्म का मानक सूत्र — क्रम से धातु-नाम जोड़कर लिखें; MCQ में 'पूरण किसका कर्म' जैसे प्रश्न।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "धातु-कर्म को plasma/nutrition, रक्त की ऑक्सीजन-वहन, मांसपेशी, वसा, अस्थि-ढाँचा, मज्जा और प्रजनन से सम्बद्ध किया जाता है (editorial correlation)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "धातु और मल के कर्म",
+      "sanskrit": "अवष्टम्भः पुरीषस्य मूत्रस्य क्लेदवाहनम् ।\nस्वेदस्य क्लेदविधृतिर्वृद्धस्तु कुरुतेऽनिलः ॥ ५ ॥",
+      "anuvad_hi": "पुरीष का [कर्म] अवष्टम्भ (शरीर को सहारा), मूत्र का क्लेद-वाहन, और स्वेद का क्लेद-विधृति (क्लेद धारण) है। वृद्ध अनिल (वात) तो करता है—",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 5 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "कार्श्यकार्ष्ण्योष्णकामत्वकम्पानाहशकृद्ग्रहान् ।\nबलनिद्रेन्द्रियभ्रंशप्रलापभ्रमदीनताः ॥ ६ ॥",
+      "anuvad_hi": "कार्श्य, कार्ष्ण्य (कालापन), उष्ण की कामना, कम्प, आनाह, शकृद्ग्रह (मलबद्धता), बल-निद्रा-इन्द्रियों का भ्रंश, प्रलाप, भ्रम और दीनता।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 6 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "पीतविण्मूत्रनेत्रत्वक्क्षुत्तृड्दाहाल्पनिद्रताः ।\nपित्तं श्लेष्माग्निसदनप्रसेकालस्यगौरवम् ॥ ७ ॥",
+      "anuvad_hi": "[वृद्ध] पित्त विट्, मूत्र, नेत्र और त्वचा में पीलापन, क्षुधा, तृष्णा, दाह और अल्पनिद्रा [करता है]; श्लेष्मा अग्निसदन, प्रसेक, आलस्य, गौरव,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 7 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "श्वैत्यशैत्यश्लथाङ्गत्वं श्वासकासातिनिद्रताः ।\nरसोऽपि श्लेष्मवद्रक्तं विसर्पप्लीहविद्रधीन् ॥ ८ ॥",
+      "anuvad_hi": "श्वैत्य, शैत्य, अंगों की श्लथता (शिथिलता), श्वास, कास और अतिनिद्रा [करता है]। [वृद्ध] रस भी श्लेष्मा के समान [लक्षण करता है]; रक्त वीसर्प, प्लीहा, विद्रधि,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 8 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "कुष्ठवातास्रपित्तास्रगुल्मोपकुशकामलाः ।\nव्यङ्गाग्निनाशसंमोहरक्तत्वङ्नेत्रमूत्रताः ॥ ९ ॥",
+      "anuvad_hi": "कुष्ठ, वातरक्त, रक्तपित्त, गुल्म, उपकुश, कामला, व्यङ्ग, अग्निनाश, संमोह तथा त्वचा, नेत्र और मूत्र में रक्तता [करता है]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 9 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "मांसं गण्डार्बुदग्रन्थिगण्डोरूदरवृद्धिताः ।\nकण्ठादिष्वधिमांसं च तद्वन्मेदस्तथा श्रमम् ॥ १० ॥",
+      "anuvad_hi": "मांस गण्ड, अर्बुद, ग्रन्थि, गण्ड-ऊरु-उदर की वृद्धि और कण्ठ आदि में अधिमांस [करता है]; मेद भी वैसा ही, तथा श्रम,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 10 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "अल्पेऽपि चेष्टिते श्वासं स्फिक्स्तनोदरलम्बनम् ।\nअस्थ्यध्यस्थ्यधिदन्तांश्च मज्जा नेत्राङ्गगौरवम् ॥ ११ ॥",
+      "anuvad_hi": "अल्प चेष्टा में भी श्वास, स्फिक्-स्तन-उदर का लटकना [करता है]; अस्थि अध्यस्थि और अधिदन्त [करती है]; मज्जा नेत्र और अंगों का गौरव,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 11 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "पर्वसु स्थूलमूलानि कुर्यात्कृच्छ्राण्यरूंषि च ।\nअतिस्त्रीकामतां वृद्धं शुक्तं शुक्राश्मरीमपि ॥ १२ ॥",
+      "anuvad_hi": "और पर्वों (सन्धियों) में स्थूल मूल वाली कृच्छ्र (कष्टसाध्य) अरुंषि [करती है]; वृद्ध शुक्र [स्रोत-पाठ 'शुक्तं'] अति स्त्री-कामना और शुक्राश्मरी भी [करता है]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 12 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "reading_doubtful_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "कुक्षावाध्मानमाटोपं गौरवं वेदनां शकृत् ।\nमूत्रं तु वस्तिनिस्तोदं कृतेऽप्यकृतसंज्ञताम् ॥ १३ ॥",
+      "anuvad_hi": "[वृद्ध] शकृत् कुक्षि में आध्मान, आटोप, गौरव और वेदना; मूत्र वस्ति में निस्तोद तथा [मूत्र] कर लेने पर भी न करने-जैसी अनुभूति [करता है]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 13 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल वृद्धि-लक्षण",
+      "sanskrit": "स्वेदोऽतिस्वेददौर्गन्ध्यकण्डूरेवं च लक्षयेत् ।\nदूषिकादीनपि मलान्बाहुल्यगुरुतादिभिः ॥ १४ ॥",
+      "anuvad_hi": "स्वेद अतिस्वेद, दौर्गन्ध्य और कण्डू [करता है]; इसी प्रकार दूषिका आदि मलों को भी बाहुल्य, गुरुता आदि से लक्षित करे।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 14 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "लिङ्गं क्षीणेऽनिलेऽङ्गस्य सादोऽल्पं भाषितेहितम् ।\nसंज्ञामोहस्तथा श्लेष्मवृद्ध्युक्तामयसंभवः ॥ १५ ॥",
+      "anuvad_hi": "अनिल (वात) क्षीण होने पर लक्षण: अंग का सादन, अल्प भाषण और चेष्टा, संज्ञा-मोह तथा श्लेष्म-वृद्धि में कहे रोगों की उत्पत्ति।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 15 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "पित्ते मन्दोऽनलः शीतं प्रभाहानिः कफे भ्रमः ।\nश्लेष्माशयानां शून्यत्वं हृद्द्रवः श्लथसंधिता ॥ १६ ॥",
+      "anuvad_hi": "पित्त [क्षीण] होने पर अनल (अग्नि) मन्द, शीत और प्रभा-हानि; कफ [क्षीण] होने पर भ्रम, श्लेष्माशयों की शून्यता, हृद्द्रव (धड़कन) और सन्धियों की श्लथता।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 16 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.17",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "रसे रौक्ष्यं श्रमः शोषो ग्लानिः शब्दासहिष्णुता ।\nरक्तेऽम्लशिशिरप्रीतिसिराशैथिल्यरूक्षताः ॥ १७ ॥",
+      "anuvad_hi": "रस [क्षीण] में रौक्ष्य, श्रम, शोष, ग्लानि और शब्दासहिष्णुता; रक्त [क्षीण] में अम्ल और शिशिर (शीत) की प्रीति, सिरा-शैथिल्य और रूक्षता।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 17 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.18",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "मांसेऽक्षग्लानिगण्डस्फिक्शुष्कतासंधिवेदनाः ।\nमेदसि स्वपनं कट्याः प्लीह्नो वृद्धिः कृशाङ्गता ॥ १८ ॥",
+      "anuvad_hi": "मांस [क्षीण] में अक्ष-ग्लानि, गण्ड-स्फिक् की शुष्कता और सन्धि-वेदना; मेद [क्षीण] में कटि का स्वपन (सुन्नता), प्लीहा की वृद्धि और अंगों की कृशता।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 18 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.19",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "अस्थ्न्यस्थितोदः शदनं दन्तकेशनखादिषु ।\nअस्थ्नां मज्जनि सौषिर्यं भ्रमस्तिमिरदर्शनम् ॥ १९ ॥",
+      "anuvad_hi": "अस्थि [क्षीण] में अस्थि-तोद और दन्त, केश, नख आदि का शदन (गिरना/टूटना); मज्जा [क्षीण] में अस्थियों में सौषिर्य, भ्रम और तिमिर-दर्शन।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 19 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.20",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "शुक्रे चिरात्प्रसिच्येत शुक्रं शोणितमेव वा ।\nतोदोऽत्यर्थं वृषणयोर्मेढ्रं धूमायतीव च ॥ २० ॥",
+      "anuvad_hi": "शुक्र [क्षीण] में शुक्र देर से अथवा शोणित ही निकलता है, वृषणों में अत्यधिक तोद होता है और मेढ्र मानो धुआँ छोड़ता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 20 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.21",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "पुरीषे वायुरन्त्राणि सशब्दो वेष्टयन्निव ।\nकुक्षौ भ्रमति यात्यूर्ध्वं हृत्पार्श्वे पीडयन्भृशम् ॥ २१ ॥",
+      "anuvad_hi": "पुरीष [क्षीण] में वायु शब्द सहित आँतों को मानो लपेटता हुआ कुक्षि में घूमता है, ऊपर जाता है और हृदय तथा पार्श्व को अत्यन्त पीड़ित करता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 21 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.22",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "मूत्रेऽल्पं मूत्रयेत्कृच्छ्राद्विवर्णं सास्रमेव वा ।\nस्वेदे रोमच्युतिः स्तब्धरोमता स्फुटनं त्वचः ॥ २२ ॥",
+      "anuvad_hi": "मूत्र [क्षीण] में व्यक्ति कठिनाई से थोड़ा, विवर्ण अथवा रक्तयुक्त मूत्र करता है; स्वेद [क्षीण] में रोमच्युति, रोमों की स्तब्धता और त्वचा का स्फुटन।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 22 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.23",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "दोष-धातु-मल क्षय-लक्षण",
+      "sanskrit": "मलानामतिसूक्ष्माणां दुर्लक्ष्यं लक्षयेत्क्षयम् ।\nस्वमलायनसंशोषतोदशून्यत्वलाघवैः ॥ २३ ॥",
+      "anuvad_hi": "अति सूक्ष्म मलों के दुर्लक्ष्य क्षय को अपने मलायन (मल-मार्ग) के संशोष, तोद, शून्यता और लाघव से लक्षित करे।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 23 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.24",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "वृद्धि-क्षय का निर्णय",
+      "sanskrit": "दोषादीनां यथास्वं च विद्याद्वृद्धिक्षयौ भिषक् ।\nक्षयेण विपरीतानां गुणानां वर्धनेन च ॥ २४ ॥",
+      "anuvad_hi": "भिषक् दोष आदि की वृद्धि और क्षय को यथास्व जाने; विपरीत गुणों के क्षय से और [समान] गुणों के वर्धन से",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 24 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.25",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "वृद्धि-क्षय का निर्णय",
+      "sanskrit": "वृद्धिं मलानां सङ्गाच्च क्षयं चातिविसर्गतः ।\nमलोचितत्वाद्देहस्य क्षयो वृद्धेस्तु पीडनः ॥ २५ ॥",
+      "anuvad_hi": "[उनकी] वृद्धि [जाने]; मलों की वृद्धि सङ्ग (अवरोध) से और क्षय अति-विसर्ग (अधिक निकलने) से [जाने]। देह मलों का अभ्यस्त है, इसलिए [मलों का] क्षय वृद्धि से अधिक पीड़ाकर है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 25 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.26",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "तत्रास्थनि स्थितो वायुः पित्तं तु स्वेदरक्तयोः ।\nश्लेष्मा शेषेषु तेनैषामाश्रयाश्रयिणां मिथः ॥ २६ ॥",
+      "anuvad_hi": "उनमें वायु अस्थि में स्थित है, पित्त स्वेद और रक्त में, श्लेष्मा शेष [धातु-मलों] में; इसलिए इन आश्रय-आश्रयियों में परस्पर",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 26 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "तत्र अस्थनि स्थितः वायुः पित्तं तु स्वेद-रक्तयोः । श्लेष्मा शेषेषु तेन एषाम् आश्रय-आश्रयिणां मिथः",
+      "anvaya_sa": "तत्र वायुः अस्थनि स्थितः, पित्तं तु स्वेदरक्तयोः, श्लेष्मा शेषेषु। तेन एषाम् आश्रयाश्रयिणां मिथः (यदेकस्य…)।",
+      "shabdartha": [
+        {
+          "pada": "अस्थनि",
+          "artha_hi": "अस्थि में"
+        },
+        {
+          "pada": "स्वेदरक्तयोः",
+          "artha_hi": "स्वेद और रक्त में"
+        },
+        {
+          "pada": "शेषेषु",
+          "artha_hi": "शेष धातु-मलों में"
+        },
+        {
+          "pada": "आश्रयाश्रयिणाम्",
+          "artha_hi": "आधार और आश्रित का"
+        },
+        {
+          "pada": "मिथः",
+          "artha_hi": "परस्पर"
+        }
+      ],
+      "bhavartha_hi": "वात अस्थि में, पित्त स्वेद-रक्त में और कफ शेष धातु-मलों में आश्रित है — इसलिए आश्रय-आश्रयी की चिकित्सा परस्पर एक जैसी है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आश्रय-आश्रयी भाव (श्लो. २६-२८) और अस्थि-वात का अपवाद — PYQ में बार-बार। अपवाद का कारण: अस्थि तर्पण से बढ़ती है जबकि वात तर्पण से घटता है।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अस्थिक्षय (जैसे osteoporosis-सदृश अवस्था) में वात-वृद्धि साथ होने से तिक्त-क्षीर-घृत और वस्ति (श्लो. ३१) का सिद्धान्त — editorial correlation।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.27",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "यदेकस्य तदन्यस्य वर्धनक्षपणौषधम् ।\nअस्थिमारुतयोर्नैवं प्रायो वृद्धिर्हि तर्पणात् ॥ २७ ॥",
+      "anuvad_hi": "जो एक का वर्धन-क्षपण करने वाला औषध है, वही दूसरे का [भी] है। अस्थि और मारुत में ऐसा नहीं होता, क्योंकि [अस्थि की] वृद्धि प्रायः तर्पण से होती है,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 27 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.28",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "श्लेष्मणानुगता तस्मात्संक्षयस्तद्विपर्ययात् ।\nवायुनानुगतोऽस्माच्च वृद्धिक्षयसमुद्भवान् ॥ २८ ॥",
+      "anuvad_hi": "अतः वह श्लेष्मा से अनुगत है; और उसके विपरीत (अपतर्पण) से [अस्थि का] संक्षय होता है, जो वायु से अनुगत है। इसलिए वृद्धि-क्षय से उत्पन्न",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 28 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.29",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "विकारान्साधयेच्छीघ्रं क्रमाल्लङ्घनबृंहणैः ।\nवायोरन्यत्र तज्जांस्तु तैरेवोत्क्रमयोजितैः ॥ २९ ॥",
+      "anuvad_hi": "विकारों को क्रमशः लङ्घन और बृंहण से शीघ्र साधे—वायु को छोड़कर; उन [अस्थि-वायु] से उत्पन्न [विकारों] को उन्हीं [उपायों] को उलटे क्रम में प्रयोग करके [साधे]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 29 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.30",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "विशेषाद्रक्तवृद्ध्युत्थान्रक्तस्रुतिविरेचनैः ।\nमांसवृद्धिभवान्रोगान्शस्त्रक्षाराग्निकर्मभिः ॥ ३० ॥",
+      "anuvad_hi": "विशेषकर रक्तवृद्धि से उत्पन्न [रोगों] को रक्तस्रुति (रक्तमोक्षण) और विरेचन से, मांसवृद्धि से उत्पन्न रोगों को शस्त्र, क्षार और अग्निकर्म से,",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 30 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.31",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "स्थौल्यकार्श्योपचारेण मेदोजानस्थिसंक्षयात् ।\nजातान्क्षीरघृतैस्तिक्तसंयुतैर्वस्तिभिस्तथा ॥ ३१ ॥",
+      "anuvad_hi": "मेदोज [रोगों] को स्थौल्य-कार्श्य के उपचार से, और अस्थि-संक्षय से उत्पन्न [रोगों] को तिक्त-युक्त क्षीर-घृत तथा वस्तियों से [साधे]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 31 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.31-1",
+      "label": "31+1",
+      "kind": "supplementary",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "मज्जशुक्रोद्भवान्रोगान्भोजनैः स्वादुतिक्तकैः ।\nवृद्धं शुक्रं व्यवायाद्यैर्यच्चान्यच्छुक्रशोषिकम् ॥ ३१+१ ॥",
+      "anuvad_hi": "मज्जा और शुक्र से उत्पन्न रोगों को स्वादु-तिक्त भोजनों से, वृद्ध शुक्र को व्यवाय आदि से और जो अन्य शुक्र-शोषक [उपाय] हों उनसे [साधे]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 31+1 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "quality_flags": [
+        "extra_verse_not_in_1939_edition_see_review"
+      ],
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.32",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "विड्वृद्धिजानतीसारक्रियया विट्क्षयोद्भवान् ।\nमेषाजमध्यकुल्माषयवमाषद्वयादिभिः ॥ ३२ ॥",
+      "anuvad_hi": "विड्-वृद्धिजन्य [रोगों] को अतिसार की क्रिया से; विट्-क्षयजन्य [रोगों] को मेष-अज के मध्य, कुल्माष, यव, दोनों माष आदि से;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 32 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.33",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "आश्रय-आश्रयी भाव और चिकित्सा-सूत्र",
+      "sanskrit": "मूत्रवृद्धिक्षयोत्थांश्च मेहकृच्छ्रचिकित्सया ।\nव्यायामाभ्यञ्जनस्वेदमद्यैः स्वेदक्षयोद्भवान् ॥ ३३ ॥",
+      "anuvad_hi": "मूत्र की वृद्धि-क्षय से उत्पन्न [रोगों] को प्रमेह और मूत्रकृच्छ्र की चिकित्सा से; स्वेद-क्षयजन्य [रोगों] को व्यायाम, अभ्यञ्जन, स्वेद और मद्य से [साधे]।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 33 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.34",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "धात्वग्नि, धातु-पोषण और मलायन",
+      "sanskrit": "स्वस्थानस्थस्य कायाग्नेरंशा धातुषु संश्रिताः ।\nतेषां सादातिदीप्तिभ्यां धातुवृद्धिक्षयोद्भवः ॥ ३४ ॥",
+      "anuvad_hi": "अपने स्थान में स्थित कायाग्नि के अंश धातुओं में आश्रित हैं; उनके साद (मन्दता) और अतिदीप्ति से धातुओं की वृद्धि और क्षय होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 34 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "स्व-स्थान-स्थस्य काय-अग्नेः अंशाः धातुषु संश्रिताः । तेषां साद-अति-दीप्तिभ्यां धातु-वृद्धि-क्षय-उद्भवः",
+      "anvaya_sa": "स्वस्थानस्थस्य कायाग्नेः अंशाः धातुषु संश्रिताः। तेषां सादातिदीप्तिभ्यां धातुवृद्धिक्षयोद्भवः (भवति)।",
+      "shabdartha": [
+        {
+          "pada": "स्वस्थानस्थस्य",
+          "artha_hi": "अपने स्थान में स्थित"
+        },
+        {
+          "pada": "कायाग्नेः",
+          "artha_hi": "जठराग्नि के"
+        },
+        {
+          "pada": "अंशाः",
+          "artha_hi": "भाग"
+        },
+        {
+          "pada": "संश्रिताः",
+          "artha_hi": "आश्रित"
+        },
+        {
+          "pada": "साद",
+          "artha_hi": "मन्दता"
+        },
+        {
+          "pada": "अतिदीप्ति",
+          "artha_hi": "अति तीव्रता"
+        }
+      ],
+      "bhavartha_hi": "जठराग्नि के अंश धात्वग्नि रूप में धातुओं में रहते हैं; उनकी मन्दता से धातु-वृद्धि और तीव्रता से धातु-क्षय होता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "धात्वग्नि का वाग्भटीय आधार-श्लोक; ध्यान दें — मन्द धात्वग्नि → धातु-वृद्धि, तीक्ष्ण → क्षय।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "धात्वग्नि को ऊतक-स्तर चयापचय से तुलना की जाती है — जैसे मेदोधात्वग्नि-मान्द्य से मेदोवृद्धि (स्थौल्य) का तर्क (editorial correlation)।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.35",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "धात्वग्नि, धातु-पोषण और मलायन",
+      "sanskrit": "पूर्वो धातुः परं कुर्याद्वृद्धः क्षीणश्च तद्विधम् ।\nदोषा दुष्टा रसैर्धातून्दूषयन्त्युभये मलान् ॥ ३५ ॥",
+      "anuvad_hi": "पूर्व धातु वृद्ध हो या क्षीण, पर (अगली) धातु को वैसा ही करती है। दुष्ट दोष रस [आदि] द्वारा धातुओं को, और दोनों (दोष-धातु) मलों को दूषित करते हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 35 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.36",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "धात्वग्नि, धातु-पोषण और मलायन",
+      "sanskrit": "अधो द्वे सप्त शिरसि खानि स्वेदवहानि च ।\nमला मलायनानि स्युर्यथास्वं तेष्वतो गदाः ॥ ३६ ॥",
+      "anuvad_hi": "नीचे के दो और शिर के सात खानि (छिद्र) तथा स्वेदवाही [छिद्र]—ये मल और मलायन हैं; इसलिए यथास्व उनमें गद (रोग) होते हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 36 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.37",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "ओज",
+      "sanskrit": "ओजस्तु तेजो धातूनां शुक्रान्तानां परं स्मृतम् ।\nहृदयस्थमपि व्यापि देहस्थितिनिबन्धनम् ॥ ३७ ॥",
+      "anuvad_hi": "ओज तो शुक्रान्त (रस से शुक्र तक) धातुओं का परम तेज कहा गया है; वह हृदय में स्थित होकर भी [देह में] व्यापी है और देह की स्थिति का निबन्धन (आधार) है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 37 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "ओजः तु तेजः धातूनां शुक्र-अन्तानां परं स्मृतम् । हृदय-स्थम् अपि व्यापि देह-स्थिति-निबन्धनम्",
+      "anvaya_sa": "ओजः तु शुक्रान्तानां धातूनां परं तेजः स्मृतम्; (तत्) हृदयस्थम् अपि व्यापि, देहस्थितिनिबन्धनम् (च)।",
+      "shabdartha": [
+        {
+          "pada": "तेजः",
+          "artha_hi": "सार, तेज"
+        },
+        {
+          "pada": "शुक्रान्तानाम्",
+          "artha_hi": "रस से शुक्र तक के"
+        },
+        {
+          "pada": "परम्",
+          "artha_hi": "उत्कृष्ट"
+        },
+        {
+          "pada": "हृदयस्थम्",
+          "artha_hi": "हृदय में स्थित"
+        },
+        {
+          "pada": "व्यापि",
+          "artha_hi": "पूरे शरीर में व्याप्त"
+        },
+        {
+          "pada": "देहस्थितिनिबन्धनम्",
+          "artha_hi": "शरीर-स्थिति का आधार"
+        }
+      ],
+      "bhavartha_hi": "ओज सातों धातुओं का परम सार है; हृदय में रहकर भी सारे शरीर में व्याप्त है और जीवन-स्थिति का आधार है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ओज की परिभाषा (श्लो. ३७-३८) — 'शुक्रान्तानां धातूनां परं तेजः', स्थान 'हृदय', स्वरूप 'स्निग्ध, सोमात्मक, ईषल्लोहितपीतक' शब्दशः याद करें।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ओज को प्रायः व्याधिक्षमत्व (immunity) और जीवन-शक्ति से जोड़ा जाता है; यह editorial correlation है, ओज का कोई एक आधुनिक समकक्ष नहीं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.38",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "ओज",
+      "sanskrit": "स्निग्धं सोमात्मकं शुद्धमीषल्लोहितपीतकम् ।\nयन्नाशे नियतं नाशो यस्मिंस्तिष्ठति तिष्ठति ॥ ३८ ॥",
+      "anuvad_hi": "वह स्निग्ध, सोमात्मक, शुद्ध और ईषत् (कुछ) लाल-पीला है; जिसके नाश से नियत (निश्चित) नाश होता है और जिसके रहने पर [जीवन] रहता है;",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 38 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "स्निग्धं सोम-आत्मकं शुद्धम् ईषत्-लोहित-पीतकम् । यत्-नाशे नियतं नाशः यस्मिन् तिष्ठति तिष्ठति",
+      "anvaya_sa": "(तत् ओजः) स्निग्धं सोमात्मकं शुद्धम् ईषल्लोहितपीतकम्; यन्नाशे नियतं नाशः, यस्मिन् तिष्ठति (देहः) तिष्ठति।",
+      "shabdartha": [
+        {
+          "pada": "सोमात्मकम्",
+          "artha_hi": "सोम (शीत, जलीय) स्वभाव का"
+        },
+        {
+          "pada": "ईषत्",
+          "artha_hi": "थोड़ा"
+        },
+        {
+          "pada": "लोहितपीतकम्",
+          "artha_hi": "लाल-पीला"
+        },
+        {
+          "pada": "नियतं नाशः",
+          "artha_hi": "निश्चित मृत्यु"
+        },
+        {
+          "pada": "तिष्ठति तिष्ठति",
+          "artha_hi": "रहे तो (जीवन) रहे"
+        }
+      ],
+      "bhavartha_hi": "ओज स्निग्ध, सोमात्मक, शुद्ध, हल्का लाल-पीला है; इसके नाश से मृत्यु और इसके रहने से जीवन है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ओज के वर्ण-गन्ध आदि का वर्णन संहिताओं में अलग-अलग शब्दों में है — वाग्भट का 'ईषल्लोहितपीतक' शब्दशः लिखें और अन्य संहिताओं से तुलना पाठ्यपुस्तक से मिलाएँ।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "गम्भीर रोग, आघात या अति-क्षय में ओज-क्षय के लक्षण (श्लो. ४०) — क्लिनिक में यह सामान्य दुर्बलता, कान्तिहीनता और मनोबल-हानि के रूप में दिखता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.39",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "ओज",
+      "sanskrit": "निष्पद्यन्ते यतो भावा विविधा देहसंश्रयाः ।\nओजः क्षीयेत कोपक्षुद्ध्यानशोकश्रमादिभिः ॥ ३९ ॥",
+      "anuvad_hi": "जिससे देह में आश्रित विविध भाव निष्पन्न होते हैं। ओज कोप, क्षुधा, ध्यान (चिन्ता), शोक, श्रम आदि से क्षीण होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 39 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.40",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "ओज",
+      "sanskrit": "बिभेति दुर्बलोऽभीक्ष्णं ध्यायति व्यथितेन्द्रियः ।\nदुश्छायो दुर्मना रूक्षो भवेत्क्षामश्च तत्क्षये ॥ ४० ॥",
+      "anuvad_hi": "उसके क्षय में व्यक्ति दुर्बल होकर बार-बार डरता है, ध्यान (चिन्ता) करता है, उसकी इन्द्रियाँ व्यथित होती हैं, और वह दुश्छाय (कान्तिहीन), दुर्मना, रूक्ष और क्षाम हो जाता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 40 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.41",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "ओज",
+      "sanskrit": "जीवनीयौषधक्षीररसाद्यास्तत्र भेषजम् ।\nओजोवृद्धौ हि देहस्य तुष्टिपुष्टिबलोदयः ॥ ४१ ॥",
+      "anuvad_hi": "वहाँ जीवनीय औषध, क्षीर, [मांस]रस आदि भेषज हैं। ओज की वृद्धि में देह की तुष्टि, पुष्टि और बल का उदय होता है।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 41 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.42",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "आहार-रुचि से दोष-परीक्षा और उपसंहार",
+      "sanskrit": "यदन्नं द्वेष्टि यदपि प्रार्थयेताविरोधि तु ।\nतत्तत्त्यजन्समश्नंश्च तौ तौ वृद्धिक्षयौ जयेत् ॥ ४२ ॥",
+      "anuvad_hi": "जिस अन्न से द्वेष हो उसे त्यागते हुए और जिसकी प्रार्थना (इच्छा) हो—यदि वह अविरोधी हो—उसे खाते हुए, उन-उन वृद्धि-क्षयों को जीते।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 42 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.43",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "आहार-रुचि से दोष-परीक्षा और उपसंहार",
+      "sanskrit": "कुर्वते हि रुचिं दोषा विपरीतसमानयोः ।\nवृद्धाः क्षीणाश्च भूयिष्ठं लक्षयन्त्यबुधास्तु न ॥ ४३ ॥",
+      "anuvad_hi": "क्योंकि वृद्ध और क्षीण दोष अधिकतर [क्रमशः] विपरीत और समान [द्रव्यों] में रुचि उत्पन्न करते हैं; किन्तु अबुध (अज्ञानी) इसे लक्षित नहीं करते।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 43 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.44",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "आहार-रुचि से दोष-परीक्षा और उपसंहार",
+      "sanskrit": "यथाबलं यथास्वं च दोषा वृद्धा वितन्वते ।\nरूपाणि जहति क्षीणाः समाः स्वं कर्म कुर्वते ॥ ४४ ॥",
+      "anuvad_hi": "वृद्ध दोष अपने बल और स्वभाव के अनुसार [अपने] रूप फैलाते हैं; क्षीण दोष [अपने] रूप छोड़ देते हैं; सम दोष अपना [स्वाभाविक] कर्म करते हैं।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 44 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "ashtanga.hridaya.sutra.11.45",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "आहार-रुचि से दोष-परीक्षा और उपसंहार",
+      "sanskrit": "य एव देहस्य समा विवृद्ध्यै त एव दोषा विषमा वधाय ।\nयस्मादतस्ते हितचर्ययैव क्षयाद्विवृद्धेरिव रक्षणीयाः ॥ ४५ ॥",
+      "anuvad_hi": "जो दोष सम होने पर देह की वृद्धि के लिए हैं, वही विषम होने पर वध के लिए हैं; इसलिए हितकर चर्या द्वारा उनकी वृद्धि की भाँति क्षय से भी रक्षा करनी चाहिए।",
+      "source_locator": "अष्टाङ्गहृदय, सूत्रस्थान 11, श्लोक 45 (Sanskrit Wikisource rev. 70943; GRETIL Das–Emmerick cross-checked)",
+      "verification_status": "sanskrit_source_verified_sa_wikisource_rev70943_gretil; anuvad_ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "ये एव देहस्य समाः विवृद्ध्यै ते एव दोषाः विषमाः वधाय । यस्मात् अतः ते हित-चर्यया एव क्षयात् विवृद्धेः इव रक्षणीयाः",
+      "anvaya_sa": "ये एव दोषाः समाः देहस्य विवृद्ध्यै, ते एव विषमाः वधाय; यस्मात् अतः ते हितचर्यया एव विवृद्धेः इव क्षयात् (अपि) रक्षणीयाः।",
+      "shabdartha": [
+        {
+          "pada": "समाः",
+          "artha_hi": "साम्यावस्था में"
+        },
+        {
+          "pada": "विवृद्ध्यै",
+          "artha_hi": "वृद्धि/पोषण के लिए"
+        },
+        {
+          "pada": "विषमाः",
+          "artha_hi": "असन्तुलित"
+        },
+        {
+          "pada": "वधाय",
+          "artha_hi": "विनाश के लिए"
+        },
+        {
+          "pada": "हितचर्यया",
+          "artha_hi": "हितकर आचरण से"
+        },
+        {
+          "pada": "रक्षणीयाः",
+          "artha_hi": "बचाने योग्य"
+        }
+      ],
+      "bhavartha_hi": "सम दोष शरीर को बढ़ाते हैं और विषम दोष नष्ट करते हैं, इसलिए हितकर चर्या से उन्हें वृद्धि और क्षय—दोनों से बचाना चाहिए।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "अध्ययन-टिप्पणी",
+          "author": "AaptaKosha editorial",
+          "text_hi": "अध्याय का उपसंहार-श्लोक — 'दोषसाम्य = आरोग्य' सिद्धान्त के उद्धरण के रूप में उपयोगी।"
+        },
+        {
+          "commentary_id": "aaptakosha-clinical",
+          "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+          "author": "AaptaKosha editorial",
+          "text_hi": "चिकित्सा का लक्ष्य केवल बढ़े दोष को घटाना नहीं, क्षीण को भी पूरा करना है — अति-शोधन/अति-लङ्घन से बचने का तर्क।"
+        }
+      ]
+    }
+  ]
+}

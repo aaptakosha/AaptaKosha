@@ -113,8 +113,8 @@ export function LandingStory({ verse, mcq, shelf }: { verse?: StoryVerse; mcq?: 
             )}
           </figure>
 
-          {/* scene 2: the five Samhitas, each in its colour */}
-          <ul className="art art-shelf" aria-label="Samhitas">
+          {/* scene 2: the library's texts, each in its colour */}
+          <ul className="art art-shelf" aria-label="Samhita library">
             {shelf.map((s, i) => (
               <li key={s.text_id} className={`shelf-leaf ${accentClass(s.text_id)}`} style={{ "--i": i } as CSSProperties}>
                 <span className="shelf-abbr" aria-hidden>{SAMHITA_SHORT[s.text_id]?.hi}</span>
@@ -197,12 +197,13 @@ export function LandingStory({ verse, mcq, shelf }: { verse?: StoryVerse; mcq?: 
           </p>
         </Step>
         <Step scene={2}>
-          <p className="eyebrow"><Bi hi="पाँच संहिताएँ" en="Five Samhitas" /></p>
-          <h3><Bi hi="हर संहिता का अपना रंग" en="Each Samhita in its own colour" /></h3>
+          {/* Count and names come from the library (registry), so they always match /samhita. */}
+          <p className="eyebrow"><Bi hi={`${countWord(shelf.length, "hi")} ग्रन्थ`} en={`${countWord(shelf.length, "en")} classical texts`} /></p>
+          <h3><Bi hi="हर ग्रन्थ का अपना रंग" en="Each text in its own colour" /></h3>
           <p>
             <Bi
-              hi="चरक, सुश्रुत, अष्टाङ्गहृदय, माधवनिदान और शार्ङ्गधर। वही रंग पुस्तकालय, पाठक और आपकी प्रगति में साथ चलता है।"
-              en="Charaka, Sushruta, Ashtanga Hridaya, Madhava Nidana and Sharangadhara. The same colour follows you through the library, the reader and your progress."
+              hi={`${libraryNames(shelf.map((s) => s.title), "hi")}। वही रंग पुस्तकालय, पाठक और आपकी प्रगति में साथ चलता है।`}
+              en={`${libraryNames(shelf.map((s) => s.title), "en")}. The same colour follows you through the library, the reader and your progress.`}
             />
           </p>
           <Link href="/samhita" className="feature-link"><Bi hi="संहिता पुस्तकालय" en="Open the library" /> →</Link>
@@ -395,6 +396,25 @@ export function ExploreGrid({ counts }: { counts: ExploreCounts }) {
       </ul>
     </section>
   );
+}
+
+const COUNT_WORDS: Record<"hi" | "en", string[]> = {
+  en: ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"],
+  hi: ["शून्य", "एक", "दो", "तीन", "चार", "पाँच", "छह", "सात", "आठ", "नौ", "दस", "ग्यारह", "बारह"],
+};
+function countWord(n: number, lang: "hi" | "en"): string {
+  return COUNT_WORDS[lang][n] ?? String(n);
+}
+/** "Charaka, Sushruta, … and Bhavaprakasha" for the library's texts, in the given language. */
+export function libraryNames(titles: { hi: string; en: string }[], lang: "hi" | "en"): string {
+  return joinNames(titles.map((t) => shortName(t[lang], lang)), lang === "hi" ? "और" : "and");
+}
+/** "Charaka Samhita" → "Charaka", "चरकसंहिता" → "चरक" (other titles unchanged). */
+export function shortName(title: string, lang: "hi" | "en"): string {
+  return lang === "en" ? title.replace(/\s+Samhita$/, "") : title.replace(/संहिता$/, "");
+}
+export function joinNames(names: string[], and: string): string {
+  return names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} ${and} ${names.at(-1)}`;
 }
 
 function ordinal(n: number): string {

@@ -189,6 +189,16 @@ function mergeMap<T extends Stamped>(a: Record<string, T>, b: Record<string, T>)
   return out;
 }
 
+/** Card states: last write wins, but keep the earliest known `introduced_at` (it is local only, never synced). */
+function mergeCards(a: Record<string, CardState>, b: Record<string, CardState>): Record<string, CardState> {
+  const out = mergeMap(a, b);
+  for (const k of Object.keys(out)) {
+    const marks = [a[k]?.introduced_at, b[k]?.introduced_at].filter((x): x is string => !!x).sort();
+    if (marks[0] && out[k]!.introduced_at !== marks[0]) out[k] = { ...out[k]!, introduced_at: marks[0] };
+  }
+  return out;
+}
+
 /** Study days from two devices: keep the larger counts so activity isn't lost to last-write-wins. */
 function mergeDays(a: Record<string, StudyDay>, b: Record<string, StudyDay>): Record<string, StudyDay> {
   const out: Record<string, StudyDay> = { ...a };
@@ -215,7 +225,7 @@ export function mergeUserData(a: UserData, b: UserData): UserData {
     bookmarks: mergeMap(a.bookmarks, b.bookmarks),
     notes: mergeMap(a.notes, b.notes),
     progress: mergeMap(a.progress, b.progress),
-    cards: mergeMap(a.cards, b.cards),
+    cards: mergeCards(a.cards, b.cards),
     attempts: mergeMap(a.attempts, b.attempts),
     study_days: mergeDays(a.study_days, b.study_days),
   };

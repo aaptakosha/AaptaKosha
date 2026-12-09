@@ -20,7 +20,7 @@
             "name": "सुश्रुतसंहिता",
             "name_en": "Suśruta Saṃhitā",
             "kind": "samhita",
-            "status": "planned"
+            "status": "partial"
           },
           {
             "id": "ashtanga-hridaya",
@@ -76,7 +76,7 @@
             "name": "भावप्रकाश",
             "name_en": "Bhāvaprakāśa",
             "kind": "compendium",
-            "status": "planned"
+            "status": "partial"
           },
           {
             "id": "chakradatta",
@@ -488,6 +488,182 @@
       "completeness": "full",
       "provenance_path": "provenance/ashtanga.hridaya.sutra.04.json",
       "order": 4
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.05",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.05.json",
+      "title_hi": "द्रवद्रव्यविज्ञानीयाध्यायः",
+      "title_en": "Dravadravyavijñānīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 5,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.05.json",
+      "order": 5
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.06",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.06.json",
+      "title_hi": "अन्नस्वरूपविज्ञानीय अध्याय",
+      "title_en": "Annasvarūpavijñānīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 6,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.06.json",
+      "order": 6
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.07",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.07.json",
+      "title_hi": "अन्नरक्षाध्यायः",
+      "title_en": "Annarakṣā Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 7,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.07.json",
+      "order": 7
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.08",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.08.json",
+      "title_hi": "मात्राशितीय अध्याय",
+      "title_en": "Mātrāśitīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 8,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.08.json",
+      "order": 8
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.09",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.09.json",
+      "title_hi": "द्रव्यादिविज्ञानीय अध्याय",
+      "title_en": "Dravyādivijñānīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 9,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.09.json",
+      "order": 9
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.10",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.10.json",
+      "title_hi": "रसभेदीय अध्याय",
+      "title_en": "Rasabhedīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 10,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.10.json",
+      "order": 10
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.11",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.11.json",
+      "title_hi": "दोषादिविज्ञानीय अध्याय",
+      "title_en": "Doṣādivijñānīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 11,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.11.json",
+      "order": 11
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.12",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.12.json",
+      "title_hi": "दोषभेदीय अध्याय",
+      "title_en": "Doṣabhedīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 12,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.12.json",
+      "order": 12
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.13",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.13.json",
+      "title_hi": "दोषोपक्रमणीय अध्याय",
+      "title_en": "Doṣopakramaṇīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 13,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.13.json",
+      "order": 13
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.14",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.14.json",
+      "title_hi": "द्विविधोपक्रमणीय अध्याय",
+      "title_en": "Dvividhopakramaṇīya Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 14,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.14.json",
+      "order": 14
+    },
+    {
+      "content_id": "ashtanga.hridaya.sutra.15",
+      "kind": "samhita_chapter",
+      "path": "samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.15.json",
+      "title_hi": "शोधनादिगणसंग्रह अध्याय",
+      "title_en": "Śodhanādigaṇasaṃgraha Adhyāya",
+      "text_id": "ashtanga-hridaya",
+      "section_id": "sutrasthana",
+      "chapter_no": 15,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "completeness": "full",
+      "provenance_path": "provenance/ashtanga.hridaya.sutra.15.json",
+      "order": 15
     },
     {
       "content_id": "charaka.sutra.01",
@@ -2463,7 +2639,7 @@
       "content_id": "note.kriya-sharir.02-tridosha",
       "kind": "study_note",
       "path": "notes/note.kriya-sharir.02-tridosha.json",
-      "title": "Kriya Sharir — Tridosha (त्रिदोष)",
+      "title": "Kriya Sharir — Chapter 3: Tridosha (त्रिदोष)",
       "subject_ids": [
         "AyUG-KS"
       ],
@@ -2473,7 +2649,7 @@
       "content_id": "note.kriya-sharir.03-vata-pitta-kapha-bheda",
       "kind": "study_note",
       "path": "notes/note.kriya-sharir.03-vata-pitta-kapha-bheda.json",
-      "title": "Kriya Sharir — Vata, Pitta and Kapha: five types each",
+      "title": "Kriya Sharir — Chapter 5: Pitta Dosha (पित्त दोष), with the five types of Vata and Kapha",
       "subject_ids": [
         "AyUG-KS"
       ],

@@ -215,7 +215,7 @@ th { background: var(--neem-soft); }
 .band-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .feature-link { font-weight: 600; color: var(--neem); }
 
-.shelf { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 14px; }
+.shelf { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-top: 14px; }
 .spine { position: relative; display: flex; flex-direction: column; gap: 2px; min-height: 168px; padding: 16px 14px 14px 26px; border-radius: 8px 14px 14px 8px; text-decoration: none; color: var(--masi); background: linear-gradient(90deg, var(--accent-soft), var(--patra-light) 70%); border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform 0.15s ease; }
 .spine::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 12px; border-radius: 8px 0 0 8px; background: repeating-linear-gradient(180deg, var(--accent) 0 26px, color-mix(in srgb, var(--accent) 80%, #000) 26px 29px); }
 .spine:hover { transform: translateY(-3px); border-color: var(--accent); }
@@ -345,6 +345,29 @@ th { background: var(--neem-soft); }
 .tika-block { background: var(--accent-soft); border-radius: 10px; padding: 10px 14px; border: 0; margin: 12px 0; }
 .colophon { text-align: center; color: var(--muted); }
 .verse-actions { margin-top: 10px; }
+/* One "⋯" per verse; the single shared menu (verse-menu.tsx) is portalled next to the pressed button. */
+.verse-menu-anchor { position: relative; display: block; }
+.verse-menu-btn { display: block; margin: 6px 0 0 auto; min-width: 32px; min-height: 32px; padding: 0 6px; border: 1px solid transparent; border-radius: 999px; background: none; color: var(--muted); font-size: 1.15rem; line-height: 1; cursor: pointer; }
+.verse-menu-btn:hover, .verse-menu-btn[aria-expanded="true"] { border-color: var(--line); color: var(--accent-ink); }
+.verse-menu-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.verse-menu-btn.on { color: var(--haridra-text); }
+.verse-menu-btn.on::after { content: "★"; font-size: 0.7rem; margin-left: 2px; vertical-align: super; }
+.verse-menu { position: absolute; z-index: 30; left: 0; top: calc(100% + 4px); min-width: 200px; display: flex; flex-direction: column; padding: 6px; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); text-align: left; }
+.verse-menu-item { display: flex; gap: 10px; align-items: center; width: 100%; min-height: 40px; padding: 6px 10px; border: 0; border-radius: 8px; background: none; color: inherit; font: inherit; font-size: 0.92rem; text-align: left; cursor: pointer; }
+.verse-menu-item:hover, .verse-menu-item:focus-visible { background: var(--accent-soft); outline: none; }
+.reader[data-tint="night"] .verse-menu { background: #24201a; color: #ece3cf; border-color: #3a3326; }
+.verse-user:empty { display: none; }
+.chapter-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 18px 0; }
+.chapter-nav-top { margin: 6px 0 12px; }
+.chapter-nav-link { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: var(--accent-ink); background: var(--card); }
+.chapter-nav-top .chapter-nav-link { padding: 6px 12px; font-size: 0.9rem; }
+.chapter-nav-link:hover { border-color: var(--accent); }
+.chapter-nav-link.next { text-align: right; grid-column: 2; }
+.chapter-nav-dir { font-weight: 600; font-size: 0.85rem; }
+.chapter-nav-title { color: var(--muted); font-size: 0.92rem; }
+.sources-notes summary { cursor: pointer; font-weight: 600; }
+.sthana-title { margin: 14px 0 0; font-size: 1rem; color: var(--accent-ink); }
+.sthana-title .muted { font-weight: 400; }
 .verse-actions-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .user-note { background: var(--haridra-soft); border-radius: 10px; padding: 8px 12px; margin-top: 8px; white-space: pre-wrap; transform: rotate(-0.4deg); box-shadow: 1px 2px 0 rgba(138, 90, 19, 0.15); }
 .user-note p { margin: 0 0 4px; }
@@ -353,6 +376,42 @@ th { background: var(--neem-soft); }
 .prose { background: var(--patra-light); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; }
 .prose h2 { color: var(--neem); margin-top: 1.2em; }
 .sanskrit-quote { border-left: 4px solid var(--haridra); margin: 12px 0; padding: 4px 14px; background: var(--haridra-soft); font-family: var(--font-shloka); }
+/* study-note ==highlight== */
+.md-mark { background: #fdeeb0; color: inherit; padding: 0 2px; border-radius: 3px; }
+/* study-note infographics: ![caption](/notes/img/name.svg) */
+.note-figure { margin: 18px 0; text-align: center; }
+.note-figure img { display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto; border-radius: 10px; }
+.note-figure figcaption { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
+/* study-note callouts: > [!SHLOKA|KEY|MEMORY|MISTAKE|EXAM|CLINICAL] title */
+.callout { --c: var(--neem); --c-soft: var(--neem-soft); --c-text: var(--neem); border-left: 4px solid var(--c); background: var(--c-soft); border-radius: 10px; margin: 14px 0; padding: 8px 14px; }
+.callout p { margin: 4px 0; }
+.callout-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; color: var(--c-text); }
+.callout-icon { font-weight: 700; }
+.callout-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
+.callout-title { font-weight: 600; }
+.callout p.callout-verse { font-family: var(--font-shloka); font-size: 1.12em; line-height: 1.75; color: #3b2b12; margin: 0; }
+.callout p.callout-gloss { font-size: 0.95em; line-height: 1.6; margin-top: 4px; }
+.callout-shloka { --c: var(--haridra); --c-soft: var(--haridra-soft); --c-text: var(--haridra-text); }
+.callout-key { --c: var(--ok); --c-soft: var(--ok-soft); --c-text: #1f5a37; }
+.callout-memory { --c: var(--plum); --c-soft: var(--plum-soft); --c-text: var(--plum); }
+.callout-mistake { --c: var(--sindoor); --c-soft: var(--sindoor-soft); --c-text: #8e3423; }
+.callout-exam { --c: var(--nila); --c-soft: var(--nila-soft); --c-text: var(--nila); }
+.callout-clinical { --c: #1f8a86; --c-soft: #e2f4f3; --c-text: #146663; }
+/* study-note collapsible ## sections (<details class="note-section">) and Must know / Good to know badges */
+.note-toolbar { display: flex; justify-content: flex-end; margin: 8px 0 4px; }
+.note-expand { font-size: 0.85rem; padding: 4px 10px; }
+.note-section { border-top: 1px solid var(--line); }
+.note-section > summary { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; cursor: pointer; list-style: none; padding: 10px 0; }
+.note-section > summary::-webkit-details-marker { display: none; }
+.note-section > summary::before { content: "▸"; color: var(--neem); font-size: 0.9em; transition: transform 0.15s; }
+.note-section[open] > summary::before { transform: rotate(90deg); }
+.note-section > summary > h2, .note-section > summary > h3 { margin: 0; flex: 1 1 auto; min-width: 0; }
+.note-section > summary:focus-visible { outline: 2px solid var(--neem); outline-offset: 2px; border-radius: 4px; }
+.note-section-body { padding-bottom: 8px; }
+.md-label { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; border-radius: 999px; padding: 2px 8px; vertical-align: middle; white-space: nowrap; }
+.md-label-must { background: var(--sindoor-soft); color: #8e3423; }
+.md-label-good { background: var(--neem-soft); color: var(--neem); }
+@media print { .note-toolbar { display: none; } }
 .terms { display: flex; flex-wrap: wrap; gap: 4px; }
 .qr { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
 .qr dt { font-weight: 700; color: var(--neem); } .qr dd { margin: 0; }
@@ -521,7 +580,10 @@ th { background: var(--neem-soft); }
   .leaf::before { left: 12px; } .leaf::after { right: 12px; }
   .sanskrit { font-size: 1.15rem; }
   .verse { grid-template-columns: 1fr; }
-  .verse-margin { text-align: left; border-right: 0; padding: 0 0 2px; }
+  .verse-margin { text-align: left; border-right: 0; padding: 0 0 2px; display: flex; align-items: center; justify-content: space-between; }
+  .verse-menu-btn { margin: 0; }
+  .verse-menu-anchor { display: inline-block; }
+  .verse-menu { left: auto; right: 0; }
   .reader-toolbar { margin-left: -14px; margin-right: -14px; padding: 6px 14px; }
   .seg-btn { padding: 6px 10px; font-size: 0.92rem; }
   .bar-row { grid-template-columns: 110px 1fr 44px; }
@@ -805,3 +867,24 @@ html.auth-hint .landing { visibility: hidden; animation: locale-reveal 0s linear
 .paper-cell.done { background: var(--line); }
 .paper-cell.current { outline: 2px solid var(--ink); }
 .question-figure { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+
+/* Review badges (audit C1): calm status labels on notes, shlokas and chapter heads. No JS: <details> opens the hint. */
+.review-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+.review-badge { position: relative; display: inline-block; font-size: 0.78rem; line-height: 1.4; vertical-align: middle; }
+.review-badge > summary, span.review-badge { display: inline-flex; align-items: center; gap: 5px; list-style: none; cursor: pointer; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--patra-light); color: var(--muted); font-weight: 500; }
+span.review-badge { cursor: default; }
+.review-badge > summary::-webkit-details-marker { display: none; }
+.review-badge > summary:focus-visible { outline: 2px solid var(--neem); outline-offset: 2px; }
+.review-ok > summary, span.review-ok { color: var(--neem); border-color: color-mix(in srgb, var(--neem) 25%, var(--line)); }
+.review-warn > summary, span.review-warn { color: var(--haridra-text); background: var(--haridra-soft); border-color: color-mix(in srgb, var(--haridra) 35%, var(--line)); }
+.review-count { font-weight: 700; }
+.review-i { display: inline-grid; place-items: center; width: 14px; height: 14px; border-radius: 50%; border: 1px solid currentColor; font-size: 0.62rem; font-style: italic; font-family: Georgia, serif; opacity: 0.7; }
+.review-hint { position: absolute; z-index: 15; left: 0; top: calc(100% + 6px); width: min(300px, 80vw); margin: 0; padding: 10px 12px; font-size: 0.82rem; font-weight: 400; color: var(--masi); background: var(--patra-light); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(40, 30, 10, 0.14); }
+.review-list span.review-badge { margin-left: 6px; font-size: 0.72rem; }
+.review-filter { display: flex; flex-wrap: wrap; gap: 6px; border: 0; padding: 0; margin: 0 0 10px; }
+.review-filter label { display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.review-filter label:has(input:checked) { background: var(--neem-soft); color: var(--neem); border-color: var(--neem); }
+.review-filter input { margin: 0; accent-color: var(--neem); }
+.card:has(.review-filter input[value="source_checked"]:checked) .review-list > li:not([data-review="source_checked"]),
+.card:has(.review-filter input[value="ai_drafted"]:checked) .review-list > li:not([data-review="ai_drafted"]),
+.card:has(.review-filter input[value="expert_reviewed"]:checked) .review-list > li:not([data-review="expert_reviewed"]) { display: none; }

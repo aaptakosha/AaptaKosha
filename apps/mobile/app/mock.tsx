@@ -1,4 +1,4 @@
-import { questionPool } from "@aaptakosha/core";
+import { MOCK_TEST, questionPool } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Quiz } from "../src/components/quiz";
 import { Loading, Notice, P, Screen } from "../src/components/ui";
@@ -17,7 +17,7 @@ export default function MockScreen() {
     <Screen>
       <P muted>{t("mock_test_desc")}</P>
       {pool.questions.length ? (
-        <Quiz questions={pool.questions} mode="mock" subjectIds={pool.subjects} mock={{ count: 50, secondsPerQuestion: 60 }} />
+        <Quiz questions={pool.questions} mode="mock" subjectIds={pool.subjects} mock={MOCK_TEST} />
       ) : (
         <Notice>{t("no_content_yet")}</Notice>
       )}

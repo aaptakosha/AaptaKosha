@@ -3,14 +3,17 @@ import { Bi } from "@/components/bi";
 import { DailyShloka, type DailyItem } from "@/components/daily-shloka";
 import { HomeGate } from "@/components/home-gate";
 import { HomeStatus } from "@/components/home-status";
-import { ExploreGrid, LandingStory, StoryCta, type ExploreCounts, type StoryMcq, type StoryShelf, type StoryVerse } from "@/components/landing-story";
+import { ExploreGrid, LandingStory, libraryNames, StoryCta, type ExploreCounts, type StoryMcq, type StoryShelf, type StoryVerse } from "@/components/landing-story";
 import { Icon, type IconName } from "@/components/icons";
 import { T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
 import { content, registry, titleOf } from "@/lib/content";
-import { isPyqEntry } from "@aaptakosha/core";
+import { flashcardTotal, isPyqEntry } from "@aaptakosha/core";
 
 type Duo = { hi: string; en: string };
+
+// Texts named in the FAQ come from the library (registry), so they match /samhita.
+const LIBRARY_TITLES = content.samhitaLibrary().map((g) => g.title);
 
 const FAQ: { q: Duo; a: Duo }[] = [
   {
@@ -18,12 +21,12 @@ const FAQ: { q: Duo; a: Duo }[] = [
     a: { hi: "नहीं। बिना साइन-इन पढ़ें और अभ्यास करें; प्रगति इसी डिवाइस पर रहती है। साइन-इन करने पर यह फ़ोन और वेब में सिंक होती है।", en: "No. Read and practise without signing in; progress stays on this device. Sign in to sync it across phone and web." },
   },
   {
-    q: { hi: "कौन-सी संहिताएँ उपलब्ध हैं?", en: "Which Samhitas are included?" },
-    a: { hi: "चरक, सुश्रुत, अष्टाङ्गहृदय, माधवनिदान और शार्ङ्गधर — अध्याय लगातार जोड़े जा रहे हैं। हर अध्याय पर उसकी पूर्णता (पूर्ण / आंशिक / रूपरेखा) दिखती है।", en: "Charaka, Sushruta, Ashtanga Hridaya, Madhava Nidana and Sharangadhara. Chapters are added steadily, and each shows whether it is full, partial or an outline." },
+    q: { hi: "कौन-से ग्रन्थ उपलब्ध हैं?", en: "Which texts are included?" },
+    a: { hi: `${libraryNames(LIBRARY_TITLES, "hi")} — अध्याय लगातार जोड़े जा रहे हैं। हर अध्याय पर उसकी पूर्णता (पूर्ण / आंशिक / रूपरेखा) दिखती है।`, en: `${libraryNames(LIBRARY_TITLES, "en")}. Chapters are added steadily, and each shows whether it is full, partial or an outline.` },
   },
   {
     q: { hi: "अनुवाद कितना विश्वसनीय है?", en: "How reliable is the Hindi anuvad?" },
-    a: { hi: "स्रोत संस्करण हर अध्याय में दिए गए हैं। कुछ अनुवाद समीक्षा-अधीन चिह्नित हैं — कोई त्रुटि दिखे तो श्लोक के नीचे ‘त्रुटि बताएँ’ दबाएँ।", en: "Source editions are cited on every chapter. Some anuvad is marked as pending review; if you spot a mistake, tap 'Report a mistake' under the verse." },
+    a: { hi: "स्रोत संस्करण हर अध्याय में दिए गए हैं। कुछ अनुवाद समीक्षा-अधीन चिह्नित हैं — कोई त्रुटि दिखे तो श्लोक के पास ⋯ मेनू में ‘त्रुटि बताएँ’ चुनें।", en: "Source editions are cited on every chapter. Some anuvad is marked as pending review; if you spot a mistake, open the ⋯ menu beside the verse and choose 'Report a mistake'." },
   },
   {
     q: { hi: "क्या यह NCISM पाठ्यक्रम के अनुसार है?", en: "Does it follow the NCISM syllabus?" },
@@ -110,7 +113,8 @@ async function storyData(years: { year: number; title_hi: string; title_en: stri
       years: years.map((y) => ({ year: y.year, hi: y.title_hi, en: y.title_en, subjects: y.subjects.length })),
       questions: sum(assessments, "question_count"),
       pyqQuestions: sum(assessments.filter(isPyqEntry), "question_count"),
-      cards: sum(content.list("flashcard_deck"), "card_count"),
+      // Same function as /flashcards, so authored decks + dravya cards are counted alike.
+      cards: flashcardTotal(await content.decks(), dravyaSets),
       dravya: dravyaSets.reduce((a, s) => a + s.items.length, 0),
     },
   };

@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { curriculumVersesInOrder } from "@aaptakosha/core";
+import { curriculumVersesInOrder, noteReviewBadge } from "@aaptakosha/core";
 import { Markdown } from "@/components/markdown";
 import { T } from "@/components/providers";
 import { ReadingTracker } from "@/components/reading-tracker";
+import { ReviewBadge } from "@/components/review-badge";
 import { VerseActions } from "@/components/verse-actions";
 import { content, titleOf } from "@/lib/content";
 
@@ -32,6 +33,7 @@ export default async function StudyPage({ params }: Params) {
   if (doc.kind === "study_note") {
     return (
       <div className="reader">
+        <div className="review-row"><ReviewBadge badge={noteReviewBadge(doc)} /></div>
         <VerseActions contentId={id} label={doc.title} />
         <Markdown source={doc.body_md} />
         {doc.related && (

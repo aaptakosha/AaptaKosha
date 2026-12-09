@@ -28,7 +28,7 @@
       "role": "publisher"
     }
   ],
-  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 6 July 2024 (Shift 1). Question text is the English version, read from the official paper images and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 16 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), start of question not cleanly extracted, symbol not cleanly extracted).",
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 6 July 2024 (Shift 1). Question text is the English version, read from the official paper images and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 16 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), start of question not cleanly extracted, symbol not cleanly extracted). Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
   "paper": {
     "exam": "AIAPGET",
     "year": 2024,
@@ -68,6 +68,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "NTA's final key links क्षीरालसक in Kashyapa to affliction by रेवती ग्रह. Most textbooks teach क्षीरालसक as a disease caused by breast milk vitiated by all three दोष, so this key is on the review list.",
       "tags": [
         "Kaumarabhritya",
         "Kashyapa Samhita"
@@ -100,6 +101,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "अरिकीलक is described only in the Kashyapa Samhita, so it is that text's own contribution.",
       "tags": [
         "Kaumarabhritya"
       ],
@@ -131,6 +133,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "The assertion is correct: strong regular medicines are avoided in young children. The reason is wrong: in children प्राण, दोष, धातु, बल and ओज are immature and unstable (अपरिपक्व), not balanced. That instability is why the assertion holds.",
       "tags": [
         "Kaumarabhritya"
       ],
@@ -162,6 +165,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Gopalan's hypothesis is the reverse of Statement I: marasmus is successful adaptation to low intake and kwashiorkor is dysadaptation. So Statement I is incorrect. Statement II (free-radical excess and failure of protective mechanisms in kwashiorkor, Golden's theory) is keyed correct.",
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -191,10 +195,11 @@
         }
       ],
       "correct_option_ids": [],
+      "explanation_hi": "NTA dropped this question in its final key, so it is not scored. For reference, Charaka's rule for तरुण ज्वर is “लङ्घनं स्वेदनं कालो यवाग्वस्तिक्तको रसः। पाचनान्यविपक्वानां दोषाणां तरुणे ज्वरे” (च. चि. ३).",
+      "points": 1,
       "answer_status": "dropped",
       "source_question_id": "133327307",
-      "source_number": 67,
-      "points": 1
+      "source_number": 67
     },
     {
       "question_id": "aiapget.2024.ayurveda.02.q068",
@@ -218,10 +223,11 @@
         }
       ],
       "correct_option_ids": [],
+      "explanation_hi": "NTA dropped this question in its final key, so it is not scored. For reference, Charaka describes the person freed from fever as “विगतक्लमसन्तापमव्यथं विमलेन्द्रियम्” (च. चि. ३).",
+      "points": 1,
       "answer_status": "dropped",
       "source_question_id": "133327308",
-      "source_number": 68,
-      "points": 1
+      "source_number": 68
     },
     {
       "question_id": "aiapget.2024.ayurveda.02.q070",
@@ -247,6 +253,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "In the पूर्वरूप of वातरक्त, Vagbhata says the signs are 'भविष्यतः कुष्ठसमम्' — like those of कुष्ठ that is about to develop (अ. हृ. नि. १६, वातशोणित निदान).",
       "tags": [
         "Kayachikitsa",
         "Ashtanga Hridaya"
@@ -278,9 +285,10 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Charaka gives पाचन कषाय for the साम दोष and शमनीय कषाय to pacify the दोष once ripened, after the sixth day of fever (च. चि. ३). R explains A.",
+      "points": 1,
       "source_question_id": "133327311",
-      "source_number": 71,
-      "points": 1
+      "source_number": 71
     },
     {
       "question_id": "aiapget.2024.ayurveda.02.q072",
@@ -306,6 +314,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "तक्र is कषाय–अम्ल–मधुर, उष्ण, रूक्ष, विकासी, दीपन, ग्राही, लघु, मधुर विपाक and अविदाही. That is why it suits ग्रहणी (Chakradatta, ग्रहणी chikitsa; च. चि. १५). Option D (शीत, व्यवायी, स्निग्ध) does not describe तक्र.",
       "tags": [
         "Kayachikitsa",
         "Chakradatta"
@@ -338,6 +347,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka opens रक्तपित्त with “महागदं महावेगमग्निवच्छीघ्रकारि च” — a great disease, of great speed, that acts quickly like fire (च. चि. ४/५).",
       "tags": [
         "Kayachikitsa",
         "Charaka Samhita"
@@ -370,6 +380,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka's six पित्तज प्रमेह are क्षार, काल, नील, लोहित, माञ्जिष्ठ and हारिद्र (च. नि. ४). वसामेह is वातज, and शुक्र and इक्षु मेह are कफज.",
       "tags": [
         "Kayachikitsa",
         "Charaka Samhita"
@@ -402,6 +413,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Sushruta prescribes the षड्धरण योग for वात in the आमाशय (सु. चि. ४, वातव्याधि चिकित्सा).",
       "tags": [
         "Panchakarma",
         "Sushruta Samhita"
@@ -434,6 +446,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Serum 25-OH vitamin D: deficiency <20 ng/ml, insufficiency 21–29 ng/ml, sufficiency ≥30 ng/ml (Endocrine Society).",
       "tags": [
         "Kriya Sharira"
       ],
@@ -465,6 +478,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka gives तैल पञ्चक in the treatment of गुल्म (च. चि. ५).",
       "tags": [
         "Kayachikitsa"
       ],
@@ -495,6 +509,11 @@
       ],
       "correct_option_ids": [
         "o2"
+      ],
+      "explanation_hi": "Holding back a sneeze causes headache, weak senses, neck stiffness and अर्दित: “शिरोर्तीन्द्रियदौर्बल्यमन्यास्तम्भार्दितं क्षुतेः” — अ. हृ. सू. ४/९ (also च. सू. ७/१६).",
+      "refs": [
+        "ashtanga.hridaya.sutra.04.9",
+        "charaka.sutra.07.016"
       ],
       "tags": [
         "Swasthavritta & Yoga",
@@ -528,6 +547,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "“अष्टाविंशतिरित्येता यवाग्वः परिकीर्तिताः। पञ्चकर्माणि चाश्रित्य…” — Charaka lists 28 यवागू (च. सू. २/३४).",
+      "refs": [
+        "charaka.sutra.02.034"
+      ],
       "tags": [
         "Panchakarma"
       ],
@@ -559,6 +582,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka: “पित्तकृत् सृष्टविण्मूत्रः पाकोऽम्लः शुक्रनाशनः” — अम्ल विपाक is called शुक्रनाशन (च. सू. २६/६२). Katu vipaka is also 'शुक्रहा' in the previous line, so this question is on the review list as ambiguous; the keyed word matches अम्ल.",
       "tags": [
         "Dravyaguna",
         "Charaka Samhita"
@@ -591,6 +615,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Vagbhata gives एकायाम as another name for अर्दित (अ. हृ. नि. १५, वातव्याधि निदान).",
       "tags": [
         "Kayachikitsa",
         "Ashtanga Hridaya"
@@ -623,6 +648,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka's signs of शिरोविरेचन अतियोग include pain in the eyes, temples (शङ्ख) and ears (च. सि.). Pain in the nose (नासा अर्ति) is not in the list, so it is keyed.",
       "tags": [
         "Panchakarma",
         "Charaka Samhita"
@@ -653,6 +679,10 @@
       ],
       "correct_option_ids": [
         "o3"
+      ],
+      "explanation_hi": "मृदु पाक sneha is for नस्य, मध्यम for drinking and बस्ति, and खर for अभ्यङ्ग and कर्णपूरण (Sushruta; also शा. म. ९/१८: “नस्यार्थं स्यान्मृदुः पाको मध्यमः सर्वकर्मसु अभ्यङ्गार्थं खरः”).",
+      "refs": [
+        "sarangadhara.madhyama.09.18"
       ],
       "tags": [
         "Shalakya Tantra",
@@ -686,6 +716,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Sushruta's पूर्वरूप of अश्मरी: बस्तिपीडा, अरोचक, मूत्रकृच्छ्र, fever, pain around the bladder and goat-smelling urine (सु. नि. ३). मूत्राघात is not one of them.",
       "tags": [
         "Shalya Tantra",
         "Sushruta Samhita"
@@ -718,6 +749,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Gynaecomastia occurs with hCG-secreting testicular tumours (teratoma), with testicular atrophy in leprosy, and with cirrhosis (less oestrogen breakdown). Pulmonary tuberculosis is not a recognised cause.",
       "tags": [
         "Shalya Tantra"
       ],
@@ -749,9 +781,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Sushruta forbids day sleep to a wounded person: “दिवास्वप्नाद्व्रणे कण्डूर्गात्राणां गौरवं तथा। श्वयथुर्वेदना रागः स्रावश्चैव भवेद् भृशम्” (सु. सू. १९). Day sleep causes itching, heaviness, redness and discharge, so both statements are incorrect.",
+      "points": 1,
       "source_question_id": "133327336",
-      "source_number": 96,
-      "points": 1
+      "source_number": 96
     },
     {
       "question_id": "aiapget.2024.ayurveda.02.q098",
@@ -777,6 +810,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Grey Turner's sign (flank bruising) comes from retroperitoneal haemorrhage tracking to the flanks, classically in severe acute haemorrhagic pancreatitis.",
       "tags": [
         "Shalya Tantra"
       ],
@@ -808,6 +842,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta: शराविका प्रमेह पिडका is raised at the edges and depressed in the middle (अन्तोन्नता मध्यनिम्ना), like a saucer (शराव) (सु. नि. ६).",
       "tags": [
         "Shalya Tantra",
         "Sushruta Samhita"
@@ -840,6 +875,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Sushruta: blood collected in the आमाशय (stomach) is removed by वमन, and blood in the पक्वाशय by विरेचन (सु. चि. २, सद्योव्रण चिकित्सा).",
       "tags": [
         "Shalya Tantra",
         "Sushruta Samhita"
@@ -872,6 +908,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "NTA keys the proximal stomach (cardia), reflecting the modern rise of proximal gastric cancer. Older standard texts give the antrum/pylorus (distal stomach) as the commonest site, so this key is on the review list.",
       "tags": [
         "Shalya Tantra"
       ],
@@ -903,6 +940,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta lists 12 अशस्त्रकृत्य (medically treated) eye diseases (सु. उ. १).",
       "tags": [
         "Shalakya Tantra",
         "Sushruta Samhita"
@@ -935,6 +973,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Vagbhata specially mentions पुष्पकासीस अञ्जन for पक्ष्मशात (loss of eyelashes) (अ. हृ. उ., वर्त्मरोग प्रतिषेध).",
       "tags": [
         "Shalakya Tantra",
         "Ashtanga Hridaya"
@@ -967,6 +1006,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "पित्तज अभिष्यन्द: “दाहः प्रपाकः शिशिराभिनन्दा…” — burning, inflammation and a liking for cold things (सु. उ. ६).",
       "tags": [
         "Shalakya Tantra",
         "Sushruta Samhita"
@@ -999,6 +1039,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "A child's Eustachian tube is short, wide and nearly horizontal, so nasopharyngeal infection reaches the middle ear easily. That is why otitis media is commoner in children: R explains A.",
       "tags": [
         "Shalakya Tantra"
       ],
@@ -1030,6 +1071,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Sushruta places अलस among क्षुद्र रोग: damp, itchy, cracked skin between the toes caused by कफ and रक्त (सु. नि. १३).",
       "tags": [
         "Shalakya Tantra",
         "Sushruta Samhita"
@@ -1062,6 +1104,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Sushruta prescribes बला तैल (for नस्य) in नासानाह, the blocked nose of वात–कफ (सु. उ. २२–२३, नासारोग).",
       "tags": [
         "Shalakya Tantra",
         "Sushruta Samhita"
@@ -1094,6 +1137,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "In primary open-angle glaucoma, constant pressure on the ciliary muscle and its nerves causes early accommodative failure. Patients therefore need frequent changes of presbyopic glasses: R explains A (Khurana, Ophthalmology).",
       "tags": [
         "Shalakya Tantra"
       ],
@@ -1125,6 +1169,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Mean, median and mode are measures of central tendency. Probability is not.",
       "tags": [
         "Research Methodology"
       ],
@@ -1156,6 +1201,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "The Wilcoxon signed-rank test is non-parametric (paired, ranked data). The t-test, F-test and ANOVA are parametric.",
       "tags": [
         "Research Methodology"
       ],
@@ -1186,6 +1232,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "A cross-sectional study only observes exposure and outcome at one point in time. RCTs and cross-over designs are interventional (experimental).",
       "tags": [
         "Research Methodology"
       ],
@@ -1217,6 +1264,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Parametric tests are used for quantitative (interval/ratio) data, so A is true. Data obtained by ranking are ordinal and call for non-parametric tests, so R is false.",
       "tags": [
         "Research Methodology"
       ],
@@ -1247,6 +1295,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "The definitions are swapped. Fabrication is making up data; falsification is altering or distorting real data. So both statements are false.",
       "tags": [
         "Research Methodology"
       ],
@@ -1278,6 +1327,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "SUPRAJA is the National AYUSH Mission programme for maternal and child (neonatal) health through Ayurveda.",
       "tags": [
         "Ayush GK"
       ],
@@ -1308,6 +1358,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "The 'Journal of Ayurveda' is published by the National Institute of Ayurveda, Jaipur.",
       "tags": [
         "Ayush GK"
       ],
@@ -1339,6 +1390,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "The National Institute of Homoeopathy is in Kolkata (Salt Lake), West Bengal.",
       "tags": [
         "Ayush GK"
       ],
@@ -1370,6 +1422,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "The AYURSWASTHYA Yojana has two components: AYUSH & Public Health, and the Centre of Excellence.",
       "tags": [
         "Ayush GK"
       ],
@@ -1401,6 +1454,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "SMART was launched by NCISM together with the Central Council for Research in Ayurvedic Sciences (CCRAS).",
       "tags": [
         "Ayush GK"
       ],

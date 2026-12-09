@@ -1,6 +1,6 @@
 "use client";
-import { useMemo, useState } from "react";
-import { buildQueue, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard } from "@aaptakosha/core";
+import { useEffect, useMemo, useState } from "react";
+import { gradeForButton, DAILY_NEW_CARDS, nextDueAt, recordReview, REVIEW_BUTTONS, studyQueue, type Flashcard } from "@aaptakosha/core";
 import { useLocale, useUserData } from "./providers";
 
 export type DeckSummary = { deck_id: string; title: string; cards: Flashcard[] };
@@ -10,14 +10,26 @@ export function Flashcards({ decks, initialDeck }: { decks: DeckSummary[]; initi
   const { data, update } = useUserData();
   const [deckId, setDeckId] = useState<string>(initialDeck && decks.some((d) => d.deck_id === initialDeck) ? initialDeck : "all");
   const [flipped, setFlipped] = useState(false);
-  // Freeze "now" per session step so the queue does not reshuffle while a card is open.
+  // "now" moves on each grade (and when a relearning card comes due), never while a card is open.
   const [now, setNow] = useState(() => new Date());
 
   const cards = useMemo(() => (deckId === "all" ? decks.flatMap((d) => d.cards) : decks.find((d) => d.deck_id === deckId)?.cards ?? []), [decks, deckId]);
   const byId = useMemo(() => new Map(cards.map((c) => [c.card_id, c])), [cards]);
-  const queue = useMemo(() => buildQueue(cards.map((c) => c.card_id), data.cards, { now, newLimit: 20 }), [cards, data.cards, now]);
-  const dueCount = queue.filter((id) => data.cards[id]).length;
+  // New cards are a daily cap (20 per local day, all decks); "now" is re-read on every grade.
+  const { queue, due: dueCount, fresh: newCount } = useMemo(
+    () => studyQueue(cards.map((c) => c.card_id), data.cards, { now, newLimit: DAILY_NEW_CARDS }),
+    [cards, data.cards, now],
+  );
   const current = queue[0] ? byId.get(queue[0]) : undefined;
+  // With nothing to show, wake up when the next relearning card ("Again", a few minutes) comes due.
+  const wakeAt = useMemo(() => (current ? undefined : nextDueAt(cards.map((c) => c.card_id), data.cards, now)), [current, cards, data.cards, now]);
+  useEffect(() => {
+    if (!wakeAt) return;
+    const ms = wakeAt.getTime() - Date.now();
+    if (ms > 30 * 60 * 1000) return;
+    const id = setTimeout(() => setNow(new Date()), Math.max(0, ms) + 500);
+    return () => clearTimeout(id);
+  }, [wakeAt]);
 
   const grade = (key: (typeof REVIEW_BUTTONS)[number]["key"]) => {
     if (!current) return;
@@ -36,7 +48,7 @@ export function Flashcards({ decks, initialDeck }: { decks: DeckSummary[]; initi
             <option key={d.deck_id} value={d.deck_id}>{d.title} ({d.cards.length})</option>
           ))}
         </select>
-        <span className="muted">{dueCount} {t("due_today")} · {queue.length - dueCount} {t("new_cards")}</span>
+        <span className="muted">{dueCount} {t("due_today")} · {newCount} {t("new_cards")}</span>
       </div>
       {current ? (
         <div className="flashcard-wrap">

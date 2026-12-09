@@ -1,0 +1,518 @@
+#!/usr/bin/env python3
+"""Builds the study-note infographics into apps/web/public/notes/img/ (SVG + 2x PNG twin).
+
+Original artwork, drawn from the note text only. Run from the repo root:
+    python3 packages/content/scripts/note-images/build.py
+Needs resvg-py (`pip install resvg-py`; resvg shapes Devanagari conjuncts correctly, cairosvg
+does not) + Pillow, and the fonts Noto Sans Devanagari / DejaVu Sans in ~/.fonts or system fonts.
+The PNG twin is what the mobile app loads (React Native has no built-in SVG support).
+"""
+import math
+import sys
+from pathlib import Path
+
+import resvg_py
+
+sys.path.insert(0, str(Path(__file__).parent))
+from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, text_width  # noqa: E402
+
+OUT = Path(__file__).resolve().parents[4] / "apps/web/public/notes/img"
+
+
+# ---------------------------------------------------------------- रोगनिदान 04
+def rn04_kriyakala():
+    stages = [
+        ("सञ्चय", "collects — दोष builds up in its own seat", "teal", None),
+        ("प्रकोप", "excites — ready to overflow", "saffron", "= कोप of वाग्भट (अ. हृ. सू. १२/२४)"),
+        ("प्रसर", "spreads — leaves its seat", "saffron", None),
+        ("स्थानसंश्रय", "settles at a site in the body", "purple", "सम्मूर्च्छना of दोष with दूष्य"),
+        ("व्यक्ति", "disease appears", "red", None),
+        ("भेद", "complications / chronic form", "red", None),
+    ]
+    row, top = 112, 140
+    s = Svg(800, top + row * 6 + 40, "षट्क्रियाकाल — six stages of disease",
+            "Vertical timeline of Sushruta's six kriyakala stages: सञ्चय, प्रकोप, प्रसर, स्थानसंश्रय, व्यक्ति, भेद.")
+    s.header("षट्क्रियाकाल — six stages of disease", "सुश्रुत, सु. सू. २१ · the order in which disease develops")
+    for i, (name, en, col, note) in enumerate(stages):
+        c = P[col]
+        y = top + i * row
+        cx = 82
+        if i < 5:
+            s.line(cx, y + 34, cx, y + row + 2, LINE, 6)
+        s.circle(cx, y + 34, 30, fill=c[0])
+        s.text(cx, y + 45, "१२३४५६"[i], 30, "#fff", bold=True, anchor="middle")
+        s.rect(130, y, 630, row - 18, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(152, y + 42, name, 32, c[2], bold=True, maxw=230)
+        s.text(152, y + 78, en, 23, INK, maxw=590)
+        if note:
+            s.text(740, y + 40, note, 20, c[2], anchor="end", maxw=330)
+    return s
+
+
+def rn04_dosha_bheda():
+    s = Svg(800, 1010, "62 दोषभेद — counting दोष combinations",
+            "Tree of the 62 dosha variants: 25 by increase, 25 by decrease, 12 mixed; with प्रकृत सम 63.")
+    s.header("62 दोषभेद (दोषविकल्प)", "each दोष can be वृद्ध (up), सम (normal) or क्षीण (down)")
+
+    def band(y, h, col, title, count):
+        c = P[col]
+        s.rect(30, y, 740, h, fill=c[1], stroke=c[0], sw=2, rx=16)
+        s.text(54, y + 46, title, 30, c[2], bold=True, maxw=560)
+        s.circle(712, y + 36, 32, fill=c[0])
+        s.text(712, y + 47, str(count), 30, "#fff", bold=True, anchor="middle")
+
+    def chip(x, y, w, h, col, big, line1, line2=None):
+        c = P[col]
+        s.rect(x, y, w, h, fill="#fff", stroke=c[0], sw=2, rx=12)
+        s.text(x + w / 2, y + 44, big, 34, c[0], bold=True, anchor="middle")
+        s.text(x + w / 2, y + 78, line1, 22, INK, anchor="middle", maxw=w - 16)
+        if line2:
+            s.text(x + w / 2, y + 106, line2, 19, MUTED, anchor="middle", maxw=w - 16)
+
+    # वृद्धि
+    y = 135
+    band(y, 300, "red", "वृद्धि only (increase)", 25)
+    cw = 220
+    xs = [54, 54 + cw + 16, 54 + 2 * (cw + 16)]
+    chip(xs[0], y + 80, cw, 122, "red", "3", "one दोष up")
+    chip(xs[1], y + 80, cw, 122, "red", "9", "two दोष up", "3 equal + 6 unequal")
+    chip(xs[2], y + 80, cw, 122, "red", "13", "all three up", "see below")
+    s.text(400, y + 238, "13 = 1 all equal + 3 one-dominant", 21, P["red"][2], anchor="middle", maxw=700)
+    s.text(400, y + 268, "+ 3 two-dominant + 6 all-unequal", 21, P["red"][2], anchor="middle", maxw=700)
+    # क्षय
+    y = 455
+    band(y, 150, "blue", "क्षय only (decrease)", 25)
+    s.text(54, y + 92, "mirror image of वृद्धि — one, two or all three down", 23, INK, maxw=620)
+    s.text(54, y + 128, "3 + 9 + 13 = 25", 26, P["blue"][2], bold=True, maxw=620)
+    # mixed
+    y = 625
+    band(y, 250, "purple", "Mixed वृद्धि + क्षय", 12)
+    chip(xs[0], y + 80, cw, 122, "purple", "6", "one up, one सम,", "one down")
+    chip(xs[1], y + 80, cw, 122, "purple", "3", "one up, two down")
+    chip(xs[2], y + 80, cw, 122, "purple", "3", "two up, one down")
+    s.text(400, y + 232, "up = वृद्ध  ·  सम = normal  ·  down = क्षीण", 20, MUTED, anchor="middle")
+    # total
+    y = 895
+    s.rect(30, y, 740, 80, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=16)
+    s.text(400, y + 38, "25 + 25 + 12 = 62", 32, P["saffron"][2], bold=True, anchor="middle")
+    s.text(400, y + 68, "+ 1 प्रकृत सम (all three normal = health) = 63", 21, INK, anchor="middle", maxw=700)
+    return s
+
+
+def rn04_avarana():
+    s = Svg(800, 700, "आवरण — वात blocked by a covering factor",
+            "Normal वात moves freely; in आवरण another factor covers वात and the signs of both appear.")
+    s.header("आवरण (obstruction of वात)", "वात is चल (mobile), so other factors easily cover it")
+    b, g, r = P["blue"], P["green"], P["red"]
+    # normal
+    y = 140
+    s.text(40, y + 26, "Normal", 26, g[2], bold=True)
+    s.rect(30, y + 42, 740, 120, fill=g[1], stroke=g[0], sw=2, rx=16)
+    s.circle(110, y + 102, 42, fill=b[0])
+    s.text(110, y + 112, "वात", 28, "#fff", bold=True, anchor="middle")
+    s.arrow_right(160, 470, y + 102, b[0], 5)
+    s.text(490, y + 96, "moves freely,", 24, INK)
+    s.text(490, y + 128, "does its work", 24, g[2], bold=True)
+    s.path(f"M664,{y + 114} l10,12 l20,-24", stroke=g[0], sw=5)
+    # avarana
+    y = 330
+    s.text(40, y + 26, "आवरण", 26, r[2], bold=True)
+    s.rect(30, y + 42, 740, 170, fill=r[1], stroke=r[0], sw=2, rx=16)
+    s.circle(110, y + 112, 42, fill=b[0])
+    s.text(110, y + 122, "वात", 28, "#fff", bold=True, anchor="middle")
+    s.arrow_right(160, 262, y + 112, b[0], 5)
+    s.rect(270, y + 58, 360, 138, fill="#fff", stroke=r[0], sw=3, rx=12, extra='stroke-dasharray="10 6"')
+    s.text(450, y + 88, "आवारक (covering factor)", 21, r[2], bold=True, anchor="middle", maxw=340)
+    for i, w in enumerate(["कफ", "पित्त", "रक्त", "मांस"]):
+        s.text(318 + i * 88, y + 128, w, 24, INK, anchor="middle")
+    for i, w in enumerate(["मेद", "अन्न", "मूत्र", "…"]):
+        s.text(318 + i * 88, y + 168, w, 24, INK, anchor="middle")
+    s.line(682, y + 94, 718, y + 130, r[0], 7)
+    s.line(718, y + 94, 682, y + 130, r[0], 7)
+    # signs
+    y = 560
+    s.rect(30, y, 740, 110, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=16)
+    s.text(54, y + 40, "Signs = signs of the आवारक + signs of blocked वात", 23, P["saffron"][2], bold=True, maxw=700)
+    s.text(54, y + 78, "e.g. pain, restricted movement + heaviness or burning", 21, INK, maxw=700)
+    return s
+
+
+# ---------------------------------------------------------------- पदार्थविज्ञान 03
+def pv03_mahabhuta():
+    els = [("आकाश", "space", "purple", "अप्रतिघात", "non-resistance"),
+           ("वायु", "air", "blue", "चल", "mobility"),
+           ("अग्नि", "fire", "red", "उष्ण", "heat"),
+           ("जल", "water", "teal", "द्रव", "fluidity"),
+           ("पृथ्वी", "earth", "saffron", "खर", "hardness")]
+    gunas = [("शब्द", "sound"), ("स्पर्श", "touch"), ("रूप", "form"), ("रस", "taste"), ("गन्ध", "smell")]
+    s = Svg(800, 790, "पञ्चमहाभूत and their गुण — the 1-to-5 ladder",
+            "Grid: each later mahabhuta carries one more sense-quality; the newest is its own quality.")
+    s.header("पञ्चमहाभूत — गुण ladder", "च. शा. १/२७–२९ · each later भूत gains one more गुण")
+    x0, colw, top, rowh = 190, 78, 200, 92
+    for j, (g, en) in enumerate(gunas):
+        cx = x0 + j * colw + colw / 2
+        s.text(cx, top - 50, g, 24, INK, bold=True, anchor="middle", maxw=colw)
+        s.text(cx, top - 22, en, 18, MUTED, anchor="middle", maxw=colw)
+    s.text(690, top - 50, "लक्षण", 24, INK, bold=True, anchor="middle")
+    s.text(690, top - 22, "mark", 18, MUTED, anchor="middle")
+    for i, (name, en, col, lk, lken) in enumerate(els):
+        c = P[col]
+        y = top + i * rowh
+        s.rect(30, y + 6, 740, rowh - 12, fill=c[1], rx=14)
+        s.text(50, y + 46, name, 30, c[2], bold=True, maxw=130)
+        s.text(50, y + 72, en, 19, MUTED)
+        for j in range(5):
+            cx = x0 + j * colw + colw / 2
+            cy = y + rowh / 2
+            if j < i:
+                s.circle(cx, cy, 15, fill=c[0], extra='fill-opacity="0.45"')
+            elif j == i:
+                s.circle(cx, cy, 24, fill="#fff", stroke=c[0], sw=4)
+                s.circle(cx, cy, 15, fill=c[0])
+            else:
+                s.circle(cx, cy, 8, fill="none", stroke=LINE, sw=2)
+        s.text(690, y + 44, lk, 26, c[2], bold=True, anchor="middle", maxw=150)
+        s.text(690, y + 70, lken, 18, MUTED, anchor="middle", maxw=150)
+    y = top + 5 * rowh + 22
+    s.circle(60, y + 14, 15, fill=MUTED, extra='fill-opacity="0.45"')
+    s.text(86, y + 22, "गुण carried from earlier भूत", 21, INK)
+    s.circle(452, y + 14, 22, fill="#fff", stroke=MUTED, sw=4)
+    s.circle(452, y + 14, 13, fill=MUTED)
+    s.text(484, y + 22, "own (special) गुण", 21, INK)
+    s.text(400, y + 70, "आकाश 1 · वायु 2 · अग्नि 3 · जल 4 · पृथ्वी 5 — from sky to soil", 21, P["saffron"][2], bold=True, anchor="middle", maxw=730)
+    return s
+
+
+def pv03_nine_dravya():
+    s = Svg(800, 600, "The nine कारणद्रव्य (च. सू. १/४८)",
+            "Five mahabhuta plus kala, dik, atma and manas make nine dravya; murta and vibhu marked.")
+    s.header("9 कारणद्रव्य — the nine द्रव्य", "च. सू. १/४८ · खादीन्यात्मा मनः कालो दिशश्च")
+    murta, vibhu = P["green"], P["purple"]
+
+    def tile(x, y, w, name, en, kind):
+        c = murta if kind == "m" else vibhu
+        s.rect(x, y, w, 120, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + w / 2, y + 52, name, 30, c[2], bold=True, anchor="middle", maxw=w - 12)
+        s.text(x + w / 2, y + 86, en, 19, INK, anchor="middle", maxw=w - 12)
+        s.text(x + w / 2, y + 110, "मूर्त" if kind == "m" else "विभु", 16, c[0], anchor="middle")
+
+    s.text(40, 160, "पञ्चमहाभूत  (5)", 25, P["saffron"][2], bold=True)
+    w = 136
+    for i, (n, e, k) in enumerate([("पृथ्वी", "earth", "m"), ("जल", "water", "m"), ("तेजस्", "fire", "m"),
+                                   ("वायु", "air", "m"), ("आकाश", "space", "v")]):
+        tile(32 + i * (w + 12), 178, w, n, e, k)
+    s.text(40, 352, "+ 4 more  (कदम: काल · आत्मा · दिक् · मनस्)", 25, P["saffron"][2], bold=True, maxw=720)
+    w2 = 172
+    for i, (n, e, k) in enumerate([("काल", "time", "v"), ("दिक्", "direction", "v"),
+                                   ("आत्मा", "self", "v"), ("मनस्", "mind", "m")]):
+        tile(32 + i * (w2 + 12), 370, w2, n, e, k)
+    y = 520
+    s.rect(32, y, 30, 30, fill=murta[1], stroke=murta[0], sw=2, rx=6)
+    s.text(74, y + 24, "मूर्त — limited, can move", 21, INK)
+    s.rect(400, y, 30, 30, fill=vibhu[1], stroke=vibhu[0], sw=2, rx=6)
+    s.text(442, y + 24, "विभु — all-pervading", 21, INK)
+    s.text(400, y + 64, "न्याय-वैशेषिक view · 5 + 4 = 9", 19, MUTED, anchor="middle")
+    return s
+
+
+# ---------------------------------------------------------------- क्रियाशारीर 02
+def ks02_srotas():
+    s = Svg(800, 1180, "स्रोतस् by function — the 13 of चरक with मूलस्थान",
+            "Channels grouped as intake, dhatu-carrying, mala-carrying and special, each with its root site.")
+    s.header("स्रोतस् by function", "चरक, च. वि. ५/८ · second line = मूलस्थान (root site)")
+
+    def group(y, h, col, title, sub):
+        c = P[col]
+        s.rect(30, y, 740, h, fill=c[1], stroke=c[0], sw=2, rx=16)
+        s.text(52, y + 42, title, 28, c[2], bold=True, maxw=420)
+        s.text(748, y + 42, sub, 20, c[2], anchor="end", maxw=300)
+
+    def card(x, y, w, name, root, col, h=104):
+        c = P[col]
+        s.rect(x, y, w, h, fill="#fff", stroke=c[0], sw=2, rx=12)
+        s.text(x + w / 2, y + 40, name, 27, c[2], bold=True, anchor="middle", maxw=w - 10)
+        if root:
+            s.text(x + w / 2, y + 78, root, 20, INK, anchor="middle", maxw=w - 10)
+
+    # Intake
+    y = 135
+    group(y, 190, "teal", "Intake", "enters the body")
+    w = 224
+    for i, (n, r) in enumerate([("प्राणवह", "हृदय, महास्रोतस्"), ("उदकवह", "तालु, क्लोम"), ("अन्नवह", "आमाशय, वाम पार्श्व")]):
+        card(48 + i * (w + 14), y + 66, w, n, r, "teal")
+    # Dhatu
+    y = 345
+    group(y, 330, "green", "धातु-carrying", "nourishment, in order")
+    dh = [("रसवह", "हृदय, दश धमनी"), ("रक्तवह", "यकृत्, प्लीहा"), ("मांसवह", "स्नायु, त्वक्"), ("मेदोवह", "वृक्क, वपावहन"),
+          ("अस्थिवह", "मेद, जघन"), ("मज्जवह", "अस्थि, सन्धि"), ("शुक्रवह", "वृषण, शेफ")]
+    w = 160
+    for i, (n, r) in enumerate(dh[:4]):
+        x = 48 + i * (w + 22)
+        card(x, y + 66, w, n, r, "green")
+        if i < 3:
+            s.arrow_right(x + w + 2, x + w + 20, y + 118, P["green"][0], 3)
+    for i, (n, r) in enumerate(dh[4:]):
+        x = 48 + (i + 0.5) * (w + 22)
+        card(x, y + 196, w, n, r, "green")
+        if i < 2:
+            s.arrow_right(x + w + 2, x + w + 20, y + 248, P["green"][0], 3)
+    # wrap arrow from मेदोवह down-left to अस्थिवह
+    s.path(f"M{48 + 3 * (w + 22) + w / 2:g},{y + 172:g} L{48 + 3 * (w + 22) + w / 2:g},{y + 184:g} "
+           f"L{48 + 0.5 * (w + 22) + w / 2:g},{y + 184:g} L{48 + 0.5 * (w + 22) + w / 2:g},{y + 186:g}",
+           stroke=P["green"][0], sw=3)
+    ax = 48 + 0.5 * (w + 22) + w / 2
+    s.path(f"M{ax - 7:g},{y + 184:g} L{ax:g},{y + 195:g} L{ax + 7:g},{y + 184:g} Z", fill=P["green"][0], stroke=P["green"][0], sw=1)
+    # Mala
+    y = 695
+    group(y, 190, "saffron", "मल-carrying", "elimination")
+    w = 224
+    for i, (n, r) in enumerate([("मूत्रवह", "बस्ति, वङ्क्षण"), ("पुरीषवह", "पक्वाशय, स्थूलगुद"), ("स्वेदवह", "मेद, लोमकूप")]):
+        card(48 + i * (w + 14), y + 66, w, n, r, "saffron")
+    # Special
+    y = 905
+    group(y, 170, "purple", "Special", "described separately")
+    card(48, y + 62, 224, "मनोवह", "mind (whole body)", "purple", 92)
+    card(286, y + 62, 224, "आर्तववह", "menstrual (women)", "purple", 92)
+    card(524, y + 62, 224, "स्तन्यवह", "breast milk (women)", "purple", 92)
+    s.text(400, 1124, "3 intake + 7 धातु + 3 मल = 13", 28, P["saffron"][2], bold=True, anchor="middle")
+    return s
+
+
+# ---------------------------------------------------------------- क्रियाशारीर 03
+def ks03_zones():
+    s = Svg(800, 790, "त्रिदोष — zones of dominance in the body (अ. हृ. सू. १/८)",
+            "Body divided at heart and navel: कफ above the heart, पित्त between heart and navel, वात below the navel.")
+    s.header("त्रिदोष — zones in the body", "अ. हृ. सू. १/८ · they pervade the whole body, but dominate here")
+    k, p, v = P[DOSHA["कफ"]], P[DOSHA["पित्त"]], P[DOSHA["वात"]]
+    # silhouette geometry (centre x=170)
+    cx = 170
+    body = (f"M{cx},140 a46,46 0 1,1 -0.1,0 Z "  # head (circle drawn via arc)
+            f"M{cx-24},228 L{cx+24},228 L{cx+24},246 C{cx+70},250 {cx+92},262 {cx+96},300 "
+            f"L{cx+112},470 C{cx+114},486 {cx+92},490 {cx+88},474 L{cx+74},330 "
+            f"L{cx+72},500 L{cx+64},700 L{cx+14},700 L{cx+4},520 L{cx-4},520 L{cx-14},700 L{cx-64},700 "
+            f"L{cx-72},500 L{cx-74},330 L{cx-88},474 C{cx-92},490 {cx-114},486 {cx-112},470 "
+            f"L{cx-96},300 C{cx-92},262 {cx-70},250 {cx-24},246 Z")
+    s.defs.append(f'<clipPath id="bodyclip"><path d="{body}"/></clipPath>')
+    heart_y, navel_y = 335, 455
+    s.add('<g clip-path="url(#bodyclip)">')
+    s.rect(0, 120, 340, heart_y - 120, fill=k[0], rx=0, extra='fill-opacity="0.75"')
+    s.rect(0, heart_y, 340, navel_y - heart_y, fill=p[0], rx=0, extra='fill-opacity="0.75"')
+    s.rect(0, navel_y, 340, 300, fill=v[0], rx=0, extra='fill-opacity="0.75"')
+    s.add("</g>")
+    s.path(body, stroke=INK, sw=2.5)
+    for yy, lab in [(heart_y, "हृद् heart"), (navel_y, "नाभि navel")]:
+        s.line(40, yy, 300, yy, INK, 2.5, extra='stroke-dasharray="8 6"')
+    s.path(f"M{cx},{heart_y - 8} c-14,-10 -16,-24 -6,-26 c4,-1 6,2 6,5 c0,-3 2,-6 6,-5 c10,2 8,16 -6,26 Z", fill="#fff")
+    s.circle(cx, navel_y + 14, 6, fill="#fff")
+    s.text(cx, heart_y + 30, "हृद् (heart)", 19, "#fff", bold=True, anchor="middle")
+    s.text(cx, navel_y + 44, "नाभि (navel)", 19, "#fff", bold=True, anchor="middle")
+    # cards
+    cards = [
+        ("कफ", k, "above the heart", "prime seat: उरस् (chest)", "beginning (आदि) of life,", "day, night and meal"),
+        ("पित्त", p, "heart to navel", "prime seat: नाभि (navel)", "middle (मध्य) of life,", "day, night and meal"),
+        ("वात", v, "below the navel", "prime seat: पक्वाशय (colon)", "end (अन्त) of life,", "day, night and meal"),
+    ]
+    for i, (name, c, zone, seat, t1, t2) in enumerate(cards):
+        y = 140 + i * 196
+        s.rect(330, y, 440, 178, fill=c[1], stroke=c[0], sw=2, rx=16)
+        s.rect(330, y, 12, 178, fill=c[0], rx=6)
+        s.text(362, y + 46, name, 34, c[2], bold=True)
+        s.text(480, y + 44, zone, 23, INK, maxw=280)
+        s.text(362, y + 86, seat, 22, c[2], bold=True, maxw=396)
+        s.text(362, y + 122, "dominates the " + t1, 20, INK, maxw=396)
+        s.text(362, y + 150, t2, 20, INK, maxw=396)
+    s.text(400, 756, "Colon – Navel – Chest: वात – पित्त – कफ, bottom to top", 21, P["saffron"][2], bold=True, anchor="middle", maxw=740)
+    return s
+
+
+def ks03_ritu():
+    W, H = 800, 860
+    s = Svg(W, H, "ऋतु – रस – दोष cycle through the year",
+            "Wheel of six seasons with dominant taste and the चय, प्रकोप, प्रशम of each dosha.")
+    s.header("ऋतु – रस – दोष cycle", "dominant रस: अ. हृ. सू. ३ · चय–प्रकोप–प्रशम: अ. हृ. सू. १२")
+    cx, cy = 400, 445
+    r0, r1, r2 = 62, 112, 228
+    # season, english, rasa, events, half
+    seasons = [
+        ("शिशिर", "late winter", "तिक्त", [("कफ", "चय")]),
+        ("वसन्त", "spring", "कषाय", [("कफ", "प्रकोप")]),
+        ("ग्रीष्म", "summer", "कटु", [("वात", "चय"), ("कफ", "प्रशम")]),
+        ("वर्षा", "rains", "अम्ल", [("वात", "प्रकोप"), ("पित्त", "चय")]),
+        ("शरद्", "autumn", "लवण", [("पित्त", "प्रकोप"), ("वात", "प्रशम")]),
+        ("हेमन्त", "early winter", "मधुर", [("पित्त", "प्रशम")]),
+    ]
+
+    def pt(r, deg):
+        a = math.radians(deg - 90)
+        return cx + r * math.cos(a), cy + r * math.sin(a)
+
+    def wedge(ra, rb, d1, d2, fill, stroke="#fff"):
+        x1, y1 = pt(rb, d1)
+        x2, y2 = pt(rb, d2)
+        x3, y3 = pt(ra, d2)
+        x4, y4 = pt(ra, d1)
+        large = 1 if d2 - d1 > 180 else 0
+        s.path(f"M{x1:.1f},{y1:.1f} A{rb},{rb} 0 {large},1 {x2:.1f},{y2:.1f} L{x3:.1f},{y3:.1f} "
+               f"A{ra},{ra} 0 {large},0 {x4:.1f},{y4:.1f} Z", fill=fill, stroke=stroke, sw=3)
+
+    # halves: आदान = शिशिर, वसन्त, ग्रीष्म (0–180°, right); विसर्ग = वर्षा, शरद्, हेमन्त (180–360°, left)
+    wedge(r0, r1, 0, 180, P["saffron"][0])
+    wedge(r0, r1, 180, 360, P["teal"][0])
+    s.text(cx + 87, cy + 4, "आदान", 19, "#fff", bold=True, anchor="middle", extra=f'transform="rotate(90 {cx+87} {cy})"')
+    s.text(cx - 87, cy + 4, "विसर्ग", 19, "#fff", bold=True, anchor="middle", extra=f'transform="rotate(-90 {cx-87} {cy})"')
+    s.circle(cx, cy, r0 - 3, fill="#fff", stroke=LINE, sw=2)
+    s.text(cx, cy - 6, "ऋतु", 26, INK, bold=True, anchor="middle")
+    s.text(cx, cy + 22, "6 seasons", 15, MUTED, anchor="middle")
+    for i, (name, en, rasa, ev) in enumerate(seasons):
+        d1, d2 = i * 60, (i + 1) * 60
+        soft = P["saffron"][1] if i < 3 else P["teal"][1]
+        wedge(r1, r2, d1, d2, soft)
+        mx, my = pt((r1 + r2) / 2 + 4, (d1 + d2) / 2)
+        s.text(mx, my - 18, name, 27, INK, bold=True, anchor="middle", maxw=150)
+        s.text(mx, my + 8, en, 16, MUTED, anchor="middle", maxw=150)
+        s.text(mx, my + 36, rasa, 22, P["saffron"][2] if i < 3 else P["teal"][2], bold=True, anchor="middle")
+        # event chips outside
+        ex, ey = pt(r2 + 74, (d1 + d2) / 2)
+        n = len(ev)
+        for j, (dosha, state) in enumerate(ev):
+            c = P[DOSHA[dosha]]
+            label = f"{dosha} {state}"
+            w = 150
+            yy = ey - n * 21 + j * 44
+            strong = state == "प्रकोप"
+            s.rect(ex - w / 2, yy, w, 38, fill=c[0] if strong else c[1], stroke=c[0], sw=2, rx=19)
+            s.text(ex, yy + 27, label, 21, "#fff" if strong else c[2], bold=True, anchor="middle", maxw=w - 12)
+    # direction arrow on outer rim
+    ax, ay = pt(r2 + 10, 0)
+    s.path(f"M{ax-14:.1f},{ay-9:.1f} L{ax+2:.1f},{ay:.1f} L{ax-14:.1f},{ay+9:.1f}", fill=MUTED, stroke=MUTED, sw=1)
+    # legend
+    y = H - 92
+    for i, (name, col) in enumerate([("वात", "blue"), ("पित्त", "red"), ("कफ", "green")]):
+        s.circle(60 + i * 120, y, 12, fill=P[col][0])
+        s.text(80 + i * 120, y + 8, name, 21, P[col][2], bold=True)
+    s.text(420, y + 8, "चय collects · प्रकोप flares · प्रशम subsides", 19, INK, maxw=360)
+    s.text(400, y + 44, "read clockwise · आदान = शिशिर–ग्रीष्म · विसर्ग = वर्षा–हेमन्त", 17, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+# ---------------------------------------------------------------- क्रियाशारीर 05 (पित्त)
+# Five पित्त types: all in red/orange shades (पित्त = red family; no blue/green/purple).
+PITTA_SHADES = [
+    ("#c0392b", "#fbe6e2", "#8e2a1f"),  # deep red
+    ("#d9534f", "#fcebea", "#9e2f2b"),  # red
+    ("#e0662f", "#fdeee6", "#a2441a"),  # red-orange
+    ("#e8871e", "#fdf1e2", "#a35c0d"),  # orange
+    ("#b2452f", "#fbe9e4", "#8e3423"),  # brick (= P["red"])
+]
+
+
+def ks05_pitta_types():
+    s = Svg(800, 800, "पित्त के पाँच भेद — five types of पित्त (अ. हृ. सू. १२/१०–१४)",
+            "Body outline with five labelled cards in red and orange shades: आलोचक in the eye, साधक in the heart, "
+            "रञ्जक in the stomach (liver–spleen per सुश्रुत), पाचक between stomach and large intestine, भ्राजक in the skin.")
+    s.header("पित्त के पाँच भेद — five types", "स्थान (site) and कर्म (action) of each · अ. हृ. सू. १२/१०–१४", color="red")
+    s.add('<g fill="#f3e9dc" stroke="#cdbba5" stroke-width="2" transform="translate(0 26)">'
+          '<circle cx="400" cy="150" r="48"/><rect x="385" y="194" width="30" height="24"/>'
+          '<path d="M330 216 Q400 206 470 216 L488 300 L478 470 Q400 490 322 470 L312 300 Z"/>'
+          '<path d="M330 220 L282 300 L262 420 L280 424 L304 320 L334 270 Z"/>'
+          '<path d="M470 220 L518 300 L538 420 L520 424 L496 320 L466 270 Z"/>'
+          '<path d="M330 466 L340 700 L380 700 L392 488 Z"/>'
+          '<path d="M470 466 L460 700 L420 700 L408 488 Z"/></g>')
+    # (name, gloss, lines, card x, card y, card h, dot x, dot y, shade)
+    cards = [
+        ("आलोचक", "the perceiver", ["स्थान: दृक् — eye", "कर्म: रूपालोचन — sees form"], 20, 128, 104, 418, 168, 0),
+        ("साधक", "the accomplisher", ["स्थान: हृदय — heart", "कर्म: बुद्धि, मेधा, अभिमान →", "achieves desired goals"], 530, 196, 124, 418, 288, 1),
+        ("रञ्जक", "the colourer", ["स्थान: आमाशय (अ. हृ.)", "यकृत्–प्लीहा (सु.)", "कर्म: रसरञ्जन — रस → रक्त"], 20, 262, 124, 385, 356, 4),
+        ("पाचक", "the digester", ["स्थान: पक्वामाशयमध्य", "कर्म: digests food, splits", "सार–किट्ट; supports other 4"], 530, 384, 124, 410, 411, 2),
+        ("भ्राजक", "the giver of shine", ["स्थान: त्वक् — skin", "कर्म: lustre, complexion;", "digests अभ्यङ्ग, लेप (सु.)"], 20, 452, 124, 352, 560, 3),
+    ]
+    for name, gloss, lines, x, y, h, dx, dy, k in cards:
+        c = PITTA_SHADES[k]
+        ex = x + 250 if x < 400 else x
+        s.line(ex, y + h / 2, dx, dy, c[0], 2.5, extra='stroke-dasharray="6 4"')
+        s.circle(dx, dy, 9, fill=c[0], stroke="#fff", sw=2.5)
+        s.rect(x, y, 250, h, fill="#fff", stroke=c[0], sw=2.5)
+        s.rect(x, y, 250, 36, fill=c[0], rx=12)
+        s.rect(x, y + 20, 250, 16, fill=c[0], rx=0)
+        head = f"{name} ({gloss})"
+        s.text(x + 14, y + 27, head, 19 if text_width(head, 19, True) <= 226 else 17, "#fff", bold=True, maxw=226)
+        for j, ln in enumerate(lines):
+            s.text(x + 14, y + 62 + j * 24, ln, 17, INK, maxw=226)
+    r = P["red"]
+    s.rect(20, 604, 760, 160, fill=r[1], stroke=r[0], sw=1.5)
+    notes = [
+        "पाचक = “head office”: it sits in the gut and gives strength (बलदान) to the other four.",
+        "पाचक has given up liquidity (त्यक्तद्रवत्व) — so it is called अनल (fire).",
+        "Prime site of पित्त (अ. हृ. सू. १२/२): नाभि — navel region.",
+        "रञ्जक site differs: आमाशय (अष्टाङ्गहृदय) vs यकृत्–प्लीहा (सुश्रुत).",
+    ]
+    for j, ln in enumerate(notes):
+        s.text(40, 638 + j * 28, ln, 18, INK, maxw=720)
+    s.text(40, 752, "Sources: अ. हृ. सू. १२/२, १२/१०–१४ · सु. सू. २१/१०", 15, MUTED, maxw=600)
+    return s
+
+
+def ks05_pitta_gunas():
+    W, H = 800, 680
+    s = Svg(W, H, "पित्त के गुण — qualities of पित्त, normal work and signs of excess",
+            "Seven गुण of पित्त (अ. हृ. सू. १/११), each in a red or orange shade, with its work in health and the signs when पित्त increases.")
+    s.header("पित्त के गुण — qualities of पित्त", "normal work and signs when पित्त increases · अ. हृ. सू. १/११", color="red")
+    rows = [
+        ("उष्ण", "hot", "body heat, digestion", "burning, heat intolerance"),
+        ("तीक्ष्ण", "sharp", "sharp hunger, quick grasp", "ulcers, anger, extra hunger"),
+        ("द्रव", "liquid", "digestive juices, sweat", "loose stools, bleeding"),
+        ("सर", "flowing", "easy passage of stool", "diarrhoea, spreading"),
+        ("सस्नेह", "slightly oily", "soft, smooth skin", "oily skin"),
+        ("लघु", "light", "lightness, alertness", "poor sleep, thinning"),
+        ("विस्र", "fleshy smell", "normal body smell", "strong body odour"),
+    ]
+    shades = [PITTA_SHADES[i % len(PITTA_SHADES)] for i in (0, 3, 1, 2, 4, 0, 3)]
+    y0 = 128
+    s.text(40, y0 + 22, "गुण (quality)", 19, INK, bold=True)
+    s.text(282, y0 + 22, "in health", 19, INK, bold=True)
+    s.text(530, y0 + 22, "when increased", 19, P["red"][2], bold=True)
+    for i, (g, en, ok, bad) in enumerate(rows):
+        c = shades[i]
+        y = y0 + 40 + i * 60
+        s.rect(30, y, 740, 50, fill="#fff", stroke=LINE, sw=1.5, rx=10)
+        s.rect(30, y, 230, 50, fill=c[0], rx=10)
+        s.text(46, y + 34, g, 24, "#fff", bold=True)
+        s.text(150, y + 33, en, 17, "#fff", maxw=104)
+        s.text(280, y + 32, ok, 17, INK, maxw=220)
+        s.text(512, y + 32, "→", 17, MUTED)
+        s.text(536, y + 32, bad, 17, P["red"][2], maxw=226)
+    s.text(40, 614, "उष्ण, तीक्ष्ण, द्रव are in all three lists (अ. हृ., च., सु.). चरक adds रस कटु–अम्ल.", 17, INK, bold=True, maxw=720)
+    s.text(40, 644, "Sources: अ. हृ. सू. १/११ · च. सू. १/६० · सु. सू. २१/११", 15, MUTED, maxw=600)
+    return s
+
+
+FIGS = {
+    "rn-04-kriyakala": rn04_kriyakala,
+    "rn-04-dosha-bheda-62": rn04_dosha_bheda,
+    "rn-04-avarana": rn04_avarana,
+    "pv-03-mahabhuta-guna": pv03_mahabhuta,
+    "pv-03-nine-dravya": pv03_nine_dravya,
+    "ks-02-srotas-overview": ks02_srotas,
+    "ks-03-tridosha-zones": ks03_zones,
+    "ks-03-ritu-dosha-cycle": ks03_ritu,
+    "ks-05-pitta-types": ks05_pitta_types,
+    "ks-05-pitta-gunas": ks05_pitta_gunas,
+}
+
+
+def main(only=None):
+    OUT.mkdir(parents=True, exist_ok=True)
+    for name, fn in FIGS.items():
+        if only and name not in only:
+            continue
+        fig = fn()
+        (OUT / f"{name}.svg").write_text(fig.render(), encoding="utf-8")
+        png = resvg_py.svg_to_bytes(svg_string=fig.render(for_raster=True), zoom=2, font_dirs=[str(Path.home() / ".fonts")])
+        (OUT / f"{name}.png").write_bytes(bytes(png))
+        print("wrote", name)
+    for w in WARN:
+        print("WARN", w)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
