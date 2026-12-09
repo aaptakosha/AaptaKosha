@@ -1,0 +1,116 @@
+/* Level cards (Samhita → text → sthana → chapter hub). Manuscript look in the site palette:
+   ivory leaf (--patra-light), forest-green progress (--neem), turmeric accents (--haridra), serif Devanagari. */
+
+/* breadcrumbs */
+.kcrumbs { font-size: 0.88rem; color: var(--muted); margin: 0 0 12px; }
+.kcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 0; }
+.kcrumbs li { display: inline-flex; align-items: center; }
+.kcrumbs li + li::before { content: "›"; margin: 0 8px; color: var(--haridra); }
+.kcrumbs a { color: var(--neem); text-decoration: none; }
+.kcrumbs a:hover { text-decoration: underline; }
+.kcrumbs [aria-current="page"] { color: var(--masi); font-weight: 600; }
+
+/* chips */
+.chip-row { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.kchip { font-size: 0.78rem; line-height: 1.2; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--patra); color: var(--masi); white-space: nowrap; }
+.kchip-accent { background: var(--haridra-soft); border-color: #ecd3a6; color: var(--haridra-text); font-weight: 600; }
+.kchip-pending { background: var(--patra); border-style: dashed; border-color: #cdb98d; color: var(--haridra-text); }
+
+/* progress ring */
+.kring { display: inline-flex; align-items: center; gap: 10px; flex: none; }
+.kring-track { stroke: var(--patra-deep); }
+.kring-read { stroke: var(--neem); transition: stroke-dasharray 0.4s ease; }
+.kring-done { stroke: var(--haridra); transition: stroke-dasharray 0.4s ease; }
+.kring-text { font: 700 15px var(--font-ui); fill: var(--neem); }
+.kring-caption { font-size: 0.8rem; color: var(--muted); max-width: 9.5em; line-height: 1.3; }
+
+/* grid of child cards */
+.kgrid { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.kcard { position: relative; }
+.kcard-link {
+  display: flex; flex-direction: column; height: 100%; min-height: 150px; padding: 14px 16px 14px 18px; text-decoration: none; color: var(--masi);
+  background: var(--patra-light); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: 0 1px 2px rgba(60, 45, 15, 0.05); position: relative; overflow: hidden;
+  transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+}
+/* palm-leaf binding: a thin accent band and two string holes */
+.kcard-link::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 5px; background: var(--accent); opacity: 0.85; }
+.kcard-link::after { content: ""; position: absolute; right: 12px; bottom: 12px; width: 6px; height: 6px; border-radius: 50%; border: 1.5px solid var(--patra-deep); }
+a.kcard-link:hover { border-color: var(--accent); box-shadow: var(--shadow); transform: translateY(-1px); }
+a.kcard-link:focus-visible { outline-offset: 3px; }
+.kcard-top { display: flex; justify-content: space-between; align-items: flex-start; min-height: 34px; }
+.kcard-no { font: 600 0.8rem/1 var(--font-ui); color: var(--haridra-text); background: var(--haridra-soft); border-radius: 999px; padding: 4px 9px; letter-spacing: 0.02em; }
+.kcard-sa { font: 600 1.32rem/1.35 var(--font-text); color: var(--masi); margin-top: 6px; overflow-wrap: anywhere; }
+.kcard-en { font-size: 0.86rem; color: var(--muted); margin-top: 2px; overflow-wrap: anywhere; }
+.kcard-sub { font-size: 0.82rem; color: var(--accent-ink); margin-top: 4px; }
+.kcard .chip-row { margin-top: auto; padding-top: 10px; }
+.kcard-soon { margin-top: auto; padding-top: 10px; font-size: 0.78rem; font-weight: 600; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+.kcard-off .kcard-link { background: repeating-linear-gradient(135deg, var(--patra) 0 9px, #f2e9d6 9px 18px); border-style: dashed; box-shadow: none; }
+.kcard-off .kcard-link::before { opacity: 0.25; }
+.kcard-off .kcard-sa, .kcard-off .kcard-en { color: #8a8372; }
+.kcard-off .kcard-no { background: var(--patra-deep); color: var(--muted); }
+
+/* level heading groups (e.g. Charaka Sutrasthana's catushkas) */
+.kgroup + .kgroup { margin-top: 26px; }
+.kgroup-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 0 0 10px; }
+.kgroup-head h2, .kgroup-head h3 { font: 600 1.15rem/1.3 var(--font-text); margin: 0; color: var(--masi); }
+.kgroup-head .muted { font-size: 0.86rem; }
+.kgroup-head::after { content: ""; flex: 1 1 40px; height: 1px; background: linear-gradient(90deg, var(--haridra) 0 24px, var(--line) 24px); align-self: center; }
+
+/* cover card */
+.kcover {
+  position: relative; background: var(--patra-light); border: 1px solid var(--line); border-radius: var(--radius-leaf);
+  padding: 22px 24px 20px 30px; box-shadow: var(--shadow); overflow: hidden;
+}
+.kcover::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 8px; background: linear-gradient(var(--accent), var(--accent)) left / 100% 100% no-repeat; }
+.kcover::after { content: ""; position: absolute; left: 18px; right: 18px; top: 10px; height: 2px; background: linear-gradient(90deg, var(--haridra) 0 40px, transparent 40px); opacity: 0.8; }
+.kcover-head { display: flex; gap: 18px; justify-content: space-between; align-items: flex-start; }
+.kcover-titles { min-width: 0; }
+.kcover-eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.76rem; color: var(--accent-ink); font-weight: 700; margin: 4px 0 4px; }
+.kcover-sa { font: 600 clamp(1.8rem, 4vw, 2.5rem)/1.25 var(--font-text); margin: 0; color: var(--masi); }
+.kcover-en { margin: 2px 0 0; color: var(--muted); font-size: 1rem; }
+.kcover-tag { margin: 6px 0 0; color: var(--haridra-text); font-weight: 600; }
+.kcover-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.kcover .kring-labelled { flex-direction: column; text-align: center; }
+.kcover-intro { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+.kcover-intro p { margin: 0 0 8px; }
+@media (max-width: 560px) {
+  .kcover { padding: 18px 16px 16px 22px; }
+  .kcover-head { flex-direction: column-reverse; gap: 8px; }
+  .kcover .kring-labelled { flex-direction: row; text-align: left; }
+}
+
+/* text intro facts */
+.kfacts { display: grid; gap: 14px 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); margin: 0; }
+.kfacts > div { min-width: 0; }
+.kfacts dt { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--haridra-text); font-weight: 700; margin: 0 0 3px; }
+.kfacts dd { margin: 0; }
+.kfacts ul { margin: 0; padding-left: 1.1em; }
+.klineage { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; }
+.klineage li { display: inline-flex; align-items: center; gap: 6px; }
+.klineage li + li::before { content: "→"; color: var(--haridra); font-weight: 700; }
+.klineage .who { display: inline-flex; flex-direction: column; background: var(--patra); border: 1px solid var(--line); border-radius: 10px; padding: 4px 10px; line-height: 1.3; }
+.klineage .who b { font: 600 1rem var(--font-text); }
+.klineage .who small { color: var(--muted); }
+.kdraft { display: inline-block; margin: 10px 0 0; font-size: 0.78rem; font-weight: 600; color: var(--haridra-text); background: var(--haridra-soft); border: 1px dashed #dfc08b; border-radius: 999px; padding: 2px 10px; }
+
+/* chapter hub tabs */
+.hub { margin-top: 18px; }
+.hub-tabs { display: flex; gap: 4px; border-bottom: 2px solid var(--line); margin: 0 0 16px; overflow-x: auto; }
+.hub-tab { position: relative; padding: 9px 16px; text-decoration: none; color: var(--muted); font-weight: 600; border-radius: 10px 10px 0 0; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; }
+.hub-tab:hover { color: var(--neem); background: var(--neem-soft); }
+.hub-tab[aria-selected="true"], .hub-tab[aria-current="page"] { color: var(--neem); }
+.hub-tab[aria-selected="true"]::after, .hub-tab[aria-current="page"]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: -2px; height: 3px; border-radius: 3px; background: var(--neem); }
+.hub-count { font-size: 0.72rem; background: var(--haridra-soft); color: var(--haridra-text); border-radius: 999px; padding: 1px 7px; }
+/* without JS: :target picks the panel, Read by default */
+.hub-panel { display: none; }
+.hub:not([data-tab]) .hub-panel:target { display: block; }
+.hub:not([data-tab]) .hub-panels:not(:has(.hub-panel:target)) > #read { display: block; }
+.hub[data-tab="read"] #read, .hub[data-tab="notes"] #notes, .hub[data-tab="practice"] #practice { display: block; }
+.hub-tabs-links { margin-top: 12px; }
+.hub-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.hub-list a { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 12px 14px; background: var(--patra-light); border: 1px solid var(--line); border-radius: 12px; text-decoration: none; color: var(--masi); }
+.hub-list a:hover { border-color: var(--neem); }
+.hub-list .muted { font-size: 0.85rem; }
+.hub-empty { padding: 18px; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); background: var(--patra); }
+.hub-parts { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }

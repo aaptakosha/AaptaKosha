@@ -1,0 +1,156 @@
+/**
+ * Card building blocks for the level pages (Samhita → text → sthana → chapter hub):
+ * a cover card for the level itself, collection cards for its children, chips and breadcrumbs.
+ * Manuscript look in the site palette: ivory leaf, forest-green progress, turmeric accents, serif Devanagari.
+ */
+import "./cards.css";
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { Bi } from "./bi";
+import { ProgressRing } from "./progress-ring";
+
+export type BiText = { en: string; hi: string };
+export type Chip = { label: BiText; tone?: "plain" | "pending" | "accent" };
+
+/** Up to three small chips ("12 ch", "Notes", "MCQ 40", "Review pending"). */
+export function ChipRow({ chips }: { chips: Chip[] }) {
+  const shown = chips.slice(0, 3);
+  if (!shown.length) return null;
+  return (
+    <ul className="chip-row">
+      {shown.map((c, i) => (
+        <li key={i} className={`kchip kchip-${c.tone ?? "plain"}`}><Bi en={c.label.en} hi={c.label.hi} /></li>
+      ))}
+    </ul>
+  );
+}
+
+export type Crumb = { label: BiText | string; href?: string };
+
+/** Breadcrumb trail; the last item is the current page. */
+export function Breadcrumbs({ items }: { items: Crumb[] }) {
+  return (
+    <nav className="kcrumbs" aria-label="Breadcrumb">
+      <ol>
+        {items.map((c, i) => {
+          const label = typeof c.label === "string" ? <span lang="sa">{c.label}</span> : <Bi en={c.label.en} hi={c.label.hi} />;
+          const last = i === items.length - 1;
+          return (
+            <li key={i}>
+              {c.href && !last ? <Link href={c.href} prefetch={false}>{label}</Link> : <span aria-current={last ? "page" : undefined}>{label}</span>}
+            </li>
+          );
+        })}
+      </ol>
+    </nav>
+  );
+}
+
+/**
+ * A child card: Sanskrit name big, English (IAST) small, number, reading-progress ring and chips.
+ * Without an href it is greyed out with "Coming soon".
+ */
+export function CollectionCard({
+  href,
+  number,
+  sa,
+  en,
+  sub,
+  chips = [],
+  progressIds,
+  accent,
+}: {
+  href?: string;
+  number?: string;
+  sa: string;
+  en: string;
+  sub?: BiText;
+  chips?: Chip[];
+  progressIds?: string[];
+  accent?: string;
+}) {
+  const body = (
+    <>
+      <span className="kcard-top">
+        {number ? <span className="kcard-no">{number}</span> : <span />}
+        {href && progressIds?.length ? <ProgressRing ids={progressIds} size={34} /> : null}
+      </span>
+      <span className="kcard-sa" lang="sa">{sa}</span>
+      <span className="kcard-en" lang="sa-Latn">{en}</span>
+      {sub ? <span className="kcard-sub"><Bi en={sub.en} hi={sub.hi} /></span> : null}
+      {href ? <ChipRow chips={chips} /> : <span className="kcard-soon"><Bi en="Coming soon" hi="जल्द आ रहा है" /></span>}
+    </>
+  );
+  return (
+    <li className={`kcard${href ? "" : " kcard-off"}${accent ? ` ${accent}` : ""}`}>
+      {href ? <Link href={href} prefetch={false} className="kcard-link">{body}</Link> : <div className="kcard-link" aria-disabled="true">{body}</div>}
+    </li>
+  );
+}
+
+export function CardGrid({ children, label }: { children: ReactNode; label?: string }) {
+  return <ul className="kgrid" aria-label={label}>{children}</ul>;
+}
+
+/** The level's own card: eyebrow, Sanskrit title, English title, progress ring, chips, actions and intro. */
+export function CoverCard({
+  accent,
+  eyebrow,
+  sa,
+  en,
+  tagline,
+  chips = [],
+  progressIds,
+  actions,
+  children,
+}: {
+  accent?: string;
+  eyebrow?: ReactNode;
+  sa: string;
+  en: string;
+  tagline?: BiText;
+  chips?: Chip[];
+  progressIds?: string[];
+  actions?: ReactNode;
+  children?: ReactNode;
+}) {
+  return (
+    <section className={`kcover ${accent ?? ""}`}>
+      <div className="kcover-head">
+        <div className="kcover-titles">
+          {eyebrow ? <p className="kcover-eyebrow">{eyebrow}</p> : null}
+          <h1 className="kcover-sa" lang="sa">{sa}</h1>
+          <p className="kcover-en" lang="sa-Latn">{en}</p>
+          {tagline ? <p className="kcover-tag"><Bi en={tagline.en} hi={tagline.hi} /></p> : null}
+          <ChipRow chips={chips} />
+        </div>
+        {progressIds?.length ? <ProgressRing ids={progressIds} size={76} labelled /> : null}
+      </div>
+      {actions ? <div className="kcover-actions">{actions}</div> : null}
+      {children}
+    </section>
+  );
+}
+
+/** "AI-drafted · review pending" label for editorial intros. */
+export function DraftLabel() {
+  return (
+    <p className="kdraft">
+      <Bi en="AI-drafted · review pending" hi="AI-ड्राफ़्ट · समीक्षा शेष" />
+    </p>
+  );
+}
+
+// ------------------------------------------------------------- chip helpers
+
+export const chips = {
+  chapters: (written: number, total: number): Chip => ({
+    label: written === total ? { en: `${total} ch`, hi: `${total} अध्याय` } : { en: `${written}/${total} ch`, hi: `${written}/${total} अध्याय` },
+  }),
+  notes: (n: number): Chip => ({ label: n > 1 ? { en: `Notes ${n}`, hi: `नोट्स ${n}` } : { en: "Notes", hi: "नोट्स" }, tone: "accent" }),
+  mcq: (n: number): Chip => ({ label: { en: `MCQ ${n}`, hi: `MCQ ${n}` } }),
+  cards: (n: number): Chip => ({ label: { en: `Cards ${n}`, hi: `कार्ड ${n}` } }),
+  verses: (n: number): Chip => ({ label: { en: `${n} verses`, hi: `${n} श्लोक` } }),
+  pending: (): Chip => ({ label: { en: "Review pending", hi: "समीक्षा शेष" }, tone: "pending" }),
+  textSoon: (): Chip => ({ label: { en: "Text soon", hi: "मूल पाठ जल्द" }, tone: "pending" }),
+};

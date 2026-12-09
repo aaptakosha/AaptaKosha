@@ -10,7 +10,7 @@ export function SamhitaShelf() {
     <ul className="shelf">
       {library.map((g) => (
         <li key={g.text_id}>
-          <Link href={`/samhita#${g.text_id}`} className={`spine ${accentClass(g.text_id)}`}>
+          <Link href={`/samhita/${g.text_id}`} className={`spine ${accentClass(g.text_id)}`}>
             <span className="spine-abbr" aria-hidden>{SAMHITA_SHORT[g.text_id]?.hi ?? ""}</span>
             <span className="spine-title" lang="sa">{g.title.hi}</span>
             {/* sr-only separators so the link's accessible name reads "चरकसंहिता, Charaka Samhita, 12 chapters" */}

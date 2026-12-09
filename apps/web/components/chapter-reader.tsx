@@ -20,6 +20,11 @@ import { VerseActions } from "@/components/verse-actions";
 import { VerseMenuHost } from "@/components/verse-menu";
 import { chapterPages } from "@/lib/chapter-pages";
 import { content, titleOf } from "@/lib/content";
+import { Breadcrumbs } from "@/components/cards";
+import { HubTabLinks } from "@/components/chapter-hub";
+import { chapterCrumb, divisionCrumb, samhitaCrumbs, textCrumb } from "@/components/samhita-levels";
+import { locate, stateOf } from "@/lib/structure";
+import { samhitaPaths } from "@aaptakosha/core";
 import { DEFAULTS, READER_BOOT, VERSE_PAGE_BOOT } from "@/lib/reader-settings";
 import { accentClass } from "@/lib/samhita-style";
 import { readerI18nCss, verseHtml } from "@/lib/verse-html";
@@ -127,6 +132,8 @@ export function ChapterReader({ ch, page }: { ch: SamhitaChapter; page: number }
   const { prev, next } = adjacentChapters(ch.content_id, content.list("samhita_chapter"));
   const sthana = sthanaTitle(ch.text_id, ch.section_id);
   const review = chapterReviewSummary(ch.verses);
+  const loc = locate(ch.content_id);
+  const hub = loc ? stateOf(loc.chapter) : undefined;
   const available = {
     shloka: true,
     anuvad: ch.verses.some((v) => v.anuvad_hi),
@@ -162,7 +169,14 @@ export function ChapterReader({ ch, page }: { ch: SamhitaChapter; page: number }
       <script dangerouslySetInnerHTML={{ __html: READER_BOOT }} />
       {pageMap && <script dangerouslySetInnerHTML={{ __html: VERSE_PAGE_BOOT }} />}
       <style dangerouslySetInnerHTML={{ __html: readerI18nCss() }} />
-      <nav className="crumbs"><Link href="/samhita"><T k="samhita_library" /></Link> › <Link href={`/samhita#${ch.text_id}`}>{ch.text_title_hi}</Link> › {sthana?.hi ?? ch.section_title_hi}</nav>
+      {loc ? (
+        <>
+          <Breadcrumbs items={[samhitaCrumbs.LIBRARY, textCrumb(loc.text), divisionCrumb(loc.text, loc.division), chapterCrumb(loc.text, loc.division, loc.chapter)]} />
+          <HubTabLinks hub={samhitaPaths.hub(loc.text.text_id, loc.division.id, loc.chapter.slug)} counts={{ notes: hub!.notes.length, practice: (hub!.links.mcq ?? 0) + (hub!.links.cards ?? 0) }} />
+        </>
+      ) : (
+        <nav className="crumbs"><Link href="/samhita"><T k="samhita_library" /></Link> › {ch.text_title_hi} › {sthana?.hi ?? ch.section_title_hi}</nav>
+      )}
       <header className="reader-head">
         <p className="eyebrow">{ch.text_title_hi} · {sthana?.hi ?? ch.section_title_hi} · {ch.chapter_no}</p>
         <h1>{ch.title_hi}{count > 1 && page > 1 ? <span className="muted part-of"> · <T k="chapter_part" /> {page}/{count}</span> : null}</h1>

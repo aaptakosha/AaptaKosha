@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { content } from "@/lib/content";
 import { extraPartParams } from "@/lib/chapter-pages";
+import { divisionParams, hubParams, structures } from "@/lib/structure";
 
 export const dynamic = "force-static";
 
@@ -22,6 +23,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticPaths.map((p) => url(p, p === "/" ? 1 : 0.8)),
+    ...structures.map((t) => url(`/samhita/${t.text_id}`, 0.8)),
+    ...divisionParams().map((p) => url(`/samhita/${p.id}/${p.page}`, 0.7)),
+    ...hubParams().map((p) => url(`/samhita/${p.id}/${p.page}/${p.chapter}`, 0.6)),
     ...content.list("samhita_chapter").map((e) => url(`/samhita/${e.content_id}`)),
     ...(await extraPartParams()).map((p) => url(`/samhita/${p.id}/${p.page}`, 0.5)),
     ...curricula.flatMap((c) => c.subjects.map((s) => url(`/curriculum/${c.year}/${s.subject_id}`))),
