@@ -7,7 +7,7 @@
  *  5. cross references resolve (units → verses, questions → verses/units/content,
  *     curriculum links, daily shloka set, chapter_ref, samhita_ref, provenance_path).
  *  6. src/generated/loaders.ts is up to date with the registry.
- *  7. Sanskrit/Hindi fields are non-empty; scraped web text and English-in-Hindi fields are errors.
+ *  7. Sanskrit/Hindi fields are non-empty; every MCQ has an explanation; scraped web text and English-in-Hindi fields are errors.
  *  8. study-note images: every `![caption](/notes/img/name.svg)` line resolves to
  *     apps/web/public/notes/img/name.svg and its PNG twin name.png (used by the mobile app);
  *     any other line starting with `![` is an error (unsupported image syntax).
@@ -200,6 +200,8 @@ for (const [cid, doc] of loaded) {
       if (!q.correct_option_ids.length) err(`${q.question_id}: no correct option`);
       for (const c of q.correct_option_ids) if (!q.options.some((o) => o.option_id === c)) err(`${q.question_id}: correct option ${c} is not an option`);
       for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
+      // Every MCQ explains its keyed answer (Dec 2026: all 709 filled; new sets must ship with explanations).
+      if (!q.explanation_hi?.trim()) err(`${q.question_id}: no explanation — every MCQ needs explanation_hi justifying the keyed answer`);
     }
   }
   if (doc.kind === "flashcard_deck") {
