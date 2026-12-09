@@ -95,6 +95,12 @@ const pages = [
   ["/robots.txt", "Sitemap"],
   ["/manifest.webmanifest", "\"short_name\""],
   ["/opengraph-image", ""],
+  // Batch-2 fixes (Dec 2026): one ⋯ menu per verse, chapter prev/next, khanda headings, sources disclosure
+  ["/samhita/charaka.sutra.01", "data-verse-menu"],
+  ["/samhita/charaka.sutra.01", "chapter-nav"],
+  ["/samhita/charaka.sutra.01", "sources-notes"],
+  ["/samhita/sarangadhara.madhyama.01", "/samhita/sarangadhara.purva.07"],
+  ["/samhita", "Madhyama Khanda"],
 ];
 
 const server = spawn("pnpm", ["exec", "next", "start", "-p", String(PORT)], { stdio: "inherit", env: process.env });

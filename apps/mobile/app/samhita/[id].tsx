@@ -1,7 +1,7 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
-import { buildReaderGroups, readingPercent, recordProgress, siblingChapters, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
+import { buildReaderGroups, readingPercent, recordProgress, adjacentChapters, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, H1, Loading, Notice, P, Pill, Sanskrit, s } from "../../src/components/ui";
 import { VerseActions } from "../../src/components/verse-actions";
@@ -110,7 +110,7 @@ export default function Reader() {
   const target = verse ? rows.findIndex((r) => r.type === "verse" && (r.verse.verse_id === verse || r.verse.legacy_id === verse)) : -1;
 
   const accent = samhitaAccent(ch.text_id);
-  const { prev, next } = siblingChapters(ch.content_id, allChapters);
+  const { prev, next } = adjacentChapters(ch.content_id, allChapters);
   const open = (id: string) => router.replace({ pathname: "/samhita/[id]", params: { id } });
 
   return (

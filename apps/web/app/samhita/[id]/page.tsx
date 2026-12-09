@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { buildReaderGroups, type Verse } from "@aaptakosha/core";
+import { adjacentChapters, buildReaderGroups, sthanaTitle, type RegistryEntry, type Verse } from "@aaptakosha/core";
 import { T } from "@/components/providers";
 import { ReaderControls } from "@/components/reader-controls";
 import { ReadingTracker } from "@/components/reading-tracker";
 import { VerseActions } from "@/components/verse-actions";
-import { content } from "@/lib/content";
+import { VerseMenuHost } from "@/components/verse-menu";
+import { content, titleOf } from "@/lib/content";
 import { DEFAULTS, READER_BOOT } from "@/lib/reader-settings";
 import { accentClass } from "@/lib/samhita-style";
 
@@ -24,13 +25,20 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return { title: e ? `${e.title_hi ?? id}` : id };
 }
 
-function VerseBlock({ v, index, chapterId }: { v: Verse; index: number; chapterId: string }) {
+function VerseBlock({ v, index }: { v: Verse; index: number }) {
   const aiDrafted = v.verification_status?.startsWith("ai_drafted");
   const hasHead = v.section_hi || v.recitation || v.quality_flags?.length || v.tier === "important" || aiDrafted;
   return (
     <article id={v.verse_id} className={`verse verse-${v.kind}`} data-verse-index={index}>
       <div className="verse-margin">
         <a href={`#${v.verse_id}`} className="verse-label">{v.label || "•"}</a>
+        {/* One shared menu (VerseMenuHost) handles every verse's button: no per-verse client component. */}
+        <span className="verse-menu-anchor">
+          <button type="button" className="verse-menu-btn" data-verse-menu={v.verse_id} data-label={v.label || String(index + 1)} aria-haspopup="menu" aria-expanded="false">
+            <span aria-hidden="true">⋯</span>
+            <span className="sr-only"><T k="verse_actions" /> {v.label || index + 1}</span>
+          </button>
+        </span>
       </div>
       <div className="verse-body">
         {hasHead ? (
@@ -76,9 +84,30 @@ function VerseBlock({ v, index, chapterId }: { v: Verse; index: number; chapterI
             <p lang="hi">{tk.text_hi}</p>
           </div>
         ))}
-        <VerseActions contentId={chapterId} verseId={v.verse_id} label={v.label} />
+        <div className="verse-user" data-verse-slot={v.verse_id} />
       </div>
     </article>
+  );
+}
+
+function ChapterNav({ prev, next, where }: { prev?: RegistryEntry; next?: RegistryEntry; where: "top" | "bottom" }) {
+  if (!prev && !next) return null;
+  return (
+    <nav className={`chapter-nav chapter-nav-${where}`} aria-labelledby={`chapter-nav-${where}`}>
+      <h2 id={`chapter-nav-${where}`} className="sr-only"><T k="chapter_nav" /></h2>
+      {prev ? (
+        <Link href={`/samhita/${prev.content_id}`} className="chapter-nav-link prev" rel="prev">
+          <span className="chapter-nav-dir"><span aria-hidden="true">← </span><T k="prev_chapter" /></span>
+          {where === "bottom" && <span className="chapter-nav-title" lang="hi">{prev.chapter_no}. {titleOf(prev)}</span>}
+        </Link>
+      ) : <span />}
+      {next ? (
+        <Link href={`/samhita/${next.content_id}`} className="chapter-nav-link next" rel="next">
+          <span className="chapter-nav-dir"><T k="next_chapter" /><span aria-hidden="true"> →</span></span>
+          {where === "bottom" && <span className="chapter-nav-title" lang="hi">{next.chapter_no}. {titleOf(next)}</span>}
+        </Link>
+      ) : <span />}
+    </nav>
   );
 }
 
@@ -87,6 +116,8 @@ export default async function ReaderPage({ params }: Params) {
   if (!content.has(id)) notFound();
   const ch = await content.get(id, "samhita_chapter");
   const groups = buildReaderGroups(ch);
+  const { prev, next } = adjacentChapters(ch.content_id, content.list("samhita_chapter"));
+  const sthana = sthanaTitle(ch.text_id, ch.section_id);
   const available = {
     shloka: true,
     anuvad: ch.verses.some((v) => v.anuvad_hi),
@@ -97,15 +128,16 @@ export default async function ReaderPage({ params }: Params) {
     <div id="reader" className={`reader ${accentClass(ch.text_id)}`} data-layer={DEFAULTS.layer} data-tint={DEFAULTS.tint} suppressHydrationWarning>
       {/* Applies saved reading settings before first paint (static, trusted string). */}
       <script dangerouslySetInnerHTML={{ __html: READER_BOOT }} />
-      <nav className="crumbs"><Link href="/samhita"><T k="samhita_library" /></Link> › {ch.text_title_hi} › {ch.section_title_hi}</nav>
+      <nav className="crumbs"><Link href="/samhita"><T k="samhita_library" /></Link> › <Link href={`/samhita#${ch.text_id}`}>{ch.text_title_hi}</Link> › {sthana?.hi ?? ch.section_title_hi}</nav>
       <header className="reader-head">
-        <p className="eyebrow">{ch.text_title_hi} · {ch.section_title_hi} · {ch.chapter_no}</p>
+        <p className="eyebrow">{ch.text_title_hi} · {sthana?.hi ?? ch.section_title_hi} · {ch.chapter_no}</p>
         <h1>{ch.title_hi}</h1>
         {ch.title_en && <p className="muted">{ch.title_en}</p>}
         <p className="muted small">{ch.verses.length} <T k="verses" /> · {ch.completeness === "full" ? <T k="completeness_full" /> : ch.completeness === "partial" ? <T k="completeness_partial" /> : <T k="completeness_outline" />}</p>
         {ch.academic_only && <p className="notice"><T k="academic_disclaimer" /></p>}
         <VerseActions contentId={ch.content_id} label={ch.title_hi} />
       </header>
+      <ChapterNav prev={prev} next={next} where="top" />
       <ReaderControls available={available} />
 
       {ch.units.length > 0 && (
@@ -137,7 +169,7 @@ export default async function ReaderPage({ params }: Params) {
           )}
           {g.items.map((item) =>
             item.type === "verse" ? (
-              <VerseBlock key={item.verse.verse_id} v={item.verse} index={item.index} chapterId={ch.content_id} />
+              <VerseBlock key={item.verse.verse_id} v={item.verse} index={item.index} />
             ) : (
               <div key={item.block.block_id} className="layer layer-tika tika-block">
                 <p className="layer-label"><T k="tika" />{item.block.range ? ` (${item.block.range})` : ""}{item.block.title_hi ? ` — ${item.block.title_hi}` : ""}</p>
@@ -166,14 +198,19 @@ export default async function ReaderPage({ params }: Params) {
         <section className="card"><h3><T k="study_prompts" /></h3><ol>{ch.study_prompts.map((p, i) => <li key={i}>{p.prompt_hi}</li>)}</ol></section>
       ) : null}
 
-      {ch.editorial_notes?.length ? <section className="card muted small">{ch.editorial_notes.map((n, i) => <p key={i}>{n}</p>)}</section> : null}
+      <ChapterNav prev={prev} next={next} where="bottom" />
 
-      {ch.sources.length > 0 && (
-        <section className="card small">
-          <h3><T k="sources" /></h3>
-          <ul>{ch.sources.map((s, i) => <li key={i}>{s.url ? <a href={s.url} rel="noopener noreferrer" target="_blank">{s.name}</a> : s.name}{s.role && <span className="muted"> — {s.role}</span>}</li>)}</ul>
-        </section>
-      )}
+      {/* Editorial / provenance notes and sources: collapsed by default, students rarely need them. */}
+      {ch.editorial_notes?.length || ch.sources.length ? (
+        <details className="card small sources-notes">
+          <summary><T k="sources_notes" /></summary>
+          {ch.sources.length > 0 && (
+            <ul>{ch.sources.map((s, i) => <li key={i}>{s.url ? <a href={s.url} rel="noopener noreferrer" target="_blank">{s.name}</a> : s.name}{s.role && <span className="muted"> — {s.role}</span>}</li>)}</ul>
+          )}
+          {ch.editorial_notes?.length ? <div className="muted">{ch.editorial_notes.map((n, i) => <p key={i}>{n}</p>)}</div> : null}
+        </details>
+      ) : null}
+      <VerseMenuHost contentId={ch.content_id} />
       <ReadingTracker contentId={ch.content_id} verseIds={ch.verses.map((v) => v.verse_id)} />
     </div>
   );

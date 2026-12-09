@@ -22,3 +22,21 @@ export function dravyaCards(set: DravyaSet): Flashcard[] {
     ].map((c) => ({ ...c, deck_id, source_ref: set.content_id }));
   });
 }
+
+export type DeckSummary = { deck_id: string; title: string; cards: Flashcard[]; starter?: boolean };
+
+/**
+ * Every flashcard deck the app offers: authored decks plus the cards generated from each dravya set.
+ * The single source for the flashcards screen and for any count shown elsewhere (home page, stats).
+ */
+export function allDecks(decks: readonly FlashcardDeck[], dravyaSets: readonly DravyaSet[]): DeckSummary[] {
+  return [
+    ...decks.map((d) => ({ deck_id: d.content_id, title: d.title_hi, cards: deckCards(d) })),
+    ...dravyaSets.map((s) => ({ deck_id: `deck.${s.content_id}`, title: s.title_hi, cards: dravyaCards(s), starter: s.review_status === "needs_expert_review" })),
+  ];
+}
+
+/** Total number of flashcards across {@link allDecks}. */
+export function flashcardTotal(decks: readonly FlashcardDeck[], dravyaSets: readonly DravyaSet[]): number {
+  return allDecks(decks, dravyaSets).reduce((a, d) => a + d.cards.length, 0);
+}
