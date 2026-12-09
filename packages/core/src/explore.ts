@@ -49,14 +49,16 @@ export function exploreSection(id: string): ExploreSection | undefined {
 
 // ------------------------------------------------------------------ BAMS
 
-export type BamsYear = { year: 1 | 2 | 3 | 4; slug: string; title: Bi; short: Bi };
+export type BamsYear = { year: 1 | 2 | 3; slug: string; title: Bi; short: Bi };
 
-/** NCISM professional years. Final year has no curriculum in the content set yet. */
+/**
+ * NCISM professional years. Under the NCISM BAMS curriculum there is no separate Final Professional:
+ * the Third Professional is the final year (followed by internship).
+ */
 export const BAMS_YEARS: readonly BamsYear[] = [
   { year: 1, slug: "first", title: { en: "First Professional BAMS", hi: "प्रथम व्यावसायिक बी.ए.एम.एस." }, short: { en: "1st Year", hi: "प्रथम वर्ष" } },
   { year: 2, slug: "second", title: { en: "Second Professional BAMS", hi: "द्वितीय व्यावसायिक बी.ए.एम.एस." }, short: { en: "2nd Year", hi: "द्वितीय वर्ष" } },
-  { year: 3, slug: "third", title: { en: "Third Professional BAMS", hi: "तृतीय व्यावसायिक बी.ए.एम.एस." }, short: { en: "3rd Year", hi: "तृतीय वर्ष" } },
-  { year: 4, slug: "final", title: { en: "Final Professional BAMS", hi: "अन्तिम व्यावसायिक बी.ए.एम.एस." }, short: { en: "Final Year", hi: "अन्तिम वर्ष" } },
+  { year: 3, slug: "third", title: { en: "Third (Final) Professional BAMS", hi: "तृतीय (अन्तिम) व्यावसायिक बी.ए.एम.एस." }, short: { en: "3rd Year", hi: "तृतीय वर्ष" } },
 ];
 
 export type Paper = { node: CurriculumNode; index: number; label: Bi; chapters: CurriculumNode[] };

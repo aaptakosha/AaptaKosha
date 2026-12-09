@@ -7,7 +7,7 @@ import { palette } from "../../src/theme";
 
 const TONES = [palette.neem, palette.nila, palette.sindoor, palette.plum];
 
-/** BAMS tab: the four professional years → subjects → papers → chapters. */
+/** BAMS tab: the three professional years (the third is the final year) → subjects → papers → chapters. */
 export default function BamsTab() {
   const { t, locale } = useApp();
   const curricula = useCurricula();

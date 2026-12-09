@@ -35,8 +35,9 @@ describe("explore sections", () => {
     expect(ids).toEqual(expect.arrayContaining(["samhita", "bams", "exams", "daily-shloka", "revise", "dravya", "tools", "saved", "community", "news"]));
     for (const s of EXPLORE_SECTIONS) expect(s.route.startsWith("/")).toBe(true);
   });
-  it("has four BAMS years, final year included", () => {
-    expect(BAMS_YEARS.map((y) => y.year)).toEqual([1, 2, 3, 4]);
+  it("has three BAMS professional years; the third is the final one (NCISM)", () => {
+    expect(BAMS_YEARS.map((y) => y.year)).toEqual([1, 2, 3]);
+    expect(BAMS_YEARS[2]?.title.en).toBe("Third (Final) Professional BAMS");
   });
 });
 
