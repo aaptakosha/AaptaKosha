@@ -22,7 +22,8 @@ export function hrefFor(e: RegistryEntry | undefined, verseId?: string): Href | 
     case "assessment":
       return { pathname: "/practice/[id]", params: { id: e.content_id } };
     case "dravya_set":
-      return "/dravya";
+      // A saved dravya ("<set>.<dravya>") opens its dossier.
+      return verseId?.startsWith(`${e.content_id}.`) ? { pathname: "/dravya/[id]", params: { id: verseId.slice(e.content_id.length + 1) } } : "/dravya";
     case "flashcard_deck":
       return { pathname: "/flashcards", params: { deck: e.content_id } };
     default:

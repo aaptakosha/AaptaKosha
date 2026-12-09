@@ -47,7 +47,9 @@ function RootStack() {
       <Stack.Screen name="news/index" options={{ title: t("news_title") }} />
       <Stack.Screen name="coming-soon" options={{ title: t("coming_soon") }} />
       <Stack.Screen name="flashcards" options={{ title: t("flashcards_title") }} />
-      <Stack.Screen name="dravya" options={{ title: t("dravya_title") }} />
+      <Stack.Screen name="dravya/index" options={{ title: t("dravya_title") }} />
+      <Stack.Screen name="dravya/[id]" options={{ title: t("dravya_title") }} />
+      <Stack.Screen name="dravya/compare" options={{ title: t("dravya_compare_title") }} />
       <Stack.Screen name="bookmarks" options={{ title: t("nav_bookmarks") }} />
       <Stack.Screen name="notes" options={{ title: t("nav_notes") }} />
       <Stack.Screen name="sign-in" options={{ title: t("sign_in") }} />
