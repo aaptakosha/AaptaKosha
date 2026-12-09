@@ -1,0 +1,953 @@
+{
+  "schema_version": 1,
+  "content_id": "aiapget.2022.ayurveda.01",
+  "kind": "assessment",
+  "title_hi": "AIAPGET 2022 Ayurveda (official NTA paper) — Part 1 (Q1–60)",
+  "subject_id": "AIAPGET",
+  "mode": "pyq",
+  "status": "published",
+  "sources": [
+    {
+      "name": "NTA AIAPGET 2022 Ayurved question paper (15 October 2022)",
+      "url": "https://nta.ac.in/Download/ExamPaper/Paper_20230312182421.pdf",
+      "role": "question text (English medium)"
+    },
+    {
+      "name": "NTA AIAPGET 2022 final answer key (Ayurved)",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20221109211342.pdf",
+      "role": "answers"
+    },
+    {
+      "name": "NTA AIAPGET official site",
+      "url": "https://exams.nta.ac.in/AIAPGET/",
+      "role": "publisher"
+    }
+  ],
+  "paper": {
+    "exam": "AIAPGET",
+    "year": 2022,
+    "stream": "Ayurveda",
+    "exam_date": "2022-10-15",
+    "total_questions": 120,
+    "duration_minutes": 120,
+    "marks_correct": 4,
+    "marks_wrong": -1,
+    "part": 1,
+    "parts": 2,
+    "attribution": "Question paper published by NTA; answers from NTA final answer key",
+    "answer_key": "final"
+  },
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 15 October 2022 (Shift 1). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 29 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, question or options cut short in extraction, garbled Devanagari quote (Sanskrit text in the question did not extract), Hindi text mixed into the English question, question or options not cleanly extracted). Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
+  "questions": [
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q001",
+      "prompt_hi": "Which amongst the following is NOT a 'Shabdarthabodhaka Vitti'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Tatparyakhya"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shabdavyanjana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Yaugika"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Yogyata"
+        }
+      ],
+      "correct_option_ids": [
+        "o3",
+        "o4"
+      ],
+      "explanation_hi": "The शब्दार्थबोधक वृत्ति (powers by which a word conveys meaning) are अभिधा, लक्षणा, व्यञ्जना and तात्पर्याख्या. यौगिक is a class of word (रूढ, यौगिक, योगरूढ) and योग्यता is a condition of sentence meaning (आकाङ्क्षा, योग्यता, सन्निधि), so NTA's final key accepts both.",
+      "points": 1,
+      "source_question_id": "1",
+      "source_number": 1
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q003",
+      "prompt_hi": "Which of the following words is an example of 'Dwandva Samasa'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Peetambarah"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Triphala"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Rajaputrah"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pitarau"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "पितरौ = माता च पिता च — two nouns joined by 'and', so it is a द्वन्द्व (एकशेष) समास. पीताम्बरः is बहुव्रीहि, त्रिफला is द्विगु and राजपुत्रः is षष्ठी तत्पुरुष.",
+      "points": 1,
+      "source_question_id": "3",
+      "source_number": 3
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q004",
+      "prompt_hi": "Given below are two statements :\nStatement I : Test for occult blood is advised in uncontrolled Type-2 diabetes patients.\nStatement II : Serum creatinine examination is advised in uncontrolled Type-2 diabetes patients to check the glomerular function.\nIn the light of the above statements, choose the correct answer from the options given below :\nAe at ees feu mee :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is true but Statement II is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is false but Statement II is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Statement I is false: a faecal occult blood test screens for gastrointestinal bleeding, not for uncontrolled type 2 diabetes. Statement II is true: serum creatinine (with eGFR) is checked to watch glomerular function for diabetic nephropathy.",
+      "points": 1,
+      "source_question_id": "4",
+      "source_number": 4
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q006",
+      "prompt_hi": "Which of the following vitamin promotes absorption and excretion of calcium and phosphate by intestine?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vitamin A"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vitamin B"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Vitamin C"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vitamin D"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Vitamin D (as calcitriol) increases intestinal absorption of calcium and phosphate and, with PTH, regulates their renal handling; vitamins A, B and C have no such role.",
+      "points": 1,
+      "source_question_id": "6",
+      "source_number": 6
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q008",
+      "prompt_hi": "According to Sushruta, given below are two statements, one labelled as\nAssertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : Chaturthe sarvanga pratyanga vibhag pravyakto bhavati.\nReason(R) : Saptame sarvanga pratyanga vibhag pravyaktarah bhavati.\nIn the light of the above statements, choose the correct answer from the options given below :\nWad SER, Are at wer feu mes uw afters (A) & SUF fefeae A aT GAS GRU (R) FETA :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "A is true but R is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "A is false but R is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Sushruta: “चतुर्थे सर्वाङ्गप्रत्यङ्गविभागः प्रव्यक्तो भवति” and in the seventh month the division becomes “प्रव्यक्ततरः” (सु. शा. ३). Both statements are true, but the seventh-month statement does not explain the fourth-month one.",
+      "points": 1,
+      "source_question_id": "8",
+      "source_number": 8
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q010",
+      "prompt_hi": "As per Ashtangahridaya, which of the following is a cause of Koshtha to Shakha gati of Doshas?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Paka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Ahitacharana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Vayu nigraha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vriddhi"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "“व्यायामादूष्मणस्तैक्ष्ण्यादहिताचरणादपि। कोष्ठाच्छाखास्थिमर्माणि…” — अहिताचरण carries दोष from कोष्ठ to शाखा (अ. हृ. सू. १३/१७). वृद्धि, पाक and वायुनिग्रह bring them back from शाखा to कोष्ठ (१३/१८).",
+      "refs": [
+        "ashtanga.hridaya.sutra.13.17",
+        "ashtanga.hridaya.sutra.13.18"
+      ],
+      "points": 1,
+      "source_question_id": "10",
+      "source_number": 10
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q012",
+      "prompt_hi": "As per Ashtangahridaya, 'Tantrashila' is a type of",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Tantrayukti"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Kalpana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Tantradosha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Arthashraya"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "NTA keys तन्त्रशील (तच्छील्य) as an अर्थाश्रय — one of the devices the commentators on अष्टाङ्ग हृदय list for drawing out meaning — not a तन्त्रयुक्ति, कल्पना or तन्त्रदोष.",
+      "points": 1,
+      "source_question_id": "12",
+      "source_number": 12
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q016",
+      "prompt_hi": "According to Bhavaprakasha Nighantu, 'Charmakasha' is the synonym of",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Red wood tree"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Indian beech tree"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Tooth ache tree"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pudding pipe tree"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Bhavaprakasha Nighantu gives चर्मकषा as a synonym of मांसरोहिणी, identified as Soymida febrifuga, the Indian red wood tree. Indian beech is करञ्ज, tooth-ache tree is तेजोवती and pudding pipe tree is आरग्वध.",
+      "points": 1,
+      "source_question_id": "16",
+      "source_number": 16
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q018",
+      "prompt_hi": "Which of the following is NOT included in 'Bala Chatustaya' as per Bhavaprakasha Nighantu?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Pittapushpa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Gangeruki"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Rajabala"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Rishyaprokta"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Bhavaprakasha's बलाचतुष्टय is बला, अतिबला (ऋष्यप्रोक्ता), नागबला (गाङ्गेरुकी) and महाबला (पीतपुष्पा). राजबला is described separately, so it is not one of the four.",
+      "points": 1,
+      "source_question_id": "18",
+      "source_number": 18
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q019",
+      "prompt_hi": "According to Charaka, the useful part of 'Garagari' for vamana is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Moola and Patra"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pushpa and Patra"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Phala and Pushpa"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Phala and Moola"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "गरागरी is a name of जीमूतक in Charaka's कल्प स्थान (च. क. २, जीमूतक कल्प), where its फल and पुष्प are the parts used for वमन.",
+      "points": 1,
+      "source_question_id": "19",
+      "source_number": 19
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q021",
+      "prompt_hi": "Which of the following shaka is mentioned as 'Garadoshahara' by Acharya Sushruta?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Patola"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Kalashaka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Mandukapamni"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vasa"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "In Sushruta's शाक वर्ग (सु. सू. ४६), कालशाक is described as गरदोषहर — removing the effects of गर (artificial poison).",
+      "points": 1,
+      "source_question_id": "21",
+      "source_number": 21
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q022",
+      "prompt_hi": "According to Sushruta 'Amla Dadima' is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vatashamaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Kaphashamaka"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Vatakaphashamaka"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Tridosashamaka"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta (सु. सू. ४६, फल वर्ग) says the sweet दाडिम is त्रिदोषघ्न, while the sour (अम्ल) दाडिम pacifies वात and कफ.",
+      "points": 1,
+      "source_question_id": "22",
+      "source_number": 22
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q027",
+      "prompt_hi": "Which of the material is advised for making Tapta Khalva?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Pashan"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Loha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sphatik"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Mrutika"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "The तप्त खल्व is an iron (लोह) mortar set over a fire, so its material is heated from below while grinding mercurial preparations (Rasaratna Samuccaya, यन्त्र chapter).",
+      "points": 1,
+      "source_question_id": "27",
+      "source_number": 27
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q028",
+      "prompt_hi": "Who is the author of 'Ayurved Prakash\"?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ananta Dev Suri"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vishnu Pandit"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Madhav Upadhyaya"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Narahari Bhatt"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "आयुर्वेद प्रकाश, a 17th-century रसशास्त्र text, was written by माधव उपाध्याय.",
+      "points": 1,
+      "source_question_id": "28",
+      "source_number": 28
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q030",
+      "prompt_hi": "According to Rasa Tarangini, which of the following process is used for preparation of Nagabhasma?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Lohitikarana"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Jarana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Amritikarana"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Patana"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Rasa Tarangini prepares नाग भस्म by जारण — heating molten lead while rubbing in plant powders (such as अश्वत्थ or चिञ्चा bark) until it turns to powder — before पुट.",
+      "points": 1,
+      "source_question_id": "30",
+      "source_number": 30
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q031",
+      "prompt_hi": "Charaka has advised amalaki in the management of pradara. The form he advised is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "dhatri rasa with sita"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "dhatri beeja kalka with sita and madhu"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "dhatri churna with madhu"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "dhatri asthi churna"
+        }
+      ],
+      "correct_option_ids": [
+        "o2",
+        "o3"
+      ],
+      "explanation_hi": "In प्रदर chikitsa Charaka gives आमलकी with शर्करा and मधु (च. चि. ३०). NTA's final key accepts both the seed paste and the powder with honey.",
+      "points": 1,
+      "source_question_id": "31",
+      "source_number": 31
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q032",
+      "prompt_hi": "In mana paribhasha, according to Sharangdhara Samhita which among the following is NOT a synonym of Drona?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ghata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Rashi"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kalash"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Kumbh"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sharangadhara: “चतुर्भिराढकैर्द्रोणः कलशो नल्वणार्मणौ। उन्मानश्च घटो राशिर्द्रोणपर्यायसंज्ञकाः” (शा. पू. १/२८). कुम्भ is a separate measure equal to two द्रोण (१/२९).",
+      "refs": [
+        "sarangadhara.purva.01.28",
+        "sarangadhara.purva.01.29"
+      ],
+      "points": 1,
+      "source_question_id": "32",
+      "source_number": 32
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q033",
+      "prompt_hi": "According to Rasa Vagbhata which musha is used for 'Pottalyadi Vipachane'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vajra Dravana Musha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vajra Musha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Malla Musha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pakwa Musha"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Rasaratna Samuccaya (मूषा chapter) names the पक्व मूषा — a fired clay crucible — for पोट्टल्यादि विपाचन.",
+      "points": 1,
+      "source_question_id": "33",
+      "source_number": 33
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q037",
+      "prompt_hi": "As per Charaka Samhita, which of the following are considered as 'Sharira vriddhikara bhavas'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kalayoga, Parinama, Samayoga, Swabhavoparama"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Kalayoga, Swabhava Samsiddhi, Ahara saushthava, Avighata"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kalayoga, Parinama, Avighata, Ahara saushthava"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Ahara saushthava, Parinama, Samayoga, Dhatupaka"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Charaka's शरीरवृद्धिकर भाव are कालयोग, स्वभावसंसिद्धि, आहारसौष्ठव and अविघात (च. शा. ६).",
+      "points": 1,
+      "source_question_id": "37",
+      "source_number": 37
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q038",
+      "prompt_hi": "According to Charaka Samhita, 'Ateetakala' is a type of",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Tantrayukti"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Siddhanta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Tantradosha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vadamargapada"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Charaka lists अतीतकाल among the 44 वादमार्गपद (च. वि. ८) — an argument raised after its proper time is a fault in debate.",
+      "points": 1,
+      "source_question_id": "38",
+      "source_number": 38
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q042",
+      "prompt_hi": "According to Charak, \"Mahati Neela Pidaka\" is observed in which Prameha Pidaka?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Alaji"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Sharavika"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kacchapi"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vinata"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Charaka: “अवगाढरुजाक्लेदा पृष्ठे वा जठरेऽपि वा। महती पिडका नीला विनता नाम सा स्मृता” — विनता is the large, blue, deep-seated प्रमेह पिडका (च. सू. १७).",
+      "points": 1,
+      "source_question_id": "42",
+      "source_number": 42
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q044",
+      "prompt_hi": "According to Madhav Nidan, the site of manifestation of disease 'vyanga' Roga is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Gatra"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Mukha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Pristha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vankshana"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Madhava Nidana (क्षुद्र रोग) places व्यङ्ग on the face: anger and exertion vitiate वात and पित्त, which reach the मुख and form painless dark patches.",
+      "points": 1,
+      "source_question_id": "44",
+      "source_number": 44
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q045",
+      "prompt_hi": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R) (As per Charak) :\nAssertion (A) : In context to Prameha Roga, it is mentioned that 10 types of Kaphaja Prameha are Sadhya, 6 types of Pittaja Prameha are yapya and 4 types of Vataja Prameha are asadhya.\nReason(R) : Because of samakriyatva (afeacard) of kaphaja prameha, vishama kriyatva (fawafeacaie) of pittaja prameha, and Mahatyayatvat (HeT@4ed) in vataja prameha—leads to sadhya, yapya and asadhya respectively.\nIn the light of the above statements, choose the most appropriate answer from the options given below :\nAha dt eer faa ee wep aiftreper (a) & SU a fafea 8 at Qe Taw PRA (R)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both A and R are true but R is NOT the correct explanation of A"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "A is true but R is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "A is false but R is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Charaka: the 10 कफज प्रमेह are साध्य because the दोष and दूष्य need the same treatment (समक्रियत्व), the 6 पित्तज are याप्य because they need opposite treatment (विषमक्रियत्व), and the 4 वातज are असाध्य because of their grave course (महात्ययत्व) (च. नि. ४). So R explains A.",
+      "points": 1,
+      "source_question_id": "45",
+      "source_number": 45
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q047",
+      "prompt_hi": "As per Hathyoga Pradipika 'Mahamudra', 'Mahabandha' and 'Mahavedh' are categorised under :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mudradashaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Tribandha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Dasha bandhas"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Trimudras"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Hathayoga Pradipika ch. 3 lists ten मुद्रा (मुद्रादशक): महामुद्रा, महाबन्ध, महावेध, खेचरी, उड्डीयान, मूलबन्ध, जालन्धर, विपरीतकरणी, वज्रोली and शक्तिचालन.",
+      "points": 1,
+      "source_question_id": "47",
+      "source_number": 47
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q050",
+      "prompt_hi": "Given below are two statements :\nStatement I : Endemic Ascites is produced due to Panicum Milliare\n(Gondhali) grains getting contaminated with crotalaria (locally known as Jhunjhunia) seeds.\nStatement II : The presence of pyrrolizidine alkaloids in crotalaria seeds which are hepatotoxic in nature, leads to development of Ascites.\nIn the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is true but Statement II is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is false but Statement II is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Endemic ascites (central India) followed eating Panicum miliare (गोंदली) contaminated with Crotalaria (झुनझुनिया) seeds; their pyrrolizidine alkaloids cause hepatic veno-occlusive disease and ascites (Park). Both statements are true.",
+      "points": 1,
+      "source_question_id": "50",
+      "source_number": 50
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q054",
+      "prompt_hi": "Which of the following statement is True as per Sushruta Samhita?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "River flowing in western direction are apathya due to Gurudakatva"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "_ River flowing in eastem direction are pathya due to Laghudakatva"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "_ River flowing in southern direction are apathya due to Gurudakatva"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "River flowing in western direction are pathya due to Laghudakatva"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sushruta (सु. सू. ४५): west-flowing rivers carry light water (लघूदक) and are पथ्य, while east-flowing rivers carry heavy water (गुरूदक).",
+      "points": 1,
+      "source_question_id": "54",
+      "source_number": 54
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q056",
+      "prompt_hi": "According to Sushruta, which of the following is advised for 'yonidhupan' in 'garbhasanga' chikitsa?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Krishnasarp Nirmok"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Hiranyapushpi Mula"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Vishalya Mula"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Haridra"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "For a retained foetus or placenta (गर्भसङ्ग) Sushruta advises fumigating the yoni with the slough of a black snake (कृष्णसर्पनिर्मोक) (सु. शा. १०).",
+      "points": 1,
+      "source_question_id": "56",
+      "source_number": 56
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q057",
+      "prompt_hi": "Given below are two statements :\nStatement I : As per Sushruta Samhita shrama, glani, pipasa, sakthisadan, etc. are mentioned as sadyogruhit garbhalingani.\nStatement II : As per Charak Samhita nishthivika, gaurav, angasad, tandra etc. are mentioned as sadyonugat garbha lingani.\nIn the light of the above statements, choose the correct answer from the option given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is true but Statement II is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is false but Statement II is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Sushruta's signs of a freshly conceived garbha are श्रम, ग्लानि, पिपासा, सक्थिसदन, retention of शुक्र–शोणित and throbbing of the yoni (सु. शा. ३). Charaka's: “निष्ठीविका गौरवमङ्गसादस्तन्द्रा…” (च. शा. २). Both statements are true.",
+      "points": 1,
+      "source_question_id": "57",
+      "source_number": 57
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q058",
+      "prompt_hi": "As per Charaka Samhita, which of the following Yonivyapada is observed in Sagarbhavastha, and itis also called as 'Apraja' yonivyapad?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vatla"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Upapluta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Asrija"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Paripluta"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka's असृजा योनिव्यापत् is due to पित्त vitiating रक्त; the excess bleeding occurs even during pregnancy, so the woman cannot carry to term and it is called अप्रजा (च. चि. ३०).",
+      "points": 1,
+      "source_question_id": "58",
+      "source_number": 58
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q059",
+      "prompt_hi": "Given below are two statements :\nStatement I : In Charaka Samhita Ashtavidha ksheer doshas are mentioned.\nStatement II : In Charaka Samhita, ghanaksheer, ushna_ ksheer, alpaksheer, amla ksheer and kshar ksheer are explained.\nIn the light of the above statements, choose the most appropriate answer from the option given below :\nAe at aes fag mee:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka names eight स्तन्य दोष — वैवर्ण्य, वैगन्ध्य, वैरस्य, पैच्छिल्य, फेनसंघात, रौक्ष्य, गौरव and अतिस्नेह (च. चि. ३०). The list in Statement II (घन, उष्ण, अल्प, अम्ल, क्षार क्षीर) is not Charaka's.",
+      "points": 1,
+      "source_question_id": "59",
+      "source_number": 59
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.01.q060",
+      "prompt_hi": "Keel, Pratikhur, Bijaka and Parigha-these four types of mudhagarbha are explained by which of the following?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Charaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Sushruta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Yogratnakara"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vagbhata"
+        }
+      ],
+      "correct_option_ids": [
+        "o2",
+        "o3"
+      ],
+      "explanation_hi": "कील, प्रतिखुर, बीजक and परिघ are the four मूढगर्भ types of Sushruta (सु. नि. ८), repeated by later compilers such as Yogaratnakara; NTA's final key accepts both.",
+      "points": 1,
+      "source_question_id": "60",
+      "source_number": 60
+    }
+  ]
+}

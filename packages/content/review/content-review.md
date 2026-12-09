@@ -512,3 +512,33 @@ witness, so those explanations quote carakasamhitaonline.com (checked 9 Dec 2026
 - Fixed stray characters in option text (no key change): Ch3 q11 `प्रलেপ` (Bengali) → `प्रलेप`; Ch5 q14 `בלבד` (Hebrew) → `मात्र`.
 - Refs: Ch5 q10 pointed at ५/३८ (excess smoking); now ५/३७ (सम्यक् धूमपान). Extra verses added where the explanation cites them.
 - Question ids in Ch 2, 3, 4, 11 and 12 sets lack the `.revision` segment (`charaka.sutra.03.q11`); left as is.
+
+## MCQ explanations — AIAPGET 2022 and 2025 papers + six new 2024 questions (PR #2, Dec 2026)
+
+AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Merging main into PR #2 brought in the rule that every MCQ
+needs `explanation_hi`; the PR's 149 new questions had none (2022: 31 + 34, 2024: 2 + 4 incl. the two NTA-dropped Qs,
+2025: 37 + 41). Each now has a 1–3 sentence explanation in the same style as the 2024 set. No answer key was changed; the two
+dropped questions (`aiapget.2024.ayurveda.02.q067`, `q068`) say they are not scored and quote Charaka for reference.
+Drafting table: `scripts/fixes/2026-12-mcq-explanations-aiapget-2022-2025.py` (applied with `2026-12-mcq-explanations-apply.py`).
+Verses quoted from the repo and added to `refs`: अ. हृ. सू. २/७, ३/२६, ४/२, ७/६०, १३/१७–१८; च. सू. २/१८, ५/५७, ५/६७–६८;
+शा. पू. १/२८–२९; शा. म. १/३७, ९/१७४, १०/३, १२/१६४–१६५; शा. उ. ६/२३–२४.
+
+### Keys in doubt (key kept)
+
+| question_id | keyed answer | concern |
+|---|---|---|
+| `aiapget.2022.ayurveda.02.q119` | 2020 | The NCISM Act is of 2020, but the commission was notified in 2021. |
+| `aiapget.2022.ayurveda.02.q095` | Pelvic | "Most dangerous" appendix position is taught both ways (pelvic vs retrocaecal/retroileal). |
+| `aiapget.2022.ayurveda.02.q115` | R explains A | R lists t-test conditions; whether that "explains" a paired-t assertion is arguable. |
+| `aiapget.2022.ayurveda.02.q066` | R explains A | The reason's wording (श्रमज ज्वर, कटि दौर्बल्य) was not found in a checked passage. |
+
+### Explanations resting on NTA's key, citation not checked against a saved text (please verify chapter/verse)
+2022 P1: q012 (तन्त्रशील as अर्थाश्रय), q019 (गरागरी = जीमूतक, फल–पुष्प), q031 (आमलकी in प्रदर), q033 (पक्व मूषा),
+q044, q056, q058 (असृजा = अप्रजा), q060. 2022 P2: q065 (Kashyapa अरिकिलिका क्षारसूत्र), q072, q084 (शुक्ति मात्रा),
+q087, q089, q090, q097, q102, q104, q107. 2025 P1: q007, q013, q014, q027 (सुधानिधि = रसपुष्प), q031 (RRS storage line),
+q035, q049, q051, q054 (Bhela कलल), q059, q060 (कोलास्थि). 2025 P2: q061, q064, q069, q074, q084, q086, q088 (बस्तिदाता दोष
+count), q096, q097, q101, q103 (18 अङ्गुल), q104, q108, q111. Modern-science items cite standard textbooks by name only.
+
+### Not fixed here: garbled OCR of the Hindi instruction line left inside English prompts
+`aiapget.2022.ayurveda.01` q004, q008, q045, q059 and `aiapget.2022.ayurveda.02` q064, q066, q069, q087, q102, q108, q115
+carry a line like "Ae at ees feu mee :" (Tesseract reading the Hindi block as Latin). It should be removed from `prompt_hi`.

@@ -1,0 +1,1035 @@
+{
+  "schema_version": 1,
+  "content_id": "aiapget.2022.ayurveda.02",
+  "kind": "assessment",
+  "title_hi": "AIAPGET 2022 Ayurveda (official NTA paper) — Part 2 (Q61–120)",
+  "subject_id": "AIAPGET",
+  "mode": "pyq",
+  "status": "published",
+  "sources": [
+    {
+      "name": "NTA AIAPGET 2022 Ayurved question paper (15 October 2022)",
+      "url": "https://nta.ac.in/Download/ExamPaper/Paper_20230312182421.pdf",
+      "role": "question text (English medium)"
+    },
+    {
+      "name": "NTA AIAPGET 2022 final answer key (Ayurved)",
+      "url": "https://nta.ac.in/Download/Notice/Notice_20221109211342.pdf",
+      "role": "answers"
+    },
+    {
+      "name": "NTA AIAPGET official site",
+      "url": "https://exams.nta.ac.in/AIAPGET/",
+      "role": "publisher"
+    }
+  ],
+  "paper": {
+    "exam": "AIAPGET",
+    "year": 2022,
+    "stream": "Ayurveda",
+    "exam_date": "2022-10-15",
+    "total_questions": 120,
+    "duration_minutes": 120,
+    "marks_correct": 4,
+    "marks_wrong": -1,
+    "part": 2,
+    "parts": 2,
+    "attribution": "Question paper published by NTA; answers from NTA final answer key",
+    "answer_key": "final"
+  },
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 15 October 2022 (Shift 1). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 26 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, question or options cut short in extraction, garbled Devanagari quote (Sanskrit text in the question did not extract), Hindi text mixed into the English question, question or options not cleanly extracted). Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
+  "questions": [
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q064",
+      "prompt_hi": "Given below are two statements :\nStatement I : According to Vagbhata, 'Kukunaka' is a disease of dentition period.\nStatement II : According to Sushruta, 'Kukunaka' is a disease of dentition period.\nIn the light of the above statements, choose the correct answer from the options given below. Aa cour ume:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement (I) and Statement (II) are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement (I) and Statement (II) are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Both Statement (I) is true but Statement (II) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Both Statement (I) is false but Statement (II) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Vagbhata: “कुकूणकः शिशोरेव दन्तोत्पत्तिनिमित्तजः” — he links कुकूणक with teething (अ. हृ. उ. ८). Sushruta attributes it to vitiated breast milk (क्षीरदोष) (सु. उ. १९), so Statement II is false.",
+      "points": 1,
+      "source_question_id": "64",
+      "source_number": 64
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q065",
+      "prompt_hi": "The treatment by 'Kshara sutra' is indicated in which disease of children by Kashyapa?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mahapadma"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Arikilika"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Nilika"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Gudapaka"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "NTA keys अरिकिलिका, a disease Kashyapa describes in children, as the one he treats with क्षारसूत्र (Kashyapa Samhita, खिल स्थान).",
+      "points": 1,
+      "source_question_id": "65",
+      "source_number": 65
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q066",
+      "prompt_hi": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : Upaveshana Samskara should be initiated at 6 months of age, and then onwards the child can be made to sit by self on the ground but should not be seated for longer period of time.\nReason(R) : The Upaveshana Samskara to be done at 6 months of age and the child should not be seated for long time due to fear of shramaja jwara, kati daurbalya etc, condition.\nIn the light of the above two statements, choose the correct answer from the options given below. ara a are feu ee ue sifteey (a) & SOF fea Gl Gaal Ga HR (R)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are true but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is true but (R) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is false but (R) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "उपवेशन संस्कार is done in the sixth month, and the child is not kept seated for long because the spine and hips are still weak and fatigue can bring on illness. NTA keys R as the correct explanation of A.",
+      "points": 1,
+      "source_question_id": "66",
+      "source_number": 66
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q068",
+      "prompt_hi": "According to Sushruta Samhita, the disease 'Vrushana kachchu' is dominated by which dosha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Pitta-Rakta"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shleshma-Rakta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Pitta-Vata"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vata-Kapha"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Sushruta: dirt collecting on the scrotum of a person who does not bathe or cleanse causes itching and oozing — वृषणकच्छू, due to श्लेष्मा and रक्त (सु. नि. १३, क्षुद्र रोग).",
+      "points": 1,
+      "source_question_id": "68",
+      "source_number": 68
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q069",
+      "prompt_hi": "Given below are two statements :\nStatement I : The weaning to be started when teeth eruption starts according to Ayurveda.\nStatement II : The weaning to be started only after completion of one year of age.\nIn the light of the above statements, choose the correct answer from the options given below. Are at wer feu mee:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement (I) and Statement (II) are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement (I) and Statement (II) are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Both Statement (I) is true but Statement (II) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Both Statement (I) is false but Statement (II) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Ayurveda starts other food (अन्नप्राशन) around the sixth month, when teeth begin to erupt, so Statement I is true. Waiting until one year is not the classical rule, so Statement II is false.",
+      "points": 1,
+      "source_question_id": "69",
+      "source_number": 69
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q072",
+      "prompt_hi": "According to Charak what is the chikitsa Siddhanta of 'Purishavritta Sneha'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Gulmahara"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vibandhahara"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Udavartahara"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Udarashoolahara"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "When वायु is covered by पुरीष, Charaka treats it as उदावर्त — with उदावर्तहर measures that move stool and वात downwards (च. चि. २८, आवरण).",
+      "points": 1,
+      "source_question_id": "72",
+      "source_number": 72
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q075",
+      "prompt_hi": "Given below are two statements :\nStatement I : Rakta mokshana is contraindicated in Avabahuka.\nStatement II : Raktamokshana indicated when Rakta is involved.\nIn the light of the above statements, choose the most appropriate answer from the options given below. aa deer ume:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement (I) and Statement (II) are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement (I) and Statement (II) are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Both Statement (I) is correct but Statement (II) is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Both Statement (I) is incorrect but Statement (II) is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Statement I is false: रक्तमोक्षण is not contraindicated in अवबाहुक. Statement II is true: रक्तमोक्षण is the treatment when रक्त is involved in the disease (Sushruta).",
+      "points": 1,
+      "source_question_id": "75",
+      "source_number": 75
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q076",
+      "prompt_hi": "According to Vagbhata, 'Tamboola Sevana' is contraindicated in which of the following condition?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Amavata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Moorcha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Grahani"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Jvara"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Vagbhata: “ताम्बूलं क्षतपित्तास्ररूक्षोत्कुपितचक्षुषाम्। विषमूर्च्छामदार्तानामपथ्यं शोषिणामपि” — ताम्बूल is unsuitable in मूर्च्छा, poisoning, मद, wasting and रक्तपित्त (अ. हृ. सू. २/७).",
+      "refs": [
+        "ashtanga.hridaya.sutra.02.7"
+      ],
+      "points": 1,
+      "source_question_id": "76",
+      "source_number": 76
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q077",
+      "prompt_hi": "According to Sushruta Samhita, 'Shleepada' sets manifested in which layer of Twak?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Lohita"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Tamra"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Rohini"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vedini"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta's sixth layer of skin, रोहिणी, is the seat of ग्रन्थि, अपची, अर्बुद, श्लीपद and गलगण्ड (सु. शा. ४).",
+      "points": 1,
+      "source_question_id": "77",
+      "source_number": 77
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q081",
+      "prompt_hi": "According to Vagbhata 'krichrat Charvana Bhashanam' is the lakshana of",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Jihwagata vata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Hanusramsa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Mookatwa"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Ardita"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Vagbhata: in हनुस्रंस the jaw drops loose, so chewing and speaking become difficult (कृच्छ्राच्चर्वणभाषणम्) (अ. हृ. नि. १५, वातव्याधि).",
+      "points": 1,
+      "source_question_id": "81",
+      "source_number": 81
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q083",
+      "prompt_hi": "According to Sharangadhara, Bibhitaka Putapaka is NOT indicated in",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kasa"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shwasa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Swarabhana"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Rajayakshma"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sharangadhara: “…कासश्वासप्रतिश्यायस्वरभङ्गाञ्जयेत्ततः” — बिभीतक पुटपाक treats कास, श्वास, प्रतिश्याय and स्वरभङ्ग (शा. म. १/३७). राजयक्ष्मा is not named.",
+      "refs": [
+        "sarangadhara.madhyama.01.37"
+      ],
+      "points": 1,
+      "source_question_id": "83",
+      "source_number": 83
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q084",
+      "prompt_hi": "According to Vagbhata, uttara basti matra in males is .",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Karsha Matra"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shukti Matra"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Pala Matra"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pala dwaya Matra"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Vagbhata sets the उत्तरबस्ति sneha dose for men at one शुक्ति (अ. हृ. सू. १९), as keyed by NTA.",
+      "points": 1,
+      "source_question_id": "84",
+      "source_number": 84
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q087",
+      "prompt_hi": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : According to Charak 'Tarpanadi Kramam' is advised in case of \"Alpa vishuddhi of kapha pitta\".\nReason (R) : Tarpana provides immediate nourishment.\nIn the light of the above two statements, choose the most appropriate answer from the options given below. Ae at es feu nee ue aftrees (a) & Sad fafa 2 at Ga Tae SRT (R)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are correct but (R) is NOT the correct explanation"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is correct but (R) is not correct"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is not correct but (R) is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "After शोधन, when कफ and पित्त are only slightly cleared (अल्पविशुद्धि), Charaka prescribes तर्पणादि क्रम instead of the full पेयादि क्रम (च. सि. १). Both statements are true, but quick nourishment is not why it suits slight cleansing.",
+      "points": 1,
+      "source_question_id": "87",
+      "source_number": 87
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q089",
+      "prompt_hi": "According to Sushruta, which of the following 'kwatha' is used in 'Yuktharatha Basti'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Dashamula kwatha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Guduchi kwatha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Erandmula kwatha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Triphala kwatha"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta's युक्तरथ बस्ति is made with एरण्डमूल क्वाथ (सु. चि. ३८); it can be given even to people travelling (on a chariot), hence the name.",
+      "points": 1,
+      "source_question_id": "89",
+      "source_number": 89
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q090",
+      "prompt_hi": "According to Charaka Samhita which of the following 'matra of snehapana' is mentioned as 'Doshanukarshini'?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Rhaswa matra"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Madhyam matra"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Uttam matra"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Rhasiyasi matra"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka calls the largest dose of sneha (उत्तम मात्रा, digested in a day and night) the one that draws out दोष — दोषानुकर्षिणी (च. सू. १३).",
+      "points": 1,
+      "source_question_id": "90",
+      "source_number": 90
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q093",
+      "prompt_hi": "According to Sushruta, 'Krishnonnata vranata' is the character of which of the following Dagdha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Tvaka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Mansa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sira Snayu"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Asthi Sandhi"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta: burns reaching सिरा and स्नायु leave a black, raised wound and stop the discharge — “कृष्णोन्नतव्रणता स्रावसन्निरोधश्च” (सु. सू. १२).",
+      "points": 1,
+      "source_question_id": "93",
+      "source_number": 93
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q095",
+      "prompt_hi": "Which of the following is the most dangerous position of appendix?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Retrocecal"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Paracolic"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Retroperitoneal"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pelvic"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "A pelvic appendix gives atypical signs (diarrhoea, urinary symptoms, little guarding), so diagnosis is late, and when it perforates pus collects in the pelvis. NTA keys it as the most dangerous position.",
+      "points": 1,
+      "source_question_id": "95",
+      "source_number": 95
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q096",
+      "prompt_hi": "Morning spurious diarrhoea is seen in which of the following condition?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Rectal prolapse"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Rectal carcinoma"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ulcerative colitis"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Crohn's disease"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Carcinoma of the rectum causes 'spurious morning diarrhoea': the patient passes blood and mucus with a sense of incomplete evacuation on waking (Bailey & Love).",
+      "points": 1,
+      "source_question_id": "96",
+      "source_number": 96
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q097",
+      "prompt_hi": "According to Sushruta 'Seevana karma' is indicated in which of the following vranas?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "_Ksharagnivishairjushta"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Chalasandhivyapashrita"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Antarlohita Shalyaj"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Marutavaheena"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Sushruta lists wounds on mobile joints (चलसन्धिव्यपाश्रित) among those to be sutured. Wounds from क्षार, fire or poison, wounds with air escaping and wounds with a retained shalya or blood inside are not sutured (सु. सू. २५).",
+      "points": 1,
+      "source_question_id": "97",
+      "source_number": 97
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q099",
+      "prompt_hi": "According to Sushruta, before rakta-mokshana which type of ahara is given?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Laghu Anna"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pichchhila Anna"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Yavagu"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Laghu and Snigdha Ahara"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Before सिरावेध Sushruta has the patient oiled, sweated and given यवागू suited to the दोष (सु. शा. ८).",
+      "points": 1,
+      "source_question_id": "99",
+      "source_number": 99
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q100",
+      "prompt_hi": "According to Sushruta, which Shastra is used for Lekhana karma?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vriddhipatra"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vrihimukha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Trikurchak"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Mandalagra"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sushruta: “मण्डलाग्रकरपत्रे स्यातां छेदने लेखने तथा” — the मण्डलाग्र is used for लेखन (and छेदन) (सु. सू. ८).",
+      "points": 1,
+      "source_question_id": "100",
+      "source_number": 100
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q101",
+      "prompt_hi": "According to Sushruta 'Gairikodaka pratikasham'' is the feature of Rakta vitiated by which one of the following Doshas?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pitta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Kapha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Tridosha"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta: blood vitiated by कफ looks like red-ochre water (गैरिकोदकप्रतिकाश), is unctuous, cool, thick and slimy, and clots slowly (सु. सू. १४).",
+      "points": 1,
+      "source_question_id": "101",
+      "source_number": 101
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q102",
+      "prompt_hi": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : According to Vagbhatta, in chikitsa of krimidanta dahana with Tapta Shalaka is indicated.\nReason(R) : Dahana karma destroys the existing krimis and also checks the further progression.\nIn the light of the above two statements, choose the most appropriate answer from the options given below. AR at wer feu ne a ue after (a) & SA fafa es at qaa sae HRT (R)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are true but (R) is NOT the correct explanation"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is true but (R) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is false but (R) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "For कृमिदन्त Vagbhata advises burning the cavity with a heated शलाका (अ. हृ. उ. २२). Burning kills the existing कृमि and stops further spread, so R explains A.",
+      "points": 1,
+      "source_question_id": "102",
+      "source_number": 102
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q104",
+      "prompt_hi": "Given below are two statements (According to Sushruta) :\nStatement I : When Timira attains ragata, Shiramoksha is contraindicated.\nStatement II : When Timira attains ragata, Jalaukavacharana is contraindicated.\nIn the light of the above statements, choose the most appropriate answer from the options given below.",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement (I) and Statement (II) are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement (I) and Statement (II) are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Both Statement (I) is true but Statement (II) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Both Statement (I) is false but Statement (II) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta: when तिमिर reaches the stage of राग, सिरावेध is not to be done; leech application is not barred there (सु. उ. १७). So Statement I is true and II false.",
+      "points": 1,
+      "source_question_id": "104",
+      "source_number": 104
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q107",
+      "prompt_hi": "According to Sushruta, which of the following is NOT mentioned in the treatment of sashopha and ashopha akshipaka?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Snehana"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Swedana"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Siravedha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Basti"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "For सशोफ and अशोफ अक्षिपाक Sushruta advises स्नेहन, स्वेदन, सिरावेध, सेक, आश्च्योतन and अञ्जन (सु. उ. ९); बस्ति is not part of it.",
+      "points": 1,
+      "source_question_id": "107",
+      "source_number": 107
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q108",
+      "prompt_hi": "Given below are two statements :\nStatement I : Emmetropia can be defined as a state of refraction, where the parallel rays of light coming from infinity are focussed at the sensitive layer of retina with the accommodation being at rest.\nStatement II : Ametropia is defined as a state of refraction where the parallel rays of light coming from infinity (with accommodation at rest) are focussed either in front or behind the sensitive layer of retina in one or both the meridians.\nIn the light of the above statements, choose the most appropriate answer from the options given below. Ae at wea feu me:\nBA (I) : Staite tithes a ae seen @ fred ver ot GHAR",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement (I) and Statement (II) are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement (I) and Statement (II) are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Both Statement (I) is true but Statement (II) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Both Statement (I) is false but Statement (II) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Both definitions are standard (Khurana, Comprehensive Ophthalmology): in emmetropia parallel rays focus on the retina with accommodation at rest; in ametropia they focus in front of or behind it.",
+      "points": 1,
+      "source_question_id": "108",
+      "source_number": 108
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q112",
+      "prompt_hi": "In-scientific writing, the term 'IMRAD\" stands for",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Introduction, Materials, Review and Declaration"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Introduction, Methods, Research and Declaration"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Introduction, Methods, Results, Analysis and Discussion"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Introduction, Methods, Results and Discussion"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "IMRAD is the standard structure of a research article: Introduction, Methods, Results and Discussion.",
+      "points": 1,
+      "source_question_id": "112",
+      "source_number": 112
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q113",
+      "prompt_hi": "In Charaka Samhita the concept of nidana, vyadhi, chikitsa of sadhya vyadhi are used as example of",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Pratitantra siddhanta"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Sarvatantra siddhanta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Adhikarana siddhanta"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Abhyupagama siddhanta"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Charaka's सर्वतन्त्र सिद्धान्त, accepted by every school, is that causes of disease exist, diseases exist, and remedies for curable diseases exist (च. वि. ८).",
+      "points": 1,
+      "source_question_id": "113",
+      "source_number": 113
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q114",
+      "prompt_hi": "In statistics, non-probability sampling includes",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Systematic sampling"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Quota sampling"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Stratified sampling"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Cluster sampling"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Quota sampling is non-probability: units are chosen by the investigator until a quota is filled. Systematic, stratified and cluster sampling are probability methods.",
+      "points": 1,
+      "source_question_id": "114",
+      "source_number": 114
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q115",
+      "prompt_hi": "Given below are two statements, one is labelled as Assertion (A) and the other is labelled as Reason (R) :\nAssertion (A) : Paired t-test is applied to find the significance of difference between two means.\nReason(R) : Criteria for applying ttest are (i) Random samples,\n(ii) Quantitative data, (iii) Variable normally distributed,\n(iv) Sample size less than 30.\nIn the light of the above two statements, choose the correct answer from the options given below. AR a wer eu nee ue afters (a) HSU fafaa es At Gea Tae HR (R)",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are true and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are true but (R) is NOT the correct explanation"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is true but (R) is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is false but (R) is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "The t-test compares two means in small samples, and its conditions are random samples, quantitative data, a normally distributed variable and a sample under 30. NTA keys R as the explanation of A.",
+      "points": 1,
+      "source_question_id": "115",
+      "source_number": 115
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q116",
+      "prompt_hi": "Who developed Ayush 64?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "CDRI"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "PLIM"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "PCIM"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "CCRAS"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "AYUSH-64, a polyherbal formulation first developed for malaria, was developed by the Central Council for Research in Ayurvedic Sciences (CCRAS).",
+      "points": 1,
+      "source_question_id": "116",
+      "source_number": 116
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q117",
+      "prompt_hi": "Which among the following is NOT an IT initiative of Ministry of Ayush?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Y-Break Mobile Application"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Ayush Sanjivani Mobile Application"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Arogya Setu"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Namaste Yoga Mobile Application"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Aarogya Setu is the Government of India's COVID-19 contact-tracing app built by the National Informatics Centre under MeitY, not a Ministry of Ayush app. Y-Break, Ayush Sanjivani and Namaste Yoga are Ayush apps.",
+      "points": 1,
+      "source_question_id": "117",
+      "source_number": 117
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q118",
+      "prompt_hi": "The name of first Cabinet Minister to Ministry of Ayush is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Sh. Shripad Yesso Naik"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Sh. Dr. Munjapara Mahendra Bhai"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sh. Vd. Rajesh Kotecha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Sh. Sarbananda Sonowal"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sarbananda Sonowal became the first Cabinet Minister of Ayush in July 2021. Shripad Naik earlier held the ministry as Minister of State (Independent Charge).",
+      "points": 1,
+      "source_question_id": "118",
+      "source_number": 118
+    },
+    {
+      "question_id": "aiapget.2022.ayurveda.02.q119",
+      "prompt_hi": "National Commission for Indian System of Medicine (NCISM) is constituted in",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "2022"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "2019"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "2020"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "2018"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "NCISM was set up under the National Commission for Indian System of Medicine Act, 2020, which replaced the CCIM. The commission itself was notified in 2021, so this key is on the review list.",
+      "points": 1,
+      "source_question_id": "119",
+      "source_number": 119
+    }
+  ]
+}

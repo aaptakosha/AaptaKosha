@@ -861,6 +861,13 @@ html.auth-hint .landing { visibility: hidden; animation: locale-reveal 0s linear
 .shabdartha dd { margin: 0; }
 .shabdartha dd::before { content: "— "; opacity: .6; }
 
+/* full previous-year paper */
+.paper-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; margin-top: 16px; }
+.paper-cell { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 6px 0; cursor: pointer; color: var(--ink); font-size: 0.85rem; }
+.paper-cell.done { background: var(--line); }
+.paper-cell.current { outline: 2px solid var(--ink); }
+.question-figure { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+
 /* Review badges (audit C1): calm status labels on notes, shlokas and chapter heads. No JS: <details> opens the hint. */
 .review-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
 .review-badge { position: relative; display: inline-block; font-size: 0.78rem; line-height: 1.4; vertical-align: middle; }

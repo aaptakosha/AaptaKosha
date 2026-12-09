@@ -1,0 +1,43 @@
+{
+  "content_id": "aiapget.2025.ayurveda.02",
+  "origin": "NTA AIAPGET 2025 Ayurveda question paper, final answer key",
+  "paper_url": "https://nta.ac.in/Download/ExamPaper/Paper_20251004204351_03a7b2d6.pdf",
+  "answer_key_url": "https://www.homeopathy360.com/wp-content/uploads/AIAPGET-2025-Final-Answer-Key.pdf",
+  "publisher": "https://exams.nta.ac.in/AIAPGET/",
+  "method": "NTA paper PDF (question bodies are images) rendered at 200 dpi and read with Tesseract OCR (English); question boundaries and NTA Client Question IDs taken from the PDF text layer; English block kept, Hindi block dropped; match-list and option-letter tokens normalised only when the result is unambiguous (a valid permutation), otherwise the question was left out; answers mapped by Client Question ID (option 1-4) from the NTA final answer key (Ayurveda page, 24-07-2025). Spot-checked against the page images.",
+  "questions_in_paper_range": 60,
+  "questions_included": 41,
+  "skipped": {
+    "match-list options read by OCR, not yet verified by a second reading": [
+      63,
+      66,
+      89
+    ],
+    "garbled Devanagari quote (Sanskrit text in the question did not extract)": [
+      73,
+      75,
+      76,
+      80,
+      81,
+      83,
+      102,
+      106,
+      109
+    ],
+    "option letters not cleanly extracted": [
+      65,
+      85,
+      100,
+      116,
+      120
+    ],
+    "options not cleanly extracted": [
+      72
+    ],
+    "table/figure question (not extracted)": [
+      105
+    ]
+  },
+  "tags": "AaptaKosha editorial subject classification (needs_expert_review)",
+  "review_status": "needs_expert_review"
+}

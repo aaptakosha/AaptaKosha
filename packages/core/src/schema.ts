@@ -277,19 +277,46 @@ export type Curriculum = z.infer<typeof Curriculum>;
 
 // --------------------------------------------------------------- assessment
 
+/**
+ * How a question's answer is known. Absent means "official": the correct option comes from a
+ * published key. Previous-year papers also carry questions whose key was never published
+ * ("not_published") or that the examiner dropped ("dropped" — full marks to every candidate);
+ * those may have no correct option, and the apps must never invent one.
+ */
+export const AnswerStatus = z.enum(["official", "dropped", "not_published"]);
+export type AnswerStatus = z.infer<typeof AnswerStatus>;
+
 export const Question = z
   .strictObject({
     question_id: ContentId,
     legacy_id: Str.optional(),
     prompt_hi: Str,
     options: z.array(z.strictObject({ option_id: Str, text_hi: Str })).min(2),
-    correct_option_ids: z.array(Str).min(1),
+    correct_option_ids: z.array(Str),
+    /** default "official"; see AnswerStatus */
+    answer_status: AnswerStatus.optional(),
     explanation_hi: Str.optional(),
     /** verse_ids / unit_ids / content_ids the question is based on */
     refs: z.array(Str).optional(),
     /** filter tags, e.g. subject ("Kayachikitsa") or source text ("Charaka Samhita") */
     tags: z.array(Str).optional(),
+    /** curriculum subject id the question belongs to (e.g. "AyUG-KC"), editorial */
+    syllabus_subject: Str.optional(),
+    /** short topic label within the subject (e.g. "Jwara"), editorial */
+    topic: Str.optional(),
+    /** examiner's own question id (e.g. NTA Question ID), for matching against an answer key */
+    source_question_id: Str.optional(),
+    /** question number in the original paper */
+    source_number: z.number().int().positive().optional(),
+    /** image cropped from the original paper (table, figure, or text that could not be extracted cleanly) */
+    figure: z.strictObject({ src: Str, alt: Str }).optional(),
     points: z.number().positive(),
+  })
+  .refine((q) => q.correct_option_ids.length > 0 || (q.answer_status ?? "official") !== "official", {
+    message: "an official answer needs at least one correct option",
+  })
+  .refine((q) => (q.answer_status ?? "official") !== "not_published" || q.correct_option_ids.length === 0, {
+    message: "a question without a published answer must not carry a correct option",
   })
   .refine((q) => q.correct_option_ids.every((c) => q.options.some((o) => o.option_id === c)), {
     message: "every correct_option_id must match an option",
@@ -313,6 +340,28 @@ export const Assessment = z.strictObject({
   sources: z.array(SourceRef).optional(),
   /** shown with the set, e.g. how answers were taken from an official key */
   provenance_note: Str.optional(),
+  /** set when the assessment is (part of) a previous-year exam paper; parts of one paper share exam+year+stream */
+  paper: z
+    .strictObject({
+      exam: Str,
+      year: z.number().int(),
+      stream: Str,
+      /** ISO date of the exam */
+      exam_date: z.iso.date(),
+      /** questions in the whole paper and the official time allowed */
+      total_questions: z.number().int().positive(),
+      duration_minutes: z.number().int().positive(),
+      marks_correct: z.number(),
+      /** negative number, e.g. -1 */
+      marks_wrong: z.number(),
+      part: z.number().int().positive(),
+      parts: z.number().int().positive(),
+      /** shown with the paper, e.g. "Question paper published by NTA; answers from NTA final answer key" */
+      attribution: Str,
+      /** what the official key covers for this paper */
+      answer_key: z.enum(["final", "none"]),
+    })
+    .optional(),
   questions: z.array(Question).min(1),
 });
 export type Assessment = z.infer<typeof Assessment>;

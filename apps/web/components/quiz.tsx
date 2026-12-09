@@ -188,6 +188,7 @@ function QuestionView({
   return (
     <div className="card question">
       <p className="question-prompt"><span className="q-num">{n}.</span> {q.prompt_hi}</p>
+      {q.figure && <img src={q.figure.src} alt={q.figure.alt} className="question-figure" />}
       {q.tags && q.tags.length > 0 && <p className="muted small">{q.tags.join(" · ")}</p>}
       <div className="options" role="radiogroup">
         {q.options.map((o, i) => {
@@ -209,8 +210,14 @@ function QuestionView({
         })}
       </div>
       {revealed && (
-        <div className={q.correct_option_ids.includes(selected ?? "") ? "feedback ok" : "feedback bad"}>
-          <strong>{selected == null ? t("unanswered") : q.correct_option_ids.includes(selected) ? t("correct") : t("incorrect")}</strong>
+        <div className={q.answer_status && q.answer_status !== "official" ? "feedback" : q.correct_option_ids.includes(selected ?? "") ? "feedback ok" : "feedback bad"}>
+          <strong>
+            {q.answer_status === "dropped"
+              ? "Dropped by NTA — full marks to every candidate"
+              : q.answer_status === "not_published"
+                ? "Answer not officially published"
+                : selected == null ? t("unanswered") : q.correct_option_ids.includes(selected) ? t("correct") : t("incorrect")}
+          </strong>
           {q.explanation_hi && <p><b>{t("explanation")}:</b> {q.explanation_hi}</p>}
           {hint && (
             <div className="hint">

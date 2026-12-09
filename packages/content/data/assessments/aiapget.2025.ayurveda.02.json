@@ -1,0 +1,1243 @@
+{
+  "schema_version": 1,
+  "content_id": "aiapget.2025.ayurveda.02",
+  "kind": "assessment",
+  "title_hi": "AIAPGET 2025 Ayurveda (official NTA paper) — Part 2 (Q61–120)",
+  "subject_id": "AIAPGET",
+  "mode": "pyq",
+  "status": "published",
+  "sources": [
+    {
+      "name": "NTA AIAPGET 2025 Ayurveda question paper (04 July 2025, 10:00–12:00)",
+      "url": "https://nta.ac.in/Download/ExamPaper/Paper_20251004204351_03a7b2d6.pdf",
+      "role": "question text (English medium)"
+    },
+    {
+      "name": "NTA AIAPGET 2025 final answer key (Ayurveda), copy hosted by homeopathy360",
+      "url": "https://www.homeopathy360.com/wp-content/uploads/AIAPGET-2025-Final-Answer-Key.pdf",
+      "role": "answers"
+    },
+    {
+      "name": "AglaSem copy of the paper and final key",
+      "url": "https://admission.aglasem.com/aiapget-2025-question-paper/",
+      "role": "cross-check"
+    },
+    {
+      "name": "NTA AIAPGET official site",
+      "url": "https://exams.nta.ac.in/AIAPGET/",
+      "role": "publisher"
+    }
+  ],
+  "paper": {
+    "exam": "AIAPGET",
+    "year": 2025,
+    "stream": "Ayurveda",
+    "exam_date": "2025-07-04",
+    "total_questions": 120,
+    "duration_minutes": 120,
+    "marks_correct": 4,
+    "marks_wrong": -1,
+    "part": 2,
+    "parts": 2,
+    "attribution": "Question paper published by NTA; answers from NTA final answer key",
+    "answer_key": "final"
+  },
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 19 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted, options not cleanly extracted, table/figure question (not extracted)). Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
+  "questions": [
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q061",
+      "prompt_hi": "According to Kashyap Samhita Anupana of '' Swarnaprashana' is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Breast milk"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Madhu"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sarpi"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Madhu and Sarpi"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Kashyapa gives gold (सुवर्ण प्राशन) to infants rubbed into मधु and घृत (Kashyapa Samhita, लेहाध्याय).",
+      "points": 1,
+      "source_question_id": "4061",
+      "source_number": 61
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q062",
+      "prompt_hi": "According to Acharya Charaka, which of the following is a Purishaja Krimi?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Mahaaguda"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Saugandhika"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Sousuraada"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Gandupada"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka's पुरीषज कृमि are ककेरुक, मकेरुक, सौसुराद, सलून and लेलिह (च. वि. ७). महागुद and सौगन्धिक are कफज.",
+      "points": 1,
+      "source_question_id": "4062",
+      "source_number": 62
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q064",
+      "prompt_hi": "Which of the following are the ingredients of 'Chaturangika dhoopa' described in Kashyapa Samhita?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ghrita — Vasa — Majja — Guggulu"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Ghrita — Majja — Vasa — Laksha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ghrita — Majja — Laksha — Manahshila"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Ghrita- Vasa — Laksha — Guggulu"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Kashyapa's चतुरङ्गिका धूप is made of घृत, मज्जा, वसा and लाक्षा, as keyed by NTA.",
+      "points": 1,
+      "source_question_id": "4064",
+      "source_number": 64
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q067",
+      "prompt_hi": "A three months old infant having Social Smile, Neck holding and following objects visually. What developmental milestone most likely to be achieved soon by him?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Rolling over"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Mono Syllables"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Grasping Object"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Crawling"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "At three months a baby has a social smile, neck holding and follows objects; voluntary reaching and grasping comes next (around 4–5 months), before rolling over, monosyllables and crawling (Ghai).",
+      "points": 1,
+      "source_question_id": "4067",
+      "source_number": 67
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q068",
+      "prompt_hi": "Given below are two statements :\nStatement I : 36 hours after birth, a full term Neonate has a total Bilirubin level of 14 mg/dl. In this case continuous Phototherapy is recommended.\nStatement II : Phototherapy is indicated to reduce Bilirubin level and to prevent Kernicterus.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "A total serum bilirubin of 14 mg/dl at 36 hours in a term baby is above the phototherapy line on standard hour-specific charts. Phototherapy lowers bilirubin and so prevents kernicterus. Both statements are correct.",
+      "points": 1,
+      "source_question_id": "4068",
+      "source_number": 68
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q069",
+      "prompt_hi": "According to Acharya Charaka 'Jugupsaa Chikitsaa' is done in which of the following disease?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Shotha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Unmaada"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Apasmaara"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Rajayakshmaa"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "In राजयक्ष्मा Charaka has unusual meats (crow, cat, owl and others) served disguised as common meat so the patient does not feel disgust (जुगुप्सा) (च. चि. ८).",
+      "points": 1,
+      "source_question_id": "4069",
+      "source_number": 69
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q070",
+      "prompt_hi": "70 I.4070 4.0 I 1.00\nGiven below are two statements :\nStatement I : According to Acharya Charaka 'Tikshna Samshodhana' is done in Paandu Patients.\nStatement II : According to Acharya Charaka 'Tikshna Samshodhana' is done in Kamala Patients.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka: पाण्डु patients are cleansed with strong (तीक्ष्ण) emetics and purgatives, but the कामला patient is purged with mild (मृदु), bitter drugs (च. चि. १६). So Statement I is correct and II incorrect.",
+      "points": 1,
+      "source_question_id": "4070",
+      "source_number": 70
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q071",
+      "prompt_hi": "In which of the following disease \"Ashtaanga Lavana\" is indicated by Charaka?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Madaatyaya"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Ajeerna"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Jalodara"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shotha"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Charaka gives अष्टाङ्ग लवण in मदात्यय (च. चि. २४), especially for कफज मदात्यय.",
+      "points": 1,
+      "source_question_id": "4071",
+      "source_number": 71
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q074",
+      "prompt_hi": "If there is Kaphanubandha in vataja Gulma then Eranda taila should be given along with which of the following :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vaarunee Manda"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Godugdha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Utpala Kwatha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Gomootra"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "In वातज गुल्म with कफ, Charaka gives एरण्ड तैल with वारुणी मण्ड (च. चि. ५).",
+      "points": 1,
+      "source_question_id": "4074",
+      "source_number": 74
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q077",
+      "prompt_hi": "According to Acharya Charaka, which of the following is not the ingredient of Deepaniya Shoolaghna Yavagu?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Chitraka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Naagara"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Maricha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Pippali mula"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka: “पिप्पलीपिप्पलीमूलचव्यचित्रकनागरैः। यवागूर्दीपनीया स्याच्छूलघ्नी” — पिप्पली, पिप्पलीमूल, चव्य, चित्रक and नागर; मरिच is not included (च. सू. २/१८).",
+      "refs": [
+        "charaka.sutra.02.018"
+      ],
+      "points": 1,
+      "source_question_id": "4077",
+      "source_number": 77
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q078",
+      "prompt_hi": "In which of the following chapter of Sushruta Samhita, 'Dhanvantaram Ghrita' is indicated?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ashmari"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Raktapitta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Prameha-Pidakaa"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vaatavyadhi"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta gives धान्वन्तर घृत in the treatment of प्रमेह पिडका (सु. चि. १२).",
+      "points": 1,
+      "source_question_id": "4078",
+      "source_number": 78
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q079",
+      "prompt_hi": "\"Vrishyagutika\" is mentioned in which of the following pada of Vajeekarana Adhyaya of Charaka Samhita?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Asikta Ksheerikam"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Samyoga Sharamuliyam"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Pumanjaatabalaadikam"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Mashaparnabhritiyam"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka's वाजीकरण chapter has four पाद; the वृष्य गुटिका is in the fourth, पुमाञ्जातबलादिक पाद (च. चि. २).",
+      "points": 1,
+      "source_question_id": "4079",
+      "source_number": 79
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q082",
+      "prompt_hi": "According to Charaka which of the following statements are correct?\n(A) Vata Sthananupoorvi Chikitsa is indicated in sama sannipata mutrakrichchhra.\n(B) Vata Sthananupoorvi Chikitsa is indicated in sama sannipata Jwara.\n(C) Kapha Sthananupoorvi Chikitsa is indicated in sama sannipata mutrakrichchhra.\n(D) Kapha Sthananupoorvi Chikitsa is indicated in sama sannipata Jwara.\n(E) Pitta Sthananupoorvi Chikitsa is indicated in sama sannipata Jwara.\nChoose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "(B) and (C) only"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "(A) and (E) only"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) and (D) only"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(C) and (D) only"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka: in सान्निपातिक मूत्रकृच्छ्र treat “वातस्थानानुपूर्व्या” (च. चि. २६), and in सन्निपात ज्वर first remove आम and कफ (च. चि. ३). So (A) and (D).",
+      "points": 1,
+      "source_question_id": "4082",
+      "source_number": 82
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q084",
+      "prompt_hi": "According to Charak, which of the following Rasayana are mentioned in Kaphaja Hridroga are :\n(A) Shilajatu Rasayana\n(B) Nagabalaa Rasayana\n(C) Kushmaanda Rasayana\n(D) Amalakee Rasayana\n(E) Madhuyashti Rasayana\nChoose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "(B) and (C) only"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "(A) and (D) only"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(D) and (E) only"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(B) and (E) only"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "In कफज हृद्रोग Charaka advises शिलाजतु and आमलक रसायन (च. चि. २६).",
+      "points": 1,
+      "source_question_id": "4084",
+      "source_number": 84
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q086",
+      "prompt_hi": "See the following two statements of Acharya Charaka.\nStatement I : Snehapana is contraindicated during Nasya and Basti Karma.\nStatement II : In snake bite, \"Uttam matra\" of Sneha is indicated.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Charaka bars snehapana during नस्य and बस्ति, and gives the उत्तम मात्रा of sneha in serious conditions such as snake bite (च. सू. १३). Both statements are correct.",
+      "points": 1,
+      "source_question_id": "4086",
+      "source_number": 86
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q087",
+      "prompt_hi": "According to Charaka in which of the following disease Vamana is indicated?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Gulma"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pandu"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Hrida Roga"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Shankhaka"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Charaka: the पाण्डु patient is cleansed with strong emetics and purgatives (ऊर्ध्वानुलोमिक संशोधन) (च. चि. १६), so वमन is indicated in पाण्डु.",
+      "points": 1,
+      "source_question_id": "4087",
+      "source_number": 87
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q088",
+      "prompt_hi": "Given below are two statements :\nStatement I : According to Acharya Charaka, Basti Netra should be of 8 Angulas long for 12 years old person.\nStatement II : Charaka has described 8 Bastidata doshas.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Charaka gives an 8-अङ्गुल बस्ति नेत्र for a twelve-year-old (च. सि. ३). NTA keys the second statement (eight बस्तिदाता दोष) as incorrect.",
+      "points": 1,
+      "source_question_id": "4088",
+      "source_number": 88
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q090",
+      "prompt_hi": "According to Charaka Generally in which of the following seasons Nasya is given?\n(A) Pravruta\n(B) Hemanta\n(C) Vasanta\n(D) Varsha\n(E) Sharad\nChoose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "(C) only"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "(A), (B) and (C) only"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(B), (D) and (E) only"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A), (C) and (E) only"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Charaka: “प्रावृट्शरद्वसन्तेषु गतमेघे नभस्तले नस्यकर्म यथाकालं यो यथोक्तं निषेवते” — नस्य in प्रावृट्, शरद् and वसन्त (च. सू. ५/५७).",
+      "refs": [
+        "charaka.sutra.05.057"
+      ],
+      "points": 1,
+      "source_question_id": "4090",
+      "source_number": 90
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q091",
+      "prompt_hi": "Statement I : According to Charaka 'Mandavibhransha' refers to Hrasva matra of Snehapana.\nStatement II : According to Charaka Swedan is contraindicated in Madhumeha patient.\nIn the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Statement I is incorrect: Charaka uses मन्दविभ्रंशा (with little risk of complications) for the मध्यम मात्रा of sneha, not the ह्रस्व (च. सू. १३). Statement II is correct: स्वेदन is contraindicated in प्रमेह (च. सू. १४).",
+      "points": 1,
+      "source_question_id": "4091",
+      "source_number": 91
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q092",
+      "prompt_hi": "What dose of Niruha Basti should be given to a 14 years old boy?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "6 Prasruta"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "8 Prasruta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "10 Prasruta"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "12 Prasruta"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Charaka's निरूह dose: ½ प्रसृत at one year, rising ½ प्रसृत a year to 6 प्रसृत at twelve, then 1 प्रसृत a year to 12 at eighteen (च. सि. ३). At fourteen that is 8 प्रसृत.",
+      "points": 1,
+      "source_question_id": "4092",
+      "source_number": 92
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q093",
+      "prompt_hi": "Which of the following is the drug of choice for Shirovirechana?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kutheraka"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pratyakpushpa"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Pippali"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Aparajita"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Charaka: “अपामार्गः शिरोविरेचनानाम्” — अपामार्ग (प्रत्यक्पुष्पा) is the best drug for शिरोविरेचन (च. सू. २५).",
+      "points": 1,
+      "source_question_id": "4093",
+      "source_number": 93
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q094",
+      "prompt_hi": "Which one of the following symptom is seen in Kumbheeka Shukadosha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Jambavasthinibha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Yakritopama"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Mudgamashopama"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Krishnasphotavrita"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Sushruta: in कुम्भीका शूकदोष the pidakas are dark like jamun seeds (जाम्बवास्थिनिभा) (सु. नि. १४).",
+      "points": 1,
+      "source_question_id": "4094",
+      "source_number": 94
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q095",
+      "prompt_hi": "As per Sushruta, the characteristic of Surgical Intervention for Prachchhana Karma is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Sankirna"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Avagadha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Anuttana"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Asukshma"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Sushruta's प्रच्छान strokes must be straight, separate (असंकीर्ण), fine (सूक्ष्म), not deep (अनवगाढ) and not too shallow (अनुत्तान). Only अनुत्तान is a correct feature.",
+      "points": 1,
+      "source_question_id": "4095",
+      "source_number": 95
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q096",
+      "prompt_hi": "'Shanatulavat Snayujalvanto' is a feature seen in which of the following?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Indravriddha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Sharkararbuda"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Andhalaji"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Asadhyavrana"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sushruta describes an incurable wound with fibres like a mass of hemp (शणतूलवत्) and a net of tendons (स्नायुजाल) (सु. सू. २३), as keyed by NTA.",
+      "points": 1,
+      "source_question_id": "4096",
+      "source_number": 96
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q097",
+      "prompt_hi": "In reference of Ksharkarma in bhrashtaguda, Sushruta has mentioned which of the following?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Ksharadi Karma should not be performed in 'Bhrashtaguda'."
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Ksharadi Karma should be performed by Darvikurchaka Shalaka in Bhrashtaguda."
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Ksharadi Karma should be performed without any yantra in Bhrashtaguda."
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Ksharpatan should be performed by Gandupadamukhi Shalaka in Bhrashtaguda."
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "NTA keys that for prolapsed rectum (भ्रष्टगुद) Sushruta does क्षार and other procedures directly, without a यन्त्र (सु. चि. ६).",
+      "points": 1,
+      "source_question_id": "4097",
+      "source_number": 97
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q098",
+      "prompt_hi": "As per Sushruta, the measurement of hole (chhidra) in Arshayantra is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Three angula ayata, Angushthodara Parinaha"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Four angula ayata, Kanishthika Parinaha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Two angula ayata, Kanishthika Parinaha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Four angula ayata, Angushthodara Parinaha"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Sushruta's अर्शोयन्त्र is four अङ्गुल long and as wide as the thumb, with an opening (छिद्र) three अङ्गुल long and as wide as the thumb (सु. चि. ६).",
+      "points": 1,
+      "source_question_id": "4098",
+      "source_number": 98
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q099",
+      "prompt_hi": "The feature of discharge from the Mamsagatavrana is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Singhanaka pratima"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Shukti Dhautamiva"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Salilaprakashah"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Sarpih prakashah"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "Sushruta: discharge from a wound reaching मांस is like ghee (सर्पिःप्रकाश) (सु. सू. २२).",
+      "points": 1,
+      "source_question_id": "4099",
+      "source_number": 99
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q101",
+      "prompt_hi": "Given below are two statements :\nStatement I : Vatakundalika is a type of Mutraghata.\nStatement II : According to Sushruta, Vatakundalika is a Yapya vrana.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "वातकुण्डलिका is one of Sushruta's मूत्राघात (सु. उ. ५८), and NTA keys the statement that Sushruta counts it as याप्य as correct too.",
+      "points": 1,
+      "source_question_id": "4101",
+      "source_number": 101
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q103",
+      "prompt_hi": "What is the length of 'Brihat Panchmool Kaand' taken for the preparation of 'Deepika Taila' in context of 'Karnashoola Chikitsa' as outlined in Sushruta Samhita?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "12 Angula"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "14 Angula"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "16 Angula"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "18 Angula"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "For दीपिका तैल in कर्णशूल Sushruta takes a piece of बृहत् पञ्चमूल stem, wraps it in cloth soaked in oil and sets it alight to collect the dripping oil (सु. उ. २१). NTA keys the length as 18 अङ्गुल.",
+      "points": 1,
+      "source_question_id": "4103",
+      "source_number": 103
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q104",
+      "prompt_hi": "According to \"Astanga Hridaya\" association of Doshas in 'Suryavarta Shiroroga' are",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Pitta associated with Vata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Pitta associated with Kapha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Tridoshaja"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vata associated with Kapha"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Vagbhata: in सूर्यावर्त the pain rises and falls with the sun; it arises from वात associated with पित्त (अ. हृ. उ. २३).",
+      "points": 1,
+      "source_question_id": "4104",
+      "source_number": 104
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q107",
+      "prompt_hi": "Given below are two statements :\nStatement I : Ina 2 years old male patient with prolapsing polypoidal soft mass of left nasal cavity, a diagnosis of 'Anterior Ethmoidal Polyp' can be safely made without much investigations.\nStatement II : In a female patient of 24 years having unilateral, Severe episodic throbbing headache with associated Nausea and vomiting, radiological investigation is always required to commense the treatment.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Statement I is incorrect: a nasal mass in a two-year-old must be imaged first to exclude an encephalocele or meningocele. Statement II is incorrect: migraine is a clinical diagnosis and imaging is needed only with red flags.",
+      "points": 1,
+      "source_question_id": "4107",
+      "source_number": 107
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q108",
+      "prompt_hi": "\"Peenasadhika Vednam\" is outlined in textual reference of which of the following Nasaroga according to Astang Hridaya?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Kshvathu"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Nasa Deepta"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Apeenasa"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Nasa Pratinaha"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "Vagbhata describes अपीनस with features like पीनस but with more pain (पीनसाधिकवेदनम्) (अ. हृ. उ. १९), as keyed by NTA.",
+      "points": 1,
+      "source_question_id": "4108",
+      "source_number": 108
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q110",
+      "prompt_hi": "What is the \"Netra Tarpan Kaal Maryada\" suggested by Acharya Sushruta for a healthy individual?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "500 Vaak matra"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "600 Vaak matra"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "800 Vaak matra"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "1000 Vaak matra"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "Sushruta's तर्पण holding time for a healthy eye is 500 वाक्मात्रा (सु. उ. १८).",
+      "points": 1,
+      "source_question_id": "4110",
+      "source_number": 110
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q111",
+      "prompt_hi": "According to Ashtanga Hridaya which of the following clinical feature is suggestive of involvement of first tunial layer in \"Kshtaja Shukra\"?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Todabaahulyam"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Suchividdhabham"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Pakvajambu Nibham"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Nichitam Vranaih"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "NTA keys पक्वजाम्बूनिभ (like a ripe jamun) as the sign of the first layer in क्षतज शुक्र (अ. हृ. उ. ११).",
+      "points": 1,
+      "source_question_id": "4111",
+      "source_number": 111
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q112",
+      "prompt_hi": "What is a 'hypothesis' in research?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Statement that needs to be answered."
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Statement that can be tested."
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "A theory that is already accepted."
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "A conclusion that is based on evidence."
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "A hypothesis is a statement about the relation between variables that can be tested by data.",
+      "points": 1,
+      "source_question_id": "4112",
+      "source_number": 112
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q113",
+      "prompt_hi": "Who could be the chairman of Institutional Ethics Committee as per ICMR guidelines?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Head of the Institution"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Person Nominated by Head of Institution from same Institution"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "A senior expert from outside the organisation"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "A lay person"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "ICMR's 2017 ethics guidelines say the Institutional Ethics Committee chairperson should be a senior, respected person from outside the institution, to keep the committee independent.",
+      "points": 1,
+      "source_question_id": "4113",
+      "source_number": 113
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q114",
+      "prompt_hi": "The most powerful research design for establishing causal relationship between exposure and outcome is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Analytical studies"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Experimental studies"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Case studies"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Descriptive studies"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "Experimental studies (randomised controlled trials) are the strongest design for proving cause and effect, because the investigator assigns the exposure.",
+      "points": 1,
+      "source_question_id": "4114",
+      "source_number": 114
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q115",
+      "prompt_hi": "Choose the correct option for regression line passing through the origin :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "The correlation is zero"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Intercept is zero"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Regression coefficient is zero"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Dependent variable Y is zero"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "In y = a + bx the line passes through the origin when the intercept a is zero.",
+      "points": 1,
+      "source_question_id": "4115",
+      "source_number": 115
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q117",
+      "prompt_hi": "Ministry of AYUSH was established on:",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "11th Nov. 2014"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "5th Nov, 2014"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "21st Nov. 2014"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "9th Nov. 2014"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "The Ministry of AYUSH was formed on 9 November 2014; before that it was a Department under the Ministry of Health.",
+      "points": 1,
+      "source_question_id": "4117",
+      "source_number": 117
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q118",
+      "prompt_hi": "Old name of AYUSH and it's establishment year is",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Dept. of AYUSH in 1995"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Indian System of Medicine and Homeopathy in 1995"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Dept. of AYUSH in 1996"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Indian System of Medicine and Homeopathy in 1996"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "The Department of Indian Systems of Medicine and Homoeopathy (ISM&H) was created in March 1995 and renamed the Department of AYUSH in November 2003.",
+      "points": 1,
+      "source_question_id": "4118",
+      "source_number": 118
+    },
+    {
+      "question_id": "aiapget.2025.ayurveda.02.q119",
+      "prompt_hi": "The United Nations General Assembly had declared 21th June as International Yoga Day on",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "31st Dec. 2014"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "11th Dec. 2014"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "11 Nov. 2014"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "21st Nov. 2014"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "The UN General Assembly adopted resolution 69/131 declaring 21 June as International Day of Yoga on 11 December 2014.",
+      "points": 1,
+      "source_question_id": "4119",
+      "source_number": 119
+    }
+  ]
+}

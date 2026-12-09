@@ -181,7 +181,7 @@ for (const [cid, doc] of loaded) {
     if (regA?.question_count != null && regA.question_count !== doc.questions.length)
       err(`${cid}: registry question_count ${regA.question_count} ≠ ${doc.questions.length} questions`);
     // Answer-key balance: the correct option must not sit in one position for most questions.
-    if (doc.questions.length >= 8) {
+    if (doc.questions.length >= 8 && !doc.paper) {
       const pos = new Map<number, number>();
       for (const q of doc.questions)
         for (const c of q.correct_option_ids) {
@@ -196,9 +196,21 @@ for (const [cid, doc] of loaded) {
       if (!doc.sources?.some((s) => s.url)) err(`${cid}: pyq set needs sources with a url (paper and answer key)`);
       if (!regA?.provenance_path) err(`${cid}: pyq set needs a provenance_path in the registry`);
     }
+    // Full exam papers: every question keeps its place and id in the original paper.
+    if (doc.paper) {
+      if (doc.mode !== "pyq") err(`${cid}: paper metadata is only for pyq sets`);
+      for (const q of doc.questions) if (!q.source_number) err(`${q.question_id}: paper question needs source_number`);
+      const nums = doc.questions.map((q) => q.source_number ?? 0);
+      if (new Set(nums).size !== nums.length) err(`${cid}: duplicate source_number`);
+      if (nums.some((n) => n > doc.paper!.total_questions)) err(`${cid}: source_number beyond total_questions`);
+    }
     for (const q of doc.questions) {
       claim(q.question_id, cid);
-      if (!q.correct_option_ids.length) err(`${q.question_id}: no correct option`);
+      const status = q.answer_status ?? "official";
+      if (status === "official" && !q.correct_option_ids.length) err(`${q.question_id}: no correct option`);
+      if (status !== "official" && doc.mode !== "pyq") err(`${q.question_id}: answer_status ${status} is only for previous-year papers`);
+      if (doc.paper?.answer_key === "none" && status !== "not_published") err(`${q.question_id}: paper has no published key, so the answer must be not_published`);
+      if (q.figure && !existsSync(join(root, "../../apps/web/public", q.figure.src))) err(`${q.question_id}: figure ${q.figure.src} missing in apps/web/public`);
       for (const c of q.correct_option_ids) if (!q.options.some((o) => o.option_id === c)) err(`${q.question_id}: correct option ${c} is not an option`);
       for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
       // Every MCQ explains its keyed answer (Dec 2026: all 709 filled; new sets must ship with explanations).
