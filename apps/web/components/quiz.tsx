@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   buildMockTest,
+  countLabel,
   formatClock,
   newId,
   optionLetter,
@@ -12,6 +13,7 @@ import {
   type PoolQuestion,
   type QuizScore,
 } from "@aaptakosha/core";
+import { OptionMark } from "./option-mark";
 import { useLocale, useUserData } from "./providers";
 
 export type VerseHint = { chapter_id: string; label: string; sanskrit: string; anuvad_hi?: string };
@@ -32,7 +34,7 @@ type Props = {
  * Mock mode: timed, answers revealed only after submitting.
  */
 export function Quiz({ questions: all, hints, mode, assessmentId, subjectIds, mock }: Props) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const { update } = useUserData();
   const [seed, setSeed] = useState<string | null>(null);
   const [started, setStarted] = useState(mode === "practice");
@@ -109,7 +111,7 @@ export function Quiz({ questions: all, hints, mode, assessmentId, subjectIds, mo
     return (
       <div className="card center">
         <p className="lead">
-          {Math.min(mock?.count ?? 0, all.length)} {t("questions")} · {formatClock(Math.min(mock?.count ?? 0, all.length) * (mock?.secondsPerQuestion ?? 60))}
+          {countLabel(locale, Math.min(mock?.count ?? 0, all.length), "questions")} · {formatClock(Math.min(mock?.count ?? 0, all.length) * (mock?.secondsPerQuestion ?? 60))}
         </p>
         <button type="button" className="btn" onClick={() => { setSeed(newId()); setStarted(true); setStartedAt(Date.now()); setNow(Date.now()); }}>
           {t("start")}
@@ -205,6 +207,7 @@ function QuestionView({
               onClick={() => onSelect?.(o.option_id)}
             >
               <span className="option-key">{optionLetter(i)}</span> {o.text_hi}
+              {revealed && <OptionMark correct={correct} chosen={selected === o.option_id} />}
             </button>
           );
         })}
@@ -216,7 +219,7 @@ function QuestionView({
               ? "Dropped by NTA — full marks to every candidate"
               : q.answer_status === "not_published"
                 ? "Answer not officially published"
-                : selected == null ? t("unanswered") : q.correct_option_ids.includes(selected) ? t("correct") : t("incorrect")}
+                : selected == null ? t("unanswered") : q.correct_option_ids.includes(selected) ? `✓ ${t("correct")}` : `✗ ${t("incorrect")}`}
           </strong>
           {q.explanation_hi && <p><b>{t("explanation")}:</b> {q.explanation_hi}</p>}
           {hint && (

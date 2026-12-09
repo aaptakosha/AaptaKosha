@@ -17,7 +17,9 @@ import {
   saveLocalData,
   syncCursorKey,
   syncUserData,
+  countLabel,
   t as translate,
+  type CountNoun,
   type KeyValueStore,
   type Locale,
   type MessageKey,
@@ -241,4 +243,9 @@ export function useUserData(): DataCtx {
 /** Translated UI string (usable from server components as a client leaf). */
 export function T({ k }: { k: MessageKey }) {
   return <>{useLocale().t(k)}</>;
+}
+
+/** "1 chapter" / "12 questions" as a single text node, correctly pluralised, in the UI language. */
+export function Count({ n, noun }: { n: number; noun: CountNoun }) {
+  return <>{countLabel(useLocale().locale, n, noun)}</>;
 }

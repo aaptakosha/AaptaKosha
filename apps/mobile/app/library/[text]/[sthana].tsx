@@ -1,6 +1,6 @@
 import { Stack, useLocalSearchParams } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
-import { samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
+import { countLabel, samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { ComingSoon, LinkRow, P, Screen } from "../../../src/components/ui";
 import { useApp } from "../../../src/providers";
@@ -23,7 +23,7 @@ export default function SthanaChapters() {
       <View style={[st.head, { borderLeftColor: accent.strong }]}>
         <Text style={[st.eyebrow, { color: accent.ink }]}>{title[locale]}</Text>
         <Text style={st.title}>{s.title.hi}</Text>
-        <Text style={st.sub}>{s.title.en}{s.chapters.length ? ` · ${s.chapters.length} ${t("chapters")}` : ""}</Text>
+        <Text style={st.sub}>{s.title.en}{s.chapters.length ? ` · ${countLabel(locale, s.chapters.length, "chapters")}` : ""}</Text>
       </View>
       {s.status === "soon" ? (
         <ComingSoon title={t("coming_soon")} note={t("coming_soon_note")} icon="book-outline" />

@@ -1,4 +1,4 @@
-import { isPyqEntry } from "@aaptakosha/core";
+import { countLabel, isPyqEntry } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, H2, LinkRow, P, Screen } from "../../src/components/ui";
 import { titleOf } from "../../src/links";
@@ -8,14 +8,14 @@ const pyqSets = content.list("assessment").filter(isPyqEntry);
 
 /** AIAPGET preparation: official previous-year papers now; subject-wise notes and model papers are coming. */
 export default function AiapgetScreen() {
-  const { t } = useApp();
+  const { t, locale } = useApp();
   return (
     <Screen>
       <P muted>{t("aiapget_prep_sub")}</P>
       <Card>
         <H2>{t("aiapget_pyq")}</H2>
         {pyqSets.map((a) => (
-          <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? `${a.question_count} ${t("questions")}` : undefined} />
+          <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? countLabel(locale, a.question_count, "questions") : undefined} />
         ))}
       </Card>
       <Card style={{ paddingVertical: 4 }}>

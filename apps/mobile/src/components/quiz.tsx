@@ -3,6 +3,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import {
   buildMockTest,
   chapterIdOfVerse,
+  countLabel,
   formatClock,
   newId,
   optionLetter,
@@ -47,7 +48,7 @@ function useSourceVerse(q: PoolQuestion | undefined, show: boolean): Verse | und
 }
 
 export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: Props) {
-  const { t, update } = useApp();
+  const { t, update, locale } = useApp();
   // One seed per attempt: options are shuffled once and stay stable for that attempt.
   const [seed, setSeed] = useState<string>(() => newId());
   const [started, setStarted] = useState(mode === "practice");
@@ -119,7 +120,7 @@ export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: P
     const n = Math.min(mock?.count ?? 0, all.length);
     return (
       <Card style={{ alignItems: "center" }}>
-        <P>{n} {t("questions")} · {formatClock(n * (mock?.secondsPerQuestion ?? 60))}</P>
+        <P>{countLabel(locale, n, "questions")} · {formatClock(n * (mock?.secondsPerQuestion ?? 60))}</P>
         <Button title={t("start")} onPress={() => { setSeed(newId()); setStarted(true); setStartedAt(Date.now()); setNow(Date.now()); }} />
       </Card>
     );
@@ -188,13 +189,21 @@ function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion;
             >
               <Text style={st.optKey}>{optionLetter(i)}</Text>
               <Text style={st.optText}>{o.text_hi}</Text>
+              {revealed && (correct || isSel) ? (
+                <Text
+                  style={[st.optMark, { color: correct ? colors.ok : colors.bad }]}
+                  accessibilityLabel={[isSel ? t("pyq_your_answer") : null, correct ? t("pyq_correct_answer") : null].filter(Boolean).join(", ")}
+                >
+                  {correct ? "✓" : "✗"}
+                </Text>
+              ) : null}
             </Pressable>
           );
         })}
       </View>
       {revealed && (
         <View style={[st.feedback, { backgroundColor: ok ? colors.okSoft : colors.badSoft }]}>
-          <Text style={{ fontWeight: "700" }}>{selected == null ? t("unanswered") : ok ? t("correct") : t("incorrect")}</Text>
+          <Text style={{ fontWeight: "700" }}>{selected == null ? t("unanswered") : ok ? `✓ ${t("correct")}` : `✗ ${t("incorrect")}`}</Text>
           {q.explanation_hi ? <P><Text style={{ fontWeight: "700" }}>{t("explanation")}: </Text>{q.explanation_hi}</P> : null}
           {source ? (
             <View style={{ gap: 4, marginTop: 6 }}>
@@ -212,6 +221,7 @@ function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion;
 const st = StyleSheet.create({
   bar: { flexDirection: "row", justifyContent: "space-between" },
   barText: { fontWeight: "700", color: colors.forest },
+  optMark: { fontWeight: "700", fontSize: 16, marginLeft: "auto", paddingLeft: 8 },
   prompt: { fontSize: 17, fontWeight: "600", color: colors.ink, lineHeight: 26 },
   option: { flexDirection: "row", gap: 10, borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 12, backgroundColor: "#fff" },
   optSel: { borderColor: colors.forest, backgroundColor: colors.forestSoft },

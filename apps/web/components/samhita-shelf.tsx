@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { accentClass, SAMHITA_SHORT } from "@/lib/samhita-style";
 import { content } from "@/lib/content";
-import { Bi } from "./bi";
+import { Count } from "./providers";
 
 /** The library's texts as coloured book spines; each links to its shelf in the library. */
 export function SamhitaShelf() {
@@ -18,7 +18,7 @@ export function SamhitaShelf() {
             <span className="spine-en" lang="en">{g.title.en}</span>
             <span className="sr-only">, </span>
             <span className="spine-count">
-              {g.chapters.length} <Bi hi="अध्याय" en={g.chapters.length === 1 ? "chapter" : "chapters"} />
+              <Count n={g.chapters.length} noun="chapters" />
             </span>
           </Link>
         </li>

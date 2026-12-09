@@ -542,3 +542,41 @@ count), q096, q097, q101, q103 (18 अङ्गुल), q104, q108, q111. Modern
 ### Not fixed here: garbled OCR of the Hindi instruction line left inside English prompts
 `aiapget.2022.ayurveda.01` q004, q008, q045, q059 and `aiapget.2022.ayurveda.02` q064, q066, q069, q087, q102, q108, q115
 carry a line like "Ae at ees feu mee :" (Tesseract reading the Hindi block as Latin). It should be removed from `prompt_hi`.
+
+## Audit 2 fixes — AIAPGET text, AH Su 4 title, Kriya Sharir titles (PR fix/audit-2, 9 Dec 2026)
+
+Script: `scripts/fixes/2026-12-audit2-pyq-text.py` (idempotent). No answer key, option order, option id or question id changed.
+
+### NTA misspellings kept verbatim, marked [sic]
+The paper's own spelling is kept and "[sic]" is added right after the word, in `prompt_hi` / option `text_hi` only:
+approrpriate (2025 P1 ×2, incl. q004), Ashantga (2025 P1), admistered (2025 P1), Gynacium (2025 P1), Oxydation (2025 P1),
+Premordial (2025 P1), augustifolia (*Curcuma angustifolia*, 2025 P1 q015), commense (2025 P2), Adepocere / adepocere (2024 P1),
+Motling (2024 P1), accomodative, depect, Erruption, Homoepathy, persistantly (2024 P2), Milliare (*Panicum miliare*, 2022 P1).
+Found by a dictionary pass over all six AIAPGET files; Sanskrit transliterations were not touched.
+To check against the page images: whether "tunial layer" (2025 P2) and "ttest" (2022 P2 q115) are NTA's spelling or OCR;
+both left as they are.
+
+### OCR artefacts removed (not paper text)
+- The garbled Hindi instruction line ("Ae at ees feu mee :", Tesseract reading the Hindi block as Latin) cut from the end of
+  12 prompts: 2022 P1 q004, q008, q045, q059; 2022 P2 q064, q066, q069, q075, q087, q102, q108, q115. This closes the
+  "Not fixed here" item of the PR #2 section above (q075 was missing from that list).
+- 2022 P1 q045: three garbled Devanagari glosses "(afeacard)", "(fawafeacaie)", "(HeT@4ed)" removed (they stood for the
+  Sanskrit terms already given in Latin just before them).
+- 2022 P1 q054 option: "eastem" → "eastern" (OCR rn→m).
+
+### Key kept, for faculty check: `aiapget.2025.ayurveda.01.q004` (Sushruta, ओज)
+NTA final key: **B / o2 — both statements incorrect**. Kept. Concern: Statement I reads "Ojas is the सार of शुक्र".
+Sushruta (सु. सू. १५) defines ओज as "रसादीनां शुक्रान्तानां धातूनां यत् परं तेजः" — the essence of all dhatus from रस
+*to* शुक्र — so on Sushruta's wording Statement I is incomplete rather than plainly wrong, and an external reviewer flagged
+that a student could reasonably mark it correct (verse number not re-checked against a saved Sushruta text). Statement II (सन्धिविश्लेष as a sign of ओजःक्षय) is
+wrong for Sushruta, who lists सन्धिविश्लेष under ओजोविस्रंस. If faculty read Statement I as acceptable, the answer would be
+C (I correct, II incorrect). The app follows NTA's final key; the explanation already states the reasoning.
+
+### Titles
+- `ashtanga.hridaya.sutra.04`: title was a Hindi paraphrase ("रोगों की उत्पत्ति को रोकने वाला अध्याय"); now the chapter's own name
+  like the other 14 AH chapters: title_hi "रोगानुत्पादनीय अध्याय", title_sa "रोगानुत्पादनीयोऽध्यायः", title_en
+  "Rogānutpādanīya Adhyāya" (the colophon in the file reads "रोगानुत्पादनीयो नाम चतुर्थोऽध्यायः"). Registry updated.
+- `note.kriya-sharir.03-vata-pitta-kapha-bheda` was titled "Chapter 5: Pitta Dosha" under a URL numbered 03: "Chapter 5" was the
+  NCISM topic number, "03" the app's file order. The body (पित्त in full + five types of वात and कफ) matches the slug, so the
+  content_id/URL is kept (bookmarks and progress depend on it) and the title now says "Dosha Bheda: Pitta Dosha … (NCISM Topic 5)".
+  Same for `note.kriya-sharir.02-tridosha` ("Chapter 3" → "NCISM Topic 3"). H1s in the bodies changed to match.

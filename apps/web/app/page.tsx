@@ -3,7 +3,7 @@ import { Bi } from "@/components/bi";
 import { DailyShloka, type DailyItem } from "@/components/daily-shloka";
 import { HomeGate } from "@/components/home-gate";
 import { HomeStatus } from "@/components/home-status";
-import { ExploreGrid, LandingStory, libraryNames, StoryCta, type ExploreCounts, type StoryMcq, type StoryShelf, type StoryVerse } from "@/components/landing-story";
+import { ExploreGrid, HowItWorks, LandingCta, libraryNames, type ExploreCounts, type LandingLinks } from "@/components/landing";
 import { Icon, type IconName } from "@/components/icons";
 import { T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
@@ -60,53 +60,32 @@ async function dailyItems(): Promise<DailyItem[]> {
   return items;
 }
 
-/** The verse the landing story builds layer by layer, and the chapter test that asks about it. Text is used as stored. */
+/** The verse the "four layers" card links to, and the chapter test that asks about it. */
 const STORY_CHAPTER = "madhava.nidana.01";
 const STORY_VERSE = "madhava.nidana.01.04";
 const STORY_TEST = "madhava.nidana.01-02.revision";
 
-async function storyData(years: { year: number; title_hi: string; title_en: string; subjects: unknown[] }[]): Promise<{
-  verse?: StoryVerse;
-  mcq?: StoryMcq;
-  shelf: StoryShelf;
+async function landingData(years: { year: number; title_hi: string; title_en: string; subjects: unknown[] }[]): Promise<{
+  links: LandingLinks;
   counts: ExploreCounts;
 }> {
   const found = await content.verse(STORY_CHAPTER, STORY_VERSE);
-  const verse: StoryVerse | undefined = found && {
-    chapter_id: found.chapter.content_id,
-    verse_id: found.verse.verse_id,
-    label: found.verse.label,
-    chapter_no: found.chapter.chapter_no,
-    text_title_hi: found.chapter.text_title_hi,
-    chapter_title_hi: found.chapter.title_hi,
-    chapter_title_en: found.chapter.title_en,
-    sanskrit: found.verse.sanskrit,
-    anuvad_hi: found.verse.anuvad_hi,
-    vyakhya_hi: found.verse.vyakhya_hi,
-    tika: (found.verse.tika ?? []).map((t) => ({ label_hi: t.label_hi, author: t.author, text_hi: t.text_hi })),
-  };
-  let mcq: StoryMcq | undefined;
+  const links: LandingLinks = found
+    ? {
+        verseHref: `/samhita/${found.chapter.content_id}#${found.verse.verse_id}`,
+        verseRef: `${found.chapter.text_title_hi} ${found.chapter.chapter_no}.${found.verse.label} · ${found.chapter.title_hi}`,
+      }
+    : { verseHref: "/samhita" };
   if (content.has(STORY_TEST)) {
     const test = await content.get(STORY_TEST, "assessment");
-    const q = test.questions.find((x) => x.refs?.includes(STORY_VERSE));
-    if (q) {
-      mcq = {
-        href: `/practice/${test.content_id}`,
-        prompt_hi: q.prompt_hi,
-        options: q.options.map((o) => ({ id: o.option_id, text_hi: o.text_hi })),
-        correct: q.correct_option_ids,
-        explanation_hi: q.explanation_hi,
-      };
-    }
+    if (test.questions.some((x) => x.refs?.includes(STORY_VERSE))) links.testHref = `/practice/${test.content_id}`;
   }
   const library = content.samhitaLibrary();
   const assessments = content.list("assessment");
   const sum = (xs: { question_count?: number; card_count?: number }[], k: "question_count" | "card_count") => xs.reduce((a, e) => a + (e[k] ?? 0), 0);
   const dravyaSets = await content.getMany("dravya_set");
   return {
-    verse,
-    mcq,
-    shelf: library.map((g) => ({ text_id: g.text_id, title: g.title, chapters: g.chapters.length })),
+    links,
     counts: {
       texts: library.length,
       chapters: library.reduce((a, g) => a + g.chapters.length, 0),
@@ -125,14 +104,14 @@ export default async function HomePage() {
   const curricula = await content.getMany("curriculum");
   const titles = Object.fromEntries(registry.entries.filter((e) => e.kind === "samhita_chapter").map((e) => [e.content_id, titleOf(e)]));
   const years = [...curricula].sort((a, b) => a.year - b.year);
-  const story = await storyData(years);
+  const landingInfo = await landingData(years);
   const shloka = <DailyShloka items={items} />;
 
   const landing = (
     <div className="landing">
       <section className="hero-split">
         <div className="hero-copy">
-          <p className="eyebrow"><Bi hi="बी.ए.एम.एस. विद्यार्थियों के लिए" en="For BAMS students" /></p>
+          <p className="eyebrow"><T k="app_name" /> · <Bi hi="बी.ए.एम.एस. विद्यार्थियों के लिए" en="For BAMS students" /></p>
           <h1 className="hero-title">
             <Bi
               hi={<>हर दिन एक श्लोक। <span className="hero-accent">हर श्लोक याद।</span></>}
@@ -147,20 +126,25 @@ export default async function HomePage() {
             />
           </p>
           <div className="cta-row">
-            <Link href="/samhita" className="btn btn-large"><Bi hi="पढ़ना शुरू करें" en="Start reading" /></Link>
-            <Link href="/practice" className="btn btn-large btn-ghost"><Bi hi="MCQ आज़माएँ" en="Try MCQs" /></Link>
+            <Link href="/samhita" className="btn btn-large"><Bi hi="संहिताएँ" en="Samhitas" /></Link>
+            <Link href="/practice" className="btn btn-large btn-ghost"><Bi hi="अभ्यास" en="Practice" /></Link>
+            <Link href="/curriculum" className="btn btn-large btn-ghost"><Bi hi="BAMS पाठ्यक्रम" en="BAMS Course" /></Link>
           </div>
           <p className="muted small"><Bi hi="साइन-इन ज़रूरी नहीं" en="No sign-in needed" /></p>
-          <a href="#h-story" className="scroll-cue"><Bi hi="देखें, एक श्लोक आपका कैसे बनता है" en="See how a shloka becomes yours" /> <span aria-hidden>↓</span></a>
         </div>
         <div className="hero-leaf">{shloka}</div>
       </section>
 
-      <LandingStory verse={story.verse} mcq={story.mcq} shelf={story.shelf} />
+      <ExploreGrid counts={landingInfo.counts} />
 
-      <ExploreGrid counts={story.counts} />
+      <section className="band" aria-labelledby="h-library">
+        <h2 id="h-library" className="band-title"><T k="samhita_library" /></h2>
+        <SamhitaShelf />
+      </section>
 
-      <StoryCta />
+      <HowItWorks links={landingInfo.links} titles={LIBRARY_TITLES} />
+
+      <LandingCta />
 
       <section className="band" aria-labelledby="h-faq">
         <h2 id="h-faq" className="band-title"><Bi hi="अक्सर पूछे जाने वाले प्रश्न" en="Frequently asked questions" /></h2>

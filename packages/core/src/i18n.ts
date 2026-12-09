@@ -281,6 +281,18 @@ const en = {
   review_verse_doubtful_hint: "The source witnesses disagree or the reading is uncertain here. Check this shloka in your printed edition.",
   review_status_title: "Review status",
   review_filter_all: "All",
+  not_found_title: "Page not found",
+  not_found_body: "This page doesn't exist or has moved. The link may be old or mistyped.",
+  not_found_home: "Go to home",
+  not_found_search: "Search AaptaKosha",
+  count_chapter_one: "chapter",
+  count_question_one: "question",
+  count_verse_one: "verse",
+  pyq_numbers_legend: "Numbers are the original paper's. Missing numbers are questions not added yet because their text did not extract cleanly from NTA's paper (mostly match-lists, Sanskrit quotes and option letters still being checked).",
+  pyq_explanation: "Explanation",
+  pyq_source: "Source",
+  pyq_your_answer: "your answer",
+  pyq_correct_answer: "correct answer",
 } as const;
 
 export type MessageKey = keyof typeof en;
@@ -562,12 +574,40 @@ const hi: Record<MessageKey, string> = {
   review_verse_doubtful_hint: "यहाँ स्रोत-प्रतियों में मतभेद है या पाठ अनिश्चित है। यह श्लोक अपने मुद्रित संस्करण में देखें।",
   review_status_title: "समीक्षा-स्थिति",
   review_filter_all: "सभी",
+  not_found_title: "पृष्ठ नहीं मिला",
+  not_found_body: "यह पृष्ठ मौजूद नहीं है या कहीं और चला गया है। लिंक पुराना या गलत हो सकता है।",
+  not_found_home: "मुख्य पृष्ठ पर जाएँ",
+  not_found_search: "आप्तकोश में खोजें",
+  count_chapter_one: "अध्याय",
+  count_question_one: "प्रश्न",
+  count_verse_one: "श्लोक",
+  pyq_numbers_legend: "क्रमांक मूल प्रश्नपत्र के हैं। छूटे क्रमांक वे प्रश्न हैं जो अभी जोड़े नहीं गए, क्योंकि NTA के प्रश्नपत्र से उनका पाठ साफ़ नहीं निकला (अधिकतर सुमेलन-सूचियाँ, संस्कृत उद्धरण और विकल्प-अक्षर, जिनकी जाँच चल रही है)।",
+  pyq_explanation: "व्याख्या",
+  pyq_source: "स्रोत",
+  pyq_your_answer: "आपका उत्तर",
+  pyq_correct_answer: "सही उत्तर",
 };
 
 export const MESSAGES: Record<Locale, Record<MessageKey, string>> = { en, hi };
 
 export function t(locale: Locale, key: MessageKey): string {
   return MESSAGES[locale][key] ?? MESSAGES.en[key];
+}
+
+const COUNT_NOUN = {
+  chapters: "count_chapter_one",
+  questions: "count_question_one",
+  verses: "count_verse_one",
+} as const satisfies Record<string, MessageKey>;
+export type CountNoun = keyof typeof COUNT_NOUN;
+
+/**
+ * "1 chapter", "12 chapters", "१२ अध्याय" as ONE string, so screen readers and text extraction never
+ * see the number and the noun as separate nodes ("12chapters"). Hindi nouns here do not change form.
+ */
+export function countLabel(locale: Locale, n: number, noun: CountNoun): string {
+  const word = n === 1 ? t(locale, COUNT_NOUN[noun]) : t(locale, noun);
+  return `${n} ${word}`;
 }
 
 export function isLocale(v: unknown): v is Locale {

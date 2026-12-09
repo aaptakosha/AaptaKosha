@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { T } from "@/components/providers";
+import { Count, T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
 import { samhitaSthanas, type RegistryEntry } from "@aaptakosha/core";
 import { Duo } from "@/components/bi";
@@ -23,7 +23,7 @@ export default function SamhitaLibrary() {
       {library.map((group) => (
         <section key={group.text_id} id={group.text_id} className={`card shelf-card ${accentClass(group.text_id)}`}>
           <h2 className="text-title">{group.title.hi} <span className="muted">· {group.title.en}</span></h2>
-          <p className="muted small">{group.chapters.length} <T k="chapters" /></p>
+          <p className="muted small"><Count n={group.chapters.length} noun="chapters" /></p>
           {intro(group.text_id)}
           {/* Chapters grouped by Sthana / Khanda, so numbering that restarts per khanda (Sharangadhara) reads correctly. */}
           {samhitaSthanas(group.text_id, group.chapters)

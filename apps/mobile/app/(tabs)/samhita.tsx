@@ -1,6 +1,6 @@
 import { Link } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { samhitaSthanas, TEXT_ORDER, TEXT_TITLES } from "@aaptakosha/core";
+import { countLabel, samhitaSthanas, TEXT_ORDER, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { ProgressBar, Screen } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
@@ -31,7 +31,7 @@ export default function SamhitaTab() {
                 <Text style={[st.title, { color: accent.ink }]}>{title[locale]}</Text>
                 <Text style={st.sub}>{title[other]}</Text>
                 <Text style={st.meta}>
-                  {sthanas.length} {t("sthanas")} · {own.length} {t("chapters")}
+                  {`${sthanas.length} ${t("sthanas")} · ${countLabel(locale, own.length, "chapters")}`}
                   {live < sthanas.length ? ` · ${sthanas.length - live} ${t("coming_soon").toLowerCase()}` : ""}
                 </Text>
                 {own.length ? <ProgressBar percent={(done / own.length) * 100} /> : null}

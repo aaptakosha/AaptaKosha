@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
 import { assemblePapers, isPyqEntry, MOCK_TEST, mockTestSize, subjectName } from "@aaptakosha/core";
-import { T } from "@/components/providers";
+import { Count, T } from "@/components/providers";
 import { content, titleOf } from "@/lib/content";
 
 export const metadata: Metadata = { title: "MCQ practice" };
@@ -23,8 +23,8 @@ export default async function PracticePage() {
         <Link href="/mock" className="card tile-big">
           <span className="tile-icon" aria-hidden>⏱</span>
           <b><T k="mock_test" /></b>
-          <span className="muted small">{mockSize} <T k="questions" /> · {MOCK_TEST.secondsPerQuestion} s <T k="per_question" /></span>
-          <span className="muted small"><T k="question_bank" />: {bankSize} <T k="questions" /></span>
+          <span className="muted small"><Count n={mockSize} noun="questions" /> · {MOCK_TEST.secondsPerQuestion} s <T k="per_question" /></span>
+          <span className="muted small"><T k="question_bank" />: <Count n={bankSize} noun="questions" /></span>
         </Link>
         <div className="card">
           <h2 className="section-title"><T k="practice_by_subject" /></h2>
@@ -47,8 +47,8 @@ export default async function PracticePage() {
               <ul className="list">
                 {papers.map((p) => (
                   <li key={p.key}>
-                    <Link href={`/practice/paper/${p.key}`}>{p.paper.exam} {p.paper.year} {p.paper.stream} (official NTA paper)</Link>{" "}
-                    <span className="muted small">· {p.questions.length}/{p.paper.total_questions} <T k="questions" /> · {p.paper.duration_minutes} min{p.paper.answer_key === "none" ? " · no official key" : ""}</span>
+                    <Link href={`/practice/paper/${p.key}`}>{`${p.paper.exam} ${p.paper.year} ${p.paper.stream} (official NTA paper)`}</Link>{" "}
+                    <span className="muted small">· {p.questions.length}/<Count n={p.paper.total_questions} noun="questions" /> · {p.paper.duration_minutes} min{p.paper.answer_key === "none" ? " · no official key" : ""}</span>
                   </li>
                 ))}
               </ul>
@@ -58,7 +58,7 @@ export default async function PracticePage() {
           <ul className="list">
             {pyq.map((a) => (
               <li key={a.content_id}>
-                <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· {a.question_count} <T k="questions" /></span>
+                <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· <Count n={a.question_count ?? 0} noun="questions" /></span>
               </li>
             ))}
           </ul>
@@ -69,7 +69,7 @@ export default async function PracticePage() {
         <ul className="list">
           {chapterTests.map((a) => (
             <li key={a.content_id}>
-              <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· {a.question_count} <T k="questions" /></span>
+              <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· <Count n={a.question_count ?? 0} noun="questions" /></span>
             </li>
           ))}
         </ul>

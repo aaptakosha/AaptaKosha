@@ -1,6 +1,6 @@
 import { Link, Stack, useLocalSearchParams } from "expo-router";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
+import { countLabel, samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { P, Screen, SoonBadge } from "../../../src/components/ui";
 import { useApp } from "../../../src/providers";
@@ -44,7 +44,7 @@ export default function SthanaList() {
               <View style={{ flex: 1, gap: 2 }}>
                 <Text style={st.title}>{s.title[locale]}</Text>
                 <Text style={st.sub}>{s.title[other]}</Text>
-                {soon ? <SoonBadge label={t("coming_soon")} /> : <Text style={st.sub}>{s.chapters.length} {t("chapters")} · {t("tap_to_open")}</Text>}
+                {soon ? <SoonBadge label={t("coming_soon")} /> : <Text style={st.sub}>{`${countLabel(locale, s.chapters.length, "chapters")} · ${t("tap_to_open")}`}</Text>}
               </View>
               <Text style={st.chev}>›</Text>
             </Pressable>
