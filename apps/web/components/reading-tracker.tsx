@@ -3,8 +3,13 @@ import { useEffect, useRef } from "react";
 import { readingPercent, recordProgress } from "@aaptakosha/core";
 import { useUserData } from "./providers";
 
-/** Records how far the learner has read (furthest verse seen) for progress and "continue reading". */
-export function ReadingTracker({ contentId, verseIds }: { contentId: string; verseIds: string[] }) {
+/**
+ * Records how far the learner has read (furthest verse seen) for progress and "continue reading".
+ * Without a verseIds list, ids come from the server-rendered [data-verse-index] elements (their id
+ * attribute) and `total` gives the chapter's verse count, so the samhita reader, which may show only
+ * one part of a long chapter, does not repeat the chapter's id list in its page payload.
+ */
+export function ReadingTracker({ contentId, verseIds: given, total }: { contentId: string; verseIds?: string[]; total?: number }) {
   const { update } = useUserData();
   const furthest = useRef(-1);
   const pending = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -15,6 +20,8 @@ export function ReadingTracker({ contentId, verseIds }: { contentId: string; ver
       update((d) => recordProgress(d, contentId, 100));
       return;
     }
+    const idAt = new Map(els.map((el) => [Number(el.dataset.verseIndex), el.id]));
+    const count = given?.length ?? total ?? els.length;
     const io = new IntersectionObserver(
       (entries) => {
         for (const e of entries) {
@@ -26,7 +33,7 @@ export function ReadingTracker({ contentId, verseIds }: { contentId: string; ver
         pending.current = setTimeout(() => {
           const i = furthest.current;
           if (i < 0) return;
-          update((d) => recordProgress(d, contentId, readingPercent({ verses: verseIds }, i), verseIds[i]));
+          update((d) => recordProgress(d, contentId, readingPercent({ verses: { length: count } }, i), given?.[i] ?? idAt.get(i)));
         }, 1500);
       },
       { threshold: 0.6 },
@@ -36,6 +43,6 @@ export function ReadingTracker({ contentId, verseIds }: { contentId: string; ver
       io.disconnect();
       if (pending.current) clearTimeout(pending.current);
     };
-  }, [contentId, verseIds, update]);
+  }, [contentId, given, total, update]);
   return null;
 }

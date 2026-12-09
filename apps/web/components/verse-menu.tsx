@@ -18,6 +18,8 @@ type Open = { verseId: string; label: string; button: HTMLButtonElement };
 type Editing = { verseId: string; noteId: string | "new" };
 
 const BTN_SELECTOR = "button[data-verse-menu]";
+/** A slot or button names its verse directly, or (compact verse HTML) takes the id of its <article>. */
+const verseOf = (el: HTMLElement, own: string | undefined) => own || el.closest("article")?.id || "";
 
 export function VerseMenuHost({ contentId, rootId = "reader" }: { contentId: string; rootId?: string }) {
   const { t } = useLocale();
@@ -35,15 +37,15 @@ export function VerseMenuHost({ contentId, rootId = "reader" }: { contentId: str
     const root = document.getElementById(rootId);
     if (!root) return;
     const s = new Map<string, HTMLElement>();
-    root.querySelectorAll<HTMLElement>("[data-verse-slot]").forEach((el) => s.set(el.dataset.verseSlot!, el));
+    root.querySelectorAll<HTMLElement>("[data-verse-slot]").forEach((el) => s.set(verseOf(el, el.dataset.verseSlot), el));
     const b = new Map<string, HTMLButtonElement>();
-    root.querySelectorAll<HTMLButtonElement>(BTN_SELECTOR).forEach((el) => b.set(el.dataset.verseMenu!, el));
+    root.querySelectorAll<HTMLButtonElement>(BTN_SELECTOR).forEach((el) => b.set(verseOf(el, el.dataset.verseMenu), el));
     setSlots(s);
     setButtons(b);
     const onClick = (e: MouseEvent) => {
       const btn = (e.target as Element | null)?.closest?.(BTN_SELECTOR) as HTMLButtonElement | null;
       if (!btn || !root.contains(btn)) return;
-      const verseId = btn.dataset.verseMenu!;
+      const verseId = verseOf(btn, btn.dataset.verseMenu);
       setOpen((cur) => (cur?.verseId === verseId ? null : { verseId, label: btn.dataset.label ?? "", button: btn }));
     };
     root.addEventListener("click", onClick);

@@ -306,7 +306,7 @@ th { background: var(--neem-soft); }
 .reader[data-tint="night"] { --reader-bg: #15130f; --reader-ink: #ece3cf; }
 .reader[data-tint="neem"] .ms-column, .reader[data-tint="night"] .ms-column { padding: 8px 16px; }
 .reader[data-tint="night"] .sanskrit { color: #f3d9a4; }
-.reader[data-tint="night"] .verse-label, .reader[data-tint="night"] .layer-label { color: #d8b46a; }
+.reader[data-tint="night"] .verse-label, .reader[data-tint="night"] .layer-label, .reader[data-tint="night"] .layer[data-i18n]::before { color: #d8b46a; }
 .reader[data-tint="night"] .muted, .reader[data-tint="night"] .icon-btn { color: #bfb59f; }
 .reader[data-tint="night"] .unit-head h2 { color: #9fc7b3; border-color: #3a3426; }
 .reader[data-tint="night"] .verse { border-color: #2d281e; }
@@ -341,7 +341,9 @@ th { background: var(--neem-soft); }
 .verse-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 4px; }
 .layer { border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 8px; }
 .layer p { margin: 0 0 6px; }
-.layer-label { font-size: 0.78rem; font-weight: 700; color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.05em; }
+.layer-label, .layer[data-i18n]::before { font-size: 0.78rem; font-weight: 700; color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.05em; }
+/* Compact verse HTML: the layer's own label is generated from data-i18n (text from readerI18nCss). */
+.layer[data-i18n]::before { display: block; margin: 0 0 6px; }
 .tika-block { background: var(--accent-soft); border-radius: 10px; padding: 10px 14px; border: 0; margin: 12px 0; }
 .colophon { text-align: center; color: var(--muted); }
 .verse-actions { margin-top: 10px; }
@@ -691,3 +693,15 @@ span.review-badge { cursor: default; }
 .card:has(.review-filter input[value="source_checked"]:checked) .review-list > li:not([data-review="source_checked"]),
 .card:has(.review-filter input[value="ai_drafted"]:checked) .review-list > li:not([data-review="ai_drafted"]),
 .card:has(.review-filter input[value="expert_reviewed"]:checked) .review-list > li:not([data-review="expert_reviewed"]) { display: none; }
+
+/* On-demand reader layers (LayerLoader): a quiet placeholder while the chapter's layer JSON loads. */
+.layer-slot[data-layer-pending="1"]:empty::after { content: "…"; display: block; color: var(--muted); padding: 4px 0; }
+.layer-slot[data-layer-pending="error"]:empty::after { content: "⚠ —"; display: block; color: var(--muted); padding: 4px 0; }
+
+/* Parts of a long chapter (split for page weight): 1 · 2 · 3 */
+.part-nav { margin: 14px 0; }
+.part-nav-title { font-size: 0.8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin: 0 0 6px; }
+.part-nav ol { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.part-link { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 16px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--accent-ink); background: var(--patra-light); font-weight: 600; }
+.part-link.on { background: var(--accent-soft); border-color: var(--accent); }
+.part-of { font-size: 0.6em; font-weight: 600; }

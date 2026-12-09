@@ -25,9 +25,14 @@ const pages = [
   ["/samhita/sarangadhara.madhyama.07", "पदच्छेद · अन्वय"],
   ["/samhita/sarangadhara.madhyama.06", "पदच्छेद · अन्वय"],
   ["/samhita/ashtanga.hridaya.sutra.05", "नारिकेलोदकं"],
-  ["/samhita/ashtanga.hridaya.sutra.07", "क्लिनिकल संकेत"],
+  // टीकाएँ and पदच्छेद/अन्वय/शब्दार्थ load on demand from the chapter's static layer JSON (perf, Dec 2026)
+  ["/samhita-layers/ashtanga.hridaya.sutra.07", "क्लिनिकल संकेत"],
+  ["/samhita-layers/charaka.sutra.01", "\"v\""],
+  // long chapters are split into parts; later parts are their own static pages
+  ["/samhita/charaka.sutra.01/2", "part-nav"],
+  ["/samhita/ashtanga.hridaya.sutra.06", "data-pages"],
   ["/samhita/charaka.sutra.01", "पदच्छेद · अन्वय"],
-  ["/samhita/charaka.sutra.01", "विरेचन में प्रयोग करनी चाहिए"],
+  ["/samhita/charaka.sutra.01/3", "विरेचन में प्रयोग करनी चाहिए"],
   ["/study/note.at.07-sarpa-visha-darvikara-mandali-rajimanta", "च. चि. २३/१२४–१२६"],
   ["/practice/at.agada-tantra.set-1", "अगद तन्त्र"],
   ["/study/note.at.19-vidhi-vaidyaka-intro-bns-bnss-bsa", "BNSS"],

@@ -69,6 +69,8 @@ const config: NextConfig = {
   async redirects() {
     return [
       ...contentAliasRedirects(),
+      // Long samhita chapters are split into parts; part 1 is the chapter URL itself.
+      { source: "/samhita/:id/1", destination: "/samhita/:id", permanent: true },
       // NCISM BAMS has three professional years; the third is the final one. Old links to a 4th / "final" year.
       { source: "/curriculum/4", destination: "/curriculum#year-3", permanent: true },
       { source: "/curriculum/final", destination: "/curriculum#year-3", permanent: true },

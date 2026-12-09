@@ -10,8 +10,13 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, socialLinks } from "@/lib/site";
 import "./globals.css";
 
 // Self-hosted at build time by next/font (no request to Google from the visitor's browser).
-const mukta = Mukta({ weight: ["400", "600", "700"], subsets: ["devanagari", "latin"], display: "swap", variable: "--font-mukta" });
-const notoSerif = Noto_Serif_Devanagari({ weight: ["400", "500", "600"], subsets: ["devanagari", "latin"], display: "swap", variable: "--font-noto-serif", preload: false });
+// Fonts (perf, Dec 2026): every face keeps its full Devanagari + Latin @font-face (unicode-range, so a
+// file downloads only when a page uses those glyphs). Only the UI face (Mukta, which paints the first
+// text on every page) is preloaded; the large serif and shloka faces load when the page uses them.
+// Fewer weights: Mukta drops 700 (bold headings use its 600 face: one ~65 KB preload fewer on every
+// page) and Noto Serif drops 500, which nothing used.
+const mukta = Mukta({ weight: ["400", "600"], subsets: ["devanagari", "latin"], display: "swap", variable: "--font-mukta" });
+const notoSerif = Noto_Serif_Devanagari({ weight: ["400", "600"], subsets: ["devanagari", "latin"], display: "swap", variable: "--font-noto-serif", preload: false });
 const tiro = Tiro_Devanagari_Sanskrit({ weight: "400", subsets: ["devanagari", "latin"], display: "swap", variable: "--font-tiro", preload: false });
 
 const DEFAULT_TITLE = "AaptaKosha — BAMS study companion";

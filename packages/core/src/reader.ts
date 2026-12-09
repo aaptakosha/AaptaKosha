@@ -71,7 +71,7 @@ export function chapterLayers(chapter: SamhitaChapter): { anuvad: number; vyakhy
 }
 
 /** Reading progress (0–100) given the index of the verse the learner reached. */
-export function readingPercent(chapter: { verses: unknown[] }, reachedIndex: number): number {
+export function readingPercent(chapter: { verses: ArrayLike<unknown> }, reachedIndex: number): number {
   if (!chapter.verses.length) return 100;
   return Math.round(((Math.min(reachedIndex, chapter.verses.length - 1) + 1) / chapter.verses.length) * 100);
 }
@@ -95,4 +95,86 @@ export function curriculumVersesInOrder(ch: CurriculumChapter): CurriculumChapte
   }
   for (const s of supp) if (!placed.has(s.verse_id)) out.push(s);
   return out;
+}
+
+/**
+ * On-demand reader layers (perf, Dec 2026). The chapter page's first HTML carries only the default
+ * layers (श्लोक, भावार्थ, हिन्दी अनुवाद, व्याख्या); पदच्छेद · अन्वय · शब्दार्थ and every टीका are fetched
+ * as one small JSON per chapter when the reader opens the study panel or turns the टीका layer on.
+ * Compact keys keep the payload small; text is copied verbatim from the chapter.
+ */
+export type ReaderLayerPayload = {
+  /** per verse: p = पदच्छेद, a = अन्वय, s = शब्दार्थ [pada, artha], t = टीका [label, author, text] */
+  v: Record<string, { p?: string; a?: string; s?: [string, string][]; t?: [string, string, string][] }>;
+  /** टीका blocks by block_id: [label, text] per entry */
+  b: Record<string, [string, string][]>;
+};
+
+export function readerLayerPayload(chapter: SamhitaChapter): ReaderLayerPayload {
+  const v: ReaderLayerPayload["v"] = {};
+  for (const x of chapter.verses) {
+    const e: ReaderLayerPayload["v"][string] = {};
+    if (x.padaccheda_sa) e.p = x.padaccheda_sa;
+    if (x.anvaya_sa) e.a = x.anvaya_sa;
+    if (x.shabdartha?.length) e.s = x.shabdartha.map((w) => [w.pada, w.artha_hi]);
+    if (x.tika?.length) e.t = x.tika.map((t) => [t.label_hi, t.author ?? "", t.text_hi]);
+    if (Object.keys(e).length) v[x.verse_id] = e;
+  }
+  const b: ReaderLayerPayload["b"] = {};
+  for (const blk of chapter.tika_blocks ?? []) b[blk.block_id] = blk.entries.map((t) => [t.label_hi, t.text_hi]);
+  return { v, b };
+}
+
+/** True when a verse has a पदच्छेद · अन्वय · शब्दार्थ panel (its content loads on demand). */
+export const hasStudyLayers = (v: Verse): boolean => Boolean(v.padaccheda_sa || v.anvaya_sa || v.shabdartha?.length);
+
+/** One page of a long chapter: its slice of the reader groups (a unit cut across pages is `continued` on the later page). */
+export type ReaderPage = { groups: (ReaderGroup & { continued?: boolean })[]; verseIds: string[] };
+
+/**
+ * Splits a long chapter into pages of roughly equal weight (perf, Dec 2026), cutting between units
+ * where it can and inside a unit only when the unit alone is over budget. Verse order is unchanged;
+ * a chapter at or under budget stays one page. `weigh` estimates an item's share of the page.
+ */
+export function paginateReader(groups: ReaderGroup[], weigh: (item: ReaderItem) => number, budget: number): ReaderPage[] {
+  const gw = groups.map((g) => g.items.reduce((s, i) => s + weigh(i), 0));
+  const total = gw.reduce((s, w) => s + w, 0);
+  if (total <= budget || groups.length === 0) return [{ groups, verseIds: verseIdsOf(groups) }];
+  const target = total / Math.ceil(total / budget);
+  const pages: ReaderPage["groups"][] = [];
+  let cur: ReaderPage["groups"] = [];
+  let w = 0;
+  const flush = () => {
+    if (cur.length) pages.push(cur);
+    cur = [];
+    w = 0;
+  };
+  groups.forEach((g, gi) => {
+    const weight = gw[gi]!;
+    if (w > 0 && w + weight > target && (w >= target * 0.6 || w + weight > budget)) flush();
+    if (weight <= budget) {
+      cur.push(g);
+      w += weight;
+      return;
+    }
+    // One unit over budget: cut it between verses, keeping commentary blocks with the verse before them.
+    let part: ReaderGroup & { continued?: boolean } = { unit: g.unit, items: [] };
+    for (const item of g.items) {
+      const iw = weigh(item);
+      if (item.type === "verse" && w > 0 && w + iw > target) {
+        if (part.items.length) cur.push(part);
+        flush();
+        part = { unit: g.unit, items: [], continued: true };
+      }
+      part.items.push(item);
+      w += iw;
+    }
+    if (part.items.length) cur.push(part);
+  });
+  flush();
+  return pages.map((gs) => ({ groups: gs, verseIds: verseIdsOf(gs) }));
+}
+
+function verseIdsOf(groups: ReaderGroup[]): string[] {
+  return groups.flatMap((g) => g.items.flatMap((i) => (i.type === "verse" ? [i.verse.verse_id] : [])));
 }
