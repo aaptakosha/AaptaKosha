@@ -414,3 +414,57 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-ah-su13-15.p
 - **Importance tiers** (Su 1: 12, Su 2: 8, Su 3: 10, Su 4: 8; Su 13–15 as above) are an editorial judgement from NCISM syllabus weight and PYQ frequency; a few Su 1–4 anuvad lines were replaced by more literal ones (`a=` in the tiers file).
 - **Parallel references** in the परीक्षा-संकेत boxes were checked against saved witnesses and given exact locators: च. सू. १/४४, १/५४, १/५७, १/५९–६१, ५/८५–८९, ७/३–४ (13 वेग, no कास, with उद्गार), ७/२६–२७, ९/३, ९/४, १६/२०, २०/१३, १६, २०, २१/३, २२/४, २२/९–१०, २२/१८, २२/३४–३५, २५/४० (`बस्तिर्वातहराणां`), च. सू. ४ जीवनीय (10 drugs); च. नि. ८/२३; च. वि. ८/९५–१००; च. शा. २/४६ (Wikisource rev 332687); सु. सू. १/७, १४/१०; internal अ. हृ. सू. १/१४, १/२०, २/१९, ४/३५, १३/३३–३५, १९/४५, २०/१ (GRETIL). **Dropped** (no saved witness): सुश्रुत ऋतु-क्रम (Su 3/1 note), सु. सू. २१ (क्रियाकाल), सु. सू. ३८ (आरग्वधादि/सालसारादि/वरुणादि, three notes), च. क. १ (मदनकल्प), भावप्रकाश अभाव-वर्ग, and "चरक के पञ्चकर्म में अनुवासन…(और सुश्रुत)" — the Su 14/5 note now just lists वाग्भट's पञ्चविध शोधन from the verse itself.
 - Clinical (🩺) boxes are comparisons for study, not treatment advice; the obesity/leanness and meat-as-brimhana boxes in Su 14 especially should get a clinician's read.
+
+## Kriya Sharir Paper I ch 5 — पित्त दोष, folded into `note.kriya-sharir.03-vata-pitta-kapha-bheda` (format v2, PR #1, 9 Dec 2026)
+
+AI-drafted study note, first shown as the format sample `…05-pitta-dosha.sample-format` (now removed). The full पित्त chapter
+replaces the body of `note.kriya-sharir.03-vata-pitta-kapha-bheda`; the वात and कफ five-type tables of the earlier version are
+kept (translated to English) as section 12 until their own chapters are written. Infographics
+`ks-05-pitta-types` (redrawn in `scripts/note-images/build.py`, all five types in red/orange shades), `ks-05-pitta-gunas`
+(redrawn, red/orange) and `ks-05-agni-pitta` (unchanged). Needs expert review.
+
+श्लोक quoted, by source (all re-checked line by line on 9 Dec 2026 against saved copies; extracts marked … checked too):
+- sa.wikisource (saved: `scripts/fixes/sources/ashtanga.hridaya.sutra.01|12.sa-wikisource.json`, `ashtanga.hridaya.sutra.11.sa-wikisource.json`,
+  `sushruta.sutra.16-30.sa-wikisource.json`): अ. हृ. सू. १/११ पित्त line, ११/२–३ (पित्त part), ११/७, ११/१६, १२/२, १२/१०–१४;
+  सु. सू. २१/५, २१/६–७ extracts, २१/९ extract, २१/१० extracts, २१/११.
+- carakasamhitaonline.com (saved: `charaka.sutra.01|12.carakasamhitaonline.json`, existing `charaka.sutra.18|20…`): च. सू. १/६०,
+  १२/११ (full), १८/५०, २०/१५ extracts; च. सू. २०/१४ and २०/१६ used in prose only.
+- Mechanical cleanup only (spacing): Wikisource sandhi gaps/hyphens closed up; Suśruta OCR hyphens closed (`य-कृत्प्लीहानौ`,
+  `द्र वं`, `अभ्यङ्ग-परिषेक`, `क्रियाद्र व्याणां`); missing word spaces added in carakasamhitaonline text. One stray comma removed in
+  the अ. हृ. सू. ११/२ box (`…अविकृतः, पित्तं…` → no comma, as in the source).
+- New in v2: हिन्दी अनुवाद in every SHLOKA box; पदच्छेद + अन्वय for the important verses (सु. सू. २१/५, अ. हृ. सू. १२/२, ११/२–३,
+  च. सू. १२/११, अ. हृ. सू. १२/१०–१२, १२/१३–१४). पदच्छेद follows the Wikisource sandhi split; अन्वय and अनुवाद are AaptaKosha
+  editorial (AI-drafted) — please check. In ११/२–३ the word अविकृतः grammatically qualifies वात of v.1–2; the अन्वय reads it with पित्त
+  (noted in the box).
+
+Open items (carried over):
+- **App AH Su 12 vv 10–16 (`ncism.y1.ayug-sa1.ah-su-12`) do not match the standard text** of the five-पित्त passage (half-line
+  `पित्तं पञ्चात्मकं तत्र` missing; रञ्जक/साधक/आलोचक/भ्राजक lines reworded and split). The note quotes Wikisource (12/10–14).
+  App numbering after v9 also runs ahead of Wikisource.
+- अ. हृ. सू. १२/११: Wikisource (and the reader) read `त्यक्तद्रव्यत्वं`; the 1939 Nirnayasagara print and the curriculum have `त्यक्तद्रवत्वं`
+  (see the AH Su 9–12 entry above), used in the note because the gloss "gives up liquidity" depends on it.
+- `charaka.sutra.12` v12.011 is truncated with "…" and reads `मरीचिरूवाच` (should be `मरीचिरुवाच`); the note quotes carakasamhitaonline.
+- Suśruta Sū 21/9–10 on Wikisource has OCR errors; only clean extracts are quoted.
+- Teaching lines cited without a verse: निरुक्ति `तपति इति पित्तम्`; पित्त = अग्नि + जल; आधार–आधेय reading of च. सू. १२/११; the घृत
+  example; per-type specific गुण of रञ्जक/साधक/आलोचक/भ्राजक; reconciliation of रञ्जक site.
+- Exam marks: topics 4–8 share 26 marks (merged cell in NCISM Table 2) — confirm against the official PDF.
+- Section 12 (वात/कफ types): sites and actions from अ. हृ. सू. १२/४–९, १२/१५–१८ as in the earlier note; the gloss of त्रिक and the
+  modern comparisons are editorial.
+- PYQ: no question in the saved AIAPGET 2024 sets matches पित्त दोष, so the note carries no PYQ line.
+
+## Kriya Sharir Paper I ch 3 — त्रिदोष, now the body of `note.kriya-sharir.02-tridosha` (format v2, PR #1, 9 Dec 2026)
+
+Restyled (style v2) Tridosha note from branch content/bams-notes (d0f6d3f), first shown as `…03-tridosha.sample-format` (now
+removed); it replaces the earlier short body of `note.kriya-sharir.02-tridosha`. Infographics `ks-03-tridosha-zones` and
+`ks-03-ritu-dosha-cycle` (colours checked: वात blue, पित्त red, कफ green).
+
+- श्लोक re-checked line by line on 9 Dec 2026: अ. हृ. सू. १/७–११, १/१५, ३/४, १२/१–३, १२/२५–२७ (app numbering; Wikisource २५–२८),
+  १३/२३–२४, १३/२७ against sa.wikisource (saved `ashtanga.hridaya.sutra.01|03|12|13.sa-wikisource.json`) and the app data;
+  अ. हृ. सू. ११/२४ (Wikisource); च. सू. १/४४, १/५९–६१ (carakasamhitaonline + app), च. सू. १७/११७, च. चि. १५/९–११ (carakasamhitaonline).
+- अ. हृ. सू. १२/२५–२८: quoted from the Wikisource witness now in the reader (`ashtanga.hridaya.sutra.12`, `ओषधिभिः`/`ओषधिभिश्च`, numbering
+  २५–२८); the older curriculum text (`ncism.y1.ayug-sa1.ah-su-12`) reads `ओषधीभिः` and numbers it २५–२७.
+- अ. हृ. सू. १३/२७: Wikisource `संपृक्ता`, note (app) `सम्पृक्ता` — anusvāra spelling only.
+- New in v2: हिन्दी अनुवाद in every SHLOKA box; पदच्छेद + अन्वय for अ. हृ. सू. १/७, १/८, १/११, १/१५, १२/१–३, च. सू. १/४४
+  (AaptaKosha editorial, AI-drafted).
+- PYQ line: AIAPGET 2024 Q46 (`aiapget.2024.ayurveda.01.q046`, वात प्रकोप in वर्षा ऋतु) — from the repo's saved paper only.
+- Clock-hour दोष timings (6–10/10–2/2–6) are flagged in the note as a modern approximation, not a classical quote.

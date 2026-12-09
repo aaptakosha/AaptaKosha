@@ -67,6 +67,11 @@ const pages = [
   // Year 1: Kriya Sharir 10–16 and Sanskrit/Itihas notes (Dec 2026)
   ["/study/note.kriya-sharir.16-nidra-swapna", "च. सू. २१/५८–५९"],
   ["/study/note.kriya-sharir.11-ashraya-ashrayi-bhava", "अ. हृ. सू. ११/२६"],
+  ["/study/note.kriya-sharir.03-vata-pitta-kapha-bheda", "note-section"],
+  ["/study/note.kriya-sharir.03-vata-pitta-kapha-bheda", "पित्तं पञ्चात्मकं तत्र पक्वामाशयमध्यगम्"],
+  ["/study/note.kriya-sharir.03-vata-pitta-kapha-bheda", "/notes/img/ks-05-pitta-types.svg"],
+  ["/study/note.kriya-sharir.02-tridosha", "हिन्दी अनुवाद"],
+  ["/study/note.kriya-sharir.02-tridosha", "Must know"],
   ["/study/note.sanskrit.paper-2.part-b.01-ayurveda-itihas", "सु. सू. १/२०–२१"],
   ["/practice/ks.mool-siddhanta-indriya-manas.set-1", "क्रिया शारीर"],
   ["/study/note.rs.18-marma-sharira-saptottara-shata", "सु. शा. ६/८"],

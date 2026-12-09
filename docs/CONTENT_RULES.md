@@ -2,6 +2,8 @@
 
 These rules apply to **all** AaptaKosha content. New content follows them from 7 Dec 2026. Older content is brought up to them later, chapter by chapter.
 
+**Study-note syntax and the per-note checklist** (boxes, highlights, images, collapsible sections, Must know / Good to know, PYQ lines): see [NOTE_FORMAT.md](NOTE_FORMAT.md).
+
 ## 1. Language
 - Sanskrit terms in **Devanagari only**. No transliteration (no IAST/Roman).
 - Give the meaning in brackets the **first time** a term appears in a chapter, e.g. स्रोतस् (channels). Skip it when the term repeats.
