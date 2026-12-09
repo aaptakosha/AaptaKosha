@@ -860,3 +860,24 @@ html.auth-hint .landing { visibility: hidden; animation: locale-reveal 0s linear
 .shabdartha dt { font-weight: 600; }
 .shabdartha dd { margin: 0; }
 .shabdartha dd::before { content: "— "; opacity: .6; }
+
+/* Review badges (audit C1): calm status labels on notes, shlokas and chapter heads. No JS: <details> opens the hint. */
+.review-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 10px; }
+.review-badge { position: relative; display: inline-block; font-size: 0.78rem; line-height: 1.4; vertical-align: middle; }
+.review-badge > summary, span.review-badge { display: inline-flex; align-items: center; gap: 5px; list-style: none; cursor: pointer; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--patra-light); color: var(--muted); font-weight: 500; }
+span.review-badge { cursor: default; }
+.review-badge > summary::-webkit-details-marker { display: none; }
+.review-badge > summary:focus-visible { outline: 2px solid var(--neem); outline-offset: 2px; }
+.review-ok > summary, span.review-ok { color: var(--neem); border-color: color-mix(in srgb, var(--neem) 25%, var(--line)); }
+.review-warn > summary, span.review-warn { color: var(--haridra-text); background: var(--haridra-soft); border-color: color-mix(in srgb, var(--haridra) 35%, var(--line)); }
+.review-count { font-weight: 700; }
+.review-i { display: inline-grid; place-items: center; width: 14px; height: 14px; border-radius: 50%; border: 1px solid currentColor; font-size: 0.62rem; font-style: italic; font-family: Georgia, serif; opacity: 0.7; }
+.review-hint { position: absolute; z-index: 15; left: 0; top: calc(100% + 6px); width: min(300px, 80vw); margin: 0; padding: 10px 12px; font-size: 0.82rem; font-weight: 400; color: var(--masi); background: var(--patra-light); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(40, 30, 10, 0.14); }
+.review-list span.review-badge { margin-left: 6px; font-size: 0.72rem; }
+.review-filter { display: flex; flex-wrap: wrap; gap: 6px; border: 0; padding: 0; margin: 0 0 10px; }
+.review-filter label { display: inline-flex; align-items: center; gap: 4px; font-size: 0.85rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.review-filter label:has(input:checked) { background: var(--neem-soft); color: var(--neem); border-color: var(--neem); }
+.review-filter input { margin: 0; accent-color: var(--neem); }
+.card:has(.review-filter input[value="source_checked"]:checked) .review-list > li:not([data-review="source_checked"]),
+.card:has(.review-filter input[value="ai_drafted"]:checked) .review-list > li:not([data-review="ai_drafted"]),
+.card:has(.review-filter input[value="expert_reviewed"]:checked) .review-list > li:not([data-review="expert_reviewed"]) { display: none; }

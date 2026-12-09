@@ -1,9 +1,10 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
-import { curriculumVersesInOrder, type CurriculumChapter, type StudyModule, type StudyNote } from "@aaptakosha/core";
+import { curriculumVersesInOrder, noteReviewBadge, type CurriculumChapter, type StudyModule, type StudyNote } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Markdown } from "../../src/components/markdown";
 import { Button, Card, Eyebrow, H1, H2, Loading, P, Sanskrit, Screen, s } from "../../src/components/ui";
+import { ReviewBadge } from "../../src/components/review-badge";
 import { VerseActions } from "../../src/components/verse-actions";
 import { titleOf } from "../../src/links";
 import { useApp } from "../../src/providers";
@@ -36,6 +37,7 @@ export default function StudyScreen() {
 function Note({ doc }: { doc: StudyNote }) {
   return (
     <>
+      <ReviewBadge badge={noteReviewBadge(doc)} />
       <VerseActions contentId={doc.content_id} label={doc.title} />
       <Markdown source={doc.body_md} />
       {doc.related?.samhita ? <Button small title={doc.related.samhita.startsWith("sarangadhara") ? "📜 शार्ङ्गधर संहिता →" : "📜 संहिता अध्याय →"} onPress={() => router.push({ pathname: "/samhita/[id]", params: { id: doc.related!.samhita! } })} /> : null}

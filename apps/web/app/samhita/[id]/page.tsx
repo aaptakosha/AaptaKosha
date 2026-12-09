@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { adjacentChapters, buildReaderGroups, sthanaTitle, type RegistryEntry, type Verse } from "@aaptakosha/core";
+import { adjacentChapters, buildReaderGroups, chapterReviewSummary, showVerseBadge, sthanaTitle, verseReview, verseReviewBadgeFor, type VerseReview, type RegistryEntry, type Verse } from "@aaptakosha/core";
 import { T } from "@/components/providers";
 import { ReaderControls } from "@/components/reader-controls";
 import { ReadingTracker } from "@/components/reading-tracker";
+import { ReviewBadge } from "@/components/review-badge";
 import { VerseActions } from "@/components/verse-actions";
 import { VerseMenuHost } from "@/components/verse-menu";
 import { content, titleOf } from "@/lib/content";
@@ -25,9 +26,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return { title: e ? `${e.title_hi ?? id}` : id };
 }
 
-function VerseBlock({ v, index }: { v: Verse; index: number }) {
-  const aiDrafted = v.verification_status?.startsWith("ai_drafted");
-  const hasHead = v.section_hi || v.recitation || v.quality_flags?.length || v.tier === "important" || aiDrafted;
+type ReviewSummary = { review: VerseReview; count: number }[];
+
+function VerseBlock({ v, index, summary }: { v: Verse; index: number; summary: ReviewSummary }) {
+  // The chapter head shows per-state counts; a verse repeats only what differs from the majority (and doubtful readings).
+  const r = verseReview(v);
+  const review = r && showVerseBadge(r, summary) ? verseReviewBadgeFor(r) : undefined;
+  // Flags other than a doubtful reading (repeats, numbering) keep the generic editorial-check pill.
+  const otherFlags = v.quality_flags?.some((f) => !f.startsWith("reading_doubtful"));
+  const hasHead = v.section_hi || v.recitation || otherFlags || v.tier === "important" || review;
   return (
     <article id={v.verse_id} className={`verse verse-${v.kind}`} data-verse-index={index}>
       <div className="verse-margin">
@@ -45,9 +52,9 @@ function VerseBlock({ v, index }: { v: Verse; index: number }) {
           <header className="verse-head">
             {v.section_hi && <span className="muted small">{v.section_hi}</span>}
             {v.recitation && <span className="pill"><T k="recitation" /></span>}
-            {v.quality_flags?.length ? <span className="pill warn">⚠ source text needs editorial check</span> : null}
+            {otherFlags && r !== "doubtful" ? <span className="pill warn">⚠ source text needs editorial check</span> : null}
             {v.tier === "important" && <span className="pill">★ महत्त्वपूर्ण श्लोक</span>}
-            {aiDrafted && <span className="pill">AaptaKosha editorial · AI-drafted</span>}
+            {review && <ReviewBadge badge={review} />}
           </header>
         ) : null}
         {/* Fixed study order: श्लोक → हिन्दी अनुवाद → व्याख्या → टीका */}
@@ -118,6 +125,7 @@ export default async function ReaderPage({ params }: Params) {
   const groups = buildReaderGroups(ch);
   const { prev, next } = adjacentChapters(ch.content_id, content.list("samhita_chapter"));
   const sthana = sthanaTitle(ch.text_id, ch.section_id);
+  const review = chapterReviewSummary(ch.verses);
   const available = {
     shloka: true,
     anuvad: ch.verses.some((v) => v.anuvad_hi),
@@ -134,6 +142,11 @@ export default async function ReaderPage({ params }: Params) {
         <h1>{ch.title_hi}</h1>
         {ch.title_en && <p className="muted">{ch.title_en}</p>}
         <p className="muted small">{ch.verses.length} <T k="verses" /> · {ch.completeness === "full" ? <T k="completeness_full" /> : ch.completeness === "partial" ? <T k="completeness_partial" /> : <T k="completeness_outline" />}</p>
+        {review.length > 0 && (
+          <div className="review-row">
+            {review.map((r) => <ReviewBadge key={r.review} badge={verseReviewBadgeFor(r.review)} count={r.count} />)}
+          </div>
+        )}
         {ch.academic_only && <p className="notice"><T k="academic_disclaimer" /></p>}
         <VerseActions contentId={ch.content_id} label={ch.title_hi} />
       </header>
@@ -169,7 +182,7 @@ export default async function ReaderPage({ params }: Params) {
           )}
           {g.items.map((item) =>
             item.type === "verse" ? (
-              <VerseBlock key={item.verse.verse_id} v={item.verse} index={item.index} />
+              <VerseBlock key={item.verse.verse_id} v={item.verse} index={item.index} summary={review} />
             ) : (
               <div key={item.block.block_id} className="layer layer-tika tika-block">
                 <p className="layer-label"><T k="tika" />{item.block.range ? ` (${item.block.range})` : ""}{item.block.title_hi ? ` — ${item.block.title_hi}` : ""}</p>
