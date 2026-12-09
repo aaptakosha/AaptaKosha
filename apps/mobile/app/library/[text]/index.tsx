@@ -1,69 +1,89 @@
 import { Link, Stack, useLocalSearchParams } from "expo-router";
-import { Pressable, StyleSheet, Text, View } from "react-native";
-import { countLabel, samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
-import { content } from "@aaptakosha/content";
+import { Pressable, Text, View } from "react-native";
+import { findText, readProgress, textSummary } from "@aaptakosha/core";
+import { chapterLinks, content, samhitaStructures } from "@aaptakosha/content";
 import { P, Screen, SoonBadge } from "../../../src/components/ui";
 import { useApp } from "../../../src/providers";
+import { libraryStyles as st } from "../../../src/components/library-styles";
 import { colors, samhitaAccent } from "../../../src/theme";
 
-const chapters = content.list("samhita_chapter");
+const has = (id: string) => content.has(id);
 
-/** One Samhita: its Sthanas as numbered cards. Sthanas without chapters yet show "Coming soon". */
-export default function SthanaList() {
+/** One Samhita: intro card (lineage, period, structure, importance, commentaries, exam points) + Sthana/Khanda cards. */
+export default function TextScreen() {
   const { text } = useLocalSearchParams<{ text: string }>();
-  const { t, locale } = useApp();
-  const title = TEXT_TITLES[text ?? ""];
-  if (!text || !title) return <Screen><P>Not found: {text}</P></Screen>;
-  const accent = samhitaAccent(text);
-  const sthanas = samhitaSthanas(text, chapters);
-  const intro = content.introNote(text);
-  const other = locale === "hi" ? "en" : "hi";
+  const { locale, data } = useApp();
+  const t = text ? findText(samhitaStructures, text) : undefined;
+  if (!t) return <Screen><P>Not found: {text}</P></Screen>;
+  const s = textSummary(t, has, chapterLinks);
+  const accent = samhitaAccent(t.text_id);
+  const L = (b: { en: string; hi: string }) => b[locale];
+  const p = readProgress(s.writtenIds, data.progress);
+  const intro = content.introNote(t.text_id);
   return (
     <Screen>
-      <Stack.Screen options={{ title: title[locale], headerTintColor: accent.ink }} />
-      <View style={[st.banner, { backgroundColor: accent.soft, borderColor: accent.strong }]}>
-        <Text style={[st.bannerTitle, { color: accent.ink }]}>{title.hi}</Text>
-        <Text style={st.bannerSub}>{title.en} · {sthanas.length} {t("sthanas")}</Text>
+      <Stack.Screen options={{ title: locale === "hi" ? t.title.sa : t.title.en, headerTintColor: accent.ink }} />
+      <View style={[st.cover, { borderLeftColor: accent.strong }]}>
+        <Text style={st.coverSa}>{t.title.sa}</Text>
+        <Text style={st.sub}>{t.title.en} · {L(t.tagline)}</Text>
+        <Text style={st.sub}>
+          {locale === "hi" ? `${s.written}/${s.total} अध्याय · पढ़ा ${p.read}%` : `${s.written}/${s.total} chapters · read ${p.read}%`}
+        </Text>
+        <Text style={st.label}>{locale === "hi" ? "ग्रन्थकार परम्परा" : "Author lineage"}</Text>
+        <Text style={st.body}>{t.intro.lineage.map((x) => `${locale === "hi" ? x.sa : x.en} (${L(x.role)})`).join("  →  ")}</Text>
+        <Text style={st.label}>{locale === "hi" ? "काल" : "Period"}</Text>
+        <Text style={st.body}>{L(t.intro.period)}</Text>
+        <Text style={st.label}>{locale === "hi" ? "संरचना" : "Structure"}</Text>
+        <Text style={st.body}>{L(t.intro.structure)}</Text>
+        <Text style={st.label}>{locale === "hi" ? "महत्त्व" : "Importance"}</Text>
+        <Text style={st.body}>{L(t.intro.importance)}</Text>
+        {t.intro.commentaries.length > 0 && <Text style={st.label}>{locale === "hi" ? "प्रमुख टीकाएँ" : "Main commentaries"}</Text>}
+        {t.intro.commentaries.map((c) => (
+          <Text key={c.name.en} style={st.body}>• {locale === "hi" ? c.name.sa : c.name.en} — {L(c.author)}{c.period ? ` (${L(c.period)})` : ""}</Text>
+        ))}
+        {t.intro.exam_points.length > 0 && <Text style={st.label}>{locale === "hi" ? "परीक्षा-उपयोगी बिन्दु" : "Exam points"}</Text>}
+        {t.intro.exam_points.map((e) => <Text key={e.en} style={st.body}>• {L(e)}</Text>)}
+        {t.review_status === "ai_drafted" && <Text style={st.draft}>{locale === "hi" ? "AI-ड्राफ़्ट · समीक्षा शेष" : "AI-drafted · review pending"}</Text>}
       </View>
       {intro && (
         <Link href={{ pathname: "/study/[id]", params: { id: intro.content_id } }} asChild>
           <Pressable accessibilityRole="link" style={({ pressed }) => [st.card, { opacity: pressed ? 0.88 : 1 }]}>
-            <Text style={[st.title, { flex: 1 }]}>📖 {t("samhita_intro")}</Text>
+            <Text style={[st.title, { flex: 1 }]}>📖 {locale === "hi" ? "विस्तृत परिचय" : "Full introduction"}</Text>
             <Text style={st.chev}>›</Text>
           </Pressable>
         </Link>
       )}
-      {sthanas.map((s, i) => {
-        const soon = s.status === "soon";
-        return (
-          <Link key={s.section_id} href={{ pathname: "/library/[text]/[sthana]", params: { text, sthana: s.section_id } }} asChild>
-            <Pressable accessibilityRole="link" style={({ pressed }) => [st.card, soon && st.cardSoon, { opacity: pressed ? 0.88 : 1 }]}>
-              <View style={[st.num, { backgroundColor: soon ? colors.paperDeep : accent.strong }]}>
-                <Text style={[st.numText, soon && { color: colors.muted }]}>{i + 1}</Text>
-              </View>
-              <View style={{ flex: 1, gap: 2 }}>
-                <Text style={st.title}>{s.title[locale]}</Text>
-                <Text style={st.sub}>{s.title[other]}</Text>
-                {soon ? <SoonBadge label={t("coming_soon")} /> : <Text style={st.sub}>{`${countLabel(locale, s.chapters.length, "chapters")} · ${t("tap_to_open")}`}</Text>}
-              </View>
-              <Text style={st.chev}>›</Text>
-            </Pressable>
+      {s.divisions.map((ds, i) => {
+        const soon = !ds.live;
+        const row = (
+          <View style={[st.card, soon && st.cardSoon]}>
+            <View style={[st.num, { backgroundColor: soon ? colors.paperDeep : accent.strong }]}>
+              <Text style={[st.numText, soon && { color: colors.muted }]}>{i + 1}</Text>
+            </View>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Text style={st.title}>{ds.division.title.sa}</Text>
+              <Text style={st.sub}>{ds.division.title.en}{ds.division.gloss ? ` · ${L(ds.division.gloss)}` : ""}</Text>
+              {soon ? (
+                <SoonBadge label={locale === "hi" ? "जल्द आ रहा है" : "Coming soon"} />
+              ) : (
+                <Text style={st.sub}>
+                  {locale === "hi" ? `${ds.written}/${ds.total} अध्याय` : `${ds.written}/${ds.total} ch`}
+                  {ds.notes ? (locale === "hi" ? ` · नोट्स ${ds.notes}` : ` · Notes ${ds.notes}`) : ""}
+                  {ds.mcq ? ` · MCQ ${ds.mcq}` : ""}
+                </Text>
+              )}
+            </View>
+            {!soon && <Text style={st.chev}>›</Text>}
+          </View>
+        );
+        return soon ? (
+          <View key={ds.division.id}>{row}</View>
+        ) : (
+          <Link key={ds.division.id} href={{ pathname: "/library/[text]/[sthana]", params: { text: t.text_id, sthana: ds.division.id } }} asChild>
+            <Pressable accessibilityRole="link" style={({ pressed }) => ({ opacity: pressed ? 0.88 : 1 })}>{row}</Pressable>
           </Link>
         );
       })}
     </Screen>
   );
 }
-
-const st = StyleSheet.create({
-  banner: { borderRadius: 16, borderWidth: 1, padding: 16, gap: 2 },
-  bannerTitle: { fontSize: 24, fontWeight: "700" },
-  bannerSub: { color: colors.muted, fontSize: 14 },
-  card: { flexDirection: "row", alignItems: "center", gap: 12, backgroundColor: colors.card, borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 12 },
-  cardSoon: { backgroundColor: colors.paper, borderStyle: "dashed" },
-  num: { width: 40, height: 40, borderRadius: 12, alignItems: "center", justifyContent: "center" },
-  numText: { color: "#fff", fontWeight: "700", fontSize: 17 },
-  title: { fontSize: 17, fontWeight: "700", color: colors.ink },
-  sub: { fontSize: 13, color: colors.muted },
-  chev: { fontSize: 24, color: colors.muted },
-});
