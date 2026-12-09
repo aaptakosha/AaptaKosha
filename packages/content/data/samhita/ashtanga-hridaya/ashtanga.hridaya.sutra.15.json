@@ -1,0 +1,1299 @@
+{
+ "schema_version": 1,
+ "content_id": "ashtanga.hridaya.sutra.15",
+ "kind": "samhita_chapter",
+ "text_id": "ashtanga-hridaya",
+ "text_title_hi": "अष्टाङ्गहृदय",
+ "section_id": "sutrasthana",
+ "section_title_hi": "सूत्रस्थान",
+ "chapter_no": 15,
+ "title_hi": "शोधनादिगणसंग्रह अध्याय",
+ "title_sa": "शोधनादिगणसंग्रहोऽध्यायः",
+ "title_en": "Śodhanādigaṇasaṃgraha Adhyāya",
+ "completeness": "full",
+ "curriculum_refs": [
+  "AyUG-SA1"
+ ],
+ "sources": [
+  {
+   "name": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः १५ (rev. 70949)",
+   "url": "https://sa.wikisource.org/w/index.php?oldid=70949",
+   "role": "Sanskrit text (primary witness; Das–Emmerick transcription)"
+  },
+  {
+   "name": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt",
+   "role": "verse boundaries and cross-check witness (letter-identical to the Wikisource main text)"
+  }
+ ],
+ "editorial_notes": [
+  "Sanskrit from Sanskrit Wikisource rev. 70949; spacing-only normalisation (compound hyphens and split-sandhi gaps closed). Verse boundaries follow GRETIL (same Das–Emmerick transcription) because the Wikisource page mixes variant-reading lines into the text; every verse is checked to occur letter-for-letter in the Wikisource main text. Variant-reading lines (…v) are not shown; they stay in the saved source copy. Opening/closing prose formulae (अथातो… / इति…) are absent in this witness and are not supplied.",
+  "Verse numbers follow the Das–Emmerick edition; printed Hindi editions may number some verses differently.",
+  "Hindi अनुवाद and व्याख्या, units, importance tiers (13 important shlokas with पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box): AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. Not a classical टीका (अरुणदत्त/हेमाद्रि not yet translated). Words in [ ] are the translator's additions. Classical therapeutic statements are for academic study only, not self-treatment advice.",
+  "Drug identities in [brackets] follow common teaching usage; several are disputed (see content-review.md)."
+ ],
+ "units": [
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-01",
+   "title_hi": "शोधन द्रव्य: वमन, विरेचन, निरूह, शिरोविरेचन",
+   "range": "1–4",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.01",
+    "ashtanga.hridaya.sutra.15.02",
+    "ashtanga.hridaya.sutra.15.03",
+    "ashtanga.hridaya.sutra.15.04"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-02",
+   "title_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "range": "5–16",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.05",
+    "ashtanga.hridaya.sutra.15.06",
+    "ashtanga.hridaya.sutra.15.07",
+    "ashtanga.hridaya.sutra.15.08",
+    "ashtanga.hridaya.sutra.15.09",
+    "ashtanga.hridaya.sutra.15.10",
+    "ashtanga.hridaya.sutra.15.11",
+    "ashtanga.hridaya.sutra.15.12",
+    "ashtanga.hridaya.sutra.15.13",
+    "ashtanga.hridaya.sutra.15.14",
+    "ashtanga.hridaya.sutra.15.15",
+    "ashtanga.hridaya.sutra.15.16"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-03",
+   "title_hi": "आरग्वधादि और असनादि गण",
+   "range": "17–20",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.17",
+    "ashtanga.hridaya.sutra.15.18",
+    "ashtanga.hridaya.sutra.15.19",
+    "ashtanga.hridaya.sutra.15.20"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-04",
+   "title_hi": "वरुणादि, ऊषकादि और वीरतरादि गण",
+   "range": "21–25",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.21",
+    "ashtanga.hridaya.sutra.15.22",
+    "ashtanga.hridaya.sutra.15.23",
+    "ashtanga.hridaya.sutra.15.24",
+    "ashtanga.hridaya.sutra.15.25"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-05",
+   "title_hi": "लोध्रादि और अर्कादि गण",
+   "range": "26–29",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.26",
+    "ashtanga.hridaya.sutra.15.27",
+    "ashtanga.hridaya.sutra.15.28",
+    "ashtanga.hridaya.sutra.15.29"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-06",
+   "title_hi": "सुरसादि और मुष्ककादि गण",
+   "range": "30–32",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.30",
+    "ashtanga.hridaya.sutra.15.31",
+    "ashtanga.hridaya.sutra.15.32"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-07",
+   "title_hi": "वत्सकादि, वचादि और हरिद्रादि गण",
+   "range": "33–36",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.33",
+    "ashtanga.hridaya.sutra.15.34",
+    "ashtanga.hridaya.sutra.15.35",
+    "ashtanga.hridaya.sutra.15.36"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-08",
+   "title_hi": "प्रियङ्ग्वादि, अम्बष्ठादि और मुस्तादि गण",
+   "range": "37–40",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.37",
+    "ashtanga.hridaya.sutra.15.38",
+    "ashtanga.hridaya.sutra.15.39",
+    "ashtanga.hridaya.sutra.15.40"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-09",
+   "title_hi": "न्यग्रोधादि और एलादि गण",
+   "range": "41–44",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.41",
+    "ashtanga.hridaya.sutra.15.42",
+    "ashtanga.hridaya.sutra.15.43",
+    "ashtanga.hridaya.sutra.15.44"
+   ]
+  },
+  {
+   "unit_id": "ashtanga.hridaya.sutra.15.unit-10",
+   "title_hi": "श्यामादि गण, ३३ गण और प्रयोग-विधि",
+   "range": "45–47",
+   "verse_ids": [
+    "ashtanga.hridaya.sutra.15.45",
+    "ashtanga.hridaya.sutra.15.46",
+    "ashtanga.hridaya.sutra.15.47"
+   ]
+  }
+ ],
+ "verses": [
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.01",
+   "label": "1",
+   "kind": "verse",
+   "section_hi": "शोधन द्रव्य: वमन, विरेचन, निरूह, शिरोविरेचन",
+   "sanskrit": "मदनमधुकलम्बानिम्बबिम्बीविशालात्रपुसकुटजमूर्वादेवदालीकृमिघ्नम् । विदुलदहनचित्राः कोशवत्यौ करञ्जः कणलवणवचैलासर्षपाश्छर्दनानि ॥ १ ॥",
+   "anuvad_hi": "मदन, मधुक [यष्टीमधु], लम्बा [कटुतुम्बी], निम्ब, बिम्बी, विशाला [इन्द्रवारुणी], त्रपुस, कुटज, मूर्वा, देवदाली, कृमिघ्न [विडङ्ग], विदुल, दहन [चित्रक], चित्रा, दो कोशवती, करञ्ज, कणा [पिप्पली], लवण, वचा, एला और सर्षप — ये छर्दन [वमन-द्रव्य] हैं।",
+   "vyakhya_hi": "वमन-द्रव्य गण; मदनफल श्रेष्ठ वमन-द्रव्य माना जाता है।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १; GRETIL Das–Emmerick 15.1",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "मदन-मधुक-लम्बा-निम्ब-बिम्बी-विशाला-त्रपुस-कुटज-मूर्वा-देवदाली-कृमिघ्नम् । विदुल-दहन-चित्राः कोशवत्यौ करञ्जः कण-लवण-वच-एला-सर्षपाः छर्दनानि",
+   "anvaya_sa": "मदन-मधुक-लम्बा-निम्ब-बिम्बी-विशाला-त्रपुस-कुटज-मूर्वा-देवदाली-कृमिघ्नम्, विदुल-दहन-चित्राः, कोशवत्यौ, करञ्जः, कण-लवण-वचा-एला-सर्षपाः (च) छर्दनानि (भवन्ति)।",
+   "shabdartha": [
+    {
+     "pada": "मदन",
+     "artha_hi": "मदनफल"
+    },
+    {
+     "pada": "मधुक",
+     "artha_hi": "यष्टीमधु"
+    },
+    {
+     "pada": "विशाला",
+     "artha_hi": "इन्द्रवारुणी"
+    },
+    {
+     "pada": "कृमिघ्नम्",
+     "artha_hi": "विडङ्ग"
+    },
+    {
+     "pada": "दहन",
+     "artha_hi": "चित्रक"
+    },
+    {
+     "pada": "कोशवत्यौ",
+     "artha_hi": "दो कोशातकी"
+    },
+    {
+     "pada": "कण",
+     "artha_hi": "पिप्पली"
+    },
+    {
+     "pada": "छर्दनानि",
+     "artha_hi": "वमन कराने वाले द्रव्य"
+    }
+   ],
+   "bhavartha_hi": "मदन, मधुक, निम्ब, कुटज, वचा, पिप्पली, सर्षप आदि वमन-द्रव्य हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "शोधन गण (१–४) — वमन, विरेचन, निरूह, शिरोविरेचन — परीक्षा में अलग-अलग गिनाएँ; कम से कम ५-५ द्रव्य याद रखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 वमन-द्रव्यों में से कई (जैसे मदनफल) उत्तेजक/विषाक्त हो सकते हैं; यह गण अकादमिक अध्ययन के लिए है, स्व-प्रयोग के लिए नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.02",
+   "label": "2",
+   "kind": "verse",
+   "section_hi": "शोधन द्रव्य: वमन, विरेचन, निरूह, शिरोविरेचन",
+   "sanskrit": "निकुम्भकुम्भत्रिफलागवाक्षीस्नुक्शङ्खिनीनीलिनितिल्वकानि । शम्याककम्पिल्लकहेमदुग्धा दुग्धं च मूत्रं च विरेचनानि ॥ २ ॥",
+   "anuvad_hi": "निकुम्भ [दन्ती], कुम्भ, त्रिफला, गवाक्षी, स्नुक्, शङ्खिनी, नीलिनी, तिल्वक, शम्याक [आरग्वध], कम्पिल्लक, हेमदुग्धा [स्वर्णक्षीरी], दुग्ध और मूत्र — ये विरेचन [-द्रव्य] हैं।",
+   "vyakhya_hi": "विरेचन-द्रव्य गण; त्रिवृत् निरूह गण में (श्लोक ३) भी आती है।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २; GRETIL Das–Emmerick 15.2",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "निकुम्भ-कुम्भ-त्रिफला-गवाक्षी-स्नुक्-शङ्खिनी-नीलिनि-तिल्वकानि । शम्याक-कम्पिल्लक-हेमदुग्धाः दुग्धं च मूत्रं च विरेचनानि",
+   "anvaya_sa": "निकुम्भ-कुम्भ-त्रिफला-गवाक्षी-स्नुक्-शङ्खिनी-नीलिनी-तिल्वकानि, शम्याक-कम्पिल्लक-हेमदुग्धाः, दुग्धं मूत्रं च विरेचनानि।",
+   "shabdartha": [
+    {
+     "pada": "निकुम्भ",
+     "artha_hi": "दन्ती"
+    },
+    {
+     "pada": "त्रिफला",
+     "artha_hi": "हरीतकी-विभीतकी-आमलकी"
+    },
+    {
+     "pada": "स्नुक्",
+     "artha_hi": "स्नुही"
+    },
+    {
+     "pada": "शम्याक",
+     "artha_hi": "आरग्वध"
+    },
+    {
+     "pada": "कम्पिल्लक",
+     "artha_hi": "कम्पिल्लक"
+    },
+    {
+     "pada": "हेमदुग्धा",
+     "artha_hi": "स्वर्णक्षीरी"
+    },
+    {
+     "pada": "दुग्धं मूत्रं च",
+     "artha_hi": "दूध और (गो)मूत्र"
+    },
+    {
+     "pada": "विरेचनानि",
+     "artha_hi": "विरेचन द्रव्य"
+    }
+   ],
+   "bhavartha_hi": "दन्ती, त्रिफला, स्नुही, आरग्वध, कम्पिल्लक, स्वर्णक्षीरी, दूध और मूत्र विरेचन-द्रव्य हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "मृदु (आरग्वध, त्रिफला), मध्य और तीक्ष्ण (स्नुही, दन्ती) विरेचकों का वर्गीकरण साथ में लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 आधुनिक औषध-विज्ञान में भी जुलाब को osmotic, stimulant आदि में बाँटा जाता है; स्नुही आदि तीक्ष्ण क्षीरी द्रव्य उग्र हैं — केवल चिकित्सकीय देखरेख में।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.03",
+   "label": "3",
+   "kind": "verse",
+   "section_hi": "शोधन द्रव्य: वमन, विरेचन, निरूह, शिरोविरेचन",
+   "sanskrit": "मदनकुटजकुष्ठदेवदालीमधुकवचादशमूलदारुरास्नाः । यवमिशिकृतवेधनं कुलत्था मधु लवणं त्रिवृता निरूहणानि ॥ ३ ॥",
+   "anuvad_hi": "मदन, कुटज, कुष्ठ, देवदाली, मधुक, वचा, दशमूल, दारु [देवदारु], रास्ना, यव, मिशि, कृतवेधन, कुलत्थ, मधु, लवण और त्रिवृता — ये निरूहण [-द्रव्य] हैं।",
+   "vyakhya_hi": "निरूह (आस्थापन) वस्ति के द्रव्य — मधु, लवण, स्नेह, कल्क, क्वाथ का क्रम वस्ति-अध्याय में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३; GRETIL Das–Emmerick 15.3",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "मदन-कुटज-कुष्ठ-देवदाली-मधुक-वचा-दश-मूल-दारु-रास्नाः । यव-मिशि-कृतवेधनं कुलत्थाः मधु लवणं त्रिवृता निरूहणानि",
+   "anvaya_sa": "मदन-कुटज-कुष्ठ-देवदाली-मधुक-वचा-दशमूल-दारु-रास्नाः, यव-मिशि-कृतवेधनं, कुलत्थाः, मधु, लवणं, त्रिवृता (च) निरूहणानि।",
+   "shabdartha": [
+    {
+     "pada": "दशमूल",
+     "artha_hi": "बृहत् और लघु पञ्चमूल"
+    },
+    {
+     "pada": "दारु",
+     "artha_hi": "देवदारु"
+    },
+    {
+     "pada": "मिशि",
+     "artha_hi": "मिशि (शतपुष्पा-भेद)"
+    },
+    {
+     "pada": "कृतवेधनम्",
+     "artha_hi": "कोशातकी-भेद"
+    },
+    {
+     "pada": "कुलत्थाः",
+     "artha_hi": "कुलथी"
+    },
+    {
+     "pada": "मधु लवणम्",
+     "artha_hi": "मधु और सैन्धव"
+    },
+    {
+     "pada": "निरूहणानि",
+     "artha_hi": "निरूह वस्ति के द्रव्य"
+    }
+   ],
+   "bhavartha_hi": "मदन, कुटज, कुष्ठ, वचा, दशमूल, देवदारु, रास्ना, यव, कुलत्थ, मधु, लवण, त्रिवृत् निरूह-द्रव्य हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "निरूह में मधु-लवण-स्नेह-कल्क-क्वाथ का क्रम (अ. हृ. सू. १९/४५) — इस गण से जोड़कर लिखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 वस्ति की तुलना कभी-कभी enema से की जाती है, पर निरूह औषधीय क्वाथ-प्रधान चिकित्सा है — समतुल्य नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.04",
+   "label": "4",
+   "kind": "verse",
+   "section_hi": "शोधन द्रव्य: वमन, विरेचन, निरूह, शिरोविरेचन",
+   "sanskrit": "वेल्लापामार्गव्योषदार्वीसुराला बीजं शैरीषं बार्हतं शैग्रवं च । सारो माधूकः सैन्धवं तार्क्ष्यशैलं त्रुट्यौ पृथ्वीका शोधयन्त्युत्तमाङ्गम् ॥ ४ ॥",
+   "anuvad_hi": "वेल्ल [विडङ्ग], अपामार्ग, व्योष, दार्वी, सुराला, शिरीष, बृहती और शिग्रु के बीज, मधूक का सार, सैन्धव, तार्क्ष्यशैल [रसाञ्जन], दोनों त्रुटि [एला] और पृथ्वीका — ये उत्तमाङ्ग [सिर] का शोधन करते हैं।",
+   "vyakhya_hi": "शिरोविरेचन (नस्य) द्रव्य गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४; GRETIL Das–Emmerick 15.4",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "वेल्ल-अपामार्ग-व्योष-दार्वी-सुरालाः बीजं शैरीषं बार्हतं शैग्रवं च । सारः माधूकः सैन्धवं तार्क्ष्य-शैलं त्रुट्यौ पृथ्वीका शोधयन्ति उत्तम-अङ्गम्",
+   "anvaya_sa": "वेल्ल-अपामार्ग-व्योष-दार्वी-सुरालाः, शैरीषं बार्हतं शैग्रवं च बीजम्, माधूकः सारः, सैन्धवं, तार्क्ष्यशैलं, त्रुट्यौ, पृथ्वीका (च) उत्तमाङ्गं शोधयन्ति।",
+   "shabdartha": [
+    {
+     "pada": "वेल्ल",
+     "artha_hi": "विडङ्ग"
+    },
+    {
+     "pada": "व्योष",
+     "artha_hi": "त्रिकटु"
+    },
+    {
+     "pada": "दार्वी",
+     "artha_hi": "दारुहरिद्रा"
+    },
+    {
+     "pada": "बीजं शैरीषं बार्हतं शैग्रवम्",
+     "artha_hi": "शिरीष, बृहती, शिग्रु के बीज"
+    },
+    {
+     "pada": "तार्क्ष्यशैलम्",
+     "artha_hi": "रसाञ्जन"
+    },
+    {
+     "pada": "त्रुट्यौ",
+     "artha_hi": "छोटी-बड़ी एला"
+    },
+    {
+     "pada": "उत्तमाङ्गम्",
+     "artha_hi": "सिर"
+    }
+   ],
+   "bhavartha_hi": "विडङ्ग, अपामार्ग, त्रिकटु, शिरीष-बीज, सैन्धव, रसाञ्जन आदि सिर का शोधन (शिरोविरेचन) करते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "नासा को शिर का द्वार मानने का सिद्धान्त अ. हृ. सू. २०/१ (नस्यविधि: 'नासा हि शिरसो द्वारम्') में — शिरोविरेचन गण से जोड़ें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 नस्य की तुलना intranasal drug delivery से की जाती है; तीक्ष्ण नस्य-द्रव्य श्लेष्मकला को क्षोभ दे सकते हैं — चिकित्सकीय निर्देशन आवश्यक।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.05",
+   "label": "5",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "भद्रदारु नतं कुष्ठं दशमूलं बलाद्वयम् । वायुं वीरतरादिश्च विदार्यादिश्च नाशयेत् ॥ ५ ॥",
+   "anuvad_hi": "भद्रदारु, नत [तगर], कुष्ठ, दशमूल, दोनों बला, वीरतरादि गण और विदार्यादि गण वायु का नाश करते हैं।",
+   "vyakhya_hi": "वातशामक द्रव्य-समूह।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ५; GRETIL Das–Emmerick 15.5",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "भद्रदारु नतं कुष्ठं दश-मूलं बला-द्वयम् । वायुं वीरतर-आदिः च विदारी-आदिः च नाशयेत्",
+   "anvaya_sa": "भद्रदारु, नतं, कुष्ठं, दशमूलं, बलाद्वयं, वीरतरादिः विदार्यादिः च वायुं नाशयेत्।",
+   "shabdartha": [
+    {
+     "pada": "भद्रदारु",
+     "artha_hi": "देवदारु"
+    },
+    {
+     "pada": "नतम्",
+     "artha_hi": "तगर"
+    },
+    {
+     "pada": "बलाद्वयम्",
+     "artha_hi": "बला और अतिबला"
+    },
+    {
+     "pada": "वीरतरादिः",
+     "artha_hi": "वीरतरादि गण"
+    },
+    {
+     "pada": "विदार्यादिः",
+     "artha_hi": "विदार्यादि गण"
+    },
+    {
+     "pada": "वायुं नाशयेत्",
+     "artha_hi": "वात का नाश करे"
+    }
+   ],
+   "bhavartha_hi": "देवदारु, तगर, कुष्ठ, दशमूल, बला-द्वय, वीरतरादि और विदार्यादि गण वात-नाशक हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "दोषानुसार गण (५–७): वात — श्लोक ५, पित्त — ६, कफ — ७। तालिका बनाएँ।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 दशमूल-बला जैसे द्रव्यों का पारम्परिक उपयोग वातजन्य वेदना-शोथ में है; आधुनिक अध्ययनों में कुछ में शोथहर गुण बताए गए हैं — प्रमाण-स्तर भिन्न है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.06",
+   "label": "6",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "दूर्वानन्ता निम्बवासात्मगुप्ता गुन्द्राभीरुः शीतपाकी प्रियङ्गुः । न्यग्रोधादिः पद्मकादिः स्थिरे द्वे पद्मं वन्यं शारिवादिश्च पित्तम् ॥ ६ ॥",
+   "anuvad_hi": "दूर्वा, अनन्ता, निम्ब, वासा, आत्मगुप्ता, गुन्द्रा, अभीरु [शतावरी], शीतपाकी, प्रियङ्गु, न्यग्रोधादि, पद्मकादि, दोनों स्थिरा, पद्म, वन्य और शारिवादि — पित्त [का नाश करते हैं]।",
+   "vyakhya_hi": "पित्तशामक द्रव्य-समूह।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ६; GRETIL Das–Emmerick 15.6",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "दूर्वा-अनन्ता निम्ब-वासा-आत्मगुप्ता गुन्द्रा-अभीरुः शीतपाकी प्रियङ्गुः । न्यग्रोध-आदिः पद्मक-आदिः स्थिरे द्वे पद्मं वन्यं शारिवा-आदिः च पित्तम्",
+   "anvaya_sa": "दूर्वा, अनन्ता, निम्ब, वासा, आत्मगुप्ता, गुन्द्रा, अभीरुः, शीतपाकी, प्रियङ्गुः, न्यग्रोधादिः, पद्मकादिः, द्वे स्थिरे, पद्मं, वन्यं, शारिवादिः च पित्तं (नाशयन्ति)।",
+   "shabdartha": [
+    {
+     "pada": "अनन्ता",
+     "artha_hi": "अनन्तमूल"
+    },
+    {
+     "pada": "वासा",
+     "artha_hi": "अडूसा"
+    },
+    {
+     "pada": "आत्मगुप्ता",
+     "artha_hi": "कपिकच्छु"
+    },
+    {
+     "pada": "अभीरुः",
+     "artha_hi": "शतावरी"
+    },
+    {
+     "pada": "स्थिरे द्वे",
+     "artha_hi": "दो स्थिरा (शालपर्णी-पृश्निपर्णी)"
+    },
+    {
+     "pada": "न्यग्रोधादिः / पद्मकादिः / शारिवादिः",
+     "artha_hi": "ये तीन गण"
+    },
+    {
+     "pada": "पित्तम्",
+     "artha_hi": "पित्त (का नाश करते हैं)"
+    }
+   ],
+   "bhavartha_hi": "दूर्वा, निम्ब, वासा, शतावरी, प्रियङ्गु, न्यग्रोधादि, पद्मकादि, शारिवादि गण आदि पित्त-नाशक हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "पित्तहर गणों में न्यग्रोधादि, पद्मकादि, शारिवादि — तीनों का विवरण आगे (११, १२, ४१–४२)।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 दाह-अम्लता जैसे पित्त-लक्षणों में शीतल द्रव्यों का पारम्परिक उपयोग; यह आधुनिक निदान का स्थान नहीं लेता।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.07",
+   "label": "7",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "आरग्वधादिरर्कादिर्मुष्ककाद्योऽसनादिकः । सुरसादिः समुस्तादिर्वत्सकादिर्बलासजित् ॥ ७ ॥",
+   "anuvad_hi": "आरग्वधादि, अर्कादि, मुष्ककादि, असनादि, सुरसादि, मुस्तादि और वत्सकादि [गण] बलास [कफ] को जीतते हैं।",
+   "vyakhya_hi": "कफशामक सात गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ७; GRETIL Das–Emmerick 15.7",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "आरग्वध-आदिः अर्क-आदिः मुष्कक-आद्यः असन-आदिकः । सुरस-आदिः स-मुस्त-आदिः वत्सक-आदिः बलास-जित्",
+   "anvaya_sa": "आरग्वधादिः, अर्कादिः, मुष्ककाद्यः, असनादिकः, सुरसादिः, समुस्तादिः, वत्सकादिः (च) बलासजित्।",
+   "shabdartha": [
+    {
+     "pada": "आरग्वधादिः",
+     "artha_hi": "आरग्वधादि गण"
+    },
+    {
+     "pada": "मुष्ककाद्यः",
+     "artha_hi": "मुष्ककादि गण"
+    },
+    {
+     "pada": "असनादिकः",
+     "artha_hi": "असनादि गण"
+    },
+    {
+     "pada": "समुस्तादिः",
+     "artha_hi": "मुस्तादि गण सहित"
+    },
+    {
+     "pada": "बलासजित्",
+     "artha_hi": "कफ को जीतने वाले"
+    }
+   ],
+   "bhavartha_hi": "आरग्वधादि, अर्कादि, मुष्ककादि, असनादि, सुरसादि, मुस्तादि और वत्सकादि — ये सात गण कफ को जीतते हैं।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "कफहर सात गण का स्मरण-सूत्र बनाएँ: आ-अ-मु-अ-सु-मु-व।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 कफ-प्रधान स्थितियाँ (स्थौल्य, प्रमेह, श्वसन-कफ) में इन गणों के कुछ द्रव्यों (जैसे आरग्वध, असन, मुस्ता) पर आधुनिक शोध अभी प्रारम्भिक है — तुलना/संकेत मात्र।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.08",
+   "label": "8",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "जीवन्तीकाकोल्यौ मेदे द्वे मुद्गमाषपर्ण्यौ च । ऋषभकजीवकमधुकं चेति गणो जीवनीयाख्यः ॥ ८ ॥",
+   "anuvad_hi": "जीवन्ती, काकोली [दोनों], दोनों मेदा, मुद्गपर्णी और माषपर्णी, ऋषभक, जीवक और मधुक — यह जीवनीय नामक गण है।",
+   "vyakhya_hi": "जीवनीय गण (दस द्रव्य) — अष्टवर्ग के कई द्रव्य इसमें हैं।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ८; GRETIL Das–Emmerick 15.8",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "जीवन्ती-काकोल्यौ मेदे द्वे मुद्ग-माषपर्ण्यौ च । ऋषभक-जीवक-मधुकं च इति गणः जीवनीय-आख्यः",
+   "anvaya_sa": "जीवन्ती, काकोल्यौ, द्वे मेदे, मुद्गमाषपर्ण्यौ, ऋषभक-जीवक-मधुकं च — इति जीवनीयाख्यः गणः।",
+   "shabdartha": [
+    {
+     "pada": "काकोल्यौ",
+     "artha_hi": "काकोली और क्षीरकाकोली"
+    },
+    {
+     "pada": "मेदे द्वे",
+     "artha_hi": "मेदा और महामेदा"
+    },
+    {
+     "pada": "मुद्गमाषपर्ण्यौ",
+     "artha_hi": "मुद्गपर्णी और माषपर्णी"
+    },
+    {
+     "pada": "ऋषभक-जीवक",
+     "artha_hi": "अष्टवर्ग के दो द्रव्य"
+    },
+    {
+     "pada": "जीवनीयाख्यः",
+     "artha_hi": "जीवनीय नाम का"
+    }
+   ],
+   "bhavartha_hi": "जीवन्ती, काकोली-क्षीरकाकोली, मेदा-महामेदा, मुद्गपर्णी, माषपर्णी, ऋषभक, जीवक और मधुक — जीवनीय गण।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "समानान्तर: च. सू. ४ का जीवनीय महाकषाय (जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली, मुद्गपर्णी, माषपर्णी, जीवन्ती, मधुक — दस द्रव्य)। अष्टवर्ग (जीवक, ऋषभक, मेदा, महामेदा, काकोली, क्षीरकाकोली, ऋद्धि, वृद्धि) से तुलना करें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 अष्टवर्ग के कई द्रव्य दुर्लभ हैं और बाज़ार में प्रतिनिधि-द्रव्य बिकते हैं — श्लोक ४६ का प्रतिनिधि-सिद्धान्त यहाँ व्यावहारिक है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.09",
+   "label": "9",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "विदारिपञ्चाङ्गुलवृश्चिकालीवृश्चीवदेवाह्वयशूर्पपर्ण्यः । कण्डूकरी जीवनह्रस्वसंज्ञे द्वे पञ्चके गोपसुता त्रिपादी ॥ ९ ॥",
+   "anuvad_hi": "विदारी, पञ्चाङ्गुल [एरण्ड], वृश्चिकाली, वृश्चीव [पुनर्नवा], देवाह्वय [देवदारु], शूर्पपर्णी, कण्डूकरी [कपिकच्छु], जीवन और ह्रस्व नाम के दो पञ्चमूल, गोपसुता [सारिवा] और त्रिपादी [हंसपदी]—",
+   "vyakhya_hi": "विदार्यादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ९; GRETIL Das–Emmerick 15.9",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.10",
+   "label": "10",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "विदार्यादिरयं हृद्यो बृंहणो वातपित्तहा । शोषगुल्माङ्गमर्दोर्ध्वश्वासकासहरो गणः ॥ १० ॥",
+   "anuvad_hi": "यह विदार्यादि [गण] हृद्य, बृंहण और वात-पित्त-नाशक है; शोष, गुल्म, अङ्गमर्द, ऊर्ध्व-श्वास और कास को हरने वाला गण है।",
+   "vyakhya_hi": "विदार्यादि के कर्म: बृंहण, वात-पित्तहर।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १०; GRETIL Das–Emmerick 15.10",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.11",
+   "label": "11",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "शारिवोशीरकाश्मर्यमधूकशिशिरद्वयम् । यष्टी परूषकं हन्ति दाहपित्तास्रतृड्ज्वरान् ॥ ११ ॥",
+   "anuvad_hi": "शारिवा, उशीर, काश्मर्य, मधूक, दोनों शिशिर [चन्दन], यष्टी और परूषक — [यह शारिवादि गण] दाह, पित्त, अस्र [रक्तपित्त], तृष्णा और ज्वर को नष्ट करता है।",
+   "vyakhya_hi": "शारिवादि गण — पित्त-रक्त के दाह में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ११; GRETIL Das–Emmerick 15.11",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.12",
+   "label": "12",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "पद्मकपुण्ड्रौ वृद्धितुगर्द्ध्यः शृङ्ग्यमृता दश जीवनसंज्ञाः । स्तन्यकरा घ्नन्तीरणपित्तं प्रीणनजीवनबृंहणवृष्याः ॥ १२ ॥",
+   "anuvad_hi": "पद्मक, पुण्ड्र, वृद्धि, तुगा, ऋद्धि, शृङ्गी, अमृता और दस जीवन-संज्ञक [जीवनीय द्रव्य] — [यह पद्मकादि गण] स्तन्य बढ़ाने वाला, ईरण [वात] और पित्त का नाशक, प्रीणन, जीवन, बृंहण और वृष्य है।",
+   "vyakhya_hi": "पद्मकादि गण — स्तन्यजनन और बृंहण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १२; GRETIL Das–Emmerick 15.12",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.13",
+   "label": "13",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "परूषकं वरा द्राक्षा कट्फलं कतकात्फलम् । राजाह्वं दाडिमं शाकं तृण्मूत्रामयवातजित् ॥ १३ ॥",
+   "anuvad_hi": "परूषक, वरा [त्रिफला], द्राक्षा, कट्फल, कतक का फल, राजाह्व, दाडिम और शाक — [यह परूषकादि गण] तृष्णा, मूत्र-रोग और वात को जीतता है।",
+   "vyakhya_hi": "परूषकादि गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १३; GRETIL Das–Emmerick 15.13",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.14",
+   "label": "14",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "अञ्जनं फलिनी मांसी पद्मोत्पलरसाञ्जनम् । सैलामधुकनागाह्वं विषान्तर्दाहपित्तनुत् ॥ १४ ॥",
+   "anuvad_hi": "अञ्जन, फलिनी [प्रियङ्गु], मांसी, पद्म, उत्पल, रसाञ्जन, एला, मधुक और नागाह्व [नागकेसर] — [यह अञ्जनादि गण] विष, अन्तर्दाह और पित्त को दूर करता है।",
+   "vyakhya_hi": "अञ्जनादि गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १४; GRETIL Das–Emmerick 15.14",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.15",
+   "label": "15",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "पटोलकटुरोहिणीचन्दनं मधुस्रवगुडूचिपाठान्वितम् । निहन्ति कफपित्तकुष्ठज्वरान्विषं वमिमरोचकं कामलाम् ॥ १५ ॥",
+   "anuvad_hi": "पटोल, कटुरोहिणी, चन्दन, मधुस्रवा [मूर्वा], गुडूची और पाठा सहित — [यह पटोलादि गण] कफ-पित्त, कुष्ठ, ज्वर, विष, वमि, अरोचक और कामला को नष्ट करता है।",
+   "vyakhya_hi": "पटोलादि गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १५; GRETIL Das–Emmerick 15.15",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.16",
+   "label": "16",
+   "kind": "verse",
+   "section_hi": "दोषानुसार गण, जीवनीय, विदार्यादि आदि",
+   "sanskrit": "गुडूचीपद्मकारिष्टधानकारक्तचन्दनम् । पित्तश्लेष्मज्वरच्छर्दिदाहतृष्णाघ्नमग्निकृत् ॥ १६ ॥",
+   "anuvad_hi": "गुडूची, पद्मक, अरिष्ट [निम्ब], धानका [धान्यक] और रक्तचन्दन — [यह गुडूच्यादि गण] पित्त-श्लेष्म ज्वर, छर्दि, दाह और तृष्णा को नष्ट करता है तथा अग्नि बढ़ाता है।",
+   "vyakhya_hi": "गुडूच्यादि गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १६; GRETIL Das–Emmerick 15.16",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.17",
+   "label": "17",
+   "kind": "verse",
+   "section_hi": "आरग्वधादि और असनादि गण",
+   "sanskrit": "आरग्वधेन्द्रयवपाटलिकाकतिक्तानिम्बामृतामधुरसास्रुववृक्षपाठाः । भूनिम्बसैर्यकपटोलकरञ्जयुग्मसप्तच्छदाग्निसुषवीफलबाणघोण्टाः ॥ १७ ॥",
+   "anuvad_hi": "आरग्वध, इन्द्रयव, पाटलि, काकतिक्ता, निम्ब, अमृता, मधुरसा [मूर्वा], स्रुववृक्ष, पाठा, भूनिम्ब, सैर्यक, पटोल, दोनों करञ्ज, सप्तच्छद, अग्नि [चित्रक], सुषवी, फल [मदन], बाण और घोण्टा—",
+   "vyakhya_hi": "आरग्वधादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १७; GRETIL Das–Emmerick 15.17",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.18",
+   "label": "18",
+   "kind": "verse",
+   "section_hi": "आरग्वधादि और असनादि गण",
+   "sanskrit": "आरग्वधादिर्जयति च्छर्दिकुष्ठविषज्वरान् । कफं कण्डूं प्रमेहं च दुष्टव्रणविशोधनः ॥ १८ ॥",
+   "anuvad_hi": "आरग्वधादि [गण] छर्दि, कुष्ठ, विष, ज्वर, कफ, कण्डू और प्रमेह को जीतता है तथा दुष्ट व्रणों का शोधन करता है।",
+   "vyakhya_hi": "आरग्वधादि के कर्म।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १८; GRETIL Das–Emmerick 15.18",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "आरग्वध-आदिः जयति छर्दि-कुष्ठ-विष-ज्वरान् । कफं कण्डूं प्रमेहं च दुष्ट-व्रण-विशोधनः",
+   "anvaya_sa": "आरग्वधादिः छर्दि-कुष्ठ-विष-ज्वरान्, कफं, कण्डूं, प्रमेहं च जयति; दुष्टव्रणविशोधनः (च)।",
+   "shabdartha": [
+    {
+     "pada": "छर्दि",
+     "artha_hi": "वमन"
+    },
+    {
+     "pada": "कुष्ठ",
+     "artha_hi": "त्वचा-रोग"
+    },
+    {
+     "pada": "विष",
+     "artha_hi": "विष"
+    },
+    {
+     "pada": "कण्डूम्",
+     "artha_hi": "खुजली"
+    },
+    {
+     "pada": "प्रमेहम्",
+     "artha_hi": "प्रमेह"
+    },
+    {
+     "pada": "दुष्टव्रणविशोधनः",
+     "artha_hi": "दूषित व्रण को शुद्ध करने वाला"
+    }
+   ],
+   "bhavartha_hi": "आरग्वधादि गण छर्दि, कुष्ठ, विष, ज्वर, कफ, कण्डू, प्रमेह को जीतता है और दुष्ट व्रण का शोधन करता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "कुष्ठ-प्रमेह-व्रण — तीन मुख्य कर्म याद रखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 त्वचा-रोग और घाव-शोधन में तिक्त द्रव्यों (निम्ब, पटोल आदि) के रोगाणुरोधी गुणों पर प्रयोगशाला अध्ययन हैं; नैदानिक प्रमाण सीमित।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.19",
+   "label": "19",
+   "kind": "verse",
+   "section_hi": "आरग्वधादि और असनादि गण",
+   "sanskrit": "असनतिनिशभूर्जश्वेतवाहप्रकीर्याः खदिरकदरभण्डीशिंशिपामेषशृङ्ग्यः । त्रिहिमतलपलाशा जोङ्गकः शाकशालौ क्रमुकधवकलिङ्गच्छागकर्णाश्वकर्णाः ॥ १९ ॥",
+   "anuvad_hi": "असन, तिनिश, भूर्ज, श्वेतवाह, प्रकीर्या, खदिर, कदर, भण्डी, शिंशपा, मेषशृङ्गी, तीनों हिम [चन्दन], ताल, पलाश, जोङ्गक [अगुरु], शाक, शाल, क्रमुक, धव, कलिङ्ग, छागकर्ण और अश्वकर्ण—",
+   "vyakhya_hi": "असनादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक १९; GRETIL Das–Emmerick 15.19",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.20",
+   "label": "20",
+   "kind": "verse",
+   "section_hi": "आरग्वधादि और असनादि गण",
+   "sanskrit": "असनादिर्विजयते श्वित्रकुष्ठकफक्रिमीन् । पाण्डुरोगं प्रमेहं च मेदोदोषनिबर्हणः ॥ २० ॥",
+   "anuvad_hi": "असनादि [गण] श्वित्र, कुष्ठ, कफ, क्रिमि, पाण्डुरोग और प्रमेह को जीतता है तथा मेदोदोष का नाश करता है।",
+   "vyakhya_hi": "असनादि के कर्म — श्वित्र-कुष्ठ और मेद में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २०; GRETIL Das–Emmerick 15.20",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "असन-आदिः विजयते श्वित्र-कुष्ठ-कफ-क्रिमीन् । पाण्डु-रोगं प्रमेहं च मेदः-दोष-निबर्हणः",
+   "anvaya_sa": "असनादिः श्वित्र-कुष्ठ-कफ-क्रिमीन्, पाण्डुरोगं, प्रमेहं च विजयते; मेदोदोषनिबर्हणः (च)।",
+   "shabdartha": [
+    {
+     "pada": "असनादिः",
+     "artha_hi": "असनादि (सालसारादि) गण"
+    },
+    {
+     "pada": "श्वित्र",
+     "artha_hi": "सफ़ेद दाग"
+    },
+    {
+     "pada": "क्रिमीन्",
+     "artha_hi": "कृमि"
+    },
+    {
+     "pada": "पाण्डुरोगम्",
+     "artha_hi": "पाण्डु (रक्ताल्पता-सदृश)"
+    },
+    {
+     "pada": "मेदोदोषनिबर्हणः",
+     "artha_hi": "मेद-विकार को दूर करने वाला"
+    }
+   ],
+   "bhavartha_hi": "असनादि गण श्वित्र, कुष्ठ, कफ, कृमि, पाण्डु, प्रमेह को जीतता है और मेदोदोष दूर करता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "असन (बीजक) प्रमेह में प्रसिद्ध; गण के कर्म — श्वित्र, कुष्ठ, कफ, कृमि, पाण्डु, प्रमेह, मेदोदोष (श्लोक २०) — याद रखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 असन (Pterocarpus marsupium) पर रक्त-शर्करा घटाने के प्रभाव के अध्ययन हैं — यह शोध-संकेत है, मधुमेह-दवा का विकल्प नहीं।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.21",
+   "label": "21",
+   "kind": "verse",
+   "section_hi": "वरुणादि, ऊषकादि और वीरतरादि गण",
+   "sanskrit": "वरुणसैर्यकयुग्मशतावरीदहनमोरटबिल्वविषाणिकाः । द्विबृहतीद्विकरञ्जजयाद्वयं बहलपल्लवदर्भरुजाकराः ॥ २१ ॥",
+   "anuvad_hi": "वरुण, दोनों सैर्यक, शतावरी, दहन [चित्रक], मोरट, बिल्व, विषाणिका, दोनों बृहती, दोनों करञ्ज, दोनों जया, बहलपल्लव [शिग्रु], दर्भ और रुजाकर—",
+   "vyakhya_hi": "वरुणादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २१; GRETIL Das–Emmerick 15.21",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.22",
+   "label": "22",
+   "kind": "verse",
+   "section_hi": "वरुणादि, ऊषकादि और वीरतरादि गण",
+   "sanskrit": "वरुणादिः कफं मेदो मन्दाग्नित्वं नियच्छति । आढ्यवातं शिरःशूलं गुल्मं चान्तः सविद्रधिम् ॥ २२ ॥",
+   "anuvad_hi": "वरुणादि [गण] कफ, मेद और मन्दाग्नि को रोकता है; आढ्यवात [ऊरुस्तम्भ], शिरःशूल, गुल्म और आन्तरिक विद्रधि को भी।",
+   "vyakhya_hi": "वरुणादि के कर्म — गुल्म और अन्तर्विद्रधि में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २२; GRETIL Das–Emmerick 15.22",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "वरुण-आदिः कफं मेदः मन्द-अग्नित्वं नियच्छति । आढ्य-वातं शिरः-शूलं गुल्मं च अन्तः स-विद्रधिम्",
+   "anvaya_sa": "वरुणादिः कफं, मेदः, मन्दाग्नित्वम्, आढ्यवातं, शिरःशूलं, गुल्मं, अन्तः सविद्रधिं च नियच्छति।",
+   "shabdartha": [
+    {
+     "pada": "वरुणादिः",
+     "artha_hi": "वरुणादि गण"
+    },
+    {
+     "pada": "नियच्छति",
+     "artha_hi": "रोकता है"
+    },
+    {
+     "pada": "मन्दाग्नित्वम्",
+     "artha_hi": "अग्निमान्द्य"
+    },
+    {
+     "pada": "आढ्यवातम्",
+     "artha_hi": "ऊरुस्तम्भ"
+    },
+    {
+     "pada": "अन्तः सविद्रधिम्",
+     "artha_hi": "आन्तरिक विद्रधि सहित"
+    }
+   ],
+   "bhavartha_hi": "वरुणादि गण कफ, मेद, मन्दाग्नि, ऊरुस्तम्भ, शिरःशूल, गुल्म और अन्तर्विद्रधि को रोकता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "वरुणादि गण के कर्म — कफ, मेद, मन्दाग्नि, आढ्यवात, शिरःशूल, गुल्म, अन्तर्विद्रधि (श्लोक २२) — परीक्षा में याद रखें।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 वरुण (Crataeva nurvala) पर मूत्र-पथरी और मूत्राशय-स्वर पर प्रभाव के अध्ययन हैं — तुलना/शोध-संकेत मात्र।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.23",
+   "label": "23",
+   "kind": "verse",
+   "section_hi": "वरुणादि, ऊषकादि और वीरतरादि गण",
+   "sanskrit": "ऊषकस्तुत्थकं हिङ्गु कासीसद्वयसैन्धवम् । सशिलाजतु कृच्छ्राश्मगुल्ममेदःकफापहम् ॥ २३ ॥",
+   "anuvad_hi": "ऊषक, तुत्थक, हिङ्गु, दोनों कासीस, सैन्धव और शिलाजतु सहित — [यह ऊषकादि गण] मूत्रकृच्छ्र, अश्मरी, गुल्म, मेद और कफ को दूर करता है।",
+   "vyakhya_hi": "ऊषकादि गण — खनिज-प्रधान।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २३; GRETIL Das–Emmerick 15.23",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.24",
+   "label": "24",
+   "kind": "verse",
+   "section_hi": "वरुणादि, ऊषकादि और वीरतरादि गण",
+   "sanskrit": "वेल्लन्तरारणिकबूकवृषाश्मभेदगोकण्टकेत्कटसहाचरबाणकाशाः । वृक्षादनीनलकुशद्वयगुण्ठगुन्द्राभल्लूकमोरटकुरण्टकरम्भपार्थाः ॥ २४ ॥",
+   "anuvad_hi": "वेल्लन्तर, अरणिक, बूक, वृषा, अश्मभेद, गोकण्टक, इत्कट, सहाचर, बाण, काश, वृक्षादनी, नल, दोनों कुश, गुण्ठ, गुन्द्रा, भल्लूक, मोरट, कुरण्टक, करम्भ और पार्थ [अर्जुन]—",
+   "vyakhya_hi": "वीरतरादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २४; GRETIL Das–Emmerick 15.24",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.25",
+   "label": "25",
+   "kind": "verse",
+   "section_hi": "वरुणादि, ऊषकादि और वीरतरादि गण",
+   "sanskrit": "वर्गो वीरतराद्योऽयं हन्ति वातकृतान्गदान् । अश्मरीशर्करामूत्रकृच्छ्राघातरुजाहरः ॥ २५ ॥",
+   "anuvad_hi": "यह वीरतरादि वर्ग वातजन्य रोगों को तथा अश्मरी, शर्करा, मूत्रकृच्छ्र, मूत्राघात और पीड़ा को हरता है।",
+   "vyakhya_hi": "वीरतरादि — मूत्रवह स्रोतस् के रोगों में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २५; GRETIL Das–Emmerick 15.25",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "वर्गः वीरतर-आद्यः अयं हन्ति वात-कृतान् गदान् । अश्मरी-शर्करा-मूत्र-कृच्छ्र-आघात-रुजा-हरः",
+   "anvaya_sa": "अयं वीरतराद्यः वर्गः वातकृतान् गदान् हन्ति; अश्मरी-शर्करा-मूत्रकृच्छ्र-(मूत्र)आघात-रुजाहरः (च)।",
+   "shabdartha": [
+    {
+     "pada": "वीरतराद्यः",
+     "artha_hi": "वीरतरादि"
+    },
+    {
+     "pada": "वातकृतान् गदान्",
+     "artha_hi": "वातजन्य रोगों को"
+    },
+    {
+     "pada": "अश्मरी",
+     "artha_hi": "पथरी"
+    },
+    {
+     "pada": "शर्करा",
+     "artha_hi": "मूत्र में कंकड़/रेत"
+    },
+    {
+     "pada": "मूत्रकृच्छ्र",
+     "artha_hi": "कष्टपूर्ण मूत्र-त्याग"
+    },
+    {
+     "pada": "आघात",
+     "artha_hi": "मूत्राघात, मूत्र-रुकावट"
+    },
+    {
+     "pada": "रुजाहरः",
+     "artha_hi": "पीड़ा हरने वाला"
+    }
+   ],
+   "bhavartha_hi": "वीरतरादि वर्ग वातरोग, अश्मरी, शर्करा, मूत्रकृच्छ्र, मूत्राघात और पीड़ा को हरता है।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "मूत्रवह स्रोतस् के लिए गण: वीरतरादि (२५), ऊषकादि (२३), वरुणादि — तीनों की तुलना-तालिका बनाएँ।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 पथरी में दर्द, रुकावट या संक्रमण आपात स्थिति हो सकती है — आधुनिक इमेजिंग और यूरोलॉजिकल परामर्श आवश्यक; गण अध्ययन-सामग्री है।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.26",
+   "label": "26",
+   "kind": "verse",
+   "section_hi": "लोध्रादि और अर्कादि गण",
+   "sanskrit": "लोध्रशाबरकलोध्रपलाशा जिङ्गिनीसरलकट्फलयुक्ताः । कुत्सिताम्बकदलीगतशोकाः सैलवालुपरिपेलवमोचाः ॥ २६ ॥",
+   "anuvad_hi": "लोध्र, शाबरक लोध्र, पलाश, जिङ्गिनी, सरल, कट्फल, कुत्सिताम्ब, कदली, गतशोक [अशोक], एलवालु, परिपेलव और मोचा—",
+   "vyakhya_hi": "लोध्रादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २६; GRETIL Das–Emmerick 15.26",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.27",
+   "label": "27",
+   "kind": "verse",
+   "section_hi": "लोध्रादि और अर्कादि गण",
+   "sanskrit": "एष लोध्रादिको नाम मेदःकफहरो गणः । योनिदोषहरः स्तम्भी वर्ण्यो विषविनाशनः ॥ २७ ॥",
+   "anuvad_hi": "यह लोध्रादि नामक गण मेद-कफ-हर, योनिदोष-हर, स्तम्भी [ग्राही], वर्ण्य और विष-नाशक है।",
+   "vyakhya_hi": "लोध्रादि के कर्म — योनिदोष में विशेष।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २७; GRETIL Das–Emmerick 15.27",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.28",
+   "label": "28",
+   "kind": "verse",
+   "section_hi": "लोध्रादि और अर्कादि गण",
+   "sanskrit": "अर्कालर्कौ नागदन्ती विशल्या भार्गी रास्ना वृश्चिकाली प्रकीर्या । प्रत्यक्पुष्पी पीततैलोदकीर्या श्वेतायुग्मं तापसानां च वृक्षः ॥ २८ ॥",
+   "anuvad_hi": "अर्क, अलर्क, नागदन्ती, विशल्या, भार्गी, रास्ना, वृश्चिकाली, प्रकीर्या, प्रत्यक्पुष्पी, पीततैला, उदकीर्या, दोनों श्वेता और तापसवृक्ष [इङ्गुदी]—",
+   "vyakhya_hi": "अर्कादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २८; GRETIL Das–Emmerick 15.28",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.29",
+   "label": "29",
+   "kind": "verse",
+   "section_hi": "लोध्रादि और अर्कादि गण",
+   "sanskrit": "अयमर्कादिको वर्गः कफमेदोविषापहः । कृमिकुष्ठप्रशमनो विशेषाद्व्रणशोधनः ॥ २९ ॥",
+   "anuvad_hi": "यह अर्कादि वर्ग कफ, मेद और विष को दूर करता है, कृमि और कुष्ठ का शमन करता है, और विशेषतः व्रण-शोधन करता है।",
+   "vyakhya_hi": "अर्कादि के कर्म।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक २९; GRETIL Das–Emmerick 15.29",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.30",
+   "label": "30",
+   "kind": "verse",
+   "section_hi": "सुरसादि और मुष्ककादि गण",
+   "sanskrit": "सुरसयुगफणिज्जं कालमाला विडङ्गं खरबुसवृषकर्णीकट्फलं कासमर्दः । क्षवकसरसिभार्गीकार्मुकाः काकमाची कुलहलविषमुष्टी भूस्तृणो भूतकेशी ॥ ३० ॥",
+   "anuvad_hi": "दोनों सुरसा, फणिज्जक, कालमाला, विडङ्ग, खरबुस, वृषकर्णी, कट्फल, कासमर्द, क्षवक, सरसी, भार्गी, कार्मुक, काकमाची, कुलहल, विषमुष्टि, भूस्तृण और भूतकेशी—",
+   "vyakhya_hi": "सुरसादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३०; GRETIL Das–Emmerick 15.30",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.31",
+   "label": "31",
+   "kind": "verse",
+   "section_hi": "सुरसादि और मुष्ककादि गण",
+   "sanskrit": "सुरसादिर्गणः श्लेष्ममेदःकृमिनिषूदनः । प्रतिश्यायारुचिश्वासकासघ्नो व्रणशोधनः ॥ ३१ ॥",
+   "anuvad_hi": "सुरसादि गण श्लेष्मा, मेद और कृमि को नष्ट करता है; प्रतिश्याय, अरुचि, श्वास और कास को मिटाता है, और व्रण-शोधन करता है।",
+   "vyakhya_hi": "सुरसादि — प्रतिश्याय-कास में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३१; GRETIL Das–Emmerick 15.31",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.32",
+   "label": "32",
+   "kind": "verse",
+   "section_hi": "सुरसादि और मुष्ककादि गण",
+   "sanskrit": "मुष्ककस्नुग्वराद्वीपिपलाशधवशिंशिपाः । गुल्ममेहाश्मरीपाण्डुमेदोऽर्शःकफशुक्रजित् ॥ ३२ ॥",
+   "anuvad_hi": "मुष्कक, स्नुक्, वरा, द्वीपी [चित्रक], पलाश, धव और शिंशपा — [यह मुष्ककादि गण] गुल्म, मेह, अश्मरी, पाण्डु, मेद, अर्श, कफ और शुक्र [-दोष] को जीतता है।",
+   "vyakhya_hi": "मुष्ककादि गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३२; GRETIL Das–Emmerick 15.32",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.33",
+   "label": "33",
+   "kind": "verse",
+   "section_hi": "वत्सकादि, वचादि और हरिद्रादि गण",
+   "sanskrit": "वत्सकमूर्वाभार्गीकटुका मरीचं घुणप्रिया च गण्डीरम् । एला पाठाजाजी कट्वङ्गफलाजमोदसिद्धार्थवचाः ॥ ३३ ॥",
+   "anuvad_hi": "वत्सक, मूर्वा, भार्गी, कटुका, मरिच, घुणप्रिया [अतिविषा], गण्डीर, एला, पाठा, अजाजी, कट्वङ्ग-फल, अजमोदा, सिद्धार्थ और वचा,",
+   "vyakhya_hi": "वत्सकादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३३; GRETIL Das–Emmerick 15.33",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.34",
+   "label": "34",
+   "kind": "verse",
+   "section_hi": "वत्सकादि, वचादि और हरिद्रादि गण",
+   "sanskrit": "जीरकहिङ्गुविडङ्गं पशुगन्धा पञ्चकोलकं हन्ति । चलकफमेदःपीनसगुल्मज्वरशूलदुर्नाम्नः ॥ ३४ ॥",
+   "anuvad_hi": "जीरक, हिङ्गु, विडङ्ग, पशुगन्धा और पञ्चकोल — [यह वत्सकादि गण] चल [वात], कफ, मेद, पीनस, गुल्म, ज्वर, शूल और दुर्नाम [अर्श] को नष्ट करता है।",
+   "vyakhya_hi": "वत्सकादि के कर्म; पञ्चकोल = पिप्पली, पिप्पलीमूल, चव्य, चित्रक, नागर।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३४; GRETIL Das–Emmerick 15.34",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.35",
+   "label": "35",
+   "kind": "verse",
+   "section_hi": "वत्सकादि, वचादि और हरिद्रादि गण",
+   "sanskrit": "वचाजलददेवाह्वनागरातिविषाभयाः । हरिद्राद्वययष्ट्याह्वकलशीकुटजोद्भवाः ॥ ३५ ॥",
+   "anuvad_hi": "वचा, जलद [मुस्ता], देवाह्व, नागर, अतिविषा, अभया; [तथा] दोनों हरिद्रा, यष्ट्याह्व, कलशी [पृश्निपर्णी] और कुटज के बीज [— ये वचादि और हरिद्रादि गण हैं]।",
+   "vyakhya_hi": "वचादि और हरिद्रादि — दो गण एक श्लोक में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३५; GRETIL Das–Emmerick 15.35",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.36",
+   "label": "36",
+   "kind": "verse",
+   "section_hi": "वत्सकादि, वचादि और हरिद्रादि गण",
+   "sanskrit": "वचाहरिद्रादिगणावामातीसारनाशनौ । मेदःकफाढ्यपवनस्तन्यदोषनिबर्हणौ ॥ ३६ ॥",
+   "anuvad_hi": "वचादि और हरिद्रादि गण आमातीसार का नाश करते हैं; मेद, कफ, आढ्यपवन [ऊरुस्तम्भ] और स्तन्यदोष को दूर करते हैं।",
+   "vyakhya_hi": "आमातीसार और स्तन्यदोष में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३६; GRETIL Das–Emmerick 15.36",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.37",
+   "label": "37",
+   "kind": "verse",
+   "section_hi": "प्रियङ्ग्वादि, अम्बष्ठादि और मुस्तादि गण",
+   "sanskrit": "प्रियङ्गुपुष्पाञ्जनयुग्मपद्माः पद्माद्रजो योजनवल्ल्यनन्ता । मानद्रुमो मोचरसः समङ्गा पुन्नागशीतं मदनीयहेतुः ॥ ३७ ॥",
+   "anuvad_hi": "प्रियङ्गु, पुष्पाञ्जन, दोनों अञ्जन, पद्म, पद्म का पराग, योजनवल्ली [मञ्जिष्ठा], अनन्ता, मानद्रुम, मोचरस, समङ्गा, पुन्नाग, शीत [चन्दन] और मदनीयहेतु [धातकी] — [प्रियङ्ग्वादि]।",
+   "vyakhya_hi": "प्रियङ्ग्वादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३७; GRETIL Das–Emmerick 15.37",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.38",
+   "label": "38",
+   "kind": "verse",
+   "section_hi": "प्रियङ्ग्वादि, अम्बष्ठादि और मुस्तादि गण",
+   "sanskrit": "अम्बष्ठा मधुकं नमस्करी नन्दीवृक्षपलाशकच्छुराः । लोध्रं धातकिबिल्वपेशिके कट्वङ्गः कमलोद्भवं रजः ॥ ३८ ॥",
+   "anuvad_hi": "अम्बष्ठा, मधुक, नमस्करी [लज्जालु], नन्दीवृक्ष, पलाश, कच्छुरा, लोध्र, धातकी, बिल्वपेशिका, कट्वङ्ग और कमल से उत्पन्न रज [पराग] — [अम्बष्ठादि]।",
+   "vyakhya_hi": "अम्बष्ठादि गण के द्रव्य।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३८; GRETIL Das–Emmerick 15.38",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.39",
+   "label": "39",
+   "kind": "verse",
+   "section_hi": "प्रियङ्ग्वादि, अम्बष्ठादि और मुस्तादि गण",
+   "sanskrit": "गणौ प्रियङ्ग्वम्बष्ठादी पक्वातीसारनाशनौ । संधानीयौ हितौ पित्ते व्रणानामपि रोपणौ ॥ ३९ ॥",
+   "anuvad_hi": "प्रियङ्ग्वादि और अम्बष्ठादि — ये दोनों गण पक्वातीसार का नाश करते हैं, सन्धानीय हैं, पित्त में हितकर हैं और व्रणों का रोपण भी करते हैं।",
+   "vyakhya_hi": "आमातीसार (३६) बनाम पक्वातीसार (३९) — गणों का अन्तर याद रखें।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ३९; GRETIL Das–Emmerick 15.39",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.40",
+   "label": "40",
+   "kind": "verse",
+   "section_hi": "प्रियङ्ग्वादि, अम्बष्ठादि और मुस्तादि गण",
+   "sanskrit": "मुस्तावचाग्निद्विनिशाद्वितिक्ताभल्लातपाठात्रिफलाविषाख्याः । कुष्ठं त्रुटी हैमवती च योनिस्तन्यामयघ्ना मलपाचनाश्च ॥ ४० ॥",
+   "anuvad_hi": "मुस्ता, वचा, अग्नि, दोनों निशा, दोनों तिक्ता, भल्लातक, पाठा, त्रिफला, विषा [अतिविषा], कुष्ठ, त्रुटी और हैमवती — [यह मुस्तादि गण] योनि और स्तन्य के रोगों को नष्ट करता है और मल-पाचन करता है।",
+   "vyakhya_hi": "मुस्तादि गण।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४०; GRETIL Das–Emmerick 15.40",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.41",
+   "label": "41",
+   "kind": "verse",
+   "section_hi": "न्यग्रोधादि और एलादि गण",
+   "sanskrit": "न्यग्रोधपिप्पलसदाफललोध्रयुग्मं जम्बूद्वयार्जुनकपीतनसोमवल्काः । प्लक्षाम्रवञ्जुलपियालपलाशनन्दीकोलीकदम्बविरलामधुकं मधूकम् ॥ ४१ ॥",
+   "anuvad_hi": "न्यग्रोध, पिप्पल, सदाफल [उदुम्बर], दोनों लोध्र, दोनों जम्बू, अर्जुन, कपीतन, सोमवल्क, प्लक्ष, आम्र, वञ्जुल, पियाल, पलाश, नन्दी, कोली, कदम्ब, विरला, मधुक और मधूक—",
+   "vyakhya_hi": "न्यग्रोधादि गण के द्रव्य — क्षीरीवृक्ष और कषाय-त्वचा प्रधान।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४१; GRETIL Das–Emmerick 15.41",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.42",
+   "label": "42",
+   "kind": "verse",
+   "section_hi": "न्यग्रोधादि और एलादि गण",
+   "sanskrit": "न्यग्रोधादिर्गणो व्रण्यः संग्राही भग्नसाधनः । मेदःपित्तास्रतृड्दाहयोनिरोगनिबर्हणः ॥ ४२ ॥",
+   "anuvad_hi": "न्यग्रोधादि गण व्रण्य [व्रण के लिए हितकर], संग्राही और भग्न-साधक है; मेद, पित्त-अस्र, तृष्णा, दाह और योनिरोग का नाश करता है।",
+   "vyakhya_hi": "न्यग्रोधादि — व्रण, भग्न और योनिरोग में।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४२; GRETIL Das–Emmerick 15.42",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.43",
+   "label": "43",
+   "kind": "verse",
+   "section_hi": "न्यग्रोधादि और एलादि गण",
+   "sanskrit": "एलायुग्मतुरुष्ककुष्ठफलिनीमांसीजलध्यामकं स्पृक्काचोरकचोचपत्त्रतगरस्थौणेयजातीरसाः । शुक्तिर्व्याघ्रनखोऽमराह्वमगुरुः श्रीवासकः कुङ्कुमं चण्डागुग्गुलुदेवधूपखपुराः पुन्नागनागाह्वयम् ॥ ४३ ॥",
+   "anuvad_hi": "दोनों एला, तुरुष्क, कुष्ठ, फलिनी, मांसी, जल, ध्यामक, स्पृक्का, चोरक, चोच, पत्र, तगर, स्थौणेय, जाती-रस, शुक्ति, व्याघ्रनख, अमराह्व [देवदारु], अगुरु, श्रीवासक, कुङ्कुम, चण्डा, गुग्गुलु, देवधूप, खपुर, पुन्नाग और नागाह्व [— एलादि गण]।",
+   "vyakhya_hi": "एलादि गण — सुगन्धित द्रव्यों का समूह।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४३; GRETIL Das–Emmerick 15.43",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.44",
+   "label": "44",
+   "kind": "verse",
+   "section_hi": "न्यग्रोधादि और एलादि गण",
+   "sanskrit": "एलादिको वातकफौ विषं च विनियच्छति । वर्णप्रसादनः कण्डूपिटिकाकोठनाशनः ॥ ४४ ॥",
+   "anuvad_hi": "एलादि [गण] वात-कफ और विष को रोकता है, वर्ण को प्रसन्न करता है, और कण्डू, पिटिका व कोठ का नाश करता है।",
+   "vyakhya_hi": "एलादि — त्वचा-विकारों में बाह्य-आभ्यन्तर प्रयोग।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४४; GRETIL Das–Emmerick 15.44",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.45",
+   "label": "45",
+   "kind": "verse",
+   "section_hi": "श्यामादि गण, ३३ गण और प्रयोग-विधि",
+   "sanskrit": "श्यामादन्तीद्रवन्तीक्रमुककुटरणाशङ्खिनीचर्मसाह्वास्वर्णक्षीरीगवाक्षीशिखरिरजनकच्छिन्नरोहाकरञ्जाः । बस्तान्त्री व्याधिघातो बहलबहुरसस्तीक्ष्णवृक्षात्फलानि श्यामाद्यो हन्ति गुल्मं विषमरुचिकफौ हृद्रुजं मूत्रकृच्छ्रम् ॥ ४५ ॥",
+   "anuvad_hi": "श्यामा, दन्ती, द्रवन्ती, क्रमुक, कुटरणा, शङ्खिनी, चर्मसाह्वा, स्वर्णक्षीरी, गवाक्षी, शिखरी, रजनक, छिन्नरुहा, करञ्ज, बस्तान्त्री, व्याधिघात, बहल, बहुरस और तीक्ष्णवृक्ष के फल — [यह] श्यामादि [गण] गुल्म, विष, अरुचि, कफ, हृद्रोग और मूत्रकृच्छ्र को नष्ट करता है।",
+   "vyakhya_hi": "श्यामादि गण — विरेचक द्रव्य-प्रधान।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४५; GRETIL Das–Emmerick 15.45",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.46",
+   "label": "46",
+   "kind": "verse",
+   "section_hi": "श्यामादि गण, ३३ गण और प्रयोग-विधि",
+   "sanskrit": "त्रयस्त्रिंशदिति प्रोक्ता वर्गास्तेषु त्वलाभतः । युञ्ज्यात्तद्विधमन्यच्च द्रव्यं जह्यादयौगिकम् ॥ ४६ ॥",
+   "anuvad_hi": "इस प्रकार तैंतीस वर्ग कहे गए हैं; उनमें [किसी द्रव्य के] न मिलने पर उसी प्रकार का अन्य द्रव्य प्रयोग करें और अयौगिक [अनुपयुक्त] द्रव्य को छोड़ दें।",
+   "vyakhya_hi": "३३ गण और प्रतिनिधि-द्रव्य (substitution) का सिद्धान्त।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४६; GRETIL Das–Emmerick 15.46",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "important",
+   "padaccheda_sa": "त्रयः-त्रिंशत् इति प्रोक्ताः वर्गाः तेषु तु अलाभतः । युञ्ज्यात् तत्-विधम् अन्यत् च द्रव्यं जह्यात् अयौगिकम्",
+   "anvaya_sa": "इति त्रयस्त्रिंशत् वर्गाः प्रोक्ताः; तेषु तु अलाभतः तद्विधम् अन्यत् द्रव्यं युञ्ज्यात्, अयौगिकं च जह्यात्।",
+   "shabdartha": [
+    {
+     "pada": "त्रयस्त्रिंशत्",
+     "artha_hi": "तैंतीस"
+    },
+    {
+     "pada": "वर्गाः",
+     "artha_hi": "गण"
+    },
+    {
+     "pada": "अलाभतः",
+     "artha_hi": "न मिलने पर"
+    },
+    {
+     "pada": "तद्विधम् अन्यत्",
+     "artha_hi": "उसी गुण-कर्म का दूसरा"
+    },
+    {
+     "pada": "युञ्ज्यात्",
+     "artha_hi": "प्रयोग करे"
+    },
+    {
+     "pada": "अयौगिकम्",
+     "artha_hi": "अनुपयुक्त"
+    },
+    {
+     "pada": "जह्यात्",
+     "artha_hi": "छोड़ दे"
+    }
+   ],
+   "bhavartha_hi": "तैंतीस गण कहे गए; द्रव्य न मिलने पर समान गुण-कर्म का दूसरा द्रव्य लें और अनुपयुक्त को छोड़ दें।",
+   "tika": [
+    {
+     "commentary_id": "aaptakosha-note",
+     "label_hi": "परीक्षा-संकेत",
+     "author": "AaptaKosha editorial",
+     "text_hi": "'३३ गण' संख्या और प्रतिनिधि-द्रव्य (अभाव-प्रतिनिधि) — दोनों परीक्षा में पूछे जाते हैं।"
+    },
+    {
+     "commentary_id": "clinical",
+     "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+     "author": "AaptaKosha editorial",
+     "text_hi": "🩺 आधुनिक फार्मेसी में therapeutic substitution (समान वर्ग की दवा) का सिद्धान्त इससे तुलनीय है — तुलना मात्र।"
+    }
+   ]
+  },
+  {
+   "verse_id": "ashtanga.hridaya.sutra.15.47",
+   "label": "47",
+   "kind": "verse",
+   "section_hi": "श्यामादि गण, ३३ गण और प्रयोग-विधि",
+   "sanskrit": "एते वर्गा दोषदूष्याद्यपेक्ष्य कल्कक्वाथस्नेहलेहादियुक्ताः । पाने नस्येऽन्वासनेऽन्तर्बहिर्वा लेपाभ्यङ्गैर्घ्नन्ति रोगान्सुकृच्छ्रान् ॥ ४७ ॥",
+   "anuvad_hi": "ये वर्ग दोष, दूष्य आदि का विचार करके, कल्क, क्वाथ, स्नेह, लेह आदि रूपों में बनाकर, पान, नस्य, अन्वासन में, अन्तः या बाह्य रूप से, लेप और अभ्यङ्ग द्वारा अत्यन्त कठिन रोगों को भी नष्ट करते हैं।",
+   "vyakhya_hi": "गणों की प्रयोग-विधि: कल्पना और मार्ग दोनों दोष-दूष्य के अनुसार।",
+   "source_locator": "Sanskrit Wikisource rev. 70949, अष्टाङ्गहृदय सूत्रस्थान १५, श्लोक ४७; GRETIL Das–Emmerick 15.47",
+   "verification_status": "sanskrit_source_verified_sa_wikisource_rev70949_gretil; anuvad_ai_drafted_2026_12",
+   "tier": "unimportant"
+  }
+ ]
+}

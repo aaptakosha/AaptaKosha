@@ -1,0 +1,45 @@
+{
+  "content_id": "ashtanga.hridaya.sutra.15",
+  "created": "2026-12-09",
+  "sanskrit_source": {
+    "witness": "Sanskrit Wikisource — अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः १५ (rev. 70949)",
+    "url": "https://sa.wikisource.org/w/index.php?oldid=70949",
+    "saved_copy": "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.15.sa-wikisource.json",
+    "normalisation": "spacing only: '-' removed, gap after virama closed, virama+independent vowel rejoined as vowel sign, ' ऽ' joined; dandas spaced uniformly",
+    "verse_boundaries": {
+      "witness": "GRETIL — Vāgbhaṭa: Aṣṭāṅgahṛdayasūtra (R. P. Das & R. E. Emmerick)",
+      "saved_copy": "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.04-13-15.gretil.txt",
+      "devanagari": "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.04-13-15.verses.json",
+      "result": "every verse occurs letter-for-letter in the Wikisource main text"
+    }
+  },
+  "verse_count": 47,
+  "numbered_verses": 47,
+  "supplementary_verses": [],
+  "important_verses": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "18",
+    "20",
+    "22",
+    "25",
+    "46"
+  ],
+  "editorial_layers": {
+    "author": "AaptaKosha editorial",
+    "method": "AI-drafted from the Sanskrit, Dec 2026",
+    "status": "expert review pending",
+    "data_files": [
+      "packages/content/scripts/fixes/ah_su15_data.py"
+    ]
+  },
+  "curriculum_chapter": "ncism.y1.ayug-sa1.ah-su-15",
+  "review_log": "packages/content/review/content-review.md (AH Su 13–15 section)",
+  "build_script": "packages/content/scripts/fixes/2026-12-ah-su13-15.py"
+}

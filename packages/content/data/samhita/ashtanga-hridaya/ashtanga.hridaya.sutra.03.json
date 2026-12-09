@@ -159,6 +159,42 @@
       "vyakhya_hi": "छह ऋतुओं का क्रम और द्विमासिक विभाजन समझें; ऋतु के नाम केवल याद न करें, बल्कि मास-क्रम से जोड़ें।",
       "tika_block_ids": [
         "t01"
+      ],
+      "tier": "important",
+      "padaccheda_sa": "मासैः द्वि-संख्यैः माघ-आद्यैः क्रमात् षट् ऋतवः स्मृताः । शिशिरः अथ वसन्तः च ग्रीष्मः वर्षा-शरत्-हिमाः",
+      "anvaya_sa": "माघाद्यैः द्विसंख्यैः मासैः क्रमात् षट् ऋतवः स्मृताः — शिशिरः, वसन्तः, ग्रीष्मः, वर्षा, शरत्, हिमः च।",
+      "shabdartha": [
+        {
+          "pada": "मासैः द्विसंख्यैः",
+          "artha_hi": "दो-दो मासों से"
+        },
+        {
+          "pada": "माघाद्यैः",
+          "artha_hi": "माघ से आरम्भ करके"
+        },
+        {
+          "pada": "षडृतवः",
+          "artha_hi": "छह ऋतुएँ"
+        },
+        {
+          "pada": "हिमाः",
+          "artha_hi": "हेमन्त"
+        }
+      ],
+      "bhavartha_hi": "माघ से आरम्भ कर दो-दो मास की छह ऋतुएँ: शिशिर, वसन्त, ग्रीष्म, वर्षा, शरद्, हेमन्त।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ऋतु-मास तालिका बनाएँ (माघ-फाल्गुन = शिशिर …)।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 मौसम के साथ रोग-प्रवृत्ति (seasonal variation in infections, allergies) की आधुनिक अवधारणा से तुलना।"
+        }
       ]
     },
     {
@@ -171,6 +207,46 @@
       "vyakhya_hi": "उत्तरायण/आदानकाल में सूर्य और वायु शरीरबल के अपहरण की दिशा में काम करते हैं; इसलिए इस काल में ऋतु के अनुरूप पोषण और संरक्षण आवश्यक है।",
       "tika_block_ids": [
         "t01"
+      ],
+      "tier": "important",
+      "padaccheda_sa": "शिशिर-आद्याः त्रिभिः तैः तु विद्यात् अयनम् उत्तरम् । आदानं च तत् आदत्ते नृणां प्रतिदिनं बलम्",
+      "anvaya_sa": "शिशिराद्याः तैः त्रिभिः (ऋतुभिः) उत्तरम् अयनं विद्यात्; तत् च आदानम्, (यत्) नृणां बलं प्रतिदिनम् आदत्ते।",
+      "shabdartha": [
+        {
+          "pada": "शिशिराद्याः त्रिभिः",
+          "artha_hi": "शिशिर आदि तीन ऋतुओं से"
+        },
+        {
+          "pada": "अयनम् उत्तरम्",
+          "artha_hi": "उत्तरायण"
+        },
+        {
+          "pada": "आदानम्",
+          "artha_hi": "ग्रहण करने वाला काल"
+        },
+        {
+          "pada": "आदत्ते",
+          "artha_hi": "ले लेता है"
+        },
+        {
+          "pada": "प्रतिदिनं बलम्",
+          "artha_hi": "दिन-प्रतिदिन बल"
+        }
+      ],
+      "bhavartha_hi": "शिशिर, वसन्त, ग्रीष्म — उत्तरायण या आदानकाल, जो प्रतिदिन मनुष्यों का बल लेता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "आदान-विसर्ग तुलना-तालिका (श्लोक २–७): अयन, ऋतुएँ, प्रबल रस, बल, सूर्य-चन्द्र।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 गर्मी के बढ़ते महीनों में थकान और निर्जलीकरण की प्रवृत्ति से तुलनीय — शिक्षण-तुलना।"
+        }
       ]
     },
     {
@@ -183,7 +259,8 @@
       "vyakhya_hi": "तीक्ष्ण, उष्ण और रूक्ष सूर्य-वायु पृथ्वी के सौम्य गुणों को घटाते हैं। यही आदानकाल के रूक्ष-आग्नेय स्वभाव को समझने की कुंजी है।",
       "tika_block_ids": [
         "t20"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.04",
@@ -195,6 +272,42 @@
       "vyakhya_hi": "आदानकाल में तिक्त, कषाय और कटु रस क्रमशः प्रमुख बताए गए हैं। दक्षिणायन से इसका सम्बन्ध पाठ के काल-विभाजन को समझने में मदद करता है।",
       "tika_block_ids": [
         "t20"
+      ],
+      "tier": "important",
+      "padaccheda_sa": "तिक्तः कषायः कटुकः बलिनः अत्र रसाः क्रमात् । तस्मात् आदानम् आग्नेयम् ऋतवः दक्षिण-अयनम्",
+      "anvaya_sa": "अत्र क्रमात् तिक्तः कषायः कटुकः रसाः बलिनः; तस्मात् आदानम् आग्नेयम्; (वर्षादयः) ऋतवः दक्षिणायनम्।",
+      "shabdartha": [
+        {
+          "pada": "तिक्तः कषायः कटुकः",
+          "artha_hi": "तिक्त, कषाय, कटु"
+        },
+        {
+          "pada": "बलिनः",
+          "artha_hi": "प्रबल"
+        },
+        {
+          "pada": "आग्नेयम्",
+          "artha_hi": "अग्नि-गुण प्रधान"
+        },
+        {
+          "pada": "दक्षिणायनम्",
+          "artha_hi": "दक्षिणायन"
+        }
+      ],
+      "bhavartha_hi": "आदानकाल में क्रमशः तिक्त, कषाय, कटु रस प्रबल; इसलिए आदान आग्नेय है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "शिशिर-तिक्त, वसन्त-कषाय, ग्रीष्म-कटु; विसर्ग में वर्षा-अम्ल, शरद्-लवण, हेमन्त-मधुर (श्लोक ६)।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 मौसम के अनुसार खाद्य-उपलब्धता और स्वाद-पसन्द बदलने की बात — तुलना मात्र।"
+        }
       ]
     },
     {
@@ -207,6 +320,46 @@
       "vyakhya_hi": "विसर्गकाल में सोमप्रधान सौम्य गुण बढ़ते हैं और बल की पुनर्प्राप्ति होती है। वर्षा, शरद् और हेमन्त इसी काल में रखे गए हैं।",
       "tika_block_ids": [
         "t21"
+      ],
+      "tier": "important",
+      "padaccheda_sa": "वर्षा-आदयः विसर्गः च यत् बलं विसृजति अयम् । सौम्यत्वात् अत्र सोमः हि बलवान् हीयते रविः",
+      "anvaya_sa": "वर्षादयः (ऋतवः) विसर्गः च, यत् अयं बलं विसृजति; अत्र सौम्यत्वात् सोमः बलवान्, रविः हि हीयते।",
+      "shabdartha": [
+        {
+          "pada": "वर्षादयः",
+          "artha_hi": "वर्षा आदि तीन ऋतुएँ"
+        },
+        {
+          "pada": "विसर्गः",
+          "artha_hi": "देने वाला काल"
+        },
+        {
+          "pada": "विसृजति",
+          "artha_hi": "देता है"
+        },
+        {
+          "pada": "सोमः",
+          "artha_hi": "चन्द्रमा"
+        },
+        {
+          "pada": "हीयते रविः",
+          "artha_hi": "सूर्य क्षीण होता है"
+        }
+      ],
+      "bhavartha_hi": "वर्षा, शरद्, हेमन्त — विसर्गकाल, जो बल देता है; इसमें चन्द्र बलवान् और सूर्य क्षीण।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "विसर्ग = दक्षिणायन = सौम्य; आदान = उत्तरायण = आग्नेय — परीक्षा में यह जोड़ी।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 ठण्डे महीनों में भूख और ऊर्जा-संचय बढ़ने की प्रवृत्ति से तुलनीय — शिक्षण-तुलना।"
+        }
       ]
     },
     {
@@ -219,7 +372,8 @@
       "vyakhya_hi": "मेघ, वर्षा और शीतल वायु पृथ्वी की उष्णता शांत करते हैं; इसलिए विसर्गकाल में स्निग्ध, अम्ल, लवण और मधुर रस अपेक्षाकृत बलवान् होते हैं।",
       "tika_block_ids": [
         "t21"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.07",
@@ -231,6 +385,50 @@
       "vyakhya_hi": "ऋतु के अनुसार शरीरबल बदलता है। हेमन्त में शीत के कारण जठराग्नि प्रबल होने से पौष्टिक आहार की आवश्यकता विशेष होती है।",
       "tika_block_ids": [
         "t02"
+      ],
+      "tier": "important",
+      "padaccheda_sa": "शीते अग्र्यं वृष्टि-घर्मे अल्पं बलं मध्यं तु शेषयोः । बलिनः शीत-संरोधात् हेमन्ते प्रबलः अनलः",
+      "anvaya_sa": "शीते अग्र्यं बलं, वृष्टिघर्मे अल्पं, शेषयोः तु मध्यम्; हेमन्ते बलिनः (पुंसः) शीतसंरोधात् अनलः प्रबलः।",
+      "shabdartha": [
+        {
+          "pada": "शीते",
+          "artha_hi": "शीत ऋतु (हेमन्त-शिशिर) में"
+        },
+        {
+          "pada": "अग्र्यम्",
+          "artha_hi": "उत्तम"
+        },
+        {
+          "pada": "वृष्टिघर्मे",
+          "artha_hi": "वर्षा और ग्रीष्म में"
+        },
+        {
+          "pada": "शेषयोः",
+          "artha_hi": "शेष दो (वसन्त-शरद्) में"
+        },
+        {
+          "pada": "शीतसंरोधात्",
+          "artha_hi": "ठण्ड से (ऊष्मा) रुकने के कारण"
+        },
+        {
+          "pada": "अनलः",
+          "artha_hi": "जठराग्नि"
+        }
+      ],
+      "bhavartha_hi": "शीत में बल उत्तम, वर्षा-ग्रीष्म में अल्प, वसन्त-शरद् में मध्यम; हेमन्त में शीत-संरोध से अग्नि प्रबल।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ऋतु-बल तालिका; हेमन्त में अग्नि प्रबल होने से गुरु आहार का विधान (श्लोक ८)।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 ठण्ड में भूख और चयापचय-दर बढ़ने (thermogenesis) से तुलनीय — शिक्षण-सेतु।"
+        }
       ]
     },
     {
@@ -243,7 +441,8 @@
       "vyakhya_hi": "प्रबल अग्नि शरीरधातुओं को भी क्षीण कर सकती है यदि उसे पर्याप्त आहार न मिले। इसलिए हेमन्त में मधुर, अम्ल और लवण रसों का पोषणात्मक उपयोग बताया गया है।",
       "tika_block_ids": [
         "t02"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.09",
@@ -255,7 +454,8 @@
       "vyakhya_hi": "दीर्घ रात्रि से प्रातःकाल भूख शीघ्र लगती है। पहले आवश्यक शारीरिक कार्य और फिर उचित आहार-विहार—यह क्रम दिनचर्या की व्यावहारिक शिक्षा है।",
       "tika_block_ids": [
         "t16"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.10",
@@ -267,7 +467,8 @@
       "vyakhya_hi": "अभ्यंग, मूर्धतैल, विमर्दन और नियंत्रित व्यायाम हेमन्त में वात और रूक्षता को संतुलित रखने में सहायक माने गए हैं।",
       "tika_block_ids": [
         "t16"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.11",
@@ -279,7 +480,8 @@
       "vyakhya_hi": "स्नान के बाद कुङ्कुम और अगुरु जैसे सुगन्धित, उष्ण गुण वाले उपाय शीत ऋतु में आराम और अनुकूलन देते हैं।",
       "tika_block_ids": [
         "t17"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.12",
@@ -291,7 +493,8 @@
       "vyakhya_hi": "हेमन्त में स्निग्ध, पौष्टिक और बलवर्धक आहार—मांस-रस, धान्य तथा दूध से बने पदार्थ—प्रबल अग्नि के अनुरूप बताए गए हैं।",
       "tika_block_ids": [
         "t17"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.13",
@@ -303,7 +506,8 @@
       "vyakhya_hi": "पुराना अन्न, वसा और तैल बल तथा स्नेह बनाए रखने में उपयोगी हैं; उष्ण जल और गरम शय्या शीत से रक्षा करते हैं।",
       "tika_block_ids": [
         "t17"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.14",
@@ -315,7 +519,8 @@
       "vyakhya_hi": "उष्ण वस्त्र, सूर्य, स्वेद और पादत्राण शीत-रूक्षता से सुरक्षा देते हैं; इनका उपयोग व्यक्ति की सहनशक्ति और आवश्यकता के अनुसार होना चाहिए।",
       "tika_block_ids": [
         "t17"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.15",
@@ -327,7 +532,8 @@
       "vyakhya_hi": "शीतहर व्यवस्था में उष्ण शरीर-स्पर्श, धूप, कुङ्कुम और यौवन-संबंधी ऊष्मा का उल्लेख है; इसे ऋतु-अनुकूल उष्णता के रूप में समझना चाहिए।",
       "tika_block_ids": [
         "t18"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.16",
@@ -339,7 +545,8 @@
       "vyakhya_hi": "अंगार से तप्त या भीतर से उष्ण भवन शीत और रूक्षता के प्रभाव को रोकता है। यह आवासीय ऋतु-अनुकूलन का उदाहरण है।",
       "tika_block_ids": [
         "t18"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.17",
@@ -351,7 +558,8 @@
       "vyakhya_hi": "शिशिर में वही हेमन्तीय नियम अधिक सावधानी से अपनाने हैं, क्योंकि शीत और आदानकालजन्य रूक्षता अधिक होती है।",
       "tika_block_ids": [
         "t03"
-      ]
+      ],
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.18",
@@ -363,7 +571,47 @@
       "tika_block_ids": [
         "t04"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "कफः चितः हि शिशिरे वसन्ते अर्क-तापितः । हत्वा अग्निं कुरुते रोगान् अतः तं त्वरया जयेत्",
+      "anvaya_sa": "शिशिरे चितः कफः हि वसन्ते अर्कतापितः (सन्) अग्निं हत्वा रोगान् कुरुते; अतः तं त्वरया जयेत्।",
+      "shabdartha": [
+        {
+          "pada": "चितः",
+          "artha_hi": "संचित"
+        },
+        {
+          "pada": "शिशिरे",
+          "artha_hi": "शिशिर में"
+        },
+        {
+          "pada": "अर्कतापितः",
+          "artha_hi": "सूर्य की गर्मी से पिघला"
+        },
+        {
+          "pada": "हत्वा अग्निम्",
+          "artha_hi": "अग्नि को मन्द करके"
+        },
+        {
+          "pada": "त्वरया जयेत्",
+          "artha_hi": "शीघ्र जीते"
+        }
+      ],
+      "bhavartha_hi": "शिशिर में संचित कफ वसन्त में सूर्य-ताप से पिघलकर अग्नि मन्द करता और रोग उत्पन्न करता है; उसे शीघ्र जीतें।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "वसन्त में वमन-नस्य (श्लोक १९) — ऋतु-शोधन का उदाहरण। अ. हृ. सू. ४/३५ (शीतोद्भव दोषचय) से जोड़ें।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 वसन्त में श्वसन-एलर्जी और कफ-प्रधान लक्षण बढ़ने (pollen season) से तुलनीय — तुलना मात्र।"
+        }
+      ]
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.19",
@@ -375,7 +623,8 @@
       "tika_block_ids": [
         "t04"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.20",
@@ -387,7 +636,8 @@
       "tika_block_ids": [
         "t04"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.21",
@@ -399,7 +649,8 @@
       "tika_block_ids": [
         "t04"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.22",
@@ -411,7 +662,8 @@
       "tika_block_ids": [
         "t04"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.23",
@@ -423,7 +675,8 @@
       "tika_block_ids": [
         "t05"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.24",
@@ -435,7 +688,8 @@
       "tika_block_ids": [
         "t05"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.25",
@@ -447,7 +701,8 @@
       "tika_block_ids": [
         "t05"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.26",
@@ -459,7 +714,8 @@
       "tika_block_ids": [
         "t06"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.27",
@@ -471,7 +727,8 @@
       "tika_block_ids": [
         "t06"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.28",
@@ -483,7 +740,8 @@
       "tika_block_ids": [
         "t07"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.29",
@@ -495,7 +753,8 @@
       "tika_block_ids": [
         "t07"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.30",
@@ -507,7 +766,8 @@
       "tika_block_ids": [
         "t08"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.31",
@@ -519,7 +779,8 @@
       "tika_block_ids": [
         "t08"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.32",
@@ -531,7 +792,8 @@
       "tika_block_ids": [
         "t08"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.33",
@@ -543,7 +805,8 @@
       "tika_block_ids": [
         "t19"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.34",
@@ -555,7 +818,8 @@
       "tika_block_ids": [
         "t19"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.35",
@@ -567,7 +831,8 @@
       "tika_block_ids": [
         "t19"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.36",
@@ -579,7 +844,8 @@
       "tika_block_ids": [
         "t19"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.37",
@@ -591,7 +857,8 @@
       "tika_block_ids": [
         "t19"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.38",
@@ -603,7 +870,8 @@
       "tika_block_ids": [
         "t09"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.39",
@@ -615,7 +883,8 @@
       "tika_block_ids": [
         "t09"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.40",
@@ -627,7 +896,8 @@
       "tika_block_ids": [
         "t09"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.41",
@@ -639,7 +909,8 @@
       "tika_block_ids": [
         "t09"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.42",
@@ -651,7 +922,47 @@
       "tika_block_ids": [
         "t10"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "आदान-ग्लान-वपुषाम् अग्निः सन्नः अपि सीदति । वर्षासु दोषैः दुष्यन्ति ते अम्बु-लम्ब-अम्बुदे अम्बरे",
+      "anvaya_sa": "आदानग्लानवपुषाम् अग्निः सन्नः अपि वर्षासु (पुनः) सीदति; अम्बुलम्बाम्बुदे अम्बरे ते (दोषाः) दोषैः दुष्यन्ति।",
+      "shabdartha": [
+        {
+          "pada": "आदानग्लानवपुषाम्",
+          "artha_hi": "आदानकाल से दुर्बल शरीर वालों की"
+        },
+        {
+          "pada": "सन्नः अपि",
+          "artha_hi": "पहले से मन्द होते हुए भी"
+        },
+        {
+          "pada": "सीदति",
+          "artha_hi": "और मन्द होती है"
+        },
+        {
+          "pada": "अम्बुलम्बाम्बुदे अम्बरे",
+          "artha_hi": "जल-भरे लटकते बादलों वाले आकाश में"
+        },
+        {
+          "pada": "दुष्यन्ति",
+          "artha_hi": "दूषित होते हैं"
+        }
+      ],
+      "bhavartha_hi": "आदान से दुर्बल शरीर की मन्द अग्नि वर्षा में और मन्द होती है, और दोष परस्पर दूषित होते हैं।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "वर्षा में त्रिदोष-प्रकोप का कारण (४२–४४); इसलिए 'साधारण' विधि और अग्नि-दीपन।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 वर्षा में जल-जनित संक्रमण और पाचन-विकार बढ़ने से तुलनीय — तुलना; स्वच्छ पानी आज भी प्रमुख उपाय।"
+        }
+      ]
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.43",
@@ -663,7 +974,8 @@
       "tika_block_ids": [
         "t10"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.44",
@@ -675,7 +987,8 @@
       "tika_block_ids": [
         "t10"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.45",
@@ -687,7 +1000,8 @@
       "tika_block_ids": [
         "t22"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.46",
@@ -699,7 +1013,8 @@
       "tika_block_ids": [
         "t22"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.47",
@@ -711,7 +1026,8 @@
       "tika_block_ids": [
         "t22"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.48",
@@ -723,7 +1039,8 @@
       "tika_block_ids": [
         "t10"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.49",
@@ -735,7 +1052,51 @@
       "tika_block_ids": [
         "t11"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "वर्षा-शीत-उचित-अङ्गानां सहसा एव अर्क-रश्मिभिः । तप्तानां संचितं वृष्टौ पित्तं शरदि कुप्यति",
+      "anvaya_sa": "वर्षाशीतोचिताङ्गानां सहसा एव अर्करश्मिभिः तप्तानां (नृणां) वृष्टौ संचितं पित्तं शरदि कुप्यति।",
+      "shabdartha": [
+        {
+          "pada": "वर्षाशीतोचिताङ्गानाम्",
+          "artha_hi": "वर्षा की ठण्ड के अभ्यस्त अंगों वालों का"
+        },
+        {
+          "pada": "सहसा",
+          "artha_hi": "अचानक"
+        },
+        {
+          "pada": "अर्करश्मिभिः",
+          "artha_hi": "सूर्य-किरणों से"
+        },
+        {
+          "pada": "संचितम्",
+          "artha_hi": "संचित"
+        },
+        {
+          "pada": "वृष्टौ",
+          "artha_hi": "वर्षा में"
+        },
+        {
+          "pada": "शरदि कुप्यति",
+          "artha_hi": "शरद् में कुपित होता है"
+        }
+      ],
+      "bhavartha_hi": "वर्षा में संचित पित्त, अचानक तेज़ धूप से तप्त शरीर में, शरद् में कुपित होता है।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "शरद् में तिक्त घृत, विरेचन, रक्तमोक्षण (श्लोक ५०) — पित्त-शोधन का उदाहरण।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 शरद् (post-monsoon) में त्वचा-दाह, अम्लता और मच्छर-जनित ज्वर बढ़ने से तुलना — शिक्षण-तुलना।"
+        }
+      ]
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.50",
@@ -747,7 +1108,8 @@
       "tika_block_ids": [
         "t11"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.51",
@@ -759,7 +1121,8 @@
       "tika_block_ids": [
         "t12"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.52",
@@ -771,7 +1134,8 @@
       "tika_block_ids": [
         "t12"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.53",
@@ -783,7 +1147,8 @@
       "tika_block_ids": [
         "t12"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.54",
@@ -795,7 +1160,8 @@
       "tika_block_ids": [
         "t13"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.55",
@@ -807,7 +1173,47 @@
       "tika_block_ids": [
         "t13"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "तीक्ष्ण-मद्य-दिवा-स्वप्न-पुरः-वातान् परित्यजेत् । शीते वर्षासु च आद्यान् त्रीन् वसन्ते अन्त्यान् रसान् भजेत्",
+      "anvaya_sa": "तीक्ष्णमद्यदिवास्वप्नपुरोवातान् परित्यजेत्; शीते वर्षासु च आद्यान् त्रीन्, वसन्ते अन्त्यान् (त्रीन्) रसान् भजेत्।",
+      "shabdartha": [
+        {
+          "pada": "पुरोवातान्",
+          "artha_hi": "पूर्वी हवा"
+        },
+        {
+          "pada": "शीते",
+          "artha_hi": "हेमन्त-शिशिर में"
+        },
+        {
+          "pada": "आद्यान् त्रीन्",
+          "artha_hi": "पहले तीन — मधुर, अम्ल, लवण"
+        },
+        {
+          "pada": "अन्त्यान्",
+          "artha_hi": "अन्तिम तीन — तिक्त, कटु, कषाय"
+        },
+        {
+          "pada": "भजेत्",
+          "artha_hi": "सेवन करे"
+        }
+      ],
+      "bhavartha_hi": "शरद् में तीक्ष्ण मद्य, दिवास्वप्न, पुरोवात त्यागें; शीत और वर्षा में मधुर-अम्ल-लवण, वसन्त में तिक्त-कटु-कषाय रस लें।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ऋतु-रस सारणी (श्लोक ५५–५७) — परीक्षा में तालिका रूप में।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 मौसम के अनुसार आहार-परिवर्तन (seasonal eating) का सामान्य स्वास्थ्य-परामर्श से तुलना।"
+        }
+      ]
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.56",
@@ -819,7 +1225,8 @@
       "tika_block_ids": [
         "t14"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.57",
@@ -831,7 +1238,8 @@
       "tika_block_ids": [
         "t14"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "unimportant"
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.58",
@@ -843,7 +1251,51 @@
       "tika_block_ids": [
         "t15"
       ],
-      "verification_status": "ai_drafted_2026_12"
+      "verification_status": "ai_drafted_2026_12",
+      "tier": "important",
+      "padaccheda_sa": "ऋत्वोः अन्त्य-आदि-सप्ताहौ ऋतु-सन्धिः इति स्मृतः । तत्र पूर्वः विधिः त्याज्यः सेवनीयः अपरः क्रमात्",
+      "anvaya_sa": "ऋत्वोः अन्त्यादिसप्ताहौ ऋतुसन्धिः इति स्मृतः; तत्र पूर्वः विधिः क्रमात् त्याज्यः, अपरः (क्रमात्) सेवनीयः।",
+      "shabdartha": [
+        {
+          "pada": "ऋत्वोः",
+          "artha_hi": "दो ऋतुओं के"
+        },
+        {
+          "pada": "अन्त्यादिसप्ताहौ",
+          "artha_hi": "पहली का अन्तिम और दूसरी का पहला सप्ताह"
+        },
+        {
+          "pada": "ऋतुसन्धिः",
+          "artha_hi": "ऋतुओं का सन्धिकाल"
+        },
+        {
+          "pada": "पूर्वः विधिः",
+          "artha_hi": "पिछली ऋतु की चर्या"
+        },
+        {
+          "pada": "क्रमात्",
+          "artha_hi": "धीरे-धीरे"
+        },
+        {
+          "pada": "सेवनीयः अपरः",
+          "artha_hi": "अगली अपनानी चाहिए"
+        }
+      ],
+      "bhavartha_hi": "दो ऋतुओं के बीच के १४ दिन ऋतुसन्धि; उसमें पिछली चर्या धीरे-धीरे छोड़ें, अगली धीरे-धीरे अपनाएँ।",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha-note",
+          "label_hi": "परीक्षा-संकेत",
+          "author": "AaptaKosha editorial",
+          "text_hi": "ऋतुसन्धि की परिभाषा (७+७ दिन) — अत्यधिक पूछी जाती है। 'क्रमात्' — अचानक परिवर्तन असात्म्य रोग देता है।"
+        },
+        {
+          "commentary_id": "clinical",
+          "label_hi": "🩺 क्लिनिकल संकेत (आधुनिक तुलना)",
+          "author": "AaptaKosha editorial",
+          "text_hi": "🩺 आदतों में क्रमिक परिवर्तन (gradual acclimatisation) आधुनिक शरीर-क्रिया में भी अनुशंसित है — तुलना।"
+        }
+      ]
     },
     {
       "verse_id": "ashtanga.hridaya.sutra.03.colophon",
@@ -1524,6 +1976,7 @@
     }
   ],
   "editorial_notes": [
-    "8 Dec 2026: anuvad of verses 18–58 had drifted into a running paraphrase; re-translated verse by verse (AaptaKosha editorial, AI-drafted, expert review pending). Drifted व्याख्या for these verses removed."
+    "8 Dec 2026: anuvad of verses 18–58 had drifted into a running paraphrase; re-translated verse by verse (AaptaKosha editorial, AI-drafted, expert review pending). Drifted व्याख्या for these verses removed.",
+    "Importance tiers (Dec 2026): 10 important shlokas carry पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box; tiering by NCISM weight and PYQ frequency is an editorial judgement (AaptaKosha editorial, AI-drafted, expert review pending). Parallel references in those notes were checked against saved witnesses."
   ]
 }

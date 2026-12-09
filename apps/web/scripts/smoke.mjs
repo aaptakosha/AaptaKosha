@@ -56,6 +56,12 @@ const pages = [
   ["/samhita/ashtanga.hridaya.sutra.06", "पदच्छेद · अन्वय"],
   ["/samhita/ashtanga.hridaya.sutra.06", "एकयोनींल्लघून्"],
   ["/samhita/ashtanga.hridaya.sutra.08", "प्रयुञ्जीताहारं"],
+  // AH Sutrasthana 13–15 (Dec 2026) and tiers in Su 4
+  ["/samhita/ashtanga.hridaya.sutra.13", "वातस्योपक्रमः स्नेहः स्वेदः संशोधनं मृदु"],
+  ["/samhita/ashtanga.hridaya.sutra.13", "पदच्छेद · अन्वय"],
+  ["/samhita/ashtanga.hridaya.sutra.14", "उपक्रम्यस्य हि द्वित्वाद्द्विधैवोपक्रमो मतः"],
+  ["/samhita/ashtanga.hridaya.sutra.15", "त्रयस्त्रिंशदिति प्रोक्ता"],
+  ["/samhita/ashtanga.hridaya.sutra.04", "★ महत्त्वपूर्ण श्लोक"],
   ["/study/note.dg.bp-01-bhavaprakasha-nighantu-parichaya", "भा. प्र. नि., हरीतक्यादि वर्ग ३४"],
   ["/practice/dg.bhavaprakasha-nighantu.set-1", "भावप्रकाश"],
   // Year 1: Kriya Sharir 10–16 and Sanskrit/Itihas notes (Dec 2026)
