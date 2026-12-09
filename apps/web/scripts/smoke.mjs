@@ -7,8 +7,9 @@ const PORT = 3123;
 const base = `http://127.0.0.1:${PORT}`;
 const pages = [
   ["/", "हर दिन एक श्लोक"],
-  ["/", "निदानं पूर्वरूपाणि"],
-  ["/", "story-step"],
+  ["/", "पञ्चनिदानलक्षणम्"],
+  ["/", "how-grid"],
+  ["/", "/curriculum#year-3"],
   ["/roadmap", "Android"],
   ["/samhita", "चरक"],
   ["/samhita", "/study/note.intro.charaka-samhita"],
