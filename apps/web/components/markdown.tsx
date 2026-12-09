@@ -1,5 +1,6 @@
-import { parseMarkdown, type CalloutKind, type Span } from "@aaptakosha/core";
+import { groupSections, isShlokaGlossLine, parseMarkdown, type Block, type CalloutKind, type SectionLabel, type Span } from "@aaptakosha/core";
 import { Fragment, type ReactNode } from "react";
+import { NoteExpandAll } from "./note-expand-all";
 
 const CALLOUT_LABEL: Record<CalloutKind, { icon: string; label: string }> = {
   shloka: { icon: "ॐ", label: "श्लोक" },
@@ -33,16 +34,49 @@ function Spans({ spans }: { spans: Span[] }) {
   );
 }
 
-/** Renders a study note with the shared core Markdown parser (same output as the mobile app). */
+const LABEL_TEXT: Record<SectionLabel, string> = { must: "Must know", good: "Good to know" };
+
+function Label({ label }: { label?: SectionLabel }) {
+  return label ? <span className={`md-label md-label-${label}`}>{LABEL_TEXT[label]}</span> : null;
+}
+
+function headingTag(level: number) {
+  return (`h${Math.min(level + 1, 6)}`) as "h2";
+}
+
+/**
+ * Renders a study note with the shared core Markdown parser (same output as the mobile app).
+ * Notes with 3+ `## ` sections fold each section into a native <details> (first / "In one look" open),
+ * with an "Expand all" toggle; shorter notes render flat as before.
+ */
 export function Markdown({ source }: { source: string }) {
-  const blocks = parseMarkdown(source);
+  const layout = groupSections(parseMarkdown(source));
+  if (!layout.collapsible) return <div className="prose"><BlockList blocks={layout.head} /></div>;
   return (
     <div className="prose">
+      <BlockList blocks={layout.head} />
+      <NoteExpandAll />
+      {layout.sections.map((s, i) => {
+        const H = headingTag(s.heading.level);
+        return (
+          <details key={i} className="note-section" open={s.open}>
+            <summary><H><Spans spans={s.heading.spans} /></H><Label label={s.heading.label} /></summary>
+            <div className="note-section-body"><BlockList blocks={s.blocks} /></div>
+          </details>
+        );
+      })}
+    </div>
+  );
+}
+
+function BlockList({ blocks }: { blocks: Block[] }) {
+  return (
+    <>
       {blocks.map((b, i) => {
         switch (b.type) {
           case "heading": {
-            const H = (`h${Math.min(b.level + 1, 6)}`) as "h2";
-            return <H key={i}><Spans spans={b.spans} /></H>;
+            const H = headingTag(b.level);
+            return <H key={i}><Spans spans={b.spans} />{b.label && <> <Label label={b.label} /></>}</H>;
           }
           case "paragraph":
             return <p key={i}><Spans spans={b.spans} /></p>;
@@ -62,9 +96,10 @@ export function Markdown({ source }: { source: string }) {
                   <span className="callout-label">{meta.label}</span>
                   {b.title && <span className="callout-title"><Spans spans={b.title} /></span>}
                 </div>
-                {b.lines.map((l, j) => (
-                  <p key={j} className={shloka ? "callout-verse" : undefined} lang={shloka ? "sa" : undefined}><Spans spans={l} /></p>
-                ))}
+                {b.lines.map((l, j) => {
+                  const verse = shloka && !isShlokaGlossLine(l);
+                  return <p key={j} className={verse ? "callout-verse" : shloka ? "callout-gloss" : undefined} lang={verse ? "sa" : undefined}><Spans spans={l} /></p>;
+                })}
               </aside>
             );
           }
@@ -91,6 +126,6 @@ export function Markdown({ source }: { source: string }) {
             return <hr key={i} />;
         }
       })}
-    </div>
+    </>
   );
 }

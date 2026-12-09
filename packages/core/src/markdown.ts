@@ -7,7 +7,9 @@
  * `[!TYPE] optional title` (TYPE one of CALLOUT_KINDS, case-insensitive);
  * any other blockquote stays a plain quote. A line holding only
  * `![caption](/notes/img/<name>.svg)` is an image block (`src`, `alt` = caption);
- * the files live in apps/web/public/notes/img/ (each SVG has a PNG twin for mobile). Text is never altered — only
+ * the files live in apps/web/public/notes/img/ (each SVG has a PNG twin for mobile). A heading may end with
+ * ` · Must know` or ` · Good to know`; that tag is lifted into `label` (shown as a badge). `groupSections`
+ * folds a note into collapsible `## ` sections (see docs/NOTE_FORMAT.md). Text is never altered — only
  * split into blocks and spans (markers are removed).
  */
 
@@ -16,8 +18,11 @@ export type Span = { text: string; bold?: boolean; italic?: boolean; code?: bool
 export const CALLOUT_KINDS = ["shloka", "key", "memory", "mistake", "exam", "clinical"] as const;
 export type CalloutKind = (typeof CALLOUT_KINDS)[number];
 
+/** Study-priority tag on a heading: `## 4. गुण · Must know` → "must"; `· Good to know` → "good". */
+export type SectionLabel = "must" | "good";
+
 export type Block =
-  | { type: "heading"; level: 1 | 2 | 3 | 4 | 5 | 6; spans: Span[]; text: string }
+  | { type: "heading"; level: 1 | 2 | 3 | 4 | 5 | 6; spans: Span[]; text: string; label?: SectionLabel }
   | { type: "paragraph"; spans: Span[] }
   | { type: "list"; ordered: boolean; items: Span[][] }
   | { type: "quote"; lines: Span[][] }
@@ -95,6 +100,9 @@ function toQuoteOrCallout(raw: string[]): Block {
   return { type: "callout", kind, ...(title ? { title: parseInline(title) } : {}), lines: raw.slice(1).map(parseInline) };
 }
 
+/** Trailing ` · Must know` / ` · Good to know` on a heading (also accepts `—`, `-`, `|` as the separator). */
+const HEADING_LABEL_RE = /\s+[·•|—–-]\s+(Must know|Good to know)\s*$/i;
+
 const splitRow = (line: string) =>
   line
     .trim()
@@ -131,8 +139,11 @@ export function parseMarkdown(md: string): Block[] {
     }
     const h = /^(#{1,6})\s+(.*)$/.exec(line);
     if (h) {
-      const text = h[2]!.replace(/\s+#+\s*$/, "");
-      blocks.push({ type: "heading", level: h[1]!.length as 1, spans: parseInline(text), text });
+      const raw = h[2]!.replace(/\s+#+\s*$/, "");
+      const lm = HEADING_LABEL_RE.exec(raw);
+      const text = lm ? raw.slice(0, lm.index) : raw;
+      const label: SectionLabel | undefined = lm ? (/^must/i.test(lm[1]!) ? "must" : "good") : undefined;
+      blocks.push({ type: "heading", level: h[1]!.length as 1, spans: parseInline(text), text, ...(label ? { label } : {}) });
       i++;
       continue;
     }
@@ -192,6 +203,15 @@ export function parseMarkdown(md: string): Block[] {
   return blocks;
 }
 
+/**
+ * Inside a SHLOKA callout, verse lines are shown in the verse style; lines that open with a bold/italic label
+ * (`**पदच्छेद:**`, `**हिन्दी अनुवाद**`, `*English:*`) or a "(" are glosses and use body text.
+ */
+export function isShlokaGlossLine(spans: readonly Span[]): boolean {
+  const first = spans.find((s) => s.text.trim());
+  return !!first && (!!first.bold || !!first.italic || first.text.trimStart().startsWith("("));
+}
+
 export function spansToText(spans: readonly Span[]): string {
   return spans.map((s) => s.text).join("");
 }
@@ -223,4 +243,43 @@ export function blockToPlainText(b: Block): string {
 /** Markdown → plain text: no `#`, `**`, `==`, `>`, `[!TYPE]` or table pipes-as-syntax. */
 export function markdownToPlainText(md: string): string {
   return parseMarkdown(md).map(blockToPlainText).filter(Boolean).join("\n\n");
+}
+
+export type NoteSection = {
+  /** The `## ` heading that opens the section. */
+  heading: Extract<Block, { type: "heading" }>;
+  blocks: Block[];
+  /** Open on first render: the first section ("In one look") and any "At a glance"/"In one look" section. */
+  open: boolean;
+};
+
+/** A study note split for display: `head` (title and preamble, always shown) and its `## ` sections. */
+export type NoteLayout = { head: Block[]; sections: NoteSection[]; collapsible: boolean };
+
+const OPEN_TITLE_RE = /in one look|at a glance|एक नज़र|एक दृष्टि/i;
+
+/**
+ * Groups parsed blocks into collapsible `## ` sections. Everything before the first `## ` (the `# ` title and
+ * any preamble) stays in `head`. Notes with fewer than `minSections` sections are not collapsed
+ * (`collapsible: false`, renderers show them flat as before). Horizontal rules that only separate sections
+ * are dropped when collapsing, since each section already has its own frame.
+ */
+export function groupSections(blocks: readonly Block[], minSections = 3): NoteLayout {
+  const head: Block[] = [];
+  const sections: NoteSection[] = [];
+  for (const b of blocks) {
+    if (b.type === "heading" && b.level === 2) sections.push({ heading: b, blocks: [], open: false });
+    else if (sections.length) sections[sections.length - 1]!.blocks.push(b);
+    else head.push(b);
+  }
+  if (sections.length < minSections) return { head: [...blocks], sections: [], collapsible: false };
+  const trimHr = (list: Block[]) => {
+    while (list.length && list[list.length - 1]!.type === "hr") list.pop();
+  };
+  trimHr(head);
+  sections.forEach((s, i) => {
+    trimHr(s.blocks);
+    s.open = i === 0 || OPEN_TITLE_RE.test(s.heading.text);
+  });
+  return { head, sections, collapsible: true };
 }

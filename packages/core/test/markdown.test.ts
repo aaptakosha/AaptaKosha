@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { imageSources, markdownToPlainText, parseInline, parseMarkdown, pngTwin, spansToText, type Block } from "../src/markdown";
+import { groupSections, imageSources, isShlokaGlossLine, markdownToPlainText, parseInline, parseMarkdown, pngTwin, spansToText, type Block } from "../src/markdown";
 
 describe("markdown", () => {
   it("parses headings, lists, quotes, tables and keeps Devanagari intact", () => {
@@ -110,5 +110,38 @@ describe("markdown", () => {
     expect(markdownToPlainText(md)).toBe("T\n\nTridosha zones");
     expect(imageSources(md)).toEqual(["/notes/img/ks-03-tridosha-zones.svg", "/notes/img/b.svg"]);
     expect(pngTwin("/notes/img/b.svg")).toBe("/notes/img/b.png");
+  });
+  it("lifts a Must know / Good to know tag off a heading", () => {
+    expect(parseMarkdown("## 4. गुण · Must know")[0]).toMatchObject({ type: "heading", level: 2, text: "4. गुण", label: "must" });
+    expect(parseMarkdown("### रञ्जक — Good to know")[0]).toMatchObject({ text: "रञ्जक", label: "good" });
+    const plain = parseMarkdown("## Must know list")[0]!;
+    expect(plain).toMatchObject({ text: "Must know list" });
+    expect("label" in plain).toBe(false);
+  });
+  it("groups ## sections: title/preamble in head, first and 'In one look' open, others closed", () => {
+    const md = ["# Title", "> intro", "---", "## 1. In one look · Must know", "a", "---", "## 2. Terms", "b", "## 3. Core · Good to know", "### sub", "c"].join("\n");
+    const l = groupSections(parseMarkdown(md));
+    expect(l.collapsible).toBe(true);
+    expect(l.head.map((b) => b.type)).toEqual(["heading", "quote"]);
+    expect(l.sections.map((s) => [s.heading.text, s.heading.label, s.open])).toEqual([
+      ["1. In one look", "must", true],
+      ["2. Terms", undefined, false],
+      ["3. Core", "good", false],
+    ]);
+    expect(l.sections[0]!.blocks.map((b) => b.type)).toEqual(["paragraph"]);
+    expect(l.sections[2]!.blocks.map((b) => b.type)).toEqual(["heading", "paragraph"]);
+  });
+  it("leaves short notes flat (backwards compatible)", () => {
+    const blocks = parseMarkdown("# T\n\n## A\n\nx\n\n## B\n\ny");
+    const l = groupSections(blocks);
+    expect(l.collapsible).toBe(false);
+    expect(l.head).toEqual(blocks);
+    expect(groupSections(parseMarkdown("just text")).collapsible).toBe(false);
+  });
+  it("tells SHLOKA gloss lines from verse lines", () => {
+    expect(isShlokaGlossLine(parseInline("वायुः पित्तं कफश्चेति त्रयो दोषाः समासतः।"))).toBe(false);
+    expect(isShlokaGlossLine(parseInline("**पदच्छेद:** वायुः पित्तं"))).toBe(true);
+    expect(isShlokaGlossLine(parseInline("*English:* In brief"))).toBe(true);
+    expect(isShlokaGlossLine(parseInline("(In brief …)"))).toBe(true);
   });
 });

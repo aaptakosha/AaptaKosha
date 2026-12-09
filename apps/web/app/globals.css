@@ -367,12 +367,28 @@ th { background: var(--neem-soft); }
 .callout-label { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
 .callout-title { font-weight: 600; }
 .callout p.callout-verse { font-family: var(--font-shloka); font-size: 1.12em; line-height: 1.75; color: #3b2b12; margin: 0; }
+.callout p.callout-gloss { font-size: 0.95em; line-height: 1.6; margin-top: 4px; }
 .callout-shloka { --c: var(--haridra); --c-soft: var(--haridra-soft); --c-text: var(--haridra-text); }
 .callout-key { --c: var(--ok); --c-soft: var(--ok-soft); --c-text: #1f5a37; }
 .callout-memory { --c: var(--plum); --c-soft: var(--plum-soft); --c-text: var(--plum); }
 .callout-mistake { --c: var(--sindoor); --c-soft: var(--sindoor-soft); --c-text: #8e3423; }
 .callout-exam { --c: var(--nila); --c-soft: var(--nila-soft); --c-text: var(--nila); }
 .callout-clinical { --c: #1f8a86; --c-soft: #e2f4f3; --c-text: #146663; }
+/* study-note collapsible ## sections (<details class="note-section">) and Must know / Good to know badges */
+.note-toolbar { display: flex; justify-content: flex-end; margin: 8px 0 4px; }
+.note-expand { font-size: 0.85rem; padding: 4px 10px; }
+.note-section { border-top: 1px solid var(--line); }
+.note-section > summary { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; cursor: pointer; list-style: none; padding: 10px 0; }
+.note-section > summary::-webkit-details-marker { display: none; }
+.note-section > summary::before { content: "▸"; color: var(--neem); font-size: 0.9em; transition: transform 0.15s; }
+.note-section[open] > summary::before { transform: rotate(90deg); }
+.note-section > summary > h2, .note-section > summary > h3 { margin: 0; flex: 1 1 auto; min-width: 0; }
+.note-section > summary:focus-visible { outline: 2px solid var(--neem); outline-offset: 2px; border-radius: 4px; }
+.note-section-body { padding-bottom: 8px; }
+.md-label { display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; border-radius: 999px; padding: 2px 8px; vertical-align: middle; white-space: nowrap; }
+.md-label-must { background: var(--sindoor-soft); color: #8e3423; }
+.md-label-good { background: var(--neem-soft); color: var(--neem); }
+@media print { .note-toolbar { display: none; } }
 .terms { display: flex; flex-wrap: wrap; gap: 4px; }
 .qr { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
 .qr dt { font-weight: 700; color: var(--neem); } .qr dd { margin: 0; }

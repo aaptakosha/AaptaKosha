@@ -14,7 +14,7 @@ from pathlib import Path
 import resvg_py
 
 sys.path.insert(0, str(Path(__file__).parent))
-from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg  # noqa: E402
+from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, text_width  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[4] / "apps/web/public/notes/img"
 
@@ -395,6 +395,97 @@ def ks03_ritu():
     return s
 
 
+# ---------------------------------------------------------------- क्रियाशारीर 05 (पित्त)
+# Five पित्त types: all in red/orange shades (पित्त = red family; no blue/green/purple).
+PITTA_SHADES = [
+    ("#c0392b", "#fbe6e2", "#8e2a1f"),  # deep red
+    ("#d9534f", "#fcebea", "#9e2f2b"),  # red
+    ("#e0662f", "#fdeee6", "#a2441a"),  # red-orange
+    ("#e8871e", "#fdf1e2", "#a35c0d"),  # orange
+    ("#b2452f", "#fbe9e4", "#8e3423"),  # brick (= P["red"])
+]
+
+
+def ks05_pitta_types():
+    s = Svg(800, 800, "पित्त के पाँच भेद — five types of पित्त (अ. हृ. सू. १२/१०–१४)",
+            "Body outline with five labelled cards in red and orange shades: आलोचक in the eye, साधक in the heart, "
+            "रञ्जक in the stomach (liver–spleen per सुश्रुत), पाचक between stomach and large intestine, भ्राजक in the skin.")
+    s.header("पित्त के पाँच भेद — five types", "स्थान (site) and कर्म (action) of each · अ. हृ. सू. १२/१०–१४", color="red")
+    s.add('<g fill="#f3e9dc" stroke="#cdbba5" stroke-width="2" transform="translate(0 26)">'
+          '<circle cx="400" cy="150" r="48"/><rect x="385" y="194" width="30" height="24"/>'
+          '<path d="M330 216 Q400 206 470 216 L488 300 L478 470 Q400 490 322 470 L312 300 Z"/>'
+          '<path d="M330 220 L282 300 L262 420 L280 424 L304 320 L334 270 Z"/>'
+          '<path d="M470 220 L518 300 L538 420 L520 424 L496 320 L466 270 Z"/>'
+          '<path d="M330 466 L340 700 L380 700 L392 488 Z"/>'
+          '<path d="M470 466 L460 700 L420 700 L408 488 Z"/></g>')
+    # (name, gloss, lines, card x, card y, card h, dot x, dot y, shade)
+    cards = [
+        ("आलोचक", "the perceiver", ["स्थान: दृक् — eye", "कर्म: रूपालोचन — sees form"], 20, 128, 104, 418, 168, 0),
+        ("साधक", "the accomplisher", ["स्थान: हृदय — heart", "कर्म: बुद्धि, मेधा, अभिमान →", "achieves desired goals"], 530, 196, 124, 418, 288, 1),
+        ("रञ्जक", "the colourer", ["स्थान: आमाशय (अ. हृ.)", "यकृत्–प्लीहा (सु.)", "कर्म: रसरञ्जन — रस → रक्त"], 20, 262, 124, 385, 356, 4),
+        ("पाचक", "the digester", ["स्थान: पक्वामाशयमध्य", "कर्म: digests food, splits", "सार–किट्ट; supports other 4"], 530, 384, 124, 410, 411, 2),
+        ("भ्राजक", "the giver of shine", ["स्थान: त्वक् — skin", "कर्म: lustre, complexion;", "digests अभ्यङ्ग, लेप (सु.)"], 20, 452, 124, 352, 560, 3),
+    ]
+    for name, gloss, lines, x, y, h, dx, dy, k in cards:
+        c = PITTA_SHADES[k]
+        ex = x + 250 if x < 400 else x
+        s.line(ex, y + h / 2, dx, dy, c[0], 2.5, extra='stroke-dasharray="6 4"')
+        s.circle(dx, dy, 9, fill=c[0], stroke="#fff", sw=2.5)
+        s.rect(x, y, 250, h, fill="#fff", stroke=c[0], sw=2.5)
+        s.rect(x, y, 250, 36, fill=c[0], rx=12)
+        s.rect(x, y + 20, 250, 16, fill=c[0], rx=0)
+        head = f"{name} ({gloss})"
+        s.text(x + 14, y + 27, head, 19 if text_width(head, 19, True) <= 226 else 17, "#fff", bold=True, maxw=226)
+        for j, ln in enumerate(lines):
+            s.text(x + 14, y + 62 + j * 24, ln, 17, INK, maxw=226)
+    r = P["red"]
+    s.rect(20, 604, 760, 160, fill=r[1], stroke=r[0], sw=1.5)
+    notes = [
+        "पाचक = “head office”: it sits in the gut and gives strength (बलदान) to the other four.",
+        "पाचक has given up liquidity (त्यक्तद्रवत्व) — so it is called अनल (fire).",
+        "Prime site of पित्त (अ. हृ. सू. १२/२): नाभि — navel region.",
+        "रञ्जक site differs: आमाशय (अष्टाङ्गहृदय) vs यकृत्–प्लीहा (सुश्रुत).",
+    ]
+    for j, ln in enumerate(notes):
+        s.text(40, 638 + j * 28, ln, 18, INK, maxw=720)
+    s.text(40, 752, "Sources: अ. हृ. सू. १२/२, १२/१०–१४ · सु. सू. २१/१०", 15, MUTED, maxw=600)
+    return s
+
+
+def ks05_pitta_gunas():
+    W, H = 800, 680
+    s = Svg(W, H, "पित्त के गुण — qualities of पित्त, normal work and signs of excess",
+            "Seven गुण of पित्त (अ. हृ. सू. १/११), each in a red or orange shade, with its work in health and the signs when पित्त increases.")
+    s.header("पित्त के गुण — qualities of पित्त", "normal work and signs when पित्त increases · अ. हृ. सू. १/११", color="red")
+    rows = [
+        ("उष्ण", "hot", "body heat, digestion", "burning, heat intolerance"),
+        ("तीक्ष्ण", "sharp", "sharp hunger, quick grasp", "ulcers, anger, extra hunger"),
+        ("द्रव", "liquid", "digestive juices, sweat", "loose stools, bleeding"),
+        ("सर", "flowing", "easy passage of stool", "diarrhoea, spreading"),
+        ("सस्नेह", "slightly oily", "soft, smooth skin", "oily skin"),
+        ("लघु", "light", "lightness, alertness", "poor sleep, thinning"),
+        ("विस्र", "fleshy smell", "normal body smell", "strong body odour"),
+    ]
+    shades = [PITTA_SHADES[i % len(PITTA_SHADES)] for i in (0, 3, 1, 2, 4, 0, 3)]
+    y0 = 128
+    s.text(40, y0 + 22, "गुण (quality)", 19, INK, bold=True)
+    s.text(282, y0 + 22, "in health", 19, INK, bold=True)
+    s.text(530, y0 + 22, "when increased", 19, P["red"][2], bold=True)
+    for i, (g, en, ok, bad) in enumerate(rows):
+        c = shades[i]
+        y = y0 + 40 + i * 60
+        s.rect(30, y, 740, 50, fill="#fff", stroke=LINE, sw=1.5, rx=10)
+        s.rect(30, y, 230, 50, fill=c[0], rx=10)
+        s.text(46, y + 34, g, 24, "#fff", bold=True)
+        s.text(150, y + 33, en, 17, "#fff", maxw=104)
+        s.text(280, y + 32, ok, 17, INK, maxw=220)
+        s.text(512, y + 32, "→", 17, MUTED)
+        s.text(536, y + 32, bad, 17, P["red"][2], maxw=226)
+    s.text(40, 614, "उष्ण, तीक्ष्ण, द्रव are in all three lists (अ. हृ., च., सु.). चरक adds रस कटु–अम्ल.", 17, INK, bold=True, maxw=720)
+    s.text(40, 644, "Sources: अ. हृ. सू. १/११ · च. सू. १/६० · सु. सू. २१/११", 15, MUTED, maxw=600)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -404,6 +495,8 @@ FIGS = {
     "ks-02-srotas-overview": ks02_srotas,
     "ks-03-tridosha-zones": ks03_zones,
     "ks-03-ritu-dosha-cycle": ks03_ritu,
+    "ks-05-pitta-types": ks05_pitta_types,
+    "ks-05-pitta-gunas": ks05_pitta_gunas,
 }
 
 
