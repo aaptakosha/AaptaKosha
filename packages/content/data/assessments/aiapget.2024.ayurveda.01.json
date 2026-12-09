@@ -23,7 +23,7 @@
       "role": "publisher"
     }
   ],
-  "provenance_note": "NTA AIAPGET 2024 Ayurveda question paper, final answer key. Question text transcribed from the official paper images (English medium); answers from the NTA final answer key. Question numbers are the paper's own. Image-based, match-list and unclear questions were left out, as were questions NTA dropped. Subject tags are AaptaKosha editorial.",
+  "provenance_note": "NTA AIAPGET 2024 Ayurveda question paper, final answer key. Question text transcribed from the official paper images (English medium); answers from the NTA final answer key. Question numbers are the paper's own. Image-based, match-list and unclear questions were left out, as were questions NTA dropped. Subject tags are AaptaKosha editorial. Explanations: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.",
   "questions": [
     {
       "question_id": "aiapget.2024.ayurveda.01.q001",
@@ -49,6 +49,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "पिठरपाकवाद (heating acts on the whole compound) is the न्याय view, while the वैशेषिक school holds पीलुपाकवाद (heating acts atom by atom). So the Naiyayika is keyed.",
       "tags": [
         "Padartha Vigyan"
       ],
@@ -78,6 +79,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "दोषाणां प्रशमनम् — 'the pacifying of the दोष' — keeps the genitive (षष्ठी) case between the two words, so the compound दोषप्रशमन is a षष्ठी तत्पुरुष.",
       "tags": [
         "Sanskrit"
       ],
@@ -107,6 +109,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka lists six राजस सत्त्व types (आसुर, राक्षस, पैशाच, सार्प, प्रैत, शाकुन — च. शा. ४/३७–३९); Kashyapa adds यक्ष सत्त्व to the राजस group, so Yaksha is the extra one.",
       "tags": [
         "Kriya Sharira",
         "Kashyapa Samhita"
@@ -137,6 +140,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta calls अव्यक्त (primordial प्रकृति) the single seat of many क्षेत्रज्ञ, like the ocean for waters: “तदेकं बहूनां क्षेत्रज्ञानामधिष्ठानं समुद्र इवौदकानां भावानाम्” — सु. शा. १/३.",
       "tags": [
         "Kriya Sharira",
         "Sushruta Samhita"
@@ -168,7 +172,7 @@
         "o1",
         "o4"
       ],
-      "explanation_hi": "NTA final answer key accepts both: \"Aartava dosha\" / \"Shukra dosha\".",
+      "explanation_hi": "Sushruta describes the दोष of both शुक्र and आर्तव by the colour and pain of the vitiating factor; 'शोणितवर्णवेदनम्' (blood colour and pain) is the रक्तज type in each list (सु. शा. २). NTA's final key therefore accepts both Aartava dosha and Shukra dosha.",
       "tags": [
         "Prasuti Tantra & Stri Roga",
         "Sushruta Samhita"
@@ -199,6 +203,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "क्षिप्र मर्म (between thumb and index finger/toe) is counted among कालान्तरप्राणहर मर्म, but its very name means it kills quickly — injury causes death by आक्षेपक (convulsions) (सु. शा. ६). That is why it is keyed as the one that acts like a सद्यःप्राणहर.",
       "tags": [
         "Rachana Sharira",
         "Sushruta Samhita"
@@ -229,6 +234,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Vagbhata gives प्रतिमर्श नस्य at fixed daily times — after waking, after दिवास्वप्न, after मैथुन, after गण्डूष, after exercise, etc. (अ. हृ. सू. २०); after मद्यपान it is not prescribed, so Madyapana is keyed.",
       "tags": [
         "Panchakarma",
         "Ashtanga Hridaya"
@@ -258,6 +264,10 @@
       ],
       "correct_option_ids": [
         "o2"
+      ],
+      "explanation_hi": "“अकाले बहु चाल्पं वा भुक्तं तु विषमाशनम्” — eating too much or too little at the wrong time is विषमाशन; eating again on an undigested meal is अध्यशन (अ. हृ. सू. ८/३४).",
+      "refs": [
+        "ashtanga.hridaya.sutra.08.034"
       ],
       "tags": [
         "Swasthavritta & Yoga",
@@ -289,6 +299,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Rapid IV infusion of vancomycin releases histamine and causes flushing of the face, neck and upper body — 'red man (vancomycin flushing) syndrome'. Slowing the infusion (over ≥60 min) prevents it.",
       "tags": [
         "Modern Medicine & Pharmacology"
       ],
@@ -318,6 +329,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Statement I is false: क्लेदन, दीपन, छेदन, भेदन, तीक्ष्ण and विकासी are actions of लवण रस, not अम्ल (च. सू. २६/४३). Statement II is true: तिक्त रस is दीपन, पाचन, ज्वरघ्न, लेखन and क्रिमिघ्न (च. सू. २६/४३).",
       "tags": [
         "Dravyaguna",
         "Charaka Samhita"
@@ -348,6 +360,10 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Charaka lists शिरीषबीज among the शिरोविरेचन drugs: “शिरीषबीजं लशुनं हरिद्रे लवणद्वयम्। ज्योतिष्मतीं नागरं च दद्याच्छीर्षविरेचने” — च. सू. २/५.",
+      "refs": [
+        "charaka.sutra.02.005"
+      ],
       "tags": [
         "Panchakarma"
       ],
@@ -377,6 +393,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Mottling is uneven distribution of colour on a tablet surface (from uneven dye or drug migration). Lamination and capping are splitting of layers or the top, and picking is material sticking to the punch.",
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
@@ -406,6 +423,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Rasaratna Samuccaya (ch. 11) gives the पारद संस्कार in this order: स्वेदन, मर्दन, मूर्च्छन, उत्थापन, पातन, रोधन, नियमन, दीपन, then चारण, जारण, रञ्जन, सारण and वेध. The other options swap उत्थापन/पातन or रोधन/नियमन.",
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
@@ -435,6 +453,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Rasa Tarangini (हरताल chapter) prepares artificial हरताल by heating शङ्खविष (white arsenic) with गन्धक in the ratio 49 : 24, as keyed by NTA.",
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
@@ -464,6 +483,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "In the Rasaratna Samuccaya formula of आरोग्यवर्धिनी वटी, त्रिफला is one ingredient (two parts) and त्रिकटु is not an ingredient at all, so 'Triphala and Trikatu in equal quantity' is the false statement. Loha, Abhraka and Tamra bhasma are ingredients, and the text credits the formula to नागार्जुन.",
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
@@ -493,6 +513,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Chakradatta's सिंहनाद गुग्गुलु (आमवात chikitsa) contains गन्धक and is cooked in an iron pan; the statement that it is also called भृगु रसायन is the one NTA keys as false.",
       "tags": [
         "Rasashastra & Bhaishajya Kalpana",
         "Chakradatta"
@@ -522,6 +543,10 @@
       ],
       "correct_option_ids": [
         "o4"
+      ],
+      "explanation_hi": "Charaka puts अर्जुन in the उदर्दप्रशमन महाकषाय: “तिन्दुकप्रियालबदरखदिरकदरसप्तपर्णाश्वकर्णार्जुनासनारिमेदा इति दशेमान्युदर्दप्रशमनानि” — च. सू. ४.",
+      "refs": [
+        "charaka.sutra.04.022"
       ],
       "tags": [
         "Dravyaguna",
@@ -554,7 +579,7 @@
         "o2",
         "o3"
       ],
-      "explanation_hi": "NTA final answer key accepts both: \"Kaphaja Graghani\" / \"Shleshmana samvruta apana\".",
+      "explanation_hi": "“भिन्नामश्लेष्मसंसृष्टगुरुवर्चःप्रवर्तनम्” with “कफमेहस्य चागमः” is Charaka's sign of अपान आवृत by श्लेष्मा (च. चि. २८, आवरण). The heavy, mucoid, undigested stool also fits कफज ग्रहणी, so NTA's final key accepts both.",
       "tags": [
         "Kayachikitsa",
         "Charaka Samhita"
@@ -585,6 +610,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Statement I is true: Addison's disease appears only when about 90% of both adrenal cortices are destroyed. Statement II is false: today autoimmune adrenalitis causes most cases; tuberculosis and metastases account for a minority.",
       "tags": [
         "Kayachikitsa"
       ],
@@ -614,6 +640,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Bhavaprakasha's season-wise fish rule (मांस वर्ग, Purva Khanda) recommends नादेय (river) fish in वसन्त ऋतु, as keyed by NTA.",
       "tags": [
         "Swasthavritta & Yoga",
         "Bhavaprakasha"
@@ -644,6 +671,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "Hathayoga Pradipika 1/15: “अत्याहारः प्रयासश्च प्रजल्पो नियमग्रहः। जनसङ्गश्च लौल्यं च षड्भिर्योगो विनश्यति” — जनसङ्ग (too much company) destroys yoga. उत्साह, साहस, धैर्य and तत्त्वज्ञान are listed as aids to success (1/16).",
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -673,6 +701,7 @@
       "correct_option_ids": [
         "o4"
       ],
+      "explanation_hi": "UNICEF's Regional Office for South Asia (ROSA) is in Kathmandu, Nepal.",
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -702,6 +731,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Xerophthalmia is due to vitamin A deficiency, affects preschool children and is linked with weaning on poor diets (A, B, C). Skimmed milk lacks vitamin A and is a risk factor, not prevention (D false), and large oral doses of vitamin A are the standard prophylaxis (E false) — Park, Preventive and Social Medicine.",
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -731,6 +761,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Cl₂ + H₂O → HCl + HOCl. Hypochlorous acid (HOCl) is the main disinfectant; hypochlorite ion is far weaker. Both statements are correct (Park, water chlorination).",
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -759,6 +790,11 @@
       ],
       "correct_option_ids": [
         "o2"
+      ],
+      "explanation_hi": "Vagbhata advises honey with food in वर्षा: “व्यक्ताम्ललवणस्नेहं संशुष्कं क्षौद्रवल्लघु” (अ. हृ. सू. ३/४७). वात प्रकोप in वर्षा is also true (अ. हृ. सू. ३/४२), but honey is used for its रूक्ष, क्लेद-reducing action against the damp season, not to treat वात. So both are true but R does not explain A.",
+      "refs": [
+        "ashtanga.hridaya.sutra.03.47",
+        "ashtanga.hridaya.sutra.03.42"
       ],
       "tags": [
         "Swasthavritta & Yoga"
@@ -789,6 +825,10 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Goat milk is light because the goat drinks little water, exercises a lot and eats कटु–तिक्त fodder: “अल्पाम्बुपानव्यायामकटुतिक्ताशनैर्लघु। आजं…” — अ. हृ. सू. ५/२४. So A, C and D are correct; B is the opposite of D.",
+      "refs": [
+        "ashtanga.hridaya.sutra.05.24"
+      ],
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -818,6 +858,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "Farmer's lung is hypersensitivity pneumonitis from inhaling spores of thermophilic actinomycetes in mouldy hay — chiefly Micropolyspora faeni (now Saccharopolyspora rectivirgula).",
       "tags": [
         "Swasthavritta & Yoga"
       ],
@@ -847,6 +888,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "Cooper's (suspensory) ligaments are fibrous septa running from the deep fascia to the skin that support the breast. The other three are pelvic ligaments.",
       "tags": [
         "Rachana Sharira"
       ],
@@ -876,6 +918,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Per the NTA key, Statement I is correct: Kashyapa makes घृतपान the first line for स्तनकीलक. Statement II is not correct: Kashyapa does not bar लेहन for babies of दुष्प्रजाता mothers or babies with severe illness.",
       "tags": [
         "Kaumarabhritya",
         "Kashyapa Samhita"
@@ -906,6 +949,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Charaka: when वायु, by its रूक्ष गुण, together with vitiated शोणित (blood), destroys the foetus each time it forms, the condition is पुत्रघ्नी योनिव्यापत् (च. चि. ३०).",
       "tags": [
         "Prasuti Tantra & Stri Roga"
       ],
@@ -935,6 +979,7 @@
       "correct_option_ids": [
         "o3"
       ],
+      "explanation_hi": "Sushruta's causes of मूढगर्भ include sexual intercourse, travel by vehicle, falls, trauma, fasting, excess क्षार and रूक्ष–कटु–तिक्त food (सु. नि. ८/३). Intake of मधुर रस is not among them.",
       "tags": [
         "Prasuti Tantra & Stri Roga",
         "Sushruta Samhita"
@@ -964,6 +1009,10 @@
       ],
       "correct_option_ids": [
         "o4"
+      ],
+      "explanation_hi": "Charaka's प्रजास्थापन gana is: ऐन्द्री, ब्राह्मी, शतवीर्या, सहस्रवीर्या, अमोघा, अव्यथा, शिवा, अरिष्टा, वाट्यपुष्पी, विष्वक्सेनकान्ता (च. सू. ४). 'Durva' is not named in it, so it is keyed. Note: commentators read शतवीर्या/सहस्रवीर्या as kinds of दूर्वा, which is why this question is debated.",
+      "refs": [
+        "charaka.sutra.04.022"
       ],
       "tags": [
         "Dravyaguna",
@@ -995,6 +1044,7 @@
       "correct_option_ids": [
         "o2"
       ],
+      "explanation_hi": "The Kashyapa Samhita, the main classical text of कौमारभृत्य, describes the seats (आशय) of क्रिमि, as keyed by NTA.",
       "tags": [
         "Kaumarabhritya"
       ],
@@ -1024,6 +1074,7 @@
       "correct_option_ids": [
         "o1"
       ],
+      "explanation_hi": "A scrotal (fissured) tongue is a typical feature of Down syndrome (trisomy 21), along with macroglossia and a protruding tongue.",
       "tags": [
         "Modern Medicine & Pharmacology"
       ],

@@ -468,3 +468,28 @@ removed); it replaces the earlier short body of `note.kriya-sharir.02-tridosha`.
   (AaptaKosha editorial, AI-drafted).
 - PYQ line: AIAPGET 2024 Q46 (`aiapget.2024.ayurveda.01.q046`, वात प्रकोप in वर्षा ऋतु) — from the repo's saved paper only.
 - Clock-hour दोष timings (6–10/10–2/2–6) are flagged in the note as a modern approximation, not a classical quote.
+
+## MCQ explanations — AIAPGET, AH Su 1–3 revision, Charaka Su 2–12 revision (Dec 2026)
+
+AaptaKosha editorial, AI-drafted Dec 2026, expert review pending. 329 questions had no `explanation_hi`; each now has a 1–3
+sentence English explanation (Sanskrit terms in Devanagari, content rules) that justifies the keyed answer and cites the
+Samhita/sthana/chapter; where the verse is in the repo it is quoted and added to `refs`. No answer key was changed.
+The schema has only `explanation_hi` and no per-question review field, so keys in doubt say so inside the explanation
+("on the review list") and are listed here. Drafting tables: `scripts/fixes/2026-12-mcq-explanations-*.py`.
+
+### Keys in doubt (key kept)
+
+| question_id | keyed answer | suspected answer | reason |
+|---|---|---|---|
+| `aiapget.2024.ayurveda.01.q057` | Durva | ambiguous (Durva is arguably in the gana) | च. सू. ४ प्रजास्थापन names शतवीर्या, सहस्रवीर्या, which Chakrapani reads as white/blue दूर्वा. NTA final key kept. |
+| `aiapget.2024.ayurveda.02.q061` | Affliction of Revatigraha | Tridosha vitiated breast milk | Standard teaching explains क्षीरालसक by milk vitiated by all three दोष; check the Kashyapa passage NTA relied on. |
+| `aiapget.2024.ayurveda.02.q082` | Amla Vipaka | ambiguous (Katu also) | च. सू. २६/६१–६२: कटु विपाक "शुक्रहा", अम्ल विपाक "शुक्रनाशन" — both reduce शुक्र; the key matches the literal word. |
+| `aiapget.2024.ayurveda.02.q101` | Proximal part | Antrum / pylorus | Standard surgery texts give the distal stomach (antrum/pylorus) as the commonest site; proximal rise is a Western trend. |
+| `aiapget.2024.ayurveda.01.q044` | (A), (B) and (C) only | check statement B | B says commonest age 3–5 years; Park gives preschool / 6 months–3 years. NTA final key kept. |
+
+### AIAPGET explanations whose classical citation is not in the repo (please check the chapter/verse)
+q004 (Kashyapa राजस सत्त्व incl. यक्ष), q009 (क्षिप्र मर्म as quick-killing), q010 (प्रतिमर्श times, अ. हृ. सू. २०),
+q027 (Rasa Tarangini 49 : 24), q030 (Chakradatta सिंहनाद गुग्गुलु — which statement is false), q041 (Bhavaprakasha season fish),
+q050 (Kashyapa स्तनकीलक / लेहन), q058 (Kashyapa क्रिमि आशय), q062 (अरिकीलक), q076 (सु. चि. ४ षड्धरण), q078 (च. चि. ५ तैल पञ्चक),
+q083 (एकायाम = अर्दित, अ. हृ. नि. १५), q087 (शिरोविरेचन अतियोग list, च. सि.), q103 (पुष्पकासीस अञ्जन, अ. हृ. उ.),
+q109 (बला तैल in नासानाह, सु. उ.). Modern-science items cite standard textbooks (Park, Khurana, Harrison) by name only.
