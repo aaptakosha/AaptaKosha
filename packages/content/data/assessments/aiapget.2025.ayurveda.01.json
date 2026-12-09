@@ -28,7 +28,7 @@
       "role": "publisher"
     }
   ],
-  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 22 of the 60 questions in this part are not included yet (reasons in the provenance file: match options not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted).",
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 23 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted).",
   "paper": {
     "exam": "AIAPGET",
     "year": 2025,
@@ -73,37 +73,8 @@
       "points": 1
     },
     {
-      "question_id": "aiapget.2025.ayurveda.01.q003",
-      "prompt_hi": "Which combination (Sandhi) is in word 'Sane?",
-      "options": [
-        {
-          "option_id": "o1",
-          "text_hi": "Vriddhi"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "Yana"
-        },
-        {
-          "option_id": "o3",
-          "text_hi": "Ayadi"
-        },
-        {
-          "option_id": "o4",
-          "text_hi": "Guna"
-        }
-      ],
-      "correct_option_ids": [
-        "o1",
-        "o2"
-      ],
-      "source_question_id": "4003",
-      "source_number": 3,
-      "points": 1
-    },
-    {
       "question_id": "aiapget.2025.ayurveda.01.q004",
-      "prompt_hi": "According to Sushruta consider two statements as given below:\nStatement I : Ojasa is a Sara of Shukra.\nStatement II : 'Sandhivishlesha' is the feature of Ojakshaya.\nIn the light of the above statements, choose the most approrpriate answer from the\noptions given below :",
+      "prompt_hi": "According to Sushruta consider two statements as given below:\nStatement I : Ojasa is a Sara of Shukra.\nStatement II : 'Sandhivishlesha' is the feature of Ojakshaya.\nIn the light of the above statements, choose the most approrpriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -215,7 +186,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q012",
-      "prompt_hi": "According to Ashantga Hridaya in which of the following disease Sleep is prohibited\nduring night time?",
+      "prompt_hi": "According to Ashantga Hridaya in which of the following disease Sleep is prohibited during night time?",
       "options": [
         {
           "option_id": "o1",
@@ -272,7 +243,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q014",
-      "prompt_hi": "Given below are two statements as per Charak Samhita:\nStatement I : 'Nidrabaladihani' is mentioned as one of the lakshana of Vamana\nAtiyoga.\nStatement II : 'Nidrabalabhava' is mentioned as one of the lakshana of virechana\nAtiyoga.\nIn the light of the above statements, choose the most approrpriate answer from the\noptions given below :",
+      "prompt_hi": "Given below are two statements as per Charak Samhita:\nStatement I : 'Nidrabaladihani' is mentioned as one of the lakshana of Vamana Atiyoga.\nStatement II : 'Nidrabalabhava' is mentioned as one of the lakshana of virechana Atiyoga.\nIn the light of the above statements, choose the most approrpriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -328,7 +299,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q018",
-      "prompt_hi": "A patient comes to an OPD with complaints of Diarrhoea with indigested food particles\nand mucus. He has diagnosed with Apakwa Atisaar. Which action is required to treat the\ncondition?",
+      "prompt_hi": "A patient comes to an OPD with complaints of Diarrhoea with indigested food particles and mucus. He has diagnosed with Apakwa Atisaar. Which action is required to treat the condition?",
       "options": [
         {
           "option_id": "o1",
@@ -384,7 +355,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q020",
-      "prompt_hi": "Given below are two statements :\nStatement I : Useful part of Nagkesar to treat Raktarsha is Strikeshara (Gynacium).\nStatement II : As per Charaka, Nagkeshara is admistered along with Navneeta &\nSharkara in Raktarsha.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "prompt_hi": "Given below are two statements :\nStatement I : Useful part of Nagkesar to treat Raktarsha is Strikeshara (Gynacium).\nStatement II : As per Charaka, Nagkeshara is admistered along with Navneeta & Sharkara in Raktarsha.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -496,7 +467,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q026",
-      "prompt_hi": "According to Acharya Sharangadhara, which among the following is a synonym of\n'Drona'?",
+      "prompt_hi": "According to Acharya Sharangadhara, which among the following is a synonym of 'Drona'?",
       "options": [
         {
           "option_id": "o1",
@@ -552,7 +523,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q028",
-      "prompt_hi": "In the context of which Basti, Acharya Sharangadhara has mentioned the use of blood of\nGoat (Aja), Sheep (Bhed) and Deer (Harin)?",
+      "prompt_hi": "In the context of which Basti, Acharya Sharangadhara has mentioned the use of blood of Goat (Aja), Sheep (Bhed) and Deer (Harin)?",
       "options": [
         {
           "option_id": "o1",
@@ -608,7 +579,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q031",
-      "prompt_hi": "'Shankh Dant Venvaadi Dhaaritam' — According to Rasa Ratna Samuchchaya, this verse is\nrelated to collection (storage) of which of the following Bhasma?",
+      "prompt_hi": "'Shankh Dant Venvaadi Dhaaritam' — According to Rasa Ratna Samuchchaya, this verse is related to collection (storage) of which of the following Bhasma?",
       "options": [
         {
           "option_id": "o1",
@@ -636,7 +607,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q032",
-      "prompt_hi": "Which of the following statements related to the preparation and use of 'Anu Taila' is\nincorrect?",
+      "prompt_hi": "Which of the following statements related to the preparation and use of 'Anu Taila' is incorrect?",
       "options": [
         {
           "option_id": "o1",
@@ -776,7 +747,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q042",
-      "prompt_hi": "Given below are two statements :\nStatement I : Adhoga Raktapitta is yapya because virechana can not be\nadministered here.\nStatement II : Urdhavga Raktapitta is Sadhya, because it is treated with virechana.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "prompt_hi": "Given below are two statements :\nStatement I : Adhoga Raktapitta is yapya because virechana can not be administered here.\nStatement II : Urdhavga Raktapitta is Sadhya, because it is treated with virechana.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -804,7 +775,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q044",
-      "prompt_hi": "Which of the following is not contraindicated in spring season according to Ashtanga\nHridaya?",
+      "prompt_hi": "Which of the following is not contraindicated in spring season according to Ashtanga Hridaya?",
       "options": [
         {
           "option_id": "o1",
@@ -832,7 +803,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q045",
-      "prompt_hi": "Which of the following is not caused by suppression of Adhovata Vega according to\nAshtanga Hridaya?",
+      "prompt_hi": "Which of the following is not caused by suppression of Adhovata Vega according to Ashtanga Hridaya?",
       "options": [
         {
           "option_id": "o1",
@@ -888,7 +859,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q048",
-      "prompt_hi": "Which of the following is correct supplementary nutrition for children (6-72 months)\nthrough Integrated Mother and Child Development Services Scheme (ICDS)?",
+      "prompt_hi": "Which of the following is correct supplementary nutrition for children (6-72 months) through Integrated Mother and Child Development Services Scheme (ICDS)?",
       "options": [
         {
           "option_id": "o1",
@@ -916,7 +887,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q049",
-      "prompt_hi": "According to Acharya Sushruta, which of the following type of water is indicated for\nMadhyapaana Samudbhoota Roga?",
+      "prompt_hi": "According to Acharya Sushruta, which of the following type of water is indicated for Madhyapaana Samudbhoota Roga?",
       "options": [
         {
           "option_id": "o1",
@@ -944,7 +915,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q051",
-      "prompt_hi": "Which of the following Arista lakshana of pregnant woman is not told by Kashyapa as an\nindication for instrumental delivery of fetus?",
+      "prompt_hi": "Which of the following Arista lakshana of pregnant woman is not told by Kashyapa as an indication for instrumental delivery of fetus?",
       "options": [
         {
           "option_id": "o1",
@@ -972,7 +943,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q052",
-      "prompt_hi": "Which of the following disease is not manifest in the newborn, due to bearing down\nefforts made (Pravahana) in the absence of labour pains?",
+      "prompt_hi": "Which of the following disease is not manifest in the newborn, due to bearing down efforts made (Pravahana) in the absence of labour pains?",
       "options": [
         {
           "option_id": "o1",
@@ -1028,7 +999,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q054",
-      "prompt_hi": "According to Bhela samhita, which of the following is divided by Vayu to form\nyamala (twin) Garbha?",
+      "prompt_hi": "According to Bhela samhita, which of the following is divided by Vayu to form yamala (twin) Garbha?",
       "options": [
         {
           "option_id": "o1",
@@ -1056,7 +1027,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.01.q059",
-      "prompt_hi": "Given below are two statements :\nStatement I : According to Charaka, if the pregnant lady consumes hot pungent\ndravyas after the stabilization of fetus in 4th month, it may cause\nbleeding or discharge per vagina.\nStatement II : Accordin to Vagbhata, if the pregnant lady suffers from discharge or\nbleeding per vagina, this can lead to improper growth of fetus or\nsometimes fetus does not grow but quivers with an extended stay in\nthe uterus.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "prompt_hi": "Given below are two statements :\nStatement I : According to Charaka, if the pregnant lady consumes hot pungent dravyas after the stabilization of fetus in 4th month, it may cause bleeding or discharge per vagina.\nStatement II : Accordin to Vagbhata, if the pregnant lady suffers from discharge or bleeding per vagina, this can lead to improper growth of fetus or sometimes fetus does not grow but quivers with an extended stay in the uterus.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "aiapget.2024.ayurveda.01",
   "kind": "assessment",
-  "title_hi": "AIAPGET 2024 Ayurveda PYQ — Set 1 (Q1–60)",
+  "title_hi": "AIAPGET 2024 Ayurveda (official NTA paper) — Part 1 (Q1–60)",
   "subject_id": "AIAPGET",
   "mode": "pyq",
   "status": "published",
@@ -18,12 +18,31 @@
       "role": "answers"
     },
     {
+      "name": "AglaSem copy of the paper and final key",
+      "url": "https://admission.aglasem.com/aiapget-2024-question-paper/",
+      "role": "cross-check"
+    },
+    {
       "name": "NTA AIAPGET official site",
       "url": "https://exams.nta.ac.in/AIAPGET/",
       "role": "publisher"
     }
   ],
-  "provenance_note": "NTA AIAPGET 2024 Ayurveda question paper, final answer key. Question text transcribed from the official paper images (English medium); answers from the NTA final answer key. Question numbers are the paper's own. Image-based, match-list and unclear questions were left out, as were questions NTA dropped. Subject tags are AaptaKosha editorial.",
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 6 July 2024 (Shift 1). Question text is the English version, read from the official paper images and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 24 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), start of question not cleanly extracted, question or options not cleanly extracted).",
+  "paper": {
+    "exam": "AIAPGET",
+    "year": 2024,
+    "stream": "Ayurveda",
+    "exam_date": "2024-07-06",
+    "total_questions": 120,
+    "duration_minutes": 120,
+    "marks_correct": 4,
+    "marks_wrong": -1,
+    "part": 1,
+    "parts": 2,
+    "attribution": "Question paper published by NTA; answers from NTA final answer key",
+    "answer_key": "final"
+  },
   "questions": [
     {
       "question_id": "aiapget.2024.ayurveda.01.q001",
@@ -52,6 +71,8 @@
       "tags": [
         "Padartha Vigyan"
       ],
+      "source_question_id": "133327241",
+      "source_number": 1,
       "points": 1
     },
     {
@@ -81,6 +102,8 @@
       "tags": [
         "Sanskrit"
       ],
+      "source_question_id": "133327243",
+      "source_number": 3,
       "points": 1
     },
     {
@@ -111,6 +134,8 @@
         "Kriya Sharira",
         "Kashyapa Samhita"
       ],
+      "source_question_id": "133327244",
+      "source_number": 4,
       "points": 1
     },
     {
@@ -141,6 +166,8 @@
         "Kriya Sharira",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327247",
+      "source_number": 7,
       "points": 1
     },
     {
@@ -168,12 +195,14 @@
         "o1",
         "o4"
       ],
-      "explanation_hi": "NTA final answer key accepts both: \"Aartava dosha\" / \"Shukra dosha\".",
       "tags": [
         "Prasuti Tantra & Stri Roga",
         "Sushruta Samhita"
       ],
-      "points": 1
+      "source_question_id": "133327248",
+      "source_number": 8,
+      "points": 1,
+      "explanation_hi": "NTA final answer key accepts both: \"Aartava dosha\" / \"Shukra dosha\"."
     },
     {
       "question_id": "aiapget.2024.ayurveda.01.q009",
@@ -203,6 +232,8 @@
         "Rachana Sharira",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327249",
+      "source_number": 9,
       "points": 1
     },
     {
@@ -233,6 +264,8 @@
         "Panchakarma",
         "Ashtanga Hridaya"
       ],
+      "source_question_id": "133327250",
+      "source_number": 10,
       "points": 1
     },
     {
@@ -263,6 +296,8 @@
         "Swasthavritta & Yoga",
         "Ashtanga Hridaya"
       ],
+      "source_question_id": "133327251",
+      "source_number": 11,
       "points": 1
     },
     {
@@ -292,6 +327,8 @@
       "tags": [
         "Modern Medicine & Pharmacology"
       ],
+      "source_question_id": "133327253",
+      "source_number": 13,
       "points": 1
     },
     {
@@ -322,6 +359,8 @@
         "Dravyaguna",
         "Charaka Samhita"
       ],
+      "source_question_id": "133327256",
+      "source_number": 16,
       "points": 1
     },
     {
@@ -351,6 +390,64 @@
       "tags": [
         "Panchakarma"
       ],
+      "source_question_id": "133327258",
+      "source_number": 18,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.01.q022",
+      "prompt_hi": "Statement I : Adepocere change is the modified condition of decomposition in the dead body.\nStatement II: There is hydrolysis and hydrogenation of fatty acid in the presence of water in adepocere change.\nIn the light of the above statements, choose the correct answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are true"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are false"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is true but Statement II is false"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is false but Statement II is true"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "133327262",
+      "source_number": 22,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.01.q024",
+      "prompt_hi": "In the preparation of Asava-Arista, wherever the quantity of Jaggery, Honey and Prakshepa is not mentioned, then which is the correct quantity of these in respect to churna for 1 Drona Drava (Medicated liquids, Swaraga, Kwatha, etc)?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Jaggery-1.5 Tula, Honey-1/2 Tula and Prakshep-1/10th Tula"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Jaggery-1 Tula, Honey-1/2 Tula and Prakshep-1/10th Tula"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Jaggery-2 Tula, Honey-1/4th Tula and Prakshep-1/10th Tula"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Jaggery-1 Tula, Honey-1 Tula and Prakshep-1/100th Drona"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "133327264",
+      "source_number": 24,
       "points": 1
     },
     {
@@ -380,6 +477,8 @@
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
+      "source_question_id": "133327265",
+      "source_number": 25,
       "points": 1
     },
     {
@@ -409,6 +508,8 @@
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
+      "source_question_id": "133327266",
+      "source_number": 26,
       "points": 1
     },
     {
@@ -438,6 +539,8 @@
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
+      "source_question_id": "133327267",
+      "source_number": 27,
       "points": 1
     },
     {
@@ -467,6 +570,8 @@
       "tags": [
         "Rasashastra & Bhaishajya Kalpana"
       ],
+      "source_question_id": "133327269",
+      "source_number": 29,
       "points": 1
     },
     {
@@ -497,6 +602,8 @@
         "Rasashastra & Bhaishajya Kalpana",
         "Chakradatta"
       ],
+      "source_question_id": "133327270",
+      "source_number": 30,
       "points": 1
     },
     {
@@ -527,6 +634,8 @@
         "Dravyaguna",
         "Charaka Samhita"
       ],
+      "source_question_id": "133327271",
+      "source_number": 31,
       "points": 1
     },
     {
@@ -554,12 +663,14 @@
         "o2",
         "o3"
       ],
-      "explanation_hi": "NTA final answer key accepts both: \"Kaphaja Graghani\" / \"Shleshmana samvruta apana\".",
       "tags": [
         "Kayachikitsa",
         "Charaka Samhita"
       ],
-      "points": 1
+      "source_question_id": "133327277",
+      "source_number": 37,
+      "points": 1,
+      "explanation_hi": "NTA final answer key accepts both: \"Kaphaja Graghani\" / \"Shleshmana samvruta apana\"."
     },
     {
       "question_id": "aiapget.2024.ayurveda.01.q040",
@@ -588,6 +699,8 @@
       "tags": [
         "Kayachikitsa"
       ],
+      "source_question_id": "133327280",
+      "source_number": 40,
       "points": 1
     },
     {
@@ -618,6 +731,8 @@
         "Swasthavritta & Yoga",
         "Bhavaprakasha"
       ],
+      "source_question_id": "133327281",
+      "source_number": 41,
       "points": 1
     },
     {
@@ -647,6 +762,8 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_question_id": "133327282",
+      "source_number": 42,
       "points": 1
     },
     {
@@ -676,6 +793,8 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_question_id": "133327283",
+      "source_number": 43,
       "points": 1
     },
     {
@@ -705,6 +824,7 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_number": 44,
       "points": 1
     },
     {
@@ -734,6 +854,8 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_question_id": "133327285",
+      "source_number": 45,
       "points": 1
     },
     {
@@ -763,6 +885,7 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_number": 46,
       "points": 1
     },
     {
@@ -792,6 +915,7 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_number": 47,
       "points": 1
     },
     {
@@ -821,6 +945,7 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_number": 48,
       "points": 1
     },
     {
@@ -850,6 +975,8 @@
       "tags": [
         "Rachana Sharira"
       ],
+      "source_question_id": "133327289",
+      "source_number": 49,
       "points": 1
     },
     {
@@ -880,6 +1007,8 @@
         "Kaumarabhritya",
         "Kashyapa Samhita"
       ],
+      "source_question_id": "133327290",
+      "source_number": 50,
       "points": 1
     },
     {
@@ -909,6 +1038,8 @@
       "tags": [
         "Prasuti Tantra & Stri Roga"
       ],
+      "source_question_id": "133327292",
+      "source_number": 52,
       "points": 1
     },
     {
@@ -939,6 +1070,8 @@
         "Prasuti Tantra & Stri Roga",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327294",
+      "source_number": 54,
       "points": 1
     },
     {
@@ -969,6 +1102,8 @@
         "Dravyaguna",
         "Charaka Samhita"
       ],
+      "source_question_id": "133327297",
+      "source_number": 57,
       "points": 1
     },
     {
@@ -998,6 +1133,8 @@
       "tags": [
         "Kaumarabhritya"
       ],
+      "source_question_id": "133327298",
+      "source_number": 58,
       "points": 1
     },
     {
@@ -1027,6 +1164,7 @@
       "tags": [
         "Modern Medicine & Pharmacology"
       ],
+      "source_number": 60,
       "points": 1
     }
   ]

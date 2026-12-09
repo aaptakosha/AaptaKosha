@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "aiapget.2024.ayurveda.02",
   "kind": "assessment",
-  "title_hi": "AIAPGET 2024 Ayurveda PYQ — Set 2 (Q61–120)",
+  "title_hi": "AIAPGET 2024 Ayurveda (official NTA paper) — Part 2 (Q61–120)",
   "subject_id": "AIAPGET",
   "mode": "pyq",
   "status": "published",
@@ -18,12 +18,31 @@
       "role": "answers"
     },
     {
+      "name": "AglaSem copy of the paper and final key",
+      "url": "https://admission.aglasem.com/aiapget-2024-question-paper/",
+      "role": "cross-check"
+    },
+    {
       "name": "NTA AIAPGET official site",
       "url": "https://exams.nta.ac.in/AIAPGET/",
       "role": "publisher"
     }
   ],
-  "provenance_note": "NTA AIAPGET 2024 Ayurveda question paper, final answer key. Question text transcribed from the official paper images (English medium); answers from the NTA final answer key. Question numbers are the paper's own. Image-based, match-list and unclear questions were left out, as were questions NTA dropped. Subject tags are AaptaKosha editorial.",
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 6 July 2024 (Shift 1). Question text is the English version, read from the official paper images and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 16 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, option letters not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), start of question not cleanly extracted, symbol not cleanly extracted).",
+  "paper": {
+    "exam": "AIAPGET",
+    "year": 2024,
+    "stream": "Ayurveda",
+    "exam_date": "2024-07-06",
+    "total_questions": 120,
+    "duration_minutes": 120,
+    "marks_correct": 4,
+    "marks_wrong": -1,
+    "part": 2,
+    "parts": 2,
+    "attribution": "Question paper published by NTA; answers from NTA final answer key",
+    "answer_key": "final"
+  },
   "questions": [
     {
       "question_id": "aiapget.2024.ayurveda.02.q061",
@@ -53,6 +72,8 @@
         "Kaumarabhritya",
         "Kashyapa Samhita"
       ],
+      "source_question_id": "133327301",
+      "source_number": 61,
       "points": 1
     },
     {
@@ -82,6 +103,8 @@
       "tags": [
         "Kaumarabhritya"
       ],
+      "source_question_id": "133327302",
+      "source_number": 62,
       "points": 1
     },
     {
@@ -111,6 +134,8 @@
       "tags": [
         "Kaumarabhritya"
       ],
+      "source_question_id": "133327303",
+      "source_number": 63,
       "points": 1
     },
     {
@@ -140,6 +165,62 @@
       "tags": [
         "Swasthavritta & Yoga"
       ],
+      "source_question_id": "133327304",
+      "source_number": 64,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q067",
+      "prompt_hi": "According to Charaka, what are the therapeutic recommendations for the management of Taruna Jwara?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Langhana, Jwarahara Kashaya, Ghrita pana, Siddha Ksheera pana"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Vamana, Langhana, Pachana of Avipakva Dosha"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Langhana, Swedana, Vamana, Yavagu, Tikta Rasa sevana, Pachana of Avipakva Dosha"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Langhana, Pittahari chikitsa, Siddha Ksheera, Deepana with tikta Rasasiddha Ghrita"
+        }
+      ],
+      "correct_option_ids": [],
+      "answer_status": "dropped",
+      "source_question_id": "133327307",
+      "source_number": 67,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q068",
+      "prompt_hi": "According to Charaka, what are clinical manifestations of Jwaramoksha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Vigata Klama — Santaapa, Avyatha, Vimalendriyata"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Sharir shaityata, Dahahani, Rochakata"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Vigata vairasya, Vigat Daha, Sharir shaityata"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Vigata Shitasahyata, Vigat Daha, Sharir shaityata"
+        }
+      ],
+      "correct_option_ids": [],
+      "answer_status": "dropped",
+      "source_question_id": "133327308",
+      "source_number": 68,
       "points": 1
     },
     {
@@ -170,6 +251,35 @@
         "Kayachikitsa",
         "Ashtanga Hridaya"
       ],
+      "source_number": 70,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q071",
+      "prompt_hi": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): According to Charak, Pachana and Shamaneeya kashayas are to be administered to the patient after the 6th day of Jwara.\nReasons (R): According to Charak, Pachana kashaya to be administered for Sama dosha pachana and shamana kashaya for Doshashamana after pachana.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both (A) and (R) are correct and (R) is the correct explanation of (A)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "(A) is correct but (R) is not correct"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "(A) is not correct but (R) is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "source_question_id": "133327311",
+      "source_number": 71,
       "points": 1
     },
     {
@@ -200,6 +310,8 @@
         "Kayachikitsa",
         "Chakradatta"
       ],
+      "source_question_id": "133327312",
+      "source_number": 72,
       "points": 1
     },
     {
@@ -230,6 +342,8 @@
         "Kayachikitsa",
         "Charaka Samhita"
       ],
+      "source_question_id": "133327314",
+      "source_number": 74,
       "points": 1
     },
     {
@@ -260,6 +374,8 @@
         "Kayachikitsa",
         "Charaka Samhita"
       ],
+      "source_question_id": "133327315",
+      "source_number": 75,
       "points": 1
     },
     {
@@ -290,6 +406,8 @@
         "Panchakarma",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327316",
+      "source_number": 76,
       "points": 1
     },
     {
@@ -319,6 +437,8 @@
       "tags": [
         "Kriya Sharira"
       ],
+      "source_question_id": "133327317",
+      "source_number": 77,
       "points": 1
     },
     {
@@ -348,6 +468,8 @@
       "tags": [
         "Kayachikitsa"
       ],
+      "source_question_id": "133327318",
+      "source_number": 78,
       "points": 1
     },
     {
@@ -378,6 +500,8 @@
         "Swasthavritta & Yoga",
         "Ashtanga Hridaya"
       ],
+      "source_question_id": "133327320",
+      "source_number": 80,
       "points": 1
     },
     {
@@ -407,6 +531,8 @@
       "tags": [
         "Panchakarma"
       ],
+      "source_question_id": "133327321",
+      "source_number": 81,
       "points": 1
     },
     {
@@ -437,6 +563,8 @@
         "Dravyaguna",
         "Charaka Samhita"
       ],
+      "source_question_id": "133327322",
+      "source_number": 82,
       "points": 1
     },
     {
@@ -467,6 +595,8 @@
         "Kayachikitsa",
         "Ashtanga Hridaya"
       ],
+      "source_question_id": "133327323",
+      "source_number": 83,
       "points": 1
     },
     {
@@ -497,6 +627,7 @@
         "Panchakarma",
         "Charaka Samhita"
       ],
+      "source_number": 87,
       "points": 1
     },
     {
@@ -527,6 +658,8 @@
         "Shalakya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327332",
+      "source_number": 92,
       "points": 1
     },
     {
@@ -557,6 +690,8 @@
         "Shalya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327333",
+      "source_number": 93,
       "points": 1
     },
     {
@@ -586,6 +721,36 @@
       "tags": [
         "Shalya Tantra"
       ],
+      "source_question_id": "133327334",
+      "source_number": 94,
+      "points": 1
+    },
+    {
+      "question_id": "aiapget.2024.ayurveda.02.q096",
+      "prompt_hi": "Given below are two statements :\nStatement I : According to Sushruta, wounded person may sleep in day time.\nStatement II: If wounded person sleep in daytime, itching in wound, heaviness in body, redness and exudation, all will subside.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "Both Statement I and Statement II are correct"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "Both Statement I and Statement II are incorrect"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "Statement I is correct but Statement II is incorrect"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "Statement I is incorrect but Statement II is correct"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "source_question_id": "133327336",
+      "source_number": 96,
       "points": 1
     },
     {
@@ -615,6 +780,8 @@
       "tags": [
         "Shalya Tantra"
       ],
+      "source_question_id": "133327338",
+      "source_number": 98,
       "points": 1
     },
     {
@@ -645,6 +812,8 @@
         "Shalya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327339",
+      "source_number": 99,
       "points": 1
     },
     {
@@ -675,6 +844,8 @@
         "Shalya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327340",
+      "source_number": 100,
       "points": 1
     },
     {
@@ -704,6 +875,8 @@
       "tags": [
         "Shalya Tantra"
       ],
+      "source_question_id": "133327341",
+      "source_number": 101,
       "points": 1
     },
     {
@@ -734,6 +907,8 @@
         "Shalakya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327342",
+      "source_number": 102,
       "points": 1
     },
     {
@@ -764,6 +939,8 @@
         "Shalakya Tantra",
         "Ashtanga Hridaya"
       ],
+      "source_question_id": "133327343",
+      "source_number": 103,
       "points": 1
     },
     {
@@ -794,6 +971,8 @@
         "Shalakya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327344",
+      "source_number": 104,
       "points": 1
     },
     {
@@ -823,6 +1002,8 @@
       "tags": [
         "Shalakya Tantra"
       ],
+      "source_question_id": "133327345",
+      "source_number": 105,
       "points": 1
     },
     {
@@ -853,6 +1034,8 @@
         "Shalakya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327348",
+      "source_number": 108,
       "points": 1
     },
     {
@@ -883,6 +1066,8 @@
         "Shalakya Tantra",
         "Sushruta Samhita"
       ],
+      "source_question_id": "133327349",
+      "source_number": 109,
       "points": 1
     },
     {
@@ -912,6 +1097,8 @@
       "tags": [
         "Shalakya Tantra"
       ],
+      "source_question_id": "133327350",
+      "source_number": 110,
       "points": 1
     },
     {
@@ -941,6 +1128,8 @@
       "tags": [
         "Research Methodology"
       ],
+      "source_question_id": "133327351",
+      "source_number": 111,
       "points": 1
     },
     {
@@ -970,6 +1159,7 @@
       "tags": [
         "Research Methodology"
       ],
+      "source_number": 112,
       "points": 1
     },
     {
@@ -999,6 +1189,8 @@
       "tags": [
         "Research Methodology"
       ],
+      "source_question_id": "133327353",
+      "source_number": 113,
       "points": 1
     },
     {
@@ -1028,6 +1220,7 @@
       "tags": [
         "Research Methodology"
       ],
+      "source_number": 114,
       "points": 1
     },
     {
@@ -1057,6 +1250,8 @@
       "tags": [
         "Research Methodology"
       ],
+      "source_question_id": "133327355",
+      "source_number": 115,
       "points": 1
     },
     {
@@ -1086,6 +1281,7 @@
       "tags": [
         "Ayush GK"
       ],
+      "source_number": 116,
       "points": 1
     },
     {
@@ -1115,6 +1311,8 @@
       "tags": [
         "Ayush GK"
       ],
+      "source_question_id": "133327357",
+      "source_number": 117,
       "points": 1
     },
     {
@@ -1144,6 +1342,8 @@
       "tags": [
         "Ayush GK"
       ],
+      "source_question_id": "133327358",
+      "source_number": 118,
       "points": 1
     },
     {
@@ -1173,6 +1373,8 @@
       "tags": [
         "Ayush GK"
       ],
+      "source_question_id": "133327359",
+      "source_number": 119,
       "points": 1
     },
     {
@@ -1202,6 +1404,7 @@
       "tags": [
         "Ayush GK"
       ],
+      "source_number": 120,
       "points": 1
     }
   ]

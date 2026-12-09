@@ -28,7 +28,7 @@
       "role": "publisher"
     }
   ],
-  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 19 of the 60 questions in this part are not included yet (reasons in the provenance file: match options not cleanly extracted, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted, options not cleanly extracted, table/figure question (not extracted)).",
+  "provenance_note": "Question paper published by NTA; answers from NTA final answer key. Exam held 4 July 2025 (10:00–12:00). Question text is the English version, read by OCR from the question images in the NTA paper and checked; the Hindi version is not included because it does not extract cleanly. Question numbers are the paper's own. 19 of the 60 questions in this part are not included yet (reasons in the provenance file: match-list options read by OCR, not yet verified by a second reading, garbled Devanagari quote (Sanskrit text in the question did not extract), option letters not cleanly extracted, options not cleanly extracted, table/figure question (not extracted)).",
   "paper": {
     "exam": "AIAPGET",
     "year": 2025,
@@ -102,11 +102,11 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q064",
-      "prompt_hi": "Which of the following are the ingredients of 'Chaturangika dhoopa' described in\nKashyapa Samhita?",
+      "prompt_hi": "Which of the following are the ingredients of 'Chaturangika dhoopa' described in Kashyapa Samhita?",
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "Ghrita — Vasa — Majja —- Guggulu"
+          "text_hi": "Ghrita — Vasa — Majja — Guggulu"
         },
         {
           "option_id": "o2",
@@ -130,7 +130,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q067",
-      "prompt_hi": "A three months old infant having Social Smile, Neck holding and following objects visually.\nWhat developmental milestone most likely to be achieved soon by him?",
+      "prompt_hi": "A three months old infant having Social Smile, Neck holding and following objects visually. What developmental milestone most likely to be achieved soon by him?",
       "options": [
         {
           "option_id": "o1",
@@ -158,7 +158,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q068",
-      "prompt_hi": "Given below are two statements :\nStatement I : 36 hours after birth, a full term Neonate has a total Bilirubin level of\n14 mg/dl. In this case continuous Phototherapy is recommended.\nStatement II : Phototherapy is indicated to reduce Bilirubin level and to prevent\nKernicterus.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "prompt_hi": "Given below are two statements :\nStatement I : 36 hours after birth, a full term Neonate has a total Bilirubin level of 14 mg/dl. In this case continuous Phototherapy is recommended.\nStatement II : Phototherapy is indicated to reduce Bilirubin level and to prevent Kernicterus.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -186,7 +186,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q069",
-      "prompt_hi": "According to Acharya Charaka 'Jugupsaa Chikitsaa' is done in which of the following\ndisease?",
+      "prompt_hi": "According to Acharya Charaka 'Jugupsaa Chikitsaa' is done in which of the following disease?",
       "options": [
         {
           "option_id": "o1",
@@ -214,7 +214,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q070",
-      "prompt_hi": "70 I.4070 4.0 I 1.00\nGiven below are two statements :\nStatement I : According to Acharya Charaka 'Tikshna Samshodhana' is done in\nPaandu Patients.\nStatement II : According to Acharya Charaka 'Tikshna Samshodhana' is done in\nKamala Patients.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below:",
+      "prompt_hi": "70 I.4070 4.0 I 1.00\nGiven below are two statements :\nStatement I : According to Acharya Charaka 'Tikshna Samshodhana' is done in Paandu Patients.\nStatement II : According to Acharya Charaka 'Tikshna Samshodhana' is done in Kamala Patients.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
       "options": [
         {
           "option_id": "o1",
@@ -270,7 +270,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q074",
-      "prompt_hi": "If there is Kaphanubandha in vataja Gulma then Eranda taila should be given along with\nwhich of the following :",
+      "prompt_hi": "If there is Kaphanubandha in vataja Gulma then Eranda taila should be given along with which of the following :",
       "options": [
         {
           "option_id": "o1",
@@ -298,7 +298,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q077",
-      "prompt_hi": "According to Acharya Charaka, which of the following is not the ingredient of Deepaniya\nShoolaghna Yavagu?",
+      "prompt_hi": "According to Acharya Charaka, which of the following is not the ingredient of Deepaniya Shoolaghna Yavagu?",
       "options": [
         {
           "option_id": "o1",
@@ -326,7 +326,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q078",
-      "prompt_hi": "In which of the following chapter of Sushruta Samhita, 'Dhanvantaram Ghrita' is\nindicated?",
+      "prompt_hi": "In which of the following chapter of Sushruta Samhita, 'Dhanvantaram Ghrita' is indicated?",
       "options": [
         {
           "option_id": "o1",
@@ -354,7 +354,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q079",
-      "prompt_hi": "\"Vrishyagutika\" is mentioned in which of the following pada of Vajeekarana Adhyaya of\nCharaka Samhita?",
+      "prompt_hi": "\"Vrishyagutika\" is mentioned in which of the following pada of Vajeekarana Adhyaya of Charaka Samhita?",
       "options": [
         {
           "option_id": "o1",
@@ -410,7 +410,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q084",
-      "prompt_hi": "According to Charak, which of the following Rasayana are mentioned in Kaphaja\nHridroga are :\n(A) Shilajatu Rasayana\n(B) Nagabalaa Rasayana\n(C) Kushmaanda Rasayana\n(D) Amalakee Rasayana\n(E) Madhuyashti Rasayana\nChoose the correct answer from the options given below :",
+      "prompt_hi": "According to Charak, which of the following Rasayana are mentioned in Kaphaja Hridroga are :\n(A) Shilajatu Rasayana\n(B) Nagabalaa Rasayana\n(C) Kushmaanda Rasayana\n(D) Amalakee Rasayana\n(E) Madhuyashti Rasayana\nChoose the correct answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -438,7 +438,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q086",
-      "prompt_hi": "See the following two statements of Acharya Charaka.\nStatement I : Snehapana is contraindicated during Nasya and Basti Karma.\nStatement II : In snake bite, \"Uttam matra\" of Sneha is indicated.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below:",
+      "prompt_hi": "See the following two statements of Acharya Charaka.\nStatement I : Snehapana is contraindicated during Nasya and Basti Karma.\nStatement II : In snake bite, \"Uttam matra\" of Sneha is indicated.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
       "options": [
         {
           "option_id": "o1",
@@ -494,7 +494,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q088",
-      "prompt_hi": "Given below are two statements :\nStatement I : According to Acharya Charaka, Basti Netra should be of 8 Angulas\nlong for 12 years old person.\nStatement II : Charaka has described 8 Bastidata doshas.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below:",
+      "prompt_hi": "Given below are two statements :\nStatement I : According to Acharya Charaka, Basti Netra should be of 8 Angulas long for 12 years old person.\nStatement II : Charaka has described 8 Bastidata doshas.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
       "options": [
         {
           "option_id": "o1",
@@ -550,7 +550,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q091",
-      "prompt_hi": "Statement I : According to Charaka 'Mandavibhransha' refers to Hrasva matra of\nSnehapana.\nStatement II : According to Charaka Swedan is contraindicated in Madhumeha\npatient.\nIn the light of the above statements, choose the correct answer from the options given\nbelow :",
+      "prompt_hi": "Statement I : According to Charaka 'Mandavibhransha' refers to Hrasva matra of Snehapana.\nStatement II : According to Charaka Swedan is contraindicated in Madhumeha patient.\nIn the light of the above statements, choose the correct answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -718,7 +718,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q097",
-      "prompt_hi": "In reference of Ksharkarma in bhrashtaguda, Sushruta has mentioned which of the\nfollowing?",
+      "prompt_hi": "In reference of Ksharkarma in bhrashtaguda, Sushruta has mentioned which of the following?",
       "options": [
         {
           "option_id": "o1",
@@ -802,7 +802,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q101",
-      "prompt_hi": "Given below are two statements :\nStatement I : Vatakundalika is a type of Mutraghata.\nStatement II : According to Sushruta, Vatakundalika is a Yapya vrana.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below:",
+      "prompt_hi": "Given below are two statements :\nStatement I : Vatakundalika is a type of Mutraghata.\nStatement II : According to Sushruta, Vatakundalika is a Yapya vrana.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
       "options": [
         {
           "option_id": "o1",
@@ -830,7 +830,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q103",
-      "prompt_hi": "What is the length of 'Brihat Panchmool Kaand' taken for the preparation of 'Deepika\nTaila' in context of 'Karnashoola Chikitsa' as outlined in Sushruta Samhita?",
+      "prompt_hi": "What is the length of 'Brihat Panchmool Kaand' taken for the preparation of 'Deepika Taila' in context of 'Karnashoola Chikitsa' as outlined in Sushruta Samhita?",
       "options": [
         {
           "option_id": "o1",
@@ -886,7 +886,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q107",
-      "prompt_hi": "Given below are two statements :\nStatement I : Ina 2 years old male patient with prolapsing polypoidal soft mass of\nleft nasal cavity, a diagnosis of 'Anterior Ethmoidal Polyp' can be\nsafely made without much investigations.\nStatement II : In a female patient of 24 years having unilateral, Severe episodic\nthrobbing headache with associated Nausea and vomiting,\nradiological investigation is always required to commense the\ntreatment.\nIn the light of the above statements, choose the most appropriate answer from the\noptions given below :",
+      "prompt_hi": "Given below are two statements :\nStatement I : Ina 2 years old male patient with prolapsing polypoidal soft mass of left nasal cavity, a diagnosis of 'Anterior Ethmoidal Polyp' can be safely made without much investigations.\nStatement II : In a female patient of 24 years having unilateral, Severe episodic throbbing headache with associated Nausea and vomiting, radiological investigation is always required to commense the treatment.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
       "options": [
         {
           "option_id": "o1",
@@ -898,7 +898,7 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "StatementI is correct but Statement II is incorrect"
+          "text_hi": "Statement I is correct but Statement II is incorrect"
         },
         {
           "option_id": "o4",
@@ -914,7 +914,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q108",
-      "prompt_hi": "pies \"Peenasadhika Vednam\" is outlined in textual reference of which of the following\nNasaroga according to Astang Hridaya?",
+      "prompt_hi": "\"Peenasadhika Vednam\" is outlined in textual reference of which of the following Nasaroga according to Astang Hridaya?",
       "options": [
         {
           "option_id": "o1",
@@ -942,7 +942,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q110",
-      "prompt_hi": "What is the \"Netra Tarpan Kaal Maryada\" suggested by Acharya Sushruta for a healthy\nindividual?",
+      "prompt_hi": "What is the \"Netra Tarpan Kaal Maryada\" suggested by Acharya Sushruta for a healthy individual?",
       "options": [
         {
           "option_id": "o1",
@@ -970,7 +970,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q111",
-      "prompt_hi": "According to Ashtanga Hridaya which of the following clinical feature is suggestive of\ninvolvement of first tunial layer in \"Kshtaja Shukra\"?",
+      "prompt_hi": "According to Ashtanga Hridaya which of the following clinical feature is suggestive of involvement of first tunial layer in \"Kshtaja Shukra\"?",
       "options": [
         {
           "option_id": "o1",
@@ -1054,7 +1054,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q114",
-      "prompt_hi": "The most powerful research design for establishing causal relationship between exposure\nand outcome is",
+      "prompt_hi": "The most powerful research design for establishing causal relationship between exposure and outcome is",
       "options": [
         {
           "option_id": "o1",
@@ -1166,7 +1166,7 @@
     },
     {
       "question_id": "aiapget.2025.ayurveda.02.q119",
-      "prompt_hi": "The United Nations General Assembly had declared 21th June as International Yoga\nDay on",
+      "prompt_hi": "The United Nations General Assembly had declared 21th June as International Yoga Day on",
       "options": [
         {
           "option_id": "o1",

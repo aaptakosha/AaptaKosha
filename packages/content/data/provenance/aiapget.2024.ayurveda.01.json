@@ -4,57 +4,50 @@
   "paper_url": "https://content.findmycollege.com/Question-Answer/aiapget_2024_ayurveda_question_paper.pdf",
   "answer_key_url": "https://img.freejobalert.com/uploads/2024/08/Final-Answer-key-AIAPGET-2024.pdf",
   "publisher": "https://exams.nta.ac.in/AIAPGET/",
-  "method": "English question images extracted from the NTA paper PDF; transcribed by two independent OCR passes and kept only when both passes agree and options parse cleanly; answers mapped by NTA Question Id to the final key.",
+  "method": "Earlier set: English question images from the NTA paper PDF, two independent OCR passes, kept only when both agree (see earlier_transcription). Completion (Dec 2026): the same PDF rendered at 200 dpi and read with Tesseract OCR (English); NTA Question Ids from the paper text layer (AglaSem copy); English block chosen per question; match-list and option-letter tokens normalised only when the result is an unambiguous permutation, otherwise left out; answers mapped by NTA Question Id from the NTA final answer key (option 1-4). Questions already in the earlier set were kept unchanged and their answers re-checked against the key.",
   "questions_in_paper_range": 60,
-  "questions_included": 34,
+  "questions_included": 36,
   "skipped": {
-    "ocr noise / figure": [
+    "match-list options read by OCR, not yet verified by a second reading": [
       2,
       6,
+      14,
       15,
       20,
-      32,
-      34,
-      38,
-      51
-    ],
-    "second OCR: ocr noise / figure": [
-      5
-    ],
-    "ocr noise": [
-      12,
-      24,
-      33,
-      35
-    ],
-    "option markers ambiguous": [
-      14,
       21,
-      23,
+      34,
       36,
       53
     ],
-    "dropped in NTA final key": [
-      17
-    ],
-    "match options garbled": [
-      19
-    ],
-    "OCR passes disagree": [
-      22
-    ],
-    "option markers": [
+    "option letters not cleanly extracted": [
+      5,
+      17,
       28
     ],
-    "garbled quote": [
-      39,
-      55
-    ],
-    "garbled token": [
+    "garbled Devanagari quote (Sanskrit text in the question did not extract)": [
+      12,
+      33,
+      35,
+      38,
       56,
       59
+    ],
+    "start of question not cleanly extracted": [
+      19,
+      23,
+      32,
+      39,
+      51
+    ],
+    "question or options not cleanly extracted": [
+      55
     ]
   },
   "tags": "AaptaKosha editorial subject classification (needs_expert_review)",
-  "review_status": "needs_expert_review"
+  "review_status": "needs_expert_review",
+  "earlier_transcription": {
+    "method": "English question images extracted from the NTA paper PDF; transcribed by two independent OCR passes and kept only when both passes agree and options parse cleanly; answers mapped by NTA Question Id to the final key.",
+    "questions_included": 34,
+    "paper_url": "https://content.findmycollege.com/Question-Answer/aiapget_2024_ayurveda_question_paper.pdf"
+  }
 }
