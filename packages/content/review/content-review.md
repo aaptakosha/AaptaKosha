@@ -648,3 +648,12 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 - 13/2 opens with the half-line listing the six types (`वातादिभिः पृथक् सर्वैर्मेदसा च क्षयेण च`); Wikisource numbers it with 2, kept.
 - Parallel: सु. उ. ५३ (स्वरभेदप्रतिषेध) given as a chapter reference — confirm the chapter number.
 - 🩺 tentative: dysphonia / laryngitis / vocal nodules (13/1); chronic or tubercular laryngitis, laryngeal growth (13/4).
+
+### Ch 14 अरोचकनिदानम् — 4 verses (3 important, 1 unimportant)
+- **OCR fixes:** 14/3 `अरुचिश्चत्रिदोषजे` spaced; 14/4 stray marks `पवनेनै` → `पवनेन`, `बहुलैं` → `बहुलं`, `श्लेष्मात्मकैं` → `श्लेष्मात्मकं`.
+- **Possibly missing line (flagged 14/2):** printed Madhava Nidana is understood to describe the कफज अरोचक's mouth-taste (माधुर्य etc.)
+  between the पित्तज line and the शोक-भय line; this Wikisource copy has no such line. Nothing added — check against a print and
+  add from a citable source if present.
+- 14/2 + 14/3 form one sentence (14/3 is a half-verse in the source numbering); अनुवाद is split across both.
+- 14/4 (a second description of the types, marked unimportant) — parallel सु. उ. ५७ (अरोचकप्रतिषेध) given as a chapter reference; confirm.
+- `मनोघ्न` (14/1) read as "मन को अप्रिय"; `परिहृष्टदन्तः` as दन्तहर्ष. 🩺 tentative: anorexia; stress/depression-related loss of appetite.

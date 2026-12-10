@@ -92,6 +92,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "madhava.nidana.11-12.revision": () => import("../../data/assessments/madhava.nidana.11-12.revision.json"),
   "madhava.nidana.12": () => import("../../data/samhita/madhava-nidana/madhava.nidana.12.json"),
   "madhava.nidana.13": () => import("../../data/samhita/madhava-nidana/madhava.nidana.13.json"),
+  "madhava.nidana.14": () => import("../../data/samhita/madhava-nidana/madhava.nidana.14.json"),
   "module.kriya-sharir.01": () => import("../../data/modules/module.kriya-sharir.01.json"),
   "ncism.y1.ayug-sa1.ah-su-1": () => import("../../data/curriculum/chapters/ncism.y1.ayug-sa1.ah-su-1.json"),
   "ncism.y1.ayug-sa1.ah-su-10": () => import("../../data/curriculum/chapters/ncism.y1.ayug-sa1.ah-su-10.json"),

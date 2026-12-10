@@ -1,0 +1,29 @@
+{
+  "content_id": "madhava.nidana.14",
+  "built_by": "packages/content/scripts/fixes/2026-12-madhava-13-17.py (11 Dec 2026)",
+  "source": {
+    "name": "Wikisource माधवनिदानम्",
+    "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
+    "revision_id": 75848,
+    "revision_timestamp": "Fri 2016-08-12 9:37 AM IST (UTC+05:30)",
+    "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+    "section_heading": "अरोचकनिदानम्",
+    "saved_copy": "scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt"
+  },
+  "normalisation": [
+    "stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
+    "joined OCR splits after द्र / द्रि / द्रा+conjunct; closed spaces before matras and avagraha",
+    "removed stray \"!\"",
+    "appended ॥ verse-number ॥ from the source numbering",
+    "14/3 'चास्यमथारुचिश्चत्रिदोषजे' → '… अरुचिश्च त्रिदोषजे' (missing space)",
+    "14/4 stray marks: 'पवनेनै' → 'पवनेन', 'बहुलैं' → 'बहुलं', 'श्लेष्मात्मकैं' → 'श्लेष्मात्मकं' (OCR ै/ैं for ं)"
+  ],
+  "verse_count": 4,
+  "important_count": 3,
+  "labels_non_sequential": [],
+  "layers": {
+    "sanskrit": "Wikisource rev 75848",
+    "units_tiers_padaccheda_anvaya_shabdartha_bhavartha_anuvad_notes_clinical": "AaptaKosha editorial, AI-drafted Dec 2026, needs expert review",
+    "classical_tika": "none (Madhukosha text not in the repo)"
+  }
+}
