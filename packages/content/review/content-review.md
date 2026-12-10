@@ -671,7 +671,6 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 - 🩺 tentative: feculent vomiting ~ intestinal obstruction (15/11); दौहृदजा ~ morning sickness / hyperemesis gravidarum (15/12);
   haematemesis / dehydration as danger signs (15/14).
 
-<<<<<<< HEAD
 ### Ch 16 तृष्णानिदानम् — 10 verses (8 important, 2 unimportant)
 - **OCR fix:** 16/10 `कासश्वा साद्युपसृष्ट` joined. Nothing else changed in the witness.
 - **Witness kept, editorial reading differs (flagged):** 16/5 `तयाऽदितः` read `तया अर्दितः`; 16/6 `क्षयसभवा` read `क्षयसम्भवा`;
@@ -700,7 +699,7 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 AaptaKosha editorial, AI-drafted; each question answered by the verse ids in its `refs` (13.1-2, 14.2-3, 15.4, 15.5/15.8, 15.10-11,
 16.2, 16.3, 17.5, 17.19, 17.21). Q on मूर्च्छा count avoided because of the counting question above. Linked from `y2-rn-paper2`
 after `madhava.nidana.17` (the 11-12 set is not linked from the curriculum; left as is).
-=======
+
 ## `note.sanskrit.01-varnamala-uccharana` — Sanskrit, Chapter 1: संस्कृतवर्णानाम् परिचयः (updated 11 Dec 2026)
 
 Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place to the content
@@ -727,4 +726,3 @@ nothing in `apps/` or the curriculum referenced it (only the registry and genera
   MCQs, शिक्षा-vs-कौमुदी KEY box. No PYQ in the repo's saved papers matches this topic.
 - **Infographics:** `apps/web/public/notes/img/sn-01-varna-sthana.svg` and `sn-01-pratyahara.svg` (+ PNG), built by `note-images/build.py`.
 - **Glossary:** 42 terms added to `packages/content/glossary/glossary.json` (new file; outside `data/` because the registry has no glossary kind).
->>>>>>> 6c4476e (Sanskrit Chapter 1: संस्कृतवर्णानाम् परिचयः — updated to content rules (AI-drafted))
