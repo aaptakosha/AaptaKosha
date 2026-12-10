@@ -6,13 +6,8 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import type { MessageKey } from "@aaptakosha/core";
+import { rankSearch, searchDocs, SEARCH_MAX_RESULTS as MAX_RESULTS, type MessageKey, type SearchDoc as Doc, type SearchResultType as ResultType, type SiteSearchIndex as SiteIndex, type VerseSearchIndex as VerseIndex } from "@aaptakosha/core";
 import { useLocale } from "./providers";
-
-type ResultType = "chapter" | "subject" | "topic" | "dravya" | "note" | "verse";
-type Doc = { type: ResultType; title: string; sub: string; text?: string; href: string; hay: string; hayTitle: string };
-type SiteIndex = { items: [Exclude<ResultType, "verse">, string, string, string][] };
-type VerseIndex = { chapters: [string, string][]; verses: [number, string, string, string, string][] };
 
 const TYPE_KEYS: Record<ResultType, MessageKey> = {
   chapter: "search_type_chapter",
@@ -22,39 +17,6 @@ const TYPE_KEYS: Record<ResultType, MessageKey> = {
   dravya: "search_type_dravya",
   note: "search_type_note",
 };
-const TYPE_RANK: Record<ResultType, number> = { chapter: 0, subject: 1, dravya: 2, note: 3, topic: 4, verse: 5 };
-const MAX_RESULTS = 100;
-
-/** Lower-case, drop Latin accents (Āyuṣ → ayus) and punctuation incl. danda; Devanagari is kept as is. */
-export function normalize(s: string): string {
-  return s
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .normalize("NFC")
-    .toLowerCase()
-    .replace(/[।॥|,.;:!?'"“”‘’()[\]{}\-–—/…*_]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function toDocs(part: SiteIndex | VerseIndex): Doc[] {
-  if ("items" in part) {
-    return part.items.map(([type, title, sub, href]) => ({ type, title, sub, href, hayTitle: normalize(title), hay: normalize(`${title} ${sub}`) }));
-  }
-  return part.verses.map(([ci, verseId, label, sanskrit, anuvad]) => {
-    const [chapterId, chapterTitle] = part.chapters[ci] ?? ["", ""];
-    const title = label ? `${chapterTitle} · ${label}` : chapterTitle;
-    return {
-      type: "verse" as const,
-      title,
-      sub: sanskrit,
-      text: anuvad,
-      href: `/samhita/${chapterId}#${verseId}`,
-      hayTitle: normalize(title),
-      hay: normalize(`${title} ${sanskrit} ${anuvad}`),
-    };
-  });
-}
 
 export function SiteSearch({ parts }: { parts: string[] }) {
   const { t } = useLocale();
@@ -73,7 +35,7 @@ export function SiteSearch({ parts }: { parts: string[] }) {
       fetch(`/search-index/${p}`)
         .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
         .then((data: SiteIndex | VerseIndex) => {
-          if (alive) setDocs((d) => [...d, ...toDocs(data)]);
+          if (alive) setDocs((d) => [...d, ...searchDocs(data)]);
         })
         .catch(() => alive && setFailed(true))
         .finally(() => alive && setPending((n) => n - 1));
@@ -89,22 +51,7 @@ export function SiteSearch({ parts }: { parts: string[] }) {
     window.history.replaceState(null, "", url);
   };
 
-  const results = useMemo(() => {
-    const tokens = normalize(query).split(" ").filter(Boolean);
-    if (!tokens.length) return [];
-    const scored: { d: Doc; score: number }[] = [];
-    for (const d of docs) {
-      if (!tokens.every((tk) => d.hay.includes(tk))) continue;
-      let score = TYPE_RANK[d.type];
-      const q = tokens.join(" ");
-      if (d.hayTitle === q) score -= 20;
-      else if (d.hayTitle.startsWith(q)) score -= 12;
-      else if (tokens.every((tk) => d.hayTitle.includes(tk))) score -= 8;
-      scored.push({ d, score });
-    }
-    scored.sort((a, b) => a.score - b.score);
-    return scored.map((s) => s.d);
-  }, [docs, query]);
+  const results = useMemo(() => rankSearch(docs, query), [docs, query]);
 
   return (
     <div className="stack">

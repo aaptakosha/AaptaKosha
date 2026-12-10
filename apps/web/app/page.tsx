@@ -7,7 +7,7 @@ import { ExploreGrid, HowItWorks, LandingCta, libraryNames, type ExploreCounts, 
 import { T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
 import { content, registry, titleOf } from "@/lib/content";
-import { flashcardTotal, isPyqEntry } from "@aaptakosha/core";
+import { dailyMcqPool, flashcardTotal, isPyqEntry } from "@aaptakosha/core";
 
 type Duo = { hi: string; en: string };
 
@@ -59,16 +59,9 @@ async function dailyItems(): Promise<DailyItem[]> {
   return items;
 }
 
-/** A month of single-answer chapter-test MCQs (official keys only); the bento picks one per day. */
+/** A month of single-answer chapter-test MCQs (official keys only); the bento picks one per day (core, shared with the app). */
 async function dailyMcqs(): Promise<DailyMcq[]> {
-  const sets = await content.getMany("assessment", (e) => !isPyqEntry(e));
-  const pool = sets.flatMap((a) =>
-    a.questions
-      .filter((q) => q.correct_option_ids.length === 1 && (q.answer_status ?? "official") === "official" && q.prompt_hi.length < 220)
-      .map((q) => ({ id: q.question_id, set: a.content_id, prompt: q.prompt_hi, options: q.options.map((o) => ({ id: o.option_id, text: o.text_hi })), correct: q.correct_option_ids[0]! })),
-  );
-  const step = Math.max(1, Math.floor(pool.length / 31));
-  return pool.filter((_, i) => i % step === 0).slice(0, 31);
+  return dailyMcqPool(await content.getMany("assessment", (e) => !isPyqEntry(e)));
 }
 
 /** The verse the "four layers" card links to, and the chapter test that asks about it. */

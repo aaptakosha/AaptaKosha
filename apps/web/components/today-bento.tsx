@@ -5,20 +5,15 @@
  */
 import Link from "next/link";
 import { useState } from "react";
-import { computeStreak, dayKey, recentDays } from "@aaptakosha/core";
+import { computeStreak, pickDailyMcq, recentDays, TODAY_QUICK_LINKS, type DailyMcq } from "@aaptakosha/core";
 import { Bi } from "./bi";
 import { useLocale, useUserData } from "./providers";
 
-export type DailyMcq = { id: string; set: string; prompt: string; options: { id: string; text: string }[]; correct: string };
-
-function dayIndex(n: number): number {
-  const d = new Date(`${dayKey()}T00:00:00Z`);
-  return Math.floor(d.getTime() / 86_400_000) % Math.max(1, n);
-}
+export type { DailyMcq };
 
 function McqTile({ pool }: { pool: DailyMcq[] }) {
   const [picked, setPicked] = useState<string | null>(null);
-  const q = pool.length ? pool[dayIndex(pool.length)] : undefined;
+  const q = pickDailyMcq(pool);
   if (!q) return null;
   return (
     <div className="bento-tile bento-wide tone-nila">
@@ -57,14 +52,7 @@ export function TodayBento({ titles, mcqs }: { titles: Record<string, string>; m
     .sort((a, b) => b.updated_at.localeCompare(a.updated_at))[0];
   const now = Date.now();
   const due = Object.values(data.cards).filter((c) => c && Date.parse(c.due_at) <= now).length;
-  const quick = [
-    { href: "/samhita", en: "Samhitas", hi: "संहिताएँ" },
-    { href: "/curriculum", en: "Curriculum", hi: "पाठ्यक्रम" },
-    { href: "/practice", en: "Practice", hi: "अभ्यास" },
-    { href: "/mock", en: "Mock test", hi: "मॉक टेस्ट" },
-    { href: "/notes", en: "Notes", hi: "नोट्स" },
-    { href: "/dravya", en: "Dravya", hi: "द्रव्य" },
-  ];
+  const quick = TODAY_QUICK_LINKS;
   return (
     <section className="bento" aria-label={locale === "hi" ? "आज" : "Today"}>
       <div className="bento-tile bento-wide tone-neem">

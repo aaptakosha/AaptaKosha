@@ -5,25 +5,20 @@
  * snippets. Shlokas are split per Samhita so each file stays small.
  */
 import "server-only";
-import type { CurriculumNode } from "@aaptakosha/core";
+import { searchSnippet, type CurriculumNode, type SearchItemType, type SiteSearchIndex, type SiteSearchItem, type VerseSearchIndex } from "@aaptakosha/core";
 import { content, hrefFor, titleOf } from "./content";
 
-export type SearchType = "chapter" | "subject" | "topic" | "dravya" | "note";
+export type SearchType = SearchItemType;
 /** [type, title, subtitle, href] */
-export type SiteItem = [SearchType, string, string, string];
-export type SiteIndex = { items: SiteItem[] };
-/** chapters: [content_id, chapter title]; verses: [chapter index, verse_id, label, shloka snippet, anuvad snippet] */
-export type VerseIndex = { chapters: [string, string][]; verses: [number, string, string, string, string][] };
+export type SiteItem = SiteSearchItem;
+export type SiteIndex = SiteSearchIndex;
+export type VerseIndex = VerseSearchIndex;
 
 const SANSKRIT_SNIPPET = 90;
 const ANUVAD_SNIPPET = 110;
 const NOTE_KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]);
 
-export function snippet(text: string | undefined, max: number): string {
-  if (!text) return "";
-  const clean = text.replace(/\s+/g, " ").trim();
-  return clean.length > max ? `${clean.slice(0, max).trimEnd()}…` : clean;
-}
+export const snippet = searchSnippet;
 
 /** Index parts: "site" plus one "verses-<text_id>" per Samhita. */
 export function searchParts(): string[] {

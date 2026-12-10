@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
-import { DEFAULTS, LAYERS, READER_KEY, TINTS, type Layer, type Settings, type Tint } from "@/lib/reader-settings";
-import type { MessageKey } from "@aaptakosha/core";
+import { DEFAULTS, LAYERS, READER_KEY, TINTS, type Layer, type Settings } from "@/lib/reader-settings";
+import { effectiveLayer, parseReaderSettings, type MessageKey } from "@aaptakosha/core";
 import { useLocale } from "./providers";
 
 /**
@@ -9,18 +9,9 @@ import { useLocale } from "./providers";
  * Settings live in localStorage and are applied as data attributes / CSS variables on #reader,
  * so the server-rendered chapter never re-renders.
  */
-const clamp = (n: unknown, lo: number, hi: number, d: number) => (typeof n === "number" && Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : d);
-
 function read(): Settings {
   try {
-    const s = JSON.parse(localStorage.getItem(READER_KEY) ?? "{}") as Partial<Settings>;
-    return {
-      layer: LAYERS.includes(s.layer as Layer) ? (s.layer as Layer) : DEFAULTS.layer,
-      shloka: clamp(s.shloka, 16, 30, DEFAULTS.shloka),
-      hindi: clamp(s.hindi, 15, 24, DEFAULTS.hindi),
-      lh: clamp(s.lh, 1.5, 2.4, DEFAULTS.lh),
-      tint: TINTS.includes(s.tint as Tint) ? (s.tint as Tint) : DEFAULTS.tint,
-    };
+    return parseReaderSettings(localStorage.getItem(READER_KEY));
   } catch {
     return DEFAULTS;
   }
@@ -59,8 +50,7 @@ export function ReaderControls({ available }: { available: Record<Layer, boolean
   }, [s, loaded]);
 
   // A saved depth may not exist in this chapter (e.g. no व्याख्या): highlight the deepest layer actually shown.
-  const chosen = LAYERS.indexOf(s.layer);
-  const effective = LAYERS.reduce<Layer>((acc, l, i) => (i <= chosen && available[l] ? l : acc), "shloka");
+  const effective = effectiveLayer(s.layer, available);
 
   const set = (patch: Partial<Settings>) => setS((p) => ({ ...p, ...patch }));
 
