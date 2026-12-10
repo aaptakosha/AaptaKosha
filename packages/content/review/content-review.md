@@ -629,3 +629,22 @@ NCISM node `y1-ks-4` now lists this note first; the older combined note `note.kr
 - **Editorial, not classical:** "directions of movement" KEY box, mnemonics, the गुण → function table, MCQs, and the 🩺 modern
   correlations (marked tentative). No AIAPGET PYQ in the repo's saved papers matched this topic, so no PYQ line.
 - **Infographic:** `apps/web/public/notes/img/ks-04-vata-types.svg` + `.png` (built by `note-images/build.py`, वात in blue shades).
+
+## Madhava Nidana 13–17 in the samhita reader — `madhava.nidana.13`–`17` (11 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted**, expert review pending. Sanskrit from Sanskrit Wikisource माधवनिदानम् rev 75848
+(saved copy `scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt`, checked identical to the live revision on
+11 Dec 2026); built by `scripts/fixes/2026-12-madhava-13-17.py` + `madhava_13_17_data.py`. Spacing and the obvious OCR fixes
+listed below only (each also in the chapter's provenance file); no rewording. Hindi अनुवाद under every verse; tiers, and for
+important verses पदच्छेद / अन्वय / शब्दार्थ / भावार्थ; अध्ययन-टिप्पणी; 🩺 clinical notes marked tentative. No मधुकोश text is in the
+repo, so unimportant verses carry the Hindi अनुवाद only and no classical टीका is attributed. Parallels are given at chapter level
+only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
+
+### Ch 13 स्वरभेदनिदानम् — 5 verses (5 important)
+- **OCR fixes:** 13/1 `अत्युच्चभाषण विषाध्यय नाभिघात` joined; 13/3 `कफरुद्धकण्ठःस्वल्पं`, `सर्वात्मकेभवति` spaced; 13/4
+  `क्षयमाप्नुयाच्चवागेष` spaced; **13/4 `अन्तर्गतरस्वरम्` → `अन्तर्गतस्वरम्`** (stray र removed — the only letter-level change; confirm in print).
+- 13/1 `विषाध्ययन` is read as विष + अध्ययन (poison; [loud] recitation). Confirm the split.
+- 13/4 `धूप्येत वाक्` translated "वाणी धूमायित-सी" (traditional reading) — confirm.
+- 13/2 opens with the half-line listing the six types (`वातादिभिः पृथक् सर्वैर्मेदसा च क्षयेण च`); Wikisource numbers it with 2, kept.
+- Parallel: सु. उ. ५३ (स्वरभेदप्रतिषेध) given as a chapter reference — confirm the chapter number.
+- 🩺 tentative: dysphonia / laryngitis / vocal nodules (13/1); chronic or tubercular laryngitis, laryngeal growth (13/4).

@@ -1,0 +1,31 @@
+{
+  "content_id": "madhava.nidana.13",
+  "built_by": "packages/content/scripts/fixes/2026-12-madhava-13-17.py (11 Dec 2026)",
+  "source": {
+    "name": "Wikisource माधवनिदानम्",
+    "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
+    "revision_id": 75848,
+    "revision_timestamp": "Fri 2016-08-12 9:37 AM IST (UTC+05:30)",
+    "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+    "section_heading": "स्वरभेदनिदानम्",
+    "saved_copy": "scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt"
+  },
+  "normalisation": [
+    "stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
+    "joined OCR splits after द्र / द्रि / द्रा+conjunct; closed spaces before matras and avagraha",
+    "removed stray \"!\"",
+    "appended ॥ verse-number ॥ from the source numbering",
+    "13/1 'अत्युच्चभाषण विषाध्यय नाभिघात' → 'अत्युच्चभाषणविषाध्ययनाभिघात' (spaces inside a compound; line-end hyphen kept as in the source)",
+    "13/3 'कफरुद्धकण्ठःस्वल्पं' → 'कफरुद्धकण्ठः स्वल्पं', 'सर्वात्मकेभवति' → 'सर्वात्मके भवति' (missing spaces)",
+    "13/4 'क्षयमाप्नुयाच्चवागेष' → 'क्षयमाप्नुयाच्च वागेष' (missing space)",
+    "13/4 'अन्तर्गतरस्वरम्' → 'अन्तर्गतस्वरम्' (stray र; the only letter-level change, see content-review.md)"
+  ],
+  "verse_count": 5,
+  "important_count": 5,
+  "labels_non_sequential": [],
+  "layers": {
+    "sanskrit": "Wikisource rev 75848",
+    "units_tiers_padaccheda_anvaya_shabdartha_bhavartha_anuvad_notes_clinical": "AaptaKosha editorial, AI-drafted Dec 2026, needs expert review",
+    "classical_tika": "none (Madhukosha text not in the repo)"
+  }
+}

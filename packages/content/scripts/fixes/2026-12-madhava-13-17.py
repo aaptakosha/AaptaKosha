@@ -1,0 +1,230 @@
+#!/usr/bin/env python3
+"""Build Madhava Nidana chapters 13-17 (samhita reader) from the saved Wikisource copy.
+
+Usage: python3 2026-12-madhava-13-17.py <chapter_no> [<chapter_no> ...]
+
+Sanskrit: scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt (sa.wikisource
+माधवनिदानम्, oldid 75848, checked identical to the live revision on 11 Dec 2026). Only spacing and
+the OCR fixes listed per chapter in OCR below are applied; each is logged in the provenance file.
+Editorial layers (units, tiers, पदच्छेद/अन्वय/शब्दार्थ/भावार्थ, Hindi अनुवाद, notes, 🩺 clinical) come from
+madhava_13_17_data.py: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending.
+Idempotent: re-running replaces the chapter file, provenance, registry and curriculum links.
+"""
+import json, pathlib, re, sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+DATA = ROOT / "data"
+sys.path.insert(0, str(HERE))
+from madhava_13_17_data import CH  # noqa: E402
+
+SRC = HERE / "sources" / "madhava.nidana.13-17.sa-wikisource-rev75848.txt"
+WS_URL = "https://sa.wikisource.org/w/index.php?title=%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%B5%E0%A4%A8%E0%A4%BF%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D&oldid=75848"
+D = "०१२३४५६७८९"
+TO_ASCII = str.maketrans(D, "0123456789")
+TO_DEV = str.maketrans("0123456789", D)
+
+# Per-chapter OCR fixes (exact substring -> replacement). Spacing joins and stray marks only.
+OCR = {
+    13: [("अत्युच्चभाषण विषाध्यय नाभिघात", "अत्युच्चभाषणविषाध्ययनाभिघात"), ("कफरुद्धकण्ठःस्वल्पं", "कफरुद्धकण्ठः स्वल्पं"),
+         ("सर्वात्मकेभवति", "सर्वात्मके भवति"), ("क्षयमाप्नुयाच्चवागेष", "क्षयमाप्नुयाच्च वागेष"),
+         ("अन्तर्गतरस्वरमलक्ष्य", "अन्तर्गतस्वरमलक्ष्य")],
+    14: [("चास्यमथारुचिश्चत्रिदोषजे", "चास्यमथारुचिश्च त्रिदोषजे"), ("पवनेनै", "पवनेन"),
+         ("बहुलैं", "बहुलं"), ("श्लेष्मात्मकैं", "श्लेष्मात्मकं")],
+    15: [("सतिक्तंधूम्रं", "सतिक्तं धूम्रं"), ("सान्द्रो ष्णरक्तं", "सान्द्रोष्णरक्तं"),
+         ("क्रिमिहृद्रो गतुल्येन", "क्रिमिहृद्रोगतुल्येन"), ("हृद्रो गस्तमकश्चैव", "हृद्रोगस्तमकश्चैव"),
+         ("चविभावयेच्च", "च विभावयेच्च"), ("प्रवदेदसाध्यौं", "प्रवदेदसाध्यां")],
+    16: [("कासश्वा साद्युपसृष्ट", "कासश्वासाद्युपसृष्ट")],
+    17: [("यथैवाद्रे र्ण चर्मणा", "यथैवार्द्रेण चर्मणा")],
+}
+OCR_LOG = {
+    13: ["13/1 'अत्युच्चभाषण विषाध्यय नाभिघात' → 'अत्युच्चभाषणविषाध्ययनाभिघात' (spaces inside a compound; line-end hyphen kept as in the source)",
+         "13/3 'कफरुद्धकण्ठःस्वल्पं' → 'कफरुद्धकण्ठः स्वल्पं', 'सर्वात्मकेभवति' → 'सर्वात्मके भवति' (missing spaces)",
+         "13/4 'क्षयमाप्नुयाच्चवागेष' → 'क्षयमाप्नुयाच्च वागेष' (missing space)",
+         "13/4 'अन्तर्गतरस्वरम्' → 'अन्तर्गतस्वरम्' (stray र; the only letter-level change, see content-review.md)"],
+    14: ["14/3 'चास्यमथारुचिश्चत्रिदोषजे' → '… अरुचिश्च त्रिदोषजे' (missing space)",
+         "14/4 stray marks: 'पवनेनै' → 'पवनेन', 'बहुलैं' → 'बहुलं', 'श्लेष्मात्मकैं' → 'श्लेष्मात्मकं' (OCR ै/ैं for ं)"],
+    15: ["15/7 'सतिक्तंधूम्रं' → 'सतिक्तं धूम्रं'; 15/9 'सान्द्रो ष्णरक्तं' → 'सान्द्रोष्णरक्तं' (spacing)",
+         "15/13 'क्रिमिहृद्रो गतुल्येन', 15/15 'हृद्रो गस्तमकश्चैव' → joined (the द्रो-split seen across this OCR)",
+         "15/12 'चविभावयेच्च' → 'च विभावयेच्च' (missing space)",
+         "15/14 'प्रवदेदसाध्यौं' → 'प्रवदेदसाध्यां' (OCR ौं for ां)"],
+    16: ["16/10 'कासश्वा साद्युपसृष्ट' → 'कासश्वासाद्युपसृष्ट' (space inside a compound)"],
+    17: ["17/1 the heading line 'अथ मूर्च्छाभ्रमनिद्रा तन्द्रा संन्यासनिदानम्' that the OCR runs into verse 1 is dropped (as for every chapter)",
+         "17/12 'यथैवाद्रे र्ण चर्मणा' → 'यथैवार्द्रेण चर्मणा' (reph and conjunct broken by the OCR, see content-review.md)"],
+}
+
+
+def clean(s: str) -> str:
+    s = s.replace("!", "")
+    s = re.sub(r"द्र (?=\S)", "द्र", s)
+    s = re.sub(r"द्रा (?=[क-ह]्)", "द्रा", s)
+    s = re.sub(r" +(?=[\u093e-\u094d\u0902\u0903])", "", s)
+    s = re.sub(r" +ऽ", "ऽ", s)
+    s = re.sub(r"द्रि (?=[क-ह])", "द्रि", s)
+    s = s.replace("ॄ", "ृ")
+    s = re.sub(r" {2,}", " ", s)
+    return s.strip()
+
+
+def parse(no: int):
+    txt = SRC.read_text()
+    heads = [m for m in re.finditer(r"^==\s*(.+?)\s*==\s*$", txt, re.M)]
+    order = {13: 0, 14: 1, 15: 2, 16: 3, 17: 4}
+    m = heads[order[no]]
+    end = heads[order[no] + 1].start() if order[no] + 1 < len(heads) else len(txt)
+    head = m.group(1).strip()
+    body = txt[m.end():end]
+    for a, b in OCR[no]:
+        assert a in body, (no, a)
+        body = body.replace(a, b)
+    blocks, cur = [], []
+    for line in body.split("\n"):
+        line = line.lstrip(":").rstrip()
+        if not line.strip():
+            if cur:
+                blocks.append(cur)
+                cur = []
+            continue
+        if line.strip().startswith("अथ") and line.strip().endswith("निदानम्"):
+            continue
+        cur.append(line)
+    if cur:
+        blocks.append(cur)
+    out, main, sub = [], 0, 0
+    for b in blocks:
+        mm = re.search(r"\s*([" + D + r"]+)\s*$", b[-1])
+        lines = [clean(x) for x in b]
+        assert mm, (no, b)
+        lines[-1] = clean(b[-1][: mm.start()])
+        k = int(mm.group(1).translate(TO_ASCII))
+        if k == main + 1:
+            label, main, sub = str(k), k, 0
+        else:
+            sub += 1
+            label = f"{main}-{sub}"
+        out.append({"label": label, "sanskrit": "\n".join(lines) + f" ॥ {label.translate(TO_DEV)} ॥"})
+    return head, out
+
+
+def build(no: int):
+    spec = CH[no]
+    head, raw = parse(no)
+    cid = f"madhava.nidana.{no:02d}"
+    labels = [r["label"] for r in raw]
+    vs = spec["verses"]
+    missing = [l for l in labels if l not in vs]
+    extra = [l for l in vs if l not in labels]
+    assert not missing and not extra, (no, missing, extra)
+    verses = []
+    for j, r in enumerate(raw, 1):
+        d = vs[r["label"]]
+        v = {"verse_id": f"{cid}.{j:02d}", "label": r["label"], "kind": "verse", "section_hi": head,
+             "sanskrit": r["sanskrit"], "anuvad_hi": d["a"].strip()}
+        tika = []
+        if d.get("n"):
+            tika.append({"commentary_id": "aaptakosha-note", "label_hi": "अध्ययन-टिप्पणी",
+                         "author": "AaptaKosha editorial", "text_hi": d["n"].strip()})
+        if d.get("c"):
+            tika.append({"commentary_id": "aaptakosha-clinical", "label_hi": "🩺 क्लिनिकल / आधुनिक सन्दर्भ",
+                         "author": "AaptaKosha editorial",
+                         "text_hi": d["c"].strip() + " (सम्भावित तुलना, समानता नहीं — tentative)"})
+        if tika:
+            v["tika"] = tika
+        v["source_locator"] = f"{head}, श्लोक {r['label']} (Wikisource rev 75848)"
+        v["verification_status"] = "needs_print_collation; anuvad_ai_drafted_2026_12"
+        if d.get("doubt"):
+            v["quality_flags"] = ["reading_doubtful_see_review"]
+        v["tier"] = "important" if d.get("t") == "i" else "unimportant"
+        if v["tier"] == "important":
+            v["padaccheda_sa"] = d["pc"].strip()
+            v["anvaya_sa"] = d["an"].strip()
+            v["shabdartha"] = [{"pada": p.split("=", 1)[0].strip(), "artha_hi": p.split("=", 1)[1].strip()}
+                               for p in d["sh"].split("|")]
+            v["bhavartha_hi"] = d["bh"].strip()
+        verses.append(v)
+    units, rn = [], []
+    for k, (a, b, title, summ, note) in enumerate(spec["units"], 1):
+        ids = [v["verse_id"] for v in verses if a <= int(v["label"].split("-")[0]) <= b]
+        units.append({"unit_id": f"{cid}.unit-{k:02d}", "title_hi": title, "summary_hi": summ,
+                      "range": f"{a}-{b}", "verse_ids": ids})
+        rn.append({"range": f"{a}-{b}", "kind": "summary", "text_hi": note})
+    covered = {i for u in units for i in u["verse_ids"]}
+    assert covered == {v["verse_id"] for v in verses}, no
+    n_imp = sum(v["tier"] == "important" for v in verses)
+    doc = {
+        "schema_version": 1, "content_id": cid, "kind": "samhita_chapter", "text_id": "madhava-nidana",
+        "text_title_hi": "माधवनिदान", "section_id": "nidanasthana", "section_title_hi": "निदानस्थान",
+        "chapter_no": no, "title_hi": head, "title_en": spec["title_en"], "completeness": "full",
+        "curriculum_refs": ["AyUG-RN"],
+        "sources": [{"name": "Wikisource — माधवनिदानम् (revision 75848, 2016-08-12)", "url": WS_URL,
+                     "role": "primary Sanskrit transcription (CC BY-SA 4.0 transcription of the public-domain text)"}],
+        "editorial_notes": [
+            "मूल संस्कृत Wikisource (rev 75848) से लिया गया है; केवल रिक्त-स्थान और स्पष्ट OCR-त्रुटियाँ सुधारी गई हैं (सूची provenance फ़ाइल और content-review.md में), और प्रत्येक श्लोक के अन्त में स्रोत की श्लोक-संख्या ॥ ॥ में दी गई है। मुद्रित संस्करण से मिलान (collation) अभी शेष है।",
+            "श्लोक-संख्या Wikisource के अनुसार है; जहाँ स्रोत में संख्या दोबारा 1 से आरम्भ होती है, वहाँ label \"मुख्य श्लोक-उपक्रम\" (जैसे 19-1) रखा गया है।",
+            "AaptaKosha editorial, AI-drafted (Dec 2026), विशेषज्ञ समीक्षा शेष: इकाई-शीर्षक और सार, प्रत्येक श्लोक का tier (important/unimportant), important श्लोकों के पदच्छेद, अन्वय, शब्दार्थ और भावार्थ, सभी श्लोकों का हिन्दी अनुवाद, अध्ययन-टिप्पणी और 🩺 क्लिनिकल टिप्पणी। अनुवाद में अनुवादक द्वारा जोड़े गए शब्द [कोष्ठक] में हैं। आधुनिक तुलना केवल 🩺 टिप्पणी में है, अनुवाद में नहीं।",
+            "यह किसी शास्त्रीय टीका (मधुकोश, आतङ्कदर्पण) का अनुवाद नहीं है; मधुकोश का पाठ अभी उपलब्ध नहीं है, इसलिए unimportant श्लोकों में केवल हिन्दी अनुवाद दिया गया है। संदिग्ध पाठ वाले श्लोक reading_doubtful_see_review से चिह्नित हैं।",
+        ],
+        "units": units, "verses": verses, "range_notes": rn,
+    }
+    path = f"samhita/madhava-nidana/{cid}.json"
+    (DATA / path).write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+    prov = {
+        "content_id": cid,
+        "built_by": "packages/content/scripts/fixes/2026-12-madhava-13-17.py (11 Dec 2026)",
+        "source": {"name": "Wikisource माधवनिदानम्", "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
+                   "revision_id": 75848, "revision_timestamp": "Fri 2016-08-12 9:37 AM IST (UTC+05:30)",
+                   "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+                   "section_heading": head,
+                   "saved_copy": "scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt"},
+        "normalisation": ["stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
+                          "joined OCR splits after द्र / द्रि / द्रा+conjunct; closed spaces before matras and avagraha",
+                          "removed stray \"!\"", "appended ॥ verse-number ॥ from the source numbering"] + OCR_LOG[no],
+        "verse_count": len(verses), "important_count": n_imp,
+        "labels_non_sequential": [v["label"] for v in verses if "-" in v["label"]],
+        "layers": {"sanskrit": "Wikisource rev 75848",
+                   "units_tiers_padaccheda_anvaya_shabdartha_bhavartha_anuvad_notes_clinical":
+                       "AaptaKosha editorial, AI-drafted Dec 2026, needs expert review",
+                   "classical_tika": "none (Madhukosha text not in the repo)"},
+    }
+    (DATA / f"provenance/{cid}.json").write_text(json.dumps(prov, ensure_ascii=False, indent=2) + "\n")
+
+    # registry: place after the previous Madhava chapter, renumber orders
+    reg_p = DATA / "registry.json"
+    reg = json.loads(reg_p.read_text())
+    E = [e for e in reg["entries"] if e["content_id"] != cid]
+    entry = {"content_id": cid, "kind": "samhita_chapter", "path": path, "title_hi": head,
+             "title_en": spec["title_en"], "text_id": "madhava-nidana", "section_id": "nidanasthana",
+             "chapter_no": no, "completeness": "full", "provenance_path": f"provenance/{cid}.json", "order": 0}
+    mn = [i for i, e in enumerate(E) if e.get("text_id") == "madhava-nidana" and e["kind"] == "samhita_chapter"
+          and e["chapter_no"] < no]
+    E.insert(mn[-1] + 1, entry)
+    for i, e in enumerate(E, 1):
+        e["order"] = i
+    reg["entries"] = E
+    reg_p.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n")
+
+    # curriculum: Roga Nidan Paper II lists every Madhava chapter
+    cur_p = DATA / "curriculum/curriculum.ncism.bams.y2.json"
+    cur = json.loads(cur_p.read_text())
+
+    def walk(n):
+        if isinstance(n, dict):
+            if n.get("node_id") == "y2-rn-paper2":
+                ids = n["content_ids"]
+                if cid not in ids:
+                    prev = f"madhava.nidana.{no - 1:02d}"
+                    ids.insert(ids.index(prev) + 1 if prev in ids else len(ids), cid)
+                return True
+            return any(walk(x) for x in n.values())
+        if isinstance(n, list):
+            return any(walk(x) for x in n)
+        return False
+
+    assert walk(cur)
+    cur_p.write_text(json.dumps(cur, ensure_ascii=False, indent=2) + "\n")
+    print(cid, head, len(verses), "verses,", n_imp, "important")
+
+
+if __name__ == "__main__":
+    for a in sys.argv[1:]:
+        build(int(a))
