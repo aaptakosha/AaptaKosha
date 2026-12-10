@@ -1,0 +1,28 @@
+{
+  "content_id": "madhava.nidana.16",
+  "built_by": "packages/content/scripts/fixes/2026-12-madhava-13-17.py (11 Dec 2026)",
+  "source": {
+    "name": "Wikisource माधवनिदानम्",
+    "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
+    "revision_id": 75848,
+    "revision_timestamp": "Fri 2016-08-12 9:37 AM IST (UTC+05:30)",
+    "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+    "section_heading": "तृष्णानिदानम्",
+    "saved_copy": "scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt"
+  },
+  "normalisation": [
+    "stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
+    "joined OCR splits after द्र / द्रि / द्रा+conjunct; closed spaces before matras and avagraha",
+    "removed stray \"!\"",
+    "appended ॥ verse-number ॥ from the source numbering",
+    "16/10 'कासश्वा साद्युपसृष्ट' → 'कासश्वासाद्युपसृष्ट' (space inside a compound)"
+  ],
+  "verse_count": 10,
+  "important_count": 8,
+  "labels_non_sequential": [],
+  "layers": {
+    "sanskrit": "Wikisource rev 75848",
+    "units_tiers_padaccheda_anvaya_shabdartha_bhavartha_anuvad_notes_clinical": "AaptaKosha editorial, AI-drafted Dec 2026, needs expert review",
+    "classical_tika": "none (Madhukosha text not in the repo)"
+  }
+}

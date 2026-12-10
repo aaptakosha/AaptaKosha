@@ -670,3 +670,13 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 - Parallels at chapter level: च. चि. २० (छर्दिचिकित्सा), सु. उ. ४९ (छर्दिप्रतिषेध) — confirm chapter numbers.
 - 🩺 tentative: feculent vomiting ~ intestinal obstruction (15/11); दौहृदजा ~ morning sickness / hyperemesis gravidarum (15/12);
   haematemesis / dehydration as danger signs (15/14).
+
+### Ch 16 तृष्णानिदानम् — 10 verses (8 important, 2 unimportant)
+- **OCR fix:** 16/10 `कासश्वा साद्युपसृष्ट` joined. Nothing else changed in the witness.
+- **Witness kept, editorial reading differs (flagged):** 16/5 `तयाऽदितः` read `तया अर्दितः`; 16/6 `क्षयसभवा` read `क्षयसम्भवा`;
+  16/7 `पेपीयतेऽम्भ स` read `…ऽम्भः स` (visarga lost); 16/8 `तथाऽम्ल लवणं` read `तथा अम्लं लवणं`. Check all four against a print.
+- Count: the chapter names seven तृष्णा (वात, पित्त, कफ, क्षतजा, क्षयजा, आमजा, भक्तोद्भवा) and describes उपसर्गजा separately (16/9);
+  the note says so and does not quote other samhitas' counts.
+- Parallels at chapter level: च. चि. २२ (तृष्णाचिकित्सा), सु. उ. ४८ (तृष्णाप्रतिषेध) — confirm chapter numbers.
+- 🩺 tentative: polydipsia / dehydration / diabetes work-up (16/1); post-haemorrhage thirst ~ early hypovolaemia (16/6);
+  severe dehydration / shock (16/10).
