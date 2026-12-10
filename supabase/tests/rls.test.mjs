@@ -124,12 +124,25 @@ await rejects(() => asAdmin("delete from public.feedback"), "deleting feedback")
 await as(B, `insert into public.notes (content_id, body) values ('charaka.sutra.01', 'B note')`);
 await as(A, `insert into public.feedback (user_id, message, email) values ('${A}', 'reply to me', 'a@example.com')`);
 await as(A, `insert into public.app_errors (user_id, platform, message) values ('${A}', 'android', 'boom')`);
+// Push tokens: own rows only; a device token moves to whoever registers it; rows go with the account.
+await as(A, "select public.register_push_token('ExponentPushToken[aaaaaaaaaaaa]', 'android')");
+await as(B, `insert into public.push_tokens (user_id, token) values ('${B}', 'ExponentPushToken[bbbbbbbbbbbb]')`);
+assert.equal((await as(A, "select count(*)::int as n from public.push_tokens")).rows[0].n, 1, "learner sees only own push tokens");
+await rejects(() => as(A, `insert into public.push_tokens (user_id, token) values ('${B}', 'ExponentPushToken[spoofspoof00]')`), "push token for another user");
+assert.equal((await as(A, "update public.push_tokens set platform = 'web' where token = 'ExponentPushToken[bbbbbbbbbbbb]' returning id")).rows.length, 0, "cannot update another user's token");
+assert.equal((await as(A, "delete from public.push_tokens where token = 'ExponentPushToken[bbbbbbbbbbbb]' returning id")).rows.length, 0, "cannot delete another user's token");
+await rejects(() => asAnon("select public.register_push_token('ExponentPushToken[anonanonanon]', 'android')"), "anonymous register_push_token()");
+await rejects(() => asAnon("select * from public.push_tokens"), "anonymous push token read");
+await as(B, "select public.register_push_token('ExponentPushToken[aaaaaaaaaaaa]', 'android')");
+assert.equal((await one("select user_id::text as u from public.push_tokens where token = 'ExponentPushToken[aaaaaaaaaaaa]'")).u, B, "re-registering a device token moves it to the new user");
+await as(A, "select public.register_push_token('ExponentPushToken[aaaaaaaaaaaa]', 'android')");
 await rejects(() => asAnon("select public.delete_my_account()"), "anonymous delete_my_account()");
 await as(A, "select public.delete_my_account()");
 for (const t of ["notes", "bookmarks", "progress", "flashcard_reviews", "quiz_attempts", "study_days", "streaks"]) {
   assert.equal((await one(`select count(*)::int as n from public.${t} where user_id = '${A}'`)).n, 0, `${t}: deleted with the account`);
 }
 assert.equal((await one(`select count(*)::int as n from public.profiles where id = '${A}'`)).n, 0, "profile deleted");
+assert.equal((await one(`select count(*)::int as n from public.push_tokens where user_id = '${A}'`)).n, 0, "push tokens deleted with the account");
 assert.equal((await one(`select count(*)::int as n from auth.users where id = '${A}'`)).n, 0, "auth user deleted");
 assert.equal((await one(`select count(*)::int as n from auth.users where id = '${B}'`)).n, 1, "other users untouched");
 assert.equal((await one(`select count(*)::int as n from public.notes where user_id = '${B}'`)).n, 1, "other users' data untouched");
