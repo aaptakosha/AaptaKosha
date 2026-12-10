@@ -747,3 +747,23 @@ Part A = NCISM Topic 2, Part B = NCISM Topic 4 (the Paper I index says so).
 - **Editorial:** all example sentences in the अव्यय tables and the fill-in SAQ (simple Sanskrit, AI-drafted — please check grammar),
   गुण–वृद्धि table examples (विद् → वेद/वैद्य, कृ → कर्म), MCQs. No infographic (tables suffice). No PYQ data for these topics in the repo.
 - **Glossary:** 23 terms added to `packages/content/glossary/glossary.json`.
+
+## `note.sanskrit.08-upasarga-pratyaya` — Sanskrit, Chapter 3: उपसर्गाः · Chapter 10: प्रत्ययाः (interim) (updated 11 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id).
+Part A = NCISM Topic 3 (full content-rules rewrite). Part B = NCISM Topic 10 as an **interim summary** — its सूत्र boxes are
+"Coming soon"; the Paper I index marks Chapter 10 "interim summary — full rewrite pending".
+
+- **Quoted (6 boxes; 3 important, 3 unimportant)**, every line checked against saved copies: उपसर्गाः क्रियायोगे + वृत्ति (ल. सि. कौ.
+  अच्सन्धि, rev 220428); "उपसर्गास्त्वर्थविशेषस्य द्योतकाः …", "उपसर्गेण धात्वर्थो बलादन्यः प्रतीयते …", "संहितैकपदे नित्या …" (सिद्धान्तकौमुदी,
+  Wikisource page प्रकरण४१-५०, rev 102424, new copy `sanskrit.siddhanta-kaumudi.41-50.sa-wikisource.json`); च. सू. १/२२, १/४७ (अंश)
+  (carakasamhitaonline).
+- **For the reviewer:**
+  - "उपसर्गेण धात्वर्थो …" — सिद्धान्तकौमुदी reads **बलादन्यः प्रतीयते**; बालमनोरमा and other quotations read **बलादन्यत्र नीयते**. Note
+    follows the सिद्धान्तकौमुदी witness.
+  - ल. सि. कौ. वृत्ति list of प्रादि in the witness has typos (निर, दुर, पर, उपि for निर्, दुर्, परि, उप) — not quoted; the list in the
+    note follows NCISM Table 2.
+  - Meaning column of the 22-उपसर्ग table, verb and Ayurveda examples, and all example sentences are editorial — please check.
+  - Part B प्रत्यय table (पठ्/गम्/कृ forms) is editorial; "—" left where a form was not certain (गम् + ण्वुल्, पठ् + णिनि/क्तिन्).
+- No infographic (tables suffice). No PYQ data for these topics in the repo.
+- **Glossary:** 12 terms added.
