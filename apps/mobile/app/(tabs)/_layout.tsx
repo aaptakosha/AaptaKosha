@@ -1,7 +1,7 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { Tabs } from "expo-router";
+import { router, Tabs } from "expo-router";
 import type { ComponentProps } from "react";
-import { Text, View, type ColorValue } from "react-native";
+import { Pressable, Text, View, type ColorValue } from "react-native";
 import { KoshaMark } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
 import { colors } from "../../src/theme";
@@ -35,6 +35,11 @@ export default function TabsLayout() {
         headerShadowVisible: false,
         headerTintColor: colors.forest,
         headerTitleStyle: { fontWeight: "700" },
+        headerRight: () => (
+          <Pressable onPress={() => router.push("/search")} accessibilityRole="button" accessibilityLabel={t("search")} hitSlop={10} style={{ paddingHorizontal: 16 }}>
+            <Ionicons name="search-outline" size={22} color={colors.forest} />
+          </Pressable>
+        ),
       }}
     >
       <Tabs.Screen name="index" options={{ title: t("nav_home"), headerTitle: () => <Brand />, tabBarIcon: icon("home-outline", "home") }} />

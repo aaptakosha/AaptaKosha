@@ -6,19 +6,26 @@ import {
   DAILY_GOAL_ACTIVITIES,
   dayKey,
   EXPLORE_SECTIONS,
+  dailyMcqPool,
   greetingKey,
+  isPyqEntry,
+  pickDailyMcq,
   pickDailyShloka,
   recentDays,
   TEXT_TITLES,
   todayActivities,
+  TODAY_QUICK_LINKS,
+  type DailyMcq,
 } from "@aaptakosha/core";
+import { useState } from "react";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Eyebrow, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
 import { colors, palette, samhitaAccent } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
+import { appHref } from "../../src/web-routes";
 
-/** Home: greeting, streak and goal, Daily Quiz + Practice, today's shloka, and the Explore grid. */
+/** Home (the website's Today bento, native): greeting, continue reading, due flashcards, streak and goal, MCQ of the day, quick links, today's shloka, Explore grid. */
 export default function HomeTab() {
   const { t, data, locale, setLocale } = useApp();
   const today = dayKey();
@@ -35,6 +42,8 @@ export default function HomeTab() {
     .sort((a, b) => b.updated_at.localeCompare(a.updated_at))[0];
   const due = Object.values(data.cards).filter((c) => c && Date.parse(c.due_at) <= Date.now()).length;
   const latestEntry = latest ? content.entry(latest.content_id) : undefined;
+  const mcq = useAsync(async () => pickDailyMcq(dailyMcqPool(await content.getMany("assessment", (e) => !isPyqEntry(e)))), [today]);
+  const studiedToday = days.includes(today);
   const accent = samhitaAccent(daily?.chapter.text_id);
 
   return (
@@ -48,6 +57,27 @@ export default function HomeTab() {
       </View>
       <PaletteBand />
 
+      {latest && latestEntry ? (
+        <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
+          <Pressable accessibilityRole="link">
+            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(latestEntry.text_id).strong }}>
+              <Eyebrow>{t("continue_reading")}</Eyebrow>
+              <P>{latestEntry.title_hi}</P>
+              <ProgressBar percent={latest.percent} />
+            </Card>
+          </Pressable>
+        </Link>
+      ) : (
+        <Link href="/samhita" asChild>
+          <Pressable accessibilityRole="link">
+            <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.forest }}>
+              <Eyebrow>{t("continue_reading")}</Eyebrow>
+              <P>{locale === "hi" ? "किसी संहिता से शुरू करें →" : "Start with a Samhita →"}</P>
+            </Card>
+          </Pressable>
+        </Link>
+      )}
+
       <View style={st.row2}>
         <Card style={[st.stat, { backgroundColor: colors.turmericSoft, borderColor: colors.turmeric }]}>
           <Text style={st.statValue}>🔥 {streak.current}</Text>
@@ -55,6 +85,7 @@ export default function HomeTab() {
           <View style={st.dots}>
             {recentDays(days, 7, today).map((d) => <View key={d.day} style={[st.dot, d.studied && { backgroundColor: colors.turmeric }]} />)}
           </View>
+          <P small muted>{studiedToday ? (locale === "hi" ? "आज पढ़ाई हो गई" : "Studied today") : locale === "hi" ? "आज अभी पढ़ाई नहीं" : "Not studied yet today"}</P>
         </Card>
         <Card style={[st.stat, { backgroundColor: colors.forestSoft, borderColor: colors.forest }]}>
           <Text style={[st.statValue, { color: colors.forest }]}>{Math.min(done, DAILY_GOAL_ACTIVITIES)}/{DAILY_GOAL_ACTIVITIES}</Text>
@@ -81,17 +112,22 @@ export default function HomeTab() {
         </Pressable>
       </Link>
 
-      {latest && latestEntry ? (
-        <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
-          <Pressable accessibilityRole="link">
-            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(latestEntry.text_id).strong }}>
-              <Eyebrow>{t("continue_reading")}</Eyebrow>
-              <P>{latestEntry.title_hi}</P>
-              <ProgressBar percent={latest.percent} />
-            </Card>
-          </Pressable>
-        </Link>
-      ) : null}
+
+      {mcq ? <McqCard q={mcq} /> : null}
+
+      <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.plum }}>
+        <Eyebrow>{locale === "hi" ? "त्वरित लिंक" : "Quick links"}</Eyebrow>
+        <View style={st.quick}>
+          {TODAY_QUICK_LINKS.map((q) => {
+            const href = appHref(q.href);
+            return href ? (
+              <Link key={q.href} href={href} asChild>
+                <Pressable accessibilityRole="link" style={st.quickChip}><Text style={st.quickText}>{q[locale]}</Text></Pressable>
+              </Link>
+            ) : null;
+          })}
+        </View>
+      </Card>
 
       <Card style={{ borderLeftWidth: 4, borderLeftColor: accent.strong }}>
         <Eyebrow>{t("daily_shloka")}</Eyebrow>
@@ -134,6 +170,38 @@ export default function HomeTab() {
   );
 }
 
+/** Today's MCQ: one question a day for everyone; tap an option to see the answer. */
+function McqCard({ q }: { q: DailyMcq }) {
+  const { locale } = useApp();
+  const hi = locale === "hi";
+  const [picked, setPicked] = useState<string | null>(null);
+  return (
+    <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.nila }}>
+      <Eyebrow>{hi ? "आज का MCQ" : "Today's MCQ"}</Eyebrow>
+      <P>{q.prompt}</P>
+      <View style={{ gap: 8 }} accessibilityRole="radiogroup">
+        {q.options.map((o) => {
+          const right = picked && o.id === q.correct;
+          const wrong = picked === o.id && o.id !== q.correct;
+          return (
+            <Pressable key={o.id} disabled={!!picked} onPress={() => setPicked(o.id)} accessibilityRole="radio" accessibilityState={{ checked: picked === o.id, disabled: !!picked }} style={[st.opt, right ? st.optOk : null, wrong ? st.optBad : null]}>
+              <Text style={st.optText}>{o.text}{right ? "  ✓" : wrong ? "  ✗" : ""}</Text>
+            </Pressable>
+          );
+        })}
+      </View>
+      {picked ? (
+        <View style={{ gap: 4 }}>
+          <P small>{picked === q.correct ? (hi ? "सही।" : "Correct.") : hi ? "सही उत्तर चिह्नित है।" : "Not quite — the right answer is marked."}</P>
+          <Link href={{ pathname: "/practice/[id]", params: { id: q.set } }} asChild>
+            <Pressable accessibilityRole="link"><Text style={[st.link, { color: colors.nila }]}>{hi ? "इस सेट से और →" : "More from this set →"}</Text></Pressable>
+          </Link>
+        </View>
+      ) : null}
+    </Card>
+  );
+}
+
 function BigAction({ href, icon, title, sub, tone }: { href: "/daily-quiz" | "/practice"; icon: "flash-outline" | "create-outline"; title: string; sub: string; tone: { strong: string; soft: string; ink: string } }) {
   return (
     <Link href={href} asChild>
@@ -159,4 +227,11 @@ const st = StyleSheet.create({
   bigSub: { color: "#fff", fontSize: 12.5, lineHeight: 18, opacity: 0.92 },
   link: { fontWeight: "700", marginTop: 4 },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
+  quick: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
+  quickChip: { borderWidth: 1, borderColor: colors.plum, backgroundColor: colors.plumSoft, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 8 },
+  quickText: { color: colors.plum, fontWeight: "600" },
+  opt: { borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 11, backgroundColor: "#fff" },
+  optOk: { borderColor: colors.ok, backgroundColor: colors.okSoft },
+  optBad: { borderColor: colors.bad, backgroundColor: colors.badSoft },
+  optText: { fontSize: 15, lineHeight: 22, color: colors.ink },
 });

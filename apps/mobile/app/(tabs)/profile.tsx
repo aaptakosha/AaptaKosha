@@ -89,6 +89,8 @@ export default function ProfileTab() {
       <Card style={{ paddingVertical: 4 }}>
         <LinkRow href="/bookmarks" title={`★ ${t("nav_bookmarks")}`} right={String(d.bookmarks)} />
         <LinkRow href="/notes" title={`✎ ${t("nav_notes")}`} right={String(d.notes)} />
+        <LinkRow href="/search" title={`⌕ ${t("search")}`} />
+        <LinkRow href="/roadmap" title={`🧭 ${locale === "hi" ? "आगामी सुविधाएँ" : "Roadmap"}`} />
         <LinkRow href="/feedback" title={`💬 ${t("feedback")}`} />
       </Card>
 
