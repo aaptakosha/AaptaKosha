@@ -486,6 +486,63 @@ def ks05_pitta_gunas():
     return s
 
 
+VATA_SHADES = [
+    ("#2f62b2", "#e7eefa", "#234b8a"),  # blue (= P["blue"])
+    ("#1f4e96", "#e3ebf8", "#173b72"),  # navy
+    ("#3d7cc9", "#e8f0fb", "#2a5a96"),  # mid blue
+    ("#2a6fa8", "#e4eff8", "#1f5582"),  # steel blue
+    ("#4a69bd", "#eaeefa", "#34509a"),  # indigo-blue
+]
+
+
+def ks04_vata_types():
+    s = Svg(800, 800, "वात के पाँच भेद — five types of वात (अ. हृ. सू. १२/४–९)",
+            "Body outline with five labelled cards in shades of blue: प्राण in the head, उदान in the chest, "
+            "व्यान in the heart moving through the whole body, समान near अग्नि in the कोष्ठ, अपान in the pelvis.")
+    s.header("वात के पाँच भेद — five types", "स्थान (site) and कर्म (action) of each · अ. हृ. सू. १२/४–९", color="blue")
+    s.add('<g fill="#eef2f8" stroke="#b9c6da" stroke-width="2" transform="translate(0 26)">'
+          '<circle cx="400" cy="150" r="48"/><rect x="385" y="194" width="30" height="24"/>'
+          '<path d="M330 216 Q400 206 470 216 L488 300 L478 470 Q400 490 322 470 L312 300 Z"/>'
+          '<path d="M330 220 L282 300 L262 420 L280 424 L304 320 L334 270 Z"/>'
+          '<path d="M470 220 L518 300 L538 420 L520 424 L496 320 L466 270 Z"/>'
+          '<path d="M330 466 L340 700 L380 700 L392 488 Z"/>'
+          '<path d="M470 466 L460 700 L420 700 L408 488 Z"/></g>')
+    # व्यान moves through the whole body: dashed blue outline around the figure
+    s.add('<ellipse cx="400" cy="420" rx="150" ry="300" fill="none" stroke="#3d7cc9" stroke-width="2" '
+          'stroke-dasharray="3 7" opacity="0.7"/>')
+    cards = [
+        ("प्राण", "life breath", ["स्थान: मूर्धा; moves उरस्, कण्ठ", "कर्म: holds बुद्धि, हृदय, इन्द्रिय,", "चित्त; breathing, swallowing"], 20, 112, 124, 400, 168, 0),
+        ("व्यान", "the pervader", ["स्थान: हृदय; whole body, fast", "कर्म: गति, flexion–extension,", "blinking; most actions"], 530, 196, 124, 418, 300, 2),
+        ("उदान", "the upward", ["स्थान: उरस्; moves नासा,", "नाभि, गल", "कर्म: speech, effort, strength,", "complexion, memory"], 20, 262, 148, 380, 268, 1),
+        ("समान", "the balancer", ["स्थान: near अग्नि, in कोष्ठ", "कर्म: takes in, digests,", "separates, releases food"], 530, 384, 124, 405, 404, 3),
+        ("अपान", "the downward", ["स्थान: अपान, श्रोणि, वस्ति,", "मेढ्र, ऊरु", "कर्म: expels शुक्र, आर्तव, शकृत्,", "मूत्र, गर्भ"], 20, 440, 148, 400, 486, 4),
+    ]
+    for name, gloss, lines, x, y, h, dx, dy, k in cards:
+        c = VATA_SHADES[k]
+        ex = x + 250 if x < 400 else x
+        s.line(ex, y + h / 2, dx, dy, c[0], 2.5, extra='stroke-dasharray="6 4"')
+        s.circle(dx, dy, 9, fill=c[0], stroke="#fff", sw=2.5)
+        s.rect(x, y, 250, h, fill="#fff", stroke=c[0], sw=2.5)
+        s.rect(x, y, 250, 36, fill=c[0], rx=12)
+        s.rect(x, y + 20, 250, 16, fill=c[0], rx=0)
+        head = f"{name} ({gloss})"
+        s.text(x + 14, y + 27, head, 19 if text_width(head, 19, True) <= 226 else 17, "#fff", bold=True, maxw=226)
+        for j, ln in enumerate(lines):
+            s.text(x + 14, y + 62 + j * 24, ln, 17, INK, maxw=226)
+    b = P["blue"]
+    s.rect(20, 604, 760, 160, fill=b[1], stroke=b[0], sw=1.5)
+    notes = [
+        "Head to pelvis: प्राण (मूर्धा), उदान (उरस्), व्यान (हृदय), समान (कोष्ठ), अपान (श्रोणि).",
+        "व्यान is seated in the हृदय but moves through the whole body (dotted line).",
+        "Prime site of वात (अ. हृ. सू. १२/१): पक्वाशय — the large intestine.",
+        "चरक (च. सू. १२/८): वायु is तन्त्रयन्त्रधर — it holds the body-machine together.",
+    ]
+    for j, ln in enumerate(notes):
+        s.text(40, 638 + j * 28, ln, 18, INK, maxw=720)
+    s.text(40, 752, "Sources: अ. हृ. सू. १२/१, १२/४–९ · च. सू. १२/८", 15, MUTED, maxw=600)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -495,6 +552,7 @@ FIGS = {
     "ks-02-srotas-overview": ks02_srotas,
     "ks-03-tridosha-zones": ks03_zones,
     "ks-03-ritu-dosha-cycle": ks03_ritu,
+    "ks-04-vata-types": ks04_vata_types,
     "ks-05-pitta-types": ks05_pitta_types,
     "ks-05-pitta-gunas": ks05_pitta_gunas,
 }

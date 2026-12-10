@@ -609,3 +609,23 @@ C (I correct, II incorrect). The app follows NTA's final key; the explanation al
   NCISM topic number, "03" the app's file order. The body (पित्त in full + five types of वात and कफ) matches the slug, so the
   content_id/URL is kept (bookmarks and progress depend on it) and the title now says "Dosha Bheda: Pitta Dosha … (NCISM Topic 5)".
   Same for `note.kriya-sharir.02-tridosha` ("Chapter 3" → "NCISM Topic 3"). H1s in the bodies changed to match.
+
+## `note.kriya-sharir.25-vata-dosha` — Kriya Sharir, Chapter 4: वात दोष (added 11 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending.
+NCISM node `y1-ks-4` now lists this note first; the older combined note `note.kriya-sharir.03-vata-pitta-kapha-bheda` stays linked.
+
+- **Verses quoted (13 boxes)**, each line checked against saved copies in `packages/content/scripts/fixes/sources/` (spacing,
+  hyphens and Wikisource's split sandhi closed up only): सु. सू. २१/५; अ. हृ. सू. १२/१, १/११ (अंश), ११/१–२ (अंश), १२/४–५,
+  १२/६–७, १२/८, १२/९, ११/५–६, ११/१५ (sa.wikisource); च. सू. १/५९, च. सू. १२/४ (parallel), च. सू. १२/८ (अंश) (carakasamhitaonline.com).
+- **For the reviewer:**
+  - अ. हृ. सू. १२/५ — Wikisource gives a variant reading "नासा-नाभि-गलांश् चरन्" (१२.५dv); the note uses the main text "चरेत्".
+  - अ. हृ. सू. ११/५ — the first one and a half lines are मल functions, not वात वृद्धि; the note says so in the अनुवाद. Check the split.
+  - अ. हृ. सू. ११/१–२ is quoted as an extract ending "अनुगृह्णात्यविकृतः …" (the rest of ११/२ is about पित्त).
+  - च. सू. १२/८ is quoted only up to "भवत्यकुपितः" (normal कर्म); the कुपित part is left out.
+  - Hindi अनुवाद of च. सू. १२/८ ("स्थूलाणुस्रोतसां भेत्ता" as "making the channels") and of "गन्धन" (सु. सू. २१/५) are editorial readings.
+- **Not added (unverified, no saved source):** सुश्रुत's five वायु, सु. नि. १ (प्राण, उदान, समान, व्यान, अपान per सुश्रुत, with
+  differences in sites). Add once a Wikisource/verified copy of सुश्रुत निदानस्थान 1 is saved.
+- **Editorial, not classical:** "directions of movement" KEY box, mnemonics, the गुण → function table, MCQs, and the 🩺 modern
+  correlations (marked tentative). No AIAPGET PYQ in the repo's saved papers matched this topic, so no PYQ line.
+- **Infographic:** `apps/web/public/notes/img/ks-04-vata-types.svg` + `.png` (built by `note-images/build.py`, वात in blue shades).

@@ -190,6 +190,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "note.kriya-sharir.22-reproductive-physiology-shukra-artava": () => import("../../data/notes/note.kriya-sharir.22-reproductive-physiology-shukra-artava.json"),
   "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha": () => import("../../data/notes/note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha.json"),
   "note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna": () => import("../../data/notes/note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna.json"),
+  "note.kriya-sharir.25-vata-dosha": () => import("../../data/notes/note.kriya-sharir.25-vata-dosha.json"),
   "note.ncism.bams.roadmap": () => import("../../data/notes/note.ncism.bams.roadmap.json"),
   "note.ncism.sanskrit.chapter-01-varna-vichara": () => import("../../data/notes/note.ncism.sanskrit.chapter-01-varna-vichara.json"),
   "note.padartha-vijnanam.01-ayurveda-nirupana": () => import("../../data/notes/note.padartha-vijnanam.01-ayurveda-nirupana.json"),

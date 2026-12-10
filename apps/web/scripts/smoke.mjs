@@ -107,6 +107,8 @@ const pages = [
   ["/study/note.kriya-sharir.03-vata-pitta-kapha-bheda", "note-section"],
   ["/study/note.kriya-sharir.03-vata-pitta-kapha-bheda", "पित्तं पञ्चात्मकं तत्र पक्वामाशयमध्यगम्"],
   ["/study/note.kriya-sharir.03-vata-pitta-kapha-bheda", "/notes/img/ks-05-pitta-types.svg"],
+  ["/study/note.kriya-sharir.25-vata-dosha", "प्राणादिभेदात्पञ्चात्मा वायुः प्राणोऽत्र मूर्धगः"],
+  ["/study/note.kriya-sharir.25-vata-dosha", "/notes/img/ks-04-vata-types.svg"],
   ["/study/note.kriya-sharir.02-tridosha", "हिन्दी अनुवाद"],
   ["/study/note.kriya-sharir.02-tridosha", "Must know"],
   ["/study/note.sanskrit.paper-2.part-b.01-ayurveda-itihas", "सु. सू. १/२०–२१"],
