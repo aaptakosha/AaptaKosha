@@ -1,7 +1,6 @@
-import { countLabel, isPyqEntry } from "@aaptakosha/core";
+import { aiapgetYears, countLabel, isPyqEntry } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, H2, LinkRow, P, Screen } from "../../src/components/ui";
-import { titleOf } from "../../src/links";
 import { useApp } from "../../src/providers";
 
 const pyqSets = content.list("assessment").filter(isPyqEntry);
@@ -14,8 +13,8 @@ export default function AiapgetScreen() {
       <P muted>{t("aiapget_prep_sub")}</P>
       <Card>
         <H2>{t("aiapget_pyq")}</H2>
-        {pyqSets.map((a) => (
-          <LinkRow key={a.content_id} href={{ pathname: "/practice/[id]", params: { id: a.content_id } }} title={titleOf(a)} right={a.question_count ? countLabel(locale, a.question_count, "questions") : undefined} />
+        {aiapgetYears(pyqSets).map((y) => (
+          <LinkRow key={y.year} href={{ pathname: "/practice/aiapget/[year]", params: { year: String(y.year) } }} title={`AIAPGET ${y.year}`} right={countLabel(locale, y.questions, "questions")} />
         ))}
       </Card>
       <Card style={{ paddingVertical: 4 }}>

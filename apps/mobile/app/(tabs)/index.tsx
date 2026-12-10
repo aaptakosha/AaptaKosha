@@ -33,6 +33,7 @@ export default function HomeTab() {
   const latest = Object.values(data.progress)
     .filter((p) => p.status !== "completed" && content.entry(p.content_id)?.kind === "samhita_chapter")
     .sort((a, b) => b.updated_at.localeCompare(a.updated_at))[0];
+  const due = Object.values(data.cards).filter((c) => c && Date.parse(c.due_at) <= Date.now()).length;
   const latestEntry = latest ? content.entry(latest.content_id) : undefined;
   const accent = samhitaAccent(daily?.chapter.text_id);
 
@@ -67,6 +68,18 @@ export default function HomeTab() {
         <BigAction href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} sub={t("daily_quiz_sub")} tone={palette.nila} />
         <BigAction href="/practice" icon="create-outline" title={t("custom_practice")} sub={t("custom_practice_sub")} tone={palette.sindoor} />
       </View>
+
+      <Link href="/flashcards" asChild>
+        <Pressable accessibilityRole="link">
+          <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.plum, flexDirection: "row", alignItems: "center", gap: 12 }}>
+            <Text style={[st.statValue, { color: colors.plum }]}>{due}</Text>
+            <View style={{ flex: 1 }}>
+              <Eyebrow>{locale === "hi" ? "बकाया फ़्लैशकार्ड" : "Due flashcards"}</Eyebrow>
+              <P small muted>{due ? (locale === "hi" ? "अभी दोहराएँ" : "Review them now") : locale === "hi" ? "सब पूरा · नए कार्ड सीखें" : "All caught up · learn new cards"}</P>
+            </View>
+          </Card>
+        </Pressable>
+      </Link>
 
       {latest && latestEntry ? (
         <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>

@@ -1,9 +1,10 @@
 import { useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useState } from "react";
 import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
-import { allDecks, cardsForDravya, DAILY_NEW_CARDS, nextDueAt, studyQueue, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
+import { allDecks, deckProgress, groupBySubject, subjectName, cardsForDravya, DAILY_NEW_CARDS, nextDueAt, studyQueue, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, Loading, P, Screen } from "../src/components/ui";
+import { GroupTitle, LevelCard } from "../src/components/level-card";
 import { useApp } from "../src/providers";
 import { colors } from "../src/theme";
 import { useAsync } from "../src/use-content";
@@ -100,9 +101,42 @@ function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?
       ) : (
         <Card style={{ alignItems: "center" }}><P>🌿 {t("all_done")}</P></Card>
       )}
+      {!initialDeck && !idsKey ? <DeckGroups decks={decks} /> : null}
     </Screen>
   );
 }
+
+/** Deck cards grouped by subject (curriculum order); each opens a review of that deck. */
+function DeckGroups({ decks }: { decks: Deck[] }) {
+  const { t, locale, data } = useApp();
+  const subjectOf = (id: string) => (id.startsWith("deck.sarangadhara") ? "samhita" : content.entry(id.replace(/^deck\.(dravya\.)/, "$1"))?.subject_ids?.[0]);
+  const groups = groupBySubject(decks, (d) => subjectOf(d.deck_id), SUBJECT_ORDER);
+  return (
+    <View style={{ gap: 8, marginTop: 8 }}>
+      {groups.map((g) => (
+        <View key={g.subject} style={{ gap: 8 }}>
+          <GroupTitle>{g.subject === "samhita" ? (locale === "hi" ? "संहिता · शार्ङ्गधर" : "Samhita · Sharangadhara") : g.subject === "other" ? (locale === "hi" ? "अन्य डेक" : "Other decks") : subjectName(g.subject, locale)}</GroupTitle>
+          {g.items.map((d) => {
+            const p = deckProgress(d.cards.map((c) => c.card_id), data.cards);
+            return (
+              <LevelCard
+                key={d.deck_id}
+                href={{ pathname: "/flashcards", params: { deck: d.deck_id } }}
+                sa={d.title}
+                en={locale === "hi" ? `${d.cards.length} कार्ड` : `${d.cards.length} cards`}
+                extra={locale === "hi" ? `${p.due} बकाया · ${p.fresh} नए · ${p.masteredPercent}% पक्के` : `${p.due} due · ${p.fresh} new · ${p.masteredPercent}% mastered`}
+                accent={colors.plum}
+                soonLabel={t("coming_soon")}
+              />
+            );
+          })}
+        </View>
+      ))}
+    </View>
+  );
+}
+
+const SUBJECT_ORDER = ["AyUG-SN-AI", "AyUG-PV", "AyUG-SA1", "AyUG-RS", "AyUG-KS", "AyUG-RB", "AyUG-AT", "AyUG-SA2", "AyUG-DG", "AyUG-RN", "AyUG-SW"];
 
 const st = StyleSheet.create({
   decks: { gap: 8, paddingVertical: 2 },

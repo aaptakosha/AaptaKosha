@@ -1,39 +1,45 @@
-import { BAMS_YEARS } from "@aaptakosha/core";
-import { StyleSheet, View } from "react-native";
-import { Loading, P, Screen, Tile } from "../../src/components/ui";
+import { subjectSummary } from "@aaptakosha/core";
+import { content } from "@aaptakosha/content";
+import { View } from "react-native";
+import { LevelCard } from "../../src/components/level-card";
+import { Loading, P, Screen } from "../../src/components/ui";
 import { useCurricula } from "../../src/bams";
 import { useApp } from "../../src/providers";
-import { palette } from "../../src/theme";
+import { BAMS_YEARS } from "@aaptakosha/core";
 
-const TONES = [palette.neem, palette.nila, palette.sindoor, palette.plum];
+const entry = (id: string) => content.entry(id);
+const ORD = ["1st", "2nd", "3rd"];
 
-/** BAMS tab: the three professional years (the third is the final year) → subjects → papers → chapters. */
-export default function BamsTab() {
+/** Curriculum tab: the three professional years (Third = Final) as cards → subjects → papers/units → topic hub. */
+export default function CurriculumTab() {
   const { t, locale } = useApp();
   const curricula = useCurricula();
   if (!curricula) return <Loading />;
   return (
     <Screen>
       <P muted>NCISM · {t("bams_course")}</P>
-      <View style={st.grid}>
+      <View style={{ gap: 10 }}>
         {BAMS_YEARS.map((y, i) => {
           const c = curricula.find((x) => x.year === y.year);
-          const tone = TONES[i] ?? palette.neem;
+          const subs = (c?.subjects ?? []).map((s) => subjectSummary(s, entry));
+          const live = subs.some((s) => s.live);
+          const units = subs.reduce((a, s) => a + s.units, 0);
+          const chips = [locale === "hi" ? `${subs.length} विषय` : `${subs.length} subjects`, locale === "hi" ? `${units} इकाइयाँ` : `${units} units`];
+          if (!live) chips.push(t("coming_soon"));
           return (
-            <Tile
+            <LevelCard
               key={y.year}
-              href={{ pathname: "/bams/[year]", params: { year: String(y.year) } }}
-              icon="school-outline"
-              title={y.short[locale]}
-              subtitle={c ? `${y.title[locale]} · ${c.subjects.length} ${t("subjects").toLowerCase()}` : y.title[locale]}
-              badge={c ? undefined : t("coming_soon")}
-              {...tone}
+              href={c ? { pathname: "/bams/[year]", params: { year: String(y.year) } } : undefined}
+              number={ORD[i]}
+              sa={y.title.hi}
+              en={y.title.en}
+              chips={chips}
+              soonLabel={t("coming_soon")}
             />
           );
         })}
+        <LevelCard href="/notes-library" number="✎" sa={locale === "hi" ? "अध्ययन नोट्स" : "Study notes"} en={locale === "hi" ? "विषयवार" : "Grouped by subject"} soonLabel={t("coming_soon")} />
       </View>
     </Screen>
   );
 }
-
-const st = StyleSheet.create({ grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 } });
