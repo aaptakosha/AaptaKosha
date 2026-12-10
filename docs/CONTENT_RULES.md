@@ -65,6 +65,12 @@ Every chapter's shlokas are tagged **important** or **unimportant**. Importance 
 ## 8. Revision mode
 A toggle that shows only भावार्थ, highlights and 🔑 KEY boxes, for quick chapter revision.
 
+## 10. Examples
+- Add a short, concrete example wherever it makes a concept easier to grasp: after a definition, a गुण or कर्म list, a type/भेद, a वृद्धि-क्षय sign, or a calculation.
+- Kinds of example: everyday-life (e.g. रूक्ष गुण — dry skin and cracked lips in winter), dietary (e.g. घृत raises digestion yet calms पित्त), clinical vignette (a 2–3 line patient picture), and exam-style (how a viva question uses it).
+- Keep each example to 1–3 lines, label it **Example:** (or put it inside the matching 🔑 KEY / 🩺 CLINICAL box), and never present an example as a classical quote.
+- Examples are AaptaKosha editorial; clinical examples stay in the 🩺 CLINICAL box and are marked tentative.
+
 ## 9. Build rules (to save effort)
 - **One structured format per shloka**: fields for पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, अनुवाद, टीका, tier, reference, status, PYQ tags, parallels. Web and mobile render boxes from this single source.
 - **Automatic rule checker in CI**: fails on transliteration in Sanskrit fields, a missing reference, or an important shloka missing any required field.
