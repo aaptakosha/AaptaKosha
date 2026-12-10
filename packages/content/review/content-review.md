@@ -726,3 +726,24 @@ nothing in `apps/` or the curriculum referenced it (only the registry and genera
   MCQs, शिक्षा-vs-कौमुदी KEY box. No PYQ in the repo's saved papers matches this topic.
 - **Infographics:** `apps/web/public/notes/img/sn-01-varna-sthana.svg` and `sn-01-pratyahara.svg` (+ PNG), built by `note-images/build.py`.
 - **Glossary:** 42 terms added to `packages/content/glossary/glossary.json` (new file; outside `data/` because the registry has no glossary kind).
+
+## `note.sanskrit.02-samjna-avyaya` — Sanskrit, Chapter 2: संज्ञा-प्रकरणम् · Chapter 4: अव्ययानि (updated 11 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id);
+Part A = NCISM Topic 2, Part B = NCISM Topic 4 (the Paper I index says so).
+
+- **Quoted (21 boxes; 11 important, 10 unimportant)**, every line checked against saved copies: ल. सि. कौ. संज्ञाप्रकरण (rev 44784),
+  अच्सन्धिप्रकरण (rev 220428, new copy `sanskrit.lsk.02-ac-sandhi.sa-wikisource.json`), अव्ययप्रकरण (rev 44691); अष्टाध्यायी अध्याय १
+  (rev 330300); च. सू. १/४५, १/५७ (carakasamhitaonline, existing copy).
+- **For the reviewer:**
+  - ऊकालोऽज्झ्रस्वदीर्घप्लुतः वृत्ति: the witness has a stray accent sign (॑) after "वः" (GRETIL has ";"); printed in the note as a comma.
+  - चादयोऽसत्वे — quoted as in the ल. सि. कौ. witness (single त); standard reading असत्त्वे (the अष्टाध्यायी witness has सत्त्वे but
+    in split form). Marked in the अनुवाद.
+  - सदृशं त्रिषु लिङ्गेषु … — the witness has a broken "&nbsp;" between the half-lines; removed (markup only).
+  - Sutras taken from the अष्टाध्यायी witness instead of the ल. सि. कौ. copy because the latter has typos: समाहारः स्वरितः (कौ.: स्वरतिः),
+    परः संनिकर्षः संहिता (कौ.: संहता). Vrittis with typos not quoted: हलोऽनन्तराः संयोगः (हलिः), संहिता (विर्णानाम्), मुखनासिका (मुखसहति).
+  - NCISM Table 2 list 4.2 ends with "एकथा" in the PDF text layer (font-mapped); taught as **एकदा** (once). NCISM 4.1 lists च twice.
+  - NCISM marks for Topic 2: Table 2 and 6F say 5 (MCQ only); Table 3 heading says 10. The index follows Table 2/6F.
+- **Editorial:** all example sentences in the अव्यय tables and the fill-in SAQ (simple Sanskrit, AI-drafted — please check grammar),
+  गुण–वृद्धि table examples (विद् → वेद/वैद्य, कृ → कर्म), MCQs. No infographic (tables suffice). No PYQ data for these topics in the repo.
+- **Glossary:** 23 terms added to `packages/content/glossary/glossary.json`.
