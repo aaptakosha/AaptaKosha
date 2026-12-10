@@ -2,9 +2,8 @@ import Link from "next/link";
 import { Bi } from "@/components/bi";
 import { DailyShloka, type DailyItem } from "@/components/daily-shloka";
 import { HomeGate } from "@/components/home-gate";
-import { HomeStatus } from "@/components/home-status";
+import { TodayBento, type DailyMcq } from "@/components/today-bento";
 import { ExploreGrid, HowItWorks, LandingCta, libraryNames, type ExploreCounts, type LandingLinks } from "@/components/landing";
-import { Icon, type IconName } from "@/components/icons";
 import { T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
 import { content, registry, titleOf } from "@/lib/content";
@@ -58,6 +57,18 @@ async function dailyItems(): Promise<DailyItem[]> {
     });
   }
   return items;
+}
+
+/** A month of single-answer chapter-test MCQs (official keys only); the bento picks one per day. */
+async function dailyMcqs(): Promise<DailyMcq[]> {
+  const sets = await content.getMany("assessment", (e) => !isPyqEntry(e));
+  const pool = sets.flatMap((a) =>
+    a.questions
+      .filter((q) => q.correct_option_ids.length === 1 && (q.answer_status ?? "official") === "official" && q.prompt_hi.length < 220)
+      .map((q) => ({ id: q.question_id, set: a.content_id, prompt: q.prompt_hi, options: q.options.map((o) => ({ id: o.option_id, text: o.text_hi })), correct: q.correct_option_ids[0]! })),
+  );
+  const step = Math.max(1, Math.floor(pool.length / 31));
+  return pool.filter((_, i) => i % step === 0).slice(0, 31);
 }
 
 /** The verse the "four layers" card links to, and the chapter test that asks about it. */
@@ -160,40 +171,15 @@ export default async function HomePage() {
     </div>
   );
 
-  const quick: { href: string; icon: IconName; tone: string; label: Duo }[] = [
-    { href: "/practice", icon: "practice", tone: "tone-nila", label: { hi: "MCQ अभ्यास", en: "Practise MCQs" } },
-    { href: "/flashcards", icon: "revise", tone: "tone-haridra", label: { hi: "फ्लैशकार्ड दोहराएँ", en: "Revise flashcards" } },
-    { href: "/mock", icon: "timer", tone: "tone-sindoor", label: { hi: "मॉक टेस्ट", en: "Mock test" } },
-    { href: "/dravya", icon: "leaf", tone: "tone-neem", label: { hi: "द्रव्य कार्ड", en: "Dravya cards" } },
-    { href: "/curriculum", icon: "curriculum", tone: "tone-plum", label: { hi: "पाठ्यक्रम", en: "Curriculum" } },
-    { href: "/progress", icon: "me", tone: "tone-ochre", label: { hi: "मेरी प्रगति", en: "My progress" } },
-  ];
-
   const today = (
     <div className="stack today">
       <header className="today-head">
         <p className="eyebrow"><Bi hi="आज" en="Today" /></p>
         <h1><T k="app_name" /></h1>
-        <p className="muted"><Bi hi="आज का एक श्लोक, कुछ MCQ और बकाया कार्ड — बस इतना।" en="One shloka, a few MCQs and your due cards. That's today." /></p>
+        <p className="muted"><Bi hi="आज का एक श्लोक, एक MCQ और बकाया कार्ड — बस इतना।" en="One shloka, one MCQ and your due cards. That's today." /></p>
       </header>
+      <TodayBento titles={titles} mcqs={await dailyMcqs()} />
       {shloka}
-      <HomeStatus titles={titles} />
-      <section aria-label="Quick actions">
-        <ul className="quick-grid">
-          {quick.map((q) => (
-            <li key={q.href}>
-              <Link href={q.href} className={`quick ${q.tone}`}>
-                <span className="feature-icon"><Icon name={q.icon} size={22} /></span>
-                <span><Bi hi={q.label.hi} en={q.label.en} /></span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-      <section>
-        <h2 className="section-title"><T k="samhita_library" /></h2>
-        <SamhitaShelf />
-      </section>
     </div>
   );
 

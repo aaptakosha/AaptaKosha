@@ -25,7 +25,9 @@ const MORE: { title: { hi: string; en: string }; items: Item[] }[] = [
       { href: "/curriculum", hi: "पाठ्यक्रम", en: "Curriculum" },
       { href: "/dravya", hi: "द्रव्य कार्ड", en: "Dravya cards" },
       { href: "/mock", hi: "मॉक टेस्ट", en: "Mock test" },
-      { href: "/practice#aiapget-pyq", hi: "AIAPGET PYQ", en: "AIAPGET PYQ" },
+      { href: "/practice/aiapget", hi: "AIAPGET PYQ", en: "AIAPGET PYQ" },
+      { href: "/flashcards", hi: "फ़्लैशकार्ड", en: "Flashcards" },
+      { href: "/notes", hi: "अध्ययन नोट्स", en: "Study notes" },
       { href: "/search", hi: "खोजें", en: "Search" },
     ],
   },
@@ -34,7 +36,7 @@ const MORE: { title: { hi: string; en: string }; items: Item[] }[] = [
     items: [
       { href: "/progress", hi: "प्रगति", en: "Progress" },
       { href: "/bookmarks", hi: "बुकमार्क", en: "Bookmarks" },
-      { href: "/notes", hi: "मेरे नोट्स", en: "My notes" },
+      { href: "/notes#mine", hi: "मेरे नोट्स", en: "My notes" },
     ],
   },
   {
@@ -47,10 +49,10 @@ const MORE: { title: { hi: string; en: string }; items: Item[] }[] = [
 ];
 
 const TABS: (Item & { icon: IconName })[] = [
-  { href: "/", hi: "आज", en: "Today", icon: "today" },
+  { href: "/", hi: "होम", en: "Home", icon: "home" },
   { href: "/samhita", hi: "संहिता", en: "Samhita", icon: "samhita" },
+  { href: "/curriculum", hi: "पाठ्यक्रम", en: "Curriculum", icon: "curriculum" },
   { href: "/practice", hi: "अभ्यास", en: "Practice", icon: "practice" },
-  { href: "/flashcards", hi: "दोहराएँ", en: "Revise", icon: "revise" },
   { href: "/progress", hi: "मैं", en: "Me", icon: "me" },
 ];
 

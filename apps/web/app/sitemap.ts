@@ -3,12 +3,16 @@ import { SITE_URL } from "@/lib/site";
 import { content } from "@/lib/content";
 import { extraPartParams } from "@/lib/chapter-pages";
 import { divisionParams, hubParams, structures } from "@/lib/structure";
+import { aiapgetYears } from "@aaptakosha/core";
+import { curriculumYears } from "@/lib/curriculum";
+import { notesBySubject } from "@/lib/notes";
+import { samhitaPractice } from "@/lib/practice";
 
 export const dynamic = "force-static";
 
 const STUDY_KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]);
 
-/** Public, indexable pages only. Signed-in pages (bookmarks, notes, progress), auth and /admin are left out. */
+/** Public, indexable pages only. Signed-in pages (bookmarks, progress), auth and /admin are left out. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const url = (path: string, priority = 0.6): MetadataRoute.Sitemap[number] => ({
@@ -18,7 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   });
 
   const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/roadmap", "/privacy", "/account/delete"];
-  const curricula = await content.getMany("curriculum");
+  const years = await curriculumYears();
   const dravya = await content.getMany("dravya_set");
 
   return [
@@ -28,7 +32,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...hubParams().map((p) => url(`/samhita/${p.id}/${p.page}/${p.chapter}`, 0.6)),
     ...content.list("samhita_chapter").map((e) => url(`/samhita/${e.content_id}`)),
     ...(await extraPartParams()).map((p) => url(`/samhita/${p.id}/${p.page}`, 0.5)),
-    ...curricula.flatMap((c) => c.subjects.map((s) => url(`/curriculum/${c.year}/${s.subject_id}`))),
+    ...years.filter((y) => y.curriculum).map((y) => url(`/curriculum/${y.year}`, 0.7)),
+    ...years.flatMap((y) => y.subjects.filter((s) => s.live).map((s) => url(`/curriculum/${y.year}/${s.subject.subject_id}`))),
+    ...years.flatMap((y) => y.subjects.flatMap((s) => s.papers.flatMap((p) => p.units.filter((u) => u.live).map((u) => url(`/curriculum/${y.year}/${s.subject.subject_id}/${u.node.node_id}`, 0.5))))),
+    ...["/practice/subjects", "/practice/samhita", "/practice/aiapget", "/notes"].map((p) => url(p, 0.7)),
+    ...samhitaPractice().filter((t) => t.chapters).map((t) => url(`/practice/samhita/${t.text.text_id}`, 0.5)),
+    ...aiapgetYears(content.list("assessment")).map((y) => url(`/practice/aiapget/${y.year}`, 0.5)),
+    ...(await notesBySubject()).map((g) => url(`/notes/${g.subject}`, 0.5)),
     ...content.list("assessment").map((e) => url(`/practice/${e.content_id}`, 0.5)),
     ...content.practiceSubjects().map((s) => url(`/practice/subject/${s}`, 0.5)),
     ...content.registry.entries.filter((e) => STUDY_KINDS.has(e.kind)).map((e) => url(`/study/${e.content_id}`)),
