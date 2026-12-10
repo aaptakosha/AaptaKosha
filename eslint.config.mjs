@@ -39,7 +39,7 @@ export default tseslint.config(
     },
   },
   {
-    files: ["**/*.cjs", "apps/mobile/babel.config.js", "apps/mobile/metro.config.js"],
+    files: ["**/*.cjs", "apps/mobile/babel.config.js", "apps/mobile/metro.config.js", "apps/mobile/app.config.js"],
     rules: { "@typescript-eslint/no-require-imports": "off" },
   },
 );

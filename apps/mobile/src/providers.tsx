@@ -5,6 +5,7 @@
  * learner is signed in and online.
  */
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { unregisterPushToken } from "./notifications";
 import type { Session } from "@supabase/supabase-js";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
@@ -152,6 +153,8 @@ export function AppProviders({ children }: { children: ReactNode }) {
     timer.current = null;
     if (uid) await syncNow().catch(() => undefined);
     const prev = ownedRef.current.owner;
+    // Remove this device's push token while still signed in (RLS), then stop all local reminders' link to the account.
+    await unregisterPushToken();
     await supabase?.auth.signOut();
     const fresh = await clearLocalData(store, prev);
     setOwned({ owner: null, data: fresh, ready: true });
@@ -164,7 +167,8 @@ export function AppProviders({ children }: { children: ReactNode }) {
     const client = supabase;
     if (timer.current) clearTimeout(timer.current);
     timer.current = null;
-    // No final sync: everything for this account is about to be removed.
+    // No final sync: everything for this account is about to be removed (push tokens cascade with it too).
+    await unregisterPushToken();
     await deleteMyAccount(client);
     const prev = ownedRef.current.owner;
     // The server session is gone with the user, so only clear the local one.

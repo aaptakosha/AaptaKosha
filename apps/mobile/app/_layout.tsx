@@ -3,6 +3,7 @@ import { Pressable, Text, View } from "react-native";
 import { Stack, type ErrorBoundaryProps } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { SafeAreaProvider } from "react-native-safe-area-context";
+import { NotificationsBridge } from "../src/components/notifications-bridge";
 import { AppProviders, useApp } from "../src/providers";
 import { installGlobalErrorHandler, reportError } from "../src/report-error";
 import { colors } from "../src/theme";
@@ -57,6 +58,8 @@ function RootStack() {
       <Stack.Screen name="auth/callback" options={{ title: t("sign_in") }} />
       <Stack.Screen name="delete-account" options={{ title: t("delete_account") }} />
       <Stack.Screen name="feedback" options={{ title: t("feedback_title"), presentation: "modal" }} />
+      <Stack.Screen name="notifications" options={{ title: t("notifications_title") }} />
+      <Stack.Screen name="search" options={{ title: t("search_title") }} />
     </Stack>
   );
 }
@@ -67,6 +70,7 @@ export default function RootLayout() {
       <AppProviders>
         <StatusBar style="dark" />
         <RootStack />
+        <NotificationsBridge />
       </AppProviders>
     </SafeAreaProvider>
   );
