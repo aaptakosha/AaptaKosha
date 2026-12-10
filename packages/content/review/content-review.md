@@ -680,3 +680,22 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 - Parallels at chapter level: च. चि. २२ (तृष्णाचिकित्सा), सु. उ. ४८ (तृष्णाप्रतिषेध) — confirm chapter numbers.
 - 🩺 tentative: polydipsia / dehydration / diabetes work-up (16/1); post-haemorrhage thirst ~ early hypovolaemia (16/6);
   severe dehydration / shock (16/10).
+
+### Ch 17 मूर्च्छाभ्रमनिद्रातन्द्रासंन्यासनिदानम् — 24 verses (19 important, 5 unimportant)
+- **OCR fixes:** the heading line run into 17/1 dropped; **17/12 `यथैवाद्रे र्ण! चर्मणा` → `यथैवार्द्रेण चर्मणा`** (reph and conjunct
+  broken by the OCR — confirm in print). Title written without the witness's stray spaces (`मूर्च्छाभ्रमनिद्रा तन्द्रा संन्यासनिदानम्`
+  in the Wikisource heading; matches `structure/madhava-nidana.json`).
+- **Witness kept:** `मूर्च्छाये` (17/8, 10, 12; flagged on 17/8) read as "मूर्च्छा में"; `अभीघात` (17/1), `बिभावयेत्` (17/6),
+  `प्रबिशति` (17/7) kept as spelled.
+- 17/19-1 (भ्रम लक्षण): Wikisource restarts the count at १ after 19; labelled 19-1 like 12/15-1.
+- **Count of मूर्च्छा:** 17/4 says six; 17/5 names वात आदि, रक्त, मद्य, विष, and 17/13 describes सन्निपातज separately. The notes read
+  the six as वात, पित्त, कफ, रक्त, मद्य, विष — confirm how the syllabus/textbook counts them.
+- 17/14–18 (रक्त-गन्ध theory, रक्तज/मद्यज/विषज signs) marked unimportant; 17/23 `मुक्त्वा सद्यःफलां क्रियाम्` read "without immediate-acting treatment".
+- Parallels at chapter level: सु. उ. ४६ (मूर्च्छाप्रतिषेध), च. सू. २४ (विधिशोणितीय — मद, मूर्च्छा, संन्यास) — confirm.
+- 🩺 tentative: syncope vs seizure (17/13), vasovagal syncope in blood-injury phobia (17/14), vertigo (17/19-1),
+  drowsiness/stupor (17/20), coma as an emergency (17/23).
+
+### MCQ set `madhava.nidana.13-17.revision` (10 questions)
+AaptaKosha editorial, AI-drafted; each question answered by the verse ids in its `refs` (13.1-2, 14.2-3, 15.4, 15.5/15.8, 15.10-11,
+16.2, 16.3, 17.5, 17.19, 17.21). Q on मूर्च्छा count avoided because of the counting question above. Linked from `y2-rn-paper2`
+after `madhava.nidana.17` (the 11-12 set is not linked from the curriculum; left as is).

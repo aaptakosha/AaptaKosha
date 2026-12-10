@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build Madhava Nidana chapters 13-17 (samhita reader) from the saved Wikisource copy.
 
-Usage: python3 2026-12-madhava-13-17.py <chapter_no> [<chapter_no> ...]
+Usage: python3 2026-12-madhava-13-17.py <chapter_no>|rev [...]   (rev = MCQ set madhava.nidana.13-17.revision)
 
 Sanskrit: scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt (sa.wikisource
 माधवनिदानम्, oldid 75848, checked identical to the live revision on 11 Dec 2026). Only spacing and
@@ -35,7 +35,7 @@ OCR = {
          ("क्रिमिहृद्रो गतुल्येन", "क्रिमिहृद्रोगतुल्येन"), ("हृद्रो गस्तमकश्चैव", "हृद्रोगस्तमकश्चैव"),
          ("चविभावयेच्च", "च विभावयेच्च"), ("प्रवदेदसाध्यौं", "प्रवदेदसाध्यां")],
     16: [("कासश्वा साद्युपसृष्ट", "कासश्वासाद्युपसृष्ट")],
-    17: [("यथैवाद्रे र्ण चर्मणा", "यथैवार्द्रेण चर्मणा")],
+    17: [("यथैवाद्रे र्ण! चर्मणा", "यथैवार्द्रेण चर्मणा")],
 }
 OCR_LOG = {
     13: ["13/1 'अत्युच्चभाषण विषाध्यय नाभिघात' → 'अत्युच्चभाषणविषाध्ययनाभिघात' (spaces inside a compound; line-end hyphen kept as in the source)",
@@ -72,7 +72,7 @@ def parse(no: int):
     order = {13: 0, 14: 1, 15: 2, 16: 3, 17: 4}
     m = heads[order[no]]
     end = heads[order[no] + 1].start() if order[no] + 1 < len(heads) else len(txt)
-    head = m.group(1).strip()
+    head = m.group(1).strip()  # Wikisource heading (kept in provenance)
     body = txt[m.end():end]
     for a, b in OCR[no]:
         assert a in body, (no, a)
@@ -108,7 +108,8 @@ def parse(no: int):
 
 def build(no: int):
     spec = CH[no]
-    head, raw = parse(no)
+    ws_head, raw = parse(no)
+    head = ws_head.replace(" ", "")  # ch 17 heading has stray spaces in the witness
     cid = f"madhava.nidana.{no:02d}"
     labels = [r["label"] for r in raw]
     vs = spec["verses"]
@@ -174,7 +175,7 @@ def build(no: int):
         "source": {"name": "Wikisource माधवनिदानम्", "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
                    "revision_id": 75848, "revision_timestamp": "Fri 2016-08-12 9:37 AM IST (UTC+05:30)",
                    "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
-                   "section_heading": head,
+                   "section_heading": ws_head,
                    "saved_copy": "scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt"},
         "normalisation": ["stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
                           "joined OCR splits after द्र / द्रि / द्रा+conjunct; closed spaces before matras and avagraha",
@@ -225,6 +226,80 @@ def build(no: int):
     print(cid, head, len(verses), "verses,", n_imp, "important")
 
 
+
+# ---------------------------------------------------------------- revision set 13-17
+REV_ID = "madhava.nidana.13-17.revision"
+REV_Q = [  # (prompt, [options], correct index, explanation, refs)
+    ("माधवनिदान के अनुसार स्वरभेद कितने प्रकार का है?", ["पाँच", "चार", "छह", "सात"], 2,
+     "श्लोक 13.1-2: वात, पित्त, कफ, सन्निपात, मेद और क्षय से — छह।", ["madhava.nidana.13.01", "madhava.nidana.13.02"]),
+    ("शोक, भय, अति लोभ, क्रोध आदि से उत्पन्न अरोचक में मुख का स्वाद कैसा रहता है?", ["स्वाभाविक", "तिक्त", "मधुर", "अनेक रसों वाला"], 0,
+     "श्लोक 14.2-3: ऐसे अरोचक में मुख स्वाभाविक रहता है, केवल अरुचि होती है; अनेक रस त्रिदोषज में।", ["madhava.nidana.14.02", "madhava.nidana.14.03"]),
+    ("'छर्दि' नाम का आधार क्या बताया गया है?", ["दोष का अधोगमन", "दोष का वेगों से मुख को ढकना", "अन्न का अपाक", "कोष्ठ में शूल"], 1,
+     "श्लोक 15.4: छादयन्नाननं वेगैः … निरुच्यते छर्दिरिति।", ["madhava.nidana.15.04"]),
+    ("इनमें से कौन छर्दि का पूर्वरूप नहीं है?", ["हृल्लास", "उद्गार-रोध", "लवण और पतला प्रसेक", "रोमहर्ष"], 3,
+     "श्लोक 15.5 में हृल्लास, उद्गार-रोध, लवण-तनु प्रसेक और अन्न-पान से द्वेष पूर्वरूप हैं; रोमहर्ष कफज छर्दि का रूप है (15.8)।", ["madhava.nidana.15.05", "madhava.nidana.15.08"]),
+    ("मल-मूत्र के समान गन्ध और वर्ण वाली, अति वेग से होने वाली छर्दि का परिणाम क्या कहा गया है?", ["स्वतः शान्ति", "सुखसाध्य", "शीघ्र विनाश", "याप्य"], 2,
+     "श्लोक 15.10-11: तयाऽर्दितश्चाशु विनाशमेति — शीघ्र मृत्यु।", ["madhava.nidana.15.10", "madhava.nidana.15.11"]),
+    ("माधवनिदान के अनुसार तृष्णा कितने प्रकार की है?", ["पाँच", "सात", "छह", "आठ"], 1,
+     "श्लोक 16.2: वात, पित्त, कफ (तीन), क्षतजा, क्षयजा, आमजा और भक्तोद्भवा (सातवीं)।", ["madhava.nidana.16.02"]),
+    ("कौन-सी तृष्णा शीतल जल से बढ़ती है?", ["पित्तज", "कफज", "क्षयज", "वातज"], 3,
+     "श्लोक 16.3: मारुतसम्भवा तृष्णा … शीताभिरद्भिश्च विवृद्धिमेति।", ["madhava.nidana.16.03"]),
+    ("सभी छह मूर्च्छाओं में कौन-सा दोष प्रधान रहता है?", ["पित्त", "वात", "कफ", "रक्त"], 0,
+     "श्लोक 17.5: षट्स्वप्येतासु पित्तं तु प्रभुत्वेनावतिष्ठते।", ["madhava.nidana.17.05"]),
+    ("तन्द्रा किनसे उत्पन्न होती है?", ["पित्त और तम", "रज, पित्त और वात", "तम, वात और कफ", "कफ और तम"], 2,
+     "श्लोक 17.19: तमोवातकफात्तन्द्रा; मूर्च्छा पित्त-तम, भ्रम रज-पित्त-वात, निद्रा कफ-तम से।", ["madhava.nidana.17.19"]),
+    ("कौन-सी अवस्था औषध के बिना शान्त नहीं होती?", ["मद", "मूर्च्छा", "संन्यास", "निद्रा"], 2,
+     "श्लोक 17.21: मद और मूर्च्छा दोषों के वेग पूरे होने पर स्वयं शान्त होते हैं, संन्यास औषध के बिना नहीं।", ["madhava.nidana.17.21"]),
+]
+
+
+def build_revision():
+    qs = []
+    for i, (p, opts, ci, ex, refs) in enumerate(REV_Q, 1):
+        qs.append({"question_id": f"{REV_ID}.q{i:02d}", "prompt_hi": p,
+                   "options": [{"option_id": f"o{k}", "text_hi": t} for k, t in enumerate(opts, 1)],
+                   "correct_option_ids": [f"o{ci + 1}"], "explanation_hi": ex, "refs": refs, "points": 1})
+    doc = {"schema_version": 1, "content_id": REV_ID, "kind": "assessment",
+           "title_hi": "माधवनिदान १३-१७ — स्वरभेद, अरोचक, छर्दि, तृष्णा, मूर्च्छा पुनरावृत्ति", "subject_id": "AyUG-RN",
+           "chapter_ref": "madhava.nidana.17", "mode": "chapter_revision", "status": "published",
+           "curriculum_refs": ["AyUG-RN"], "questions": qs}
+    (DATA / f"assessments/{REV_ID}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+    prov = {"content_id": REV_ID, "origin": "AaptaKosha editorial, AI-drafted (Dec 2026)",
+            "basis": "Each question is answered by the Madhava Nidana verse(s) in its refs (Wikisource mula, rev 75848).",
+            "review_status": "needs_expert_review"}
+    (DATA / f"provenance/{REV_ID}.json").write_text(json.dumps(prov, ensure_ascii=False, indent=2) + "\n")
+    reg_p = DATA / "registry.json"
+    reg = json.loads(reg_p.read_text())
+    E = [e for e in reg["entries"] if e["content_id"] != REV_ID]
+    prev = [i for i, e in enumerate(E) if e["content_id"] == "madhava.nidana.11-12.revision"][0]
+    E.insert(prev + 1, {"content_id": REV_ID, "kind": "assessment", "path": f"assessments/{REV_ID}.json",
+                        "title_hi": doc["title_hi"], "subject_ids": ["AyUG-RN"], "chapter_ref": "madhava.nidana.17",
+                        "question_count": len(qs), "provenance_path": f"provenance/{REV_ID}.json", "order": 0})
+    for i, e in enumerate(E, 1):
+        e["order"] = i
+    reg["entries"] = E
+    reg_p.write_text(json.dumps(reg, ensure_ascii=False, indent=2) + "\n")
+    cur_p = DATA / "curriculum/curriculum.ncism.bams.y2.json"
+    s = cur_p.read_text()
+    cur = json.loads(s)
+
+    def walk(n):
+        if isinstance(n, dict):
+            if n.get("node_id") == "y2-rn-paper2":
+                if REV_ID not in n["content_ids"]:
+                    n["content_ids"].insert(n["content_ids"].index("madhava.nidana.17") + 1, REV_ID)
+                return True
+            return any(walk(x) for x in n.values())
+        return any(walk(x) for x in n) if isinstance(n, list) else False
+
+    assert walk(cur)
+    cur_p.write_text(json.dumps(cur, ensure_ascii=False, indent=2) + "\n")
+    print(REV_ID, len(qs), "questions")
+
+
 if __name__ == "__main__":
     for a in sys.argv[1:]:
-        build(int(a))
+        if a == "rev":
+            build_revision()
+        else:
+            build(int(a))

@@ -1,0 +1,31 @@
+{
+  "content_id": "madhava.nidana.17",
+  "built_by": "packages/content/scripts/fixes/2026-12-madhava-13-17.py (11 Dec 2026)",
+  "source": {
+    "name": "Wikisource माधवनिदानम्",
+    "page": "https://sa.wikisource.org/wiki/माधवनिदानम्",
+    "revision_id": 75848,
+    "revision_timestamp": "Fri 2016-08-12 9:37 AM IST (UTC+05:30)",
+    "license": "CC BY-SA 4.0 (Wikisource transcription); underlying text public domain",
+    "section_heading": "मूर्च्छाभ्रमनिद्रा तन्द्रा संन्यासनिदानम्",
+    "saved_copy": "scripts/fixes/sources/madhava.nidana.13-17.sa-wikisource-rev75848.txt"
+  },
+  "normalisation": [
+    "stripped leading \":\" wiki indentation and the \"अथ … निदानम्\" opening line",
+    "joined OCR splits after द्र / द्रि / द्रा+conjunct; closed spaces before matras and avagraha",
+    "removed stray \"!\"",
+    "appended ॥ verse-number ॥ from the source numbering",
+    "17/1 the heading line 'अथ मूर्च्छाभ्रमनिद्रा तन्द्रा संन्यासनिदानम्' that the OCR runs into verse 1 is dropped (as for every chapter)",
+    "17/12 'यथैवाद्रे र्ण चर्मणा' → 'यथैवार्द्रेण चर्मणा' (reph and conjunct broken by the OCR, see content-review.md)"
+  ],
+  "verse_count": 24,
+  "important_count": 19,
+  "labels_non_sequential": [
+    "19-1"
+  ],
+  "layers": {
+    "sanskrit": "Wikisource rev 75848",
+    "units_tiers_padaccheda_anvaya_shabdartha_bhavartha_anuvad_notes_clinical": "AaptaKosha editorial, AI-drafted Dec 2026, needs expert review",
+    "classical_tika": "none (Madhukosha text not in the repo)"
+  }
+}
