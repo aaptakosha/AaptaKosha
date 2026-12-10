@@ -657,3 +657,16 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 - 14/2 + 14/3 form one sentence (14/3 is a half-verse in the source numbering); अनुवाद is split across both.
 - 14/4 (a second description of the types, marked unimportant) — parallel सु. उ. ५७ (अरोचकप्रतिषेध) given as a chapter reference; confirm.
 - `मनोघ्न` (14/1) read as "मन को अप्रिय"; `परिहृष्टदन्तः` as दन्तहर्ष. 🩺 tentative: anorexia; stress/depression-related loss of appetite.
+
+### Ch 15 छर्दिनिदानम् — 15 verses (13 important, 2 unimportant)
+- **OCR fixes:** 15/7 `सतिक्तंधूम्रं` spaced; 15/9 `सान्द्रो ष्णरक्तं`, 15/13 `क्रिमिहृद्रो गतुल्येन`, 15/15 `हृद्रो गस्तमकश्चैव` joined;
+  15/12 `चविभावयेच्च` spaced; 15/14 `असाध्यौं` → `असाध्यां` (OCR ौं).
+- **Witness kept, editorial reading differs (flagged `reading_doubtful_see_review`):**
+  - 15/11 `तयाऽदितः` — पदच्छेद/अनुवाद read `तया अर्दितः` (reph apparently lost in OCR).
+  - 15/15 `कासश्वासोऽज्वरो` — the avagraha would give "अज्वर"; अनुवाद reads ज्वर (कासः श्वासो ज्वरो). Check print.
+  - 15/12 `वीभत्सजा` (व) vs `बीभत्स` (ब) in 15/1, 15/4 — kept as in the witness.
+  - 15/8 `विशुद्धं` translated "स्वच्छ"; other readings "श्वेत" / "unmixed". 15/14 `सचन्द्रिका` explained as peacock-feather-eye-like glistening spots (traditional reading).
+- 15/9 `…प्रमोहप्रबला प्रसक्तम्` kept as is (feminine प्रबला with छर्दिः).
+- Parallels at chapter level: च. चि. २० (छर्दिचिकित्सा), सु. उ. ४९ (छर्दिप्रतिषेध) — confirm chapter numbers.
+- 🩺 tentative: feculent vomiting ~ intestinal obstruction (15/11); दौहृदजा ~ morning sickness / hyperemesis gravidarum (15/12);
+  haematemesis / dehydration as danger signs (15/14).
