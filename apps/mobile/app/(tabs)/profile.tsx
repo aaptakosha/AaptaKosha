@@ -1,11 +1,14 @@
+import Ionicons from "@expo/vector-icons/Ionicons";
 import Constants from "expo-constants";
-import { Link, router } from "expo-router";
+import { Link, router, type Href } from "expo-router";
 import * as WebBrowser from "expo-web-browser";
+import type { ComponentProps } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { Button, Card, H2, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
+import { Button, Card, H2, LinkPress, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
 import { titleOf, WEB_URL } from "../../src/links";
+import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
 import { colors } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
@@ -86,14 +89,14 @@ export default function ProfileTab() {
         ) : null}
       </Card>
 
-      <Card style={{ paddingVertical: 4 }}>
-        <LinkRow href="/bookmarks" title={`★ ${t("nav_bookmarks")}`} right={String(d.bookmarks)} />
-        <LinkRow href="/notes" title={`✎ ${t("nav_notes")}`} right={String(d.notes)} />
-        <LinkRow href="/search" title={`⌕ ${t("search")}`} />
-        <LinkRow href="/notifications" title={`🔔 ${t("notifications_title")}`} />
-        <LinkRow href="/roadmap" title={`🧭 ${locale === "hi" ? "आगामी सुविधाएँ" : "Roadmap"}`} />
-        <LinkRow href="/feedback" title={`💬 ${t("feedback")}`} />
-      </Card>
+      <View style={st.grid}>
+        <MeTile href="/bookmarks" icon="star-outline" title={t("nav_bookmarks")} count={d.bookmarks} tone={colors.turmericText} />
+        <MeTile href="/notes" icon="create-outline" title={t("nav_notes")} count={d.notes} tone={colors.plum} />
+        <MeTile href="/search" icon="search-outline" title={t("search")} tone={colors.nila} />
+        <MeTile href="/notifications" icon="notifications-outline" title={t("notifications_title")} tone={colors.forest} />
+        <MeTile href="/roadmap" icon="compass-outline" title={locale === "hi" ? "आगामी सुविधाएँ" : "Roadmap"} tone={colors.ochreText} />
+        <MeTile href="/feedback" icon="chatbubble-ellipses-outline" title={t("feedback")} tone={colors.sindoor} />
+      </View>
 
       {session ? (
         <Card style={{ paddingVertical: 4 }}>
@@ -102,12 +105,31 @@ export default function ProfileTab() {
       ) : null}
 
       <Notice>{t("academic_disclaimer")}</Notice>
-      <View style={st.row}>
-        <Text style={st.link} accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync(`${WEB_URL}/privacy`)}>{t("privacy_policy")}</Text>
-        <Text style={st.link} accessibilityRole="link" onPress={() => void WebBrowser.openBrowserAsync(WEB_URL)}>aaptakosha.vercel.app</Text>
+      <View style={st.footer}>
+        <Pressable accessibilityRole="link" style={st.footLink} onPress={() => void WebBrowser.openBrowserAsync(`${WEB_URL}/privacy`)}>
+          <Ionicons name="shield-checkmark-outline" size={16} color={colors.forest} />
+          <Text style={st.footText}>{t("privacy_policy")}</Text>
+        </Pressable>
+        <Pressable accessibilityRole="link" style={st.footLink} onPress={() => void WebBrowser.openBrowserAsync(WEB_URL)}>
+          <Ionicons name="globe-outline" size={16} color={colors.forest} />
+          <Text style={st.footText}>{SITE_HOST}</Text>
+        </Pressable>
       </View>
       <P muted small>{t("app_version")} {Constants.expoConfig?.version ?? ""} · {t("offline_ready")}</P>
     </Screen>
+  );
+}
+
+/** One Me shortcut as a card in a 2-column grid: icon, title and (where relevant) a count. */
+function MeTile({ href, icon, title, count, tone }: { href: Href; icon: ComponentProps<typeof Ionicons>["name"]; title: string; count?: number; tone: string }) {
+  return (
+    <LinkPress href={href} style={st.tile} accessibilityLabel={count === undefined ? title : `${title}, ${count}`}>
+      <View style={st.tileTop}>
+        <View style={[st.tileIcon, { backgroundColor: tone }]}><Ionicons name={icon} size={20} color="#fff" /></View>
+        {count !== undefined ? <Text style={[st.tileCount, { color: tone }]}>{count}</Text> : <Ionicons name="chevron-forward" size={18} color={colors.muted} />}
+      </View>
+      <Text style={st.tileTitle} numberOfLines={2}>{title}</Text>
+    </LinkPress>
   );
 }
 
@@ -133,4 +155,12 @@ const st = StyleSheet.create({
   heat: { flexDirection: "row", gap: 4, flexWrap: "wrap" },
   cell: { width: 18, height: 18, borderRadius: 4, backgroundColor: colors.line },
   link: { color: colors.forest, fontWeight: "700", textDecorationLine: "underline" },
+  tile: { width: "47%", flexGrow: 1, minHeight: 96, backgroundColor: colors.card, borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 12, gap: 10, justifyContent: "space-between", elevation: 1, shadowColor: "#000", shadowOpacity: 0.06, shadowRadius: 4, shadowOffset: { width: 0, height: 1 } },
+  tileTop: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
+  tileIcon: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center" },
+  tileCount: { fontSize: 20, fontWeight: "700" },
+  tileTitle: { fontSize: 15, lineHeight: 21, fontWeight: "700", color: colors.ink },
+  footer: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
+  footLink: { flexDirection: "row", alignItems: "center", gap: 6, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.card, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 8 },
+  footText: { color: colors.forest, fontWeight: "600", fontSize: 14 },
 });

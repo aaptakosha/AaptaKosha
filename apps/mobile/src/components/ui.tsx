@@ -1,7 +1,7 @@
 import Ionicons from "@expo/vector-icons/Ionicons";
-import { Link, type Href } from "expo-router";
+import { router, type Href } from "expo-router";
 import type { ComponentProps, ReactNode } from "react";
-import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, type ScrollViewProps, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
+import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, type PressableProps, type ScrollViewProps, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
 import { colors, radius, space } from "../theme";
 
 type IconName = ComponentProps<typeof Ionicons>["name"];
@@ -69,18 +69,29 @@ export function Button({
   );
 }
 
+/**
+ * A pressable that opens an app route. Use this instead of <Link asChild><Pressable style={fn}>:
+ * expo-router's Link (Slot) drops a Pressable's function style, so cards lost their background,
+ * border and row layout on the device (1.0.2). Here the style is applied by Pressable itself.
+ */
+export function LinkPress({ href, style, pressedStyle, children, ...rest }: Omit<PressableProps, "style" | "onPress" | "children"> & { href: Href; style?: StyleProp<ViewStyle>; pressedStyle?: StyleProp<ViewStyle>; children: ReactNode }) {
+  return (
+    <Pressable accessibilityRole="link" {...rest} onPress={() => router.push(href)} style={({ pressed }) => [style, pressed && (pressedStyle ?? { opacity: 0.88 })]}>
+      {children}
+    </Pressable>
+  );
+}
+
 export function LinkRow({ href, title, subtitle, right }: { href: Href; title: string; subtitle?: string; right?: string }) {
   return (
-    <Link href={href} asChild>
-      <Pressable style={({ pressed }) => [s.row, pressed && { backgroundColor: colors.forestSoft }]} accessibilityRole="link">
-        <View style={{ flex: 1 }}>
-          <Text style={s.rowTitle}>{title}</Text>
-          {subtitle ? <Text style={[s.small, s.muted]}>{subtitle}</Text> : null}
-        </View>
-        {right ? <Text style={[s.small, s.muted]}>{right}</Text> : null}
-        <Text style={s.chev}>›</Text>
-      </Pressable>
-    </Link>
+    <LinkPress href={href} style={s.row} pressedStyle={{ backgroundColor: colors.forestSoft }}>
+      <View style={{ flex: 1 }}>
+        <Text style={s.rowTitle}>{title}</Text>
+        {subtitle ? <Text style={[s.small, s.muted]}>{subtitle}</Text> : null}
+      </View>
+      {right ? <Text style={[s.small, s.muted]}>{right}</Text> : null}
+      <Text style={s.chev}>›</Text>
+    </LinkPress>
   );
 }
 
@@ -192,14 +203,12 @@ export function SoonBadge({ label }: { label: string }) {
 /** A colourful grid tile (Explore, BAMS years). */
 export function Tile({ href, title, subtitle, icon, strong, soft, ink, badge }: { href: Href; title: string; subtitle?: string; icon: IconName; strong: string; soft: string; ink: string; badge?: string }) {
   return (
-    <Link href={href} asChild>
-      <Pressable accessibilityRole="link" accessibilityLabel={[title, subtitle, badge].filter(Boolean).join(". ")} style={({ pressed }) => [s2.tile, { backgroundColor: soft, borderColor: strong, opacity: pressed ? 0.85 : 1 }]}>
-        <View style={[s2.tileIcon, { backgroundColor: strong }]}><Ionicons name={icon} size={22} color="#fff" /></View>
-        <Text style={[s2.tileTitle, { color: ink }]} numberOfLines={2}>{title}</Text>
-        {subtitle ? <Text style={s2.tileSub} numberOfLines={2}>{subtitle}</Text> : null}
-        {badge ? <SoonBadge label={badge} /> : null}
-      </Pressable>
-    </Link>
+    <LinkPress href={href} accessibilityLabel={[title, subtitle, badge].filter(Boolean).join(". ")} style={[s2.tile, { backgroundColor: soft, borderColor: strong }]}>
+      <View style={[s2.tileIcon, { backgroundColor: strong }]}><Ionicons name={icon} size={22} color="#fff" /></View>
+      <Text style={[s2.tileTitle, { color: ink }]} numberOfLines={2}>{title}</Text>
+      {subtitle ? <Text style={s2.tileSub} numberOfLines={2}>{subtitle}</Text> : null}
+      {badge ? <SoonBadge label={badge} /> : null}
+    </LinkPress>
   );
 }
 

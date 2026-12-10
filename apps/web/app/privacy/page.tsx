@@ -15,7 +15,7 @@ export default function PrivacyPage() {
 
       <h2>Who we are</h2>
       <p>
-        AaptaKosha (https://aaptakosha.vercel.app and the AaptaKosha Android app) is a free study resource for BAMS students.
+        AaptaKosha (https://aaptakosha.in and the AaptaKosha Android app) is a free study resource for BAMS students.
         Contact: aaptakosha@gmail.com.
       </p>
 

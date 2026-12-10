@@ -1,5 +1,6 @@
 /**
  * Notifications on Android (expo-notifications):
+ * - on the first launch the app asks once for notification permission (reminders default ON);
  * - push: after sign-in the app asks for permission (Android 13+ POST_NOTIFICATIONS), gets this
  *   device's Expo push token and registers it in public.push_tokens; the token row is removed on
  *   sign-out and goes with the account on deletion;
@@ -18,6 +19,7 @@ import { supabase } from "./supabase";
 
 export const SCHEME = "aaptakosha://";
 const TOKEN_KEY = "aaptakosha:push-token";
+const ASKED_KEY = "aaptakosha:notif-asked";
 const WELCOMED_KEY = (uid: string) => `aaptakosha:welcomed:${uid}`;
 const REMINDER_CHANNEL = "reminders";
 
@@ -48,6 +50,18 @@ export async function ensurePermission(): Promise<boolean> {
   if (cur.granted) return true;
   if (!cur.canAskAgain) return false;
   return (await Notifications.requestPermissionsAsync()).granted;
+}
+
+/**
+ * First launch (signed in or not): ask for notification permission once, so the study reminders
+ * (on by default) can be shown. Later launches never ask again; the Notifications screen offers
+ * the phone's settings if the learner said no. Returns whether permission is granted.
+ */
+export async function askOnFirstLaunch(): Promise<boolean> {
+  const asked = await AsyncStorage.getItem(ASKED_KEY).catch(() => "1");
+  if (asked) return (await Notifications.getPermissionsAsync()).granted;
+  await AsyncStorage.setItem(ASKED_KEY, "1").catch(() => undefined);
+  return ensurePermission();
 }
 
 /** Get this device's Expo push token and register it for the signed-in learner. Quietly does nothing on emulators or without permission. */
@@ -106,7 +120,7 @@ const firstLine = (s: string) => (s.split(/\n|।/)[0] ?? s).trim().slice(0, 120
 
 /**
  * Replace every scheduled study reminder with a fresh plan for the next 7 days.
- * Does nothing without notification permission (reminders are never the reason the app asks).
+ * Does nothing without notification permission.
  */
 export async function rescheduleReminders(data: UserData, locale: Locale, settings?: ReminderSettings): Promise<void> {
   if (!(await Notifications.getPermissionsAsync()).granted) return;

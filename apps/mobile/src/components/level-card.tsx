@@ -1,13 +1,13 @@
-import { Link, type Href } from "expo-router";
+import type { Href } from "expo-router";
 import type { ReactNode } from "react";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { colors } from "../theme";
 import { libraryStyles as ls } from "./library-styles";
-import { SoonBadge } from "./ui";
+import { LinkPress, SoonBadge } from "./ui";
 
 /**
- * Card for a level's children (same pattern as the Samhita screens): number, Sanskrit/Hindi name big,
- * English small, up to three chips and an optional score line. Without href it is greyed "Coming soon".
+ * Card for a level's children (same pattern as the Samhita screens): number, main title big (`sa`),
+ * the other-language line small (`en`), up to three chips and an optional score line. Without href it is greyed "Coming soon".
  */
 export function LevelCard({ href, number, sa, en, chips = [], extra, accent = colors.forest, soonLabel }: { href?: Href; number?: string; sa: string; en?: string; chips?: string[]; extra?: ReactNode; accent?: string; soonLabel: string }) {
   const body = (
@@ -37,9 +37,7 @@ export function LevelCard({ href, number, sa, en, chips = [], extra, accent = co
     </View>
   );
   return href ? (
-    <Link href={href} asChild>
-      <Pressable accessibilityRole="link" style={({ pressed }) => ({ opacity: pressed ? 0.88 : 1 })}>{body}</Pressable>
-    </Link>
+    <LinkPress href={href}>{body}</LinkPress>
   ) : (
     body
   );

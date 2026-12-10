@@ -10,10 +10,11 @@ import { BAMS_YEARS } from "@aaptakosha/core";
 const entry = (id: string) => content.entry(id);
 const ORD = ["1st", "2nd", "3rd"];
 
-/** Curriculum tab: the three professional years (Third = Final) as cards → subjects → papers/units → topic hub. */
+/** Curriculum tab: the three professional years (Third = Final) as cards → subjects → papers/units → topic hub. Title in the app language first, the other language below. Notes live inside each subject. */
 export default function CurriculumTab() {
   const { t, locale } = useApp();
   const curricula = useCurricula();
+  const other = locale === "hi" ? "en" : "hi";
   if (!curricula) return <Loading />;
   return (
     <Screen>
@@ -31,14 +32,13 @@ export default function CurriculumTab() {
               key={y.year}
               href={c ? { pathname: "/bams/[year]", params: { year: String(y.year) } } : undefined}
               number={ORD[i]}
-              sa={y.title.hi}
-              en={y.title.en}
+              sa={y.title[locale]}
+              en={y.title[other]}
               chips={chips}
               soonLabel={t("coming_soon")}
             />
           );
         })}
-        <LevelCard href="/notes-library" number="✎" sa={locale === "hi" ? "अध्ययन नोट्स" : "Study notes"} en={locale === "hi" ? "विषयवार" : "Grouped by subject"} soonLabel={t("coming_soon")} />
       </View>
     </Screen>
   );

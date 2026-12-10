@@ -25,3 +25,21 @@ export async function deleteMyAccount(client: RpcClient): Promise<void> {
   const { error } = await client.rpc("delete_my_account");
   if (error) throw new Error(error.message);
 }
+
+/**
+ * The name to greet a signed-in learner with (first word only): the profile's display name, then the
+ * Google full name / name from the auth metadata, then the email's local part ("aanand.k@…" → "Aanand").
+ * Returns undefined when nothing usable is there (signed out).
+ */
+export function greetingName(input: { profileName?: string | null; metadata?: Record<string, unknown> | null; email?: string | null }): string | undefined {
+  const first = (s: unknown) => (typeof s === "string" ? s.trim().split(/\s+/)[0] ?? "" : "");
+  const meta = input.metadata ?? {};
+  for (const c of [input.profileName, meta.full_name, meta.name, meta.given_name]) {
+    const f = first(c);
+    if (f) return f.slice(0, 40);
+  }
+  const local = (input.email ?? "").split("@")[0]?.split("+")[0] ?? "";
+  const part = local.split(/[._-]+/).find((p) => /[a-z]/i.test(p))?.replace(/\d+$/, "");
+  if (!part) return undefined;
+  return (part.charAt(0).toUpperCase() + part.slice(1)).slice(0, 40);
+}

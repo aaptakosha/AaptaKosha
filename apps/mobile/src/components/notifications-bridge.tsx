@@ -1,5 +1,5 @@
 /**
- * Keeps notifications in step with the app: registers the push token after sign-in (and sends the
+ * Keeps notifications in step with the app: asks for permission once on the first launch, registers the push token after sign-in (and sends the
  * welcome notification for a new account), re-plans study reminders when today's study, card due
  * dates, language or settings change and when the app comes back to the foreground, and opens the
  * screen a tapped notification points to.
@@ -9,7 +9,7 @@ import { router } from "expo-router";
 import { useEffect, useMemo, useRef } from "react";
 import { AppState } from "react-native";
 import { dayKey, hashString } from "@aaptakosha/core";
-import { pathFromNotification, registerPushToken, rescheduleReminders, welcomeIfNew } from "../notifications";
+import { askOnFirstLaunch, pathFromNotification, registerPushToken, rescheduleReminders, welcomeIfNew } from "../notifications";
 import { useApp } from "../providers";
 
 const listeners = new Set<() => void>();
@@ -25,6 +25,17 @@ export function NotificationsBridge() {
   useEffect(() => {
     latest.current = { data, locale };
   }, [data, locale]);
+
+  // First launch: ask once (reminders are on by default), then plan them.
+  useEffect(() => {
+    if (!ready) return;
+    const t = setTimeout(() => {
+      void askOnFirstLaunch()
+        .then((granted) => (granted ? rescheduleReminders(latest.current.data, latest.current.locale) : undefined))
+        .catch((e: unknown) => console.warn("notification permission", e));
+    }, 800);
+    return () => clearTimeout(t);
+  }, [ready]);
 
   // After sign-in: permission → push token → welcome (new accounts) → reminders.
   useEffect(() => {

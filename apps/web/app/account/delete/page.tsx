@@ -25,7 +25,7 @@ export default function DeleteAccountPage() {
       <h2>On the website</h2>
       <ol>
         <li>
-          <Link href="/sign-in">Sign in</Link> at aaptakosha.vercel.app with the account you want to delete.
+          <Link href="/sign-in">Sign in</Link> at aaptakosha.in with the account you want to delete.
         </li>
         <li>Open <b>Progress</b> (or come back to this page) and choose <b>Delete account</b>.</li>
         <li>Type <b>DELETE</b> and confirm.</li>

@@ -1,17 +1,15 @@
-import { Link } from "expo-router";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { countLabel, samhitaSthanas, TEXT_ORDER, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { ProgressBar, Screen } from "../../src/components/ui";
+import { LinkPress, ProgressBar, Screen } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
 import { colors, SAMHITA_SHORT, samhitaAccent } from "../../src/theme";
 
 const chapters = content.list("samhita_chapter");
 
-/** Samhita tab: every text as a coloured spine card → its Sthanas → chapters → verses. */
+/** Samhita tab: every text as its own bordered card (colour tag, title, Devanagari name, counts, progress, chevron) → its Sthanas → chapters → verses. */
 export default function SamhitaTab() {
   const { t, locale, data } = useApp();
-  const other = locale === "hi" ? "en" : "hi";
   return (
     <Screen>
       {TEXT_ORDER.map((textId) => {
@@ -21,24 +19,30 @@ export default function SamhitaTab() {
         const done = own.filter((c) => data.progress[c.content_id]?.status === "completed").length;
         const accent = samhitaAccent(textId);
         const title = TEXT_TITLES[textId] ?? { hi: textId, en: textId };
+        const meta = `${sthanas.length} ${t("sthanas")} · ${countLabel(locale, own.length, "chapters")}${live < sthanas.length ? ` · ${sthanas.length - live} ${t("coming_soon").toLowerCase()}` : ""}`;
         return (
-          <Link key={textId} href={{ pathname: "/library/[text]", params: { text: textId } }} asChild>
-            <Pressable accessibilityRole="link" style={({ pressed }) => [st.card, { opacity: pressed ? 0.9 : 1 }]}>
-              <View style={[st.spine, { backgroundColor: accent.strong }]}>
-                <Text style={st.spineText}>{SAMHITA_SHORT[textId]?.[locale] ?? ""}</Text>
+          <LinkPress
+            key={textId}
+            href={{ pathname: "/library/[text]", params: { text: textId } }}
+            accessibilityLabel={`${title.en}, ${title.hi}. ${meta}`}
+            style={[st.card, { borderLeftColor: accent.strong }]}
+          >
+            <View style={st.body}>
+              <View style={[st.tag, { backgroundColor: accent.strong }]}>
+                <Text style={st.tagText}>{SAMHITA_SHORT[textId]?.[locale] ?? ""}</Text>
               </View>
-              <View style={st.body}>
-                <Text style={[st.title, { color: accent.ink }]}>{title[locale]}</Text>
-                <Text style={st.sub}>{title[other]}</Text>
-                <Text style={st.meta}>
-                  {`${sthanas.length} ${t("sthanas")} · ${countLabel(locale, own.length, "chapters")}`}
-                  {live < sthanas.length ? ` · ${sthanas.length - live} ${t("coming_soon").toLowerCase()}` : ""}
-                </Text>
-                {own.length ? <ProgressBar percent={(done / own.length) * 100} /> : null}
-              </View>
-              <Text style={st.chev}>›</Text>
-            </Pressable>
-          </Link>
+              <Text style={[st.title, { color: accent.ink }]}>{locale === "hi" ? title.hi : title.en}</Text>
+              <Text style={st.sub}>{locale === "hi" ? title.en : title.hi}</Text>
+              <Text style={st.meta}>{meta}</Text>
+              {own.length ? (
+                <View style={st.progress}>
+                  <View style={{ flex: 1 }}><ProgressBar percent={(done / own.length) * 100} /></View>
+                  <Text style={st.meta}>{done}/{own.length}</Text>
+                </View>
+              ) : null}
+            </View>
+            <Text style={st.chev}>›</Text>
+          </LinkPress>
         );
       })}
     </Screen>
@@ -46,12 +50,29 @@ export default function SamhitaTab() {
 }
 
 const st = StyleSheet.create({
-  card: { flexDirection: "row", alignItems: "stretch", backgroundColor: colors.card, borderRadius: 16, borderWidth: 1, borderColor: colors.line, overflow: "hidden" },
-  spine: { width: 54, alignItems: "center", justifyContent: "center" },
-  spineText: { color: "#fff", fontWeight: "700", fontSize: 15 },
-  body: { flex: 1, padding: 14, gap: 4 },
-  title: { fontSize: 19, fontWeight: "700" },
-  sub: { fontSize: 14, color: colors.muted },
-  meta: { fontSize: 13, color: colors.muted },
-  chev: { alignSelf: "center", fontSize: 24, color: colors.muted, paddingRight: 12 },
+  card: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: colors.card,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: colors.line,
+    borderLeftWidth: 5,
+    paddingVertical: 14,
+    paddingLeft: 14,
+    paddingRight: 8,
+    elevation: 2,
+    shadowColor: "#000",
+    shadowOpacity: 0.08,
+    shadowRadius: 6,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  body: { flex: 1, gap: 4 },
+  tag: { alignSelf: "flex-start", borderRadius: 6, paddingHorizontal: 8, paddingVertical: 2, marginBottom: 2 },
+  tagText: { color: "#fff", fontWeight: "700", fontSize: 13 },
+  title: { fontSize: 19, lineHeight: 26, fontWeight: "700" },
+  sub: { fontSize: 15, lineHeight: 24, color: colors.muted },
+  meta: { fontSize: 13, lineHeight: 19, color: colors.muted },
+  progress: { flexDirection: "row", alignItems: "center", gap: 10, marginTop: 4 },
+  chev: { fontSize: 26, color: colors.muted, paddingLeft: 8 },
 });

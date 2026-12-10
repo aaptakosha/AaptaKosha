@@ -1,4 +1,4 @@
-/** Me → Notifications: permission state, and study reminders on/off with their times (saved on this device). */
+/** Me → Notifications: study reminders (on by default) with their times, saved on this device; a card to fix permission shows only while notifications are not allowed. */
 import { useEffect, useState } from "react";
 import { AppState, Linking, Pressable, StyleSheet, Switch, Text, View } from "react-native";
 import { formatReminderTime, REMINDER_KINDS, type ReminderKind, type ReminderSettings } from "@aaptakosha/core";
@@ -44,16 +44,13 @@ export default function NotificationsScreen() {
   return (
     <Screen>
       {perm !== "granted" ? (
-        <Card>
-          <P>{hi ? "रिमाइंडर और सूचनाएँ दिखाने के लिए अनुमति चाहिए।" : "Allow notifications to get reminders and updates."}</P>
+        <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.turmeric }}>
+          <P>{hi ? "सूचनाएँ बंद हैं, इसलिए रिमाइंडर नहीं दिखेंगे।" : "Notifications are off, so reminders can't be shown."}</P>
+          <P small muted>{hi ? "फ़ोन की सेटिंग में आप्तकोश के लिए सूचनाएँ चालू करें।" : "Turn on notifications for AaptaKosha in your phone's settings."}</P>
           {perm === "undetermined" ? (
             <Button title={hi ? "सूचनाएँ चालू करें" : "Allow notifications"} onPress={() => void ensurePermission().then(async (ok) => { setPerm(await permissionStatus()); if (ok) remindersChanged(); })} />
-          ) : (
-            <>
-              <P small muted>{hi ? "सूचनाएँ फ़ोन की सेटिंग में बंद हैं।" : "Notifications are turned off in your phone's settings."}</P>
-              <Button variant="ghost" title={hi ? "फ़ोन सेटिंग खोलें" : "Open phone settings"} onPress={() => void Linking.openSettings()} />
-            </>
-          )}
+          ) : null}
+          <Button variant="ghost" title={hi ? "फ़ोन सेटिंग खोलें" : "Open phone settings"} onPress={() => void Linking.openSettings()} />
         </Card>
       ) : null}
 

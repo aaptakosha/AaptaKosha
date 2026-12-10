@@ -19,13 +19,14 @@ import {
 } from "@aaptakosha/core";
 import { useState } from "react";
 import { content } from "@aaptakosha/content";
-import { Button, Card, Eyebrow, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
+import { Button, Card, Eyebrow, LinkPress, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
 import { colors, palette, samhitaAccent } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
+import { useGreetingName } from "../../src/use-greeting-name";
 import { appHref } from "../../src/web-routes";
 
-/** Home (the website's Today bento, native): greeting, continue reading, due flashcards, streak and goal, MCQ of the day, quick links, today's shloka, Explore grid. */
+/** Home (the website's Today bento, native): greeting with the learner's name, continue reading, today's shloka, streak and goal, quiz & practice, due flashcards, MCQ of the day, quick links, Explore grid. */
 export default function HomeTab() {
   const { t, data, locale, setLocale } = useApp();
   const today = dayKey();
@@ -45,12 +46,13 @@ export default function HomeTab() {
   const mcq = useAsync(async () => pickDailyMcq(dailyMcqPool(await content.getMany("assessment", (e) => !isPyqEntry(e)))), [today]);
   const studiedToday = days.includes(today);
   const accent = samhitaAccent(daily?.chapter.text_id);
+  const name = useGreetingName();
 
   return (
     <Screen>
       <View style={st.hello}>
         <View style={{ flex: 1 }}>
-          <Text style={st.greet} accessibilityRole="header">{t(greetingKey(new Date().getHours()))} 🙏</Text>
+          <Text style={st.greet} accessibilityRole="header">{t(greetingKey(new Date().getHours()))}{name ? `, ${name}` : ""} 🙏</Text>
           <P muted>{t("home_sub")}</P>
         </View>
         <Button small variant="ghost" title={locale === "hi" ? "EN" : "हि"} onPress={() => setLocale(locale === "hi" ? "en" : "hi")} />
@@ -77,6 +79,23 @@ export default function HomeTab() {
           </Pressable>
         </Link>
       )}
+
+      <Card style={{ borderLeftWidth: 4, borderLeftColor: accent.strong }}>
+        <Eyebrow>{t("daily_shloka")}</Eyebrow>
+        {daily ? (
+          <>
+            <Sanskrit>{daily.verse.sanskrit}</Sanskrit>
+            <P muted small>
+              {TEXT_TITLES[daily.chapter.text_id]?.hi ?? daily.chapter.text_title_hi} · {daily.chapter.title_hi} · {daily.verse.label}
+            </P>
+            <Link href="/daily-shloka" asChild>
+              <Pressable accessibilityRole="link"><Text style={[st.link, { color: accent.ink }]}>{t("read_chapter")} →</Text></Pressable>
+            </Link>
+          </>
+        ) : (
+          <Loading />
+        )}
+      </Card>
 
       <View style={st.row2}>
         <Card style={[st.stat, { backgroundColor: colors.turmericSoft, borderColor: colors.turmeric }]}>
@@ -127,23 +146,6 @@ export default function HomeTab() {
             ) : null;
           })}
         </View>
-      </Card>
-
-      <Card style={{ borderLeftWidth: 4, borderLeftColor: accent.strong }}>
-        <Eyebrow>{t("daily_shloka")}</Eyebrow>
-        {daily ? (
-          <>
-            <Sanskrit>{daily.verse.sanskrit}</Sanskrit>
-            <P muted small>
-              {TEXT_TITLES[daily.chapter.text_id]?.hi ?? daily.chapter.text_title_hi} · {daily.chapter.title_hi} · {daily.verse.label}
-            </P>
-            <Link href="/daily-shloka" asChild>
-              <Pressable accessibilityRole="link"><Text style={[st.link, { color: accent.ink }]}>{t("read_chapter")} →</Text></Pressable>
-            </Link>
-          </>
-        ) : (
-          <Loading />
-        )}
       </Card>
 
       <SectionTitle>{t("explore")}</SectionTitle>
@@ -204,13 +206,11 @@ function McqCard({ q }: { q: DailyMcq }) {
 
 function BigAction({ href, icon, title, sub, tone }: { href: "/daily-quiz" | "/practice"; icon: "flash-outline" | "create-outline"; title: string; sub: string; tone: { strong: string; soft: string; ink: string } }) {
   return (
-    <Link href={href} asChild>
-      <Pressable accessibilityRole="link" style={({ pressed }) => [st.big, { backgroundColor: tone.strong, opacity: pressed ? 0.9 : 1 }]}>
-        <Ionicons name={icon} size={26} color="#fff" />
-        <Text style={st.bigTitle}>{title}</Text>
-        <Text style={st.bigSub}>{sub}</Text>
-      </Pressable>
-    </Link>
+    <LinkPress href={href} style={[st.big, { backgroundColor: tone.strong, borderColor: tone.strong }]} accessibilityLabel={`${title}. ${sub}`}>
+      <View style={st.bigIcon}><Ionicons name={icon} size={24} color="#fff" /></View>
+      <Text style={st.bigTitle}>{title}</Text>
+      <Text style={st.bigSub}>{sub}</Text>
+    </LinkPress>
   );
 }
 
@@ -222,9 +222,10 @@ const st = StyleSheet.create({
   statValue: { fontSize: 26, fontWeight: "700", color: colors.turmericText },
   dots: { flexDirection: "row", gap: 5 },
   dot: { width: 11, height: 11, borderRadius: 6, backgroundColor: colors.paperDeep },
-  big: { flex: 1, borderRadius: 16, padding: 14, gap: 4, minHeight: 120 },
+  big: { flex: 1, borderRadius: 16, borderWidth: 1, padding: 14, gap: 6, minHeight: 130, elevation: 2, shadowColor: "#000", shadowOpacity: 0.12, shadowRadius: 6, shadowOffset: { width: 0, height: 2 } },
+  bigIcon: { width: 40, height: 40, borderRadius: 12, backgroundColor: "rgba(255,255,255,0.18)", alignItems: "center", justifyContent: "center" },
   bigTitle: { color: "#fff", fontSize: 17, fontWeight: "700" },
-  bigSub: { color: "#fff", fontSize: 12.5, lineHeight: 18, opacity: 0.92 },
+  bigSub: { color: "#fff", fontSize: 12.5, lineHeight: 18 },
   link: { fontWeight: "700", marginTop: 4 },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
   quick: { flexDirection: "row", flexWrap: "wrap", gap: 8 },

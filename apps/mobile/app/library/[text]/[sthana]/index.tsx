@@ -1,8 +1,8 @@
-import { Link, Stack, useLocalSearchParams } from "expo-router";
-import { Pressable, Text, View } from "react-native";
+import { Stack, useLocalSearchParams } from "expo-router";
+import { Text, View } from "react-native";
 import { chapterState, divisionGroups, divisionSummary, findDivision, findText } from "@aaptakosha/core";
 import { chapterLinks, content, samhitaStructures } from "@aaptakosha/content";
-import { P, Screen, SoonBadge } from "../../../../src/components/ui";
+import { LinkPress, P, Screen, SoonBadge } from "../../../../src/components/ui";
 import { useApp } from "../../../../src/providers";
 import { colors, samhitaAccent } from "../../../../src/theme";
 import { libraryStyles as st } from "../../../../src/components/library-styles";
@@ -55,9 +55,7 @@ export default function SthanaScreen() {
               </View>
             );
             return cs.live ? (
-              <Link key={c.slug} href={{ pathname: "/library/[text]/[sthana]/[chapter]", params: { text: t.text_id, sthana: d.id, chapter: c.slug } }} asChild>
-                <Pressable accessibilityRole="link" style={({ pressed }) => ({ opacity: pressed ? 0.88 : 1 })}>{row}</Pressable>
-              </Link>
+              <LinkPress key={c.slug} href={{ pathname: "/library/[text]/[sthana]/[chapter]", params: { text: t.text_id, sthana: d.id, chapter: c.slug } }}>{row}</LinkPress>
             ) : (
               <View key={c.slug}>{row}</View>
             );

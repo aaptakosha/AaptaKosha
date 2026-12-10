@@ -1,5 +1,5 @@
 /** Site-wide constants: canonical URL and the official social profiles. */
-export const SITE_URL = "https://aaptakosha.vercel.app";
+export const SITE_URL = "https://aaptakosha.in";
 export const SITE_NAME = "AaptaKosha";
 export const SITE_DESCRIPTION =
   "Samhita reader (shloka, Hindi anuvad, vyakhya), NCISM BAMS curriculum, MCQ practice, flashcards with spaced repetition, and dravya cards.";

@@ -1,8 +1,8 @@
-import { Link, Stack, useLocalSearchParams } from "expo-router";
-import { Pressable, Text, View } from "react-native";
+import { Stack, useLocalSearchParams } from "expo-router";
+import { Text, View } from "react-native";
 import { findText, readProgress, textSummary } from "@aaptakosha/core";
 import { chapterLinks, content, samhitaStructures } from "@aaptakosha/content";
-import { P, Screen, SoonBadge } from "../../../src/components/ui";
+import { LinkPress, P, Screen, SoonBadge } from "../../../src/components/ui";
 import { useApp } from "../../../src/providers";
 import { libraryStyles as st } from "../../../src/components/library-styles";
 import { colors, samhitaAccent } from "../../../src/theme";
@@ -46,12 +46,10 @@ export default function TextScreen() {
         {t.review_status === "ai_drafted" && <Text style={st.draft}>{locale === "hi" ? "AI-ड्राफ़्ट · समीक्षा शेष" : "AI-drafted · review pending"}</Text>}
       </View>
       {intro && (
-        <Link href={{ pathname: "/study/[id]", params: { id: intro.content_id } }} asChild>
-          <Pressable accessibilityRole="link" style={({ pressed }) => [st.card, { opacity: pressed ? 0.88 : 1 }]}>
-            <Text style={[st.title, { flex: 1 }]}>📖 {locale === "hi" ? "विस्तृत परिचय" : "Full introduction"}</Text>
-            <Text style={st.chev}>›</Text>
-          </Pressable>
-        </Link>
+        <LinkPress href={{ pathname: "/study/[id]", params: { id: intro.content_id } }} style={st.card}>
+          <Text style={[st.title, { flex: 1 }]}>📖 {locale === "hi" ? "विस्तृत परिचय" : "Full introduction"}</Text>
+          <Text style={st.chev}>›</Text>
+        </LinkPress>
       )}
       {s.divisions.map((ds, i) => {
         const soon = !ds.live;
@@ -79,9 +77,7 @@ export default function TextScreen() {
         return soon ? (
           <View key={ds.division.id}>{row}</View>
         ) : (
-          <Link key={ds.division.id} href={{ pathname: "/library/[text]/[sthana]", params: { text: t.text_id, sthana: ds.division.id } }} asChild>
-            <Pressable accessibilityRole="link" style={({ pressed }) => ({ opacity: pressed ? 0.88 : 1 })}>{row}</Pressable>
-          </Link>
+          <LinkPress key={ds.division.id} href={{ pathname: "/library/[text]/[sthana]", params: { text: t.text_id, sthana: ds.division.id } }}>{row}</LinkPress>
         );
       })}
     </Screen>
