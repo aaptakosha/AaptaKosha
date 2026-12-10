@@ -198,7 +198,6 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna": () => import("../../data/notes/note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna.json"),
   "note.kriya-sharir.25-vata-dosha": () => import("../../data/notes/note.kriya-sharir.25-vata-dosha.json"),
   "note.ncism.bams.roadmap": () => import("../../data/notes/note.ncism.bams.roadmap.json"),
-  "note.ncism.sanskrit.chapter-01-varna-vichara": () => import("../../data/notes/note.ncism.sanskrit.chapter-01-varna-vichara.json"),
   "note.padartha-vijnanam.01-ayurveda-nirupana": () => import("../../data/notes/note.padartha-vijnanam.01-ayurveda-nirupana.json"),
   "note.padartha-vijnanam.02-padartha-darshana-nirupana": () => import("../../data/notes/note.padartha-vijnanam.02-padartha-darshana-nirupana.json"),
   "note.padartha-vijnanam.03-dravya-vijnaneeyam": () => import("../../data/notes/note.padartha-vijnanam.03-dravya-vijnaneeyam.json"),

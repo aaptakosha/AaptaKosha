@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "description": "AaptaKosha app-wide glossary (CONTENT_RULES §6): one Hindi meaning and one English gloss per technical term, used everywhere. AaptaKosha editorial, AI-drafted; expert review pending. Kept outside data/ because the content registry has no glossary kind yet.",
+  "terms": [
+    {
+      "term": "वर्ण",
+      "hi": "ध्वनि की सबसे छोटी इकाई; अक्षर",
+      "en": "speech sound; the letter that writes it",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "स्वर",
+      "hi": "वह वर्ण जो स्वतन्त्र रूप से बोला जाए",
+      "en": "vowel",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "व्यञ्जन",
+      "hi": "स्वर की सहायता से बोला जाने वाला वर्ण",
+      "en": "consonant",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अच्",
+      "hi": "स्वरों का प्रत्याहार (अ से औ तक)",
+      "en": "group-name for all vowels",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "हल्",
+      "hi": "व्यञ्जनों का प्रत्याहार",
+      "en": "group-name for all consonants",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "माहेश्वरसूत्र",
+      "hi": "वर्णों के क्रम वाले चौदह सूत्र",
+      "en": "the fourteen sound-list sutras of Sanskrit grammar",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अक्षरसमाम्नाय",
+      "hi": "वर्णों का क्रमबद्ध पाठ",
+      "en": "traditional ordered list of sounds",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "इत्",
+      "hi": "प्रयोग में हटने वाला चिह्न-वर्ण",
+      "en": "marker letter, dropped in use",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "प्रत्याहार",
+      "hi": "आदि वर्ण और अन्त्य इत् से बना वर्ण-समूह का संक्षिप्त नाम",
+      "en": "short group-name: first letter + later marker",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "उच्चारणस्थान",
+      "hi": "वर्ण बोलने का स्थान",
+      "en": "place of articulation",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "कण्ठ्य",
+      "hi": "कण्ठ से उच्चरित",
+      "en": "throat sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "तालव्य",
+      "hi": "तालु से उच्चरित",
+      "en": "palatal sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "मूर्धन्य",
+      "hi": "मूर्धा से उच्चरित",
+      "en": "retroflex (roof) sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "दन्त्य",
+      "hi": "दाँतों से उच्चरित",
+      "en": "dental sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "ओष्ठ्य",
+      "hi": "होंठों से उच्चरित",
+      "en": "labial sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "दन्तोष्ठ्य",
+      "hi": "दाँत और होंठ से उच्चरित (व)",
+      "en": "labio-dental sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "प्रयत्न",
+      "hi": "उच्चारण में किया गया प्रयास",
+      "en": "effort of articulation",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "आभ्यन्तरप्रयत्न",
+      "hi": "मुख के भीतर का प्रयत्न (पाँच)",
+      "en": "internal effort (five kinds)",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "बाह्यप्रयत्न",
+      "hi": "कण्ठ और श्वास सम्बन्धी बाहरी प्रयत्न (ग्यारह)",
+      "en": "external effort of breath and voice (eleven kinds)",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "स्पृष्ट",
+      "hi": "पूरा स्पर्श वाला प्रयत्न",
+      "en": "full contact",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "ईषत्स्पृष्ट",
+      "hi": "थोड़े स्पर्श वाला प्रयत्न",
+      "en": "slight contact",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "ईषद्विवृत",
+      "hi": "थोड़ा खुला प्रयत्न",
+      "en": "slightly open",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "विवृत",
+      "hi": "खुला प्रयत्न",
+      "en": "open",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "संवृत",
+      "hi": "बन्द-सा प्रयत्न",
+      "en": "closed, narrowed",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "स्पर्श",
+      "hi": "क से म तक के पच्चीस वर्ण",
+      "en": "stop consonants (क to म)",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अन्तःस्थ",
+      "hi": "य र ल व",
+      "en": "semivowels",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "ऊष्म",
+      "hi": "श ष स ह",
+      "en": "sibilants and ह",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "घोष",
+      "hi": "नाद युक्त, सघोष",
+      "en": "voiced",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अघोष",
+      "hi": "नाद रहित",
+      "en": "voiceless",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अल्पप्राण",
+      "hi": "कम प्राणवायु से बोला गया",
+      "en": "unaspirated",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "महाप्राण",
+      "hi": "अधिक प्राणवायु से बोला गया",
+      "en": "aspirated",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "विवार",
+      "hi": "कण्ठ का खुलना",
+      "en": "open glottis",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "संवार",
+      "hi": "कण्ठ का सिकुड़ना",
+      "en": "narrowed glottis",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "श्वास",
+      "hi": "केवल साँस वाला",
+      "en": "breathed",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "नाद",
+      "hi": "गूँज युक्त",
+      "en": "resonant",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अनुस्वार",
+      "hi": "नासिका से उच्चरित बिन्दु (ं)",
+      "en": "the dot-nasal",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "विसर्ग",
+      "hi": "अन्त की श्वास-ध्वनि (ः)",
+      "en": "final breath sound",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "जिह्वामूलीय",
+      "hi": "क/ख से पहले विसर्ग-सदृश ध्वनि",
+      "en": "breath sound before क, ख",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "उपध्मानीय",
+      "hi": "प/फ से पहले विसर्ग-सदृश ध्वनि",
+      "en": "breath sound before प, फ",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अयोगवाह",
+      "hi": "अनुस्वार, विसर्ग आदि आश्रित ध्वनियाँ",
+      "en": "dependent sounds",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "सवर्ण",
+      "hi": "समान स्थान और आभ्यन्तर प्रयत्न वाले वर्ण",
+      "en": "homogeneous sounds",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "वर्ग",
+      "hi": "स्पर्श वर्णों की पाँच-पाँच की पंक्ति",
+      "en": "row of five stop consonants",
+      "first_note": "note.sanskrit.01-varnamala-uccharana",
+      "review_status": "ai_drafted"
+    }
+  ]
+}

@@ -671,6 +671,7 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 - 🩺 tentative: feculent vomiting ~ intestinal obstruction (15/11); दौहृदजा ~ morning sickness / hyperemesis gravidarum (15/12);
   haematemesis / dehydration as danger signs (15/14).
 
+<<<<<<< HEAD
 ### Ch 16 तृष्णानिदानम् — 10 verses (8 important, 2 unimportant)
 - **OCR fix:** 16/10 `कासश्वा साद्युपसृष्ट` joined. Nothing else changed in the witness.
 - **Witness kept, editorial reading differs (flagged):** 16/5 `तयाऽदितः` read `तया अर्दितः`; 16/6 `क्षयसभवा` read `क्षयसम्भवा`;
@@ -699,3 +700,31 @@ only (no verse numbers). Linked from `y2-rn-paper2`. Please check:
 AaptaKosha editorial, AI-drafted; each question answered by the verse ids in its `refs` (13.1-2, 14.2-3, 15.4, 15.5/15.8, 15.10-11,
 16.2, 16.3, 17.5, 17.19, 17.21). Q on मूर्च्छा count avoided because of the counting question above. Linked from `y2-rn-paper2`
 after `madhava.nidana.17` (the 11-12 set is not linked from the curriculum; left as is).
+=======
+## `note.sanskrit.01-varnamala-uccharana` — Sanskrit, Chapter 1: संस्कृतवर्णानाम् परिचयः (updated 11 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place to the content
+rules (same content_id). The duplicate `note.ncism.sanskrit.chapter-01-varna-vichara` (romanised draft) was folded in and removed —
+nothing in `apps/` or the curriculum referenced it (only the registry and generated loaders).
+
+- **Quoted (15 boxes; 8 important, 7 unimportant)**, every line checked against saved copies in `scripts/fixes/sources/sanskrit.*`
+  (spacing, avagraha, wiki markup/underline and line breaks only): माहेश्वरसूत्र (sa.wikisource अष्टाध्यायी rev 330300);
+  ल. सि. कौ. संज्ञाप्रकरण — हलन्त्यम्, आदिरन्त्येन सहेता, पा. १/१/९ वृत्ति extracts (sa.wikisource rev 44784 = GRETIL Sansknet text);
+  पाणिनीयशिक्षा ३–४, १०, १३, १६–१७, १८ (अंश), ३२–३३, ३८, ५२, ५७ (sa.wikisource, खण्ड revs 58865–58886).
+- **For the reviewer:**
+  - "इति माहेश्वराणि सूत्राण्यणादिसंज्ञार्थानि । एषामन्त्याः इतः । हकारादिष्वकार उच्चारणार्थः । लण्मध्ये त्वित्संज्ञकः ॥" is missing from the
+    Wikisource/GRETIL ल. सि. कौ.; quoted from ashtadhyayi-lite.github.io (saved). Confirm in a printed ल. सि. कौ. (e.g. Gita Press).
+  - ल. सि. कौ. witness readings kept and marked in the note: **कण्ठोष्टम्** (read कण्ठोष्ठम्), **स्पृष्टं प्रयतनं** (read प्रयत्नं),
+    **स्वरतिश्चेति** (read स्वरितश्च); also in the copy but not quoted: सहति (for सहितः, वृत्ति of १/१/७१), स्वरतिः (१/२/३१), संहता (१/४/१०९).
+  - पाणिनीयशिक्षा ३८ **नेमस्पृषष्टाः** (read नेमस्पृष्टाः); ३३ **पाठकाः गुणाः** (expected पाठकगुणाः) — kept as found.
+  - पाणिनीयशिक्षा १८ first line contains a corrupted character (U+0084 in "कु?ए"); line left out, second half quoted with "…".
+    पाणिनीयशिक्षा ३९–४० (अनुप्रदान) not used — readings unclear in the copy.
+  - Verse numbers of पाणिनीयशिक्षा follow Wikisource; other editions number differently.
+  - सूत्र numbers use the standard अष्टाध्यायी numbering (तुल्यास्यप्रयत्नं सवर्णम् = १/१/९, संहिता = १/४/१०९); the GRETIL/Wikisource
+    ल. सि. कौ. tags give १/१/८ and १/१/१०९ — not used.
+  - Not added (no citable copy saved): the नन्दिकेश्वरकाशिका verse "नृत्तावसाने नटराजराजो…" on the origin of the सूत्र.
+- **Editorial:** tables, mnemonics, the Ayurveda-word articulation examples (वात, पित्त, कफ, दोष, ऋतु, स्रोतस्; बल/बाल, दिन/दीन),
+  MCQs, शिक्षा-vs-कौमुदी KEY box. No PYQ in the repo's saved papers matches this topic.
+- **Infographics:** `apps/web/public/notes/img/sn-01-varna-sthana.svg` and `sn-01-pratyahara.svg` (+ PNG), built by `note-images/build.py`.
+- **Glossary:** 42 terms added to `packages/content/glossary/glossary.json` (new file; outside `data/` because the registry has no glossary kind).
+>>>>>>> 6c4476e (Sanskrit Chapter 1: संस्कृतवर्णानाम् परिचयः — updated to content rules (AI-drafted))

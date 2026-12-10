@@ -543,6 +543,112 @@ def ks04_vata_types():
     return s
 
 
+# ---------------------------------------------------------------- संस्कृत 01 (Paper I, Chapter 1)
+def sn01_varna_sthana():
+    """Varna grid: rows = उच्चारणस्थान, columns = स्वर / five वर्ग positions / अन्तःस्थ / ऊष्म (ल. सि. कौ. on पा. १/१/९)."""
+    s = Svg(800, 900, "वर्ण, उच्चारणस्थान और प्रयत्न — the Sanskrit sound chart",
+            "Grid of Sanskrit sounds: five rows by place of articulation (कण्ठ, तालु, मूर्धा, दन्त, ओष्ठ) and "
+            "columns for vowels, the five consonants of each वर्ग with their बाह्य प्रयत्न, semivowels and sibilants.")
+    s.header("वर्ण-चार्ट — स्थान × प्रयत्न", "rows: उच्चारणस्थान (place) · columns: प्रयत्न (effort) · ल. सि. कौ., पा. १/१/९")
+    cols = [("स्वर", 92), ("१", 70), ("२", 70), ("३", 70), ("४", 70), ("५", 70), ("अन्तःस्थ", 92), ("ऊष्म", 82)]
+    x0, labw = 30, 104
+    xs = []
+    x = x0 + labw
+    for _, w in cols:
+        xs.append(x)
+        x += w
+    top = 132
+    # column header: प्रयत्न of each वर्ग position
+    heads = [("विवृत", ""), ("अघोष", "अल्पप्राण"), ("अघोष", "महाप्राण"), ("घोष", "अल्पप्राण"), ("घोष", "महाप्राण"),
+             ("घोष", "अनुनासिक"), ("ईषत्स्पृष्ट", ""), ("ईषद्विवृत", "")]
+    tint = [P["teal"], P["saffron"], P["saffron"], P["purple"], P["purple"], P["purple"], P["teal"], P["teal"]]
+    for i, ((name, w), (h1, h2)) in enumerate(zip(cols, heads)):
+        c = tint[i]
+        s.rect(xs[i] + 2, top, w - 4, 96, fill=c[1], stroke=c[0], sw=1.5, rx=10)
+        s.text(xs[i] + w / 2, top + 30, name, 22, c[2], bold=True, anchor="middle", maxw=w - 8)
+        s.text(xs[i] + w / 2, top + 58, h1, 14, INK, anchor="middle", maxw=w - 6)
+        if h2:
+            s.text(xs[i] + w / 2, top + 80, h2, 14, INK, anchor="middle", maxw=w - 6)
+    rows = [
+        ("कण्ठ", "कण्ठ्य", ["अ आ", "क", "ख", "ग", "घ", "ङ", "—", "ह"]),
+        ("तालु", "तालव्य", ["इ ई", "च", "छ", "ज", "झ", "ञ", "य", "श"]),
+        ("मूर्धा", "मूर्धन्य", ["ऋ ॠ", "ट", "ठ", "ड", "ढ", "ण", "र", "ष"]),
+        ("दन्त", "दन्त्य", ["ऌ", "त", "थ", "द", "ध", "न", "ल", "स"]),
+        ("ओष्ठ", "ओष्ठ्य", ["उ ऊ", "प", "फ", "ब", "भ", "म", "व*", "—"]),
+    ]
+    rh, y = 78, top + 108
+    for k, (place, adj, cells) in enumerate(rows):
+        fill = "#ffffff" if k % 2 == 0 else "#f7f3ea"
+        s.rect(x0, y, labw + sum(w for _, w in cols), rh - 6, fill=fill, stroke=LINE, sw=1.5, rx=10)
+        s.text(x0 + 14, y + 32, place, 24, P["saffron"][2], bold=True, maxw=labw - 18)
+        s.text(x0 + 14, y + 58, adj, 15, MUTED, maxw=labw - 18)
+        for i, cell in enumerate(cells):
+            w = cols[i][1]
+            col = MUTED if cell == "—" else INK
+            s.text(xs[i] + w / 2, y + 47, cell, 30 if len(cell) <= 2 else 26, col, bold=cell != "—", anchor="middle", maxw=w - 8)
+        y += rh
+    # footer notes
+    y += 8
+    t = P["teal"]
+    s.rect(x0, y, 740, 212, fill=t[1], stroke=t[0], sw=1.5)
+    notes = [
+        "ए ऐ — कण्ठ + तालु · ओ औ — कण्ठ + ओष्ठ · *व — दन्त + ओष्ठ (दन्तोष्ठ्य).",
+        "५th column (ङ ञ ण न म): own place + नासिका. अनुस्वार — नासिका only.",
+        "विसर्ग — कण्ठ · जिह्वामूलीय (before क ख) — जिह्वामूल · उपध्मानीय (before प फ) — ओष्ठ.",
+        "आभ्यन्तर प्रयत्न: स्पर्श (क…म) स्पृष्ट · य र ल व ईषत्स्पृष्ट · श ष स ह ईषद्विवृत · स्वर विवृत.",
+        "बाह्य: खर् (columns १, २ + श ष स) = विवार, श्वास, अघोष; हश् (३, ४, ५ + ह य व र ल) = संवार, नाद, घोष.",
+        "अल्पप्राण = columns १, ३, ५ + य व र ल · महाप्राण = columns २, ४ + श ष स ह.",
+    ]
+    for j, ln in enumerate(notes):
+        s.text(x0 + 16, y + 34 + j * 31, ln, 17, INK, maxw=708)
+    s.text(x0, y + 240, "Sources: ल. सि. कौ., पा. १/१/९ की वृत्ति · पा. शि. १६ (ह joined to ५th letters/अन्तःस्थ = उरस्य)",
+           14, MUTED, maxw=600)
+    return s
+
+
+def sn01_pratyahara():
+    """The 14 माहेश्वरसूत्र with इत् letters marked, and how अच् / हल् are read off (पा. १/१/७१)."""
+    sutras = [("अ इ उ", "ण्"), ("ऋ ऌ", "क्"), ("ए ओ", "ङ्"), ("ऐ औ", "च्"), ("ह य व र", "ट्"), ("ल", "ण्"),
+              ("ञ म ङ ण न", "म्"), ("झ भ", "ञ्"), ("घ ढ ध", "ष्"), ("ज ब ग ड द", "श्"),
+              ("ख फ छ ठ थ च ट त", "व्"), ("क प", "य्"), ("श ष स", "र्"), ("ह", "ल्")]
+    rh, top = 46, 140
+    s = Svg(800, top + rh * 14 + 250, "माहेश्वरसूत्र and प्रत्याहार — how अच् and हल् are formed",
+            "The fourteen Maheshvara sutras listed with the final इत् letter of each set apart, and brackets showing "
+            "that अच् runs from अ to the च् of the fourth sutra and हल् from ह to the ल् of the fourteenth.")
+    s.header("माहेश्वरसूत्र और प्रत्याहार", "last letter of each सूत्र = इत् (marker) · आदिरन्त्येन सहेता (पा. १/१/७१)")
+    sa, pu, te = P["saffron"], P["purple"], P["teal"]
+    for i, (letters, it) in enumerate(sutras):
+        y = top + i * rh
+        s.circle(62, y + 18, 17, fill=sa[0])
+        s.text(62, y + 25, "१२३४५६७८९"[i] if i < 9 else ["१०", "११", "१२", "१३", "१४"][i - 9], 16, "#fff", bold=True, anchor="middle")
+        s.rect(92, y, 400, rh - 8, fill="#fff", stroke=LINE, sw=1.5, rx=10)
+        w = s.text(110, y + 27, letters, 23, INK, bold=True, maxw=300)
+        s.rect(110 + w + 12, y + 5, 44, 28, fill=pu[1], stroke=pu[0], sw=1.5, rx=8)
+        s.text(110 + w + 34, y + 26, it, 20, pu[2], bold=True, anchor="middle")
+    # brackets
+    def bracket(i1, i2, x, label, sub, col):
+        y1, y2 = top + i1 * rh + 4, top + i2 * rh + rh - 12
+        s.path(f"M{x},{y1} L{x+16},{y1} L{x+16},{y2} L{x},{y2}", stroke=col[0], sw=3)
+        ym = (y1 + y2) / 2
+        s.rect(x + 30, ym - 34, 230, 68, fill=col[1], stroke=col[0], sw=2, rx=12)
+        s.text(x + 46, ym - 4, label, 24, col[2], bold=True, maxw=200)
+        s.text(x + 46, ym + 22, sub, 16, INK, maxw=206)
+    bracket(0, 3, 506, "अच् = all स्वर", "अ (सूत्र १) … च् (सूत्र ४)", te)
+    bracket(4, 13, 506, "हल् = all व्यञ्जन", "ह (सूत्र ५) … ल् (सूत्र १४)", sa)
+    y = top + 14 * rh + 14
+    s.rect(30, y, 740, 210, fill=pu[1], stroke=pu[0], sw=1.5)
+    lines = [
+        "Rule: first letter + a later इत् = name of that letter and all letters in between (not the इत्).",
+        "यण् = य व र ल (ह य व र ट् · ल ण्) · एच् = ए ओ ऐ औ · इक् = इ उ ऋ ऌ.",
+        "झश् = झ भ घ ढ ध ज ब ग ड द · खर् = ख फ छ ठ थ च ट त क प श ष स.",
+        "ण् comes twice (सूत्र १ and ६), so अण्/इण् depend on which ण् is meant.",
+        "The अ in ह, य, व, र … is only for saying them; the अ in ल (लण्) is itself an इत्.",
+    ]
+    for j, ln in enumerate(lines):
+        s.text(48, y + 36 + j * 34, ln, 17, INK, maxw=704)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -555,6 +661,8 @@ FIGS = {
     "ks-04-vata-types": ks04_vata_types,
     "ks-05-pitta-types": ks05_pitta_types,
     "ks-05-pitta-gunas": ks05_pitta_gunas,
+    "sn-01-varna-sthana": sn01_varna_sthana,
+    "sn-01-pratyahara": sn01_pratyahara,
 }
 
 
