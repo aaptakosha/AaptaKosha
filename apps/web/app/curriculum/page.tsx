@@ -1,41 +1,37 @@
-import Link from "next/link";
-import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
-import { subjectStats } from "@aaptakosha/core";
-import { T } from "@/components/providers";
-import { content } from "@/lib/content";
+import { Bi } from "@/components/bi";
+import { Breadcrumbs, CardGrid, chips, CollectionCard, type Chip } from "@/components/cards";
+import { curriculumYears } from "@/lib/curriculum";
+import { curriculumPaths } from "@aaptakosha/core";
 
-export const metadata: Metadata = { title: "NCISM curriculum" };
+export const metadata: Metadata = { title: "BAMS curriculum", alternates: { canonical: "/curriculum" } };
 
+const ORD = ["1st", "2nd", "3rd"];
+
+/** Level 1: the three NCISM professional years. */
 export default async function CurriculumPage() {
-  const curricula = await content.getMany("curriculum");
+  const years = await curriculumYears();
   return (
     <div className="stack">
-      <h1><T k="curriculum_title" /></h1>
-      {curricula.map((c) => (
-        <section key={c.content_id} id={`year-${c.year}`} className="card year-section">
-          <h2><Duo hi={c.title_hi} en={c.title_en} /></h2>
-          <p className="muted small">NCISM {c.version}</p>
-          <ul className="subject-list">
-            {c.subjects.map((s) => {
-              const st = subjectStats(c, s.subject_id);
-              return (
-                <li key={s.subject_id}>
-                  <Link href={`/curriculum/${c.year}/${s.subject_id}`} className="subject-link">
-                    <span>
-                      <b><Bi hi={s.name_hi ?? s.name_en} en={s.name_en} /></b>
-                      <span className="muted small">{s.name_hi && <> · <Bi hi={s.name_en} en={s.name_hi} /></>} · {s.subject_id}</span>
-                    </span>
-                    <span className="muted small">
-                      {st.topics} <T k="topics" />{st.linked ? <> · {st.linked} <T k="linked_content" /></> : null}
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      ))}
+      <div>
+        <Breadcrumbs items={[{ label: { en: "Home", hi: "होम" }, href: "/" }, { label: { en: "Curriculum", hi: "पाठ्यक्रम" } }]} />
+        <h1><Bi en="BAMS curriculum (NCISM)" hi="बी.ए.एम.एस. पाठ्यक्रम (NCISM)" /></h1>
+        <p className="muted"><Bi en="Three professional years: year → subject → paper and unit → topic hub with Read · Notes · Practice. The Third Professional is the final year." hi="तीन व्यावसायिक वर्ष: वर्ष → विषय → प्रश्नपत्र व इकाई → पढ़ें · नोट्स · अभ्यास। तृतीय व्यावसायिक ही अन्तिम वर्ष है।" /></p>
+      </div>
+      <CardGrid>
+        {years.map((y, i) => {
+          const units = y.subjects.reduce((a, s) => a + s.units, 0);
+          const live = y.subjects.reduce((a, s) => a + s.liveUnits, 0);
+          const c: Chip[] = [{ label: { en: `${y.subjects.length} subjects`, hi: `${y.subjects.length} विषय` } }];
+          if (y.live) c.push(chips.units(live, units));
+          else c.push(chips.soon());
+          const notes = y.subjects.reduce((a, s) => a + s.notes, 0);
+          if (notes) c.push(chips.notes(notes));
+          return (
+            <CollectionCard key={y.year} href={y.curriculum ? curriculumPaths.year(y.year) : undefined} number={ORD[i]} sa={y.title.hi} en={y.title.en} chips={c} />
+          );
+        })}
+      </CardGrid>
     </div>
   );
 }

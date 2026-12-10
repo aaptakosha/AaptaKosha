@@ -59,8 +59,10 @@ export function CollectionCard({
   chips = [],
   progressIds,
   accent,
+  extra,
 }: {
   href?: string;
+  extra?: ReactNode;
   number?: string;
   sa: string;
   en: string;
@@ -78,6 +80,7 @@ export function CollectionCard({
       <span className="kcard-sa" lang="sa">{sa}</span>
       <span className="kcard-en" lang="sa-Latn">{en}</span>
       {sub ? <span className="kcard-sub"><Bi en={sub.en} hi={sub.hi} /></span> : null}
+      {href && extra ? <span className="kcard-extra">{extra}</span> : null}
       {href ? <ChipRow chips={chips} /> : <span className="kcard-soon"><Bi en="Coming soon" hi="जल्द आ रहा है" /></span>}
     </>
   );
@@ -151,6 +154,11 @@ export const chips = {
   mcq: (n: number): Chip => ({ label: { en: `MCQ ${n}`, hi: `MCQ ${n}` } }),
   cards: (n: number): Chip => ({ label: { en: `Cards ${n}`, hi: `कार्ड ${n}` } }),
   verses: (n: number): Chip => ({ label: { en: `${n} verses`, hi: `${n} श्लोक` } }),
+  topics: (n: number): Chip => ({ label: { en: `${n} topics`, hi: `${n} विषय-बिन्दु` } }),
+  units: (live: number, total: number): Chip => ({ label: live === total ? { en: `${total} units`, hi: `${total} इकाइयाँ` } : { en: `${live}/${total} units`, hi: `${live}/${total} इकाइयाँ` } }),
+  papers: (n: number): Chip => ({ label: { en: `${n} paper${n === 1 ? "" : "s"}`, hi: `${n} प्रश्नपत्र` } }),
+  sets: (n: number): Chip => ({ label: { en: `${n} set${n === 1 ? "" : "s"}`, hi: `${n} सेट` } }),
+  soon: (): Chip => ({ label: { en: "Coming soon", hi: "जल्द आ रहा है" }, tone: "pending" }),
   pending: (): Chip => ({ label: { en: "Review pending", hi: "समीक्षा शेष" }, tone: "pending" }),
   textSoon: (): Chip => ({ label: { en: "Text soon", hi: "मूल पाठ जल्द" }, tone: "pending" }),
 };
