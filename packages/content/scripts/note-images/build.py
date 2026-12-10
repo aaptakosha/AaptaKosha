@@ -396,12 +396,12 @@ def ks03_ritu():
 
 
 # ---------------------------------------------------------------- क्रियाशारीर 05 (पित्त)
-# Five पित्त types: all in red/orange shades (पित्त = red family; no blue/green/purple).
+# Five पित्त types: red shades only (rule: वात blue, पित्त red, कफ green; no orange).
 PITTA_SHADES = [
     ("#c0392b", "#fbe6e2", "#8e2a1f"),  # deep red
     ("#d9534f", "#fcebea", "#9e2f2b"),  # red
-    ("#e0662f", "#fdeee6", "#a2441a"),  # red-orange
-    ("#e8871e", "#fdf1e2", "#a35c0d"),  # orange
+    ("#a93226", "#f9e3e0", "#7a2219"),  # dark red
+    ("#8e3423", "#f6e2dd", "#6b2519"),  # maroon
     ("#b2452f", "#fbe9e4", "#8e3423"),  # brick (= P["red"])
 ]
 
