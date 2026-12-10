@@ -36,7 +36,7 @@ export default async function PaperPage({ params }: Params) {
   const date = new Date(p.paper.exam_date + "T00:00:00Z").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   return (
     <div className="stack">
-      <nav className="crumbs"><Link href="/practice#aiapget-pyq"><T k="practice_title" /></Link></nav>
+      <nav className="crumbs"><Link href="/practice/aiapget"><T k="practice_title" /></Link></nav>
       <h1>{titleFor(p.paper)}</h1>
       <div className="notice small">
         <p><b>{p.paper.attribution}.</b> Exam date: {date}. {p.paper.total_questions} questions in the paper, {p.paper.duration_minutes} minutes, +{p.paper.marks_correct} / {p.paper.marks_wrong}.</p>

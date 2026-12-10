@@ -1,79 +1,30 @@
-import Link from "next/link";
-import { Duo, Bi } from "@/components/bi";
 import type { Metadata } from "next";
-import { assemblePapers, isPyqEntry, MOCK_TEST, mockTestSize, subjectName } from "@aaptakosha/core";
-import { Count, T } from "@/components/providers";
-import { content, titleOf } from "@/lib/content";
+import { Bi } from "@/components/bi";
+import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard, type Chip } from "@/components/cards";
+import { BestScore } from "@/components/study-stats";
+import { content } from "@/lib/content";
+import { practiceOverview } from "@/lib/practice";
+import { MOCK_TEST } from "@aaptakosha/core";
 
-export const metadata: Metadata = { title: "MCQ practice" };
+export const metadata: Metadata = { title: "MCQ practice", alternates: { canonical: "/practice" } };
 
+/** Level 1: practice sections as cards. */
 export default async function PracticePage() {
-  const papers = assemblePapers(await content.getMany("assessment", isPyqEntry));
-  const assessments = content.list("assessment");
-  const subjects = content.practiceSubjects();
-  const pyq = assessments.filter(isPyqEntry);
-  const chapterTests = assessments.filter((a) => !isPyqEntry(a));
-  // Whole bank (every assessment) vs the size of one mock test drawn from it.
-  const bankSize = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
-  const mockSize = mockTestSize(bankSize);
+  const o = await practiceOverview();
+  const bank = content.list("assessment").reduce((a, e) => a + (e.question_count ?? 0), 0);
+  const cover: Chip[] = [chips.mcq(bank), chips.sets(content.list("assessment").length)];
   return (
     <div className="stack">
-      <h1><T k="practice_title" /></h1>
-      <section className="grid-2">
-        <Link href="/mock" className="card tile-big">
-          <span className="tile-icon" aria-hidden>⏱</span>
-          <b><T k="mock_test" /></b>
-          <span className="muted small"><Count n={mockSize} noun="questions" /> · {MOCK_TEST.secondsPerQuestion} s <T k="per_question" /></span>
-          <span className="muted small"><T k="question_bank" />: <Count n={bankSize} noun="questions" /></span>
-        </Link>
-        <div className="card">
-          <h2 className="section-title"><T k="practice_by_subject" /></h2>
-          <ul className="list">
-            {subjects.map((s) => (
-              <li key={s}>
-                <Link href={`/practice/subject/${s}`}><Duo hi={subjectName(s, "hi")} en={subjectName(s, "en")} subClassName="muted small" /></Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-      {pyq.length > 0 && (
-        <section className="card" id="aiapget-pyq">
-          <h2 className="section-title"><T k="aiapget_pyq" /></h2>
-          <p className="muted small"><T k="aiapget_pyq_note" /></p>
-          {papers.length > 0 && (
-            <>
-              <h3><Bi hi="पूरा प्रश्नपत्र (समयबद्ध, +4 / −1)" en="Full paper (timed, +4 / −1)" /></h3>
-              <ul className="list">
-                {papers.map((p) => (
-                  <li key={p.key}>
-                    <Link href={`/practice/paper/${p.key}`}>{`${p.paper.exam} ${p.paper.year} ${p.paper.stream} (official NTA paper)`}</Link>{" "}
-                    <span className="muted small">· {p.questions.length}/<Count n={p.paper.total_questions} noun="questions" /> · {p.paper.duration_minutes} min{p.paper.answer_key === "none" ? " · no official key" : ""}</span>
-                  </li>
-                ))}
-              </ul>
-              <h3><Bi hi="भागवार अभ्यास" en="Practice by part" /></h3>
-            </>
-          )}
-          <ul className="list">
-            {pyq.map((a) => (
-              <li key={a.content_id}>
-                <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· <Count n={a.question_count ?? 0} noun="questions" /></span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      <section className="card">
-        <h2 className="section-title"><Bi hi="अध्याय टेस्ट" en="Chapter tests" /></h2>
-        <ul className="list">
-          {chapterTests.map((a) => (
-            <li key={a.content_id}>
-              <Link href={`/practice/${a.content_id}`}>{titleOf(a)}</Link> <span className="muted small">· <Count n={a.question_count ?? 0} noun="questions" /></span>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <Breadcrumbs items={[{ label: { en: "Home", hi: "होम" }, href: "/" }, { label: { en: "Practice", hi: "अभ्यास" } }]} />
+      <CoverCard eyebrow={<Bi en="MCQ practice" hi="MCQ अभ्यास" />} sa="अभ्यास" en="Practice" chips={cover} tagline={{ en: "Pick a way to practise. Your best score shows on each card.", hi: "अभ्यास का तरीका चुनें। हर कार्ड पर आपका सर्वश्रेष्ठ अंक दिखता है।" }} />
+      <CardGrid>
+        <CollectionCard href="/practice/subjects" number="1" sa="विषयानुसार" en="Subject-wise" sub={{ en: `${o.subjects.length} subjects`, hi: `${o.subjects.length} विषय` }} chips={[chips.mcq(o.subjectMcq)]} />
+        <CollectionCard href="/practice/samhita" number="2" sa="संहितानुसार" en="Samhita-wise" sub={{ en: `${o.samhitaChapters} chapters with MCQs`, hi: `MCQ वाले ${o.samhitaChapters} अध्याय` }} chips={[chips.mcq(o.samhitaMcq)]} />
+        <CollectionCard href="/practice/aiapget" number="3" sa="AIAPGET पूर्व-प्रश्न" en="AIAPGET previous years" sub={{ en: o.aiapget.map((y) => y.year).join(" · "), hi: o.aiapget.map((y) => y.year).join(" · ") }} chips={[chips.mcq(o.aiapgetMcq), { label: { en: "Official NTA", hi: "आधिकारिक NTA" } }]} />
+        <CollectionCard href="/mock" number="4" sa="समयबद्ध मॉक टेस्ट" en="Timed mock test" sub={{ en: `${o.mockSize} questions · ${MOCK_TEST.secondsPerQuestion} s each`, hi: `${o.mockSize} प्रश्न · ${MOCK_TEST.secondsPerQuestion} सेकंड प्रति प्रश्न` }} chips={[{ label: { en: "Timed", hi: "समयबद्ध" }, tone: "accent" }]} extra={<BestScore scope={{ mock: true }} />} />
+        <CollectionCard href="/flashcards" number="5" sa="फ़्लैशकार्ड" en="Flashcards" sub={{ en: "Spaced repetition decks by subject", hi: "विषयवार अन्तराल-पुनरावृत्ति डेक" }} chips={[{ label: { en: "SM-2", hi: "SM-2" } }]} />
+      </CardGrid>
+      <span id="aiapget-pyq" />
     </div>
   );
 }
