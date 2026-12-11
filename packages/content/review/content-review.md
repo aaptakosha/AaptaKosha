@@ -767,11 +767,11 @@ Part A = NCISM Topic 2, Part B = NCISM Topic 4 (the Paper I index says so).
   गुण–वृद्धि table examples (विद् → वेद/वैद्य, कृ → कर्म), MCQs. No infographic (tables suffice). No PYQ data for these topics in the repo.
 - **Glossary:** 23 terms added to `packages/content/glossary/glossary.json`.
 
-## `note.sanskrit.08-upasarga-pratyaya` — Sanskrit, Chapter 3: उपसर्गाः · Chapter 10: प्रत्ययाः (interim) (updated 11 Dec 2026)
+## `note.sanskrit.08-upasarga-pratyaya` — Sanskrit, Chapter 3: उपसर्गाः · Chapter 10: प्रत्ययाः (updated 11–12 Dec 2026)
 
 Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id).
-Part A = NCISM Topic 3 (full content-rules rewrite). Part B = NCISM Topic 10 as an **interim summary** — its सूत्र boxes are
-"Coming soon"; the Paper I index marks Chapter 10 "interim summary — full rewrite pending".
+Part A = NCISM Topic 3 (11 Dec; worked examples added 12 Dec). Part B = NCISM Topic 10, **full rewrite 12 Dec 2026** (replaces the
+interim summary).
 
 - **Quoted (6 boxes; 3 important, 3 unimportant)**, every line checked against saved copies: उपसर्गाः क्रियायोगे + वृत्ति (ल. सि. कौ.
   अच्सन्धि, rev 220428); "उपसर्गास्त्वर्थविशेषस्य द्योतकाः …", "उपसर्गेण धात्वर्थो बलादन्यः प्रतीयते …", "संहितैकपदे नित्या …" (सिद्धान्तकौमुदी,
@@ -786,3 +786,48 @@ Part A = NCISM Topic 3 (full content-rules rewrite). Part B = NCISM Topic 10 as 
   - Part B प्रत्यय table (पठ्/गम्/कृ forms) is editorial; "—" left where a form was not certain (गम् + ण्वुल्, पठ् + णिनि/क्तिन्).
 - No infographic (tables suffice). No PYQ data for these topics in the repo.
 - **Glossary:** 12 terms added.
+- **12 Dec 2026 — Part A worked examples (6.1)** and **Part B full rewrite (sections 7–9)**:
+  - Quoted now **26 boxes (19 important, 7 unimportant; Chapter 10 alone: 20 boxes, 16 important)**; new: धातोः/कृदतिङ्, कर्तरि कृत् + तयोरेव कृत्यक्तखलर्थाः, क्तक्तवतू निष्ठा + निष्ठा,
+    तव्यत्तव्यानीयरः, लटः शतृशानचौ… + आने मुक्, नपुंसके भावे क्तः + ल्युट् च, ण्वुल्तृचौ + युवोरनाकौ, समानकर्तृकयोः पूर्वकाले,
+    समासेऽनञ्पूर्वे क्त्वो ल्यप्, सुप्यजातौ णिनिस्ताच्छील्ये, स्त्रियां क्तिन्, तुमुन्ण्वुलौ क्रियायां क्रियार्थायाम्, भावे + अकर्तरि च कारके संज्ञायाम्,
+    हलश्च, एरच् + ॠदोरप् (ल. सि. कौ. कृत्यप्रक्रिया, पूर्वकृदन्त, उत्तरकृदन्त — new saved copies `sanskrit.lsk.kritya|purva-kridanta|uttara-kridanta.sa-wikisource.json`);
+    च. सू. १/३९ (अंश), २२/७, २४/२३; च. शा. २/४६; अ. हृ. सू. १२/१३–१४. Every verse line checked with `check_all.py` against all saved sources.
+  - Panini numbers follow the saved अष्टाध्यायी अध्याय ३ (new copy `sanskrit.ashtadhyayi.03.sa-wikisource.json`); the ल. सि. कौ. witness
+    prints तव्यत्तव्यानीयरः as ३/१/९३ (अष्टाध्यायी ३/१/९६) and एरच् as ३/३/४६ (३/३/५६), तृन् as ३/२/१३४ — note uses the अष्टाध्यायी numbers.
+  - अ. हृ. सू. १२/१३–१४ quoted with the Wikisource पदच्छेद spacing (…द्यैर् अभिप्रेत…, दृक्स्थम् आलोचकं …, भ्राजनात् त्वचः), hyphens removed.
+  - **Please check (editorial, AI-drafted):** the 8.9 forms table (10 roots × 13 प्रत्यय; "—" where not certain: पठ् क्तिन्, दा क्तिन्, ज्ञा णिनि/क्तिन्,
+    श्रु णिनि, स्था ण्वुल्, पा ल्यप् given as निपीय); every Ayurveda-word derivation in 8.1–9 (e.g. छर्दितवन्तम् = छर्द् णिच् + क्तवतु; धारि = धृ + णिनि;
+    स्वेद्याः = ण्यत्; दीपनीयम् करण-sense अनीयर्; वैषम्य/साम्य/आरोग्य/स्वास्थ्य = ष्यञ्; चय = एरच्); the रोगाख्यायां ण्वुल् examples
+    प्रच्छर्दिका, प्रवाहिका (customary examples, not in a saved source); the SAQ Q6 / LAQ Q4 model answers; MCQs 11–18; 6.1 उपसर्ग splits
+    and the six Ayurveda sentences (e.g. "ग्रीष्मे सञ्चितः वायुः प्रावृषि प्रकुप्यति").
+  - **Coming soon:** ष्यञ् सूत्र box (गुणवचनब्राह्मणादिभ्यः कर्मणि च — तद्धित section of the कौमुदी not saved); चक्रपाणि टीका gists for च. सू. १/३९, २४/२३.
+
+## `note.sanskrit.05-karaka-vibhakti` — Sanskrit, Chapter 5: कारक-प्रकरणम् तथा वाच्यप्रयोगः (updated 12 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id);
+replaces the short older note. NCISM Topic 5 (15 marks).
+
+- **Quoted (23 boxes; 15 important, 8 unimportant)**, every line checked against saved copies: all 16 सूत्र of ल. सि. कौ. विभक्त्यर्थाः
+  (कारकप्रकरणम्) with their वृत्ति and examples (new copy `sanskrit.lsk.karaka.sa-wikisource.json`), incl. the अकथितं च कारिका; भावकर्मणोः +
+  सार्वधातुके यक् and the अनुभूयते example (ल. सि. कौ. भावकर्मप्रक्रिया, new copy `sanskrit.lsk.bhava-karma.sa-wikisource.json`); च. वि. ८/६९–७०
+  (NCISM's करणम्–कारणम्), च. सू. १/३, २८/४१; अ. हृ. सू. १/१–२. उपपद rules (पा. २/३/४–४१) cited by number from the saved अष्टाध्यायी अध्याय २
+  (new copy `sanskrit.ashtadhyayi.02.sa-wikisource.json`; it is a padapāṭha-style text with typos, so the sutras are given in table text, not quoted in boxes).
+- **For the reviewer:**
+  - ल. सि. कौ. witness: स्वतन्त्रः कर्ता वृत्ति has "विवक्षितोर्ऽथः" (shown as विवक्षितोऽर्थः); सप्तम्यधिकरणे च वृत्ति has an HTML-entity
+    glitch for ऽ before भिव्यापक (shown as वैषयिकोऽभिव्यापक…); the witness numbers कर्तृकरणयोस्तृतीया as पा. २/३/२८ — the अष्टाध्यायी has २/३/१८ (used).
+  - अ. हृ. सू. १/१ quoted with the Wikisource spacing (सततानुषक्तान् अशेषकाय… अशेषान्).
+  - "उपपदविभक्तेः कारकविभक्तिर्बलीयसी" is cited as a well-known परिभाषा, not from a saved source.
+  - **Please check (editorial, AI-drafted):** all example sentences (section 4 table, 5.x, 6 table, 9), the eight वाच्य conversions in 7.1
+    (e.g. रोगिणा शय्यते, गुरुणा शिष्याः उपदिश्यन्ते), the कारक tables for च. सू. २८/४१ and अ. हृ. सू. १/२ (रागात्/अविज्ञानात् taken as हेतु-पञ्चमी
+    under पा. २/३/२५; आदरः as उक्त कर्म of विधेयः), the solved SAQ 8.1, the 8.2 drill (भ्राजनात् as हेतु-पञ्चमी), the prescription box, MCQs.
+  - चक्रपाणि / अरुणदत्त टीका gists for the unimportant verses (च. सू. १/३, अ. हृ. सू. १/१): **Coming soon** (टीका text not saved).
+- No infographic (tables suffice). No PYQ data for this topic in the repo.
+- **Glossary:** terms added (see glossary.json, first_note = this note).
+
+## Sanskrit Chapters 1, 2 and 4 — worked examples added (12 Dec 2026)
+
+`note.sanskrit.01-varnamala-uccharana` §10.1 and `note.sanskrit.02-samjna-avyaya` §10.1 (same content_ids). Ayurveda words/phrases are
+quoted from च. सू. १/४१, १/४४, २४/२३, २८/४१, च. वि. ८/७०, अ. हृ. सू. १/४, १/२०, सु. सू. १५/४१ (saved copies). **Please check (editorial,
+AI-drafted):** letter-by-letter स्थान and प्रयत्न tables (e.g. ष ईषद्विवृत, महाप्राण), प्रत्याहार answers, संयोग and गुण–वृद्धि derivations
+(वैद्य, पैत्तिक, भौतिक, दैहिक, कार्य), the पद analysis of च. सू. १/४१, the अव्यय-in-context table and the five SAQ sentences
+(e.g. "यथा अग्निः तथा आयुः", "यावत् ज्वरः न शाम्यति तावत् लङ्घनं कुर्यात्").
