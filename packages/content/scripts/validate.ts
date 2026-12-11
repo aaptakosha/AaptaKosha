@@ -198,6 +198,18 @@ for (const [cid, doc] of loaded) {
       const top = Math.max(...pos.values());
       if (top > 0.5 * doc.questions.length) err(`${cid}: ${top}/${doc.questions.length} answers in one option position — run scripts/rebalance_answers.py`);
     }
+    // Length giveaway (audit, Dec 2026): in written sets the correct option must not be the single
+    // longest option in more than 40% of questions. Official previous-year papers keep their wording.
+    if (doc.mode !== "pyq" && !doc.paper && doc.questions.length >= 5) {
+      const longest = doc.questions.filter((q) => {
+        const lens = q.options.map((o) => [...o.text_hi].length);
+        const max = Math.max(...lens);
+        const top = q.options.filter((_, i) => lens[i] === max);
+        return top.length === 1 && q.correct_option_ids.includes(top[0]!.option_id);
+      }).length;
+      if (longest > 0.4 * doc.questions.length)
+        err(`${cid}: correct answer is the longest option in ${longest}/${doc.questions.length} questions (max 40%) — lengthen or rephrase distractors without changing the key`);
+    }
     // Previous-year papers must say where every question and answer came from.
     if (doc.mode === "pyq") {
       if (!doc.sources?.some((s) => s.url)) err(`${cid}: pyq set needs sources with a url (paper and answer key)`);
