@@ -1,6 +1,20 @@
 
 
 
+## Audit fixes — 11 Dec 2026 (MCQ option lengths, verse integrity, dravya)
+AaptaKosha editorial, AI-drafted; expert review pending.
+- **MCQ length giveaway:** in 308 of 645 written practice MCQs the correct answer was the single longest option. 151 distractors in 31 sets were lengthened or given a fuller wording (`scripts/fixes/2026-12-11-mcq-distractor-lengths.py` lists every change). **No answer key, correct-option text or explanation was changed**, and every rewritten distractor stays clearly wrong for its question. Now 157/645 (24%, chance level); no set is above 30%. `pnpm content:validate` now fails any written set where the correct option is the single longest in more than 40% of questions (official AIAPGET papers are exempt — their wording is NTA's). Please check the new distractors when reviewing these sets; questions where a safe longer distractor was not obvious were left as they were.
+- **Verse integrity** (`scripts/fixes/2026-12-11-integrity-fixes.py`):
+  - Ch Su 11: verses put in reading order (prose passage, then the ab/cd halves of the same number) and units regrouped by verse number; 11/6 SARIT quote marks (`` ` ``, `ऽ`) shown as ‘ ’. No Sanskrit changed.
+  - AH Su 4: opening prose relabelled intro-01/02 (they collided with verses 1–2); colophon relabelled (was "39"; Wikisource ends at 36, there are no verses 37–38).
+  - Sharangadhara Madhyama 6 v9, v13, v66, Madhyama 9 v141, Purva 7 v111: the online witness prints the previous verse again before these; the repeat is no longer shown (each verse keeps only its own text, already in the repo).
+  - Ch Su 3/20: Urdu `ے` → Devanagari `े` (वाते). Sh Madhyama 6/148 `व्यिआ!घ्री` → `व्याघ्री` (the drug named in the same verse's heading). Curriculum AH Su 6 Cyrillic `а` in "Tila".
+  - **Left as is, flagged for print collation:** OCR junk with no saved witness to correct from — Sh Madhyama 6/65–66 (`इ!`, `हितमि!`), Madhyama 12/71 (`लोकनाथेऽस्तुऐ!`). Please supply the printed reading.
+  - **Not defects (checked against saved witnesses):** Ch Su 1/83 line 2 = 1/81 line 2 is in the carakasamhitaonline text itself (83 re-lists the vamana/asthapana subset); BP Ni 1/107 line 2 = 1/103 line 2 is in both Wikisource and GRETIL (द्वीपान्तर वचा shares the वचा properties). Kept.
+  - Not done here: the 23 Charaka anuvads that summarise rather than translate (15 in Su 4) need rewriting by a translator; Sh Purva 1 `h1` and Purva 3 `s1` keep their empty labels (an unnumbered heading and a supplementary line).
+- **Dravya:** see `dravya-dg97-conflicts.md` (gudmar merged into meshshrungi; kokum/palandu left empty, "Coming soon"; 26 conflicts still open).
+
+
 ## Dravya cards — merged with the author's Dravyaguna 97 project (Dec 9 2026)
 140 cards (was 65), all still `needs_expert_review`. Source for the additions: the author's own earlier
 project **Dravyaguna 97** (https://github.com/aanandkumar799/Dravyaguna-97, site

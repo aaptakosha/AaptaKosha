@@ -79,6 +79,8 @@ const config: NextConfig = {
         permanent: true,
       })),
       ...contentAliasRedirects(),
+      // Dravya "gudmar" was a duplicate of "meshshrungi" (Gymnema sylvestre), merged 11 Dec 2026.
+      { source: "/dravya/gudmar", destination: "/dravya/meshshrungi", permanent: true },
       // Long samhita chapters are split into parts; part 1 is the chapter URL itself.
       { source: "/samhita/:id/1", destination: "/samhita/:id", permanent: true },
       // NCISM BAMS has three professional years; the third is the final one. Old links to a 4th / "final" year.
