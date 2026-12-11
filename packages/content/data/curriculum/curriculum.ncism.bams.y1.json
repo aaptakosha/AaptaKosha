@@ -174,6 +174,11 @@
               "term": 1,
               "status": "structure_ready",
               "source_locator": "Paper II Part A",
+              "content_ids": [
+                "note.sanskrit.10-chandas-alankara-text-reading",
+                "note.sanskrit.11-ayurveda-translation-method",
+                "note.sanskrit.12-speaking-writing-revision"
+              ],
               "children": [
                 {
                   "node_id": "y1-snai2-a1",
@@ -184,7 +189,8 @@
                   "status": "structure_ready",
                   "source_locator": "content/sanskrit/paper-2/part-a/01-nirukti-paryaya.md",
                   "content_ids": [
-                    "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+                    "note.sanskrit.paper-2.part-a.01-nirukti-paryaya",
+                    "note.sanskrit.09-paryaya-nirukti-kosha"
                   ]
                 },
                 {

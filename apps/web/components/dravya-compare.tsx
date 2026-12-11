@@ -10,7 +10,7 @@ import { useLocale } from "./providers";
 const ROWS: MessageKey[] = ["botanical_name", "rasa", "guna", "virya", "vipaka", "prabhava", "karma", "dosha_karma", "useful_part", "gana", "paryaya", "matra", "kalpa"];
 
 export function DravyaCompare({ items, deckId }: { items: CompareItem[]; deckId: string }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const raw = useSearchParams().get("ids");
   const byId = useMemo(() => new Map(items.map((d) => [d.id, d])), [items]);
   const ids = parseDravyaIds(raw, new Set(byId.keys()), COMPARE_MAX);
@@ -27,8 +27,17 @@ export function DravyaCompare({ items, deckId }: { items: CompareItem[]; deckId:
                 <th key={d.id} scope="col">
                   <Link href={`/dravya/${d.id}`} className="dravya-compare-name">
                     {d.thumb && <img src={d.thumb} alt="" width={120} height={90} loading="lazy" />}
-                    <span lang="sa" className="dravya-card-sa">{d.sa}</span>
-                    <span className="small muted">{d.en}</span>
+                    {locale === "hi" ? (
+                      <>
+                        <span lang="sa" className="dravya-card-sa">{d.sa}</span>
+                        <span className="small muted">{d.en}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span lang="sa-Latn" className="dravya-card-sa">{d.iast ?? d.en}</span>
+                        <span className="small muted"><span lang="sa">{d.sa}</span> · {d.en}</span>
+                      </>
+                    )}
                   </Link>
                 </th>
               ))}

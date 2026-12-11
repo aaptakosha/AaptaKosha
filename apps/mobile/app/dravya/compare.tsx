@@ -10,7 +10,7 @@ import { useAsync } from "../../src/use-content";
 /** Side-by-side comparison of 2–3 dravya: one card per property, one line per dravya. */
 export default function DravyaCompare() {
   const { ids } = useLocalSearchParams<{ ids?: string }>();
-  const { t } = useApp();
+  const { t, locale } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
   if (!sets) return <Loading />;
   const set = sets[0];
@@ -20,7 +20,7 @@ export default function DravyaCompare() {
   if (chosen.length < 2) return <Screen><P muted>{t("dravya_compare_hint")}</P></Screen>;
   return (
     <Screen>
-      <Text style={st.title}>{chosen.map((d) => d.name_sa).join("  ·  ")}</Text>
+      <Text style={st.title}>{chosen.map((d) => (locale === "hi" ? d.name_sa : d.name_iast ?? d.name_en)).join("  ·  ")}</Text>
       {compareRows(chosen).map((r) => {
         const differs = new Set(r.values.map((v) => v ?? "")).size > 1;
         return (
@@ -28,7 +28,7 @@ export default function DravyaCompare() {
             <Text style={st.k}>{t(r.key as MessageKey)}</Text>
             {r.values.map((v, i) => (
               <View key={i} style={st.row}>
-                <Text style={st.name}>{chosen[i]?.name_sa}</Text>
+                <Text style={st.name}>{locale === "hi" ? chosen[i]?.name_sa : chosen[i]?.name_iast ?? chosen[i]?.name_en}</Text>
                 {v ? <Text style={st.v} selectable>{v}</Text> : <Text style={st.soon}>{t("coming_soon")}</Text>}
               </View>
             ))}

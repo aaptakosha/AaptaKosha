@@ -6,7 +6,7 @@
 import "./cards.css";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Bi } from "./bi";
+import { Bi, TitlePair } from "./bi";
 import { ProgressRing } from "./progress-ring";
 
 export type BiText = { en: string; hi: string };
@@ -47,7 +47,8 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
 }
 
 /**
- * A child card: Sanskrit name big, English (IAST) small, number, reading-progress ring and chips.
+ * A child card: title in the UI language big, the other script small under it (English mode: English
+ * big, Devanagari small; Hindi mode: the reverse), an optional meta line, number, progress ring and chips.
  * Without an href it is greyed out with "Coming soon".
  */
 export function CollectionCard({
@@ -55,6 +56,7 @@ export function CollectionCard({
   number,
   sa,
   en,
+  meta,
   sub,
   chips = [],
   progressIds,
@@ -64,8 +66,12 @@ export function CollectionCard({
   href?: string;
   extra?: ReactNode;
   number?: string;
+  /** Devanagari (Sanskrit/Hindi) title */
   sa: string;
-  en: string;
+  /** English / IAST title, if there is one */
+  en?: string;
+  /** Small non-title line (term, marks …) shown under the title in both languages */
+  meta?: string;
   sub?: BiText;
   chips?: Chip[];
   progressIds?: string[];
@@ -77,8 +83,8 @@ export function CollectionCard({
         {number ? <span className="kcard-no">{number}</span> : <span />}
         {href && progressIds?.length ? <ProgressRing ids={progressIds} size={34} /> : null}
       </span>
-      <span className="kcard-sa" lang="sa">{sa}</span>
-      <span className="kcard-en" lang="sa-Latn">{en}</span>
+      <TitlePair hi={sa} en={en} className="kcard-sa" subClassName="kcard-en" />
+      {meta ? <span className="kcard-en">{meta}</span> : null}
       {sub ? <span className="kcard-sub"><Bi en={sub.en} hi={sub.hi} /></span> : null}
       {href && extra ? <span className="kcard-extra">{extra}</span> : null}
       {href ? <ChipRow chips={chips} /> : <span className="kcard-soon"><Bi en="Coming soon" hi="जल्द आ रहा है" /></span>}
@@ -95,12 +101,13 @@ export function CardGrid({ children, label }: { children: ReactNode; label?: str
   return <ul className="kgrid" aria-label={label}>{children}</ul>;
 }
 
-/** The level's own card: eyebrow, Sanskrit title, English title, progress ring, chips, actions and intro. */
+/** The level's own card: eyebrow, title pair (UI language big, other script small), progress ring, chips, actions and intro. */
 export function CoverCard({
   accent,
   eyebrow,
   sa,
   en,
+  meta,
   tagline,
   chips = [],
   progressIds,
@@ -110,7 +117,8 @@ export function CoverCard({
   accent?: string;
   eyebrow?: ReactNode;
   sa: string;
-  en: string;
+  en?: string;
+  meta?: string;
   tagline?: BiText;
   chips?: Chip[];
   progressIds?: string[];
@@ -122,8 +130,8 @@ export function CoverCard({
       <div className="kcover-head">
         <div className="kcover-titles">
           {eyebrow ? <p className="kcover-eyebrow">{eyebrow}</p> : null}
-          <h1 className="kcover-sa" lang="sa">{sa}</h1>
-          <p className="kcover-en" lang="sa-Latn">{en}</p>
+          <TitlePair hi={sa} en={en} as="h1" subAs="p" className="kcover-sa" subClassName="kcover-en" />
+          {meta ? <p className="kcover-en">{meta}</p> : null}
           {tagline ? <p className="kcover-tag"><Bi en={tagline.en} hi={tagline.hi} /></p> : null}
           <ChipRow chips={chips} />
         </div>

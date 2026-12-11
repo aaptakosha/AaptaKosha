@@ -13,7 +13,7 @@ import { useAsync } from "../../src/use-content";
 /** One dravya: identity, rasa panchaka, karma, gana, nighantu verse, identification, photos with credits. */
 export default function DravyaDossier() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { t } = useApp();
+  const { t, locale } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
   if (!sets) return <Loading />;
   const hit = id ? findDravya(sets, id) : undefined;
@@ -26,7 +26,7 @@ export default function DravyaDossier() {
   const cover = d.images?.[0];
   return (
     <Screen>
-      <Stack.Screen options={{ title: d.name_sa }} />
+      <Stack.Screen options={{ title: locale === "hi" ? d.name_sa : d.name_iast ?? d.name_en }} />
       <Card style={{ padding: 0, overflow: "hidden" }}>
         {cover ? (
           <Image source={{ uri: `${SITE_URL}${cover.src}` }} style={st.cover} resizeMode="cover" accessibilityLabel={`${d.name_en} — ${cover.part}`} />
@@ -35,8 +35,17 @@ export default function DravyaDossier() {
         )}
         <View style={{ padding: 16, gap: 4 }}>
           {d.ncism_order != null ? <Text style={st.pill}>{t("dravya_ncism_no")} {d.ncism_order}</Text> : d.syllabus === "supplementary" ? <Text style={[st.pill, st.pillMuted]}>{t("dravya_supplementary")}</Text> : null}
-          <Text style={st.sa}>{d.name_sa}</Text>
-          <P>{d.name_hi} · {d.name_en}{d.name_iast ? ` · ${d.name_iast}` : ""}</P>
+          {locale === "hi" ? (
+            <>
+              <Text style={st.sa}>{d.name_sa}</Text>
+              <P>{d.name_hi} · {d.name_en}{d.name_iast ? ` · ${d.name_iast}` : ""}</P>
+            </>
+          ) : (
+            <>
+              <Text style={st.sa}>{d.name_iast ?? d.name_en}</Text>
+              <P>{d.name_en} · {d.name_sa}{d.name_hi && d.name_hi !== d.name_sa ? ` · ${d.name_hi}` : ""}</P>
+            </>
+          )}
           <P small><Text style={{ fontStyle: "italic" }}>{d.botanical_name}</Text>{d.family ? ` · ${d.family}` : ""}</P>
           <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 6 }}>
             <Button small title={`🃏 ${t("dravya_revise_one")}`} onPress={() => router.push({ pathname: "/flashcards", params: { deck: `deck.${set.content_id}`, dravya: d.dravya_id } })} />

@@ -6,6 +6,7 @@ import { LinkPress, P, Screen, SoonBadge } from "../../../../src/components/ui";
 import { useApp } from "../../../../src/providers";
 import { colors, samhitaAccent } from "../../../../src/theme";
 import { libraryStyles as st } from "../../../../src/components/library-styles";
+import { titleLines } from "../../../../src/title-pair";
 
 const has = (id: string) => content.has(id);
 
@@ -24,8 +25,8 @@ export default function SthanaScreen() {
       <Stack.Screen options={{ title: locale === "hi" ? d.title.sa : d.title.en, headerTintColor: accent.ink }} />
       <View style={[st.cover, { borderLeftColor: accent.strong }]}>
         <Text style={[st.label, { marginTop: 0, color: accent.ink }]}>{locale === "hi" ? t.title.sa : t.title.en}</Text>
-        <Text style={st.coverSa}>{d.title.sa}</Text>
-        <Text style={st.sub}>{d.title.en}{d.gloss ? ` · ${L(d.gloss)}` : ""} · {locale === "hi" ? `${s.written}/${s.total} अध्याय` : `${s.written}/${s.total} chapters`}</Text>
+        <Text style={st.coverSa}>{titleLines(locale, d.title.sa, d.title.en).main}</Text>
+        <Text style={st.sub}>{titleLines(locale, d.title.sa, d.title.en, d.gloss && L(d.gloss)).sub} · {locale === "hi" ? `${s.written}/${s.total} अध्याय` : `${s.written}/${s.total} chapters`}</Text>
         {d.intro && <Text style={[st.body, { marginTop: 8 }]}>{L(d.intro)}</Text>}
         {d.intro && t.review_status === "ai_drafted" && <Text style={st.draft}>{locale === "hi" ? "AI-ड्राफ़्ट · समीक्षा शेष" : "AI-drafted · review pending"}</Text>}
       </View>
@@ -47,8 +48,8 @@ export default function SthanaScreen() {
                   <Text style={[st.numText, !cs.live && { color: colors.muted }]}>{c.label}</Text>
                 </View>
                 <View style={{ flex: 1, gap: 2 }}>
-                  <Text style={st.title}>{c.sa}</Text>
-                  <Text style={st.sub}>{c.iast}</Text>
+                  <Text style={st.title}>{titleLines(locale, c.sa, c.iast).main}</Text>
+                  <Text style={st.sub}>{titleLines(locale, c.sa, c.iast).sub}</Text>
                   {cs.live ? (extras ? <Text style={st.sub}>{extras}</Text> : null) : <SoonBadge label={locale === "hi" ? "जल्द आ रहा है" : "Coming soon"} />}
                 </View>
                 {cs.live && <Text style={st.chev}>›</Text>}

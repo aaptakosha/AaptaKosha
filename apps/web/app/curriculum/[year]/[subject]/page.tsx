@@ -65,7 +65,7 @@ export default async function SubjectPage({ params }: Params) {
                   href={u.live ? curriculumPaths.unit(y.year, s.subject.subject_id, u.node.node_id) : undefined}
                   number={`${p.code}.${u.node.code}`}
                   sa={u.node.name}
-                  en={meta}
+                  meta={meta}
                   chips={c}
                 />
               );

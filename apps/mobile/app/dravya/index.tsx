@@ -37,7 +37,7 @@ const FACET_LABEL: Record<DravyaFacet, MessageKey> = {
  * bar to compare up to three or revise the selected dravya as flashcards. Photos load from the website.
  */
 export default function DravyaScreen() {
-  const { t } = useApp();
+  const { t, locale } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
   const set = sets?.[0];
   const [query, setQuery] = useState("");
@@ -110,8 +110,8 @@ export default function DravyaScreen() {
                 )}
                 {d.ncism_order != null ? <Text style={st.no}>{d.ncism_order}</Text> : null}
                 <View style={st.body}>
-                  <Text style={st.sa}>{d.name_sa}</Text>
-                  <Text style={st.en} numberOfLines={2}>{d.name_en} · <Text style={{ fontStyle: "italic" }}>{d.botanical_name}</Text></Text>
+                  <Text style={st.sa}>{locale === "hi" ? d.name_sa : d.name_iast ?? d.name_en}</Text>
+                  <Text style={st.en} numberOfLines={2}>{locale === "hi" ? d.name_en : `${d.name_sa} · ${d.name_en}`} · <Text style={{ fontStyle: "italic" }}>{d.botanical_name}</Text></Text>
                   <View style={st.chips}>
                     {cardChips(d, t("coming_soon")).map((c, i) => (
                       <Text key={i} style={[st.chip, c.soon && st.chipSoon]}>{c.label}</Text>

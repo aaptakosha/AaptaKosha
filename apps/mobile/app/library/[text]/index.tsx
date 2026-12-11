@@ -6,6 +6,7 @@ import { LinkPress, P, Screen, SoonBadge } from "../../../src/components/ui";
 import { useApp } from "../../../src/providers";
 import { libraryStyles as st } from "../../../src/components/library-styles";
 import { colors, samhitaAccent } from "../../../src/theme";
+import { titleLines } from "../../../src/title-pair";
 
 const has = (id: string) => content.has(id);
 
@@ -24,8 +25,8 @@ export default function TextScreen() {
     <Screen>
       <Stack.Screen options={{ title: locale === "hi" ? t.title.sa : t.title.en, headerTintColor: accent.ink }} />
       <View style={[st.cover, { borderLeftColor: accent.strong }]}>
-        <Text style={st.coverSa}>{t.title.sa}</Text>
-        <Text style={st.sub}>{t.title.en} · {L(t.tagline)}</Text>
+        <Text style={st.coverSa}>{titleLines(locale, t.title.sa, t.title.en).main}</Text>
+        <Text style={st.sub}>{titleLines(locale, t.title.sa, t.title.en, L(t.tagline)).sub}</Text>
         <Text style={st.sub}>
           {locale === "hi" ? `${s.written}/${s.total} अध्याय · पढ़ा ${p.read}%` : `${s.written}/${s.total} chapters · read ${p.read}%`}
         </Text>
@@ -59,8 +60,8 @@ export default function TextScreen() {
               <Text style={[st.numText, soon && { color: colors.muted }]}>{i + 1}</Text>
             </View>
             <View style={{ flex: 1, gap: 2 }}>
-              <Text style={st.title}>{ds.division.title.sa}</Text>
-              <Text style={st.sub}>{ds.division.title.en}{ds.division.gloss ? ` · ${L(ds.division.gloss)}` : ""}</Text>
+              <Text style={st.title}>{titleLines(locale, ds.division.title.sa, ds.division.title.en).main}</Text>
+              <Text style={st.sub}>{titleLines(locale, ds.division.title.sa, ds.division.title.en, ds.division.gloss && L(ds.division.gloss)).sub}</Text>
               {soon ? (
                 <SoonBadge label={locale === "hi" ? "जल्द आ रहा है" : "Coming soon"} />
               ) : (

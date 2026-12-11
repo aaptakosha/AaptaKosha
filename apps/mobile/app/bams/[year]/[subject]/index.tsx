@@ -10,6 +10,7 @@ import { findSubjectIn, useCurricula } from "../../../../src/bams";
 import { useApp } from "../../../../src/providers";
 import { colors } from "../../../../src/theme";
 import { router } from "expo-router";
+import { titlePair } from "../../../../src/title-pair";
 
 const entry = (id: string) => content.entry(id);
 
@@ -27,8 +28,7 @@ export default function SubjectScreen() {
   if (!found) return <Screen><P>Not found</P></Screen>;
   const s = subjectSummary(found.subject, entry);
   const y = BAMS_YEARS.find((x) => String(x.year) === year);
-  const name = locale === "hi" ? s.subject.name_hi ?? s.subject.name_en : s.subject.name_en;
-  const other = locale === "hi" ? (s.subject.name_hi ? s.subject.name_en : undefined) : s.subject.name_hi;
+  const { sa: name, en: other } = titlePair(locale, s.subject.name_hi, s.subject.name_en);
   const notes = notesBySubject.find((g) => g.subject === s.subject.subject_id)?.items ?? [];
   const mapped = new Set(s.papers.flatMap((p) => p.units.flatMap((u) => chapterResources(u.node, entry).notes)));
   const unmapped = notes.filter((e) => !mapped.has(e.content_id));

@@ -30,7 +30,7 @@ export function DravyaBrowser({
   options: Record<DravyaFacet, { value: string; count: number }[]>;
   deckId: string;
 }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<DravyaFilter>({});
   const [picked, setPicked] = useState<string[]>([]);
@@ -102,10 +102,21 @@ export function DravyaBrowser({
                     )}
                   </span>
                   <span className="dravya-card-body">
-                    <span className="dravya-card-sa" lang="sa">{d.sa}</span>
-                    <span className="dravya-card-en">
-                      {d.en} · <i>{d.latin}</i>
-                    </span>
+                    {locale === "hi" ? (
+                      <>
+                        <span className="dravya-card-sa" lang="sa">{d.sa}</span>
+                        <span className="dravya-card-en">
+                          {d.en} · <i>{d.latin}</i>
+                        </span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="dravya-card-sa" lang="sa-Latn">{d.iast ?? d.en}</span>
+                        <span className="dravya-card-en">
+                          <span lang="sa">{d.sa}</span> · {d.en} · <i>{d.latin}</i>
+                        </span>
+                      </>
+                    )}
                     <span className="dravya-chips">
                       {d.chips.map((c, i) => (
                         <span key={i} className={c.soon ? "chip chip-soon" : "chip dravya-chip"}>

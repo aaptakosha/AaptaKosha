@@ -105,7 +105,7 @@ export default async function UnitHub({ params }: Params) {
   const practice = sets.length ? (
     <CardGrid>
       {sets.map((e) => (
-        <CollectionCard key={e.content_id} href={`/practice/${e.content_id}`} sa={titleOf(e)} en="" chips={e.question_count ? [chips.mcq(e.question_count)] : []} extra={<BestScore scope={{ assessments: [e.content_id] }} />} />
+        <CollectionCard key={e.content_id} href={`/practice/${e.content_id}`} sa={titleOf(e)} chips={e.question_count ? [chips.mcq(e.question_count)] : []} extra={<BestScore scope={{ assessments: [e.content_id] }} />} />
       ))}
     </CardGrid>
   ) : (
@@ -129,7 +129,7 @@ export default async function UnitHub({ params }: Params) {
       <CoverCard
         eyebrow={<><Bi en={s.subject.name_en} hi={s.subject.name_hi ?? s.subject.name_en} /> · <Bi en={paper.label.en} hi={paper.label.hi} /> · {unit.node.code}</>}
         sa={unit.node.name}
-        en={[unit.node.term ? `Term ${unit.node.term}` : "", unit.node.marks ? `${unit.node.marks} marks` : ""].filter(Boolean).join(" · ")}
+        meta={[unit.node.term ? `Term ${unit.node.term}` : "", unit.node.marks ? `${unit.node.marks} marks` : ""].filter(Boolean).join(" · ")}
         chips={cover}
         progressIds={samhita.length ? samhita.map((e) => e.content_id) : undefined}
       />

@@ -42,7 +42,7 @@ export default async function SubjectPractice({ params }: Params) {
           <summary><Bi en={`Practise one set (${sets.length})`} hi={`एक सेट का अभ्यास (${sets.length})`} /></summary>
           <CardGrid>
             {sets.map((e) => (
-              <CollectionCard key={e.content_id} href={`/practice/${e.content_id}`} sa={titleOf(e)} en="" chips={[chips.mcq(e.question_count ?? 0)]} extra={<BestScore scope={{ assessments: [e.content_id] }} />} />
+              <CollectionCard key={e.content_id} href={`/practice/${e.content_id}`} sa={titleOf(e)} chips={[chips.mcq(e.question_count ?? 0)]} extra={<BestScore scope={{ assessments: [e.content_id] }} />} />
             ))}
           </CardGrid>
         </details>

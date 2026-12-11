@@ -6,6 +6,7 @@ import { Loading, P, Screen } from "../../src/components/ui";
 import { useCurricula } from "../../src/bams";
 import { useApp } from "../../src/providers";
 import { BAMS_YEARS } from "@aaptakosha/core";
+import { titlePair } from "../../src/title-pair";
 
 const entry = (id: string) => content.entry(id);
 const ORD = ["1st", "2nd", "3rd"];
@@ -14,7 +15,6 @@ const ORD = ["1st", "2nd", "3rd"];
 export default function CurriculumTab() {
   const { t, locale } = useApp();
   const curricula = useCurricula();
-  const other = locale === "hi" ? "en" : "hi";
   if (!curricula) return <Loading />;
   return (
     <Screen>
@@ -32,8 +32,7 @@ export default function CurriculumTab() {
               key={y.year}
               href={c ? { pathname: "/bams/[year]", params: { year: String(y.year) } } : undefined}
               number={ORD[i]}
-              sa={y.title[locale]}
-              en={y.title[other]}
+              {...titlePair(locale, y.title.hi, y.title.en)}
               chips={chips}
               soonLabel={t("coming_soon")}
             />

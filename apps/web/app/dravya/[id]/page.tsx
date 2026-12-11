@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import type { MessageKey } from "@aaptakosha/core";
+import { ByLocale } from "@/components/bi";
 import { T } from "@/components/providers";
 import { VerseActions } from "@/components/verse-actions";
 import { dravyaSets } from "@/lib/dravya";
@@ -91,11 +92,26 @@ export default async function DravyaDossier({ params }: Params) {
           ) : d.syllabus === "supplementary" ? (
             <span className="pill pill-muted"><T k="dravya_supplementary" /></span>
           ) : null}
-          <h1 className="dossier-sa" lang="sa">{d.name_sa}</h1>
-          <p className="dossier-sub">
-            <span lang="hi">{d.name_hi}</span> · {d.name_en}
-            {d.name_iast && <> · <span className="muted">{d.name_iast}</span></>}
-          </p>
+          <ByLocale
+            hi={
+              <>
+                <h1 className="dossier-sa" lang="sa">{d.name_sa}</h1>
+                <p className="dossier-sub">
+                  <span lang="hi">{d.name_hi}</span> · {d.name_en}
+                  {d.name_iast && <> · <span className="muted">{d.name_iast}</span></>}
+                </p>
+              </>
+            }
+            en={
+              <>
+                <h1 className="dossier-sa" lang="sa-Latn">{d.name_iast ?? d.name_en}</h1>
+                <p className="dossier-sub">
+                  {d.name_en} · <span lang="sa" className="muted">{d.name_sa}</span>
+                  {d.name_hi && d.name_hi !== d.name_sa && <> · <span lang="hi" className="muted">{d.name_hi}</span></>}
+                </p>
+              </>
+            }
+          />
           <p className="botanical"><i>{d.botanical_name}</i>{d.family && <span className="muted"> · {d.family}</span>}</p>
           <div className="dossier-actions">
             <Link className="btn" href={`/flashcards?deck=deck.${set.content_id}&dravya=${d.dravya_id}`}>🃏 <T k="dravya_revise_one" /></Link>

@@ -10,6 +10,8 @@ export type DravyaSummary = {
   sa: string;
   hi: string;
   en: string;
+  /** IAST transliteration of the Sanskrit name (the English-mode title) */
+  iast?: string;
   latin: string;
   thumb?: string;
   order?: number;
@@ -31,6 +33,7 @@ export function summarize(set: DravyaSet, d: Dravya): DravyaSummary {
     sa: d.name_sa,
     hi: d.name_hi,
     en: d.name_en,
+    iast: d.name_iast,
     latin: d.botanical_name,
     thumb: d.images?.[0]?.thumb,
     order: d.ncism_order,
@@ -41,7 +44,7 @@ export function summarize(set: DravyaSet, d: Dravya): DravyaSummary {
   };
 }
 
-export type CompareItem = { id: string; sa: string; en: string; thumb?: string; rows: Record<string, string | undefined> };
+export type CompareItem = { id: string; sa: string; en: string; iast?: string; thumb?: string; rows: Record<string, string | undefined> };
 
 /** Comparison data for every dravya (rows keyed by i18n key); the compare page picks 2–3 client-side. */
 export function compareData(sets: readonly DravyaSet[]): CompareItem[] {
@@ -50,6 +53,7 @@ export function compareData(sets: readonly DravyaSet[]): CompareItem[] {
       id: d.dravya_id,
       sa: d.name_sa,
       en: d.name_en,
+      iast: d.name_iast,
       thumb: d.images?.[0]?.thumb,
       rows: Object.fromEntries(compareRows([d]).map((r) => [r.key, r.values[0]])),
     })),

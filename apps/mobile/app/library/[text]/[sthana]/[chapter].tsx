@@ -7,6 +7,7 @@ import { Button, LinkRow, P, Screen } from "../../../../src/components/ui";
 import { useApp } from "../../../../src/providers";
 import { colors, samhitaAccent } from "../../../../src/theme";
 import { libraryStyles as st } from "../../../../src/components/library-styles";
+import { titleLines } from "../../../../src/title-pair";
 
 const has = (id: string) => content.has(id);
 type Tab = "read" | "notes" | "practice";
@@ -31,8 +32,8 @@ export default function ChapterHubScreen() {
       <Stack.Screen options={{ title: `${c.label}. ${hi ? c.sa : c.iast}`, headerTintColor: accent.ink }} />
       <View style={[st.cover, { borderLeftColor: accent.strong }]}>
         <Text style={[st.label, { marginTop: 0, color: accent.ink }]}>{hi ? `${t.title.sa} · ${d.title.sa}` : `${t.title.en} · ${d.title.en}`} · {c.label}</Text>
-        <Text style={st.coverSa}>{c.sa}</Text>
-        <Text style={st.sub}>{c.iast}{cs.links.verses ? ` · ${cs.links.verses} ${hi ? "श्लोक" : "verses"}` : ""}{p ? ` · ${p.status === "completed" ? 100 : p.percent}%` : ""}</Text>
+        <Text style={st.coverSa}>{titleLines(locale, c.sa, c.iast).main}</Text>
+        <Text style={st.sub}>{titleLines(locale, c.sa, c.iast).sub}{cs.links.verses ? ` · ${cs.links.verses} ${hi ? "श्लोक" : "verses"}` : ""}{p ? ` · ${p.status === "completed" ? 100 : p.percent}%` : ""}</Text>
       </View>
       <View style={{ flexDirection: "row", gap: 6, borderBottomWidth: 2, borderBottomColor: colors.line }} accessibilityRole="tablist">
         {(["read", "notes", "practice"] as const).map((k) => (

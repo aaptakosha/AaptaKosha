@@ -2053,25 +2053,35 @@
           "name": "Paper II",
           "status": "structure_ready",
           "source_locator": "Question paper pattern / distribution of theory examination",
-          "content_ids": [
-            "note.roga-nidan.23-paper2-vyadhi-vigyan-overview",
-            "madhava.nidana.02",
-            "madhava.nidana.03",
-            "madhava.nidana.04",
-            "madhava.nidana.05",
-            "madhava.nidana.06",
-            "madhava.nidana.07",
-            "madhava.nidana.08",
-            "madhava.nidana.09",
-            "madhava.nidana.10",
-            "madhava.nidana.11",
-            "madhava.nidana.12",
-            "madhava.nidana.13",
-            "madhava.nidana.14",
-            "madhava.nidana.15",
-            "madhava.nidana.16",
-            "madhava.nidana.17",
-            "madhava.nidana.13-17.revision"
+          "children": [
+            {
+              "node_id": "y2-rn2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Vyadhi Vigyan – Systemic disorders by Srotas (NCISM topics 29–88)",
+              "status": "structure_ready",
+              "source_locator": "Question paper pattern / distribution of theory examination",
+              "content_ids": [
+                "note.roga-nidan.23-paper2-vyadhi-vigyan-overview",
+                "madhava.nidana.02",
+                "madhava.nidana.03",
+                "madhava.nidana.04",
+                "madhava.nidana.05",
+                "madhava.nidana.06",
+                "madhava.nidana.07",
+                "madhava.nidana.08",
+                "madhava.nidana.09",
+                "madhava.nidana.10",
+                "madhava.nidana.11",
+                "madhava.nidana.12",
+                "madhava.nidana.13",
+                "madhava.nidana.14",
+                "madhava.nidana.15",
+                "madhava.nidana.16",
+                "madhava.nidana.17",
+                "madhava.nidana.13-17.revision"
+              ]
+            }
           ]
         }
       ]

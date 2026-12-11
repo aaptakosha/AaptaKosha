@@ -7,6 +7,7 @@ import { ComingSoon, Loading, P, Screen } from "../../../src/components/ui";
 import { useCurricula } from "../../../src/bams";
 import { useApp } from "../../../src/providers";
 import { colors } from "../../../src/theme";
+import { titlePair } from "../../../src/title-pair";
 
 const entry = (id: string) => content.entry(id);
 
@@ -14,7 +15,6 @@ const entry = (id: string) => content.entry(id);
 export default function YearScreen() {
   const { year } = useLocalSearchParams<{ year: string }>();
   const { t, locale } = useApp();
-  const other = locale === "hi" ? "en" : "hi";
   const curricula = useCurricula();
   const y = BAMS_YEARS.find((x) => String(x.year) === year);
   if (!y) return <Screen><P>Not found: {year}</P></Screen>;
@@ -25,7 +25,7 @@ export default function YearScreen() {
   return (
     <Screen>
       <Stack.Screen options={{ title: y.short[locale] }} />
-      <LevelCover eyebrow={c ? `NCISM ${c.version}` : undefined} sa={y.title[locale]} en={y.title[other]} accent={colors.nila} chips={[locale === "hi" ? `${subs.length} विषय` : `${subs.length} subjects`, ...(live ? [] : [t("coming_soon")])]}>
+      <LevelCover eyebrow={c ? `NCISM ${c.version}` : undefined} {...titlePair(locale, y.title.hi, y.title.en)} accent={colors.nila} chips={[locale === "hi" ? `${subs.length} विषय` : `${subs.length} subjects`, ...(live ? [] : [t("coming_soon")])]}>
         {!live ? <P muted small>{locale === "hi" ? "पाठ्यक्रम दर्ज है; नोट्स, संहिता-लिंक और MCQ अभी लिखे नहीं गए।" : "The syllabus is mapped; notes, Samhita links and MCQs are not written yet."}</P> : null}
       </LevelCover>
       {!c ? (
@@ -41,8 +41,7 @@ export default function YearScreen() {
                 key={s.subject.subject_id}
                 href={s.live ? { pathname: "/bams/[year]/[subject]", params: { year: String(y.year), subject: s.subject.subject_id } } : undefined}
                 number={s.subject.subject_id.replace(/^AyUG-/, "")}
-                sa={locale === "hi" ? s.subject.name_hi ?? s.subject.name_en : s.subject.name_en}
-                en={locale === "hi" ? (s.subject.name_hi ? s.subject.name_en : undefined) : s.subject.name_hi}
+                {...titlePair(locale, s.subject.name_hi, s.subject.name_en)}
                 chips={chips}
                 accent={colors.nila}
                 soonLabel={t("coming_soon")}
