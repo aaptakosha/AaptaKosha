@@ -116,7 +116,7 @@
     {
       "verse_id": "ashtanga.hridaya.sutra.04.ah-s4-intro-1",
       "legacy_id": "ah-s4-intro-1",
-      "label": "1",
+      "label": "intro-01",
       "kind": "prose",
       "sanskrit": "अथातो रोगानुत्पादनीयाध्यायं व्याख्यास्यामः ।",
       "anuvad_hi": "अब रोगानुत्पादनीय अध्याय की व्याख्या करेंगे।",
@@ -125,7 +125,7 @@
     {
       "verse_id": "ashtanga.hridaya.sutra.04.ah-s4-intro-2",
       "legacy_id": "ah-s4-intro-2",
-      "label": "2",
+      "label": "intro-02",
       "kind": "prose",
       "sanskrit": "इति ह स्माहुरात्रेयादयो महर्षयः ।",
       "anuvad_hi": "ऐसा आत्रेय आदि महर्षियों ने कहा है।",
@@ -991,8 +991,8 @@
     {
       "verse_id": "ashtanga.hridaya.sutra.04.39",
       "legacy_id": "ah-s4-colophon",
-      "label": "39",
-      "kind": "prose",
+      "label": "colophon",
+      "kind": "colophon",
       "sanskrit": "इति श्रीवैद्यपतिसिंहगुप्तसूनुश्रीमद्वाग्भटविरचितायामष्टाङ्गहृदयसंहितायां सूत्रस्थाने रोगानुत्पादनीयोनाम चतुर्थोऽध्यायः ॥ ४ ॥",
       "anuvad_hi": "इस प्रकार अष्टाङ्गहृदयसंहिता के सूत्रस्थान में रोगानुत्पादनीय नामक चतुर्थ अध्याय समाप्त हुआ।",
       "vyakhya_hi": "अध्याय का समापन समग्र रोग-निरोध और स्वस्थवृत्त के सिद्धान्त से होता है।"
@@ -1841,6 +1841,7 @@
   ],
   "editorial_notes": [
     "Verses 7, 16, 32 and 34 corrected against Sanskrit Wikisource rev. 70766 and GRETIL (Das–Emmerick), Dec 2026: v7 lacked 'योजनाद्वयम्', v16 read 'हृद्रुनन्यास्तम्भा रुचि-' for 'हृद्रुङ्मन्यास्तम्भारुचि-', v32 'इन्द्रियौपशमः' for 'इन्द्रियोपशमः', v34 'विधिरेषः' for 'विधिरेष'. Other verses agree with the witness except the ब/व spelling of बस्ति (kept).",
-    "Importance tiers (Dec 2026): 8 important shlokas carry पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box; tiering by NCISM weight and PYQ frequency is an editorial judgement (AaptaKosha editorial, AI-drafted, expert review pending). Parallel references in those notes were checked against saved witnesses."
+    "Importance tiers (Dec 2026): 8 important shlokas carry पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, परीक्षा-संकेत and a separate 🩺 clinical box; tiering by NCISM weight and PYQ frequency is an editorial judgement (AaptaKosha editorial, AI-drafted, expert review pending). Parallel references in those notes were checked against saved witnesses.",
+    "11 Dec 2026: opening prose relabelled intro-01/intro-02 and the colophon relabelled (was 39; the Wikisource witness ends at verse 36)."
   ]
 }
