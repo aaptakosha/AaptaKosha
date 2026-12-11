@@ -7,7 +7,7 @@ import { NotesList } from "@/components/saved-lists";
 import { contentIndex } from "@/lib/content";
 import { notesBySubject } from "@/lib/notes";
 
-export const metadata: Metadata = { title: "Notes", alternates: { canonical: "/notes" } };
+export const metadata: Metadata = { title: "Notes", description: "BAMS study notes by subject, mapped to the NCISM syllabus: summaries, key shlokas, exam questions and common mistakes, plus your own notes.", alternates: { canonical: "/notes" } };
 
 /** Study notes as subject cards, then the learner's own notes (the page's earlier content, same URL). */
 export default async function NotesPage() {

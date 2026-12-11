@@ -6,6 +6,7 @@ import { T } from "@/components/providers";
 import { FullPaper } from "@/components/full-paper";
 import { content } from "@/lib/content";
 import { refLinksFor } from "@/lib/quiz-data";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -24,7 +25,12 @@ const titleFor = (p: { exam: string; year: number; stream: string }) => `${p.exa
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { key } = await params;
   const p = (await papers()).find((x) => x.key === key);
-  return { title: p ? titleFor(p.paper) : key };
+  if (!p) return pageMeta(`/practice/paper/${key}`, key);
+  return pageMeta(
+    `/practice/paper/${key}`,
+    titleFor(p.paper),
+    describe(`${p.paper.exam} ${p.paper.year} ${p.paper.stream} official NTA paper as a timed test: ${p.questions.length} questions, ${p.paper.duration_minutes} minutes, +${p.paper.marks_correct} / ${p.paper.marks_wrong} marking, with answer key and explanations.`),
+  );
 }
 
 export default async function PaperPage({ params }: Params) {

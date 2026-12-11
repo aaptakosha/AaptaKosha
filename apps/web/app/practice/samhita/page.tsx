@@ -4,7 +4,7 @@ import { Breadcrumbs, CardGrid, chips, CollectionCard } from "@/components/cards
 import { samhitaPractice } from "@/lib/practice";
 import { accentClass, SAMHITA_SHORT } from "@/lib/samhita-style";
 
-export const metadata: Metadata = { title: "Samhita-wise practice", alternates: { canonical: "/practice/samhita" } };
+export const metadata: Metadata = { title: "Samhita-wise practice", description: "Chapter-wise MCQs for Charaka, Sushruta, Ashtanga Hridaya, Madhava Nidana and other samhitas, linked to each chapter in the reader.", alternates: { canonical: "/practice/samhita" } };
 
 export default function SamhitaPractice() {
   const texts = samhitaPractice();

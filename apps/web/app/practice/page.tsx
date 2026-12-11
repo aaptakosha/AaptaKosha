@@ -6,7 +6,7 @@ import { content } from "@/lib/content";
 import { practiceOverview } from "@/lib/practice";
 import { MOCK_TEST } from "@aaptakosha/core";
 
-export const metadata: Metadata = { title: "MCQ practice", alternates: { canonical: "/practice" } };
+export const metadata: Metadata = { title: "MCQ practice", description: "Free BAMS MCQ practice: samhita-wise and subject-wise sets, AIAPGET previous-year papers and timed mock tests, every question with an explanation.", alternates: { canonical: "/practice" } };
 
 /** Level 1: practice sections as cards. */
 export default async function PracticePage() {

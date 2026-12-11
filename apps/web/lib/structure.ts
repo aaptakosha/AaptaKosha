@@ -37,3 +37,12 @@ export function hubParams(): { id: string; page: string; chapter: string }[] {
     t.divisions.flatMap((d) => d.chapters.filter((c) => stateOf(c).live).map((c) => ({ id: t.text_id, page: d.id, chapter: c.slug }))),
   );
 }
+
+/** Meta description for a samhita chapter reader page, from its registry entry and place in the text. */
+export function chapterDescription(e: { content_id: string; title_hi?: string; title_en?: string; chapter_no?: number }): string {
+  const loc = locate(e.content_id);
+  const verses = chapterLinks[e.content_id]?.verses;
+  const where = loc ? `${loc.text.title.en} ${loc.division.title.en} ${loc.chapter.label}` : "";
+  const name = [e.title_hi, e.title_en && `(${e.title_en})`].filter(Boolean).join(" ");
+  return `${where ? `${where}: ` : ""}${name} — ${verses ? `${verses} shlokas` : "shlokas"} with Hindi anuvad, vyakhya and tika, plus study notes and MCQ practice.`;
+}

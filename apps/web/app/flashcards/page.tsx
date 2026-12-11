@@ -7,7 +7,7 @@ import { T } from "@/components/providers";
 import { content } from "@/lib/content";
 import { subjectOrder } from "@/lib/subjects";
 
-export const metadata: Metadata = { title: "Flashcards" };
+export const metadata: Metadata = { title: "Flashcards", description: "Spaced-repetition flashcards for BAMS: samhita shlokas, Kriya Sharir, Padartha Vijnanam and dravya decks, with a daily review queue.", alternates: { canonical: "/flashcards" } };
 
 export default async function FlashcardsPage() {
   const decks = await content.decks();

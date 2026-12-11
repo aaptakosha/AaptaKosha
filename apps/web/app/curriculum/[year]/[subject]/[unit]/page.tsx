@@ -8,6 +8,7 @@ import { ChapterHub } from "@/components/chapter-hub";
 import { BestScore } from "@/components/study-stats";
 import { content, titleOf } from "@/lib/content";
 import { curriculumYears, entry, findSubject, findUnit } from "@/lib/curriculum";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -28,7 +29,14 @@ async function load(p: Awaited<Params["params"]>) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = await params;
   const f = await load(p);
-  return { title: f ? `${f.unit.node.name} · ${f.s.subject.name_en}` : "Topic", alternates: { canonical: `/curriculum/${p.year}/${p.subject}/${p.unit}` } };
+  const path = `/curriculum/${p.year}/${p.subject}/${p.unit}`;
+  if (!f) return pageMeta(path, "Topic");
+  const topics = (f.unit.node.children ?? []).map((c) => c.name).filter(Boolean).join("; ");
+  return pageMeta(
+    path,
+    `${f.unit.node.name} · ${f.s.subject.name_en}`,
+    describe(`${f.unit.node.name} — ${f.s.subject.name_en}, ${f.y.title.en} (NCISM ${f.unit.node.code}).`, topics ? `Topics: ${topics}.` : "Notes, samhita reading and MCQs for this unit."),
+  );
 }
 
 function Topics({ nodes }: { nodes: CurriculumNode[] }) {

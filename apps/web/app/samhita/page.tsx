@@ -7,7 +7,7 @@ import { accentClass, SAMHITA_SHORT } from "@/lib/samhita-style";
 import { structures, summaryOfText } from "@/lib/structure";
 import { samhitaPaths } from "@aaptakosha/core";
 
-export const metadata: Metadata = { title: "Samhitas", alternates: { canonical: "/samhita" } };
+export const metadata: Metadata = { title: "Samhitas", description: "Read the classical Ayurveda samhitas chapter by chapter: Sanskrit shloka with Hindi anuvad, vyakhya and tika, for Charaka, Sushruta, Ashtanga Hridaya and more.", alternates: { canonical: "/samhita" } };
 
 /** Level 1: the six texts as cover cards. */
 export default function SamhitaLibrary() {

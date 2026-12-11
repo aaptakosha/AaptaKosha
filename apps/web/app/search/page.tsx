@@ -7,6 +7,7 @@ import { searchParts } from "@/lib/search-index";
 export const metadata: Metadata = {
   title: "Search",
   description: "Search Samhita chapters and shlokas, NCISM curriculum subjects and topics, dravya and study notes.",
+  alternates: { canonical: "/search" },
 };
 
 export default function SearchPage() {

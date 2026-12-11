@@ -4,7 +4,7 @@ import { Breadcrumbs, CardGrid, chips, CollectionCard } from "@/components/cards
 import { BestScore } from "@/components/study-stats";
 import { practiceOverview } from "@/lib/practice";
 
-export const metadata: Metadata = { title: "AIAPGET previous year papers", alternates: { canonical: "/practice/aiapget" } };
+export const metadata: Metadata = { title: "AIAPGET previous year papers", description: "AIAPGET Ayurveda previous-year papers from the official NTA question papers, year by year, as timed tests with answer keys and explanations.", alternates: { canonical: "/practice/aiapget" } };
 
 export default async function AiapgetYears() {
   const { aiapget } = await practiceOverview();

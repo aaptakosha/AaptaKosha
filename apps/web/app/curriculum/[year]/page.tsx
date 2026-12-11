@@ -4,6 +4,7 @@ import { Bi } from "@/components/bi";
 import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard, type Chip } from "@/components/cards";
 import { curriculumYears } from "@/lib/curriculum";
 import { curriculumPaths } from "@aaptakosha/core";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,8 @@ type Params = { params: Promise<{ year: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { year } = await params;
   const y = (await curriculumYears()).find((x) => String(x.year) === year);
-  return { title: y?.title.en ?? "Curriculum", alternates: { canonical: `/curriculum/${year}` } };
+  const name = y?.title.en ?? "Curriculum";
+  return pageMeta(`/curriculum/${year}`, name, describe(`${name} BAMS (NCISM): ${y ? y.subjects.map((s) => s.subject.name_en).join(", ") : "subjects"} — papers, units, notes and MCQ practice.`));
 }
 
 /** Level 2: one professional year → its subject cards. */

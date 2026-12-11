@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Bi } from "@/components/bi";
 import { DailyShloka, type DailyItem } from "@/components/daily-shloka";
@@ -8,6 +9,8 @@ import { T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
 import { content, registry, titleOf } from "@/lib/content";
 import { dailyMcqPool, flashcardTotal, isPyqEntry } from "@aaptakosha/core";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 type Duo = { hi: string; en: string };
 

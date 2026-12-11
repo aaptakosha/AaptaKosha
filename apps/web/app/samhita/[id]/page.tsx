@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { ChapterReader } from "@/components/chapter-reader";
 import { TextLevel } from "@/components/samhita-levels";
 import { content } from "@/lib/content";
-import { getText, structures } from "@/lib/structure";
+import { chapterDescription, getText, structures } from "@/lib/structure";
+import { pageMeta } from "@/lib/seo";
 
 /**
  * /samhita/<text> — a Samhita's cover card and its Sthana/Khanda cards;
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const t = getText(id);
   if (t) return { title: `${t.title.en} · ${t.title.sa}`, description: t.intro.importance.en, alternates: { canonical: `/samhita/${id}` } };
   const e = content.entry(id);
-  return { title: e ? `${e.title_hi ?? id}` : id, alternates: { canonical: `/samhita/${id}` } };
+  return pageMeta(`/samhita/${id}`, e ? `${e.title_hi ?? id}` : id, e ? chapterDescription(e) : undefined);
 }
 
 export default async function SamhitaIdPage({ params }: Params) {

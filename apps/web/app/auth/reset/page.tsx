@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { T } from "@/components/providers";
 import { ResetPasswordForm } from "@/components/reset-password-form";
 
-export const metadata: Metadata = { title: "Reset password", robots: { index: false } };
+export const metadata: Metadata = { title: "Reset password", description: "Set a new password for your AaptaKosha account.", robots: { index: false }, alternates: { canonical: "/auth/reset" } };
 
 export default function ResetPasswordPage() {
   return (

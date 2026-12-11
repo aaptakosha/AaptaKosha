@@ -6,6 +6,7 @@ import { T } from "@/components/providers";
 import { Quiz } from "@/components/quiz";
 import { content, titleOf } from "@/lib/content";
 import { hintsFor } from "@/lib/quiz-data";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -17,7 +18,11 @@ type Params = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
-  return { title: titleOf(content.entry(id)) || id };
+  const e = content.entry(id);
+  const title = titleOf(e) || id;
+  const n = e?.question_count;
+  const ch = e?.chapter_ref ? titleOf(content.entry(e.chapter_ref)) : "";
+  return pageMeta(`/practice/${id}`, title, describe(`${title}: ${n ? `${n} ` : ""}MCQs with answers and explanations`, ch && ch !== title ? `on ${ch}` : "", "for BAMS exams and AIAPGET — free practice on AaptaKosha."));
 }
 
 export default async function AssessmentPage({ params }: Params) {

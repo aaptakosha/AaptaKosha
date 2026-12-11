@@ -6,7 +6,7 @@ import { T } from "@/components/providers";
 import { compareData, dravyaSets } from "@/lib/dravya";
 import "../dravya.css";
 
-export const metadata: Metadata = { title: "Compare dravya", robots: { index: false } };
+export const metadata: Metadata = { title: "Compare dravya", description: "Compare dravya side by side: rasa, guna, virya, vipaka, karma and gana.", robots: { index: false }, alternates: { canonical: "/dravya/compare" } };
 
 export default async function DravyaComparePage() {
   const sets = await dravyaSets();

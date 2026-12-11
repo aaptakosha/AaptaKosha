@@ -51,10 +51,10 @@ function headingTag(level: number) {
  */
 export function Markdown({ source }: { source: string }) {
   const layout = groupSections(parseMarkdown(source));
-  if (!layout.collapsible) return <div className="prose"><BlockList blocks={layout.head} /></div>;
+  if (!layout.collapsible) return <div className="prose"><BlockList blocks={layout.head} titleH1 /></div>;
   return (
     <div className="prose">
-      <BlockList blocks={layout.head} />
+      <BlockList blocks={layout.head} titleH1 />
       <NoteExpandAll />
       {layout.sections.map((s, i) => {
         const H = headingTag(s.heading.level);
@@ -80,12 +80,14 @@ function Table({ b }: { b: TableBlock }) {
   );
 }
 
-function BlockList({ blocks }: { blocks: Block[] }) {
+/** `titleH1`: the note's own `# Title` (its first block) is the page's one <h1>; other headings shift down a level. */
+function BlockList({ blocks, titleH1 = false }: { blocks: Block[]; titleH1?: boolean }) {
   return (
     <>
       {blocks.map((b, i) => {
         switch (b.type) {
           case "heading": {
+            if (titleH1 && i === 0 && b.level === 1) return <h1 key={i} className="note-title"><Spans spans={b.spans} /></h1>;
             const H = headingTag(b.level);
             return <H key={i}><Spans spans={b.spans} />{b.label && <> <Label label={b.label} /></>}</H>;
           }

@@ -8,6 +8,7 @@ import "./dravya.css";
 export const metadata: Metadata = {
   title: "Dravya cards",
   description: "Rasa panchaka, gana, karma, useful part and identification for the NCISM Dravyaguna drugs, with photos, filters and side-by-side comparison.",
+  alternates: { canonical: "/dravya" },
 };
 
 export default async function DravyaPage() {

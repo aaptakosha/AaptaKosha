@@ -4,7 +4,8 @@ import { ChapterReader } from "@/components/chapter-reader";
 import { DivisionLevel } from "@/components/samhita-levels";
 import { chapterPages, extraPartParams } from "@/lib/chapter-pages";
 import { content } from "@/lib/content";
-import { divisionParams, getDivision, getText } from "@/lib/structure";
+import { chapterDescription, divisionParams, getDivision, getText } from "@/lib/structure";
+import { pageMeta } from "@/lib/seo";
 
 /**
  * /samhita/<text>/<division> — a Sthana/Khanda: its intro and chapter cards;
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     return { title: `${d.title.en} · ${t.title.en}`, description: d.intro?.en, alternates: { canonical: `/samhita/${id}/${page}` } };
   }
   const e = content.entry(id);
-  return { title: `${e?.title_hi ?? id} · भाग ${page}`, alternates: { canonical: `/samhita/${id}/${page}` } };
+  return pageMeta(`/samhita/${id}/${page}`, `${e?.title_hi ?? id} · भाग ${page}`, e ? `Part ${page}. ${chapterDescription(e)}` : undefined);
 }
 
 export default async function SamhitaSecondLevel({ params }: Params) {

@@ -6,6 +6,7 @@ import { Bi } from "@/components/bi";
 import { Breadcrumbs, chips, CoverCard } from "@/components/cards";
 import { content, titleOf } from "@/lib/content";
 import { notesBySubject } from "@/lib/notes";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -17,7 +18,9 @@ type Params = { params: Promise<{ subject: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { subject } = await params;
-  return { title: `${subjectName(subject, "en")} notes`, alternates: { canonical: `/notes/${subject}` } };
+  const g = (await notesBySubject()).find((x) => x.subject === subject);
+  const en = subjectName(subject, "en");
+  return pageMeta(`/notes/${subject}`, `${en} notes`, describe(`${g?.items.length ?? ""} ${en} (${subjectName(subject, "hi")}) study notes for BAMS: chapter summaries, key shlokas, exam questions and common mistakes, mapped to the NCISM syllabus.`));
 }
 
 export default async function SubjectNotes({ params }: Params) {

@@ -5,6 +5,7 @@ import { Bi } from "@/components/bi";
 import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard } from "@/components/cards";
 import { BestScore } from "@/components/study-stats";
 import { content } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,7 @@ type Params = { params: Promise<{ year: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { year } = await params;
-  return { title: `AIAPGET ${year}`, alternates: { canonical: `/practice/aiapget/${year}` } };
+  return pageMeta(`/practice/aiapget/${year}`, `AIAPGET ${year}`, `AIAPGET ${year} Ayurveda previous-year questions from the official NTA paper: the full timed paper and each part, with answer keys and explanations.`);
 }
 
 /** One AIAPGET year: the full timed paper, then each part. */

@@ -68,6 +68,16 @@ const config: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
+      // One site, one address (audit 11 Dec 2026): the old Vercel hostname is a duplicate of aaptakosha.in.
+      // Only this exact production host is redirected (308); preview deployments (other *.vercel.app
+      // hosts) keep working. www is normally redirected by the Vercel domain setting before it reaches
+      // the app; this rule makes it permanent (308) too if that setting is ever switched to "no redirect".
+      ...["aaptakosha.vercel.app", "www.aaptakosha.in"].map((host) => ({
+        source: "/:path*",
+        has: [{ type: "host" as const, value: host }],
+        destination: "https://aaptakosha.in/:path*",
+        permanent: true,
+      })),
       ...contentAliasRedirects(),
       // Long samhita chapters are split into parts; part 1 is the chapter URL itself.
       { source: "/samhita/:id/1", destination: "/samhita/:id", permanent: true },

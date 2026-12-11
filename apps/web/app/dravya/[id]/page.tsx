@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: `${d.name_sa} (${d.name_en}) — Dravya`,
     description: `${d.name_sa} · ${d.botanical_name}${d.family ? ` (${d.family})` : ""}: rasa, guna, virya, vipaka, karma, gana and identification for BAMS Dravyaguna study.`,
+    alternates: { canonical: `/dravya/${id}` },
   };
 }
 

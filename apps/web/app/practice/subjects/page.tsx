@@ -5,7 +5,7 @@ import { Breadcrumbs, CardGrid, chips, CollectionCard } from "@/components/cards
 import { BestScore } from "@/components/study-stats";
 import { practiceOverview } from "@/lib/practice";
 
-export const metadata: Metadata = { title: "Subject-wise practice", alternates: { canonical: "/practice/subjects" } };
+export const metadata: Metadata = { title: "Subject-wise practice", description: "MCQ practice by BAMS subject: Padartha Vijnanam, Kriya Sharir, Rachana Sharir, Dravyaguna, Rasashastra and more, with answers and explanations.", alternates: { canonical: "/practice/subjects" } };
 
 export default async function SubjectsPractice() {
   const o = await practiceOverview();

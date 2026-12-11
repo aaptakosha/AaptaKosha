@@ -8,6 +8,7 @@ import { ReadingTracker } from "@/components/reading-tracker";
 import { ReviewBadge } from "@/components/review-badge";
 import { VerseActions } from "@/components/verse-actions";
 import { content, titleOf } from "@/lib/content";
+import { describe, noteHeading, noteSummary, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -21,7 +22,16 @@ type Params = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
-  return { title: titleOf(content.entry(id)) || id };
+  const entry = content.entry(id);
+  const title = titleOf(entry) || id;
+  if (!entry || !KINDS.has(entry.kind)) return pageMeta(`/study/${id}`, title);
+  const doc = await content.get(id);
+  if (doc.kind === "study_note") {
+    return pageMeta(`/study/${id}`, title, describe(noteHeading(doc.body_md) ?? doc.title, "—", noteSummary(doc.body_md)));
+  }
+  if (doc.kind === "study_module") return pageMeta(`/study/${id}`, title, describe(doc.title_hi, doc.subtitle_hi, "— study module with flashcards and MCQ practice on AaptaKosha."));
+  if (doc.kind === "curriculum_chapter") return pageMeta(`/study/${id}`, title, describe(`${doc.title_en} (${doc.chapter_code}):`, doc.scope_note ?? "NCISM BAMS curriculum chapter with its shlokas in order, linked to the samhita reader."));
+  return pageMeta(`/study/${id}`, title);
 }
 
 export default async function StudyPage({ params }: Params) {

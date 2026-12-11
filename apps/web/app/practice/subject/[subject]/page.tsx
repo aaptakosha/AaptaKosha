@@ -10,6 +10,7 @@ import { Count } from "@/components/providers";
 import { Quiz } from "@/components/quiz";
 import { content } from "@/lib/content";
 import { hintsFor } from "@/lib/quiz-data";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -21,7 +22,8 @@ type Params = { params: Promise<{ subject: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { subject } = await params;
-  return { title: subjectName(subject, "en") };
+  const en = subjectName(subject, "en");
+  return pageMeta(`/practice/subject/${subject}`, en, describe(`${en} (${subjectName(subject, "hi")}) MCQ practice: every chapter set for this BAMS subject, with answers, explanations and your best score.`));
 }
 
 export default async function SubjectPractice({ params }: Params) {

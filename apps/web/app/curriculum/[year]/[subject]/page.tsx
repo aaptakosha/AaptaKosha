@@ -5,6 +5,7 @@ import { Bi } from "@/components/bi";
 import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard, type Chip } from "@/components/cards";
 import { curriculumYears, findSubject } from "@/lib/curriculum";
 import { curriculumPaths } from "@aaptakosha/core";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -18,7 +19,8 @@ type Params = { params: Promise<{ year: string; subject: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { year, subject } = await params;
   const f = await findSubject(year, subject);
-  return { title: f?.s.subject.name_en ?? subject, alternates: { canonical: `/curriculum/${year}/${subject}` } };
+  const name = f?.s.subject.name_en ?? subject;
+  return pageMeta(`/curriculum/${year}/${subject}`, name, describe(`${name}${f?.s.subject.name_hi ? ` (${f.s.subject.name_hi})` : ""}, ${f?.y.title.en ?? "BAMS"} (NCISM): ${f ? `${f.s.papers.length} paper${f.s.papers.length === 1 ? "" : "s"}, ${f.s.units} units` : "units"} with study notes, samhita reading and MCQ practice.`));
 }
 
 /** Level 3: a subject → its papers, each a group of unit cards (topic hubs). */

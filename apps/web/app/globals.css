@@ -377,6 +377,7 @@ th { background: var(--neem-soft); }
 .note-body { white-space: pre-wrap; }
 .prose { background: var(--patra-light); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; }
 .prose h2 { color: var(--neem); margin-top: 1.2em; }
+.prose h1.note-title { font-size: clamp(1.35rem, 2.6vw, 1.8rem); color: var(--neem); margin-top: 0.4em; }
 .sanskrit-quote { border-left: 4px solid var(--haridra); margin: 12px 0; padding: 4px 14px; background: var(--haridra-soft); font-family: var(--font-shloka); }
 /* study-note ==highlight== */
 .md-mark { background: #fdeeb0; color: inherit; padding: 0 2px; border-radius: 3px; }

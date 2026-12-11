@@ -6,6 +6,7 @@ import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard } from "@/compo
 import { BestScore } from "@/components/study-stats";
 import { samhitaPractice } from "@/lib/practice";
 import { accentClass } from "@/lib/samhita-style";
+import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -18,7 +19,8 @@ type Params = { params: Promise<{ text: string }> };
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { text } = await params;
   const t = samhitaPractice().find((x) => x.text.text_id === text);
-  return { title: `${t?.text.title.en ?? text} practice`, alternates: { canonical: `/practice/samhita/${text}` } };
+  const name = t?.text.title.en ?? text;
+  return pageMeta(`/practice/samhita/${text}`, `${name} practice`, describe(`${name} (${t?.text.title.sa ?? ""}) chapter-wise MCQs${t ? `: ${t.mcq} questions across ${t.chapters} chapters` : ""}, with answers and explanations, linked to the samhita reader.`));
 }
 
 /** Chapters of one Samhita that have MCQs; each card opens the chapter hub's Practice tab. */

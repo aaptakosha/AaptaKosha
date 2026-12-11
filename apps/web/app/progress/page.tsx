@@ -4,7 +4,7 @@ import { DashboardView } from "@/components/dashboard";
 import { T } from "@/components/providers";
 import { content, titleOf } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Progress" };
+export const metadata: Metadata = { title: "Progress", description: "Your AaptaKosha study progress: chapters read, flashcards reviewed, MCQ scores and your study streak.", alternates: { canonical: "/progress" } };
 
 export default async function ProgressPage() {
   const chapters = content.list("samhita_chapter");

@@ -4,7 +4,7 @@ import { Breadcrumbs, CardGrid, chips, CollectionCard, type Chip } from "@/compo
 import { curriculumYears } from "@/lib/curriculum";
 import { curriculumPaths } from "@aaptakosha/core";
 
-export const metadata: Metadata = { title: "BAMS curriculum", alternates: { canonical: "/curriculum" } };
+export const metadata: Metadata = { title: "BAMS curriculum", description: "The NCISM BAMS curriculum year by year (First, Second and Third Professional): subjects, papers and units, each linked to notes, samhita reading and MCQs.", alternates: { canonical: "/curriculum" } };
 
 const ORD = ["1st", "2nd", "3rd"];
 
