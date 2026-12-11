@@ -184,7 +184,8 @@ export function Providers({ children }: { children: ReactNode }) {
     // Push anything not yet synced, then remove this account's data from the device.
     if (uid) await syncNow().catch(() => undefined);
     const prev = ownedRef.current.owner;
-    await supabase?.auth.signOut();
+    // This device only: signing out here must not end the learner's sessions on other devices.
+    await supabase?.auth.signOut({ scope: "local" });
     const fresh = await clearLocalData(browserStore, prev);
     setOwned({ owner: null, data: fresh, ready: true });
     setSession(null);

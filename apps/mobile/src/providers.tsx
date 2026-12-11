@@ -155,7 +155,8 @@ export function AppProviders({ children }: { children: ReactNode }) {
     const prev = ownedRef.current.owner;
     // Remove this device's push token while still signed in (RLS), then stop all local reminders' link to the account.
     await unregisterPushToken();
-    await supabase?.auth.signOut();
+    // This device only: signing out on the phone must not end the learner's web sessions.
+    await supabase?.auth.signOut({ scope: "local" });
     const fresh = await clearLocalData(store, prev);
     setOwned({ owner: null, data: fresh, ready: true });
     setSession(null);
