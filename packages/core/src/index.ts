@@ -27,3 +27,4 @@ export * from "./search";
 export * from "./today";
 export * from "./roadmap";
 export * from "./reminders";
+export * from "./privacy";

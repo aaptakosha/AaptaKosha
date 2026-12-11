@@ -3,6 +3,7 @@
  * table public.app_errors (admins only can read). No third-party service.
  */
 import Constants from "expo-constants";
+import { pathOnly, stripQueryStrings } from "@aaptakosha/core";
 import { supabase } from "./supabase";
 
 const sent = new Set<string>();
@@ -13,7 +14,7 @@ export function reportError(error: unknown, opts: { fatal?: boolean; page?: stri
     if (!supabase) return;
     const client = supabase;
     const err = error instanceof Error ? error : new Error(typeof error === "string" ? error : JSON.stringify(error));
-    const message = `${err.name}: ${err.message}`.slice(0, 1000) || "Unknown error";
+    const message = stripQueryStrings(`${err.name}: ${err.message}`).slice(0, 1000) || "Unknown error";
     const key = message + (err.stack?.slice(0, 200) ?? "");
     if (sent.has(key) || sent.size >= MAX_PER_SESSION) return;
     sent.add(key);
@@ -23,8 +24,8 @@ export function reportError(error: unknown, opts: { fatal?: boolean; page?: stri
         platform: "android",
         app_version: (Constants.expoConfig?.version ?? "").slice(0, 40) || null,
         message,
-        stack: err.stack?.slice(0, 4000) ?? null,
-        page: opts.page?.slice(0, 500) ?? null,
+        stack: err.stack ? stripQueryStrings(err.stack).slice(0, 4000) : null,
+        page: opts.page ? pathOnly(opts.page).slice(0, 500) : null,
         fatal: opts.fatal ?? false,
       }),
     );

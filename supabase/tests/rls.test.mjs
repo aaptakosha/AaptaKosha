@@ -168,6 +168,33 @@ for (let i = anonSoFar; i < 30; i++) await asAnon(`insert into public.feedback (
 await rejects(() => asAnon(`insert into public.feedback (message) values ('flood')`), "signed-out feedback flood");
 await rejects(() => asAnon("select public.enforce_insert_rate_limit()"), "calling the limiter directly");
 
+// Feedback per-IP limit (11 Dec 2026): 3 per IP per 10 minutes, via the request headers PostgREST sets.
+await db.exec("delete from public.feedback");
+async function asAnonFrom(ip, sql) {
+  const headers = JSON.stringify({ "x-forwarded-for": `${ip}, 10.0.0.1` });
+  await db.exec(`set role anon; select set_config('request.jwt.claim.sub', '', false); select set_config('request.jwt.claims', '', false); select set_config('request.headers', '${headers}', false);`);
+  try {
+    return await db.query(sql);
+  } finally {
+    await db.exec("reset role; select set_config('request.headers', '', false);");
+  }
+}
+for (let i = 0; i < 3; i++) await asAnonFrom("203.0.113.7", `insert into public.feedback (message) values ('ip ${i}')`);
+await rejects(() => asAnonFrom("203.0.113.7", `insert into public.feedback (message) values ('ip flood')`), "4th feedback from one IP in 10 minutes");
+await asAnonFrom("198.51.100.9", `insert into public.feedback (message) values ('other ip')`);
+assert.equal((await one("select count(*)::int as n from public.feedback_ip_hits")).n, 4, "IP hits are recorded (hashed)");
+assert.equal((await one("select count(*)::int as n from public.feedback_ip_hits where ip_hash like '%203.0.113%'")).n, 0, "raw IPs are not stored");
+await rejects(() => asAnon("select * from public.feedback_ip_hits"), "anonymous read of IP hashes");
+await rejects(() => as(A, "select * from public.feedback_ip_hits"), "signed-in read of IP hashes");
+
+// Error reports: query strings are stripped and rows older than 30 days are pruned.
+await asAnon(`insert into public.app_errors (platform, message, stack, page) values ('web', 'Failed to fetch https://x.supabase.co/rest/v1/notes?select=*&token=abc', 'at https://aaptakosha.in/_next/a.js?v=1:2:3', '/search?q=vata#top')`);
+const cleaned = await one("select page, message, stack from public.app_errors where message like 'Failed to fetch%'");
+assert.deepEqual(cleaned, { page: "/search", message: "Failed to fetch https://x.supabase.co/rest/v1/notes", stack: "at https://aaptakosha.in/_next/a.js:2:3" }, "query strings stripped from error reports");
+await db.exec("insert into public.app_errors (platform, message, created_at) values ('web', 'old one', now() - interval '31 days')");
+await asAnon(`insert into public.app_errors (platform, message) values ('web', 'new one')`);
+assert.equal((await one("select count(*)::int as n from public.app_errors where message = 'old one'")).n, 0, "error reports older than 30 days are pruned");
+
 // Security-definer functions pin an empty search_path.
 const loose = await db.query(`select p.proname from pg_proc p join pg_namespace n on n.oid = p.pronamespace
   where n.nspname = 'public' and p.prosecdef and not coalesce(p.proconfig @> array['search_path=""'], false)`);

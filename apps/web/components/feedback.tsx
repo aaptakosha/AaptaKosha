@@ -5,7 +5,7 @@
  * Rows go to public.feedback; only admins can read them (see /admin).
  */
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import type { MessageKey } from "@aaptakosha/core";
+import { filledTooFast, type MessageKey } from "@aaptakosha/core";
 import { getSupabase } from "@/lib/supabase";
 import { useLocale, useUserData } from "./providers";
 
@@ -64,6 +64,8 @@ function FeedbackDialog({ options, onClose, onSent }: { options: FeedbackOptions
   const [error, setError] = useState<string | null>(null);
   // Honeypot: hidden from people (and screen readers); bots that fill every field get a fake success.
   const [trap, setTrap] = useState("");
+  // Minimum fill time: a form sent within a few seconds of opening is a bot (same fake success).
+  const [openedAt] = useState(() => Date.now());
 
   useEffect(() => {
     const d = ref.current;
@@ -74,7 +76,7 @@ function FeedbackDialog({ options, onClose, onSent }: { options: FeedbackOptions
     e.preventDefault();
     const body = message.trim();
     if (!body) return;
-    if (trap) {
+    if (trap || filledTooFast(openedAt)) {
       onSent(t("feedback_thanks"));
       onClose();
       return;

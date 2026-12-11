@@ -11,7 +11,7 @@ export default function PrivacyPage() {
   return (
     <article className="card">
       <h1>Privacy Policy</h1>
-      <p>Last updated: 10 December 2026</p>
+      <p>Last updated: 11 December 2026</p>
 
       <h2>Who we are</h2>
       <p>
@@ -23,10 +23,14 @@ export default function PrivacyPage() {
       <ul>
         <li>Account: your email address, and your name and profile picture if you sign in with Google.</li>
         <li>Study data you create: progress, bookmarks, notes, flashcard reviews, quiz attempts and streaks.</li>
-        <li>Feedback you send: the message, rating, the page it was sent from, and an email only if you give one.</li>
+        <li>
+          Feedback you send: the message, rating, the page it was sent from, and an email only if you give one. To stop spam, we keep a
+          one-way hash of your IP address (not the address itself) for up to 24 hours.
+        </li>
         <li>
           Error reports: when the website or app crashes or hits an error, we record the error message, technical details, the page
-          or screen, the app version and platform, and your account ID if you are signed in.
+          or screen (without any search terms or codes in its address), the app version and platform, and your account ID if you are
+          signed in. Error reports are deleted automatically after 30 days.
         </li>
         <li>
           Notifications (Android app): if you allow notifications, we store a push token for your device, linked to your account, so we

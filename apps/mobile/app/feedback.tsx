@@ -6,7 +6,7 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
-import type { MessageKey } from "@aaptakosha/core";
+import { filledTooFast, type MessageKey } from "@aaptakosha/core";
 import { Button, Notice, P, Screen } from "../src/components/ui";
 import { useApp } from "../src/providers";
 import { supabase } from "../src/supabase";
@@ -32,10 +32,16 @@ export default function FeedbackScreen() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [sent, setSent] = useState(false);
+  // Minimum fill time (spam guard, same as the website): a form sent within seconds of opening gets a quiet fake success.
+  const [openedAt] = useState(() => Date.now());
 
   const submit = async () => {
     const body = message.trim();
     if (!body) return;
+    if (filledTooFast(openedAt)) {
+      setSent(true);
+      return;
+    }
     if (!supabase) {
       setError(t("not_configured"));
       return;
