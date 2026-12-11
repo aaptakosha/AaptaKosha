@@ -720,18 +720,23 @@ Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Ex
 rules (same content_id). The duplicate `note.ncism.sanskrit.chapter-01-varna-vichara` (romanised draft) was folded in and removed —
 nothing in `apps/` or the curriculum referenced it (only the registry and generated loaders).
 
-- **Quoted (15 boxes; 8 important, 7 unimportant)**, every line checked against saved copies in `scripts/fixes/sources/sanskrit.*`
+- **Quoted (16 boxes; 8 important, 8 unimportant)**, every line checked against saved copies in `scripts/fixes/sources/sanskrit.*`
   (spacing, avagraha, wiki markup/underline and line breaks only): माहेश्वरसूत्र (sa.wikisource अष्टाध्यायी rev 330300);
   ल. सि. कौ. संज्ञाप्रकरण — हलन्त्यम्, आदिरन्त्येन सहेता, पा. १/१/९ वृत्ति extracts (sa.wikisource rev 44784 = GRETIL Sansknet text);
-  पाणिनीयशिक्षा ३–४, १०, १३, १६–१७, १८ (अंश), ३२–३३, ३८, ५२, ५७ (sa.wikisource, खण्ड revs 58865–58886).
+  पाणिनीयशिक्षा ३–४, १०, १३, १६–१७, ३२–३३, ५२, ५७ (sa.wikisource, खण्ड revs 58865–58886); १८, ३८, ३९–४० from Scriptle's audited
+  Ṛk-recension text (scriptle.org, audit 18 Oct 2026: sanskritdocuments.org e-text × Weber 1858), saved as
+  `scripts/fixes/sources/sanskrit.paniniya-shiksha.scriptle.json` (updated 11 Dec 2026).
 - **For the reviewer:**
   - "इति माहेश्वराणि सूत्राण्यणादिसंज्ञार्थानि । एषामन्त्याः इतः । हकारादिष्वकार उच्चारणार्थः । लण्मध्ये त्वित्संज्ञकः ॥" is missing from the
     Wikisource/GRETIL ल. सि. कौ.; quoted from ashtadhyayi-lite.github.io (saved). Confirm in a printed ल. सि. कौ. (e.g. Gita Press).
   - ल. सि. कौ. witness readings kept and marked in the note: **कण्ठोष्टम्** (read कण्ठोष्ठम्), **स्पृष्टं प्रयतनं** (read प्रयत्नं),
     **स्वरतिश्चेति** (read स्वरितश्च); also in the copy but not quoted: सहति (for सहितः, वृत्ति of १/१/७१), स्वरतिः (१/२/३१), संहता (१/४/१०९).
-  - पाणिनीयशिक्षा ३८ **नेमस्पृषष्टाः** (read नेमस्पृष्टाः); ३३ **पाठकाः गुणाः** (expected पाठकगुणाः) — kept as found.
-  - पाणिनीयशिक्षा १८ first line contains a corrupted character (U+0084 in "कु?ए"); line left out, second half quoted with "…".
-    पाणिनीयशिक्षा ३९–४० (अनुप्रदान) not used — readings unclear in the copy.
+  - पाणिनीयशिक्षा ३८ now reads **नेमस्पृष्टाः** (Scriptle audited text; Wikisource had नेमस्पृषष्टाः). ३३ **पाठकाः गुणाः** (expected पाठकगुणाः) — kept as found.
+  - पाणिनीयशिक्षा १८ now quoted in full from Scriptle (जिह्वामूले तु कुः प्रोक्तो …; the Wikisource copy had a corrupted character). KEY box
+    updated: शिक्षा puts क-वर्ग at जिह्वामूल, कौमुदी at कण्ठ.
+  - पाणिनीयशिक्षा ३९–४० (अनुप्रदान) added from Scriptle with a four-step table. Weber variants shown as पाठभेद: ३९ यमोऽनुनासिका …
+    यण्जशश्च (Y 31; metre favours it), ४० व्याहृतं (Y 33). Text follows Scriptle (ञमो…यणो जशः, व्यापितं); reviewer to confirm.
+    Thin witness base (no GRETIL copy).
   - Verse numbers of पाणिनीयशिक्षा follow Wikisource; other editions number differently.
   - सूत्र numbers use the standard अष्टाध्यायी numbering (तुल्यास्यप्रयत्नं सवर्णम् = १/१/९, संहिता = १/४/१०९); the GRETIL/Wikisource
     ल. सि. कौ. tags give १/१/८ and १/१/१०९ — not used.
