@@ -1,12 +1,20 @@
 /** Reader settings on the device (AsyncStorage), same shape and limits as the website (@aaptakosha/core). */
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { useCallback, useEffect, useState } from "react";
-import { parseReaderSettings, READER_DEFAULTS, READER_KEY, type ReaderSettings, type Tint } from "@aaptakosha/core";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { parseReaderSettings, READER_DEFAULTS, READER_KEY, setPref, type ReaderSettings, type Tint } from "@aaptakosha/core";
+import { useApp } from "./providers";
 import { colors } from "./theme";
 
+/** A change is also saved as the account's "reader" preference, so it follows the learner to the website (and back). */
 export function useReaderSettings() {
+  const { data, update: updateData } = useApp();
+  const synced = data.prefs?.reader;
   const [settings, setSettings] = useState<ReaderSettings>(READER_DEFAULTS);
   const [loaded, setLoaded] = useState(false);
+  const settingsRef = useRef(settings);
+  useEffect(() => {
+    settingsRef.current = settings;
+  }, [settings]);
   useEffect(() => {
     let alive = true;
     AsyncStorage.getItem(READER_KEY)
@@ -17,13 +25,22 @@ export function useReaderSettings() {
       alive = false;
     };
   }, []);
-  const update = useCallback((patch: Partial<ReaderSettings>) => {
-    setSettings((prev) => {
-      const next = parseReaderSettings({ ...prev, ...patch });
+  // Settings chosen on another device arrive through sync.
+  useEffect(() => {
+    if (!synced) return;
+    const next = parseReaderSettings(synced.value);
+    setSettings((cur) => (JSON.stringify(cur) === JSON.stringify(next) ? cur : next));
+  }, [synced]);
+  const update = useCallback(
+    (patch: Partial<ReaderSettings>) => {
+      const next = parseReaderSettings({ ...settingsRef.current, ...patch });
+      settingsRef.current = next;
+      setSettings(next);
       void AsyncStorage.setItem(READER_KEY, JSON.stringify(next)).catch(() => undefined);
-      return next;
-    });
-  }, []);
+      updateData((d) => setPref(d, "reader", next));
+    },
+    [updateData],
+  );
   return { settings, update, loaded };
 }
 

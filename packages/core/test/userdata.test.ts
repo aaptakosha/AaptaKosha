@@ -9,6 +9,7 @@ import {
   parseUserData,
   recordProgress,
   recordReview,
+  setPref,
   toggleBookmark,
   upsertNote,
 } from "../src/userdata";
@@ -65,7 +66,10 @@ describe("user data", () => {
 });
 
 describe("sync", () => {
-  function fakeClient() {
+  function fakeClient(opts: { legacy?: boolean } = {}) {
+    // the server clock: every write gets a later synced_at, whatever updated_at the client sent
+    let tick = 0;
+    const server = { next: () => `2030-01-01T00:00:${String(++tick).padStart(2, "0")}.000Z` };
     const tables: Record<string, Record<string, unknown>[]> = {};
     const calls: { table: string; since?: string; from: number }[] = [];
     const upserts: { table: string; n: number }[] = [];
@@ -80,6 +84,10 @@ describe("sync", () => {
               order(c) { col = c; return q; },
               range(from, to) {
                 calls.push({ table, since, from });
+                if (opts.legacy && (col === "synced_at" || table === "user_prefs")) {
+                  const error = table === "user_prefs" ? { message: "Could not find the table 'public.user_prefs'", code: "PGRST205" } : { message: "column bookmarks.synced_at does not exist", code: "42703" };
+                  return { ...q, then: (res: (v: { data: null; error: typeof error }) => unknown) => Promise.resolve({ data: null, error }).then(res) } as unknown as QueryLike;
+                }
                 const all = (tables[table] ?? []).filter((r) => !since || String(r[col]) > since).sort((a, b) => String(a[col]).localeCompare(String(b[col])));
                 const page = all.slice(from, to + 1);
                 return { ...q, then: (res: (v: { data: Record<string, unknown>[]; error: null }) => unknown) => Promise.resolve({ data: page, error: null }).then(res) } as QueryLike;
@@ -90,9 +98,12 @@ describe("sync", () => {
           },
           upsert: (rows) => {
             upserts.push({ table, n: rows.length });
-            const key = (r: Record<string, unknown>) => String(r.id ?? r.card_id ?? r.content_id ?? r.day);
+            if (opts.legacy && table === "user_prefs") return Promise.resolve({ error: { message: "Could not find the table 'public.user_prefs'", code: "PGRST205" } });
+            const bad = rows.find((r) => typeof r.body === "string" && r.body.length > 20000);
+            if (bad) return Promise.resolve({ error: { message: "violates check constraint", code: "23514" } });
+            const key = (r: Record<string, unknown>) => String(r.id ?? r.card_id ?? r.content_id ?? r.day ?? r.key);
             const map = new Map((tables[table] ?? []).map((r) => [key(r), r]));
-            for (const r of rows) map.set(key(r), r);
+            for (const r of rows) map.set(key(r), opts.legacy ? r : { ...r, synced_at: server.next() });
             tables[table] = [...map.values()];
             return Promise.resolve({ error: null });
           },
@@ -136,6 +147,45 @@ describe("sync", () => {
     expect(third.pushed).toBe(1);
     // once rows have been seen, pulls ask only for newer ones
     for (const t of ["bookmarks", "flashcard_reviews", "study_days"]) expect(calls.find((c) => c.table === t)?.since).toBeDefined();
+  });
+  it("pulls a change uploaded late with an older edit time (phone ↔ website)", async () => {
+    const { client } = fakeClient();
+    // the website syncs a bookmark edited at 10:02
+    const web0 = await syncUserData(client, "u", toggleBookmark(emptyUserData(), "c", "c.web", undefined, T("3")), undefined, () => T("3"));
+    const web1 = await syncUserData(client, "u", web0.data, web0.cursor, () => T("3")); // has now seen its own row
+    // the phone bookmarked a verse earlier but only uploads it later
+    const phone = toggleBookmark(emptyUserData(), "c", "c.phone", undefined, T("2"));
+    await syncUserData(client, "u", phone, undefined, () => T("4"));
+    // the website's next pull must still see it, although its edit time is older than anything the website had seen
+    const web2 = await syncUserData(client, "u", web1.data, web1.cursor, () => T("5"));
+    expect(liveBookmarks(web2.data).map((b) => b.verse_id).sort()).toEqual(["c.phone", "c.web"]);
+  });
+  it("syncs preferences (reader settings, language) last-write-wins", async () => {
+    const { client } = fakeClient();
+    const phone = setPref(emptyUserData(), "reader", { layer: "tika", shloka: 26, hindi: 18, lh: 1.9, tint: "night" }, T("3"));
+    await syncUserData(client, "u", phone, undefined, () => T("3"));
+    const web = setPref(emptyUserData(), "reader", { layer: "shloka" }, T("2"));
+    const res = await syncUserData(client, "u", web, undefined, () => T("4"));
+    expect(res.data.prefs.reader?.value).toMatchObject({ layer: "tika", tint: "night" });
+  });
+  it("skips a row the server rejects instead of blocking every later sync", async () => {
+    const { client, tables } = fakeClient();
+    let d = upsertNote(emptyUserData(), { content_id: "c", body: "x".repeat(20001) }, T("1")).data;
+    d = upsertNote(d, { content_id: "c", body: "ok" }, T("2")).data;
+    d = toggleBookmark(d, "c", "c.1", undefined, T("3"));
+    await syncUserData(client, "u", d, undefined, () => T("4"));
+    expect(tables.notes!.map((r) => r.body)).toEqual(["ok"]);
+    expect(tables.bookmarks).toHaveLength(1);
+  });
+  it("falls back to the old cursor while the server migration is not applied", async () => {
+    const { client, tables } = fakeClient({ legacy: true });
+    let d = toggleBookmark(emptyUserData(), "c", "c.1", undefined, T("1"));
+    d = setPref(d, "locale", "hi", T("1"));
+    const first = await syncUserData(client, "u", d, undefined, () => T("2"));
+    expect(first.cursor.mode).toBe("client");
+    expect(first.cursor.prefs_pending).toBe(true);
+    expect(tables.bookmarks).toHaveLength(1);
+    expect(tables.user_prefs).toBeUndefined();
   });
 });
 

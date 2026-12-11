@@ -37,7 +37,8 @@ export function hasRecords(d: UserData): boolean {
       Object.keys(d.progress).length +
       Object.keys(d.cards).length +
       Object.keys(d.attempts).length +
-      Object.keys(d.study_days).length >
+      Object.keys(d.study_days).length +
+      Object.keys(d.prefs ?? {}).length >
     0
   );
 }

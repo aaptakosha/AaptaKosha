@@ -13,8 +13,11 @@ import {
   isLocale,
   mergeUserData,
   openLocalData,
+  parseReaderSettings,
   parseSyncCursor,
+  READER_KEY,
   saveLocalData,
+  setPref,
   syncCursorKey,
   syncUserData,
   countLabel,
@@ -43,6 +46,8 @@ function readStoredLocale(): Locale | null {
   }
 }
 const SYNC_DELAY_MS = 4000;
+/** While the tab is visible, pull what other devices (the Android app) changed. */
+const SYNC_POLL_MS = 60_000;
 
 const browserStore: KeyValueStore = {
   getItem: (k) => localStorage.getItem(k),
@@ -169,6 +174,47 @@ export function Providers({ children }: { children: ReactNode }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [uid, owned.ready, owned.owner]);
 
+  // Pick up changes made on other devices: when the tab comes back, when the network returns, and every minute while visible.
+  useEffect(() => {
+    if (!uid) return;
+    const visible = () => document.visibilityState === "visible";
+    const onShow = () => {
+      if (visible()) void syncNow();
+    };
+    document.addEventListener("visibilitychange", onShow);
+    window.addEventListener("focus", onShow);
+    window.addEventListener("online", onShow);
+    const poll = setInterval(onShow, SYNC_POLL_MS);
+    return () => {
+      document.removeEventListener("visibilitychange", onShow);
+      window.removeEventListener("focus", onShow);
+      window.removeEventListener("online", onShow);
+      clearInterval(poll);
+    };
+  }, [uid, syncNow]);
+
+  // Preferences chosen on another device (synced): language, and reader settings (cached for the reader's pre-paint script).
+  const prefLocale = owned.data.prefs?.locale;
+  const prefReader = owned.data.prefs?.reader;
+  useEffect(() => {
+    const l = prefLocale?.value;
+    if (!isLocale(l)) return;
+    setLocaleState((cur) => (cur === l ? cur : l));
+    try {
+      localStorage.setItem(LOCALE_KEY, l);
+    } catch {
+      /* private mode */
+    }
+  }, [prefLocale?.updated_at, prefLocale?.value]);
+  useEffect(() => {
+    if (!prefReader) return;
+    try {
+      localStorage.setItem(READER_KEY, JSON.stringify(parseReaderSettings(prefReader.value)));
+    } catch {
+      /* private mode */
+    }
+  }, [prefReader]);
+
   const update = useCallback(
     (fn: (d: UserData) => UserData) => {
       setOwned((o) => ({ ...o, data: fn(o.data) }));
@@ -207,14 +253,19 @@ export function Providers({ children }: { children: ReactNode }) {
     setSync("idle");
   }, [supabase, uid]);
 
-  const setLocale = useCallback((l: Locale) => {
-    setLocaleState(l);
-    try {
-      localStorage.setItem(LOCALE_KEY, l);
-    } catch {
-      /* private mode: the choice lasts for this visit only */
-    }
-  }, []);
+  const setLocale = useCallback(
+    (l: Locale) => {
+      setLocaleState(l);
+      try {
+        localStorage.setItem(LOCALE_KEY, l);
+      } catch {
+        /* private mode: the choice lasts for this visit only */
+      }
+      // Also on the learner's other devices once synced.
+      update((d) => setPref(d, "locale", l));
+    },
+    [update],
+  );
 
   const localeValue = useMemo<LocaleCtx>(() => ({ locale, setLocale, t: (k) => translate(locale, k) }), [locale, setLocale]);
   const dataValue = useMemo<DataCtx>(

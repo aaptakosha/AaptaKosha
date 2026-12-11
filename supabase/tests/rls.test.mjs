@@ -85,6 +85,37 @@ await rejects(async () => {
   }
 }, "anonymous read");
 
+async function asAnonPlain(sql) {
+  await db.exec("set role anon");
+  try {
+    return await db.query(sql);
+  } finally {
+    await db.exec("reset role");
+  }
+}
+// Sync (20261211120000): the server stamps synced_at, keeps the newer write, and user_prefs is own-rows only.
+{
+  const before = (await as(A, "select synced_at, updated_at from public.progress where content_id = 'charaka.sutra.01'")).rows[0];
+  await as(A, `insert into public.progress (content_id, percent, updated_at) values ('charaka.sutra.01', 10, '2000-01-01')
+    on conflict (user_id, content_id) do update set percent = excluded.percent, updated_at = excluded.updated_at`);
+  const kept = (await as(A, "select percent, synced_at from public.progress where content_id = 'charaka.sutra.01'")).rows[0];
+  assert.equal(kept.percent, 40, "an older write arriving late does not overwrite a newer row");
+  assert.deepEqual(kept.synced_at, before.synced_at, "a rejected late write does not bump synced_at");
+  await as(A, `insert into public.progress (content_id, percent, updated_at) values ('charaka.sutra.01', 60, now() + interval '1 minute')
+    on conflict (user_id, content_id) do update set percent = excluded.percent, updated_at = excluded.updated_at`);
+  const newer = (await as(A, "select percent, synced_at from public.progress where content_id = 'charaka.sutra.01'")).rows[0];
+  assert.equal(newer.percent, 60, "a newer write wins");
+  assert.ok(newer.synced_at > before.synced_at, "synced_at moves forward on a real change");
+  await as(A, `insert into public.study_days (day, minutes, activities, updated_at) values (current_date, 0, 0, '2000-01-01')
+    on conflict (user_id, day) do update set minutes = excluded.minutes, activities = excluded.activities, updated_at = excluded.updated_at`);
+  assert.equal((await as(A, "select activities from public.study_days where day = current_date")).rows[0].activities, 1, "study day counts never go down");
+  await as(A, `insert into public.user_prefs (key, value) values ('reader', '{"layer":"tika"}')`);
+  assert.equal((await as(B, "select count(*)::int as n from public.user_prefs")).rows[0].n, 0, "user_prefs: another user cannot read them");
+  await rejects(() => as(B, `insert into public.user_prefs (user_id, key, value) values ('${A}', 'locale', '"hi"')`), "user_prefs for another user");
+  await rejects(() => as(A, `insert into public.user_prefs (key, value) values ('something', '1')`), "unknown pref key");
+  await rejects(() => asAnonPlain("select * from public.user_prefs"), "anonymous user_prefs read");
+}
+
 const streak = (await as(A, "select current_streak, longest_streak from public.streaks")).rows[0];
 assert.deepEqual(streak, { current_streak: 3, longest_streak: 3 }, "streak trigger computes the streak");
 
@@ -138,7 +169,7 @@ assert.equal((await one("select user_id::text as u from public.push_tokens where
 await as(A, "select public.register_push_token('ExponentPushToken[aaaaaaaaaaaa]', 'android')");
 await rejects(() => asAnon("select public.delete_my_account()"), "anonymous delete_my_account()");
 await as(A, "select public.delete_my_account()");
-for (const t of ["notes", "bookmarks", "progress", "flashcard_reviews", "quiz_attempts", "study_days", "streaks"]) {
+for (const t of ["notes", "bookmarks", "progress", "flashcard_reviews", "quiz_attempts", "study_days", "streaks", "user_prefs"]) {
   assert.equal((await one(`select count(*)::int as n from public.${t} where user_id = '${A}'`)).n, 0, `${t}: deleted with the account`);
 }
 assert.equal((await one(`select count(*)::int as n from public.profiles where id = '${A}'`)).n, 0, "profile deleted");

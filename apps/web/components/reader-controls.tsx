@@ -1,13 +1,14 @@
 "use client";
 import { useEffect, useState } from "react";
 import { DEFAULTS, LAYERS, READER_KEY, TINTS, type Layer, type Settings } from "@/lib/reader-settings";
-import { effectiveLayer, parseReaderSettings, type MessageKey } from "@aaptakosha/core";
-import { useLocale } from "./providers";
+import { effectiveLayer, parseReaderSettings, setPref, type MessageKey } from "@aaptakosha/core";
+import { useLocale, useUserData } from "./providers";
 
 /**
  * Sticky layer switcher (Shloka | + Translation | + Explanation | + Commentary, Hindi in Hindi mode) and reading settings for the whole chapter.
  * Settings live in localStorage and are applied as data attributes / CSS variables on #reader,
- * so the server-rendered chapter never re-renders.
+ * so the server-rendered chapter never re-renders. A change is also saved as the account's
+ * "reader" preference, so it follows the learner to the Android app (and back).
  */
 function read(): Settings {
   try {
@@ -32,13 +33,21 @@ const LAYER_KEY = { shloka: "layer_shloka", anuvad: "layer_anuvad", vyakhya: "la
 export function ReaderControls({ available }: { available: Record<Layer, boolean> }) {
   const { locale, t } = useLocale();
   const hi = locale === "hi";
+  const { data, update } = useUserData();
   const [s, setS] = useState<Settings>(DEFAULTS);
   const [loaded, setLoaded] = useState(false);
+  const synced = data.prefs?.reader;
 
   useEffect(() => {
     setS(read());
     setLoaded(true);
   }, []);
+  // Settings chosen on another device arrive through sync.
+  useEffect(() => {
+    if (!synced) return;
+    const next = parseReaderSettings(synced.value);
+    setS((cur) => (JSON.stringify(cur) === JSON.stringify(next) ? cur : next));
+  }, [synced]);
   useEffect(() => {
     if (!loaded) return;
     apply(s);
@@ -52,7 +61,11 @@ export function ReaderControls({ available }: { available: Record<Layer, boolean
   // A saved depth may not exist in this chapter (e.g. no व्याख्या): highlight the deepest layer actually shown.
   const effective = effectiveLayer(s.layer, available);
 
-  const set = (patch: Partial<Settings>) => setS((p) => ({ ...p, ...patch }));
+  const choose = (next: Settings) => {
+    setS(next);
+    update((d) => setPref(d, "reader", next));
+  };
+  const set = (patch: Partial<Settings>) => choose(parseReaderSettings({ ...s, ...patch }));
 
   return (
     <div className="reader-toolbar">
@@ -99,7 +112,7 @@ export function ReaderControls({ available }: { available: Record<Layer, boolean
               </label>
             ))}
           </fieldset>
-          <button type="button" className="link-btn" onClick={() => setS({ ...DEFAULTS, layer: s.layer })}>
+          <button type="button" className="link-btn" onClick={() => choose({ ...DEFAULTS, layer: s.layer })}>
             {hi ? "आकार व रंग पहले जैसा करें" : "Reset size and tint"}
           </button>
         </div>

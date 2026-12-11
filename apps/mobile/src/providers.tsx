@@ -8,6 +8,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { unregisterPushToken } from "./notifications";
 import type { Session } from "@supabase/supabase-js";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { AppState } from "react-native";
 import {
   DEFAULT_LOCALE,
   clearLocalData,
@@ -16,8 +17,11 @@ import {
   isLocale,
   mergeUserData,
   openLocalData,
+  parseReaderSettings,
   parseSyncCursor,
+  READER_KEY,
   saveLocalData,
+  setPref,
   syncCursorKey,
   syncUserData,
   t as translate,
@@ -31,6 +35,8 @@ import { supabase } from "./supabase";
 
 const LOCALE_KEY = "aaptakosha:locale";
 const SYNC_DELAY_MS = 4000;
+/** While the app is in the foreground, pull what other devices (the website) changed. */
+const SYNC_POLL_MS = 60_000;
 const store: KeyValueStore = AsyncStorage;
 
 type SyncState = "idle" | "syncing" | "synced" | "error";
@@ -134,6 +140,21 @@ export function AppProviders({ children }: { children: ReactNode }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [uid, owned.ready, owned.owner]);
 
+  // Pick up changes made on other devices: whenever the app comes back to the foreground, and every minute while it is open.
+  useEffect(() => {
+    if (!uid) return;
+    const sub = AppState.addEventListener("change", (state) => {
+      if (state === "active") void syncNow();
+    });
+    const poll = setInterval(() => {
+      if (AppState.currentState === "active") void syncNow();
+    }, SYNC_POLL_MS);
+    return () => {
+      sub.remove();
+      clearInterval(poll);
+    };
+  }, [uid, syncNow]);
+
   const update = useCallback(
     (fn: (d: UserData) => UserData) => {
       setOwned((o) => ({ ...o, data: fn(o.data) }));
@@ -143,10 +164,28 @@ export function AppProviders({ children }: { children: ReactNode }) {
     [syncNow],
   );
 
-  const setLocale = useCallback((l: Locale) => {
-    setLocaleState(l);
+  const setLocale = useCallback(
+    (l: Locale) => {
+      setLocaleState(l);
+      void AsyncStorage.setItem(LOCALE_KEY, l);
+      // Also on the learner's other devices once synced.
+      update((d) => setPref(d, "locale", l));
+    },
+    [update],
+  );
+
+  // Preferences chosen on another device (synced): language, and reader settings (kept in AsyncStorage for the reader).
+  const prefLocale = owned.data.prefs?.locale;
+  const prefReader = owned.data.prefs?.reader;
+  useEffect(() => {
+    const l = prefLocale?.value;
+    if (!isLocale(l)) return;
+    setLocaleState((cur) => (cur === l ? cur : l));
     void AsyncStorage.setItem(LOCALE_KEY, l);
-  }, []);
+  }, [prefLocale?.updated_at, prefLocale?.value]);
+  useEffect(() => {
+    if (prefReader) void AsyncStorage.setItem(READER_KEY, JSON.stringify(parseReaderSettings(prefReader.value))).catch(() => undefined);
+  }, [prefReader]);
 
   const signOut = useCallback(async () => {
     if (timer.current) clearTimeout(timer.current);

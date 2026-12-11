@@ -53,6 +53,12 @@ export type QuizAttempt = {
 
 export type StudyDay = { day: string; minutes: number; activities: number; updated_at: string };
 
+/** Keys of per-account preferences synced between the app and the website (table user_prefs). */
+export const PREF_KEYS = ["reader", "locale"] as const;
+export type PrefKey = (typeof PREF_KEYS)[number];
+/** A preference set by the learner on one device (reader settings, UI language); last write wins. */
+export type Pref = { key: PrefKey; value: unknown; updated_at: string };
+
 export type UserData = {
   version: 1;
   bookmarks: Record<string, Bookmark>;
@@ -61,10 +67,12 @@ export type UserData = {
   cards: Record<string, CardState>;
   attempts: Record<string, QuizAttempt>;
   study_days: Record<string, StudyDay>;
+  /** Synced preferences by key. Older saved data has none (parseUserData fills it in). */
+  prefs: Partial<Record<PrefKey, Pref>>;
 };
 
 export function emptyUserData(): UserData {
-  return { version: 1, bookmarks: {}, notes: {}, progress: {}, cards: {}, attempts: {}, study_days: {} };
+  return { version: 1, bookmarks: {}, notes: {}, progress: {}, cards: {}, attempts: {}, study_days: {}, prefs: {} };
 }
 
 /** RFC 4122 v4 id; uses crypto.randomUUID when the platform provides it. */
@@ -131,6 +139,13 @@ export function liveNotes(data: UserData, contentId?: string): Note[] {
   return Object.values(data.notes)
     .filter((n) => !n.deleted_at && (!contentId || n.content_id === contentId))
     .sort((a, b) => b.updated_at.localeCompare(a.updated_at));
+}
+
+/** Record a preference the learner just chose on this device (stamped now, so it wins on the other devices). */
+export function setPref(data: UserData, key: PrefKey, value: unknown, now?: Date): UserData {
+  const prev = data.prefs?.[key];
+  if (prev && JSON.stringify(prev.value) === JSON.stringify(value)) return data;
+  return { ...data, prefs: { ...data.prefs, [key]: { key, value, updated_at: nowIso(now) } } };
 }
 
 export function markStudied(data: UserData, minutes = 0, now: Date = new Date()): UserData {
@@ -228,6 +243,7 @@ export function mergeUserData(a: UserData, b: UserData): UserData {
     cards: mergeCards(a.cards, b.cards),
     attempts: mergeMap(a.attempts, b.attempts),
     study_days: mergeDays(a.study_days, b.study_days),
+    prefs: mergeMap((a.prefs ?? {}) as Record<string, Pref>, (b.prefs ?? {}) as Record<string, Pref>) as UserData["prefs"],
   };
 }
 
@@ -236,7 +252,7 @@ export function parseUserData(raw: string | null | undefined): UserData {
   if (!raw) return emptyUserData();
   try {
     const v = JSON.parse(raw) as Partial<UserData>;
-    if (v && v.version === 1) return { ...emptyUserData(), ...v } as UserData;
+    if (v && v.version === 1) return { ...emptyUserData(), ...v, prefs: v.prefs ?? {} } as UserData;
   } catch {
     /* fall through */
   }
