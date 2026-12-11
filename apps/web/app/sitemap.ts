@@ -21,7 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority,
   });
 
-  const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/roadmap", "/privacy", "/account/delete"];
+  const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/roadmap", "/privacy", "/terms", "/account/delete"];
   const years = await curriculumYears();
   const dravya = await content.getMany("dravya_set");
 

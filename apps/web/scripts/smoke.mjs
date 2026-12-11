@@ -138,6 +138,7 @@ const pages = [
   ["/img/dravya/amalaki/whole_plant.webp", ""],
   ["/search", ""],
   ["/privacy", "Privacy"],
+  ["/terms", "Terms of Use"],
   ["/account/delete", ""],
   ["/sitemap.xml", "<urlset"],
   ["/robots.txt", "Sitemap"],

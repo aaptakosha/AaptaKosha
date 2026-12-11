@@ -110,6 +110,10 @@ export default function ProfileTab() {
           <Ionicons name="shield-checkmark-outline" size={16} color={colors.forest} />
           <Text style={st.footText}>{t("privacy_policy")}</Text>
         </Pressable>
+        <Pressable accessibilityRole="link" style={st.footLink} onPress={() => void WebBrowser.openBrowserAsync(`${WEB_URL}/terms`)}>
+          <Ionicons name="document-text-outline" size={16} color={colors.forest} />
+          <Text style={st.footText}>{t("terms_of_use")}</Text>
+        </Pressable>
         <Pressable accessibilityRole="link" style={st.footLink} onPress={() => void WebBrowser.openBrowserAsync(WEB_URL)}>
           <Ionicons name="globe-outline" size={16} color={colors.forest} />
           <Text style={st.footText}>{SITE_HOST}</Text>

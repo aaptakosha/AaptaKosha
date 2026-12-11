@@ -30,6 +30,7 @@ const COLS: { title: { hi: string; en: string }; links: { href: string; hi: stri
     links: [
       { href: "/roadmap", hi: "आगामी सुविधाएँ", en: "Roadmap" },
       { href: "/privacy", hi: "गोपनीयता नीति", en: "Privacy policy" },
+      { href: "/terms", hi: "उपयोग की शर्तें", en: "Terms of use" },
       { href: "/account/delete", hi: "खाता हटाएँ", en: "Delete account" },
     ],
   },
