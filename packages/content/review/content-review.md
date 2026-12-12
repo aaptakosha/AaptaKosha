@@ -831,3 +831,23 @@ quoted from च. सू. १/४१, १/४४, २४/२३, २८/४१, �
 AI-drafted):** letter-by-letter स्थान and प्रयत्न tables (e.g. ष ईषद्विवृत, महाप्राण), प्रत्याहार answers, संयोग and गुण–वृद्धि derivations
 (वैद्य, पैत्तिक, भौतिक, दैहिक, कार्य), the पद analysis of च. सू. १/४१, the अव्यय-in-context table and the five SAQ sentences
 (e.g. "यथा अग्निः तथा आयुः", "यावत् ज्वरः न शाम्यति तावत् लङ्घनं कुर्यात्").
+
+## `note.sanskrit.06-sandhi` — Sanskrit, Chapter 6: सन्धिः — अच्, हल्, विसर्ग (updated 13 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id). NCISM Topic 6 (15 marks).
+
+- **Quoted (49 boxes; 37 important, 12 unimportant)**, every line checked against saved copies: ल. सि. कौ. अच्सन्धि, हल्सन्धि (new copy `sanskrit.lsk.03-hal-sandhi…`), विसर्गसन्धि (new copy `sanskrit.lsk.04-visarga-sandhi…`) सूत्र with वृत्ति for all सूत्र in NCISM 6.1–6.4; verses अ. हृ. सू. १/१, १/८, च. सू. १/४३–४४. Ayurveda split tables use words from च. सू. १/१–५० and अ. हृ. सू. १/१–४४ (saved copies).
+- **For the reviewer:** the saved कौमुदी copy has slips — "समजुषो रुः" (for ससजुषो रुः), "सर्वत्र विभाषाः गोः", the example "शिवोर्ऽच्यः", "पदान्तसाय", "पदस्यरुः॑" in नश्छव्यप्रशान् — these सूत्र are written correctly in the box (as a bold line, not checked) and the witness spelling is not reproduced. The witness prints पा. ८/४/४१ for उदः स्थास्तम्भोः पूर्वस्य (सूत्र not used). Pāṇini numbers follow the witness (checked against अष्टाध्यायी 1–3 where possible; अष्टाध्यायी 6 and 8 are not saved, so numbers of the ६/१/ and ८/ सूत्र were not independently verified).
+- **Please check (editorial, AI-drafted):** the step-by-step reading of पुमांश्चेतनम् (नश्छव्यप्रशान् → रु → अनुस्वार → श्), the तिङन्त-free rows in 5.x–7.x (e.g. भरद्वाज उपागमत्, स उच्यते as भो भगो अघो…/सोऽचि लोपे readings), the solved LAQ in 8.4, the editorial example table 8.3 and the section-4 table, hindi अनुवाद of अ. हृ. सू. १/१, १/८, च. सू. १/४३–४४, MCQs.
+- **Coming soon:** टीका gists for the 12 unimportant सूत्र (वा पदान्तस्य, छे च, पदान्ताद्वा, शि तुक्, वा शरि, हलि सर्वेषाम्, रोऽसुपि, समः सुटि, अत्रानुनासिकः…, अनुनासिकात्परोऽनुस्वारः, खरवसानयोः…, कानाम्रेडिते) and the सम्पुङ्कानां सो वक्तव्यः वार्तिक.
+- No infographic (tables suffice). No PYQ data. **Glossary:** terms added (first_note = this note).
+
+## `note.sanskrit.07-samasa` — Sanskrit, Chapter 7: समास-प्रकरणम् (updated 13 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id). NCISM Topic 7 (15 marks).
+
+- **Quoted (48 boxes; 29 important, 19 unimportant)** from ल. सि. कौ. केवलसमास, अव्ययीभाव, तत्पुरुष, बहुव्रीहि, द्वन्द्व (new copies `sanskrit.lsk.05-avyayibhava…` … `09-kevala-samasa…`), with वृत्ति and the कौमुदी's own examples; verses अ. हृ. सू. १/५, १/२८–२९ (saved copies).
+- **For the reviewer:** the witness prints पा. २/४/५४ for तृतीयासप्तम्योर्बहुलम् (अष्टाध्यायी: २/४/८४) and २/१/६ for नञ् (२/२/६); the corrected numbers are used and the witness number shown for the first. उपपदमतिङ् is spelt "उपपदमदिङ्" in the witness (box shows the correct form, checked line skipped). The कर्मधारय सूत्र (तत्पुरुषः समानाधिकरणः कर्मधारयः) has no वृत्ति in the copy; its gist is editorial. The witness वृत्ति for स्तोकान्तिकदूरार्थकृच्छ्राणि क्तेन is empty, so that सूत्र is not boxed (only mentioned).
+- **Please check (editorial, AI-drafted):** every विग्रह given for Ayurveda words (tables in 5–8 and 9.3, e.g. आयुःकामयमानेन as द्वितीया, शोकातुरम् as तृतीया, तीर्थात्तशास्त्रार्थः, मैत्रीपरः, त्रिदण्ड as द्विगु, ज्ञानचक्षुः as कर्मधारय), the editorial example table 9.5 (त्रिफला, यथाबलम् …), the solved LAQ 9.2, hindi अनुवाद of अ. हृ. सू. १/५, १/२८–२९, MCQs.
+- **Coming soon:** टीका gists for the 19 unimportant सूत्र; the सूत्र of तद्धित/समासान्त (टच्, अच्, षच् …) and the गति/प्रादि sub-rules (ऊर्यादि…, प्रादयो गताद्यर्थे) are not boxed (outside the NCISM list).
+- No infographic. No PYQ data. **Glossary:** terms added.

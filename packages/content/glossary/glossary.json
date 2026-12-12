@@ -792,6 +792,160 @@
       "en": "habit, nature",
       "first_note": "note.sanskrit.08-upasarga-pratyaya",
       "review_status": "ai_drafted"
+    },
+    {
+      "term": "सन्धि",
+      "hi": "दो वर्णों के मेल से होने वाला विकार",
+      "en": "Euphonic joining of adjacent sounds",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "सन्धिविच्छेद",
+      "hi": "जुड़े हुए रूप को अलग-अलग पदों में तोड़ना",
+      "en": "Splitting a joined form into its words",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अच्सन्धि",
+      "hi": "स्वर-सन्धि (स्वर + स्वर)",
+      "en": "Vowel sandhi",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "हल्सन्धि",
+      "hi": "व्यञ्जन-सन्धि",
+      "en": "Consonant sandhi",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "विसर्गसन्धि",
+      "hi": "विसर्ग का किसी वर्ण से मेल",
+      "en": "Visarga sandhi",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "यण् सन्धि",
+      "hi": "इ/उ/ऋ/ऌ का य्/व्/र्/ल् होना",
+      "en": "Change of इ/उ/ऋ/ऌ to semivowels",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "आदेश",
+      "hi": "किसी वर्ण के स्थान पर आया दूसरा वर्ण",
+      "en": "Substitute sound",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "आगम",
+      "hi": "बीच में जुड़ने वाला अतिरिक्त वर्ण",
+      "en": "Added (inserted) sound",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "पूर्वरूप",
+      "hi": "पहले वर्ण का रूप शेष रहना",
+      "en": "The first sound alone remains",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "पररूप",
+      "hi": "बाद वाले वर्ण का रूप शेष रहना",
+      "en": "The second sound alone remains",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "प्रकृतिभाव",
+      "hi": "सन्धि न होना, रूप का जैसा था वैसा रहना",
+      "en": "No change: the form stays as it is",
+      "first_note": "note.sanskrit.06-sandhi",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "समास",
+      "hi": "दो या अधिक पदों का मिलकर एक पद बनना",
+      "en": "Compound word",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "विग्रह",
+      "hi": "समस्त पद का अर्थ खोलकर बताने वाला वाक्य",
+      "en": "Analysis phrase of a compound",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "उपसर्जन",
+      "hi": "समास में गौण पद",
+      "en": "Subordinate member of a compound",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "अव्ययीभाव",
+      "hi": "पूर्वपद-प्रधान समास जिसका पूरा रूप अव्यय होता है",
+      "en": "Compound with indeclinable first member, itself indeclinable",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "तत्पुरुष",
+      "hi": "उत्तरपद-प्रधान समास",
+      "en": "Compound whose last member is main",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "कर्मधारय",
+      "hi": "समान विभक्ति वाले पदों का तत्पुरुष",
+      "en": "Appositional (same-case) तत्पुरुष",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "द्विगु",
+      "hi": "संख्या से आरम्भ होने वाला कर्मधारय",
+      "en": "Numeral-first compound",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "बहुव्रीहि",
+      "hi": "अन्य पद के अर्थ की प्रधानता वाला समास",
+      "en": "Compound denoting a third thing",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "द्वन्द्व",
+      "hi": "\"और\" अर्थ वाला समास, दोनों पद प्रधान",
+      "en": "Copulative compound",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "इतरेतरयोग",
+      "hi": "द्वन्द्व जिसमें सब पद अलग-अलग गिने जाते हैं",
+      "en": "Enumerative dvandva (each member separate)",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
+    },
+    {
+      "term": "समाहार",
+      "hi": "समूह अर्थ वाला (एकवचन, नपुंसक) समास",
+      "en": "Collective sense of a compound",
+      "first_note": "note.sanskrit.07-samasa",
+      "review_status": "ai_drafted"
     }
   ]
 }
