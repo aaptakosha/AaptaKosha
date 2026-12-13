@@ -840,6 +840,10 @@ Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Ex
 - **For the reviewer:** the saved कौमुदी copy has slips — "समजुषो रुः" (for ससजुषो रुः), "सर्वत्र विभाषाः गोः", the example "शिवोर्ऽच्यः", "पदान्तसाय", "पदस्यरुः॑" in नश्छव्यप्रशान् — these सूत्र are written correctly in the box (as a bold line, not checked) and the witness spelling is not reproduced. The witness prints पा. ८/४/४१ for उदः स्थास्तम्भोः पूर्वस्य (सूत्र not used). Pāṇini numbers follow the witness (checked against अष्टाध्यायी 1–3 where possible; अष्टाध्यायी 6 and 8 are not saved, so numbers of the ६/१/ and ८/ सूत्र were not independently verified).
 - **Please check (editorial, AI-drafted):** the step-by-step reading of पुमांश्चेतनम् (नश्छव्यप्रशान् → रु → अनुस्वार → श्), the तिङन्त-free rows in 5.x–7.x (e.g. भरद्वाज उपागमत्, स उच्यते as भो भगो अघो…/सोऽचि लोपे readings), the solved LAQ in 8.4, the editorial example table 8.3 and the section-4 table, hindi अनुवाद of अ. हृ. सू. १/१, १/८, च. सू. १/४३–४४, MCQs.
 - **Coming soon:** टीका gists for the 12 unimportant सूत्र (वा पदान्तस्य, छे च, पदान्ताद्वा, शि तुक्, वा शरि, हलि सर्वेषाम्, रोऽसुपि, समः सुटि, अत्रानुनासिकः…, अनुनासिकात्परोऽनुस्वारः, खरवसानयोः…, कानाम्रेडिते) and the सम्पुङ्कानां सो वक्तव्यः वार्तिक.
+- **Practice link (added 13 Dec 2026):** section 12.5 links the Cologne Digital Sanskrit Dictionaries sandhi quiz
+  (https://sanskrit-lexicon.github.io/csl-guides/users/sandhi-quiz; 30 questions, page updated 24 Nov 2026). External, free, not copied into
+  the repo. It uses IAST and Wikner's six principles, so the note tells students to add the कौमुदी सूत्र themselves. Reviewer: confirm the link
+  still works before release.
 - No infographic (tables suffice). No PYQ data. **Glossary:** terms added (first_note = this note).
 
 ## `note.sanskrit.07-samasa` — Sanskrit, Chapter 7: समास-प्रकरणम् (updated 13 Dec 2026)
