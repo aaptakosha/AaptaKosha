@@ -4,6 +4,11 @@ These rules apply to **all** AaptaKosha content. New content follows them from 7
 
 **Study-note syntax and the per-note checklist** (boxes, highlights, images, collapsible sections, Must know / Good to know, PYQ lines): see [NOTE_FORMAT.md](NOTE_FORMAT.md).
 
+## 0. Flexibility (owner, 13 Dec 2026)
+- Rules serve the chapter, not the other way round. Add, drop, merge or reorder sections, boxes, examples, infographics and exam items according to each chapter's need (e.g. no infographic for a list-only chapter; extra tables for a classification-heavy one).
+- Fixed in every chapter: no invented academic content; shloka text from sources, never reworded; Devanagari Sanskrit; dosha colours; honest trust labels; doubtful readings go to the review list.
+- Note any deliberate departure in one line at the top of the chapter's source file or commit message.
+
 ## 1. Language
 - Sanskrit terms in **Devanagari only**. No transliteration (no IAST/Roman).
 - Give the meaning in brackets the **first time** a term appears in a chapter, e.g. स्रोतस् (channels). Skip it when the term repeats.
