@@ -877,3 +877,14 @@ Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Ex
 - **Please check (editorial, AI-drafted):** all 85 conjugation tables (5 लकार each; thematic roots generated from three stems with a ण-त्व routine, athematic लट्/लङ्/लोट् hand-written, लृट् and विधिलिङ् generated) — especially the alternatives for श्वस्/स्वप् (लङ्), हा, पॄ, रुध् (रुन्द्धः/रुन्धः), भुज्, नश्/स्निह्/कृष्/स्पृश्/कृत् (लृट्), त्रस् (श्यन् optional), मृ (लृट् परस्मैपद), विद् लाभे, and the चुरादि आत्मनेपद forms; the 9.2 tables of भू and लभ् and the one-root-per-गण table; every पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, हिन्दी अनुवाद; the solved SAQ, the identify table, the वाच्य conversions and the 12 editorial sentences in §8.11.
 - **Coming soon:** Hindi टीका for the 35 unimportant सूत्र boxes and the 4 unimportant verse boxes; full टीका for 9.2. Saving ल. सि. कौ. आत्मनेपद-/परस्मैपद-/लकारार्थप्रक्रिया failed (Wikisource rate limit) — not needed for the boxes used.
 - No PYQ data. **Glossary:** 12 terms added.
+
+## `note.sanskrit.13-visheshana-visheshya` — Sanskrit, Chapter 11: विशेषण-विशेष्यम् (updated 14 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id). NCISM Topic 11 (5 marks).
+
+- **Quoted (17 boxes; 9 important, 8 unimportant)**, every line checked with `check_all.py`: ल. सि. कौ. ९४३, ९४७ (saved `sanskrit.lsk.06-tatpurusha`); verses च. सू. १/२४, ४२, ५९–६१, २१/३५, ५८; अ. हृ. सू. १/१, ६, ११–१३, १८; सु. सू. १५/२१, ४१. Prose च. वि. १/१५ quoted inline.
+- **Correction:** the earlier version quoted "ओजः सर्वशरीरस्थं शीतं स्निग्धं स्थिरं मतम्" (शा. पू. ५/१८); no saved source contains it, so it was replaced by सु. सू. १५/२१.
+- **Please check (editorial, AI-drafted):** the 11-row adjective paradigm table (4.3), the agreement drills (6.2), own-sentence table (6.4), कर्मधारय विग्रह table (6.5), all पदच्छेद, अन्वय, शब्दार्थ, भावार्थ and हिन्दी अनुवाद, the model answer and 12 MCQs.
+- **Coming soon:** टीका gists for the 8 unimportant boxes. The NCISM syllabus gives no सूत्र list for this topic; only the कर्मधारय सूत्र are boxed.
+- No PYQ data. **Glossary:** 5 terms added.
+
