@@ -2,7 +2,7 @@
   "expo": {
     "name": "AaptaKosha",
     "slug": "aaptakosha",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "scheme": "aaptakosha",
@@ -67,7 +67,8 @@
           "resizeMode": "contain",
           "backgroundColor": "#fbf7ee"
         }
-      ]
+      ],
+      "./plugins/with-text-bounds-fix"
     ],
     "experiments": {
       "typedRoutes": false
@@ -82,6 +83,14 @@
         "projectId": "223d906e-9427-4c9e-8663-10f0bc6198b4"
       }
     },
-    "owner": "aaptakosha-app"
+    "owner": "aaptakosha-app",
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/223d906e-9427-4c9e-8663-10f0bc6198b4",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    }
   }
 }

@@ -144,7 +144,7 @@ const st = StyleSheet.create({
   pillMuted: { color: colors.muted, backgroundColor: colors.paperDeep },
   prop: { flexDirection: "row", gap: 8, borderBottomWidth: 1, borderBottomColor: colors.line, paddingVertical: 6 },
   k: { width: 110, fontWeight: "700", color: colors.turmericText },
-  v: { flex: 1, color: colors.ink, fontSize: 15 },
+  v: { flex: 1, color: colors.ink, fontSize: 15, lineHeight: 24 },
   soon: { alignSelf: "flex-start", fontSize: 12, color: colors.muted, backgroundColor: colors.paperDeep, paddingHorizontal: 9, paddingVertical: 2, borderRadius: 999, overflow: "hidden" },
   credit: { fontSize: 12, color: colors.muted, paddingVertical: 3 },
 });
