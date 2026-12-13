@@ -82,8 +82,8 @@ From CONTENT_RULES §2, written as `## ` sections (numbered), each ending with `
 5. **Core content** — derivation (निरुक्ति), sites, गुण, functions, types, वृद्धि and क्षय — one `## ` per topic, shlokas in boxes.
 6. **Infographics** placed where they explain the text (max ~3).
 7. **Modern correlation** in a `> [!CLINICAL]` box, separate from the classical text.
-8. **Common mistakes** (`> [!MISTAKE]`).
-9. **Exam section** — SAQ / LAQ (or "practice only" when NCISM sets none), viva, MCQs with answers (`> [!EXAM]`).
+8. **Exam section** — SAQ / LAQ (or "practice only" when NCISM sets none), viva, MCQs with answers (`> [!EXAM]`).
+9. **Common mistakes** (`> [!MISTAKE]`).
 10. **One-minute revision** — 6–9 numbered lines.
 11. **हिन्दी सार** — one Hindi paragraph.
 12. **Read in the app** (links by content id) and **References / source basis** (sources and what is editorial).
