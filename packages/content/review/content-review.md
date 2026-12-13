@@ -851,3 +851,14 @@ Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Ex
 - **Please check (editorial, AI-drafted):** every विग्रह given for Ayurveda words (tables in 5–8 and 9.3, e.g. आयुःकामयमानेन as द्वितीया, शोकातुरम् as तृतीया, तीर्थात्तशास्त्रार्थः, मैत्रीपरः, त्रिदण्ड as द्विगु, ज्ञानचक्षुः as कर्मधारय), the editorial example table 9.5 (त्रिफला, यथाबलम् …), the solved LAQ 9.2, hindi अनुवाद of अ. हृ. सू. १/५, १/२८–२९, MCQs.
 - **Coming soon:** टीका gists for the 19 unimportant सूत्र; the सूत्र of तद्धित/समासान्त (टच्, अच्, षच् …) and the गति/प्रादि sub-rules (ऊर्यादि…, प्रादयो गताद्यर्थे) are not boxed (outside the NCISM list).
 - No infographic. No PYQ data. **Glossary:** terms added.
+
+## `note.sanskrit.03-shabdarupa-sarvanama` — Sanskrit, Chapter 8: शब्दरूप-प्रकरणम् (updated 13 Dec 2026)
+
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id; title changed to the chapter title). NCISM Topic 8 (10 marks).
+
+- **Quoted (87 boxes; 30 important, 57 unimportant)**, every line checked with `check_all.py`: ल. सि. कौ. अजन्त-/हलन्त- पुंलिङ्ग, स्त्रीलिङ्ग, नपुंसकलिङ्ग प्रकरण (new saved copies `sanskrit.lsk.12-ajanta-pum` … `17-halanta-napum`), 7 श्लोक of अ. हृ. सू. १/१, १/२, १/३, १/६, १/७, १/१३, च. सू. १/४२ and सु. सू. १५/४१ (saved copies).
+- **For the reviewer (witness slips in the saved कौमुदी):** ऋतो ङिसर्वनामस्थानयोः printed as पा. ७/१/११० (correct ७/३/११०); युवावौ द्विवचने as ७/२/८२ (correct ७/२/९२); ङेराम्नद्याम्नीभ्यः as ७/३/११७ (correct ७/३/११६). The note shows the corrected number and the witness number. The सूत्र "ङेप्रथमयोरम्" is written as in the saved copy. The saved copies cover only part of the प्रकरण (no चन्द्रमस्, मरुत्, नृ-detail in the text), so those tables rest on the standard paradigms, not on a quoted line.
+- **Syllabus misprints:** the NCISM PDF text prints जकारान्त (भिषज्, स्रज्, जलौकस्) as "िकारान्त" and similar; read here as भिषज्, स्रज्, जलौकस्, जगत्, सुमनस्.
+- **Please check (editorial, AI-drafted):** every declension table (generated for regular patterns with a ण-त्व routine, hand-written for the rest) — especially नृ, शकृत् (शकन्-alternatives not shown), वर्षाभू (वधू-type), the alternatives marked " / ", the एतद्/इदम् एन-forms, अदस् feminine/neuter summary, अस्मद्/युष्मद् short forms; all पदच्छेद, अन्वय, शब्दार्थ, भावार्थ and हिन्दी अनुवाद; the Hindi lines of the unimportant सूत्र (esp. इदमो मः, अनाप्यकः); the stem/case tables in 5.1–7.3 and 9.1–9.7; the solved LAQ Q1 sentences (9.6); the editorial sentences (9.8) and 8.9; the MCQs.
+- **Coming soon:** टीका gists for the 57 unimportant सूत्र.
+- No infographic. No PYQ data. **Glossary:** 10 terms added.
