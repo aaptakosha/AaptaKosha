@@ -1,0 +1,12 @@
+# Publishes an over-the-air update to the production channel on EAS servers.
+# Run manually: npx eas-cli workflow:run .eas/workflows/publish-update.yml
+name: Publish update (production)
+
+jobs:
+  publish_update:
+    name: Publish OTA update
+    type: update
+    environment: production
+    params:
+      channel: production
+      platform: android
