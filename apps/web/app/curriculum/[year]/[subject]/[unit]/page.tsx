@@ -7,6 +7,7 @@ import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard, type Chip } fr
 import { ChapterHub } from "@/components/chapter-hub";
 import { BestScore } from "@/components/study-stats";
 import { content, titleOf } from "@/lib/content";
+import { noteExams } from "@aaptakosha/content";
 import { curriculumYears, entry, findSubject, findUnit } from "@/lib/curriculum";
 import { describe, pageMeta } from "@/lib/seo";
 
@@ -58,7 +59,8 @@ export default async function UnitHub({ params }: Params) {
   const f = await load(p);
   if (!f) notFound();
   const { y, s, paper, unit } = f;
-  const r = chapterResources(unit.node, entry);
+  const r = chapterResources(unit.node, entry, noteExams);
+  const examNotes = [...new Set([...r.written, ...r.noteMcqs])].map(entry).filter((e) => !!e);
   const notes = r.notes.map(entry).filter((e) => !!e);
   const samhita = r.samhita.map(entry).filter((e) => !!e);
   const sets = r.quizzes.map(entry).filter((e) => !!e);
@@ -102,13 +104,29 @@ export default async function UnitHub({ params }: Params) {
     <p className="hub-empty"><Bi en="Notes for this unit are coming soon." hi="इस इकाई के नोट्स जल्द आ रहे हैं।" /></p>
   );
 
+  const examPractice = examNotes.length ? (
+    <ul className="hub-list">
+      {examNotes.map((e) => (
+        <li key={e.content_id}>
+          <Link href={`/study/${e.content_id}/exam`} prefetch={false}>
+            <span lang="hi">📝 {titleOf(e)}</span>
+            <span className="muted"><Bi en={`SAQ / LAQ / Viva${noteExams[e.content_id]?.mcq ? ` · ${noteExams[e.content_id]!.mcq} MCQs` : ""}`} hi={`लघु/दीर्घ प्रश्न · मौखिक${noteExams[e.content_id]?.mcq ? ` · ${noteExams[e.content_id]!.mcq} MCQ` : ""}`} /></span>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  ) : null;
+
   const practice = sets.length ? (
+    <div className="stack">
+    {examPractice}
     <CardGrid>
       {sets.map((e) => (
         <CollectionCard key={e.content_id} href={`/practice/${e.content_id}`} sa={titleOf(e)} chips={e.question_count ? [chips.mcq(e.question_count)] : []} extra={<BestScore scope={{ assessments: [e.content_id] }} />} />
       ))}
     </CardGrid>
-  ) : (
+    </div>
+  ) : examPractice ?? (
     <p className="hub-empty"><Bi en="MCQs for this unit are coming soon." hi="इस इकाई के MCQ जल्द आ रहे हैं।" /></p>
   );
 

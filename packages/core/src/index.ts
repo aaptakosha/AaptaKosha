@@ -19,6 +19,7 @@ export * from "./local-store";
 export * from "./auth-url";
 export * from "./account";
 export * from "./explore";
+export * from "./note-exam";
 export * from "./review";
 export * from "./samhita-structure";
 export * from "./study-cards";

@@ -1,4 +1,5 @@
-import { ContentRepository, type Registry, type RegistryEntry } from "@aaptakosha/core";
+import { ContentRepository, type NoteExamIndex, type Registry, type RegistryEntry } from "@aaptakosha/core";
+import noteExamsJson from "./generated/note-exams.json";
 import registryJson from "../data/registry.json";
 import { LOADERS } from "./generated/loaders";
 
@@ -14,4 +15,6 @@ export function loadEntry(entry: RegistryEntry): Promise<unknown> {
 export const content = new ContentRepository(registry, loadEntry);
 
 export { LOADERS };
+/** Exam material (SAQ/LAQ/viva, MCQs) found in each study note. */
+export const noteExams = noteExamsJson as NoteExamIndex;
 export { samhitaStructures, chapterLinks } from "./structure";

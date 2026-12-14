@@ -8,6 +8,7 @@ import { ReadingTracker } from "@/components/reading-tracker";
 import { ReviewBadge } from "@/components/review-badge";
 import { VerseActions } from "@/components/verse-actions";
 import { content, titleOf } from "@/lib/content";
+import { noteExams } from "@aaptakosha/content";
 import { describe, noteHeading, noteSummary, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -53,6 +54,7 @@ export default async function StudyPage({ params }: Params) {
             {doc.related.dravya && <Link className="btn btn-ghost" href="/dravya">🌿 <T k="dravya_title" /></Link>}
           </section>
         )}
+        {noteExams[id] && <section className="verse-actions-row"><Link className="btn" href={`/study/${id}/exam`}>📝 SAQ / LAQ / Viva{noteExams[id].mcq ? ` · MCQ ${noteExams[id].mcq}` : ""}</Link></section>}
         <ReadingTracker contentId={id} verseIds={[]} />
       </div>
     );

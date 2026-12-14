@@ -1,6 +1,6 @@
 import { useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useState } from "react";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { FlatList, Pressable, ScrollView, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { allDecks, deckProgress, groupBySubject, subjectName, cardsForDravya, DAILY_NEW_CARDS, nextDueAt, studyQueue, gradeForButton, recordReview, REVIEW_BUTTONS, type Flashcard, type ReviewButton } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Card, Loading, P, Screen } from "../src/components/ui";
@@ -27,7 +27,9 @@ export default function FlashcardsScreen() {
 }
 
 function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?: string; dravyaIds: string[] }) {
-  const { t, data, update } = useApp();
+  const { t, data, update, locale } = useApp();
+  const hi = locale === "hi";
+  const [mode, setMode] = useState<"review" | "browse">("review");
   const [deckId, setDeckId] = useState<string>(initialDeck && decks.some((d) => d.deck_id === initialDeck) ? initialDeck : "all");
   const [flipped, setFlipped] = useState(false);
   // "now" moves on each grade (and when a relearning card comes due), never while a card is open.
@@ -79,6 +81,16 @@ function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?
           </Pressable>
         ))}
       </ScrollView>
+      <View style={st.modes}>
+        {(["review", "browse"] as const).map((m) => (
+          <Pressable key={m} accessibilityRole="button" accessibilityState={{ selected: mode === m }} onPress={() => setMode(m)} style={[st.mode, mode === m && st.modeOn]}>
+            <Text style={[st.chipText, mode === m && { color: "#fff", fontWeight: "700" }]}>
+              {m === "review" ? (hi ? "दोहराएँ (SM-2)" : "Review (SM-2)") : hi ? `सभी कार्ड देखें (${cards.length})` : `Browse all (${cards.length})`}
+            </Text>
+          </Pressable>
+        ))}
+      </View>
+      {mode === "browse" ? <Browse key={deckId + idsKey} cards={cards} /> : <>
       <P muted small>{dueCount} {t("due_today")} · {newCount} {t("new_cards")} · SM-2</P>
       {idsKey ? <P small>{t("dravya_revising")} ({dravyaIds.length})</P> : null}
       {current ? (
@@ -99,10 +111,58 @@ function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?
           ) : null}
         </>
       ) : (
-        <Card style={{ alignItems: "center" }}><P>🌿 {t("all_done")}</P></Card>
+        <Card style={{ alignItems: "center", gap: 10 }}>
+          <P>🌿 {t("all_done")}</P>
+          {cards.length ? (
+            <Pressable accessibilityRole="button" onPress={() => setMode("browse")} style={[st.mode, st.modeOn]}>
+              <Text style={{ color: "#fff", fontWeight: "700" }}>{hi ? "सभी कार्ड फिर से देखें →" : "Browse all cards again →"}</Text>
+            </Pressable>
+          ) : null}
+        </Card>
       )}
+      </>}
       {!initialDeck && !idsKey ? <DeckGroups decks={decks} /> : null}
     </Screen>
+  );
+}
+
+/** Every card in the deck, swipe left/right; tap a card to flip it. Does not change the SM-2 schedule. */
+function Browse({ cards }: { cards: Flashcard[] }) {
+  const { locale } = useApp();
+  const { width } = useWindowDimensions();
+  const w = width - 32;
+  const [index, setIndex] = useState(0);
+  const [flipped, setFlipped] = useState<Record<string, boolean>>({});
+  if (!cards.length) return <Card><P>{locale === "hi" ? "इस डेक में कोई कार्ड नहीं।" : "No cards in this deck."}</P></Card>;
+  return (
+    <View style={{ gap: 8 }}>
+      <P muted small>{index + 1} / {cards.length} · {locale === "hi" ? "बाएँ-दाएँ स्वाइप करें, पलटने के लिए टैप करें" : "Swipe left or right · tap to flip"}</P>
+      <FlatList
+        data={cards}
+        horizontal
+        pagingEnabled
+        nestedScrollEnabled
+        showsHorizontalScrollIndicator={false}
+        keyExtractor={(c) => c.card_id}
+        getItemLayout={(_, i) => ({ length: w, offset: w * i, index: i })}
+        initialNumToRender={3}
+        windowSize={5}
+        style={{ width: w }}
+        onMomentumScrollEnd={(e) => setIndex(Math.round(e.nativeEvent.contentOffset.x / w))}
+        renderItem={({ item }) => {
+          const f = !!flipped[item.card_id];
+          return (
+            <View style={{ width: w }}>
+              <Pressable accessibilityRole="button" onPress={() => setFlipped((m) => ({ ...m, [item.card_id]: !f }))} style={[st.card, f && { backgroundColor: colors.forestSoft }]}>
+                {f ? <Text style={st.front}>{item.front}</Text> : null}
+                <Text style={st.face}>{f ? item.back : item.front}</Text>
+                {!f ? <Text style={st.hint}>{locale === "hi" ? "उत्तर देखें" : "Show answer"}</Text> : null}
+              </Pressable>
+            </View>
+          );
+        }}
+      />
+    </View>
   );
 }
 
@@ -140,6 +200,9 @@ const SUBJECT_ORDER = ["AyUG-SN-AI", "AyUG-PV", "AyUG-SA1", "AyUG-RS", "AyUG-KS"
 
 const st = StyleSheet.create({
   decks: { gap: 8, paddingVertical: 2 },
+  modes: { flexDirection: "row", gap: 8 },
+  mode: { borderWidth: 1, borderColor: colors.forest, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 7 },
+  modeOn: { backgroundColor: colors.forest },
   chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6, backgroundColor: "#fff" },
   chipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   chipText: { color: colors.muted, fontSize: 13 },

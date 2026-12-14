@@ -99,12 +99,19 @@ export type ChapterResources = {
   samhita: string[];
   /** chapter tests */
   quizzes: string[];
-  /** availability of each chip; SAQ/LAQ and video have no content source yet */
+  /** notes whose markdown holds SAQ/LAQ/viva practice (exam section) */
+  written: string[];
+  /** notes whose markdown holds MCQs (playable when parsed, else shown as text) */
+  noteMcqs: string[];
+  /** availability of each chip; video has no content source yet */
   chips: Record<ChipKind, boolean>;
 };
 
+/** Per-note exam material counts (packages/content src/generated/note-exams.json). */
+export type NoteExamIndex = Record<string, { written: number; mcq: number; mcqBlocks: number }>;
+
 /** Content linked from a syllabus node and all of its children, grouped by what the chip opens. */
-export function chapterResources(node: CurriculumNode, entry: (id: string) => RegistryEntry | undefined): ChapterResources {
+export function chapterResources(node: CurriculumNode, entry: (id: string) => RegistryEntry | undefined, exams: NoteExamIndex = {}): ChapterResources {
   const seen = new Set<string>();
   const notes: string[] = [];
   const samhita: string[] = [];
@@ -122,11 +129,15 @@ export function chapterResources(node: CurriculumNode, entry: (id: string) => Re
     for (const c of n.children ?? []) walk(c);
   };
   walk(node);
+  const written = notes.filter((id) => (exams[id]?.written ?? 0) > 0);
+  const noteMcqs = notes.filter((id) => (exams[id]?.mcq ?? 0) + (exams[id]?.mcqBlocks ?? 0) > 0);
   return {
     notes,
     samhita,
     quizzes,
-    chips: { notes: notes.length + samhita.length > 0, quiz: quizzes.length > 0, saq_laq: false, video: false },
+    written,
+    noteMcqs,
+    chips: { notes: notes.length + samhita.length > 0, quiz: quizzes.length + noteMcqs.length > 0, saq_laq: written.length > 0, video: false },
   };
 }
 

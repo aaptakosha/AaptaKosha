@@ -1,7 +1,7 @@
 import { Stack, useLocalSearchParams } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
 import { chapterResources, findNode, type CurriculumNode } from "@aaptakosha/core";
-import { content } from "@aaptakosha/content";
+import { content, noteExams } from "@aaptakosha/content";
 import { ChapterChips } from "../../../../src/components/chapter-chips";
 import { Card, H2, LinkRow, Loading, P, Pill, Screen, SoonBadge } from "../../../../src/components/ui";
 import { findSubjectIn, useCurricula } from "../../../../src/bams";
@@ -38,13 +38,15 @@ function Links({ ids }: { ids: string[] }) {
 /** One syllabus chapter: everything linked to it (notes, Samhita reading, quizzes), its topics, and what is still coming. */
 export default function ChapterScreen() {
   const { year, subject, node } = useLocalSearchParams<{ year: string; subject: string; node: string }>();
-  const { t } = useApp();
+  const { t, locale } = useApp();
+  const hi = locale === "hi";
   const curricula = useCurricula();
   if (!curricula) return <Loading />;
   const found = findSubjectIn(curricula, year, subject);
   const n = found && node ? findNode(found.subject.nodes, node) : undefined;
   if (!found || !n) return <Screen><P>Not found</P></Screen>;
-  const res = chapterResources(n, entry);
+  const res = chapterResources(n, entry, noteExams);
+  const mcqCount = res.noteMcqs.reduce((a, id) => a + (noteExams[id]?.mcq ?? 0), 0);
   return (
     <Screen>
       <Stack.Screen options={{ title: n.name }} />
@@ -61,6 +63,13 @@ export default function ChapterScreen() {
       {res.notes.length ? <Card><H2>{t("study_notes")}</H2><Links ids={res.notes} /></Card> : null}
       {res.samhita.length ? <Card><H2>{t("samhita_reading")}</H2><Links ids={res.samhita} /></Card> : null}
       {res.quizzes.length ? <Card><H2>{t("chapter_tests")}</H2><Links ids={res.quizzes} /></Card> : null}
+      {res.written.length || res.noteMcqs.length ? (
+        <Card>
+          <H2>{hi ? "परीक्षा अभ्यास" : "Exam practice"}</H2>
+          {res.written.length ? <LinkRow href={{ pathname: "/note-exam", params: { ids: res.written.join(","), part: "written" } }} title={hi ? "लघु/दीर्घ प्रश्न · मौखिक" : "SAQ / LAQ · Viva"} subtitle={hi ? "नोट्स के परीक्षा खंड से" : "From the notes' exam section"} /> : null}
+          {res.noteMcqs.length ? <LinkRow href={{ pathname: "/note-exam", params: { ids: res.noteMcqs.join(","), part: "mcq" } }} title={hi ? "MCQ अभ्यास" : "MCQ practice"} subtitle={mcqCount ? (hi ? `${mcqCount} प्रश्न` : `${mcqCount} questions`) : undefined} /> : null}
+        </Card>
+      ) : null}
       {!res.notes.length && !res.samhita.length && !res.quizzes.length ? (
         <Card>
           <H2>{t("study_notes")}</H2>

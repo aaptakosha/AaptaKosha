@@ -4,7 +4,9 @@
 // signs at the top get clipped (ि looks like ा) and the last line disappears.
 // Setting useBoundsForWidth=false on the app's default TextView style makes drawing
 // match measurement again. Upstream fix: react-native PR #58280.
-const { withAndroidStyles, AndroidConfig } = require("expo/config-plugins");
+// Config plugins are loaded by Expo as CommonJS.
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const { withAndroidStyles } = require("expo/config-plugins");
 
 module.exports = function withTextBoundsFix(config) {
   return withAndroidStyles(config, (cfg) => {
