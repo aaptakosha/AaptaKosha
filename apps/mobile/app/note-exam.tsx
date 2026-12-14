@@ -42,7 +42,7 @@ export default function NoteExamScreen() {
 
   if (mcq) {
     const questions: PoolQuestion[] = docs.flatMap(({ doc, exam }) =>
-      noteExamMcqs(doc.content_id, exam).map((q) => ({ ...q, assessment_id: doc.content_id, subject_id: doc.subject_id })),
+      noteExamMcqs(doc.content_id, exam).map((q) => ({ ...q, assessment_id: doc.content_id, subject_id: doc.subject_id ?? "" })),
     );
     const unparsed = docs.filter(({ doc, exam }) => exam.mcqBlocks.length && !noteExamMcqs(doc.content_id, exam).length);
     return (
@@ -50,7 +50,7 @@ export default function NoteExamScreen() {
         <Stack.Screen options={{ title }} />
         <H1>{title}</H1>
         <P muted small>{hi ? "अध्ययन नोट्स के परीक्षा खंड से।" : "From the exam section of the study notes."}</P>
-        {questions.length ? <Quiz questions={questions} mode="practice" subjectIds={[...new Set(docs.map((d) => d.doc.subject_id))]} /> : null}
+        {questions.length ? <Quiz questions={questions} mode="practice" subjectIds={[...new Set(docs.map((d) => d.doc.subject_id ?? ""))].filter(Boolean)} /> : null}
         {unparsed.map(({ doc, exam }) => (
           <Card key={doc.content_id}>
             <Eyebrow>{titleOf(content.entry(doc.content_id))}</Eyebrow>
