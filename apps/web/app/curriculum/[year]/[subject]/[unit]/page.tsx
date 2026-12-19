@@ -45,7 +45,7 @@ function Topics({ nodes }: { nodes: CurriculumNode[] }) {
     <ul className="ktopics">
       {nodes.map((n) => (
         <li key={n.node_id}>
-          <span className="code">{n.code}</span>{n.name}
+          <span className="code">{n.code}</span>{" "}{n.name}
           {n.children?.length ? <Topics nodes={n.children} /> : null}
         </li>
       ))}
@@ -142,7 +142,7 @@ export default async function UnitHub({ params }: Params) {
       {!overview && (
         <section className="card">
           <h3 className="section-title"><Bi en="Syllabus" hi="पाठ्यक्रम" /></h3>
-          <p className="muted small"><span className="code">{paper.code}.{unit.node.code}</span> {unit.node.name}</p>
+          <p className="muted small"><span className="code">{paper.code}.{unit.node.code}</span>{" · "}{unit.node.name}</p>
           {unit.node.children?.length ? <Topics nodes={unit.node.children} /> : <p className="muted small"><Bi en="No sub-topics listed." hi="उप-विषय सूचीबद्ध नहीं।" /></p>}
         </section>
       )}

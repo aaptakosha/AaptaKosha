@@ -193,4 +193,13 @@ describe("unitOverview", () => {
     const o = unitOverview("# T\n\nOpening sentence of the note.\n\n## 1. पर्याय\n\nA पर्याय is a synonym.");
     expect(o?.summary).toEqual(["Opening sentence of the note."]);
   });
+
+  it("strips ==highlight== that contains '=' and skips metadata lines", () => {
+    const body = [
+      "# T", "", "**Teaching allocation:** Lecture 4 hours", "",
+      "## 1. At a glance", "", "Purpose: ==प्रत्यक्ष + शास्त्र = विशारद== — expert.",
+    ].join("\n");
+    const o = unitOverview(body);
+    expect(o?.summary).toEqual(["Purpose: प्रत्यक्ष + शास्त्र = विशारद — expert."]);
+  });
 });

@@ -159,7 +159,7 @@ const cleanOverviewLine = (line: string): string =>
     .replace(/!\[[^\]]*\]\([^)]*\)/g, "") // images
     .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") // links keep their text
     .replace(/\*\*([^*]+)\*\*/g, "$1")
-    .replace(/==([^=]+)==/g, "$1")
+    .replace(/==(.+?)==/g, "$1")
     .replace(/`([^`]+)`/g, "$1")
     .replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "")
     .replace(/\s+/g, " ")
@@ -202,7 +202,7 @@ function proseLines(lines: string[], max: number, maxChars: number): string[] {
   for (const raw of lines) {
     const line = raw.trim();
     if (!line || line.startsWith(">") || line.startsWith("#") || line.startsWith("|") || line.startsWith("!") || line.startsWith("```") || line === "---") continue;
-    if (/^\*\*(NCISM subject|Professional year|Paper|NCISM topic|Term|PYQ|Exam pattern)\b/.test(line)) continue;
+    if (/^\*\*(NCISM subject|Professional year|Paper|NCISM topic|Syllabus unit|Teaching allocation|Term|PYQ|Exam pattern)\b/.test(line)) continue;
     const text = cleanOverviewLine(line);
     if (!text) continue;
     out.push(text);
