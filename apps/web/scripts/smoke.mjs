@@ -73,7 +73,7 @@ const pages = [
   ["/study/note.rs.05-sandhi-sharira", "सु. शा. ५/२७"],
   ["/practice/rs.rachana-sharir.set-1", "रचना शारीर"],
   ["/study/note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana", "च. वि. ५/७"],
-  ["/practice/ks.kriya-sharir.p2-units-21-24", "क्रिया शारीर"],
+  ["/practice/ks.reproductive-physiology-shukra-artava.set-1", "क्रिया शारीर"],
   ["/study/note.sa2.ni04-prameha-nidana", "च. नि. ४/३८–३९"],
   ["/practice/sa2.charaka-nidana.set-1", "निदानस्थान"],
   ["/study/note.sa2.sha04-mahati-garbhavakranti-masanumasika-vriddhi-sattva", "च. शा. ४/२४"],
@@ -112,7 +112,7 @@ const pages = [
   ["/study/note.kriya-sharir.02-tridosha", "हिन्दी अनुवाद"],
   ["/study/note.kriya-sharir.02-tridosha", "Must know"],
   ["/study/note.sanskrit.paper-2.part-b.01-ayurveda-itihas", "सु. सू. १/२०–२१"],
-  ["/practice/ks.mool-siddhanta-indriya-manas.set-1", "क्रिया शारीर"],
+  ["/practice/ks.ayurveda-mool-siddhanta.set-1", "क्रिया शारीर"],
   ["/study/note.rs.18-marma-sharira-saptottara-shata", "सु. शा. ६/८"],
   ["/practice/rs.rachana-sharir.set-4", "मर्म"],
   // Ashtanga Hridaya Sutrasthana 9–12 in the samhita reader (Dec 2026)
