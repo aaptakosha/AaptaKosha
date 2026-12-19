@@ -221,6 +221,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "note.kriya-sharir.25-vata-dosha": () => import("../../data/notes/note.kriya-sharir.25-vata-dosha.json"),
   "note.kriya-sharir.26-kapha-dosha": () => import("../../data/notes/note.kriya-sharir.26-kapha-dosha.json"),
   "note.kriya-sharir.27-asthi-dhatu": () => import("../../data/notes/note.kriya-sharir.27-asthi-dhatu.json"),
+  "note.kriya-sharir.28-majja-dhatu": () => import("../../data/notes/note.kriya-sharir.28-majja-dhatu.json"),
   "note.ncism.bams.roadmap": () => import("../../data/notes/note.ncism.bams.roadmap.json"),
   "note.padartha-vijnanam.01-ayurveda-nirupana": () => import("../../data/notes/note.padartha-vijnanam.01-ayurveda-nirupana.json"),
   "note.padartha-vijnanam.02-padartha-darshana-nirupana": () => import("../../data/notes/note.padartha-vijnanam.02-padartha-darshana-nirupana.json"),
