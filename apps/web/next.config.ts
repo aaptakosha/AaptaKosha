@@ -86,6 +86,16 @@ const config: NextConfig = {
       // NCISM BAMS has three professional years; the third is the final one. Old links to a 4th / "final" year.
       { source: "/curriculum/4", destination: "/curriculum#year-3", permanent: true },
       { source: "/curriculum/final", destination: "/curriculum#year-3", permanent: true },
+      // Kriya Sharir extension units II.17-II.24 were chapter-numbered duplicates; their notes now live
+      // under the NCISM-aligned Paper II units (Topic 3/10/2/4/5/8, Mala, Nidra). Old deep links redirect there.
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-17", destination: "/curriculum/1/AyUG-KS/y1-ks2-3", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-18", destination: "/curriculum/1/AyUG-KS/y1-ks2-10", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-19", destination: "/curriculum/1/AyUG-KS/y1-ks2-2", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-20", destination: "/curriculum/1/AyUG-KS/y1-ks2-4", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-21", destination: "/curriculum/1/AyUG-KS/y1-ks2-5", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-22", destination: "/curriculum/1/AyUG-KS/y1-ks2-8", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-23", destination: "/curriculum/1/AyUG-KS/y1-ks2-12", permanent: true },
+      { source: "/curriculum/1/AyUG-KS/y1-ks2-24", destination: "/curriculum/1/AyUG-KS/y1-ks2-16", permanent: true },
     ];
   },
   async headers() {

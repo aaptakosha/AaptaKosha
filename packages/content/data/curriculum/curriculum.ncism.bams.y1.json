@@ -1247,10 +1247,19 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, topic 1",
-              "content_ids": [
-                "module.kriya-sharir.01",
-                "note.kriya-sharir.01-sharir",
-                "ks.sharir.set-1"
+              "content_refs": [
+                {
+                  "id": "module.kriya-sharir.01",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.01-sharir",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.sharir.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1263,10 +1272,19 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, topic 2",
-              "content_ids": [
-                "note.kriya-sharir.10-ayurveda-mool-siddhanta",
-                "ks.ayurveda-mool-siddhanta.set-1",
-                "note.kriya-sharir.01-sharir"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.10-ayurveda-mool-siddhanta",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.ayurveda-mool-siddhanta.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.01-sharir",
+                  "role": "supporting"
+                }
               ]
             },
             {
@@ -1279,9 +1297,15 @@
               "non_lecture_hours": 0.0,
               "status": "structure_ready",
               "source_locator": "Table 2, topic 3",
-              "content_ids": [
-                "note.kriya-sharir.02-tridosha",
-                "ks.tridosha.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.02-tridosha",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.tridosha.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1294,11 +1318,23 @@
               "non_lecture_hours": 2.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 4",
-              "content_ids": [
-                "note.kriya-sharir.25-vata-dosha",
-                "ks.vata-dosha.set-1",
-                "note.kriya-sharir.03-vata-pitta-kapha-bheda",
-                "ks.vata-pitta-kapha-bheda.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.25-vata-dosha",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.vata-dosha.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.03-vata-pitta-kapha-bheda",
+                  "role": "supporting"
+                },
+                {
+                  "id": "ks.vata-pitta-kapha-bheda.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1311,9 +1347,15 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 5",
-              "content_ids": [
-                "note.kriya-sharir.03-vata-pitta-kapha-bheda",
-                "ks.vata-pitta-kapha-bheda.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.03-vata-pitta-kapha-bheda",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.vata-pitta-kapha-bheda.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1326,9 +1368,15 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 6",
-              "content_ids": [
-                "note.kriya-sharir.03-vata-pitta-kapha-bheda",
-                "ks.vata-pitta-kapha-bheda.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.03-vata-pitta-kapha-bheda",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.vata-pitta-kapha-bheda.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1341,9 +1389,15 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 7",
-              "content_ids": [
-                "note.kriya-sharir.04-dosha-vriddhi-kshaya-kriyakala",
-                "ks.dosha-vriddhi-kshaya-kriyakala.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.04-dosha-vriddhi-kshaya-kriyakala",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.dosha-vriddhi-kshaya-kriyakala.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1356,9 +1410,15 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 8",
-              "content_ids": [
-                "note.kriya-sharir.04-dosha-vriddhi-kshaya-kriyakala",
-                "ks.dosha-vriddhi-kshaya-kriyakala.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.04-dosha-vriddhi-kshaya-kriyakala",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.dosha-vriddhi-kshaya-kriyakala.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1372,9 +1432,15 @@
               "non_lecture_hours": 3.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 9",
-              "content_ids": [
-                "note.kriya-sharir.05-prakriti",
-                "ks.prakriti.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.05-prakriti",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.prakriti.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1388,9 +1454,15 @@
               "non_lecture_hours": 1.0,
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 10",
-              "content_ids": [
-                "note.kriya-sharir.06-ahara-agni",
-                "ks.ahara-agni.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.06-ahara-agni",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.ahara-agni.set-1",
+                  "role": "primary"
+                }
               ]
             }
           ]
@@ -1411,9 +1483,15 @@
               "term": 1,
               "status": "structure_ready",
               "source_locator": "Paper II topic 1",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.07-dhatu",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.dhatu.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1424,9 +1502,15 @@
               "term": 1,
               "status": "structure_ready",
               "source_locator": "Paper II topic 2",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1437,9 +1521,15 @@
               "term": 1,
               "status": "structure_ready",
               "source_locator": "Paper II topic 3",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.17-haemopoietic-system-rakta-dhatu",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.haemopoietic-system-rakta-dhatu.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1450,9 +1540,15 @@
               "term": 1,
               "status": "structure_ready",
               "source_locator": "Paper II topic 4",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.muscle-physiology-mamsa-dhatu.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1463,9 +1559,15 @@
               "term": 1,
               "status": "structure_ready",
               "source_locator": "Paper II topic 5",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.21-adipose-tissue-meda-dhatu",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.adipose-tissue-meda-dhatu.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1502,9 +1604,19 @@
               "term": 2,
               "status": "structure_ready",
               "source_locator": "Paper II topic 8",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.22-reproductive-physiology-shukra-artava",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.reproductive-physiology-shukra-artava.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.12-upadhatu-stanya-artava-tvak",
+                  "role": "supporting"
+                }
               ]
             },
             {
@@ -1515,9 +1627,15 @@
               "term": 2,
               "status": "structure_ready",
               "source_locator": "Paper II topic 9",
-              "content_ids": [
-                "note.kriya-sharir.11-ashraya-ashrayi-bhava",
-                "ks.ashraya-ashrayi-bhava.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.11-ashraya-ashrayi-bhava",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.ashraya-ashrayi-bhava.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1528,9 +1646,23 @@
               "term": 2,
               "status": "structure_ready",
               "source_locator": "Paper II topic 10",
-              "content_ids": [
-                "note.kriya-sharir.08-ojas",
-                "ks.ojas.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.08-ojas",
+                  "role": "supporting"
+                },
+                {
+                  "id": "ks.ojas.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1541,10 +1673,15 @@
               "term": 2,
               "status": "structure_ready",
               "source_locator": "Paper II topic 11",
-              "content_ids": [
-                "note.kriya-sharir.12-upadhatu-stanya-artava-tvak",
-                "ks.upadhatu-stanya-artava-tvak.set-1",
-                "note.kriya-sharir.07-dhatu"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.12-upadhatu-stanya-artava-tvak",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.upadhatu-stanya-artava-tvak.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1555,9 +1692,23 @@
               "term": 3,
               "status": "structure_ready",
               "source_locator": "Paper II topic 12",
-              "content_ids": [
-                "note.kriya-sharir.09-mala",
-                "ks.mala.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.09-mala",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.mala.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1568,9 +1719,19 @@
               "term": 3,
               "status": "structure_ready",
               "source_locator": "Paper II topic 13",
-              "content_ids": [
-                "note.kriya-sharir.13-indriya-vigyan",
-                "ks.indriya-vigyan.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.13-indriya-vigyan",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.indriya-vigyan.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna",
+                  "role": "supporting"
+                }
               ]
             },
             {
@@ -1581,9 +1742,15 @@
               "term": 3,
               "status": "structure_ready",
               "source_locator": "Paper II topic 14",
-              "content_ids": [
-                "note.kriya-sharir.14-manas",
-                "ks.manas.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.14-manas",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.manas.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1594,9 +1761,15 @@
               "term": 3,
               "status": "structure_ready",
               "source_locator": "Paper II topic 15",
-              "content_ids": [
-                "note.kriya-sharir.15-atma",
-                "ks.atma.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.15-atma",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.atma.set-1",
+                  "role": "primary"
+                }
               ]
             },
             {
@@ -1607,122 +1780,23 @@
               "term": 3,
               "status": "structure_ready",
               "source_locator": "Paper II topic 16",
-              "content_ids": [
-                "note.kriya-sharir.16-nidra-swapna",
-                "ks.nidra-swapna.set-1"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-17",
-              "node_type": "unit",
-              "code": "17",
-              "name": "Haemopoetic system",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 17",
-              "content_ids": [
-                "note.kriya-sharir.17-haemopoietic-system-rakta-dhatu",
-                "ks.haemopoietic-system-rakta-dhatu.set-1",
-                "note.kriya-sharir.07-dhatu"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-18",
-              "node_type": "unit",
-              "code": "18",
-              "name": "Immunity",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 18",
-              "content_ids": [
-                "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas",
-                "ks.immunity-vyadhikshamatva-bala-ojas.set-1",
-                "note.kriya-sharir.08-ojas"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-19",
-              "node_type": "unit",
-              "code": "19",
-              "name": "Physiology of cardio-vascular system",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 19",
-              "content_ids": [
-                "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana",
-                "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-20",
-              "node_type": "unit",
-              "code": "20",
-              "name": "Muscle physiology",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 20",
-              "content_ids": [
-                "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu",
-                "ks.muscle-physiology-mamsa-dhatu.set-1",
-                "note.kriya-sharir.07-dhatu"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-21",
-              "node_type": "unit",
-              "code": "21",
-              "name": "Adipose tissue",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 21",
-              "content_ids": [
-                "note.kriya-sharir.21-adipose-tissue-meda-dhatu",
-                "ks.adipose-tissue-meda-dhatu.set-1",
-                "note.kriya-sharir.07-dhatu"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-22",
-              "node_type": "unit",
-              "code": "22",
-              "name": "Physiology of male and female reproductive system",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 22",
-              "content_ids": [
-                "note.kriya-sharir.22-reproductive-physiology-shukra-artava",
-                "ks.reproductive-physiology-shukra-artava.set-1",
-                "note.kriya-sharir.07-dhatu",
-                "note.kriya-sharir.12-upadhatu-stanya-artava-tvak"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-23",
-              "node_type": "unit",
-              "code": "23",
-              "name": "Physiology of Excretion",
-              "term": 3,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 23",
-              "content_ids": [
-                "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha",
-                "ks.physiology-of-excretion-mutra-sveda-purisha.set-1",
-                "note.kriya-sharir.09-mala"
-              ]
-            },
-            {
-              "node_id": "y1-ks2-24",
-              "node_type": "unit",
-              "code": "24",
-              "name": "Special Senses, Sleep and Dreams",
-              "term": 3,
-              "status": "structure_ready",
-              "source_locator": "Paper II topic 24",
-              "content_ids": [
-                "note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna",
-                "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1",
-                "note.kriya-sharir.13-indriya-vigyan",
-                "note.kriya-sharir.16-nidra-swapna"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.16-nidra-swapna",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.nidra-swapna.set-1",
+                  "role": "primary"
+                },
+                {
+                  "id": "note.kriya-sharir.24-special-senses-sleep-dreams-indriya-nidra-svapna",
+                  "role": "primary"
+                },
+                {
+                  "id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1",
+                  "role": "primary"
+                }
               ]
             }
           ]
