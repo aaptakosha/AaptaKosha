@@ -649,6 +649,71 @@ def sn01_pratyahara():
     return s
 
 
+
+# ---------------------------------------------------------------- रचना शारीर 01
+def rs01_shadanga():
+    """Draft schematic (faculty check): षडङ्ग 4+1+1 boxes, सुश्रुत/चरक terms (note.rs.01 §6)."""
+    s = Svg(800, 700, "षडङ्ग शरीर — 4 + 1 + 1 (draft schematic)",
+            "Schematic boxes: head-with-neck, trunk, two arms and two legs; Sushruta and Charaka terms.")
+    s.header("षडङ्ग शरीर — 4 + 1 + 1", "four limbs · one trunk · one head (schematic boxes, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    pu, sa, te = P["purple"], P["saffron"], P["teal"]
+    s.rect(310, 140, 180, 92, fill=pu[1], stroke=pu[0], sw=2, rx=14)
+    s.text(400, 182, "शिरोग्रीव", 32, pu[2], bold=True, anchor="middle")
+    s.text(400, 210, "head + neck", 18, INK, anchor="middle")
+    s.line(400, 232, 400, 268, MUTED, 4)
+    s.rect(280, 268, 240, 132, fill=sa[1], stroke=sa[0], sw=2, rx=14)
+    s.text(400, 318, "अन्तराधि", 36, sa[2], bold=True, anchor="middle")
+    s.text(400, 350, "मध्य (सुश्रुत)", 20, INK, anchor="middle")
+    s.text(400, 378, "thorax abdomen pelvis back", 15, MUTED, anchor="middle")
+    for x in (56, 574):
+        s.rect(x, 268, 170, 84, fill=te[1], stroke=te[0], sw=2, rx=14)
+        s.text(x + 85, 306, "बाहु", 32, te[2], bold=True, anchor="middle")
+        s.text(x + 85, 334, "ऊर्ध्व शाखा", 18, INK, anchor="middle")
+    s.line(226, 310, 280, 310, MUTED, 4)
+    s.line(520, 310, 574, 310, MUTED, 4)
+    for x in (96, 534):
+        s.rect(x, 452, 170, 84, fill=te[1], stroke=te[0], sw=2, rx=14)
+        s.text(x + 85, 490, "सक्थि", 32, te[2], bold=True, anchor="middle")
+        s.text(x + 85, 518, "अधः शाखा", 18, INK, anchor="middle")
+    s.line(330, 400, 240, 452, MUTED, 4)
+    s.line(470, 400, 580, 452, MUTED, 4)
+    s.rect(56, 566, 688, 92, fill="#fff", stroke=sa[0], sw=2, rx=14)
+    s.text(400, 604, "४ शाखा  +  १ मध्य / अन्तराधि  +  १ शिर / शिरोग्रीव  =  षडङ्ग", 25, sa[2], bold=True, anchor="middle")
+    s.text(400, 636, "चरक: बाहु ×2 | सक्थि ×2 | अन्तराधि | शिरोग्रीव — 4-1-1", 19, INK, anchor="middle")
+    return s
+
+
+def rs01_shava_samshodhana_flow():
+    """Draft schematic (faculty check): सुश्रुत's five शव-संशोधन steps (note.rs.01 §9, सु. शा. ५/४९)."""
+    steps = [
+        ("चयन", "समस्तगात्र | अविषोपहत | अदीर्घव्याधि | अवर्षशत", "intact · not poisoned · no long disease · under 100"),
+        ("आँत खाली करना", "निःसृष्टान्त्रपुरीष", "intestines emptied of faeces"),
+        ("लपेटना + पिंजरा", "मुञ्ज / वल्कल / कुश / शण | पञ्जरस्थ", "wrap in one of these · inside a cage"),
+        ("नदी में कोथन — सप्तरात्र", "आवहन्ती आपगा | अप्रकाश देश", "flowing river, shaded place · seven nights"),
+        ("अवघर्षण + निरीक्षण", "उशीर / बाल / वेणु / बल्वज कूँची | शनैः शनैः | चक्षुषा", "gentle scraping · observe by eye"),
+    ]
+    s = Svg(800, 672, "शव-संशोधन — Sushruta's five steps (draft schematic)",
+            "Flow: selection, emptying intestines, wrapping in a cage, seven nights softening in a river, gentle scraping and observation.")
+    s.header("शव-संशोधन — पाँच चरण", "सु. शा. ५/४९ — कोथन से अवघर्षण तक, काटने का वर्णन नहीं")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    sa, te = P["saffron"], P["teal"]
+    for i, (title, sub, gloss) in enumerate(steps):
+        y = 136 + i * 86
+        cy = y + 36
+        if i != 4:
+            s.line(68, cy - 2, 68, y + 86, LINE, 6)
+        s.circle(68, cy, 28, fill=sa[0])
+        s.text(68, cy + 10, "१२३४५"[i], 28, "#fff", bold=True, anchor="middle")
+        s.rect(116, y, 648, 74, fill=te[1], stroke=te[0], sw=2, rx=12)
+        s.text(138, y + 32, title, 26, te[2], bold=True)
+        s.text(138, y + 60, sub, 20, INK)
+        s.text(746, y + 32, gloss, 15, MUTED, anchor="end")
+    s.rect(30, 570, 740, 52, fill=sa[1], stroke=sa[0], sw=2, rx=12)
+    s.text(400, 604, "फल: त्वचा आदि बाह्य + आभ्यन्तर अङ्ग-प्रत्यङ्ग — चक्षुषा दृष्ट", 22, sa[2], bold=True, anchor="middle")
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -663,6 +728,8 @@ FIGS = {
     "ks-05-pitta-gunas": ks05_pitta_gunas,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
+    "rs-01-shadanga": rs01_shadanga,
+    "rs-01-shava-samshodhana-flow": rs01_shava_samshodhana_flow,
 }
 
 

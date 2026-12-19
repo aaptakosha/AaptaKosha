@@ -22,7 +22,7 @@ These rules apply to **all** AaptaKosha content. New content follows them from 7
 5. **Core content**: derivation (निरुक्ति), sites, गुण, functions, types, वृद्धि and क्षय signs.
 6. **Infographics**: original diagrams (SVG on web, PNG on mobile).
 7. **Modern correlation**: in a labelled 🩺 box, kept separate from the classical text.
-8. **Exam section**: long and short questions, viva, MCQs with answers.
+8. **Exam practice (separate)**: long and short questions and viva in the note's `exam_md`; MCQs in a linked assessment set. Legacy `body_md` exam sections are dual-read until migrated.
 9. **Common mistakes**.
 
 ## 3. Shlokas in notes

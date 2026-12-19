@@ -1,7 +1,7 @@
 import { Stack, router, useLocalSearchParams } from "expo-router";
 import { useEffect, useState } from "react";
 import { View } from "react-native";
-import { noteExam, noteExamMcqs, type NoteExam, type PoolQuestion, type StudyNote } from "@aaptakosha/core";
+import { noteExam, noteExamMcqs, noteExamSource, questionPool, type NoteExam, type PoolQuestion, type StudyNote } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Markdown } from "../src/components/markdown";
 import { Quiz } from "../src/components/quiz";
@@ -9,7 +9,7 @@ import { Button, Card, Eyebrow, H1, H2, Loading, P, Screen } from "../src/compon
 import { titleOf } from "../src/links";
 import { useApp } from "../src/providers";
 
-type Loaded = { doc: StudyNote; exam: NoteExam };
+type Loaded = { doc: StudyNote; exam: NoteExam; assessmentQuestions?: PoolQuestion[] };
 
 /**
  * Exam practice taken from study notes: part "written" shows SAQ / LAQ / viva blocks,
@@ -25,8 +25,18 @@ export default function NoteExamScreen() {
   useEffect(() => {
     let alive = true;
     setDocs(null);
-    Promise.all(list.map((id) => content.get(id, "study_note"))).then(
-      (ds) => alive && setDocs(ds.map((doc) => ({ doc, exam: noteExam(doc.body_md) }))),
+    Promise.all(
+      list.map(async (id) => {
+        const doc = await content.get(id, "study_note");
+        const exam = noteExam(noteExamSource(doc));
+        const assessmentQuestions =
+          doc.exam_md && doc.related?.assessment
+            ? await content.get(doc.related.assessment, "assessment").then((a) => questionPool([a])).catch((): PoolQuestion[] => [])
+            : undefined;
+        return { doc, exam, assessmentQuestions };
+      }),
+    ).then(
+      (ds) => alive && setDocs(ds),
       () => alive && setDocs([]),
     );
     return () => {
@@ -41,15 +51,17 @@ export default function NoteExamScreen() {
   if (!docs) return <Loading />;
 
   if (mcq) {
-    const questions: PoolQuestion[] = docs.flatMap(({ doc, exam }) =>
-      noteExamMcqs(doc.content_id, exam).map((q) => ({ ...q, assessment_id: doc.content_id, subject_id: doc.subject_id ?? "" })),
+    const questions: PoolQuestion[] = docs.flatMap(({ doc, exam, assessmentQuestions }) =>
+      assessmentQuestions?.length
+        ? assessmentQuestions
+        : noteExamMcqs(doc.content_id, exam).map((q) => ({ ...q, assessment_id: doc.content_id, subject_id: doc.subject_id ?? "" })),
     );
-    const unparsed = docs.filter(({ doc, exam }) => exam.mcqBlocks.length && !noteExamMcqs(doc.content_id, exam).length);
+    const unparsed = docs.filter(({ doc, exam, assessmentQuestions }) => exam.mcqBlocks.length && !assessmentQuestions?.length && !noteExamMcqs(doc.content_id, exam).length);
     return (
       <Screen>
         <Stack.Screen options={{ title }} />
         <H1>{title}</H1>
-        <P muted small>{hi ? "अध्ययन नोट्स के परीक्षा खंड से।" : "From the exam section of the study notes."}</P>
+        <P muted small>{hi ? "परीक्षा अभ्यास।" : "Exam practice."}</P>
         {questions.length ? <Quiz questions={questions} mode="practice" subjectIds={[...new Set(docs.map((d) => d.doc.subject_id ?? ""))].filter(Boolean)} /> : null}
         {unparsed.map(({ doc, exam }) => (
           <Card key={doc.content_id}>

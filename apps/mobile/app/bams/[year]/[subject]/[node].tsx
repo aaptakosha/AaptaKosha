@@ -66,7 +66,7 @@ export default function ChapterScreen() {
       {res.written.length || res.noteMcqs.length ? (
         <Card>
           <H2>{hi ? "परीक्षा अभ्यास" : "Exam practice"}</H2>
-          {res.written.length ? <LinkRow href={{ pathname: "/note-exam", params: { ids: res.written.join(","), part: "written" } }} title={hi ? "लघु/दीर्घ प्रश्न · मौखिक" : "SAQ / LAQ · Viva"} subtitle={hi ? "नोट्स के परीक्षा खंड से" : "From the notes' exam section"} /> : null}
+          {res.written.length ? <LinkRow href={{ pathname: "/note-exam", params: { ids: res.written.join(","), part: "written" } }} title={hi ? "लघु/दीर्घ प्रश्न · मौखिक" : "SAQ / LAQ · Viva"} subtitle={hi ? "परीक्षा अभ्यास" : "Exam practice"} /> : null}
           {res.noteMcqs.length ? <LinkRow href={{ pathname: "/note-exam", params: { ids: res.noteMcqs.join(","), part: "mcq" } }} title={hi ? "MCQ अभ्यास" : "MCQ practice"} subtitle={mcqCount ? (hi ? `${mcqCount} प्रश्न` : `${mcqCount} questions`) : undefined} /> : null}
         </Card>
       ) : null}

@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { noteExamSummary, type NoteExamSummary } from "@aaptakosha/core";
+import { noteExamSource, noteExamSummary, type NoteExamSummary } from "@aaptakosha/core";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -15,9 +15,18 @@ export function buildNoteExams(): Record<string, NoteExamSummary> {
   const out: Record<string, NoteExamSummary> = {};
   for (const e of reg.entries) {
     if (e.kind !== "study_note") continue;
-    const doc = JSON.parse(readFileSync(join(root, "data", e.path), "utf8")) as { body_md?: string };
-    if (!doc.body_md) continue;
-    const s = noteExamSummary(e.content_id, doc.body_md);
+    const doc = JSON.parse(readFileSync(join(root, "data", e.path), "utf8")) as { body_md?: string; exam_md?: string; related?: { assessment?: string } };
+    const source = noteExamSource(doc);
+    if (!source) continue;
+    const s = noteExamSummary(e.content_id, source);
+    if (doc.exam_md && doc.related?.assessment) {
+      const entry = reg.entries.find((x) => x.content_id === doc.related?.assessment);
+      if (entry) {
+        const a = JSON.parse(readFileSync(join(root, "data", entry.path), "utf8")) as { questions?: unknown[] };
+        s.mcq = a.questions?.length ?? 0;
+        s.mcqBlocks = 0;
+      }
+    }
     if (s.written || s.mcq || s.mcqBlocks) out[e.content_id] = s;
   }
   return out;

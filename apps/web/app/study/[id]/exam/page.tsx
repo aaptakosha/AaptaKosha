@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { noteExam, noteExamMcqs, type PoolQuestion } from "@aaptakosha/core";
+import { noteExam, noteExamMcqs, noteExamSource, questionPool, type PoolQuestion } from "@aaptakosha/core";
 import { noteExams } from "@aaptakosha/content";
 import { Bi } from "@/components/bi";
 import { Markdown } from "@/components/markdown";
@@ -27,8 +27,12 @@ export default async function NoteExamPage({ params }: Params) {
   const { id } = await params;
   if (!noteExams[id] || content.entry(id)?.kind !== "study_note") notFound();
   const doc = await content.get(id, "study_note");
-  const exam = noteExam(doc.body_md);
-  const questions: PoolQuestion[] = noteExamMcqs(id, exam).map((q) => ({ ...q, assessment_id: id, subject_id: doc.subject_id ?? "" }));
+  const exam = noteExam(noteExamSource(doc));
+  let questions: PoolQuestion[] = noteExamMcqs(id, exam).map((q) => ({ ...q, assessment_id: id, subject_id: doc.subject_id ?? "" }));
+  if (doc.exam_md && doc.related?.assessment) {
+    const a = await content.get(doc.related.assessment, "assessment");
+    questions = questionPool([a]);
+  }
   return (
     <div className="reader stack">
       <p className="muted small"><Link href={`/study/${id}`}>← {titleOf(content.entry(id))}</Link></p>

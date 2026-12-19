@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { noteExam, noteExamMcqs, noteExamSummary } from "../src/note-exam";
+import { noteExam, noteExamMcqs, noteExamSource, noteExamSummary } from "../src/note-exam";
 
 const md = `# Title
 
@@ -44,5 +44,11 @@ describe("note exam section", () => {
     expect(qs[0]!.correct_option_ids).toEqual(["c"]);
     expect(qs[1]!.correct_option_ids).toEqual(["b"]);
     expect(noteExamSummary("note.x", md)).toEqual({ written: 3, mcq: 2, mcqBlocks: 1 });
+  });
+  it("reads written practice from a separate exam_md source", () => {
+    const examMd = "## Long answer — practice only\n\n- Define x.\n\n## Short answer (short notes)\n\n- y\n\n## Viva\n\n- z?\n";
+    expect(noteExamSource({ body_md: md, exam_md: examMd })).toBe(examMd);
+    expect(noteExamSource({ body_md: md })).toBe(md);
+    expect(noteExam(examMd).written.map((b) => b.heading)).toEqual(["Long answer — practice only", "Short answer (short notes)", "Viva"]);
   });
 });

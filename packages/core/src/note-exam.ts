@@ -3,7 +3,9 @@
  * headings, MCQ blocks). The chapter chips use it so SAQ/LAQ and Quiz open this material instead
  * of "Coming soon", and the MCQs written as
  *   **1.** Prompt: A. x · B. y · C. z · D. w — **Answer: C. z.**
- * become a playable quiz. Nothing here changes the note text.
+ * become a playable quiz. Nothing here changes the note text. Newer notes store this material
+ * in a separate `exam_md` field and pass that string here instead of `body_md`; their MCQs
+ * then come from the linked assessment set, not this parser.
  */
 import type { Question } from "./schema";
 
@@ -90,6 +92,11 @@ export function noteExamMcqs(contentId: string, exam: NoteExam): Question[] {
     }
   }
   return out;
+}
+
+/** The markdown exam material is read from: a note's separate exam_md when present, else its body_md (legacy notes). */
+export function noteExamSource(doc: { body_md?: string; exam_md?: string }): string {
+  return doc.exam_md ?? doc.body_md ?? "";
 }
 
 export type NoteExamSummary = { written: number; mcq: number; mcqBlocks: number };

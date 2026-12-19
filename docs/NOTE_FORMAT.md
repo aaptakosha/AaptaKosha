@@ -82,7 +82,7 @@ From CONTENT_RULES §2, written as `## ` sections (numbered), each ending with `
 5. **Core content** — derivation (निरुक्ति), sites, गुण, functions, types, वृद्धि and क्षय — one `## ` per topic, shlokas in boxes.
 6. **Infographics** placed where they explain the text (max ~3).
 7. **Modern correlation** in a `> [!CLINICAL]` box, separate from the classical text.
-8. **Exam section** — SAQ / LAQ (or "practice only" when NCISM sets none), viva, MCQs with answers (`> [!EXAM]`).
+8. **Exam practice (separate from the note body)** — SAQ / LAQ (or "practice only" when NCISM sets none) and viva live in the note's `exam_md` field; MCQs live in a linked assessment set (`related.assessment`). Legacy notes keep exam material in `body_md` until migrated — readers dual-read `exam_md ?? body_md`.
 9. **Common mistakes** (`> [!MISTAKE]`).
 10. **One-minute revision** — 6–9 numbered lines.
 11. **हिन्दी सार** — one Hindi paragraph.
