@@ -84,6 +84,32 @@ describe("BAMS tree", () => {
     const empty = chapterResources(subject.nodes[0]!.children![1]!, (id) => entries[id]);
     expect(empty.chips).toEqual({ notes: false, quiz: false, saq_laq: false, video: false });
   });
+  it("groups content_refs into primary and supporting notes, with primary winning duplicates", () => {
+    const node: CurriculumNode = {
+      node_id: "cx", node_type: "unit", code: "9", name: "X", status: "x",
+      content_refs: [
+        { id: "n1", role: "primary" },
+        { id: "q1", role: "primary" },
+        { id: "s1", role: "supporting" },
+      ],
+      children: [
+        { node_id: "cx1", node_type: "topic", code: "9.1", name: "Sub", status: "x", content_refs: [{ id: "n1", role: "supporting" }] },
+      ],
+    };
+    const sup: Record<string, RegistryEntry> = {
+      n2: { content_id: "n2", kind: "study_note", path: "n2", order: 2 },
+    };
+    const r = chapterResources(node, (id) => entries[id] ?? sup[id]);
+    expect(r.notes).toEqual(["n1"]);
+    expect(r.supportingNotes).toEqual([]);
+    expect(r.quizzes).toEqual(["q1"]);
+    expect(r.samhita).toEqual(["s1"]);
+    const node2: CurriculumNode = { ...node, children: undefined, content_refs: [{ id: "n2", role: "supporting" }, { id: "n1", role: "primary" }] };
+    const r2 = chapterResources(node2, (id) => entries[id] ?? sup[id]);
+    expect(r2.notes).toEqual(["n1"]);
+    expect(r2.supportingNotes).toEqual(["n2"]);
+    expect(r2.chips.notes).toBe(true);
+  });
   it("finds nested nodes", () => {
     expect(findNode(subject.nodes, "c1a")?.name).toBe("Sub");
     expect(findNode(subject.nodes, "nope")).toBeUndefined();

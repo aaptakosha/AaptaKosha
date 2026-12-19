@@ -15,7 +15,7 @@ export function subjectStats(curriculum: Curriculum, subjectId: string): { topic
     walkNodes(s.nodes, (n) => {
       if (n.node_type !== "paper") {
         topics++;
-        if (n.content_ids?.length) linked++;
+        if (n.content_ids?.length || n.content_refs?.length) linked++;
       }
     });
   return { topics, linked };
@@ -32,6 +32,7 @@ export function findSubject(curricula: readonly Curriculum[], subjectId: string)
 /** All content_ids linked anywhere in a curriculum (used by the validator). */
 export function linkedContentIds(curriculum: Curriculum): string[] {
   const ids: string[] = [];
-  for (const s of curriculum.subjects) walkNodes(s.nodes, (n) => ids.push(...(n.content_ids ?? [])));
+  for (const s of curriculum.subjects)
+    walkNodes(s.nodes, (n) => ids.push(...(n.content_ids ?? []), ...(n.content_refs ?? []).map((r) => r.id)));
   return ids;
 }

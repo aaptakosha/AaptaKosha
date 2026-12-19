@@ -93,8 +93,10 @@ export const CHIP_LABELS: Record<ChipKind, Bi> = {
 };
 
 export type ChapterResources = {
-  /** study notes, modules and NCISM chapter guides */
+  /** primary study notes, modules and NCISM chapter guides (legacy content_ids count as primary) */
   notes: string[];
+  /** study notes explicitly linked as supporting/related reading for this node (content_refs role "supporting") */
+  supportingNotes: string[];
   /** Samhita chapters (readable in the reader) */
   samhita: string[];
   /** chapter tests */
@@ -112,20 +114,37 @@ export type NoteExamIndex = Record<string, { written: number; mcq: number; mcqBl
 
 /** Content linked from a syllabus node and all of its children, grouped by what the chip opens. */
 export function chapterResources(node: CurriculumNode, entry: (id: string) => RegistryEntry | undefined, exams: NoteExamIndex = {}): ChapterResources {
-  const seen = new Set<string>();
+  const seenPrimary = new Set<string>();
+  const seenSupporting = new Set<string>();
   const notes: string[] = [];
+  const supportingNotes: string[] = [];
   const samhita: string[] = [];
   const quizzes: string[] = [];
-  const walk = (n: CurriculumNode) => {
-    for (const id of n.content_ids ?? []) {
-      if (seen.has(id)) continue;
-      seen.add(id);
-      const e = entry(id);
-      if (!e) continue;
-      if (e.kind === "study_note" || e.kind === "study_module" || e.kind === "curriculum_chapter") notes.push(id);
-      else if (e.kind === "samhita_chapter") samhita.push(id);
-      else if (e.kind === "assessment") quizzes.push(id);
+  const add = (id: string, role: "primary" | "supporting") => {
+    const e = entry(id);
+    if (!e) return;
+    const noteLike = e.kind === "study_note" || e.kind === "study_module" || e.kind === "curriculum_chapter";
+    if (noteLike && role === "supporting") {
+      if (seenPrimary.has(id) || seenSupporting.has(id)) return;
+      seenSupporting.add(id);
+      supportingNotes.push(id);
+      return;
     }
+    if (seenPrimary.has(id)) return;
+    // A primary link wins over an earlier supporting link to the same note.
+    if (seenSupporting.delete(id)) {
+      const i = supportingNotes.indexOf(id);
+      if (i >= 0) supportingNotes.splice(i, 1);
+    }
+    seenPrimary.add(id);
+    if (noteLike) notes.push(id);
+    else if (e.kind === "samhita_chapter") samhita.push(id);
+    else if (e.kind === "assessment") quizzes.push(id);
+  };
+  const walk = (n: CurriculumNode) => {
+    // content_refs is authoritative when present; legacy content_ids are primary links.
+    const refs = n.content_refs ?? (n.content_ids ?? []).map((id) => ({ id, role: "primary" as const }));
+    for (const r of refs) add(r.id, r.role);
     for (const c of n.children ?? []) walk(c);
   };
   walk(node);
@@ -133,11 +152,12 @@ export function chapterResources(node: CurriculumNode, entry: (id: string) => Re
   const noteMcqs = notes.filter((id) => (exams[id]?.mcq ?? 0) + (exams[id]?.mcqBlocks ?? 0) > 0);
   return {
     notes,
+    supportingNotes,
     samhita,
     quizzes,
     written,
     noteMcqs,
-    chips: { notes: notes.length + samhita.length > 0, quiz: quizzes.length + noteMcqs.length > 0, saq_laq: written.length > 0, video: false },
+    chips: { notes: notes.length + supportingNotes.length + samhita.length > 0, quiz: quizzes.length + noteMcqs.length > 0, saq_laq: written.length > 0, video: false },
   };
 }
 

@@ -30,7 +30,7 @@ export default function SubjectScreen() {
   const y = BAMS_YEARS.find((x) => String(x.year) === year);
   const { sa: name, en: other } = titlePair(locale, s.subject.name_hi, s.subject.name_en);
   const notes = notesBySubject.find((g) => g.subject === s.subject.subject_id)?.items ?? [];
-  const mapped = new Set(s.papers.flatMap((p) => p.units.flatMap((u) => chapterResources(u.node, entry).notes)));
+  const mapped = new Set(s.papers.flatMap((p) => p.units.flatMap((u) => { const r = chapterResources(u.node, entry); return [...r.notes, ...(r.supportingNotes ?? [])]; })));
   const unmapped = notes.filter((e) => !mapped.has(e.content_id));
   const cover = [locale === "hi" ? `${s.papers.length} प्रश्नपत्र` : `${s.papers.length} papers`, locale === "hi" ? `${s.liveUnits}/${s.units} इकाइयाँ` : `${s.liveUnits}/${s.units} units`];
   if (s.mcq) cover.push(`MCQ ${s.mcq}`);

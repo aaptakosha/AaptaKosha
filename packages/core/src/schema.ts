@@ -222,6 +222,8 @@ export type CurriculumChapter = z.infer<typeof CurriculumChapter>;
 
 // ---------------------------------------------------------- curriculum tree
 
+export type ContentRef = { id: string; role: "primary" | "supporting" };
+
 export type CurriculumNode = {
   node_id: string;
   node_type: string;
@@ -234,6 +236,7 @@ export type CurriculumNode = {
   status: string;
   source_locator?: string;
   content_ids?: string[];
+  content_refs?: ContentRef[];
   children?: CurriculumNode[];
 };
 
@@ -250,6 +253,7 @@ export const CurriculumNode: z.ZodType<CurriculumNode> = z.lazy(() =>
     status: Str,
     source_locator: Str.optional(),
     content_ids: z.array(ContentId).optional(),
+    content_refs: z.array(z.strictObject({ id: ContentId, role: z.enum(["primary", "supporting"]) })).optional(),
     children: z.array(CurriculumNode).optional(),
   }),
 );

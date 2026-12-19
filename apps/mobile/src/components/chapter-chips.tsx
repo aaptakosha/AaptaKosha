@@ -25,7 +25,7 @@ export function ChapterChips({ res, openChapter }: { res: ChapterResources; open
   // Quiz: one chapter test opens it; otherwise MCQs from the notes' exam sections open as a quiz.
   const quizTargets: Href[] = res.quizzes.length === 1 && !res.noteMcqs.length ? hrefs(res.quizzes) : res.noteMcqs.length ? exam(res.noteMcqs, "mcq") : hrefs(res.quizzes);
   const targets: Record<ChipKind, Href[]> = {
-    notes: hrefs([...res.notes, ...res.samhita]),
+    notes: hrefs([...res.notes, ...(res.supportingNotes ?? []), ...res.samhita]),
     quiz: quizTargets,
     saq_laq: exam(res.written, "written"),
     video: [],
