@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "content_id": "rs.peshi-sharira.set-1",
+  "kind": "assessment",
+  "title_hi": "रचना शारीर — पेशी शारीर परीक्षा सेट 1 (Paper I इकाई 7; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-RS",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-RS"
+  ],
+  "questions": [
+    {
+      "question_id": "rs.peshi-sharira.set-1.q01",
+      "prompt_hi": "पेशी-विभाग किसके द्वारा होता है (सुश्रुत)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मेद-स्नेह द्वारा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कफ-पक्व द्वारा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रक्त-ऊष्मा मात्र द्वारा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ऊष्मा-युक्त वायु द्वारा"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "ऊष्मणा युक्तो वायुः … पेशीर्विभजते — सु. शा. ४/२८–२९।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q02",
+      "prompt_hi": "सुश्रुत के अनुसार पेशियों की कुल संख्या कितनी है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "४००"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "९००"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "५००"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "७००"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "पञ्च पेशीशतानि भवन्ति — सु. शा. ५/३७।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q03",
+      "prompt_hi": "चरक के अनुसार पेशियों की संख्या कितनी है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "५००"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "९००"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "३६०"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "४००"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "चत्वारि पेशीशतानि — च. शा. ७/१४।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q04",
+      "prompt_hi": "सुश्रुत-वितरण में चार शाखाओं की पेशियाँ कितनी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१००"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "४००"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "६६"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "५००"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "चत्वारि शतानि शाखासु — सु. शा. ५/३७ (प्रत्येक शाखा 100)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q05",
+      "prompt_hi": "कोष्ठ में सुश्रुत-कथित पेशियों की संख्या कितनी है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "६६"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "३४"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१००"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "४००"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "कोष्ठे षट्षष्टिः — सु. शा. ५/३७।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q06",
+      "prompt_hi": "500 (सुश्रुत) और 400 (चरक) चाहें — उत्तर में अंतर को कैसे लिखना उचित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "एक संख्या को गलत कहकर केवल दूसरी लिखें"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों को जोड़कर 900 लिखें"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आधुनिक 600+ को शास्त्रीय संख्या कहें"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गणना-पद्धति/समूहीकरण का अंतर बताकर दोनों संख्याएँ लिखें"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "संख्याएँ स्रोत-सहित लिखनी चाहिए; अंतर को disputed/गणना-भेद के रूप में दर्शाना सुरक्षित है (सु. शा. ५/३७; च. शा. ७/१४)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q07",
+      "prompt_hi": "स्त्रियों में कितनी पेशियाँ अधिक मानी गई हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१० अधिक"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "२० अधिक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "३४ अधिक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "५० अधिक"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "स्त्रीणां तु विंशतिरधिका — सु. शा. ५/३९।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q08",
+      "prompt_hi": "20 extra पेशियों का वितरण कौन सा योग सही देता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्तन 10 + अपत्यपथ 4 + गर्भच्छिद्र 3 + शुक्रार्तवप्रवेशिनी 3"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्तन 20 + अपत्यपथ 0 + गर्भच्छिद्र 0 + शुक्रार्तवप्रवेशिनी 0 — सब अतिरिक्त एक ही स्थान में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्तन 5 + अपत्यपथ 5 + गर्भच्छिद्र 5 + प्रवेशिनी 5"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्तन 10 + अपत्यपथ 10 + शेष 0"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "वितरण-योग 10+4+3+3 = 20 है — सु. शा. ५/३९ का प्रसंग।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q09",
+      "prompt_hi": "अपत्यपथ की अतिरिक्त पेशियाँ कितनी बताई गई हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "२"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "३"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "४"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१०"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "अपत्यपथे चतस्रः — सु. शा. ५/३९ (दो भीतर, दो बाहर द्वार पर)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q10",
+      "prompt_hi": "गर्भच्छिद्र के चारों ओर कितनी पेशियाँ कही गई हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "३"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "४"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "२"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१०"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "गर्भच्छिद्र-पर्यन्त त्रिसंख्यक प्रसंग — सु. शा. ५/३९ का वितरण।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q11",
+      "prompt_hi": "शुक्र और आर्तव को भीतर ले जाने वाली पेशियाँ कितनी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "२"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "४"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१०"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "३"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "शुक्रार्तवप्रवेशिनी त्रिसंख्यक मानी गई हैं — सु. शा. ५/३९ प्रसंग।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q12",
+      "prompt_hi": "यदि कोई लिखे “स्त्रियों की 20 पेशियाँ स्तनों में होती हैं”, तो सुधार क्या होगा?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्तनों में कुल 10 हैं; शेष 10 जनन-मार्ग प्रसंग में हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कथन पूरी तरह सही है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्तनों में 20 और अपत्यपथ में 20 अतिरिक्त हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरक के अनुसार स्तन-पेशियाँ 40 हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "10 स्तन (प्रत्येक में 5) + 10 अन्य वितरण = 20 — सु. शा. ५/३९।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q13",
+      "prompt_hi": "स्वरूप-युग्म “बहल / पेलव” का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बड़ा / छोटा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चौड़ा / गोल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मोटा / पतला"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चिकना / खुरदुरा"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "बहलपेलवस्थूलाणु… — सु. शा. ५/४०।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q14",
+      "prompt_hi": "स्थूल / अणु युग्म पेशी के किस पहलू को दर्शाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बड़ा / छोटा आकार"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मोटा / पतला"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "लंबा / छोटा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्थिर / मृदु"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "स्थूलाणु क्रम — सु. शा. ५/४०।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q15",
+      "prompt_hi": "पृथु / वृत्त युग्म किसे दर्शाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मोटा / पतला"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चौड़ा / गोल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "बड़ा / छोटा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चिकना / खुरदुरा"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "पृथुवृत्त — सु. शा. ५/४० (स्वरूप-युग्म)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q16",
+      "prompt_hi": "स्वरूप-तालिका में “स्थिर” पेशी का आधुनिक उदाहरण कौन सा संपादकीय उदाहरण दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Masseter"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Platysma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sartorius"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Facial muscles"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "स्थिर/मृदु संपादकीय उदाहरण masseter/facial muscles हैं — सु. शा. ५/४० के युग्मों का आधुनिक चित्रण।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q17",
+      "prompt_hi": "सुश्रुत के अनुसार पेशियाँ किन्हें ढकती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल त्वचा और केश को"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सन्धि, अस्थि, सिरा और स्नायु को"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल मज्जा और मेद को"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल शुक्र और आर्तव को"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सन्ध्यस्थिसिरास्नायुप्रच्छादकाः — सु. शा. ५/४०।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q18",
+      "prompt_hi": "पेशियों से ढकी होने के कारण सिरा-स्नायु-अस्थि-पर्व और सन्धियाँ कैसे रहती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बलवान् रहती हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दुर्बल रहती हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शिथिल रहती हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "विवर्ण रहती हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "पेशीभिः संवृतान्यत्र बलवन्ति भवन्त्यतः — सु. शा. ५/३८।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q19",
+      "prompt_hi": "स्त्री-पुरुष पेशी-प्रसंग में “फल” को घेरने का अर्थ किस श्लोक-भाव से जुड़ता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्तनों में ही फल का निर्माण होता है, अपत्यपथ की पेशियाँ गिनी ही नहीं गई हैं और गर्भाशय का पेशियों से कोई संबंध नहीं बताया गया है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पुरुष की लिङ्ग-वृषण-संबंधी पेशियाँ स्त्री में अन्तर्गत फल को आवृत करती हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अपत्यपथ में पेशियाँ नहीं होतीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गर्भाशय पेशियों से बाहर रहता है"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "पुंसां पेश्यः … स्त्रीणामावृत्य तिष्ठन्ति फलमन्तर्गतं हि ताः — सु. शा. ५/४१।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q20",
+      "prompt_hi": "आधुनिक वर्गीकरण में skeletal muscle का लक्षण कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अरेखित, अनैच्छिक चिकनी पेशी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल हृदय में पाई जाने वाली रेखित पेशी"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "तंतु-रहित संयोजी ऊतक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रेखित, ऐच्छिक, बहु-केन्द्रकीय तंतु"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Three muscle types: skeletal/smooth/cardiac (आधुनिक पाठ-सामग्री)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q21",
+      "prompt_hi": "Multipennate architecture का उदाहरण कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sartorius"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Deltoid (मध्य भाग)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Biceps brachii"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Orbicularis oris"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Deltoid middle part is multipennate (आधुनिक myology)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q22",
+      "prompt_hi": "Pennate और parallel fibre architecture का कार्य-भेद क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Pennate अधिक परास देती है; parallel अधिक बल देती है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों का कार्य-भेद नहीं होता"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Pennate केवल हृदय में होती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Pennate अधिक बल देती है; parallel अधिक गति-परास देती है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Pennate stronger; parallel larger range (आधुनिक correlation)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q23",
+      "prompt_hi": "Skeletal muscle में origin सामान्यतः कैसा होता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सामान्यतः दूरस्थ और अधिक गतिशील"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हमेशा त्वचा से जुड़ा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सामान्यतः समीपस्थ और अपेक्षाकृत स्थिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हमेशा अस्थि-मज्जा से जुड़ा"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Origin usually proximal/fixed; insertion usually distal/mobile (आधुनिक myology)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q24",
+      "prompt_hi": "भुजङ्गासन में कौन सी पेशी-स्थिति सही बताई गई है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Rectus abdominis संकुचित; erector spinae stretched — दोनों दिशाएँ एक साथ उलट दी गई हैं, कोई खिंचाव नहीं है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Erector spinae/back extensors संकुचित; rectus abdominis stretched"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Hamstrings संकुचित; quadriceps stretched"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Iliopsoas संकुचित; gluteus maximus stretched"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "भुजङ्गासन प्रसंग (आधुनिक correlation) — erectors contract, abdominals stretch।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q25",
+      "prompt_hi": "शरीर की सबसे छोटी skeletal muscle (textbook record) कौन सी मानी जाती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sartorius"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Gluteus maximus"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Stapedius"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Latissimus dorsi"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Records: smallest stapedius; longest sartorius; largest gluteus maximus (आधुनिक पाठ-सामग्री)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.set-1.q26",
+      "prompt_hi": "Circulatory/visceral smooth muscle का उदाहरण-क्षेत्र कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल कंकाल-अस्थियों से जुड़ी पेशियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल हृदय-पेशी के intercalated discs"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आन्तरिक अंग और रक्त-वाहिनियों की भित्तियाँ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल त्वचा की arrector pili"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Smooth muscle is non-striated/involuntary in viscera and vessels (आधुनिक classification)।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    }
+  ]
+}

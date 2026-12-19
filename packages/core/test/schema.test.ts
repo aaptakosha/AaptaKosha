@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { Assessment, DravyaSet, dravyaCards, isPyqEntry } from "../src";
+import { Assessment, DravyaSet, StudyNote, dravyaCards, isPyqEntry } from "../src";
 
 const pyq = {
   schema_version: 1,
@@ -25,6 +25,22 @@ const pyq = {
     },
   ],
 };
+
+describe("study note schema (exam_md)", () => {
+  it("accepts a separate exam_md written-practice field", () => {
+    expect(
+      StudyNote.safeParse({
+        schema_version: 1,
+        content_id: "note.rs.01-shariropakramaniya",
+        kind: "study_note",
+        title: "T",
+        body_md: "B",
+        exam_md: "## Viva\n\n- q?",
+        related: { assessment: "rs.shariropakramaniya.set-1" },
+      }).success,
+    ).toBe(true);
+  });
+});
 
 describe("assessment schema (PYQ)", () => {
   it("accepts sources, provenance_note and question tags", () => {

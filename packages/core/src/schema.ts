@@ -399,6 +399,8 @@ export const StudyNote = z.strictObject({
   subject_id: Str.optional(),
   title: Str,
   body_md: Str,
+  /** Written exam practice (SAQ/LAQ/viva) stored separately from the note body. Readers fall back to body_md for unmigrated notes; MCQs live in the linked assessment set (related.assessment). */
+  exam_md: Str.optional(),
   legacy_path: Str.optional(),
   /** Linked content shown as buttons under the note: samhita (chapter), assessment (practice set). */
   related: z.record(z.string(), ContentId).optional(),
