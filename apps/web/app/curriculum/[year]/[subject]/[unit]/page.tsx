@@ -124,6 +124,12 @@ export default async function UnitHub({ params }: Params) {
               </ul>
             </>
           )}
+          {unit.node.children?.length ? (
+            <>
+              <p><strong><Bi en="Syllabus topics" hi="पाठ्यक्रम विषय" /></strong></p>
+              <Topics nodes={unit.node.children} />
+            </>
+          ) : null}
           {overviewNoteId && (
             <p className="muted small">
               <Link href={`/study/${overviewNoteId}`} prefetch={false}>
@@ -133,11 +139,13 @@ export default async function UnitHub({ params }: Params) {
           )}
         </section>
       )}
-      <section className="card">
-        <h3 className="section-title"><Bi en="Syllabus" hi="पाठ्यक्रम" /></h3>
-        <p className="muted small"><span className="code">{paper.code}.{unit.node.code}</span> {unit.node.name}</p>
-        {unit.node.children?.length ? <Topics nodes={unit.node.children} /> : <p className="muted small"><Bi en="No sub-topics listed." hi="उप-विषय सूचीबद्ध नहीं।" /></p>}
-      </section>
+      {!overview && (
+        <section className="card">
+          <h3 className="section-title"><Bi en="Syllabus" hi="पाठ्यक्रम" /></h3>
+          <p className="muted small"><span className="code">{paper.code}.{unit.node.code}</span> {unit.node.name}</p>
+          {unit.node.children?.length ? <Topics nodes={unit.node.children} /> : <p className="muted small"><Bi en="No sub-topics listed." hi="उप-विषय सूचीबद्ध नहीं।" /></p>}
+        </section>
+      )}
     </div>
   );
 

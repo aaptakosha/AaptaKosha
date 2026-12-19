@@ -171,6 +171,22 @@ describe("unitOverview", () => {
     expect(o?.objectives).toEqual(["Place भेल.", "Describe the plan."]);
   });
 
+  it("parses level-2 headings by scan: extra spaces/tabs, CR line endings, and level-3 ignored", () => {
+    const body = [
+      "# T", "",
+      "##    1. At a glance", "",
+      "Spaced heading fact.", "",
+      "##\t2. Learning objectives", "", "- Objective one.", "",
+      "### Not a level-2 section", "", "Trailing prose under a level-3 heading.", "",
+    ].join("\r\n");
+    const o = unitOverview(body);
+    expect(o?.summary).toEqual(["Spaced heading fact."]);
+    // Level-3 is not a level-2 heading: trailing prose stays in the same
+    // section and is not collected as an objective bullet.
+    expect(o?.objectives).toEqual(["Objective one."]);
+    expect(unitOverview("##" + " ".repeat(5000))).toBeUndefined();
+  });
+
   it("falls back to opening prose / first section, and returns undefined when nothing usable exists", () => {
     expect(unitOverview(undefined)).toBeUndefined();
     expect(unitOverview("# Only a title\n\n> [!SHLOKA] x\n> verse")).toBeUndefined();

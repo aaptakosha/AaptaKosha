@@ -169,10 +169,12 @@ type OverviewSection = { heading: string; lines: string[] };
 
 function overviewSections(bodyMd: string): OverviewSection[] {
   const sections: OverviewSection[] = [{ heading: "", lines: [] }];
-  for (const line of bodyMd.split(/\r?\n/)) {
-    const m = /^##\s+(.*)$/.exec(line);
-    if (m) sections.push({ heading: (m[1] ?? "").trim(), lines: [] });
-    else (sections[sections.length - 1] as OverviewSection).lines.push(line);
+  for (const line of bodyMd.split("\n")) {
+    // Level-2 heading by line scan (not a regex): starts with "## " or "##\t".
+    // A plain prefix check cannot backtrack on runs of spaces after "##".
+    const isH2 = line.startsWith("## ") || line.startsWith("##\t");
+    if (isH2) sections.push({ heading: line.slice(3).trim(), lines: [] });
+    else (sections[sections.length - 1] as OverviewSection).lines.push(line.endsWith("\r") ? line.slice(0, -1) : line);
   }
   return sections;
 }
