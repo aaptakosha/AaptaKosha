@@ -714,6 +714,89 @@ def rs01_shava_samshodhana_flow():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 02-05 (Batch A schematics)
+def rs02_paribhasha_numbers():
+    """Draft schematic (faculty check): seven paribhasha counts (note.rs.02, सु. शा. ५/६)."""
+    items = [("कण्डरा", "16"), ("जाल", "16"), ("कूर्च", "6"), ("रज्जु", "4"),
+             ("सेवनी", "7"), ("सङ्घात", "14"), ("सीमन्त", "14")]
+    cols = [P["purple"], P["teal"], P["saffron"], P["green"], P["blue"], P["purple"], P["saffron"]]
+    s = Svg(800, 520, "परिभाषा शारीर — संख्या schematic (draft)",
+            "Seven tiles with Sushruta counts: kandara 16, jala 16, kurcha 6, rajju 4, sevani 7, sanghata 14, simanta 14.")
+    s.header("परिभाषा — संख्या स्मरण", "सु. शा. ५/६ · 16-16-6-4-7-14-14")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    # first row 4 tiles, second row 3 tiles centred
+    positions = [(40, 150), (220, 150), (400, 150), (580, 150), (130, 320), (310, 320), (490, 320)]
+    for (term, num), (x, y), c in zip(items, positions, cols):
+        s.rect(x, y, 160, 140, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 80, y + 52, term, 30, c[2], bold=True, anchor="middle", maxw=140)
+        s.text(x + 80, y + 108, num, 44, INK, bold=True, anchor="middle")
+    s.text(400, 500, "सूत्र: 16 - 16 - 6 - 4 - 7 - 14 - 14", 20, MUTED, anchor="middle")
+    return s
+
+
+def rs03_garbha_months():
+    """Draft schematic (faculty check): Sushruta month sequence (note.rs.03, सु. शा. ३/१८, ३०)."""
+    steps = [("कलल", "1st month"), ("घन", "2nd month — solid mass"), ("पाँच पिण्डक", "3rd — buds"),
+             ("दौहृद", "4th month"), ("मन", "5th — more awake"), ("बुद्धि", "6th month"),
+             ("अङ्ग स्पष्टतर", "7th — parts clearer"), ("ओज अस्थिर", "8th — ojas unstable")]
+    s = Svg(800, 760, "गर्भ — मासानुमासिक वृद्धि schematic (draft)",
+            "Sushruta month sequence boxes: kalala, ghana, five pindaka, dauhrida, mana, buddhi, clearer parts, unstable ojas.")
+    s.header("गर्भवृद्धि — मासक्रम", "सुश्रुत - सु. शा. ३/१८, ३० (schematic boxes)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    sa, te = P["saffron"], P["teal"]
+    for i, (title, sub) in enumerate(steps):
+        y = 140 + i * 72
+        if i != 7:
+            s.line(68, y + 26, 68, y + 72, LINE, 5)
+        s.circle(68, y + 26, 24, fill=sa[0])
+        s.text(68, y + 34, "१२३४५६७८"[i], 24, "#fff", bold=True, anchor="middle")
+        s.rect(116, y, 644, 58, fill=te[1], stroke=te[0], sw=2, rx=12)
+        s.text(138, y + 38, title, 26, te[2], bold=True, maxw=280)
+        s.text(740, y + 38, sub, 18, MUTED, anchor="end", maxw=360)
+    return s
+
+
+def rs04_asthi_distribution():
+    """Draft schematic (faculty check): Sushruta distribution of 300 (note.rs.04, सु. शा. ५/१८-१९)."""
+    s = Svg(800, 590, "अस्थि — सुश्रुत वितरण schematic (draft)",
+            "Sushruta distribution blocks: limbs 120, trunk 117, above clavicle 63, total 300.")
+    s.header("अस्थि-वितरण — 300", "सुश्रुत - सु. शा. ५/१८-१९ (blocks, not a skeleton)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    rows = [("शाखा", "120", "30 × 4", P["teal"], 460), ("कोष्ठ", "117", "trunk", P["saffron"], 448),
+            ("ऊर्ध्वजत्रु", "63", "above clavicle", P["purple"], 242)]
+    y = 170
+    for label, num, sub, c, w in rows:
+        s.rect(40, y, w, 72, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(62, y + 46, label, 28, c[2], bold=True, maxw=160)
+        s.text(62 + w - 34, y + 46, num, 32, INK, bold=True, anchor="end")
+        s.text(62, y + 96, sub, 17, MUTED, maxw=300)
+        y += 104
+    s.rect(40, y + 6, 720, 54, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 42, "120 + 117 + 63 = 300", 26, INK, bold=True, anchor="middle")
+    return s
+
+
+def rs05_sandhi_eight():
+    """Draft schematic (faculty check): eight sandhi shape-type names (note.rs.05, सु. शा. ५/२७)."""
+    names = ["कोर", "उलूखल", "सामुद्ग", "प्रतर", "तुन्नसेवनी", "वायसतुण्ड", "मण्डल", "शङ्खावर्त"]
+    cols = [P["purple"], P["teal"], P["saffron"], P["green"], P["blue"], P["purple"], P["teal"], P["saffron"]]
+    s = Svg(800, 520, "सन्धि — आठ आकृति-भेद schematic (draft)",
+            "Eight name tiles for Sushruta's eight joint shape types; names only, not joint drawings.")
+    s.header("सन्धि — आठ आकृति-भेद", "सु. शा. ५/२७ · नाम ही आकृति बताते हैं")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    for i, (name, c) in enumerate(zip(names, cols)):
+        col = i % 4
+        row = i // 4
+        x = 40 + col * 185
+        y = 160 + row * 150
+        s.rect(x, y, 165, 120, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 82, y + 56, name, 25, c[2], bold=True, anchor="middle", maxw=145)
+        s.text(x + 82, y + 92, str(i + 1), 20, MUTED, anchor="middle")
+    s.text(400, 500, "कोर - उलूखल - सामुद्ग - प्रतर - तुन्नसेवनी - वायसतुण्ड - मण्डल - शङ्खावर्त", 18, MUTED, anchor="middle", maxw=720)
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -730,6 +813,10 @@ FIGS = {
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
     "rs-01-shava-samshodhana-flow": rs01_shava_samshodhana_flow,
+    "rs-02-paribhasha-numbers": rs02_paribhasha_numbers,
+    "rs-03-garbha-months": rs03_garbha_months,
+    "rs-04-asthi-distribution": rs04_asthi_distribution,
+    "rs-05-sandhi-eight": rs05_sandhi_eight,
 }
 
 
