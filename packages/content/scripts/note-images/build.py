@@ -894,6 +894,100 @@ def rs10_pramana_anjali():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 11-14 (Batch C schematics)
+def rs11_ashaya_seven():
+    """Draft schematic (faculty check): seven ashaya tiles plus garbhashaya (note.rs.11, सु. शा. ५/८)."""
+    names = [("वाताशय", P["blue"]), ("पित्ताशय", P["red"]), ("श्लेष्माशय", P["teal"]),
+             ("रक्ताशय", P["purple"]), ("आमाशय", P["saffron"]), ("पक्वाशय", P["green"]),
+             ("मूत्राशय", P["blue"])]
+    s = Svg(800, 580, "कोष्ठ और आशय — गणना schematic (draft)",
+            "Seven ashaya name tiles, Charaka 15 koshthanga note, and garbhashaya as the eighth in women.")
+    s.header("कोष्ठ और आशय — गणना", "सुश्रुत 7 आशय - चरक 15 कोष्ठाङ्ग")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    for i, (name, c) in enumerate(names):
+        col = i % 4
+        row = i // 4
+        x = 40 + col * 185
+        y = 150 + row * 140
+        s.rect(x, y, 165, 110, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 82, y + 52, name, 26, c[2], bold=True, anchor="middle", maxw=150)
+        s.text(x + 82, y + 86, str(i + 1), 19, MUTED, anchor="middle")
+    s.rect(40, 438, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, 474, "गर्भाशय: 8वां, स्त्रियों में — पित्ताशय और पक्वाशय के बीच", 22, INK, bold=True, anchor="middle", maxw=700)
+    s.text(400, 540, "वाग्भट क्रम: रक्त, कफ, आम, पित्त, पक्व, वायु, मूत्र", 19, MUTED, anchor="middle", maxw=720)
+    return s
+
+
+def rs12_sira_700():
+    """Draft schematic (faculty check): sira 700 distribution (note.rs.12, सु. शा. ७/२०-२१)."""
+    s = Svg(800, 690, "सिरा — 700 वितरण schematic (draft)",
+            "Sushruta distribution blocks: limbs 400, trunk 136, above clavicle 164, total 700; 40 root sira, 98 avedhya.")
+    s.header("सिरा-वितरण — 700", "सुश्रुत, सु. शा. ७/२०-२१ (blocks, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    rows = [("शाखा", "400", "limbs", P["teal"], 560), ("कोष्ठ", "136", "trunk", P["saffron"], 230),
+            ("ऊर्ध्वजत्रु", "164", "above clavicle", P["purple"], 270)]
+    y = 165
+    for label, num, sub, c, w in rows:
+        s.rect(40, y, w, 66, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(62, y + 43, label, 27, c[2], bold=True, maxw=180)
+        s.text(62 + w - 26, y + 45, num, 30, INK, bold=True, anchor="end")
+        s.text(62, y + 92, sub, 17, MUTED, maxw=620)
+        y += 112
+    s.rect(40, y + 4, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 42, "400 + 136 + 164 = 700", 27, INK, bold=True, anchor="middle")
+    s.rect(40, y + 76, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 112, "मूल 40 (प्रत्येक दोष 10) — अवेध्य 98 (16 + 32 + 50)", 22, INK, bold=True, anchor="middle", maxw=700)
+    return s
+
+
+def rs13_dhamani_24():
+    """Draft schematic (faculty check): dhamani 24 in three directions (note.rs.13, सु. शा. ९/४)."""
+    s = Svg(800, 620, "धमनी — 24 और तीन दिशाएँ schematic (draft)",
+            "Three direction blocks from the nabhi: upgoing 10, downgoing 10, transverse 4, total 24.")
+    s.header("धमनी — 24, तीन दिशाएँ", "सुश्रुत, सु. शा. ९/४ (blocks, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    chips = [("ऊर्ध्वगामी", "10", "ऊपर की ओर", P["teal"]), ("अधोगामी", "10", "नीचे की ओर", P["saffron"]),
+             ("तिर्यग्गामी", "4", "तिरछी दिशा में", P["purple"])]
+    for i, (name, num, sub, c) in enumerate(chips):
+        x = 40 + i * 248
+        s.rect(x, 145, 224, 128, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 112, 186, name, 26, c[2], bold=True, anchor="middle", maxw=205)
+        s.text(x + 112, 230, num, 38, INK, bold=True, anchor="middle")
+        s.text(x + 112, 260, sub, 17, MUTED, anchor="middle")
+    s.rect(40, 300, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, 337, "कुल 24 — नाभि से उत्पन्न", 26, INK, bold=True, anchor="middle")
+    rows = [("ऊर्ध्वगा-अधोगा", "हृदय या पित्ताशय में 30 शाखाएँ", P["blue"]),
+            ("तिर्यग्गा", "रोमकूप-मुख: स्वेद बाहर, अभ्यङ्ग भीतर", P["green"])]
+    y = 385
+    for label, sub, c in rows:
+        s.rect(40, y, 720, 86, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(62, y + 38, label, 25, c[2], bold=True, maxw=300)
+        s.text(62, y + 64, sub, 19, INK, maxw=680)
+        y += 104
+    return s
+
+
+def rs14_srotas_13():
+    """Draft schematic (faculty check): Charaka 13 srotas groups (note.rs.14, च. वि. ५/७-८)."""
+    s = Svg(800, 650, "स्रोतस् — 13 समूह schematic (draft)",
+            "Charaka 13 srotas in three groups: intake 3, dhatu 7, mala 3; Sushruta 11 pairs of yogavaha.")
+    s.header("स्रोतस् — 13 समूह", "चरक, च. वि. ५/७-८ (tiles, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    groups = [("प्रवेश (3)", "प्राण, उदक, अन्न", P["teal"]),
+              ("धातु (7)", "रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र", P["saffron"]),
+              ("मल (3)", "मूत्र, पुरीष, स्वेद", P["purple"])]
+    y = 150
+    for label, names, c in groups:
+        s.rect(40, y, 720, 104, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(62, y + 44, label, 27, c[2], bold=True, maxw=260)
+        s.text(62, y + 82, names, 22, INK, maxw=680)
+        y += 128
+    s.rect(40, y + 6, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 42, "चरक 13 — सुश्रुत 11 युग्म योगवाह", 25, INK, bold=True, anchor="middle", maxw=700)
+    return s
+
+
+
 
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
@@ -919,6 +1013,10 @@ FIGS = {
     "rs-07-peshi-500": rs07_peshi_500,
     "rs-08-kesha-danta-nakha": rs08_kesha_danta_nakha,
     "rs-10-pramana-anjali": rs10_pramana_anjali,
+    "rs-11-ashaya-seven": rs11_ashaya_seven,
+    "rs-12-sira-700": rs12_sira_700,
+    "rs-13-dhamani-24": rs13_dhamani_24,
+    "rs-14-srotas-13": rs14_srotas_13,
 }
 
 
