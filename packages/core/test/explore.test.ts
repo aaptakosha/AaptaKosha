@@ -13,6 +13,7 @@ import {
   sthanaTitle,
   subjectPapers,
   todayActivities,
+  unitOverview,
 } from "../src/explore";
 import { DEFAULT_LOCALE, MESSAGES } from "../src/i18n";
 import { emptyUserData, markStudied } from "../src/userdata";
@@ -131,5 +132,49 @@ describe("home helpers", () => {
     expect(pickDailyQuestions(pool, "2026-12-07")).toEqual(a);
     expect(pickDailyQuestions(pool, "2026-12-08")).not.toEqual(a);
     expect(new Set(a).size).toBe(10);
+  });
+});
+
+describe("unitOverview", () => {
+  it("condenses a KEY box, objectives and a terms table from a revised-style note", () => {
+    const body = [
+      "# T", "",
+      "> NCISM Paper I · Unit 1 · Term 1 · 6 marks", "",
+      "## 1. In one look · Must know", "",
+      "> [!KEY] Key points",
+      "> ==शरीर== = seat of consciousness.",
+      "> Second key fact.", "",
+      "> [!SHLOKA] च. शा. ६/४",
+      "> तत्र शरीरं नाम …", "",
+      "## 2. Learning objectives · Good to know", "",
+      "- Define शरीर.", "- Explain षडङ्ग.", "",
+      "## 3. Key Sanskrit terms · Must know", "",
+      "| Term | Simple meaning |", "|---|---|",
+      "| शरीर | body |", "| षडङ्ग | six parts |",
+    ].join("\n");
+    const o = unitOverview(body);
+    expect(o?.summary).toEqual(["शरीर = seat of consciousness.", "Second key fact."]);
+    expect(o?.objectives).toEqual(["Define शरीर.", "Explain षडङ्ग."]);
+    expect(o?.terms).toEqual(["शरीर — body", "षडङ्ग — six parts"]);
+  });
+
+  it("uses prose lines when there is no KEY box, and skips exam-pattern preamble lines", () => {
+    const body = [
+      "# T", "",
+      "**PYQ:** something", "",
+      "## 1. At a glance", "",
+      "First prose fact about **भेल**.", "Second prose fact.", "",
+      "## 2. Learning objectives", "", "1. Place भेल.", "2. Describe the plan.",
+    ].join("\n");
+    const o = unitOverview(body);
+    expect(o?.summary).toEqual(["First prose fact about भेल.", "Second prose fact."]);
+    expect(o?.objectives).toEqual(["Place भेल.", "Describe the plan."]);
+  });
+
+  it("falls back to opening prose / first section, and returns undefined when nothing usable exists", () => {
+    expect(unitOverview(undefined)).toBeUndefined();
+    expect(unitOverview("# Only a title\n\n> [!SHLOKA] x\n> verse")).toBeUndefined();
+    const o = unitOverview("# T\n\nOpening sentence of the note.\n\n## 1. पर्याय\n\nA पर्याय is a synonym.");
+    expect(o?.summary).toEqual(["Opening sentence of the note."]);
   });
 });
