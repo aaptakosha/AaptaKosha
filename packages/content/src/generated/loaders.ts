@@ -26,7 +26,6 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "ashtanga.hridaya.sutra.13": () => import("../../data/samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.13.json"),
   "ashtanga.hridaya.sutra.14": () => import("../../data/samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.14.json"),
   "ashtanga.hridaya.sutra.15": () => import("../../data/samhita/ashtanga-hridaya/ashtanga.hridaya.sutra.15.json"),
-  "assessment.kriya-sharir.01": () => import("../../data/assessments/assessment.kriya-sharir.01.json"),
   "at.agada-tantra.set-1": () => import("../../data/assessments/at.agada-tantra.set-1.json"),
   "at.agada-tantra.set-2": () => import("../../data/assessments/at.agada-tantra.set-2.json"),
   "at.agada-tantra.set-3": () => import("../../data/assessments/at.agada-tantra.set-3.json"),
