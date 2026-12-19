@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "content_id": "ks.muscle-physiology-mamsa-dhatu.set-1",
+  "kind": "assessment",
+  "title_hi": "क्रिया शारीर — skeletal, cardiac and smooth muscle, contraction, and परीक्षा सेट 1 (Paper II इकाई 20; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-KS",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-KS"
+  ],
+  "questions": [
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q01",
+      "prompt_hi": "The A band of a sarcomere represents the length of",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Thick (myosin) filaments"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Thin (actin) filaments only"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "The Z line"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "T-tubules"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "A band stays constant during contraction.",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q02",
+      "prompt_hi": "Ca²⁺-binding regulatory protein in skeletal muscle",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Calmodulin"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Tropomyosin"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Troponin C"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Myoglobin"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Troponin C — Smooth muscle uses calmodulin",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q03",
+      "prompt_hi": "सुश्रुत के अनुसार पेशियों की संख्या",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "३००"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "५००"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "७००"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "४००"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "५०० — पञ्च पेशीशतानि भवन्ति — सु. शा. ५/३७",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q04",
+      "prompt_hi": "चरक के अनुसार मांसवह स्रोतस् का मूल",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वृषण और शेफ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वृक्क और वपावहन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मेद और जघन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्नायु और त्वक्"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "स्नायु और त्वक् — मांसवहानां च स्रोतसां स्नायुर्मूलं त्वक् च — च. वि. ५/७",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q05",
+      "prompt_hi": "लेपन — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धातुकर्म (textbook, अ. हृ. सू. ११)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "च. वि. ५/७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सु. सू. १४/१०"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "लेपन का Where it is used: धातुकर्म (textbook, अ. हृ. सू. ११) (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q06",
+      "prompt_hi": "Ca²⁺ receptor — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "involuntary, autorhythmic"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "1–2, central"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "troponin C"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "SR + extracellular (plateau)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Ca²⁺ receptor का Cardiac: troponin C (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q07",
+      "prompt_hi": "मांस धातु — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सु. सू. १४/१०"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "च. वि. ५/७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "च. वि. ८/१०५"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "मांस धातु का Where it is used: सु. सू. १४/१० (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q08",
+      "prompt_hi": "Ca²⁺ source — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "intercalated discs, gap junctions"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "involuntary, autorhythmic"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "yes"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "SR + extracellular (plateau)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Ca²⁺ source का Cardiac: SR + extracellular (plateau) (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q09",
+      "prompt_hi": "कण्डरा — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. चि. १५/१७"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सु. सू. १४/१०"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "च. वि. ५/७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सु. शा. ५/३७"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "कण्डरा का Where it is used: च. चि. १५/१७ (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q10",
+      "prompt_hi": "Control — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "troponin C"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "SR + extracellular (plateau)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "involuntary, autorhythmic"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "intercalated discs, gap junctions"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Control का Cardiac: involuntary, autorhythmic (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q11",
+      "prompt_hi": "मांससार — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सु. सू. १४/१०"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "च. वि. ८/१०५"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "च. चि. १५/१७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "मांससार का Where it is used: च. वि. ८/१०५ (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q12",
+      "prompt_hi": "Cell junctions — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "1–2, central"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "yes"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "troponin C"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "intercalated discs, gap junctions"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Cell junctions का Cardiac: intercalated discs, gap junctions (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q13",
+      "prompt_hi": "वसा — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. चि. १५/१७"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सु. शा. ५/३७"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "च. वि. ५/७"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "वसा का Where it is used: च. चि. १५/१७ (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q14",
+      "prompt_hi": "Tetanus — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "involuntary, autorhythmic"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "intercalated discs, gap junctions"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "not possible (long refractory period)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "1–2, central"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Tetanus का Cardiac: not possible (long refractory period) (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q15",
+      "prompt_hi": "पेशी — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. वि. ८/१०५"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सु. शा. ५/३७"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "च. चि. १५/१७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धातुकर्म (textbook, अ. हृ. सू. ११)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "पेशी का Where it is used: सु. शा. ५/३७ (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q16",
+      "prompt_hi": "Striations — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "involuntary, autorhythmic"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "SR + extracellular (plateau)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "intercalated discs, gap junctions"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "yes"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Striations का Cardiac: yes (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q17",
+      "prompt_hi": "मांसवह स्रोतस् — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. वि. ५/७"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धातुकर्म (textbook, अ. हृ. सू. ११)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सु. शा. ५/३७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "च. वि. ८/१०५"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "मांसवह स्रोतस् का Where it is used: च. वि. ५/७ (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q18",
+      "prompt_hi": "Nuclei — Cardiac क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "not possible (long refractory period)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "involuntary, autorhythmic"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "1–2, central"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "troponin C"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Nuclei का Cardiac: 1–2, central (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q19",
+      "prompt_hi": "स्नायु — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. चि. १५/१७"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सु. शा. ५/३७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "च. वि. ५/७"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "स्नायु का Where it is used: च. वि. ५/७; सु. शा. ५/३५ (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q20",
+      "prompt_hi": "Ca²⁺ receptor — Smooth क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "1, central"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "involuntary (autonomic, hormones, stretch)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "sustained tone (\"latch\")"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "calmodulin → myosin light chain kinase"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Ca²⁺ receptor का Smooth: calmodulin → myosin light chain kinase (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q21",
+      "prompt_hi": "लेपन — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "plastering/covering — कर्म of मांस"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "large tendon (उपधातु of रक्त)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "person with excellent मांस"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ligament/tendon-like binding tissue"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "लेपन का Meaning: plastering/covering — कर्म of मांस (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q22",
+      "prompt_hi": "Ca²⁺ source — Smooth क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "involuntary (autonomic, hormones, stretch)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "1, central"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "mainly extracellular + SR"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "gap junctions (single-unit)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Ca²⁺ source का Smooth: mainly extracellular + SR (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q23",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §3: Key Sanskrit terms)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मांस धातु — muscle tissue"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कण्डरा — muscle tissue"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मांससार — person with excellent मांस"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्नायु — ligament/tendon-like binding tissue"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "कण्डरा का Meaning: large tendon (उपधातु of रक्त) है, muscle tissue नहीं (note §3).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §4: Part A — Modern physiology (NCISM unit content))",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Nuclei — many, peripheral"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Control — voluntary (somatic nerves)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ca²⁺ receptor — troponin C"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Cell junctions — many, peripheral"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Cell junctions का Skeletal: none (each fibre has its own nerve ending) है, many, peripheral नहीं (note §4).",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    }
+  ]
+}

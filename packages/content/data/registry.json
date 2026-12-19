@@ -5456,6 +5456,754 @@
       ],
       "question_count": 40,
       "order": 459
+    },
+    {
+      "content_id": "ks.sharir.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.sharir.set-1.json",
+      "title_hi": "क्रिया शारीर — Sharir (शरीर) परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 460
+    },
+    {
+      "content_id": "ks.tridosha.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.tridosha.set-1.json",
+      "title_hi": "क्रिया शारीर — Tridosha (त्रिदोष) (NCISM Topic 3) परीक्षा सेट 1 (Paper I इकाई 3; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 461
+    },
+    {
+      "content_id": "ks.vata-pitta-kapha-bheda.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.vata-pitta-kapha-bheda.set-1.json",
+      "title_hi": "क्रिया शारीर — Pitta Dosha (पित्त दोष), with the five types of Vata परीक्षा सेट 1 (Paper I इकाई 4–6; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 462
+    },
+    {
+      "content_id": "ks.dosha-vriddhi-kshaya-kriyakala.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.dosha-vriddhi-kshaya-kriyakala.set-1.json",
+      "title_hi": "क्रिया शारीर — Dosha Vriddhi-Kshaya and Kriyakala परीक्षा सेट 1 (Paper I इकाई 7–8; AaptaKosha editorial; draft)",
+      "question_count": 16,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 463
+    },
+    {
+      "content_id": "ks.prakriti.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.prakriti.set-1.json",
+      "title_hi": "क्रिया शारीर — Prakriti (प्रकृति) परीक्षा सेट 1 (Paper I इकाई 9; AaptaKosha editorial; draft)",
+      "question_count": 16,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 464
+    },
+    {
+      "content_id": "ks.ahara-agni.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.ahara-agni.set-1.json",
+      "title_hi": "क्रिया शारीर — Ahara and Agni (आहार और अग्नि) परीक्षा सेट 1 (Paper I इकाई 10; AaptaKosha editorial; draft)",
+      "question_count": 16,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 465
+    },
+    {
+      "content_id": "ks.dhatu.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.dhatu.set-1.json",
+      "title_hi": "क्रिया शारीर — Dhatu (सप्त धातु) परीक्षा सेट 1 (Paper II इकाई 1–8; AaptaKosha editorial; draft)",
+      "question_count": 16,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 466
+    },
+    {
+      "content_id": "ks.ojas.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.ojas.set-1.json",
+      "title_hi": "क्रिया शारीर — Ojas (ओज) परीक्षा सेट 1 (Paper II इकाई 10; AaptaKosha editorial; draft)",
+      "question_count": 15,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 467
+    },
+    {
+      "content_id": "ks.mala.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.mala.set-1.json",
+      "title_hi": "क्रिया शारीर — Purisha, Mutra, Sveda, Dhatumala परीक्षा सेट 1 (Paper II इकाई 12; AaptaKosha editorial; draft)",
+      "question_count": 12,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 468
+    },
+    {
+      "content_id": "ks.ayurveda-mool-siddhanta.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.ayurveda-mool-siddhanta.set-1.json",
+      "title_hi": "क्रिया शारीर — आयुर्वेद के मूल सिद्धान्त (Basic principles of परीक्षा सेट 1 (Paper I इकाई 2; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 469
+    },
+    {
+      "content_id": "ks.ashraya-ashrayi-bhava.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.ashraya-ashrayi-bhava.set-1.json",
+      "title_hi": "क्रिया शारीर — आश्रय-आश्रयी भाव (Dosha–Dhatu abode relationship) परीक्षा सेट 1 (Paper II इकाई 9; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 470
+    },
+    {
+      "content_id": "ks.upadhatu-stanya-artava-tvak.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.upadhatu-stanya-artava-tvak.set-1.json",
+      "title_hi": "क्रिया शारीर — उपधातु — स्तन्य, आर्तव, त्वक् (Secondary tissues) परीक्षा सेट 1 (Paper II इकाई 11; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 471
+    },
+    {
+      "content_id": "ks.indriya-vigyan.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.indriya-vigyan.set-1.json",
+      "title_hi": "क्रिया शारीर — इन्द्रिय विज्ञान (Physiology of the sense and motor परीक्षा सेट 1 (Paper II इकाई 13; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 472
+    },
+    {
+      "content_id": "ks.manas.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.manas.set-1.json",
+      "title_hi": "क्रिया शारीर — मनस् (Mind) परीक्षा सेट 1 (Paper II इकाई 14; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 473
+    },
+    {
+      "content_id": "ks.atma.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.atma.set-1.json",
+      "title_hi": "क्रिया शारीर — आत्मा (The self) परीक्षा सेट 1 (Paper II इकाई 15; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 474
+    },
+    {
+      "content_id": "ks.nidra-swapna.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.nidra-swapna.set-1.json",
+      "title_hi": "क्रिया शारीर — निद्रा और स्वप्न (Sleep and dreams) परीक्षा सेट 1 (Paper II इकाई 16; AaptaKosha editorial; draft)",
+      "question_count": 23,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 475
+    },
+    {
+      "content_id": "ks.haemopoietic-system-rakta-dhatu.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.haemopoietic-system-rakta-dhatu.set-1.json",
+      "title_hi": "क्रिया शारीर — blood, erythropoiesis, haemostasis and रक्त धातु परीक्षा सेट 1 (Paper II इकाई 17; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 476
+    },
+    {
+      "content_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.immunity-vyadhikshamatva-bala-ojas.set-1.json",
+      "title_hi": "क्रिया शारीर — innate and acquired immunity, antibodies, and परीक्षा सेट 1 (Paper II इकाई 18; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 477
+    },
+    {
+      "content_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.json",
+      "title_hi": "क्रिया शारीर — cardiac cycle, ECG, blood pressure and हृदय-रस संवहन परीक्षा सेट 1 (Paper II इकाई 19; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 478
+    },
+    {
+      "content_id": "ks.muscle-physiology-mamsa-dhatu.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.muscle-physiology-mamsa-dhatu.set-1.json",
+      "title_hi": "क्रिया शारीर — skeletal, cardiac and smooth muscle, contraction, and परीक्षा सेट 1 (Paper II इकाई 20; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 479
+    },
+    {
+      "content_id": "ks.adipose-tissue-meda-dhatu.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.adipose-tissue-meda-dhatu.set-1.json",
+      "title_hi": "क्रिया शारीर — white and brown fat, fat metabolism, adipokines, परीक्षा सेट 1 (Paper II इकाई 21; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 480
+    },
+    {
+      "content_id": "ks.reproductive-physiology-shukra-artava.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.reproductive-physiology-shukra-artava.set-1.json",
+      "title_hi": "क्रिया शारीर — शुक्र and आर्तव परीक्षा सेट 1 (Paper II इकाई 22; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 481
+    },
+    {
+      "content_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.physiology-of-excretion-mutra-sveda-purisha.set-1.json",
+      "title_hi": "क्रिया शारीर — kidney, urine formation, micturition, skin and परीक्षा सेट 1 (Paper II इकाई 23; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 482
+    },
+    {
+      "content_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.json",
+      "title_hi": "क्रिया शारीर — vision, hearing, taste, smell, touch; NREM-REM sleep; परीक्षा सेट 1 (Paper II इकाई 24; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 483
+    },
+    {
+      "content_id": "ks.vata-dosha.set-1",
+      "kind": "assessment",
+      "path": "assessments/ks.vata-dosha.set-1.json",
+      "title_hi": "क्रिया शारीर — वात दोष परीक्षा सेट 1 (Paper I इकाई 4; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-KS"
+      ],
+      "order": 484
+    },
+    {
+      "content_id": "pv.ayurveda-nirupana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.ayurveda-nirupana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Ayurveda Nirupana परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 30,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 485
+    },
+    {
+      "content_id": "pv.padartha-darshana-nirupana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.padartha-darshana-nirupana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Padartha and Darshana Nirupana परीक्षा सेट 1 (Paper I इकाई 2; AaptaKosha editorial; draft)",
+      "question_count": 31,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 486
+    },
+    {
+      "content_id": "pv.dravya-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.dravya-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Dravya Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 3; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 487
+    },
+    {
+      "content_id": "pv.guna-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.guna-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Guna Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 4; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 488
+    },
+    {
+      "content_id": "pv.karma-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.karma-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Karma Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 5; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 489
+    },
+    {
+      "content_id": "pv.samanya-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.samanya-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Samanya Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 6; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 490
+    },
+    {
+      "content_id": "pv.vishesha-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.vishesha-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Vishesha Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 7; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 491
+    },
+    {
+      "content_id": "pv.samavaya-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.samavaya-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Samavaya Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 8; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 492
+    },
+    {
+      "content_id": "pv.abhava-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.abhava-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Abhava Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 9; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 493
+    },
+    {
+      "content_id": "pv.pariksha-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.pariksha-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Pariksha Vijnaneeyam परीक्षा सेट 1 (Paper II इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 494
+    },
+    {
+      "content_id": "pv.aptopadesha-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.aptopadesha-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Aptopadesha Pariksha / Pramana परीक्षा सेट 1 (Paper II इकाई 2; AaptaKosha editorial; draft)",
+      "question_count": 26,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 495
+    },
+    {
+      "content_id": "pv.pratyaksha-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.pratyaksha-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Pratyaksha Pariksha / Pramana परीक्षा सेट 1 (Paper II इकाई 3; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 496
+    },
+    {
+      "content_id": "pv.anumana-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.anumana-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Anumana Pariksha / Pramana परीक्षा सेट 1 (Paper II इकाई 4; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 497
+    },
+    {
+      "content_id": "pv.yukti-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.yukti-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Yukti Pariksha / Pramana परीक्षा सेट 1 (Paper II इकाई 5; AaptaKosha editorial; draft)",
+      "question_count": 21,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 498
+    },
+    {
+      "content_id": "pv.upamana-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.upamana-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Upamana Pramana परीक्षा सेट 1 (Paper II इकाई 6; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 499
+    },
+    {
+      "content_id": "pv.karya-karana-siddhanta.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.karya-karana-siddhanta.set-1.json",
+      "title_hi": "पदार्थ विज्ञान — Karya–Karana Siddhanta परीक्षा सेट 1 (Paper II इकाई 7; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 500
+    },
+    {
+      "content_id": "sn.varnamala-uccharana.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.varnamala-uccharana.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — संस्कृतवर्णानाम् परिचयः (माहेश्वरसूत्र, उच्चारणस्थान, परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 501
+    },
+    {
+      "content_id": "sn.samjna-avyaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.samjna-avyaya.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — अव्ययानि परीक्षा सेट 1 (Paper I इकाई 2 and 4; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 502
+    },
+    {
+      "content_id": "sn.shabdarupa-sarvanama.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.shabdarupa-sarvanama.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — शब्दरूप-प्रकरणम् (nouns and pronouns) परीक्षा सेट 1 (Paper I इकाई 8; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 503
+    },
+    {
+      "content_id": "sn.dhaturupa.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.dhaturupa.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — धातुरूप-प्रकरणम् (verbs) परीक्षा सेट 1 (Paper I इकाई 9; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 504
+    },
+    {
+      "content_id": "sn.karaka-vibhakti.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.karaka-vibhakti.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — कारक-प्रकरणम् तथा वाच्यप्रयोगः परीक्षा सेट 1 (Paper I इकाई 5; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 505
+    },
+    {
+      "content_id": "sn.sandhi.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.sandhi.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — सन्धिः — अच्, हल्, विसर्ग परीक्षा सेट 1 (Paper I इकाई 6; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 506
+    },
+    {
+      "content_id": "sn.samasa.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.samasa.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — समास-प्रकरणम् परीक्षा सेट 1 (Paper I इकाई 7; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 507
+    },
+    {
+      "content_id": "sn.upasarga-pratyaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.upasarga-pratyaya.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — प्रत्ययाः परीक्षा सेट 1 (Paper I इकाई 3 and 10; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 508
+    },
+    {
+      "content_id": "sn.paryaya-nirukti-kosha.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.paryaya-nirukti-kosha.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — पर्याय, निरुक्ति एवं कोश-प्रयोग परीक्षा सेट 1 (Paper II इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 16,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 509
+    },
+    {
+      "content_id": "sn.chandas-alankara-text-reading.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.chandas-alankara-text-reading.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — छन्द, अलंकार एवं पाठ-वाचन परीक्षा सेट 1 (Paper II इकाई A; AaptaKosha editorial; draft)",
+      "question_count": 12,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 510
+    },
+    {
+      "content_id": "sn.ayurveda-translation-method.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ayurveda-translation-method.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — Ayurveda Text Translation & Interpretation परीक्षा सेट 1 (Paper II इकाई A; AaptaKosha editorial; draft)",
+      "question_count": 12,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 511
+    },
+    {
+      "content_id": "sn.speaking-writing-revision.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.speaking-writing-revision.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — Speaking, Writing & Examination Skills परीक्षा सेट 1 (Paper II इकाई A; AaptaKosha editorial; draft)",
+      "question_count": 14,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 512
+    },
+    {
+      "content_id": "sn.visheshana-visheshya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.visheshana-visheshya.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — विशेषण-विशेष्यम् (Adjective and the qualified noun) परीक्षा सेट 1 (Paper I इकाई 11; AaptaKosha editorial; draft)",
+      "question_count": 28,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 513
+    },
+    {
+      "content_id": "sn.nirukti-paryaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.nirukti-paryaya.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — निरुक्ति तथा पर्यायपदानि परीक्षा सेट 1 (Paper II इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 15,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 514
+    },
+    {
+      "content_id": "sn.paribhasha.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.paribhasha.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — परिभाषापदानि परीक्षा सेट 1 (Paper II इकाई 2; AaptaKosha editorial; draft)",
+      "question_count": 7,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 515
+    },
+    {
+      "content_id": "sn.ashtanga-hridaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ashtanga-hridaya.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — अष्टाङ्गहृदयम् परीक्षा सेट 1 (Paper II इकाई 3; AaptaKosha editorial; draft)",
+      "question_count": 16,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 516
+    },
+    {
+      "content_id": "sn.ayurveda-subhashita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ayurveda-subhashita.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — महत्त्वपूर्ण आयुर्वेद सुभाषित परीक्षा सेट 1 (Paper II इकाई 4; AaptaKosha editorial; draft)",
+      "question_count": 6,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 517
+    },
+    {
+      "content_id": "sn.panchatantra.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.panchatantra.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — पञ्चतन्त्रम् परीक्षा सेट 1 (Paper II इकाई 5; AaptaKosha editorial; draft)",
+      "question_count": 8,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 518
+    },
+    {
+      "content_id": "sn.ayurveda-itihas.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ayurveda-itihas.set-1.json",
+      "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — आयुर्वेद इतिहास (History of Ayurveda) परीक्षा सेट 1 (Paper II इकाई B; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 519
+    },
+    {
+      "content_id": "sa1.intro-charaka-samhita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-charaka-samhita.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 24,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 520
+    },
+    {
+      "content_id": "sa1.intro-sushruta-samhita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-sushruta-samhita.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 521
+    },
+    {
+      "content_id": "sa1.intro-ashtanga-hridaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-ashtanga-hridaya.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 522
+    },
+    {
+      "content_id": "sa1.intro-ashtanga-sangraha.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-ashtanga-sangraha.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 523
+    },
+    {
+      "content_id": "sa1.intro-bhela-samhita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-bhela-samhita.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 524
+    },
+    {
+      "content_id": "sa1.intro-kashyapa-samhita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-kashyapa-samhita.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 525
+    },
+    {
+      "content_id": "sa1.intro-madhava-nidana.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-madhava-nidana.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 526
+    },
+    {
+      "content_id": "sa1.intro-sharangadhara-samhita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sa1.intro-sharangadhara-samhita.set-1.json",
+      "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+      "question_count": 20,
+      "subject_ids": [
+        "AyUG-SA1"
+      ],
+      "order": 527
     }
   ]
 }
