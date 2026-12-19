@@ -797,6 +797,104 @@ def rs05_sandhi_eight():
 
 
 
+# ---------------------------------------------------------------- रचना शारीर 06-08, 10 (Batch B schematics)
+def rs06_snayu_900():
+    """Draft schematic (faculty check): snayu 900 distribution (note.rs.06, सु. शा. ५/२९)."""
+    s = Svg(800, 600, "स्नायु — 900 वितरण schematic (draft)",
+            "Sushruta distribution blocks: limbs 600, trunk 230, above neck 70, total 900.")
+    s.header("स्नायु-वितरण — 900", "सुश्रुत, सु. शा. ५/२९ (blocks, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    rows = [("शाखा", "600", "150 × 4 limbs", P["teal"], 460), ("कोष्ठ", "230", "कटि 60, पृष्ठ 80, पार्श्व 60, उरस् 30", P["saffron"], 300),
+            ("ऊर्ध्वजत्रु", "70", "ग्रीवा 36, मूर्धा 34", P["purple"], 170)]
+    y = 165
+    for label, num, sub, c, w in rows:
+        s.rect(40, y, w, 66, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(62, y + 43, label, 27, c[2], bold=True, maxw=180)
+        s.text(62 + w - 26, y + 45, num, 30, INK, bold=True, anchor="end")
+        s.text(62, y + 92, sub, 17, MUTED, maxw=620)
+        y += 112
+    s.rect(40, y + 4, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 42, "600 + 230 + 70 = 900", 27, INK, bold=True, anchor="middle")
+    return s
+
+
+def rs07_peshi_500():
+    """Draft schematic (faculty check): peshi counts Sushruta 500 vs Charaka 400 (note.rs.07)."""
+    s = Svg(800, 590, "पेशी — 500 / 400 गणना schematic (draft)",
+            "Sushruta blocks: limbs 400, trunk 66, above neck 34, total 500; Charaka states 400.")
+    s.header("पेशी-सङ्ख्या — 500 बनाम 400", "सुश्रुत 500, चरक 400 (गणना-भेद; blocks, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    rows = [("शाखा", "400", "प्रत्येक शाखा 100", P["teal"], 520), ("कोष्ठ", "66", "trunk", P["saffron"], 210),
+            ("ऊर्ध्वजत्रु", "34", "above neck", P["purple"], 150)]
+    y = 165
+    for label, num, sub, c, w in rows:
+        s.rect(40, y, w, 64, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(62, y + 42, label, 26, c[2], bold=True, maxw=170)
+        s.text(62 + w - 24, y + 44, num, 29, INK, bold=True, anchor="end")
+        s.text(62, y + 90, sub, 17, MUTED, maxw=560)
+        y += 108
+    s.rect(40, y + 2, 720, 64, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 40, "सुश्रुत 400 + 66 + 34 = 500, चरक = 400", 24, INK, bold=True, anchor="middle", maxw=700)
+    return s
+
+
+def rs08_kesha_danta_nakha():
+    """Draft schematic (faculty check): kesha-danta-nakha pitrja/parthiva/prakriti tiles (note.rs.08)."""
+    s = Svg(800, 560, "केश-दन्त-नख — मुख्य लक्षण schematic (draft)",
+            "Tiles: pitrja and parthiva nature, vata roughness, pitta early greying, asthisara thick nails and teeth.")
+    s.header("केश, दन्त, नख — मुख्य लक्षण", "पितृज, पार्थिव, प्रकृति-सार (tiles, not anatomy)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    tiles = [
+        ("पितृज", "स्थिर भाव", "सु. शा. ३/३३", P["purple"]),
+        ("पार्थिव", "स्थूल, स्थिर, कठिन", "च. शा. ७/१६", P["saffron"]),
+        ("वात-प्रकृति", "परुष केश-नख-दन्त", "च. वि. ८/९८", P["blue"]),
+        ("पित्त-प्रकृति", "शीघ्र पलित-खालित्य", "च. वि. ८/९७", P["red"]),
+    ]
+    for i, (big, mid, ref, c) in enumerate(tiles):
+        col = i % 2
+        row = i // 2
+        x = 40 + col * 372
+        y = 150 + row * 145
+        s.rect(x, y, 348, 118, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 24, y + 48, big, 28, c[2], bold=True, maxw=300)
+        s.text(x + 24, y + 82, mid, 20, INK, maxw=300)
+        s.text(x + 324, y + 82, ref, 16, MUTED, anchor="end")
+    y = 452
+    s.rect(40, y, 720, 62, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(400, y + 41, "अस्थिसार: स्थूल अस्थि, नख, दन्त", 24, INK, bold=True, anchor="middle")
+    return s
+
+
+def rs10_pramana_anjali():
+    """Draft schematic (faculty check): anguli totals and anjali ladder (note.rs.10)."""
+    s = Svg(800, 620, "प्रमाण — अङ्गुलि और अञ्जलि schematic (draft)",
+            "Chips for Charaka 84, Sushruta 120 and Vagbhata 3.5 hasta; descending anjali ladder from 10 to 1.")
+    s.header("प्रमाण — अङ्गुलि, अञ्जलि", "स्वाङ्गुलि / स्वाञ्जलि अनुपात (bars, not a body diagram)")
+    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    chips = [("चरक", "८४", "अङ्गुलि-पर्व", P["teal"]), ("सुश्रुत", "१२०", "अङ्गुल", P["saffron"]), ("वाग्भट", "३½", "हस्त", P["purple"])]
+    for i, (who, num, unit, c) in enumerate(chips):
+        x = 40 + i * 248
+        s.rect(x, 140, 224, 112, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 112, 178, who, 21, c[2], bold=True, anchor="middle")
+        s.text(x + 112, 218, num, 38, INK, bold=True, anchor="middle")
+        s.text(x + 112, 242, unit, 17, MUTED, anchor="middle")
+    s.text(40, 306, "अञ्जलि-सीढ़ी: जल 10 से मज्जा 1 तक, फिर 1/2", 23, P["blue"][2], bold=True)
+    vals = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+    labels = ["जल", "रस", "रक्त", "पुरीष", "श्लेष्मा", "पित्त", "मूत्र", "वसा", "मेद", "मज्जा"]
+    base = 500
+    for i, (v, lab) in enumerate(zip(vals, labels)):
+        x = 52 + i * 70
+        h = v * 15
+        c = P["blue"] if i < 5 else P["teal"]
+        s.rect(x, base - h, 52, h, fill=c[1], stroke=c[0], sw=2, rx=8)
+        s.text(x + 26, base - h - 10, str(v), 20, c[2], bold=True, anchor="middle")
+        s.text(x + 26, base + 28, lab, 16, INK, anchor="middle", maxw=64)
+    s.line(40, base, 760, base, LINE, 3)
+    s.text(400, 575, "मस्तिष्क, शुक्र, श्लैष्मिक ओज = 1/2 अञ्जलि", 20, MUTED, anchor="middle")
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -817,6 +915,10 @@ FIGS = {
     "rs-03-garbha-months": rs03_garbha_months,
     "rs-04-asthi-distribution": rs04_asthi_distribution,
     "rs-05-sandhi-eight": rs05_sandhi_eight,
+    "rs-06-snayu-900": rs06_snayu_900,
+    "rs-07-peshi-500": rs07_peshi_500,
+    "rs-08-kesha-danta-nakha": rs08_kesha_danta_nakha,
+    "rs-10-pramana-anjali": rs10_pramana_anjali,
 }
 
 
