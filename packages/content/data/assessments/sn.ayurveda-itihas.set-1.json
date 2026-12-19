@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "content_id": "sn.ayurveda-itihas.set-1",
+  "kind": "assessment",
+  "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — आयुर्वेद इतिहास (History of Ayurveda) परीक्षा सेट 1 (Paper II इकाई B; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SN-AI",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-SN-AI"
+  ],
+  "questions": [
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q01",
+      "prompt_hi": "आयुर्वेद किस वेद का उपाङ्ग है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "यजुर्वेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ऋग्वेद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अथर्ववेद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सामवेद"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "अथर्ववेद — सु. सू. १/६",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q02",
+      "prompt_hi": "पुनर्वसु आत्रेय के छह शिष्यों में नहीं",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्निवेश"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सुश्रुत"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "भेल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "क्षारपाणि"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सुश्रुत — च. सू. १/३१",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q03",
+      "prompt_hi": "NCISM कब गठित हुआ?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "९ नवम्बर २०१४"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१९७०"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "३० मार्च १९७८"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "११ जून २०२१"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "११ जून २०२१ — ncismindia.org",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q04",
+      "prompt_hi": "चरक संहिता को पूर्ण करने वाले",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दृढबल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वाग्भट"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "डल्हण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चक्रपाणि"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "दृढबल — दृढबल added 17 चिकित्सा chapters, कल्प, सिद्धि",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q05",
+      "prompt_hi": "संग्रह — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "eight branches of Ayurveda"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "compiled treatise"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "compendium"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "history"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "संग्रह का Meaning: compendium (note §3).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q06",
+      "prompt_hi": "अथर्ववेद — Approx. period (disputed) क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "descent (of Ayurveda from the gods to humans)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "c. 1200–800 BCE"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "history"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "most medical: fever (तक्मन्), कृमि, wounds, herbs, charms; basis for the उपाङ्ग claim"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अथर्ववेद का Approx. period (disputed): c. 1200–800 BCE (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q07",
+      "prompt_hi": "सुश्रुत संहिता — Author / redactor क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्निवेश (original तन्त्र) → चरक (प्रतिसंस्कार) → दृढबल (completed)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वृद्ध जीवक (teaching of मारीच कश्यप), revised by वात्स्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "6 स्थान incl. उत्तरतन्त्र, 186 अध्याय; surgery, 8 शस्त्रकर्म, यन्त्र-शस्त्र, rhinoplasty"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत (pupil of दिवोदास धन्वन्तरि); redaction often linked to नागार्जुन"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सुश्रुत संहिता का Author / redactor: सुश्रुत (pupil of दिवोदास धन्वन्तरि); redaction often linked to नागार्जुन (note §6).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q08",
+      "prompt_hi": "डल्हण — Work क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "निबन्धसंग्रह (सुश्रुत टीका)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अष्टाङ्ग संग्रह, अष्टाङ्ग हृदय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सर्वाङ्गसुन्दरा, आयुर्वेदरसायन (हृदय टीका)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "12th c. CE"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "डल्हण का Work: निबन्धसंग्रह (सुश्रुत टीका) (note §7).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q09",
+      "prompt_hi": "9 Nov 2014 — Milestone क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Indian Medicine Central Council Act; CCIM regulates Ayurveda education"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Chopra Committee on indigenous systems (Col. R. N. Chopra) recommends integration and training"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ministry of AYUSH created (renamed Ministry of Ayush, 13 Apr 2021)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Central Council for Research in Indian Medicine and Homoeopathy (CCRIMH) set up"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "9 Nov 2014 का Milestone: Ministry of AYUSH created (renamed Ministry of Ayush, 13 Apr 2021) (note §8).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q10",
+      "prompt_hi": "अवतरण — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "revision and redaction of an earlier text"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "descent (of Ayurveda from the gods to humans)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "eight branches of Ayurveda"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "compendium"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अवतरण का Meaning: descent (of Ayurveda from the gods to humans) (note §3).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q11",
+      "prompt_hi": "ऋग्वेद — Approx. period (disputed) क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "subsidiary limb (of a वेद)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अश्विनीकुमार as healers; ओषधि सूक्त (praise of plants); सोम"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "descent (of Ayurveda from the gods to humans)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "c. 1500–1200 BCE"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "ऋग्वेद का Approx. period (disputed): c. 1500–1200 BCE (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q12",
+      "prompt_hi": "चरक संहिता — Author / redactor क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्निवेश (original तन्त्र) → चरक (प्रतिसंस्कार) → दृढबल (completed)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक c. 2nd c. BCE–2nd c. CE; दृढबल c. 4th–5th c. CE"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "8 स्थान, 120 अध्याय; दृढबल added 17 चिकित्सा chapters, कल्प and सिद्धि स्थान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भेल (co-pupil of अग्निवेश)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "चरक संहिता का Author / redactor: अग्निवेश (original तन्त्र) → चरक (प्रतिसंस्कार) → दृढबल (completed) (note §6).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q13",
+      "prompt_hi": "अरुणदत्त, हेमाद्रि — Work क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "माधव निदान (रोगविनिश्चय)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शार्ङ्गधर संहिता (नाडी परीक्षा, कल्पना)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सर्वाङ्गसुन्दरा, आयुर्वेदरसायन (हृदय टीका)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "13th c. CE"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "अरुणदत्त, हेमाद्रि का Work: सर्वाङ्गसुन्दरा, आयुर्वेदरसायन (हृदय टीका) (note §7).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q14",
+      "prompt_hi": "Mar 1995 — Milestone क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Chopra Committee on indigenous systems (Col. R. N. Chopra) recommends integration and training"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Department of Indian Systems of Medicine and Homoeopathy (ISM&H) in the Health Ministry"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Central Council for Research in Indian Medicine and Homoeopathy (CCRIMH) set up"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ministry of AYUSH created (renamed Ministry of Ayush, 13 Apr 2021)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Mar 1995 का Milestone: Department of Indian Systems of Medicine and Homoeopathy (ISM&H) in the Health Ministry (note §8).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q15",
+      "prompt_hi": "उपाङ्ग — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "compendium"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "history"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "eight branches of Ayurveda"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "subsidiary limb (of a वेद)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "उपाङ्ग का Meaning: subsidiary limb (of a वेद) (note §3).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q16",
+      "prompt_hi": "यजुर्वेद — Approx. period (disputed) क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "c. 1200–800 BCE"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "history"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "c. 800–500 BCE"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "anatomy-related terms, ओषधि references"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "यजुर्वेद का Approx. period (disputed): c. 1200–800 BCE (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q17",
+      "prompt_hi": "काश्यप संहिता — Author / redactor क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्निवेश (original तन्त्र) → चरक (प्रतिसंस्कार) → दृढबल (completed)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "uncertain"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वृद्ध जीवक (teaching of मारीच कश्यप), revised by वात्स्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कौमारभृत्य; fragmentary manuscript from Nepal"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "काश्यप संहिता का Author / redactor: वृद्ध जीवक (teaching of मारीच कश्यप), revised by वात्स्य (note §6).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q18",
+      "prompt_hi": "माधवकर — Work क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सर्वाङ्गसुन्दरा, आयुर्वेदरसायन (हृदय टीका)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "माधव निदान (रोगविनिश्चय)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आयुर्वेददीपिका (चरक टीका), चक्रदत्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "c. 7th–8th c. CE"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "माधवकर का Work: माधव निदान (रोगविनिश्चय) (note §7).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q19",
+      "prompt_hi": "1946–48 — Milestone क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Central Council for Research in Indian Medicine and Homoeopathy (CCRIMH) set up"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "First Ayurveda Day (on धन्वन्तरि जयन्ती / धनतेरस)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Department of Indian Systems of Medicine and Homoeopathy (ISM&H) in the Health Ministry"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Chopra Committee on indigenous systems (Col. R. N. Chopra) recommends integration and training"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "1946–48 का Milestone: Chopra Committee on indigenous systems (Col. R. N. Chopra) recommends integration and training (note §8).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q20",
+      "prompt_hi": "अष्टाङ्ग — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "eight branches of Ayurveda"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "descent (of Ayurveda from the gods to humans)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "history"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "compendium"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "अष्टाङ्ग का Meaning: eight branches of Ayurveda (note §3).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q21",
+      "prompt_hi": "उपनिषद, ब्राह्मण — Approx. period (disputed) क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "c. 1200–800 BCE"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "history"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "c. 800–500 BCE"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "subsidiary limb (of a वेद)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "उपनिषद, ब्राह्मण का Approx. period (disputed): c. 800–500 BCE (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q22",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §3: Key Sanskrit terms)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "संहिता — compiled treatise"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अवतरण — compiled treatise"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "टीका / व्याख्या — commentary"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अष्टाङ्ग — eight branches of Ayurveda"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अवतरण का Meaning: descent (of Ayurveda from the gods to humans) है, compiled treatise नहीं (note §3).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q23",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §5: Vedic period (dates approximate and disputed))",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ऋग्वेद — c. 1500–1200 BCE"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उपनिषद, ब्राह्मण — c. 800–500 BCE"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अथर्ववेद — c. 1200–800 BCE"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "यजुर्वेद — c. 1500–1200 BCE"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "यजुर्वेद का Approx. period (disputed): c. 1200–800 BCE है, c. 1500–1200 BCE नहीं (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ayurveda-itihas.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §6: Samhita period)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "काश्यप संहिता — भेल (co-pupil of अग्निवेश)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भेल संहिता — भेल (co-pupil of अग्निवेश)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत संहिता — सुश्रुत (pupil of दिवोदास धन्वन्तरि); redaction often linked to नागार्जुन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरक संहिता — अग्निवेश (original तन्त्र) → चरक (प्रतिसंस्कार) → दृढबल (completed)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "काश्यप संहिता का Author / redactor: वृद्ध जीवक (teaching of मारीच कश्यप), revised by वात्स्य है, भेल (co-pupil of अग्निवेश) नहीं (note §6).",
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ],
+      "points": 1
+    }
+  ]
+}
