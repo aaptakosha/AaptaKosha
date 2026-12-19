@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "content_id": "sa1.intro-bhela-samhita.set-1",
+  "kind": "assessment",
+  "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SA1",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "questions": [
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q01",
+      "prompt_hi": "भेल किसके शिष्य थे?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धन्वन्तरि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कश्यप (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वाग्भट"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पुनर्वसु आत्रेय"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "पुनर्वसु आत्रेय — आत्रेय के छह शिष्यों में एक।",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q02",
+      "prompt_hi": "भेल संहिता की उपलब्ध पाण्डुलिपि",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "एक, अपूर्ण (तञ्जावूर)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "नेपाल की ताड़पत्र"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "तिब्बती अनुवाद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अनेक, पूर्ण (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "एक, अपूर्ण (तञ्जावूर) — एक ही अपूर्ण पाण्डुलिपि।",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q03",
+      "prompt_hi": "भेल के अनुसार मन का स्थान",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गुद (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हृदय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शिर और तालु के बीच"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नाभि"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "शिर और तालु के बीच — चरक — हृदय; भेल — शिर-तालु।",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q04",
+      "prompt_hi": "भेल संहिता की योजना में स्थान",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "६"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "८"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "५"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "३"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "८ — चरक के समान ८ स्थान।",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q05",
+      "prompt_hi": "आत्रेय के शिष्यों में नहीं",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भेल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जतूकर्ण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "हारीत"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सुश्रुत — सुश्रुत धन्वन्तरि के शिष्य।",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q06",
+      "prompt_hi": "मातृका / पाण्डुलिपि — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "a single Thanjavur manuscript"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "the author; both spellings occur"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "manuscript"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अग्निवेश, भेल, जतूकर्ण, पराशर, हारीत, क्षारपाणि"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "मातृका / पाण्डुलिपि का Where it is used: a single Thanjavur manuscript (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q07",
+      "prompt_hi": "आत्रेय सम्प्रदाय — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the medical school of पुनर्वसु आत्रेय"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "the author; both spellings occur"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अग्निवेश, भेल, जतूकर्ण, पराशर, हारीत, क्षारपाणि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "co-disciple of अग्निवेश (भेल / भेड)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "आत्रेय सम्प्रदाय का Where it is used: अग्निवेश, भेल, जतूकर्ण, पराशर, हारीत, क्षारपाणि (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q08",
+      "prompt_hi": "भेल / भेड — Where it is used क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "a single Thanjavur manuscript"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "co-disciple of अग्निवेश"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "the author; both spellings occur"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "the medical school of पुनर्वसु आत्रेय"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "भेल / भेड का Where it is used: co-disciple of अग्निवेश (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q09",
+      "prompt_hi": "मातृका / पाण्डुलिपि — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पुनर्वसु आत्रेय"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "the author; both spellings occur"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "भेल — one of the six disciples named in च. सू. १"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "manuscript"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "मातृका / पाण्डुलिपि का Meaning: manuscript (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q10",
+      "prompt_hi": "आत्रेय सम्प्रदाय — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the medical school of पुनर्वसु आत्रेय"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "none known; the text was not revised like अग्निवेश तन्त्र"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "भेल — one of the six disciples named in च. सू. १"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "the author; both spellings occur"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "आत्रेय सम्प्रदाय का Meaning: the medical school of पुनर्वसु आत्रेय (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q11",
+      "prompt_hi": "भेल / भेड — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "co-disciple of अग्निवेश"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भेल — one of the six disciples named in च. सू. १"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "the author; both spellings occur"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "the medical school of पुनर्वसु आत्रेय"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "भेल / भेड का Meaning: the author; both spellings occur (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q12",
+      "prompt_hi": "भेल के गुरु (teacher) कौन थे?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धन्वन्तरि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पुनर्वसु आत्रेय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कश्यप (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वाग्भट"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "भेल पुनर्वसु आत्रेय के छह शिष्यों में एक थे — अग्निवेश के co-disciple। (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q13",
+      "prompt_hi": "भेल संहिता की उपलब्ध पाण्डुलिपि कैसी है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अनेक पूर्ण manuscripts"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल तिब्बती अनुवाद (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Nepal की पूर्ण ताड़पत्र प्रति"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "थञ्जावूर की एक ही अपूर्ण manuscript"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Text survives only in one incomplete manuscript (Thanjavur)। (note §3).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q14",
+      "prompt_hi": "भेल संहिता का प्रथम printed edition कहाँ से बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Calcutta University (1921) — edition details check करें"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Varanasi से 1800 में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल Thanjavur library से छपा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कभी छपा ही नहीं (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Note: first printed edition Calcutta University (1921) — check edition details। (note §5).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q15",
+      "prompt_hi": "भेल संहिता की योजना में स्थान और अध्याय कितने थे?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "6 स्थान, 80 chapters (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "5 स्थान, 120 chapters"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "8 स्थान, 120 chapters (plan)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "8 स्थान, 30 chapters"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Planned as 8 स्थान and 120 chapters on चरक scheme — surviving manuscript incomplete है। (note §6).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q16",
+      "prompt_hi": "भेल संहिता पर classical commentary के बारे में सही कथन?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रसिद्ध प्राचीन टीका उपलब्ध है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "No classical commentary is known — modern editions/translations ही study aids हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चक्रपाणि ने टीका लिखी"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल एक ही टीका है (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "No classical commentary is known; Sanskrit with Hindi/English modern editions study aids हैं। (note §7).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q17",
+      "prompt_hi": "भेल संहिता बृहत्/लघु त्रयी में कहाँ आती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बृहत् त्रयी में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "लघु त्रयी में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दोनों में (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "किसी में नहीं — major classical compendia में गिनी जाती है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Not part of बृहत् or लघु त्रयी; major classical compendia में। (note §9).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q18",
+      "prompt_hi": "भेल के अनुसार मन का स्थान कहाँ है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शिरस् और तालु के बीच (head)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हृदय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "नाभि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गुद (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "भेल मन को head में (शिरस्-तालु के बीच) रखते हैं, चरक हृदय को seat देते हैं। (note §8).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q19",
+      "prompt_hi": "आत्रेय के छह शिष्यों की सूची में कौन नहीं है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भेल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जतूकर्ण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हारीत"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सुश्रुत धन्वन्तरि के शिष्य थे — आत्रेय के छह शिष्यों में नहीं। (note §4).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-bhela-samhita.set-1.q20",
+      "prompt_hi": "भेल संहिता के redactor के बारे में क्या ज्ञात है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दृढबल ने redaction किया (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "None known — अग्निवेश तन्त्र की तरह revised नहीं हुई"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वाग्भट ने redaction किया"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरक ने स्वयं redaction किया"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Redactor: none known; text was not revised like अग्निवेश तन्त्र। (note §4).",
+      "refs": [
+        "note.intro.bhela-samhita"
+      ],
+      "points": 1
+    }
+  ]
+}
