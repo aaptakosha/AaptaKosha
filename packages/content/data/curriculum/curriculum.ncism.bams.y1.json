@@ -1578,9 +1578,11 @@
               "term": 2,
               "status": "structure_ready",
               "source_locator": "Paper II topic 6",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.07-dhatu",
+                  "role": "supporting"
+                }
               ]
             },
             {
@@ -1591,9 +1593,11 @@
               "term": 2,
               "status": "structure_ready",
               "source_locator": "Paper II topic 7",
-              "content_ids": [
-                "note.kriya-sharir.07-dhatu",
-                "ks.dhatu.set-1"
+              "content_refs": [
+                {
+                  "id": "note.kriya-sharir.07-dhatu",
+                  "role": "supporting"
+                }
               ]
             },
             {
