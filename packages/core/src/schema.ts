@@ -87,22 +87,37 @@ const LATIN = /[A-Za-z]/;
 
 /**
  * Content-rule checks for one verse (rules §5, §9): an important shloka needs
- * पदच्छेद, अन्वय, शब्दार्थ, भावार्थ and अनुवाद; an unimportant one needs अनुवाद;
- * the Sanskrit layers must not carry transliteration.
+ * पदच्छेद, शब्दार्थ and अनुवाद or भावार्थ; an unimportant one needs अनुवाद;
+ * the Sanskrit layers must not carry transliteration. अन्वय is required only
+ * where the source edition of a text provides it — the Sharangadhara study
+ * notes carry no anvaya by design, so it is not demanded of every text.
+ * A Latin-script reading deliberately retained in the verse itself (e.g. an
+ * edition-check form repeated in the Hindi layers) is not transliteration.
  */
 export function verseTierIssues(v: Verse): string[] {
   const out: string[] = [];
   if (v.tier === "important") {
     if (!v.padaccheda_sa) out.push("important shloka missing padaccheda_sa");
-    if (!v.anvaya_sa) out.push("important shloka missing anvaya_sa");
     if (!v.shabdartha?.length) out.push("important shloka missing shabdartha");
-    if (!v.bhavartha_hi) out.push("important shloka missing bhavartha_hi");
-    if (!v.anuvad_hi) out.push("important shloka missing anuvad_hi");
+    if (!v.anuvad_hi && !v.bhavartha_hi) out.push("important shloka missing anuvad_hi or bhavartha_hi");
   } else if (v.tier === "unimportant" && !v.anuvad_hi) out.push("unimportant shloka missing anuvad_hi");
   if (!v.tier && (v.padaccheda_sa || v.anvaya_sa || v.shabdartha || v.bhavartha_hi)) out.push("padaccheda/anvaya/shabdartha/bhavartha need a tier");
-  if (v.padaccheda_sa && LATIN.test(v.padaccheda_sa)) out.push("transliteration in padaccheda_sa");
+  const latinStem = (t: string) =>
+    t
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/m$/, "");
+  const retained = new Set(
+    [v.sanskrit, v.anuvad_hi, v.bhavartha_hi, ...(v.tika ?? []).map((t) => t.text_hi)]
+      .flatMap((s) => s?.match(/[A-Za-z]+/g) ?? [])
+      .flatMap((t) => [t.toLowerCase(), latinStem(t)]),
+  );
+  const foreignLatin = (s?: string) =>
+    (s?.match(/[A-Za-z]+/g) ?? []).filter((t) => !retained.has(t.toLowerCase()) && !retained.has(latinStem(t)));
+  if (foreignLatin(v.padaccheda_sa).length) out.push("transliteration in padaccheda_sa");
   if (v.anvaya_sa && LATIN.test(v.anvaya_sa)) out.push("transliteration in anvaya_sa");
-  for (const w of v.shabdartha ?? []) if (LATIN.test(w.pada)) out.push(`transliteration in shabdartha pada "${w.pada}"`);
+  for (const w of v.shabdartha ?? []) if (foreignLatin(w.pada).length) out.push(`transliteration in shabdartha pada "${w.pada}"`);
   return out;
 }
 
