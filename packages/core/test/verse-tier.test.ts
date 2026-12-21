@@ -16,18 +16,46 @@ describe("verse tier rules", () => {
     });
     expect(verseTierIssues(v)).toEqual([]);
   });
+  it("accepts an important shloka without anvaya when the source gives none", () => {
+    const v = Verse.parse({
+      ...base,
+      tier: "important",
+      padaccheda_sa: "अथ अतः स्वरसः",
+      shabdartha: [{ pada: "स्वरसः", artha_hi: "ताज़ा रस" }],
+      anuvad_hi: "अब स्वरस…",
+    });
+    expect(verseTierIssues(v)).toEqual([]);
+  });
   it("flags an important shloka missing layers", () => {
     const v = Verse.parse({ ...base, tier: "important", anuvad_hi: "अब" });
     expect(verseTierIssues(v)).toEqual([
       "important shloka missing padaccheda_sa",
-      "important shloka missing anvaya_sa",
       "important shloka missing shabdartha",
-      "important shloka missing bhavartha_hi",
     ]);
+  });
+  it("flags an important shloka with neither anuvad nor bhavartha", () => {
+    const v = Verse.parse({
+      ...base,
+      tier: "important",
+      padaccheda_sa: "अथ अतः स्वरसः",
+      shabdartha: [{ pada: "स्वरसः", artha_hi: "ताज़ा रस" }],
+    });
+    expect(verseTierIssues(v)).toEqual(["important shloka missing anuvad_hi or bhavartha_hi"]);
   });
   it("needs anuvad on an unimportant shloka and a tier on study layers", () => {
     expect(verseTierIssues(Verse.parse({ ...base, tier: "unimportant" }))).toEqual(["unimportant shloka missing anuvad_hi"]);
     expect(verseTierIssues(Verse.parse({ ...base, bhavartha_hi: "x" }))).toEqual(["padaccheda/anvaya/shabdartha/bhavartha need a tier"]);
+  });
+  it("allows a Latin reading the verse itself retains in its Hindi layers", () => {
+    const v = Verse.parse({
+      ...base,
+      tier: "important",
+      sanskrit: "विनष्टं तच्चुक्रमभिधीयते",
+      padaccheda_sa: "विनष्टम् | cukram | अभिधीयते",
+      shabdartha: [{ pada: "cukra", artha_hi: "शुक्र-भेद" }],
+      anuvad_hi: "उसे cukra कहते हैं।",
+    });
+    expect(verseTierIssues(v)).toEqual([]);
   });
   it("rejects transliteration in Sanskrit layers", () => {
     const v = Verse.parse({ ...base, tier: "unimportant", anuvad_hi: "अब", padaccheda_sa: "atha" });
