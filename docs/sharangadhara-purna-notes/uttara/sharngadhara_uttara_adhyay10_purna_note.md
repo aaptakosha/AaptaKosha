@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — उत्तरखण्ड अध्याय १०: गण्डूषादिविधिः
+# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय 10 : गण्डूषादिविधिः
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 

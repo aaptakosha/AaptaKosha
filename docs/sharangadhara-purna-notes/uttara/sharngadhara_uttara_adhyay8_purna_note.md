@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — उत्तरखण्ड अध्याय ८: नस्यविधिः
+# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय 8 : नस्यविधिः
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 

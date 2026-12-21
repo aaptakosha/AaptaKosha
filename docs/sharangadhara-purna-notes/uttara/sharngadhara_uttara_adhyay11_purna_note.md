@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — उत्तरखण्ड अध्याय ११: लेपमूर्धतैलकर्णपूरणविधिः
+# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय 11 : लेपमूर्धतैलकर्णपूरणविधिः
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 

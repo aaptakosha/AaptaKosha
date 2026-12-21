@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — उत्तरखण्ड अध्याय ९: धूमपानविधिः
+# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय 9 : धूमपानविधिः
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 

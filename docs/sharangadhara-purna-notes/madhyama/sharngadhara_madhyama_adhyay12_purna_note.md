@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — मध्यमखण्ड, अध्याय 12: रसादिशोधनमारणकल्पना
+# शार्ङ्गधरसंहिता — मध्यखण्ड, अध्याय 12 : रसादिशोधनमारणकल्पना
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 

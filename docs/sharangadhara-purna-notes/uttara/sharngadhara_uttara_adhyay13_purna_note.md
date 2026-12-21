@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय १३: नेत्रप्रसादनविधिः
+# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय 13 : नेत्रप्रसादनविधिः
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 

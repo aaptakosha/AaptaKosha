@@ -1,4 +1,4 @@
-# शार्ङ्गधरसंहिता — उत्तरखण्ड अध्याय ७: उत्तरबस्तिविधिः
+# शार्ङ्गधरसंहिता — उत्तरखण्ड, अध्याय 7 : उत्तरबस्तिविधिः
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 
