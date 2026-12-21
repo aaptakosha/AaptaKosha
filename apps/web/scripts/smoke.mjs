@@ -44,7 +44,7 @@ const pages = [
   ["/samhita/bhavaprakasha/purva/nighantu-1", "/samhita/bhavaprakasha.nighantu.01"],
   ["/samhita/sushruta/uttaratantra", "kcard-off"],
   ["/samhita/sarangadhara/madhyama/1", "/practice/rb.bhaishajya-kalpana.set-1"],
-  ["/samhita", "/study/note.intro.kashyapa-samhita"],
+  ["/samhita", "/samhita/kashyapa"],
   ["/study/note.intro.charaka-samhita", "आयुर्वेददीपिका"],
   ["/samhita/charaka.sutra.06", "अनुवाद"],
   ["/samhita/charaka.sutra.06", "reader-toolbar"],
