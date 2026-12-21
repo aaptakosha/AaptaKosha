@@ -4444,7 +4444,8 @@
       "title": "Introduction — अष्टाङ्गसंग्रह (Ashtanga Sangraha): author, period, structure, commentaries",
       "text_id": "ashtanga-sangraha",
       "subject_ids": [
-        "AyUG-SA1"
+        "AyUG-SA1",
+        "AyUG-RN"
       ]
     },
     {
@@ -4455,7 +4456,8 @@
       "title": "Introduction — भेल संहिता (Bhela Samhita): author, period, structure, commentaries",
       "text_id": "bhela",
       "subject_ids": [
-        "AyUG-SA1"
+        "AyUG-SA1",
+        "AyUG-SW"
       ]
     },
     {
@@ -5456,6 +5458,185 @@
       ],
       "question_count": 40,
       "order": 459
+    },
+    {
+      "content_id": "note.intro.yogaratnakara",
+      "kind": "study_note",
+      "path": "notes/note.intro.yogaratnakara.json",
+      "order": 460,
+      "title": "Introduction — योगरत्नाकर (Yoga Ratnakara): author, period, structure, importance",
+      "text_id": "yogaratnakara",
+      "subject_ids": [
+        "AyUG-RB",
+        "AyUG-SW"
+      ]
+    },
+    {
+      "content_id": "note.intro.bhaishajya-ratnavali",
+      "kind": "study_note",
+      "path": "notes/note.intro.bhaishajya-ratnavali.json",
+      "order": 461,
+      "title": "Introduction — भैषज्यरत्नावली (Bhaishajya Ratnavali): author, period, structure, importance",
+      "text_id": "bhaishajya-ratnavali",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.ayurvedic-pharmacopoeia-of-india",
+      "kind": "study_note",
+      "path": "notes/note.intro.ayurvedic-pharmacopoeia-of-india.json",
+      "order": 462,
+      "title": "Introduction — आयुर्वेदिक फार्माकोपोया ऑफ इंडिया (API): nature, parts, importance",
+      "text_id": "ayurvedic-pharmacopoeia-of-india",
+      "subject_ids": [
+        "AyUG-DG",
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.rasendra-sara-sangraha",
+      "kind": "study_note",
+      "path": "notes/note.intro.rasendra-sara-sangraha.json",
+      "order": 463,
+      "title": "Introduction — रसेन्द्र सारसङ्ग्रह (Rasendra Sara Sangraha): author, period, structure, importance",
+      "text_id": "rasendra-sara-sangraha",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.sahasrayoga",
+      "kind": "study_note",
+      "path": "notes/note.intro.sahasrayoga.json",
+      "order": 464,
+      "title": "Introduction — सहस्रयोग (Sahasrayoga): nature, structure, importance",
+      "text_id": "sahasrayoga"
+    },
+    {
+      "content_id": "note.intro.chakradatta",
+      "kind": "study_note",
+      "path": "notes/note.intro.chakradatta.json",
+      "order": 465,
+      "title": "Introduction — चक्रदत्त (Chakradatta): author, period, structure, importance",
+      "text_id": "chakradatta"
+    },
+    {
+      "content_id": "note.intro.siddha-yoga-sangraha",
+      "kind": "study_note",
+      "path": "notes/note.intro.siddha-yoga-sangraha.json",
+      "order": 466,
+      "title": "Introduction — सिद्धयोगसङ्ग्रह (Siddha Yoga Sangraha): compiler, period, character",
+      "text_id": "siddha-yoga-sangraha"
+    },
+    {
+      "content_id": "note.intro.rasa-ratna-samuchchaya",
+      "kind": "study_note",
+      "path": "notes/note.intro.rasa-ratna-samuchchaya.json",
+      "order": 467,
+      "title": "Introduction — रसरत्नसमुच्चय (Rasa Ratna Samuchchaya): author, period, structure, importance",
+      "text_id": "rasa-ratna-samuchchaya",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.rasa-tarangini",
+      "kind": "study_note",
+      "path": "notes/note.intro.rasa-tarangini.json",
+      "order": 468,
+      "title": "Introduction — रसतरङ्गिणी (Rasa Tarangini): author, period, structure, importance",
+      "text_id": "rasa-tarangini",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.ayurveda-prakasha",
+      "kind": "study_note",
+      "path": "notes/note.intro.ayurveda-prakasha.json",
+      "order": 469,
+      "title": "Introduction — आयुर्वेदप्रकाश (Ayurveda Prakasha): author, period, structure, importance",
+      "text_id": "ayurveda-prakasha",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.ayurvedic-formulary-of-india",
+      "kind": "study_note",
+      "path": "notes/note.intro.ayurvedic-formulary-of-india.json",
+      "order": 470,
+      "title": "Introduction — आयुर्वेदिक फॉर्मुलरी ऑफ इंडिया (AFI): nature, parts, importance",
+      "text_id": "ayurvedic-formulary-of-india",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
+    },
+    {
+      "content_id": "note.intro.ayurveda-sara-sangraha",
+      "kind": "study_note",
+      "path": "notes/note.intro.ayurveda-sara-sangraha.json",
+      "order": 471,
+      "title": "Introduction — आयुर्वेद सार सङ्ग्रह (Ayurveda Sara Sangraha): nature, curriculum place",
+      "text_id": "ayurveda-sara-sangraha"
+    },
+    {
+      "content_id": "note.intro.vangasena",
+      "kind": "study_note",
+      "path": "notes/note.intro.vangasena.json",
+      "order": 472,
+      "title": "Introduction — वङ्गसेन संहिता (Vangasena Samhita): author, period, character",
+      "text_id": "vangasena"
+    },
+    {
+      "content_id": "note.intro.gadanigraha",
+      "kind": "study_note",
+      "path": "notes/note.intro.gadanigraha.json",
+      "order": 473,
+      "title": "Introduction — गदनिग्रह (Gadanigraha): author, period, character",
+      "text_id": "gadanigraha"
+    },
+    {
+      "content_id": "note.intro.basavarajeeyam",
+      "kind": "study_note",
+      "path": "notes/note.intro.basavarajeeyam.json",
+      "order": 474,
+      "title": "Introduction — वासवराजीयम् (Basavarajeeyam): author, disputed period, character",
+      "text_id": "basavarajeeyam"
+    },
+    {
+      "content_id": "note.intro.bhojanakutuhalam",
+      "kind": "study_note",
+      "path": "notes/note.intro.bhojanakutuhalam.json",
+      "order": 475,
+      "title": "Introduction — भोजनकुतूहलम् (Bhojanakutuhalam): author, period, character",
+      "text_id": "bhojanakutuhalam",
+      "subject_ids": [
+        "AyUG-SW"
+      ]
+    },
+    {
+      "content_id": "note.intro.kshemakutuhalam",
+      "kind": "study_note",
+      "path": "notes/note.intro.kshemakutuhalam.json",
+      "order": 476,
+      "title": "Introduction — क्षेमकुतूहलम् (Kshemakutuhalam): author, period, character",
+      "text_id": "kshemakutuhalam",
+      "subject_ids": [
+        "AyUG-SW"
+      ]
+    },
+    {
+      "content_id": "note.intro.rasamrita",
+      "kind": "study_note",
+      "path": "notes/note.intro.rasamrita.json",
+      "order": 477,
+      "title": "Introduction — रसामृतम् (Rasamritam): author, period, structure, importance",
+      "text_id": "rasamrita",
+      "subject_ids": [
+        "AyUG-RB"
+      ]
     }
   ]
 }
