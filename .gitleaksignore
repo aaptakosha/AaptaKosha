@@ -1,0 +1,6 @@
+# Fingerprint-scoped allowlist entry (verified false positive, 20 Dec 2026):
+# generic-api-key matched a 41-char span of ordinary transliterated MCQ prompt
+# prose (prompt_hi) in the assessment file below at commit 831dbc0 — the span
+# contains spaces and no digits; it is question text, not a credential.
+# No secret value is recorded here; fingerprint only.
+831dbc00183a979faf5348d63437431c0bb3955b:packages/content/data/assessments/pv.aptopadesha-pariksha-pramana.set-1.json:generic-api-key:15
