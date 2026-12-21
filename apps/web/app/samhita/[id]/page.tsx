@@ -1,19 +1,33 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { noteReviewBadge } from "@aaptakosha/core";
+import { noteExams } from "@aaptakosha/content";
 import { ChapterReader } from "@/components/chapter-reader";
+import { Markdown } from "@/components/markdown";
+import { ReadingTracker } from "@/components/reading-tracker";
+import { ReviewBadge } from "@/components/review-badge";
 import { TextLevel } from "@/components/samhita-levels";
-import { content } from "@/lib/content";
+import { VerseActions } from "@/components/verse-actions";
+import { content, titleOf } from "@/lib/content";
 import { chapterDescription, getText, structures } from "@/lib/structure";
 import { pageMeta } from "@/lib/seo";
 
 /**
  * /samhita/<text> — a Samhita's cover card and its Sthana/Khanda cards;
- * /samhita/<content_id> — the chapter reader (the chapter hub's Read tab; part 1 of a long chapter).
+ * /samhita/<content_id> — the chapter reader (the chapter hub's Read tab; part 1 of a long chapter);
+ * /samhita/<text_id> for an intro-only classic — its detailed introduction note
+ * (the same note also reachable at /study/note.intro.<slug>).
  */
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [...structures.map((t) => ({ id: t.text_id })), ...content.list("samhita_chapter").map((e) => ({ id: e.content_id }))];
+  const ids = [
+    ...structures.map((t) => ({ id: t.text_id })),
+    ...content.list("samhita_chapter").map((e) => ({ id: e.content_id })),
+    ...content.introNotesWithoutChapters().flatMap((e) => (e.text_id ? [{ id: e.text_id }] : [])),
+  ];
+  return [...new Map(ids.map((x) => [x.id, x])).values()];
 }
 
 type Params = { params: Promise<{ id: string }> };
@@ -22,6 +36,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
   const t = getText(id);
   if (t) return { title: `${t.title.en} · ${t.title.sa}`, description: t.intro.importance.en, alternates: { canonical: `/samhita/${id}` } };
+  const intro = content.introNote(id);
+  if (intro) return pageMeta(`/samhita/${id}`, titleOf(intro), "Introduction — author lineage, period, structure, importance, curriculum relevance, commentaries and exam points.");
   const e = content.entry(id);
   return pageMeta(`/samhita/${id}`, e ? `${e.title_hi ?? id}` : id, e ? chapterDescription(e) : undefined);
 }
@@ -30,6 +46,28 @@ export default async function SamhitaIdPage({ params }: Params) {
   const { id } = await params;
   const t = getText(id);
   if (t) return <TextLevel text={t} />;
+  const intro = content.introNote(id);
+  if (intro) {
+    const doc = await content.get(intro.content_id);
+    if (doc.kind !== "study_note") notFound();
+    const exam = noteExams[intro.content_id];
+    return (
+      <div className="reader">
+        <div className="review-row"><ReviewBadge badge={noteReviewBadge(doc)} /></div>
+        <VerseActions contentId={intro.content_id} label={doc.title} />
+        <Markdown source={doc.body_md} />
+        {doc.related && (
+          <section className="verse-actions-row">
+            {doc.related.samhita && <Link className="btn" href={`/samhita/${doc.related.samhita}`}>📜 {titleOf(content.entry(doc.related.samhita)) || doc.related.samhita}</Link>}
+            {doc.related.assessment && <Link className="btn" href={`/practice/${doc.related.assessment}`}>✅ Practice</Link>}
+            {doc.related.dravya && <Link className="btn btn-ghost" href="/dravya">🌿 Dravya</Link>}
+          </section>
+        )}
+        {exam && <section className="verse-actions-row"><Link className="btn" href={`/study/${intro.content_id}/exam`}>📝 SAQ / LAQ / Viva{exam.mcq ? ` · MCQ ${exam.mcq}` : ""}</Link></section>}
+        <ReadingTracker contentId={intro.content_id} verseIds={[]} />
+      </div>
+    );
+  }
   if (!content.has(id)) notFound();
   return <ChapterReader ch={await content.get(id, "samhita_chapter")} page={1} />;
 }

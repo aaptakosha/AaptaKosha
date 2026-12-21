@@ -46,7 +46,7 @@ export default function SamhitaLibrary() {
           <ul className="chapter-list">
             {more.map((e) => (
               <li key={e.content_id}>
-                <Link href={`/study/${e.content_id}`} className="chapter-link">
+                <Link href={e.text_id ? `/samhita/${e.text_id}` : `/study/${e.content_id}`} className="chapter-link">
                   <span className="chapter-name">📖 {titleOf(e)}</span>
                 </Link>
               </li>
