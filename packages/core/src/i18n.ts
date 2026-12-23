@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL } from "./contact";
+
 /** UI strings in English and Hindi. Content language (Sanskrit/Hindi) is never translated by this. */
 export type Locale = "hi" | "en";
 export const LOCALES: readonly Locale[] = ["hi", "en"];
@@ -251,7 +253,7 @@ const en = {
   delete_account_confirm: "Delete my account permanently",
   delete_account_deleting: "Deleting…",
   delete_account_done: "Your account and its data have been deleted.",
-  delete_account_failed: "Your account could not be deleted. Check your connection and try again, or email aaptakosha@gmail.com.",
+  delete_account_failed: `Your account could not be deleted. Check your connection and try again, or email ${CONTACT_EMAIL}.`,
   delete_account_signin: "Sign in to the account you want to delete.",
   app_version: "Version",
   nav_bams: "BAMS",
@@ -589,7 +591,7 @@ const hi: Record<MessageKey, string> = {
   delete_account_confirm: "मेरा खाता स्थायी रूप से हटाएँ",
   delete_account_deleting: "हटाया जा रहा है…",
   delete_account_done: "आपका खाता और उसका डेटा हटा दिया गया है।",
-  delete_account_failed: "खाता नहीं हटाया जा सका। अपना इंटरनेट कनेक्शन जाँचकर फिर कोशिश करें, या aaptakosha@gmail.com पर ईमेल करें।",
+  delete_account_failed: `खाता नहीं हटाया जा सका। अपना इंटरनेट कनेक्शन जाँचकर फिर कोशिश करें, या ${CONTACT_EMAIL} पर ईमेल करें।`,
   delete_account_signin: "जिस खाते को हटाना है, उसमें साइन इन करें।",
   app_version: "संस्करण",
   nav_bams: "बी.ए.एम.एस.",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CONTACT_EMAIL } from "@aaptakosha/core";
 import { DeleteAccount } from "@/components/delete-account";
 
 export const metadata: Metadata = {
@@ -49,7 +50,7 @@ export default function DeleteAccountPage() {
 
       <h2>Can&apos;t sign in?</h2>
       <p>
-        Email <a href="mailto:aaptakosha@gmail.com?subject=Delete%20my%20AaptaKosha%20account">aaptakosha@gmail.com</a> from the
+        Email <a href={`mailto:${CONTACT_EMAIL}?subject=Delete%20my%20AaptaKosha%20account`}>{CONTACT_EMAIL}</a> from the
         address you signed up with, asking us to delete your account. We will delete it within 30 days.
       </p>
 
@@ -63,7 +64,7 @@ export default function DeleteAccountPage() {
         <p>
           आपका साइन-इन खाता, प्रोफ़ाइल, प्रगति, बुकमार्क, नोट्स, फ्लैशकार्ड समीक्षा, क्विज़ प्रयास और स्ट्रीक तुरंत और स्थायी रूप से
           हट जाते हैं। आपकी भेजी प्रतिक्रिया आपके खाते या ईमेल के बिना रखी जाती है। साइन इन न हो पाए तो
-          aaptakosha@gmail.com पर अपने खाते के ईमेल से लिखें; 30 दिनों के भीतर खाता हटा दिया जाएगा।
+          {CONTACT_EMAIL} पर अपने खाते के ईमेल से लिखें; 30 दिनों के भीतर खाता हटा दिया जाएगा।
         </p>
       </section>
 
