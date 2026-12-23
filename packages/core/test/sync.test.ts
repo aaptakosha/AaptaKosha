@@ -10,6 +10,10 @@ import { emptyUserData, setPref, toggleBookmark, upsertNote, type UserData } fro
  * (row-level constraint vs a statement-level error).
  */
 
+// The core tsconfig sets "types": [], so Node and DOM globals are not declared.
+// One test spies on console.warn; declare just the shape it uses.
+declare const console: { warn: (...args: unknown[]) => void };
+
 type Row = Record<string, unknown>;
 type PgError = { message: string; code?: string } | null;
 
