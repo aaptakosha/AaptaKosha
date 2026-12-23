@@ -12,6 +12,11 @@
   "engines": {
     "node": ">=22.12.0"
   },
+  "pnpm": {
+    "overrides": {
+      "minimatch": "^11.0.10"
+    }
+  },
   "scripts": {
     "dev:web": "pnpm --filter @aaptakosha/web dev",
     "dev:mobile": "pnpm --filter @aaptakosha/mobile start",
