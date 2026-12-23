@@ -26,7 +26,7 @@ export type PlainStore = {
   setItem(key: string, value: string): void | Promise<void>;
   removeItem(key: string): void | Promise<void>;
   /** Needed to find sessions left by older builds. Without it, only the known keys are tried. */
-  getAllKeys?(): string[] | Promise<string[]>;
+  getAllKeys?(): readonly string[] | Promise<readonly string[]>;
 };
 
 /** The keystore, shaped like expo-secure-store's async API. */
@@ -245,7 +245,7 @@ export function createAuthStorage(options: AuthStorageOptions): AuthStorage {
 
   async function legacyKeys(): Promise<string[]> {
     const known = [storageKey, `${storageKey}-code-verifier`];
-    let listed: string[] = [];
+    let listed: readonly string[] = [];
     try {
       listed = plain.getAllKeys ? await plain.getAllKeys() : [];
     } catch {
