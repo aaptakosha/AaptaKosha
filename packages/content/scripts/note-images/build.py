@@ -1765,30 +1765,6 @@ def ks22_shukra_artava():
 
 
 # ---------------------------------------------------------------- क्रियाशरीर 23 मल-विसर्जन
-def ks23_nephron():
-    s = Svg(800, 470, "वृक्काणु — nephron and JG apparatus",
-            "The nephron segments with the work each does, the filtration forces and the two clearance markers.")
-    s.header("वृक्काणु", "ग्लोमेरुलस से संग्राही नलिका तक · और छानने के बल")
-    segs = [("ग्लोमेरुलस + बोमैन कैप्सूल", "छानना — १२५ mL/मिनट, शुद्ध दाब ≈१० mmHg", "saffron"),
-            ("समीपस्थ कुंडलित नलिका", "६५% Na⁺-जल, समस्त ग्लूकोज़, अमीनो अम्ल", "teal"),
-            ("हेनले-पाश", "मोटा आरोही Na⁺-K⁺-2Cl⁻; जल के लिए अभेद्य", "blue"),
-            ("दूरस्थ कुंडलित नलिका", "Na⁺-Cl⁻ (थाइज़ाइड), Ca²⁺ PTH से", "purple"),
-            ("संग्राही नलिका", "एल्डोस्टेरॉन Na⁺; ADH → एक्वापोरिन-2", "green")]
-    y = 130
-    for name, work, col in segs:
-        c = P[col]
-        s.rect(34, y, 300, 50, fill=c[1], stroke=c[0], sw=2, rx=10)
-        s.text(50, y + 32, name, 17, c[2], bold=True, maxw=270)
-        s.rect(346, y, 420, 50, fill="#ffffff", stroke=c[0], sw=2, rx=10)
-        s.text(360, y + 32, work, 15, INK, maxw=392)
-        y += 56
-    s.rect(34, 412, 356, 46, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
-    s.text(52, 440, "इनुलिन क्लीयरेंस = GFR · PAH = वृक्क प्लाज़्मा प्रवाह", 15, P["red"][2], bold=True, maxw=320)
-    s.rect(410, 412, 356, 46, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
-    s.text(428, 440, "मैकुला डेंसा NaCl पढ़ता · JG कोशिकाएँ रेनिन छोड़ती हैं", 14, P["blue"][2], bold=True, maxw=320)
-    return s
-
-
 def ks23_excretion_flow():
     s = Svg(800, 470, "मल-विसर्जन — the route from kidney to bladder",
             "Filtration, reabsorption, concentration and storage with the numbers that carry the chapter.")
@@ -2402,6 +2378,34 @@ def ks18_immunity_boxes():
     return s
 
 
+
+def ks23_detrusor_sphincters():
+    s = Svg(800, 712, "बस्ति का भराव और त्याग — मूत्राशय-पेशी और दो संकोचनी",
+            "Two blocks: storage, with the detrusor relaxed and both sphincters closed; voiding, with the detrusor "
+            "contracting, the internal sphincter opening and the external sphincter released. Below, the two lesion patterns.")
+    s.header("बस्ति का भराव और त्याग", "मूत्राशय-पेशी और दो संकोचनी · S2–S4, पोंस और वल्कुट")
+    g, b, r = P["green"], P["blue"], P["red"]
+    s.rect(40, 126, 720, 42, fill=g[1], stroke=g[0], sw=2, rx=10)
+    s.text(58, 155, "भराव — रोक", 26, g[2], bold=True, maxw=680)
+    for k, t in enumerate(["मूत्राशय-पेशी शिथिल रहती है — भरने में दाब नहीं बढ़ता",
+                           "आन्तरिक संकोचनी बंद — अनैच्छिक, चिकनी पेशी",
+                           "बाह्य संकोचनी बंद — ऐच्छिक, रेखित पेशी, पुडेंडल तंत्रिका",
+                           "पहली इच्छा ≈ १५० mL · पूर्ण संवेदना ≈ ३००–४०० mL"]):
+        s.text(58, 205 + k * 40, t, 24, INK, maxw=690)
+    s.rect(40, 366, 720, 42, fill=b[1], stroke=b[0], sw=2, rx=10)
+    s.text(58, 395, "त्याग — खाली करना", 26, b[2], bold=True, maxw=680)
+    for k, t in enumerate(["मूत्राशय-पेशी संकुचन — श्रोणि तंत्रिका, S2–S4",
+                           "आन्तरिक संकोचनी खुलती है — स्वतः",
+                           "बाह्य संकोचनी ढीली होती है — पुडेंडल अवरोध हटता है",
+                           "पोंस का केंद्र समन्वय करता है · वल्कुट से ऐच्छिक नियंत्रण"]):
+        s.text(58, 445 + k * 40, t, 24, INK, maxw=690)
+    s.rect(40, 612, 348, 56, fill=r[1], stroke=r[0], sw=2, rx=10)
+    s.text(58, 646, "सैक्रल से ऊपर घाव → स्वचालित प्रतिवर्त बस्ति", 19, r[2], maxw=320)
+    s.rect(412, 612, 348, 56, fill=r[1], stroke=r[0], sw=2, rx=10)
+    s.text(430, 646, "सैक्रल क्षति → शिथिल अतिप्रवाह बस्ति", 19, r[2], maxw=320)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -2438,9 +2442,9 @@ FIGS = {
     "ks-22-hpo-axis": ks22_hpo_axis,
     "ks-22-ovarian-cycle": ks22_ovarian_cycle,
     "ks-22-shukra-artava": ks22_shukra_artava,
-    "ks-23-nephron": ks23_nephron,
     "ks-23-excretion-flow": ks23_excretion_flow,
     "ks-23-mala-three": ks23_mala_three,
+    "ks-23-detrusor-sphincters": ks23_detrusor_sphincters,
     "ks-24-vision-optics": ks24_vision_optics,
     "ks-24-hearing-path": ks24_hearing_path,
     "ks-24-sleep-architecture": ks24_sleep_architecture,
