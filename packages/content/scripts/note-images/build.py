@@ -1441,7 +1441,7 @@ def rs18_marma_four_lenses():
     Four rails of equal length: every classification divides the whole 107, but in very
     different proportions. That proportion, not the bare numbers, is what questions test.
     """
-    s = Svg(900, 690, "एक ही १०७, चार दृष्टियाँ",
+    s = Svg(900, 726, "एक ही १०७, चार दृष्टियाँ",
             "Four proportional bars, each 107 units long: रचना 11-41-27-8-20, क्षेत्र 44-12-14-37, परिणाम 19-33-3-44-8, प्रमाण 29-16-4-4-54.")
     s.header("एक ही १०७, चार दृष्टियाँ", "हर वर्गीकरण पूरे १०७ का बँटवारा है — पट्टी बराबर लम्बी, बँटवारा बिल्कुल अलग (सु. शा. ६/४–८)")
 
@@ -1490,7 +1490,7 @@ def rs18_marma_four_lenses():
             tw = text_width(label, 15, True)
             # keep the label inside the rail's span so nothing is clipped at the edges
             if anc == "middle":
-                lx = min(max(lx, x0 + tw / 2 + 2), x0 + rail_w - tw / 2 - 2)
+                lx = min(max(lx, x0 + tw / 2 + 4), x0 + rail_w - tw / 2 - 12)
             elif anc == "start" and lx + tw > x0 + rail_w - 2:
                 anc, lx = "end", cx - 6
             elif anc == "end" and lx - tw < x0 + 2:
@@ -1506,9 +1506,12 @@ def rs18_marma_four_lenses():
     s.text(x0 + rail_w / 2, tops[0] - 20, "हर पट्टी ० से १०७ तक — कुल योग एक ही", 16, MUTED, anchor="middle")
     s.text(x0 + rail_w - 4, tops[0] - 20, "= १०७", 17, MUTED, bold=True, anchor="end")
 
-    s.text(40, 620, "वाग्भट छठा भेद जोड़ते हैं — धमनी मर्म ९ (अ. हृ. शा. ४/४२); इसीलिए उनमें सिरा ३७ और स्नायु २३", 15, MUTED, maxw=820)
-    s.rect(40, 636, 820, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
-    s.text(58, 662, "सबसे छोटा वर्ग ३ मर्म का, सबसे बड़ा ५४ — परीक्षा संख्या नहीं, यही अनुपात पूछती है", 18, P["red"][2], bold=True, maxw=790)
+    s.rect(40, 606, 820, 66, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
+    s.text(56, 628, "वाग्भट का छठा भेद जोड़ नहीं, बँटवारा है — वही १०७: मांस १० (गुद नहीं) · सिरा ३७ · स्नायु २३ · अस्थि ८ · सन्धि २० · धमनी ९", 15, P["blue"][2], bold=True, maxw=792)
+    s.text(56, 650, "गुद मांस से और अपस्तम्भ-विधुर-शृङ्गाटक सिरा से धमनी में; फण-कक्षधर सिरा में, अपाङ्ग स्नायु में आए — योग वही १० + ३७ + २३ + ८ + २० + ९ = १०७", 14, INK, maxw=792)
+    s.text(56, 668, "सुश्रुत ११-४१-२७-८-२० · वाग्भट १०-३७-२३-८-२०-९ · अ. हृ. शा. ४/४०–४२", 14, MUTED, maxw=792)
+    s.rect(40, 684, 820, 34, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
+    s.text(58, 707, "सबसे छोटा वर्ग ३ मर्म का, सबसे बड़ा ५४ — परीक्षा संख्या नहीं, यही अनुपात पूछती है", 17, P["red"][2], bold=True, maxw=790)
     return s
 
 
