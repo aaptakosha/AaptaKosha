@@ -1757,6 +1757,78 @@ def ks22_shukra_artava():
 
 
 
+# ---------------------------------------------------------------- क्रियाशरीर 23 मल-विसर्जन
+def ks23_nephron():
+    s = Svg(800, 470, "वृक्काणु — nephron and JG apparatus",
+            "The nephron segments with the work each does, the filtration forces and the two clearance markers.")
+    s.header("वृक्काणु", "ग्लोमेरुलस से संग्राही नलिका तक · और छानने के बल")
+    segs = [("ग्लोमेरुलस + बोमैन कैप्सूल", "छानना — १२५ mL/मिनट, शुद्ध दाब ≈१० mmHg", "saffron"),
+            ("समीपस्थ कुंडलित नलिका", "६५% Na⁺-जल, समस्त ग्लूकोज़, अमीनो अम्ल", "teal"),
+            ("हेनले-पाश", "मोटा आरोही Na⁺-K⁺-2Cl⁻; जल के लिए अभेद्य", "blue"),
+            ("दूरस्थ कुंडलित नलिका", "Na⁺-Cl⁻ (थाइज़ाइड), Ca²⁺ PTH से", "purple"),
+            ("संग्राही नलिका", "एल्डोस्टेरॉन Na⁺; ADH → एक्वापोरिन-2", "green")]
+    y = 130
+    for name, work, col in segs:
+        c = P[col]
+        s.rect(34, y, 300, 50, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(50, y + 32, name, 17, c[2], bold=True, maxw=270)
+        s.rect(346, y, 420, 50, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+        s.text(360, y + 32, work, 15, INK, maxw=392)
+        y += 56
+    s.rect(34, 412, 356, 46, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
+    s.text(52, 440, "इनुलिन क्लीयरेंस = GFR · PAH = वृक्क प्लाज़्मा प्रवाह", 15, P["red"][2], bold=True, maxw=320)
+    s.rect(410, 412, 356, 46, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
+    s.text(428, 440, "मैकुला डेंसा NaCl पढ़ता · JG कोशिकाएँ रेनिन छोड़ती हैं", 14, P["blue"][2], bold=True, maxw=320)
+    return s
+
+
+def ks23_excretion_flow():
+    s = Svg(800, 470, "मल-विसर्जन — the route from kidney to bladder",
+            "Filtration, reabsorption, concentration and storage with the numbers that carry the chapter.")
+    s.header("मल-विसर्जन का मार्ग", "१८० लीटर छनता · ९९% लौटता · १–१.५ लीटर निकलता")
+    steps = [("१. छानना", "GFR १२५ mL/मिनट · शुद्ध दाब ≈ १० mmHg", "saffron"),
+             ("२. पुनःशोषण", "समीपस्थ ६५% · पाश से सांद्रता", "teal"),
+             ("३. स्राव और सांद्रण", "ADH, एल्डोस्टेरॉन · ५० से १२०० mOsm/L", "blue"),
+             ("४. बस्ति में संचय", "पहली इच्छा ≈ १५० mL · पूर्णता ३००–४०० mL", "purple"),
+             ("५. त्याग", "S2–S4 प्रतिवर्त · पुडेंडल ऐच्छिक नियंत्रण", "green")]
+    y = 130
+    for name, detail, col in steps:
+        c = P[col]
+        s.rect(34, y, 732, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(52, y + 22, name, 18, c[2], bold=True, maxw=690)
+        s.text(52, y + 43, detail, 15, INK, maxw=690)
+        y += 58
+    s.text(400, 452, "ओलिग्यूरिया < ४०० mL · एन्यूरिया < १०० mL · पॉलीयूरिया > ३ लीटर · SG १.००३–१.०३० · pH ≈ ६", 15, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks23_mala_three():
+    s = Svg(800, 470, "तीन मल — karma, root and measure",
+            "पुरीष, मूत्र and स्वेद with the karma सु. सू. १५ gives each, their srotas roots and the anjali measure.")
+    s.header("तीन मल", "सु. सू. १५ · च. वि. ५/८ · च. शा. ७/१५")
+    rows = [("पुरीष", "उपस्तम्भ · वायु-अग्नि धारण", "पक्वाशय + गुद", "७ अञ्जलि", "saffron"),
+            ("मूत्र", "बस्तिपूरण · विक्लेदन", "बस्ति + वंक्षण / शेफ", "४ अञ्जलि", "blue"),
+            ("स्वेद", "क्लेद · त्वक्सौकुमार्य", "मेद + लोमकूप", "दश अञ्जलि उदक में", "green")]
+    y = 132
+    for name, karma, root, meas, col in rows:
+        c = P[col]
+        s.rect(34, y, 110, 96, fill=c[1], stroke=c[0], sw=3, rx=12)
+        s.text(89, y + 56, name, 20, c[2], bold=True, anchor="middle")
+        s.rect(152, y, 250, 96, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+        s.text(166, y + 26, "कर्म", 13, MUTED, bold=True)
+        s.text(166, y + 48, karma, 14, INK, maxw=222)
+        s.rect(410, y, 220, 96, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+        s.text(424, y + 26, "स्रोतस् मूल", 13, MUTED, bold=True)
+        s.text(424, y + 48, root, 14, INK, maxw=192)
+        s.rect(638, y, 128, 96, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(652, y + 26, "प्रमाण", 13, c[2], bold=True)
+        s.text(652, y + 48, meas, 13, INK, maxw=100)
+        y += 104
+    s.text(400, 448, "मल केवल मल नहीं — सामान्य मात्रा में वह शरीर को सँभालता है; वृद्धि और क्षय दोनों रोग देते हैं", 15, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1793,6 +1865,9 @@ FIGS = {
     "ks-22-hpo-axis": ks22_hpo_axis,
     "ks-22-ovarian-cycle": ks22_ovarian_cycle,
     "ks-22-shukra-artava": ks22_shukra_artava,
+    "ks-23-nephron": ks23_nephron,
+    "ks-23-excretion-flow": ks23_excretion_flow,
+    "ks-23-mala-three": ks23_mala_three,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
