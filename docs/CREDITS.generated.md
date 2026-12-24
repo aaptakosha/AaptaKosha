@@ -6,11 +6,12 @@ source, the licence, and what we changed. Figures drawn from scratch are not lis
 carry no third-party rights.
 
 
-## CC BY 4.0 (1 asset)
+## CC BY 4.0 (2 assets)
 
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 
 | Chapter | Source | Used for | Changes |
 |---|---|---|---|
+| rs11 | [Kidney](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/rs11/kidney/rein_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
 | rs17 | [Skin](https://smart.servier.com/smart_image/skin/) | packages/content/assets/figures/rs17/skin/skin.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |

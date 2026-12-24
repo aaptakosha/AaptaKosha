@@ -2,15 +2,15 @@
  "name": "rs-17-twacha-plate",
  "canvas": [
   900,
-  680
+  700
  ],
  "title": "त्वचा — संरचना और सात परतें",
- "sub": "आधुनिक संरचना पर सुश्रुत का क्रम · सु. शा. ४/४",
+ "sub": "सु. शा. ४/४",
  "bases": [
   {
    "file": "../../../assets/figures/rs17/skin/skin.png",
    "x": 320,
-   "y": 176,
+   "y": 210,
    "w": 460,
    "h": 448
   }
@@ -19,108 +19,119 @@
   {
    "t": "अवभासिनी",
    "m": "१/१८",
-   "x": 300,
-   "y": 180,
-   "anchor": "end",
+   "x": 470,
+   "y": 196,
+   "anchor": "start",
+   "colour": "teal",
    "to": [
-    426,
-    250
+    566,
+    329
    ],
-   "colour": "teal"
-  },
-  {
-   "t": "लोहिता",
-   "m": "१/१६",
-   "x": 300,
-   "y": 232,
-   "anchor": "end",
-   "to": [
-    511,
-    244
-   ],
-   "colour": "blue"
+   "mi": true
   },
   {
    "t": "श्वेता",
    "m": "१/१२",
-   "x": 300,
-   "y": 284,
-   "anchor": "end",
+   "x": 662,
+   "y": 196,
+   "anchor": "start",
+   "colour": "purple",
    "to": [
-    595,
-    240
+    642,
+    337
    ],
-   "colour": "purple"
+   "mi": true
+  },
+  {
+   "t": "लोहिता",
+   "m": "१/१६",
+   "x": 556,
+   "y": 238,
+   "anchor": "start",
+   "colour": "blue",
+   "to": [
+    604,
+    333
+   ],
+   "mi": true
   },
   {
    "t": "ताम्रा",
    "m": "१/८",
-   "x": 300,
-   "y": 336,
-   "anchor": "end",
+   "x": 742,
+   "y": 238,
+   "anchor": "start",
+   "colour": "green",
    "to": [
-    451,
-    296
+    682,
+    341
    ],
-   "colour": "green"
+   "mi": true
   },
   {
    "t": "वेदिनी",
    "m": "१/५",
-   "x": 300,
-   "y": 388,
+   "x": 306,
+   "y": 380,
    "anchor": "end",
+   "colour": "saffron",
    "to": [
-    557,
-    413
+    525,
+    388
    ],
-   "colour": "saffron"
+   "mi": true
   },
   {
    "t": "रोहिणी",
    "m": "१",
-   "x": 300,
+   "x": 306,
    "y": 440,
    "anchor": "end",
+   "colour": "red",
    "to": [
-    583,
-    506
+    520,
+    430
    ],
-   "colour": "red"
+   "mi": true
   },
   {
    "t": "मांसधरा",
    "m": "२",
-   "x": 300,
-   "y": 492,
+   "x": 306,
+   "y": 520,
    "anchor": "end",
+   "colour": "brown",
    "to": [
-    481,
-    549
+    532,
+    507
    ],
-   "colour": "brown"
+   "mi": true
   },
   {
    "t": "रोमकूप",
-   "x": 790,
-   "y": 300,
-   "anchor": "start",
-   "to": [
-    763,
-    396
-   ],
-   "colour": "purple"
-  },
-  {
-   "t": "स्वेद-ग्रन्थि",
+   "m": "",
    "x": 790,
    "y": 470,
    "anchor": "start",
+   "colour": "purple",
    "to": [
-    667,
-    439
+    735,
+    444
    ],
-   "colour": "green"
+   "mi": false
+  },
+  {
+   "t": "स्वेद-ग्रन्थि",
+   "m": "",
+   "x": 790,
+   "y": 540,
+   "anchor": "start",
+   "colour": "green",
+   "to": [
+    690,
+    504
+   ],
+   "mi": false
   }
  ]
 }

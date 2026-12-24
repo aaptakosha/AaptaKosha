@@ -54,7 +54,17 @@ def build(spec, spec_path):
             anchor = "end"
         parts.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="700" fill="{col[2]}" text-anchor="{anchor}">{lab["t"]}</text>')
         if lab.get("m"):
-            parts.append(f'<text x="{x}" y="{y + 17}" font-size="14" fill="{MUTED}" text-anchor="{anchor}">{lab["m"]}</text>')
+            mw = text_width(lab["m"], 14, False)
+            if lab.get("mi"):
+                # measure sits inline after the name, which halves the text mass
+                mx = x + tw + 6 if anchor == "start" else x - mw if anchor == "end" else x + tw / 2 + 6
+                manchor = "start" if anchor == "start" else "end" if anchor == "end" else "start"
+                if anchor == "end":
+                    parts.append(f'<text x="{x - mw}" y="{y}" font-size="14" fill="{MUTED}" text-anchor="start">{lab["m"]}</text>')
+                else:
+                    parts.append(f'<text x="{mx}" y="{y}" font-size="14" fill="{MUTED}" text-anchor="{manchor}">{lab["m"]}</text>')
+            else:
+                parts.append(f'<text x="{x}" y="{y + 17}" font-size="14" fill="{MUTED}" text-anchor="{anchor}">{lab["m"]}</text>')
         if lab.get("to"):
             tx, ty = lab["to"]
             sx = x + (6 if anchor == "start" else -6 if anchor == "end" else 0)
