@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q01",
-      "prompt_hi": "The A band of a sarcomere represents the length of",
+      "prompt_hi": "कंकाल पेशी की विशेषताएँ कौन-सी हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Thick (myosin) filaments"
+          "text_hi": "ऐच्छिक, धारीदार, बहुकेन्द्रकीय"
         },
         {
           "option_id": "b",
-          "text_hi": "Thin (actin) filaments only"
+          "text_hi": "ऐच्छिक, अधारीदार, बहुकेन्द्रकीय"
         },
         {
           "option_id": "c",
-          "text_hi": "The Z line"
+          "text_hi": "अनैच्छिक, धारीदार, एककेन्द्रकीय"
         },
         {
           "option_id": "d",
-          "text_hi": "T-tubules"
+          "text_hi": "अनैच्छिक, अधारीदार, एककेन्द्रकीय"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "A band stays constant during contraction.",
+      "explanation_hi": "कंकाल पेशी ऐच्छिक, धारीदार और बहुकेन्द्रकीय होती है, और शरीर-भार का लगभग चालीस प्रतिशत बनाती है।",
       "refs": [
         "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
       ],
@@ -42,29 +42,29 @@
     },
     {
       "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q02",
-      "prompt_hi": "Ca²⁺-binding regulatory protein in skeletal muscle",
+      "prompt_hi": "चिकनी पेशी में कैल्शियम किस प्रोटीन से बंधकर संकुचन चलाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Calmodulin"
+          "text_hi": "मायोग्लोबिन"
         },
         {
           "option_id": "b",
-          "text_hi": "Tropomyosin"
+          "text_hi": "ट्रोपोनिन C"
         },
         {
           "option_id": "c",
-          "text_hi": "Troponin C"
+          "text_hi": "ट्रोपोमायोसिन"
         },
         {
           "option_id": "d",
-          "text_hi": "Myoglobin"
+          "text_hi": "कैल्मोड्युलिन"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "Troponin C — Smooth muscle uses calmodulin",
+      "explanation_hi": "चिकनी पेशी में कैल्शियम कैल्मोड्युलिन से बंधता है, जो मायोसिन लाइट चेन काइनेज़ को सक्रिय करता है; ट्रोपोनिन C धारीदार पेशी में होता है।",
       "refs": [
         "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q03",
-      "prompt_hi": "सुश्रुत के अनुसार पेशियों की संख्या",
+      "prompt_hi": "संकुचन के समय सार्कोमियर में कौन-सा बैंड अपरिवर्तित रहता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "३००"
+          "text_hi": "I बैंड"
         },
         {
           "option_id": "b",
-          "text_hi": "५००"
+          "text_hi": "A बैंड"
         },
         {
           "option_id": "c",
-          "text_hi": "७००"
+          "text_hi": "Z रेखा से Z रेखा की दूरी"
         },
         {
           "option_id": "d",
-          "text_hi": "४००"
+          "text_hi": "H क्षेत्र"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "५०० — पञ्च पेशीशतानि भवन्ति — सु. शा. ५/३७",
+      "explanation_hi": "A बैंड मोटे मायोसिन फिलामेंट की लम्बाई है और संकुचन में स्थिर रहता है; I बैंड तथा H क्षेत्र छोटे होते हैं और Z रेखाएँ पास आती हैं।",
       "refs": [
         "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
       ],
@@ -102,19 +102,589 @@
     },
     {
       "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q04",
-      "prompt_hi": "चरक के अनुसार मांसवह स्रोतस् का मूल",
+      "prompt_hi": "सार्कोमियर की सीमा किन रेखाओं के बीच होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वृषण और शेफ"
+          "text_hi": "A बैंड से I बैंड"
         },
         {
           "option_id": "b",
-          "text_hi": "वृक्क और वपावहन"
+          "text_hi": "M रेखा से M रेखा"
         },
         {
           "option_id": "c",
-          "text_hi": "मेद और जघन"
+          "text_hi": "Z रेखा से Z रेखा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "H क्षेत्र से Z रेखा"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सार्कोमियर दो Z रेखाओं के बीच की इकाई है और विराम में लगभग २–२.५ माइक्रोमीटर लम्बी होती है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q05",
+      "prompt_hi": "ट्रोपोनिन का कौन-सा घटक कैल्शियम बाँधता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ट्रोपोमायोसिन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ट्रोपोनिन I"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ट्रोपोनिन T"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ट्रोपोनिन C"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "ट्रोपोनिन C कैल्शियम बाँधता है, ट्रोपोनिन T ट्रोपोमायोसिन से जुड़ता है और ट्रोपोनिन I अवरोध करता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q06",
+      "prompt_hi": "T-नलिका और सार्कोप्लाज़्मिक जलाशय की अन्तस्थ पुटिका मिलकर क्या बनाते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "क्रॉस-ब्रिज"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सार्कोमियर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "त्रिक (triad)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मोटर अन्त-प्लेट"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "एक T-नलिका और दोनों ओर की अन्तस्थ पुटिकाएँ मिलकर त्रिक बनाती हैं; यहीं DHP ग्राही से रायनोडीन ग्राही तक संकेत जाता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q07",
+      "prompt_hi": "मोटर अन्त-प्लेट पर तंत्रिका से पेशी में संकेत किसके द्वारा पहुँचता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "डोपामिन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "एसिटिलकोलीन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "नॉरएड्रेनालीन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "GABA"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "तंत्रिका-सिरे से एसिटिलकोलीन निकलता है और मोटर अन्त-प्लेट के निकोटिनिक ग्राहियों पर लगकर अन्त-प्लेट विभव बनाता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q08",
+      "prompt_hi": "निकोटिनिक ग्राही को अवरुद्ध करने वाला पदार्थ कौन है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "क्यूरेयर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "एट्रोपिन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "फिज़ोस्टिग्मिन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नियोस्टिग्मिन"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "क्यूरेयर निकोटिनिक ग्राही को अवरुद्ध करता है, जबकि नियोस्टिग्मिन एसिटिलकोलिनेस्टरेज़ को रोकता है; माइस्थीनिया ग्रेविस में ग्राही के विरुद्ध प्रतिपिण्ड बनते हैं।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q09",
+      "prompt_hi": "माइस्थीनिया ग्रेविस में किसके विरुद्ध प्रतिपिण्ड बनते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "एसिटिलकोलीन ग्राही"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "एसिटिलकोलिनेस्टरेज़"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रायनोडीन ग्राही"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ट्रोपोनिन C"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "माइस्थीनिया ग्रेविस में एसिटिलकोलीन ग्राही के विरुद्ध प्रतिपिण्ड बनते हैं, जिससे थकान के साथ दुर्बलता और पलक गिरना होता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q10",
+      "prompt_hi": "संकुचन के बाद शिथिलन में कैल्शियम वापस कौन भेजता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कैल्मोड्युलिन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "SERCA पम्प"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रायनोडीन ग्राही"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "DHP ग्राही"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "SERCA पम्प कैल्शियम को सार्कोप्लाज़्मिक जलाशय में वापस भेजता है और उसे भी ATP चाहिए, इसीलिए ATP की कमी से शिथिलन नहीं होता।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q11",
+      "prompt_hi": "मृत्यु-दृढ़ता (rigor mortis) का कारण क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कैल्शियम की अधिकता, जिससे पेशी सिकुड़ी रह जाती है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "एसिटिलकोलीन की कमी"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ATP के अभाव में मायोसिन सिरों का जुड़ा रहना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पोटैशियम की वृद्धि"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "मृत्यु के बाद ATP समाप्त हो जाता है, इसलिए मायोसिन सिरे एक्टिन से अलग नहीं हो पाते और पेशी कठोर हो जाती है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q12",
+      "prompt_hi": "एक मोटर इकाई (motor unit) क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "एक सार्कोमियर और उसका T-नलिका"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "एक पेशी-तन्तु और उससे जुड़ी एक ही तंत्रिका शाखा, जो उसे संक्रमित करती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "एक पेशी और उसका स्नायु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "एक मोटर न्यूरॉन और उससे संक्रमित सभी पेशी-तन्तु"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "मोटर इकाई एक मोटर न्यूरॉन तथा उससे संक्रमित सभी पेशी-तन्तुओं से बनती है; नेत्र-पेशियों में कुछ ही तन्तु होते हैं और गैस्ट्रोक्नेमियस में अनेक।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q13",
+      "prompt_hi": "पेशी में बल बढ़ाने के दो मुख्य तरीके कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मोटर इकाइयों की भर्ती और आवृत्ति योग"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल तापमान बढ़ाना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल तन्तु का आकार बढ़ाना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल कैल्शियम बढ़ाना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "बल मोटर इकाइयों की भर्ती से और आवृत्ति-योग से बढ़ता है; अधिक आवृत्ति पर योग टिटेनस बन जाता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q14",
+      "prompt_hi": "भार उठाते समय पेशी की लम्बाई बदलती है किन्तु तनाव स्थिर रहता है — यह कौन-सा संकुचन है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सममितीय (isometric)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "समतानिक (isotonic)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "टिटेनस"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "लैच"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "समतानिक संकुचन में लम्बाई बदलती है और तनाव स्थिर रहता है, जबकि सममितीय में तनाव बढ़ता है और लम्बाई स्थिर रहती है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q15",
+      "prompt_hi": "अधिकतम बल किस सार्कोमियर लम्बाई पर मिलता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अत्यधिक खिंची लम्बाई पर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अत्यधिक छोटी लम्बाई पर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "लम्बाई से पूर्णतः स्वतंत्र, क्योंकि बल केवल कैल्शियम पर निर्भर है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "विराम-लम्बाई पर, जहाँ अतिव्यापन इष्टतम है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "लम्बाई-तनाव सम्बन्ध में विराम-लम्बाई पर ऐक्टिन-मायोसिन अतिव्यापन इष्टतम होता है, इसलिए बल अधिकतम मिलता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q16",
+      "prompt_hi": "टाइप I पेशी-तन्तु की विशेषता क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्वेत, ग्लाइकोलिटिक, जल्दी थकने वाले"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल हृदय में पाए जाने वाले"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "लाल, मायोग्लोबिन-युक्त, थकान-प्रतिरोधी"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अनैच्छिक और अधारीदार"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "टाइप I तन्तु लाल, मायोग्लोबिन तथा माइटोकॉन्ड्रिया से भरपूर और थकान-प्रतिरोधी होते हैं — मुद्रा और मैराथन के लिए; टाइप II श्वेत और ग्लाइकोलिटिक हैं।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q17",
+      "prompt_hi": "अधिकतम परिश्रम में फॉस्फोक्रिएटिन ऊर्जा लगभग कितने समय देती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१ से २ सेकंड"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१ से १.५ मिनट"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "८ से १० सेकंड"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१ घंटा"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "संचित ATP कुछ सेकंड, फॉस्फोक्रिएटिन लगभग ८–१० सेकंड, अवायवीय ग्लाइकोलिसिस १–१.५ मिनट और वायवीय ऑक्सीकरण दीर्घकाल तक ऊर्जा देता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q18",
+      "prompt_hi": "पेशी-तनाव (muscle tone) किस प्रतिवर्त से बना रहता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पुतली प्रतिवर्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "खिंचाव प्रतिवर्त (stretch reflex)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दबाव-ग्राही प्रतिवर्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रक्षा प्रतिवर्त"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "पेशी-तनाव पेशी-तकली से चलने वाले खिंचाव प्रतिवर्त से बना हल्का सतत संकुचन है; यह स्पास्टिसिटी या टिटेनस से भिन्न है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q19",
+      "prompt_hi": "सुश्रुत के अनुसार पेशियों की कुल संख्या कितनी है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पाँच सौ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चार सौ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छह सौ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नौ सौ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/३७ में पाँच सौ पेशियाँ हैं — चार सौ शाखाओं में, छियासठ कोष्ठ में और चौंतीस ग्रीवा से ऊपर; स्त्रियों में बीस अधिक।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q20",
+      "prompt_hi": "चरक के अनुसार पेशियों की संख्या कितनी है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तीन सौ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पाँच सौ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सात सौ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चार सौ"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "च. शा. ७/१४ में चरक चार सौ पेशियाँ गिनते हैं — यह सुश्रुत की पाँच सौ की गणना से भिन्न है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q21",
+      "prompt_hi": "स्त्रियों में पेशियाँ कितनी अधिक मानी गई हैं और मुख्यतः कहाँ?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दस अधिक, केवल उदर में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बीस अधिक, स्तनों में दस तथा शेष प्रजनन मार्ग में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "तीस अधिक, केवल जाँघों में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कोई अधिक नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/३९ के अनुसार स्त्रियों में बीस पेशियाँ अधिक हैं — दस स्तनों में, प्रत्येक में पाँच, और शेष प्रजनन मार्ग में।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q22",
+      "prompt_hi": "मांस धातु का मुख्य कर्म क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "लेपन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पूरण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धारण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "क्लेदन"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "मांस धातु का कर्म लेपन है — शरीर को ढकना और आकार देना; सुश्रुत कहते हैं कि मांस शरीर तथा अगली धातु मेद को पुष्ट करता है।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q23",
+      "prompt_hi": "मांसवह स्रोतसों का मूल क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "हृदय और धमनियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वृक्क और मूत्रवाह"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "यकृत् और प्लीहा"
         },
         {
           "option_id": "d",
@@ -124,577 +694,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "स्नायु और त्वक् — मांसवहानां च स्रोतसां स्नायुर्मूलं त्वक् च — च. वि. ५/७",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q05",
-      "prompt_hi": "लेपन — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "धातुकर्म (textbook, अ. हृ. सू. ११)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. वि. ५/७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सु. सू. १४/१०"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "लेपन का Where it is used: धातुकर्म (textbook, अ. हृ. सू. ११) (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q06",
-      "prompt_hi": "Ca²⁺ receptor — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "involuntary, autorhythmic"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "1–2, central"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "troponin C"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "SR + extracellular (plateau)"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "Ca²⁺ receptor का Cardiac: troponin C (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q07",
-      "prompt_hi": "मांस धातु — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सु. सू. १४/१०"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. वि. ५/७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "च. वि. ८/१०५"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "मांस धातु का Where it is used: सु. सू. १४/१० (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q08",
-      "prompt_hi": "Ca²⁺ source — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "intercalated discs, gap junctions"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "involuntary, autorhythmic"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "yes"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "SR + extracellular (plateau)"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Ca²⁺ source का Cardiac: SR + extracellular (plateau) (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q09",
-      "prompt_hi": "कण्डरा — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. चि. १५/१७"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सु. सू. १४/१०"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. वि. ५/७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सु. शा. ५/३७"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "कण्डरा का Where it is used: च. चि. १५/१७ (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q10",
-      "prompt_hi": "Control — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "troponin C"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "SR + extracellular (plateau)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "involuntary, autorhythmic"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "intercalated discs, gap junctions"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "Control का Cardiac: involuntary, autorhythmic (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q11",
-      "prompt_hi": "मांससार — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सु. सू. १४/१०"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "च. वि. ८/१०५"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. चि. १५/१७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "मांससार का Where it is used: च. वि. ८/१०५ (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q12",
-      "prompt_hi": "Cell junctions — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "1–2, central"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "yes"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "troponin C"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "intercalated discs, gap junctions"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Cell junctions का Cardiac: intercalated discs, gap junctions (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q13",
-      "prompt_hi": "वसा — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. चि. १५/१७"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सु. शा. ५/३७"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "च. वि. ५/७"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "वसा का Where it is used: च. चि. १५/१७ (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q14",
-      "prompt_hi": "Tetanus — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "involuntary, autorhythmic"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "intercalated discs, gap junctions"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "not possible (long refractory period)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "1–2, central"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "Tetanus का Cardiac: not possible (long refractory period) (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q15",
-      "prompt_hi": "पेशी — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. वि. ८/१०५"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सु. शा. ५/३७"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. चि. १५/१७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "धातुकर्म (textbook, अ. हृ. सू. ११)"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "पेशी का Where it is used: सु. शा. ५/३७ (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q16",
-      "prompt_hi": "Striations — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "involuntary, autorhythmic"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "SR + extracellular (plateau)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "intercalated discs, gap junctions"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "yes"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Striations का Cardiac: yes (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q17",
-      "prompt_hi": "मांसवह स्रोतस् — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. वि. ५/७"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "धातुकर्म (textbook, अ. हृ. सू. ११)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सु. शा. ५/३७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "च. वि. ८/१०५"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "मांसवह स्रोतस् का Where it is used: च. वि. ५/७ (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q18",
-      "prompt_hi": "Nuclei — Cardiac क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "not possible (long refractory period)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "involuntary, autorhythmic"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "1–2, central"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "troponin C"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "Nuclei का Cardiac: 1–2, central (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q19",
-      "prompt_hi": "स्नायु — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. चि. १५/१७"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "च. वि. ५/७; सु. शा. ५/३५"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सु. शा. ५/३७"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "च. वि. ५/७"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "स्नायु का Where it is used: च. वि. ५/७; सु. शा. ५/३५ (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q20",
-      "prompt_hi": "Ca²⁺ receptor — Smooth क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "1, central"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "involuntary (autonomic, hormones, stretch)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "sustained tone (\"latch\")"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "calmodulin → myosin light chain kinase"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Ca²⁺ receptor का Smooth: calmodulin → myosin light chain kinase (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q21",
-      "prompt_hi": "लेपन — Meaning क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "plastering/covering — कर्म of मांस"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "large tendon (उपधातु of रक्त)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "person with excellent मांस"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "ligament/tendon-like binding tissue"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "लेपन का Meaning: plastering/covering — कर्म of मांस (note §3).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q22",
-      "prompt_hi": "Ca²⁺ source — Smooth क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "involuntary (autonomic, hormones, stretch)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "1, central"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "mainly extracellular + SR"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "gap junctions (single-unit)"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "Ca²⁺ source का Smooth: mainly extracellular + SR (note §4).",
-      "refs": [
-        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q23",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §3: Key Sanskrit terms)",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मांस धातु — muscle tissue"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कण्डरा — muscle tissue"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मांससार — person with excellent मांस"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "स्नायु — ligament/tendon-like binding tissue"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "कण्डरा का Meaning: large tendon (उपधातु of रक्त) है, muscle tissue नहीं (note §3).",
+      "explanation_hi": "च. वि. ५/७ में मांसवह स्रोतसों का मूल स्नायु और त्वक् कहे गए हैं, क्योंकि पेशी स्नायु से बँधती है और त्वक् तथा कलाओं से ढकी रहती है।",
       "refs": [
         "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
       ],
@@ -702,29 +702,59 @@
     },
     {
       "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §4: Part A — Modern physiology (NCISM unit content))",
+      "prompt_hi": "मांस धातु का मल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Nuclei — many, peripheral"
+          "text_hi": "मूत्र"
         },
         {
           "option_id": "b",
-          "text_hi": "Control — voluntary (somatic nerves)"
+          "text_hi": "पुरीष"
         },
         {
           "option_id": "c",
-          "text_hi": "Ca²⁺ receptor — troponin C"
+          "text_hi": "ख-मल — कान, नाक, नेत्र आदि का मल"
         },
         {
           "option_id": "d",
-          "text_hi": "Cell junctions — many, peripheral"
+          "text_hi": "स्वेद"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "Cell junctions का Skeletal: none (each fibre has its own nerve ending) है, many, peripheral नहीं (note §4).",
+      "explanation_hi": "मांस का मल ख-मल है, अर्थात् कान, नाक, नेत्र आदि छिद्रों का मल; वसा और छह त्वक्-स्तर उसके उपधातु हैं, मल नहीं।",
+      "refs": [
+        "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.q25",
+      "prompt_hi": "मांस-क्षय में निम्न में से क्या नहीं मिलता?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्फीति और शरीर-भार की वृद्धि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धमनीशैथिल्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्फिक् और गण्डों की शुष्कता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रौक्ष्य और तोद"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "मांस-क्षय में नितम्ब, गाल, ओठ, जाँघें, छाती, कक्षा, पिण्डलियाँ, उदर और ग्रीवा सूखते हैं, रौक्ष्य-तोद, अंग-सदन और धमनीशैथिल्य होता है; स्फीति तो वृद्धि का लक्षण है।",
       "refs": [
         "note.kriya-sharir.20-muscle-physiology-mamsa-dhatu"
       ],
@@ -738,12 +768,16 @@
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "Describe the structure of a sarcomere and the molecular mechanism of skeletal muscle contraction."
+          "prompt_hi": "Describe the structure of a sarcomere and the molecular mechanism of sliding filament contraction, naming the band that changes and the band that does not, the role of calcium, and the three steps that need ATP.",
+          "answer_points": "Order: पेशी → पूलिका → पेशी-तन्तु → मायोफिब्रिल → सार्कोमियर (Z to Z, 2–2.5 µm). A band = thick myosin, constant; I band and H zone shorten; Z lines approach. Thin filament = actin + tropomyosin + troponin (T binds tropomyosin, I inhibits, C binds Ca²⁺). Coupling: T-tubule → DHP receptor → ryanodine receptor → Ca²⁺ → troponin C → tropomyosin shift → cross-bridge → power stroke → ATP detaches head → SERCA pumps Ca²⁺ back. ATP three times: charge the head, detach it, pump calcium — hence rigor when ATP fails.",
+          "explanation_hi": "संरचना पेशी से पूलिका, पेशी-तन्तु, मायोफिब्रिल और Z से Z तक सार्कोमियर तक चलती है। A बैंड स्थिर रहता है जबकि I बैंड और H क्षेत्र छोटे होते हैं। कैल्शियम ट्रोपोनिन C से बंधकर ट्रोपोमायोसिन हटाता है और मायोसिन सिरा एक्टिन खींचता है। ATP तीन बार चाहिए — सिरे को ऊर्जित करने, अलग करने और SERCA द्वारा कैल्शियम वापस भेजने; इसीलिए ATP के अभाव में मृत्यु-दृढ़ता होती है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "Describe मांस धातु — formation, कर्म, उपधातु, मल, मांसवह स्रोतस्, वृद्धि-क्षय लक्षण — and correlate with muscle physiology."
+          "prompt_hi": "Describe मांस धातु — its position in the धातु क्रम with the citation, its कर्म, उपधातु, मल, the मूल of मांसवह स्रोतस्, the पेशी counts of both schools, and the क्षय picture. Do not merge the two counts.",
+          "answer_points": "Third dhatu: रस → रक्त → मांस → मेद — सु. सू. १४/१०. कर्म लेपन; उपधातु वसा and six त्वक् layers; मल ख-मल (च. चि. १५/१७–१८). मूल स्नायु and त्वक् — च. वि. ५/७. सुश्रुत ५०० (४०० शाखा, ६६ कोष्ठ, ३४ ग्रीवा से ऊर्ध्व) plus २० in women (सु. शा. ५/३७, ३९); चरक ४०० (च. शा. ७/१४). क्षय: ten sites dry, with रौक्ष्य, तोद, सदन and धमनीशैथिल्य — सु. सू. १५. मांससार from च. वि. ८/१०५: firm, heavy, well-covered sites.",
+          "explanation_hi": "मांस रक्त के बाद तीसरी धातु है और मेद को उत्पन्न करती है (सु. सू. १४/१०); उसका कर्म लेपन, उपधातु वसा तथा छह त्वक्-स्तर और मल ख-मल है (च. चि. १५/१७–१८)। मांसवह स्रोतसों का मूल स्नायु और त्वक् है (च. वि. ५/७)। सुश्रुत पाँच सौ पेशियाँ गिनते हैं और स्त्रियों में बीस अधिक, जबकि चरक चार सौ गिनते हैं — दोनों अलग गणनाएँ हैं। क्षय में दस स्थान सूखते हैं और रौक्ष्य, तोद, सदन तथा धमनीशैथिल्य मिलता है (सु. सू. १५)।"
         }
       ]
     },
@@ -753,32 +787,44 @@
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w03",
           "kind": "saq",
-          "prompt_hi": "Neuromuscular junction"
+          "prompt_hi": "Write short notes on the neuromuscular junction — the transmitter, the receptor, how the signal is ended, and one drug and one disease acting at each step.",
+          "answer_points": "Nerve AP → voltage-gated Ca²⁺ entry → acetylcholine released → nicotinic receptors on the motor end plate → end-plate potential → muscle AP. Acetylcholinesterase ends the signal. Curare blocks the receptor; neostigmine inhibits the esterase; myasthenia gravis is antibody against the receptor.",
+          "explanation_hi": "तंत्रिका आवेग से कैल्शियम प्रवेश होकर एसिटिलकोलीन निकलता है, जो मोटर अन्त-प्लेट के निकोटिनिक ग्राहियों पर अन्त-प्लेट विभव और फिर पेशी-क्रिया विभव बनाता है; एसिटिलकोलिनेस्टरेज़ संकेत समाप्त करता है। क्यूरेयर ग्राही अवरोधक, नियोस्टिग्मिन एस्टरेज़ अवरोधक और माइस्थीनिया ग्रेविस ग्राही के विरुद्ध प्रतिपिण्ड वाला रोग है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "Excitation–contraction coupling"
+          "prompt_hi": "Write short notes on excitation-contraction coupling, listing the steps in order and marking at which steps ATP is used.",
+          "answer_points": "Muscle AP down T-tubule → DHP receptor senses voltage → ryanodine receptor opens → Ca²⁺ from SR → binds troponin C → tropomyosin moves → myosin head binds actin → power stroke releases Pi and ADP → new ATP binds and detaches the head → hydrolysis re-cocks → SERCA returns Ca²⁺ to SR. ATP at detachment and at the pump; the head was charged by earlier hydrolysis. Rigor follows when ATP fails.",
+          "explanation_hi": "पेशी-क्रिया विभव T-नलिका से DHP ग्राही तक जाता है, जो रायनोडीन ग्राही खोलता है और जलाशय से कैल्शियम निकलता है; कैल्शियम ट्रोपोनिन C से बंधता है, ट्रोपोमायोसिन हटता है, मायोसिन सिरा एक्टिन से जुड़कर पावर स्ट्रोक देता है, नया ATP सिरे को अलग करता है और SERCA कैल्शियम वापस भेजता है। ATP अलगाव तथा पम्प दोनों में चाहिए।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "Isotonic and isometric contraction"
+          "prompt_hi": "Distinguish isotonic and isometric contraction with one example of each, and state which is used in lifting a load and which in holding a weight steady.",
+          "answer_points": "Isotonic: length changes, tension constant — lifting a load. Isometric: tension rises, length constant — holding a weight steady or pushing a wall. Grading in both comes from recruitment of motor units and frequency summation.",
+          "explanation_hi": "समतानिक में लम्बाई बदलती है और तनाव स्थिर रहता है — भार उठाना; सममितीय में तनाव बढ़ता है और लम्बाई स्थिर रहती है — भार को स्थिर पकड़े रखना या दीवार धकेलना। दोनों में बल मोटर इकाइयों की भर्ती और आवृत्ति-योग से नियंत्रित होता है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w06",
           "kind": "saq",
-          "prompt_hi": "Smooth vs skeletal muscle"
+          "prompt_hi": "Compare smooth and skeletal muscle on striation, control, calcium source, calcium receptor, and the possibility of tetanus, and explain what the difference in calcium receptor achieves.",
+          "answer_points": "Skeletal: striated, voluntary, Ca²⁺ from SR, receptor troponin C, tetanus possible. Smooth: non-striated, involuntary (autonomic, hormonal, stretch), Ca²⁺ mainly extracellular, receptor calmodulin → myosin light chain kinase, no tetanus but sustained latch. Calmodulin with MLCK gives slow, economical, sustained contraction suited to gut, vessels, bladder and uterus.",
+          "explanation_hi": "कंकाल पेशी धारीदार, ऐच्छिक, जलाशय-कैल्शियम और ट्रोपोनिन C वाली है तथा उसमें टिटेनस सम्भव है; चिकनी पेशी अधारीदार, अनैच्छिक, मुख्यतः बाह्य कैल्शियम और कैल्मोड्युलिन-मायोसिन लाइट चेन काइनेज़ वाली है, जिससे धीमा, किफायती और सतत लैच-संकुचन मिलता है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w07",
           "kind": "saq",
-          "prompt_hi": "मांसवह स्रोतस्"
+          "prompt_hi": "मांसवह स्रोतस् — give the मूल with citation, explain why those two structures are the मूल, and give the modern functional parallel.",
+          "answer_points": "मूल = स्नायु and त्वक् — च. वि. ५/७. Muscle is anchored by स्नायु (tendon-like tissue) and wrapped by त्वक् and fasciae, so an injury at either disturbs मांस. Modern parallel: the muscle-tendon unit with its fascia behaves as one functional system, which is why a tendon injury presents as muscle weakness.",
+          "explanation_hi": "मांसवह स्रोतसों का मूल स्नायु और त्वक् है (च. वि. ५/७), क्योंकि पेशी स्नायु से बँधती है और त्वक् तथा कलाओं से ढकी रहती है; आधुनिक रूप में पेशी-स्नायु इकाई और उसकी कला एक कार्यात्मक तंत्र की तरह व्यवहार करते हैं।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w08",
           "kind": "saq",
-          "prompt_hi": "मांससार पुरुष"
+          "prompt_hi": "मांससार पुरुष — describe the physical signs, the qualities attributed to such a person, and the citation.",
+          "answer_points": "च. वि. ८/१०५: temples, forehead, nape, eyes, cheeks, jaws, neck, shoulders, abdomen, axillae, chest, hands, feet and joints firm, heavy and well covered with flesh. Qualities: forgiveness, steadiness, freedom from greed, health, strength and long life.",
+          "explanation_hi": "च. वि. ८/१०५ में मांससार पुरुष के शंख, ललाट, ग्रीवा-पश्च, नेत्र, कपोल, हनु, ग्रीवा, स्कन्ध, उदर, कक्षा, वक्ष, हस्त, पाद और सन्धियाँ दृढ़, भारी और मांस से सुपुष्ट होती हैं; ऐसा व्यक्ति क्षमाशील, स्थिर, अलोलुप, स्वस्थ, बलवान और दीर्घायु होता है।"
         }
       ]
     },
@@ -788,32 +834,44 @@
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w09",
           "kind": "viva",
-          "prompt_hi": "Which band does not change length during contraction?"
+          "prompt_hi": "Which band of the sarcomere does not change length during contraction, and why?",
+          "answer_points": "The A band, because it is the length of the thick myosin filaments themselves. The filaments slide past each other rather than shortening, so the I band and H zone shrink while the A band stays constant.",
+          "explanation_hi": "A बैंड नहीं बदलता, क्योंकि वह मोटे मायोसिन फिलामेंट की पूरी लम्बाई है; फिलामेंट सिकुड़ते नहीं, एक-दूसरे के ऊपर सरकते हैं, इसलिए I बैंड और H क्षेत्र छोटे होते हैं और A बैंड ज्यों का त्यों रहता है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w10",
           "kind": "viva",
-          "prompt_hi": "Which protein binds Ca²⁺ in skeletal muscle? In smooth muscle?"
+          "prompt_hi": "Which protein binds calcium in skeletal muscle, and which in smooth muscle? What follows from that difference?",
+          "answer_points": "Skeletal: troponin C. Smooth: calmodulin, which activates myosin light chain kinase. Consequence: smooth muscle contracts slowly and economically and can hold a latch tone, which suits gut, vessels, bladder and uterus.",
+          "explanation_hi": "कंकाल पेशी में ट्रोपोनिन C और चिकनी पेशी में कैल्मोड्युलिन कैल्शियम बाँधता है, जो मायोसिन लाइट चेन काइनेज़ को सक्रिय करता है; इससे चिकनी पेशी धीमा, किफायती और सतत लैच-संकुचन दे सकती है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w11",
           "kind": "viva",
-          "prompt_hi": "What causes rigor mortis?"
+          "prompt_hi": "What causes rigor mortis, and at what steps of the cross-bridge cycle does the missing ATP matter?",
+          "answer_points": "After death ATP falls; myosin heads cannot detach from actin and calcium cannot be pumped back into the SR, so the muscle stays stiff. The two ATP-dependent steps are head detachment and the SERCA pump. It begins about two to three hours after death and is complete by about twelve, varying with temperature.",
+          "explanation_hi": "मृत्यु के बाद ATP घट जाता है, इसलिए मायोसिन सिरे एक्टिन से अलग नहीं हो पाते और SERCA कैल्शियम वापस नहीं भेज पाता; पेशी कठोर रह जाती है। यह लगभग दो से तीन घंटे में आरम्भ होकर बारह घंटे तक पूर्ण होती है, तापमान के अनुसार बदलती है।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w12",
           "kind": "viva",
-          "prompt_hi": "मूल of मांसवह स्रोतस्?"
+          "prompt_hi": "What is the मूल of मांसवह स्रोतस्, and which structures would you examine clinically if that स्रोतस् is obstructed?",
+          "answer_points": "मूल is स्नायु and त्वक् — च. वि. ५/७. Clinically, examine the tendons and the skin and fascia over the affected region: tendon tenderness, swelling, skin texture and turgor, and the strength of the muscle the tendon serves.",
+          "explanation_hi": "मूल स्नायु और त्वक् है (च. वि. ५/७); अवरोध में सम्बन्धित क्षेत्र की कण्डरा तथा त्वक्-कला की जाँच करें — कण्डरा में कोमलता, शोथ, त्वचा की बनावट और पेशी-बल।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w13",
           "kind": "viva",
-          "prompt_hi": "How many पेशी according to सुश्रुत? According to चरक?"
+          "prompt_hi": "How many पेशी according to सुश्रुत and how many according to चरक, and how are सुश्रुत's distributed?",
+          "answer_points": "सुश्रुत ५०० — ४०० in the limbs, ६६ in the कोष्ठ region and ३४ above the neck, with २० more in women (सु. शा. ५/३७, ३९). चरक ४०० (च. शा. ७/१४). The two counts belong to two schools and must not be merged.",
+          "explanation_hi": "सुश्रुत पाँच सौ पेशियाँ गिनते हैं — चार सौ शाखाओं में, छियासठ कोष्ठ में, चौंतीस ग्रीवा से ऊपर, और स्त्रियों में बीस अधिक (सु. शा. ५/३७, ३९); चरक चार सौ गिनते हैं (च. शा. ७/१४)। दोनों गणनाएँ अलग हैं।"
         },
         {
           "question_id": "ks.muscle-physiology-mamsa-dhatu.set-1.w14",
           "kind": "viva",
-          "prompt_hi": "कर्म of मांस धातु?"
+          "prompt_hi": "What is the कर्म of मांस धातु, what are its उपधातु and मल, and what does the कर्म explain about the body?",
+          "answer_points": "कर्म is लेपन — covering and shaping. उपधातु are वसा and the six त्वक् layers; मल is ख-मल. लेपन explains why मांस gives the body its contour and holds the bones and joints together, which is the same function सु. शा. ५/३८ states when it says पेशी cover and strengthen the सिरा, स्नायु, अस्थि and सन्धि.",
+          "explanation_hi": "मांस का कर्म लेपन है — शरीर को ढकना और आकार देना; उपधातु वसा तथा छह त्वक्-स्तर और मल ख-मल है। लेपन से ही शरीर को आकृति मिलती है और अस्थि-सन्धियाँ सँभलती हैं, जो सु. शा. ५/३८ के कथन से मेल खाता है कि पेशियाँ सिरा, स्नायु, अस्थि और सन्धियों को ढककर उन्हें बल देती हैं।"
         }
       ]
     }
