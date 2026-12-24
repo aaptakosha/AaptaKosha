@@ -1421,10 +1421,10 @@ def ks19_conduction():
     # One hue stepped through increasing depth: the rows are a sequence, so the colour is a
     # sequence too. No dosha colour appears here, and no colour carries a scale of its own.
     DEPTH = [("#f6ecdf", "#8a5a2b", "#6b4420"),
-             ("#eddbc2", "#8a5a2b", "#6b4420"),
-             ("#e0c49b", "#7d5127", "#63401d"),
-             ("#cfa974", "#6f4722", "#573818"),
-             ("#b98a52", "#63401d", "#4a3016")]
+             ("#ecd7b8", "#8a5a2b", "#6b4420"),
+             ("#dcbb90", "#7d5127", "#63401d"),
+             ("#c2945f", "#6f4722", "#4a3016"),
+             ("#8a5a2b", "#6b4420", "#fffdf8")]
     steps = [("SA node", "७०–८०/मिनट", "P तरंग"),
              ("अलिन्द पेशी", "syncytium — एक इकाई", "—"),
              ("AV node", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०"),
