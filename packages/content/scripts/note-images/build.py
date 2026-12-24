@@ -1417,6 +1417,83 @@ def ks18_oja():
 
 
 
+# ---------------------------------------------------------------- क्रियाशरीर 19 हृदय और रस-संवहन
+def ks19_conduction():
+    s = Svg(800, 470, "हृदय का चालन तंत्र — conduction system",
+            "SA node to Purkinje fibres with the intrinsic rate at each pacemaker and the ECG wave each step produces.")
+    s.header("चालन तंत्र", "SA नोड से पुरकिंजे तंतु तक · और ECG पर उसका प्रतिबिम्ब")
+    steps = [("SA नोड", "७०–८०/मिनट", "P तरंग", "saffron"),
+             ("अलिन्द पेशी", "एक कार्यात्मक संघट्ट", "—", "saffron"),
+             ("AV नोड", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०", "blue"),
+             ("हिस बंडल · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०", "teal"),
+             ("पुरकिंजे तंतु", "१.५–४ m/s, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
+    y = 132
+    for name, rate, ecg, col in steps:
+        c = P[col]
+        s.rect(34, y, 300, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(50, y + 33, name, 20, c[2], bold=True, maxw=270)
+        s.rect(346, y, 250, 52, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+        s.text(362, y + 33, rate, 17, INK, maxw=220)
+        s.rect(608, y, 158, 52, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
+        s.text(624, y + 33, ecg, 16, P["purple"][2], maxw=130)
+        y += 58
+    s.text(400, 448, "AV विलम्ब से अलिन्द पहले खाली होते हैं · लम्बे अनुत्क्रमण काल से टिटेनस नहीं होता", 16, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks19_cardiac_cycle():
+    s = Svg(800, 500, "हृदय-चक्र — the cardiac cycle",
+            "The five phases of the cycle at 75 per minute with valve state, the sound produced and the volume that moves.")
+    s.header("हृदय-चक्र", "०.८ सेकंड का चक्र · पाँच अवस्थाएँ, चार ध्वनियाँ")
+    rows = [("१. अलिन्द संकुचन", "०.१ सेकंड", "AV खुले, अर्धचन्द्र बंद", "भराव का २०–२५% · S4", "saffron"),
+            ("२. समआयतनिक संकुचन", "—", "सभी बंद", "S1 — AV वाल्व बंद", "red"),
+            ("३. निष्कासन", "—", "SL खुले", "SV ≈ ७० mL", "teal"),
+            ("४. समआयतनिक शिथिलन", "—", "सभी बंद", "S2 — SL वाल्व बंद", "blue"),
+            ("५. भराव और डायस्टेसिस", "—", "AV खुले", "अधिकतर भराव निष्क्रिय · S3", "green")]
+    y = 130
+    for name, dur, valve, event, col in rows:
+        c = P[col]
+        s.rect(34, y, 236, 48, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(50, y + 30, name, 18, c[2], bold=True, maxw=206)
+        s.rect(280, y, 190, 48, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+        s.text(292, y + 30, valve, 13, INK, maxw=166)
+        s.rect(480, y, 286, 48, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+        s.text(492, y + 30, event, 14, INK, maxw=262)
+        y += 54
+    s.rect(34, 410, 356, 54, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
+    s.text(50, 434, "संकुचन ०.३ सेकंड · अनुशिथिलन ०.५ सेकंड", 16, P["purple"][2], bold=True, maxw=326)
+    s.text(50, 455, "तेज़ गति पर अनुशिथिलन सबसे अधिक छोटा", 15, INK, maxw=326)
+    s.rect(410, 410, 356, 54, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
+    s.text(426, 434, "EDV १२० · ESV ५० · SV ७० mL", 16, P["green"][2], bold=True, maxw=326)
+    s.text(426, 455, "निक्षेपण अंश ५५–७०% · CO ≈ ५ L/मिनट", 15, INK, maxw=326)
+    return s
+
+
+def ks19_hridaya_rasa():
+    s = Svg(800, 470, "हृदय-रस संवहन — hridaya as mahamula",
+            "हृदय as the great root holding para ojas, the ten dhamanis of चरक and the twenty-four of सुश्रुत, and व्यान spreading रस by विक्षेप.")
+    s.header("हृदय-रस संवहन", "च. सू. ३० · च. वि. ५/७ · च. चि. १५/३६ · सु. सू. १४/३")
+    g = P["red"]
+    s.rect(280, 128, 240, 74, fill=g[1], stroke=g[0], sw=2, rx=14)
+    s.text(400, 158, "हृदय", 26, g[2], bold=True, anchor="middle")
+    s.text(400, 186, "महामूल · पर ओज · चेतना", 16, INK, anchor="middle")
+    s.arrow_down(400, 204, 232, LINE, 3)
+    s.rect(34, 236, 356, 92, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
+    s.text(52, 264, "चरक — दश धमनियाँ", 19, P["saffron"][2], bold=True)
+    s.text(52, 290, "रसवह स्रोतस् का मूल", 17, INK, maxw=320)
+    s.text(52, 314, "हृदय + दश धमनियाँ (च. वि. ५/७)", 16, INK, maxw=320)
+    s.rect(410, 236, 356, 92, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
+    s.text(428, 264, "सुश्रुत — चौबीस धमनियाँ", 19, P["teal"][2], bold=True)
+    s.text(428, 290, "१० ऊर्ध्वगामी · १० अधोगामी", 17, INK, maxw=320)
+    s.text(428, 314, "४ तिर्यग्गामी (सु. सू. १४/३)", 16, INK, maxw=320)
+    s.rect(34, 344, 732, 62, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(54, 372, "व्यान वायु — विक्षेप", 20, P["blue"][2], bold=True, maxw=690)
+    s.text(54, 394, "युगपत् सर्वतः अजस्रम् — रस एक साथ, सब ओर, निरन्तर (च. चि. १५/३६)", 16, INK, maxw=690)
+    s.text(400, 438, "धमनी ध्मान से · सिरा सरण से · स्रोतस् स्रवण से — नाम कार्य से, रचना से नहीं", 16, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1441,6 +1518,9 @@ FIGS = {
     "ks-18-vyadhikshamatva": ks18_vyadhikshamatva,
     "ks-18-trividha-bala": ks18_trividha_bala,
     "ks-18-oja": ks18_oja,
+    "ks-19-conduction": ks19_conduction,
+    "ks-19-cardiac-cycle": ks19_cardiac_cycle,
+    "ks-19-hridaya-rasa": ks19_hridaya_rasa,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
