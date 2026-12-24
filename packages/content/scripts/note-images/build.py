@@ -16,6 +16,13 @@ import resvg_py
 sys.path.insert(0, str(Path(__file__).parent))
 from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, text_width  # noqa: E402
 
+# FIGURE TEXT AND DEVANAGARI SHAPING — known limitation, read before editing labels.
+# The repha in a र् + consonant cluster is formed correctly by resvg, but Noto Sans Devanagari
+# anchors it high and detached from the headstroke, so at label sizes सर्टोली reads like सटॉली.
+# It is not a bold/regular difference (both weights are identical) and not a spelling error in the
+# source string. Where a Devanagari term is itself the heading of a label, carry the Latin term in
+# the parenthesis — सर्टोली कोशिका (Sertoli, FSH) — so the word stays unambiguous. Body prose and
+# the site's own page text (Noto Serif Devanagari) are unaffected; do not swap the figure font.
 OUT = Path(__file__).resolve().parents[4] / "apps/web/public/notes/img"
 
 
@@ -1680,12 +1687,12 @@ def ks22_hpo_axis():
     s.arrow_down(340, 258, 292, LINE, 2)
     s.arrow_down(460, 258, 292, LINE, 2)
     s.rect(34, 296, 340, 96, fill=b[1], stroke=b[0], sw=2, rx=12)
-    s.text(52, 322, "सर्टोली कोशिका (FSH)", 18, b[2], bold=True)
+    s.text(52, 322, "सर्टोली कोशिका (Sertoli, FSH)", 18, b[2], bold=True)
     s.text(52, 346, "रक्त-वृषण अवरोध · पोषण · ABP", 15, INK, maxw=304)
     s.text(52, 368, "इनहिबिन → FSH का नियंत्रण", 15, INK, maxw=304)
     s.text(52, 386, "शुक्राणु-निर्माण ≈ ७४ दिन", 14, INK, maxw=304)
     s.rect(410, 296, 356, 96, fill=c[1], stroke=c[0], sw=2, rx=12)
-    s.text(428, 322, "लाइडिग कोशिका (LH)", 18, c[2], bold=True)
+    s.text(428, 322, "लाइडिग कोशिका (Leydig, LH)", 18, c[2], bold=True)
     s.text(428, 346, "टेस्टोस्टेरोन", 16, INK, maxw=320)
     s.text(428, 368, "फीडबैक → अधःश्चेतक और पीयूष (LH)", 14, INK, maxw=320)
     s.text(428, 386, "DHT (5α-रीडक्टेज़) · एस्ट्रोजन (एरोमेटेज़)", 13, INK, maxw=320)
