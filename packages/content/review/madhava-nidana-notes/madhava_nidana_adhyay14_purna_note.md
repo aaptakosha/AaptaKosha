@@ -2,7 +2,7 @@
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 
-> संख्या-टिप्पणी: छपी (प्रिंट) संख्या के अनुसार कुल 4 श्लोक हैं; साइट पर 4 verses हैं — छपे श्लोक 1–4, कोई पूरक खंड नहीं — तथा 2 Units हैं। ★ चिह्न साइट पर श्लोक 1, 2 और 3 पर हैं (‘★ महत्त्वपूर्ण श्लोक’), श्लोक 4 पर नहीं हैं; यहाँ वही ★ क्रम-संख्या पर रखे गए हैं। मूल पाठ e-Madhava (मूल + मधुकोश) से Vedic Samhita (1913) से cross-check किया गया है। आतङ्कदर्पण (दूसरी टीका) का अनुवाद यहाँ नहीं है और उससे कुछ उधार नहीं लिया गया है।
+मूल पाठ e-Madhava (मूल + मधुकोश) से Vedic Samhita (1913) से cross-check किया गया है। आतङ्कदर्पण (दूसरी टीका) का अनुवाद यहाँ नहीं है और उससे कुछ उधार नहीं लिया गया है।
 
 
 <details><summary>▶ Units (2)</summary>

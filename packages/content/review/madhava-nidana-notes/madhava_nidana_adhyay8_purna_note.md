@@ -2,7 +2,7 @@
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 
-> संख्या-टिप्पणी: छपी (प्रिंट) संख्या के अनुसार कुल 23 श्लोक हैं; साइट पर भी 24 blocks (छपे 1–23 + पूरक 23-1) और 7 Units हैं। ★ चिह्न साइट पर नहीं हैं; यहाँ लगाए गए ★ प्रस्तावित हैं। मूल पाठ e-Madhava (मूल + मधुकोश) से Vedic Samhita (1913) से cross-check किया गया है।
+मूल पाठ e-Madhava (मूल + मधुकोश) से Vedic Samhita (1913) से cross-check किया गया है।
 
 
 <details><summary>▶ Units (7)</summary>
