@@ -54,6 +54,10 @@ A heading is not a question and nothing downstream can repair it, so these are c
 | 5 | pv.abhava-vijnaneeyam.set-1 | pv.abhava-vijnaneeyam.set-1.w23 | Explain contemporary analogies of Abhava | note.padartha-vijnanam.09-abhava-vijnaneeyam | Any contemporary analogy. Same gap as the row above: nothing modern is taught in this note. |
 | 6 | pv.pratyaksha-pariksha-pramana.set-1 | pv.pratyaksha-pariksha-pramana.set-1.w04 | Explain Indriya-prapyakaritva and the six types of Sannikarsha with suitable examples | note.padartha-vijnanam.12-pratyaksha-pariksha-pramana | प्राप्यकारित्व, whether a sense reaches its object. The word occurs nowhere in the corpus. The note teaches contact as the six सन्निकर्ष and gives each indriya its own field, but never states the reaching doctrine, so half this question has no source. |
 | 7 | pv.pratyaksha-pariksha-pramana.set-1 | pv.pratyaksha-pariksha-pramana.set-1.w20 | Explain Indriya-prapyakaritva | note.padartha-vijnanam.12-pratyaksha-pariksha-pramana | प्राप्यकारित्व, same gap as the row above. Nothing in this note, and nothing anywhere else in the repo, teaches it. |
+| 8 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w07 | तृतीया विभक्ति? | note.sanskrit.12-speaking-writing-revision | The तृतीया case endings. The note names विभक्ति endings only as a revision-card topic (section 8) and prints no case-ending table. |
+| 9 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w08 | one normal example | note.sanskrit.12-speaking-writing-revision | A referent for the request. The prompt names no topic or rule, and the note gives examples only inside named sections (section 4). |
+| 10 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w09 | one Ayurveda example | note.sanskrit.12-speaking-writing-revision | A referent for the request, same gap as the row above; no section labels an example as the Ayurveda example. |
+| 11 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w11 | pronounce common Ayurveda terms correctly; | note.sanskrit.12-speaking-writing-revision | Pronunciation content. The note has none (उच्चारणस्थान and प्रयत्न belong to the वर्णमाला note); the nearest line is reading aloud in section 7. |
 
 ## C. Redundant prompts: work order if the sets are to be rewritten
 
@@ -131,5 +135,5 @@ Nothing has been rewritten on this basis. One row per pair.
 ## Running totals
 
 - Removed as not questions: 33
-- Skipped as unanswerable from the note: 7
+- Skipped as unanswerable from the note: 11
 - Redundant pairs found: 65
