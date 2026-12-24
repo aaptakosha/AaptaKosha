@@ -1415,25 +1415,34 @@ def ks18_oja():
 
 # ---------------------------------------------------------------- क्रियाशरीर 19 हृदय और रस-संवहन
 def ks19_conduction():
-    s = Svg(800, 470, "हृदय का चालन तन्त्र — conduction system",
+    s = Svg(800, 500, "हृदय का चालन तन्त्र — conduction system",
             "SA node to Purkinje fibres with the intrinsic rate at each pacemaker and the ECG wave each step produces.")
     s.header("चालन तन्त्र — क्रम और वेग", "SA node से Purkinje तन्तु तक · और ECG पर उसका प्रतिबिम्ब")
-    steps = [("SA node", "७०–८०/मिनट", "P तरंग", "saffron"),
-             ("अलिन्द पेशी", "एक कार्यात्मक संघट्ट", "—", "saffron"),
-             ("AV node", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०", "blue"),
-             ("His bundle · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०", "teal"),
-             ("Purkinje तन्तु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
-    y = 132
-    for name, rate, ecg, col in steps:
-        c = P[col]
-        s.rect(34, y, 300, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
-        s.text(50, y + 33, name, 20, c[2], bold=True, maxw=270)
-        s.rect(346, y, 250, 52, fill="#ffffff", stroke=c[0], sw=2, rx=10)
+    # One hue stepped through increasing depth: the rows are a sequence, so the colour is a
+    # sequence too. No dosha colour appears here, and no colour carries a scale of its own.
+    DEPTH = [("#f6ecdf", "#8a5a2b", "#6b4420"),
+             ("#eddbc2", "#8a5a2b", "#6b4420"),
+             ("#e0c49b", "#7d5127", "#63401d"),
+             ("#cfa974", "#6f4722", "#573818"),
+             ("#b98a52", "#63401d", "#4a3016")]
+    steps = [("SA node", "७०–८०/मिनट", "P तरंग"),
+             ("अलिन्द पेशी", "syncytium — एक इकाई", "—"),
+             ("AV node", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०"),
+             ("His bundle · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०"),
+             ("Purkinje तन्तु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण")]
+    s.text(50, 130, "चरण", 13, MUTED, bold=True)
+    s.text(362, 130, "विवरण", 13, MUTED, bold=True)
+    s.text(624, 130, "ECG", 13, MUTED, bold=True)
+    y = 142
+    for (name, rate, ecg), (fillc, strokec, textc) in zip(steps, DEPTH):
+        s.rect(34, y, 300, 52, fill=fillc, stroke=strokec, sw=2, rx=10)
+        s.text(50, y + 33, name, 20, textc, bold=True, maxw=270)
+        s.rect(346, y, 250, 52, fill="#ffffff", stroke=strokec, sw=2, rx=10)
         s.text(362, y + 33, rate, 17, INK, maxw=220)
         s.rect(608, y, 158, 52, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
         s.text(624, y + 33, ecg, 16, P["purple"][2], maxw=130)
         y += 58
-    s.text(400, 448, "AV विलम्ब से अलिन्द पहले खाली होते हैं · लम्बे अनुत्क्रमण काल से tetanus नहीं होता", 16, MUTED, anchor="middle", maxw=740)
+    s.text(400, 476, "AV विलम्ब से अलिन्द पहले खाली होते हैं · लम्बे अनुत्क्रमण काल से tetanus नहीं होता", 16, MUTED, anchor="middle", maxw=740)
     return s
 
 
