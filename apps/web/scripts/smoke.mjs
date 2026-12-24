@@ -216,9 +216,11 @@ try {
   for (const [from, to] of redirects) {
     const res = await fetch(base + from, { redirect: "manual" });
     const location = res.headers.get("location") ?? "";
+    // Next sends the target as a relative path; resolve it so an absolute Location passes too.
+    const target = location ? new URL(location, base).toString() : "";
     const expected = new URL(to, base).toString();
     if (res.status !== 308) failures.push(`${from}: expected a permanent redirect (308), got HTTP ${res.status}`);
-    else if (location !== expected) failures.push(`${from}: expected Location ${expected}, got ${location || "(none)"}`);
+    else if (target !== expected) failures.push(`${from}: expected Location ${expected}, got ${location || "(none)"}`);
     else console.log(`ok ${from} → ${to} (308)`);
   }
   const newUrls = [...new Set(redirects.map(([, to]) => to))];
