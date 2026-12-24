@@ -10,6 +10,10 @@ from PIL import ImageFont
 
 FONT = "'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari','Mangal','DejaVu Sans',sans-serif"
 FONT_FILE = Path.home() / ".fonts/NotoSansDevanagari.ttf"
+# Static builds ship no variable axis; a Bold file beside it is used when present.
+BOLD_FILE = Path.home() / ".fonts/NotoSansDevanagari-Bold.ttf"
+LATIN_FILE = Path.home() / ".fonts/DejaVuSans.ttf"
+LATIN_BOLD_FILE = Path.home() / ".fonts/DejaVuSans-Bold.ttf"
 
 # name: (main, soft, text)
 P = {
@@ -28,11 +32,20 @@ _fonts = {}
 WARN = []
 
 
-def text_width(s, size, bold=False):
-    key = (size, bold)
+def text_width(s, size, bold=False, latin=None):
+    if latin is None:
+        latin = bool(s) and not _is_dev(s[0])
+    key = (size, bold, latin)
     if key not in _fonts:
-        f = ImageFont.truetype(str(FONT_FILE), size)
-        f.set_variation_by_name("Bold" if bold else "Regular")
+        if latin:
+            path = LATIN_BOLD_FILE if (bold and LATIN_BOLD_FILE.exists()) else LATIN_FILE
+        else:
+            path = BOLD_FILE if (bold and BOLD_FILE.exists()) else FONT_FILE
+        f = ImageFont.truetype(str(path), size)
+        try:
+            f.set_variation_by_name("Bold" if bold else "Regular")
+        except (OSError, ValueError):
+            pass  # static font without a variable axis
         _fonts[key] = f
     return _fonts[key].getlength(s)
 
@@ -42,10 +55,11 @@ def _is_dev(ch):
 
 
 def _split_runs(s):
-    """Split before every Devanagari run that follows non-Devanagari text."""
+    """Split into maximal single-script runs: resvg picks one font per <text> from its first character,
+    so any run that mixes Devanagari with Latin renders the other script as empty boxes."""
     segs, cur = [], ""
     for i, ch in enumerate(s):
-        if cur and _is_dev(ch) and not _is_dev(s[i - 1]) and s[i - 1] not in "\u200c\u200d":
+        if cur and _is_dev(ch) != _is_dev(s[i - 1]):
             segs.append(cur)
             cur = ""
         cur += ch
@@ -91,16 +105,20 @@ class Svg:
     def _text_el(x, y, s, size, fill, bold, anchor, extra, for_raster):
         weight = ' font-weight="700"' if bold else ""
         if not for_raster or not _needs_split(s):
-            return f'<text x="{x:g}" y="{y:g}" font-size="{size}" fill="{fill}"{weight} text-anchor="{anchor}" {extra}>{escape(s)}</text>'
-        # resvg picks one script per <text> from its first character, so a Latin-first label
-        # mangles later Devanagari. For the PNG, emit one <text> per script run at measured x.
+            family = ""
+            if for_raster and s:
+                family = ' font-family="%s" font-style="normal"' % ("Noto Sans Devanagari" if _is_dev(s[0]) else "DejaVu Sans")
+            return f'<text x="{x:g}" y="{y:g}" font-size="{size}" fill="{fill}"{weight}{family} text-anchor="{anchor}" {extra}>{escape(s)}</text>'
+        # resvg picks one face per <text> from its first character and does no per-glyph fallback,
+        # so the PNG gets one <text> per script run, each naming the face that has its glyphs.
         segs = _split_runs(s)
         widths = [text_width(g, size, bold) for g in segs]
         total = sum(widths)
         x0 = x - (total / 2 if anchor == "middle" else total if anchor == "end" else 0)
         out = []
         for g, w in zip(segs, widths):
-            out.append(f'<text x="{x0:.1f}" y="{y:g}" font-size="{size}" fill="{fill}"{weight} xml:space="preserve" {extra}>{escape(g)}</text>')
+            family = "Noto Sans Devanagari" if _is_dev(g[0]) else "DejaVu Sans"
+            out.append(f'<text x="{x0:.1f}" y="{y:g}" font-size="{size}" fill="{fill}"{weight} font-family="{family}" font-style="normal" xml:space="preserve" {extra}>{escape(g)}</text>')
             x0 += w
         return "".join(out)
 
