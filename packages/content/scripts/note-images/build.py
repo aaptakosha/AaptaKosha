@@ -1311,6 +1311,37 @@ def rs15_kala_ladder():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 16 (visual pass)
+def rs16_indriya_bhuta():
+    """Each faculty, its dominant bhuta, its seat and its object (च. सू. ८/१४, note.rs.16 §4)."""
+    s = Svg(800, 470, "इन्द्रिय, प्रधान भूत, अधिष्ठान और अर्थ",
+            "Five rows pairing each faculty with its dominant element, its seat and its object.")
+    s.header("इन्द्रिय, भूत, अधिष्ठान, अर्थ", "च. सू. ८/८–१४, प्रत्येक इन्द्रिय पाँचों भूतों से बनी, एक प्रधान")
+    cols = [("इन्द्रिय", 44, 120), ("प्रधान भूत", 180, 130), ("अधिष्ठान", 326, 150), ("अर्थ", 492, 130), ("बुद्धि", 638, 118)]
+    for name, x, w in cols:
+        s.text(x, 140, name, 19, MUTED, bold=True, maxw=w)
+    s.line(40, 152, 760, 152, LINE, 3)
+    rows = [("चक्षु", "तेज", "अक्षिणी", "रूप", "चक्षुर्बुद्धि", "red"),
+            ("श्रोत्र", "आकाश", "कर्णौ", "शब्द", "श्रोत्रबुद्धि", "blue"),
+            ("घ्राण", "पृथ्वी", "नासिके", "गन्ध", "घ्राणबुद्धि", "saffron"),
+            ("रसन", "जल", "जिह्वा", "रस", "रसनबुद्धि", "teal"),
+            ("स्पर्शन", "वायु", "त्वक्", "स्पर्श", "स्पर्शबुद्धि", "green")]
+    y = 168
+    for i, (ind, bhuta, adhi, artha, buddhi, col) in enumerate(rows):
+        c = P[col]
+        if i % 2 == 0:
+            s.rect(36, y - 6, 728, 52, fill=c[1], stroke="none", sw=0, rx=8)
+        s.text(44, y + 26, ind, 22, c[2], bold=True, maxw=120)
+        s.text(180, y + 26, bhuta, 20, INK, maxw=130)
+        s.text(326, y + 26, adhi, 20, INK, maxw=150)
+        s.text(492, y + 26, artha, 20, INK, maxw=130)
+        s.text(638, y + 26, buddhi, 18, MUTED, maxw=118)
+        y += 52
+    s.rect(40, y + 8, 720, 44, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
+    s.text(60, y + 37, "मन अतीन्द्रिय है, इन्द्रिय नहीं — इन्द्रियों का नियंता (च. सू. ८/४)", 18, P["purple"][2], bold=True, maxw=690)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1349,6 +1380,7 @@ FIGS = {
     "rs-15-kala-seven": rs15_kala_seven,
     "rs-15-kala-ladder": rs15_kala_ladder,
     "rs-16-panchapanchaka": rs16_panchapanchaka,
+    "rs-16-indriya-bhuta": rs16_indriya_bhuta,
     "rs-17-twacha-seven": rs17_twacha_seven,
     "rs-18-marma-107": rs18_marma_107,
 }
