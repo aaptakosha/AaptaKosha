@@ -1934,6 +1934,81 @@ def ks24_sleep_architecture():
     return s
 
 
+def ks25_vata_sites():
+    s = Svg(800, 430, "वात के स्थान",
+            "The six seats of वात at Ashtanga Hridaya Sutra 12/1, with पक्वाशय as the prime seat and the reason it matters clinically.")
+    s.header("वात के स्थान", "अ. हृ. सू. १२/१ · छह स्थान, इनमें प्रधान पक्वाशय")
+    prime = P["saffron"]
+    s.rect(34, 132, 220, 108, fill=prime[1], stroke=prime[0], sw=3, rx=12)
+    s.text(144, 166, "पक्वाशय", 20, prime[2], bold=True, anchor="middle")
+    s.text(144, 190, "प्रधान स्थान", 13, prime[2], anchor="middle")
+    s.text(144, 216, "पक्वाधान", 13, INK, anchor="middle")
+    rest = [("कटि", "waist", "blue"), ("सक्थि", "thighs", "teal"), ("श्रोत्र", "ears", "purple"),
+            ("अस्थि", "bones", "green"), ("स्पर्शनेन्द्रिय", "skin", "red")]
+    for i, (name, en, col) in enumerate(rest):
+        c = P[col]; x = 272 + (i % 3) * 172; y = 132 + (i // 3) * 62
+        s.rect(x, y, 160, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(x + 80, y + 24, name, 15, c[2], bold=True, anchor="middle")
+        s.text(x + 80, y + 42, en, 11, MUTED, anchor="middle")
+    s.text(40, 268, "इसीलिए बस्ति प्रधान चिकित्सा है", 15, MUTED, bold=True)
+    s.rect(34, 280, 732, 66, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
+    s.text(48, 304, "बस्ति पक्वाशय में दिया जाता है — दोष का प्रधान स्थान ही उसकी चिकित्सा का द्वार बनता है", 14, INK, maxw=704)
+    s.text(48, 330, "सामान्य क्षेत्र — नाभि के नीचे (अ. हृ. सू. १/७)", 13, MUTED)
+    s.text(400, 384, "वात अपने स्थान से ही चलता है — स्थान जाने बिना कर्म समझ में नहीं आता", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks25_vata_gunas():
+    s = Svg(800, 508, "वात के गुण",
+            "Six gunas in Ashtanga Hridaya and the seventh, vishada, that Charaka adds, each with its normal work and its effect in excess.")
+    s.header("वात के गुण", "अष्टाङ्गहृदय में छह (अ. हृ. सू. १/११) · चरक में सातवाँ विशद (च. सू. १/५९)")
+    rows = [("रूक्ष", "dry", "आर्द्रता सोखता है, मल को कड़ा करता है", "रूक्ष त्वचा, मलावरोध"),
+            ("लघु", "light", "हल्कापन और स्फूर्ति", "कृशता, अनिद्रा"),
+            ("शीत", "cold", "ऊष्मा का संतुलन", "कम्प, उष्णता की इच्छा"),
+            ("खर", "rough", "—", "फटी त्वचा, रूखा स्वर"),
+            ("सूक्ष्म", "subtle", "सूक्ष्मतम स्रोतसों में प्रवेश", "शीघ्र सर्वत्र फैलना"),
+            ("चल", "mobile", "समस्त गति", "कम्प, भ्रम, अस्थिरता")]
+    s.text(40, 124, "गुण", 12, MUTED, bold=True)
+    s.text(156, 124, "सामान्य कार्य", 12, MUTED, bold=True)
+    s.text(560, 124, "अधिक होने पर", 12, MUTED, bold=True)
+    y = 134
+    for name, en, work, excess in rows:
+        s.rect(34, y, 108, 40, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=8)
+        s.text(88, y + 18, name, 15, P["blue"][2], bold=True, anchor="middle")
+        s.text(88, y + 34, en, 10, MUTED, anchor="middle")
+        s.text(156, y + 25, work, 13, INK, maxw=380)
+        s.text(560, y + 25, excess, 13, P["red"][2], maxw=210)
+        y += 46
+    s.rect(34, y + 6, 732, 44, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
+    s.text(48, y + 34, "विशद — clear, non-slimy · चरक का सातवाँ गुण; अधिक होने पर सूखापन और चटकन", 13, INK, maxw=704)
+    s.text(400, 492, "गुण ही लक्षण का कारण हैं — वृद्धि में हर चिह्न किसी गुण से निकलता है", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks25_vata_five_types():
+    s = Svg(800, 500, "वात के पाँच भेद",
+            "The five divisions of vata with seat, direction of movement and work, as Ashtanga Hridaya Sutra 12/4 to 12/9 gives them.")
+    s.header("वात के पाँच भेद", "अ. हृ. सू. १२/४–९ · एक वायु, स्थान और कर्म से पाँच नाम")
+    rows = [("प्राण", "मूर्धा", "उरस्, कण्ठ", "भीतर", "बुद्धि-हृदय-इन्द्रिय-चित्त धारण; ष्ठीवन, क्षवथु, उद्गार, निःश्वास, अन्नप्रवेश", "blue"),
+            ("उदान", "उरस्", "नासा, नाभि, गल", "ऊपर", "वाक्प्रवृत्ति, प्रयत्न, ऊर्जा, बल, वर्ण, स्मृति", "teal"),
+            ("व्यान", "हृदय", "सम्पूर्ण देह", "बाहर", "गति, अपक्षेपण, उत्क्षेप, निमेष-उन्मेष — प्रायः सब क्रियाएँ", "purple"),
+            ("समान", "अग्नि के समीप", "कोष्ठ", "मध्य", "अन्न ग्रहण, पचन, विवेचन, मुञ्चन", "green"),
+            ("अपान", "अपान प्रदेश", "श्रोणि, वस्ति, मेढ्र, ऊरु", "नीचे", "शुक्र, आर्तव, शकृत्, मूत्र, गर्भ का निष्क्रमण", "red")]
+    y = 128
+    for name, seat, moves, direction, karma, col in rows:
+        c = P[col]
+        s.rect(34, y, 96, 62, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(82, y + 30, name, 16, c[2], bold=True, anchor="middle")
+        s.text(82, y + 50, direction, 11, MUTED, anchor="middle")
+        s.text(142, y + 22, "स्थान: " + seat, 12, INK, maxw=230)
+        s.text(142, y + 44, "गति: " + moves, 12, MUTED, maxw=230)
+        s.rect(384, y, 382, 62, fill="#ffffff", stroke=c[0], sw=2, rx=8)
+        s.text(396, y + 36, karma, 12, INK, maxw=358)
+        y += 68
+    s.text(400, 484, "दिशा ही पहचान है — भीतर, ऊपर, बाहर, मध्य, नीचे", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1976,6 +2051,9 @@ FIGS = {
     "ks-24-vision-optics": ks24_vision_optics,
     "ks-24-hearing-path": ks24_hearing_path,
     "ks-24-sleep-architecture": ks24_sleep_architecture,
+    "ks-25-vata-sites": ks25_vata_sites,
+    "ks-25-vata-gunas": ks25_vata_gunas,
+    "ks-25-vata-five-types": ks25_vata_five_types,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
