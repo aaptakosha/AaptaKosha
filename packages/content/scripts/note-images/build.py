@@ -1525,6 +1525,9 @@ def ks20_sarcomere():
     return s
 
 
+ATP_LABEL = {"no": "ATP: नहीं चाहिए", "charged": "ATP: लगा हुआ", "yes": "ATP: चाहिए"}
+
+
 def ks20_crossbridge():
     s = Svg(800, 500, "संकुचन का चक्र — excitation-contraction coupling",
             "From the nerve impulse to relaxation, with the three steps that need ATP and the site each drug acts on.")
@@ -1541,7 +1544,7 @@ def ks20_crossbridge():
         s.text(50, y + 22, name, 18, c[2], bold=True, maxw=490)
         s.text(50, y + 43, detail, 15, INK, maxw=490)
         s.rect(566, y + 8, 200, 36, fill="#ffffff", stroke=c[0], sw=2, rx=8)
-        s.text(666, y + 32, "ATP: " + atp, 15, c[2], bold=True, anchor="middle")
+        s.text(666, y + 32, ATP_LABEL[atp], 15, c[2], bold=True, anchor="middle")
         y += 52
     s.rect(34, 400, 732, 56, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
     s.text(54, 424, "ATP के अभाव में सिरे जुड़े रह जाते हैं — मृत्यु-दृढ़ता", 18, P["red"][2], bold=True, maxw=690)
