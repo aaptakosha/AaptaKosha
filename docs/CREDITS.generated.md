@@ -6,7 +6,7 @@ source, the licence, and what we changed. Figures drawn from scratch are not lis
 carry no third-party rights.
 
 
-## CC BY 4.0 (3 assets)
+## CC BY 4.0 (4 assets)
 
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -16,3 +16,4 @@ Images provided by Servier Medical Art (https://smart.servier.com/), licensed un
 | ks23 | [Kidney (coronal section, both sides)](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/ks23/kidney/rein_03.png | cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
 | ks23 | [Kidney (coronal section, left kidney, cropped for the block)](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/ks23/kidney/rein_03-left-kidney.png | cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added |
 | ks23 | [Nephron](https://smart.servier.com/smart_image/smart-nephron-ov/) | packages/content/assets/figures/ks23/kidney/nephron_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
+| ks23 | [Urinary tract (male), frontal view: kidneys, ureters, bladder, urethra](https://smart.servier.com/smart_image/urinary-tract-overview/) | packages/content/assets/figures/ks23/urinary/App_urinaire_homme.png | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added |

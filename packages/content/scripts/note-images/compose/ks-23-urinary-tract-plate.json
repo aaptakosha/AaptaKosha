@@ -1,0 +1,136 @@
+{
+ "name": "ks-23-urinary-tract-plate",
+ "canvas": [
+  900,
+  700
+ ],
+ "title": "मूत्रपथ — वृक्क से मूत्रमार्ग तक",
+ "sub": "सु. नि. ३/२०–२१ — क्रियाशरीर २३",
+ "bases": [
+  {
+   "file": "../../../assets/figures/ks23/urinary/App_urinaire_homme.png",
+   "x": 318,
+   "y": 125,
+   "w": 240.4,
+   "h": 535
+  }
+ ],
+ "labels": [
+  {
+   "t": "वृक्क",
+   "x": 262,
+   "y": 185,
+   "anchor": "end",
+   "colour": "saffron",
+   "to": [
+    350,
+    195
+   ]
+  },
+  {
+   "t": "वृक्क श्रोणि",
+   "x": 640,
+   "y": 200,
+   "anchor": "start",
+   "colour": "saffron",
+   "to": [
+    528,
+    205
+   ]
+  },
+  {
+   "t": "मूत्रवाहिनी",
+   "x": 262,
+   "y": 330,
+   "anchor": "end",
+   "colour": "teal",
+   "to": [
+    407,
+    330
+   ]
+  },
+  {
+   "t": "बस्ति",
+   "x": 262,
+   "y": 470,
+   "anchor": "end",
+   "colour": "purple",
+   "to": [
+    398,
+    452
+   ]
+  },
+  {
+   "t": "मूत्र",
+   "x": 640,
+   "y": 468,
+   "anchor": "start",
+   "colour": "blue",
+   "to": [
+    452,
+    468
+   ]
+  },
+  {
+   "t": "मूत्रमार्ग",
+   "x": 640,
+   "y": 612,
+   "anchor": "start",
+   "colour": "green",
+   "to": [
+    466,
+    612
+   ]
+  }
+ ],
+ "shapes": [
+  {
+   "kind": "line",
+   "x1": 402,
+   "y1": 268,
+   "x2": 409,
+   "y2": 303,
+   "stroke": "blue",
+   "sw": 1.6
+  },
+  {
+   "kind": "path",
+   "d": "M409 309 L405.6 301.4 L412.4 301.4 Z",
+   "fill": "blue",
+   "stroke": "blue",
+   "sw": 1
+  },
+  {
+   "kind": "line",
+   "x1": 484,
+   "y1": 268,
+   "x2": 479,
+   "y2": 303,
+   "stroke": "blue",
+   "sw": 1.6
+  },
+  {
+   "kind": "path",
+   "d": "M479 309 L475.6 301.4 L482.4 301.4 Z",
+   "fill": "blue",
+   "stroke": "blue",
+   "sw": 1
+  },
+  {
+   "kind": "line",
+   "x1": 455,
+   "y1": 545,
+   "x2": 455,
+   "y2": 585,
+   "stroke": "blue",
+   "sw": 1.6
+  },
+  {
+   "kind": "path",
+   "d": "M455 591 L451.6 583.4 L458.4 583.4 Z",
+   "fill": "blue",
+   "stroke": "blue",
+   "sw": 1
+  }
+ ]
+}
