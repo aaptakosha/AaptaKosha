@@ -869,7 +869,7 @@ def rs10_pramana_anjali():
     """Draft schematic (faculty check): anguli totals and anjali ladder (note.rs.10)."""
     s = Svg(800, 620, "प्रमाण — अङ्गुलि और अञ्जलि schematic (draft)",
             "Chips for Charaka 84, Sushruta 120 and Vagbhata 3.5 hasta; descending anjali ladder from 10 to 1.")
-    s.header("प्रमाण — अङ्गुलि, अञ्जलि", "स्वाङ्गुलि / स्वाञ्जलि अनुपात (bars, not a body diagram)")
+    s.header("प्रमाण — अङ्गुलि, अञ्जलि", "स्वाङ्गुलि / स्वाञ्जलि अनुपात")
     chips = [("चरक", "८४", "अङ्गुलि-पर्व", P["teal"]), ("सुश्रुत", "१२०", "अङ्गुल", P["saffron"]), ("वाग्भट", "३½", "हस्त", P["purple"])]
     for i, (who, num, unit, c) in enumerate(chips):
         x = 40 + i * 248
@@ -920,9 +920,9 @@ def rs12_sira_700():
     """Draft schematic (faculty check): sira 700 distribution (note.rs.12, सु. शा. ७/२०-२१)."""
     s = Svg(800, 690, "सिरा — 700 वितरण schematic (draft)",
             "Sushruta distribution blocks: limbs 400, trunk 136, above clavicle 164, total 700; 40 root sira, 98 avedhya.")
-    s.header("सिरा-वितरण — 700", "सुश्रुत, सु. शा. ७/२०-२१ (blocks, not anatomy)")
-    rows = [("शाखा", "400", "limbs", P["teal"], 560), ("कोष्ठ", "136", "trunk", P["saffron"], 230),
-            ("ऊर्ध्वजत्रु", "164", "above clavicle", P["purple"], 270)]
+    s.header("सिरा-वितरण — 700", "सुश्रुत, सु. शा. ७/२०-२१")
+    rows = [("शाखा", "400", "प्रत्येक १००", P["teal"], 560), ("कोष्ठ", "136", "मध्य देह", P["saffron"], 230),
+            ("ऊर्ध्वजत्रु", "164", "जत्रु से ऊपर", P["purple"], 270)]
     y = 165
     for label, num, sub, c, w in rows:
         s.rect(40, y, w, 66, fill=c[1], stroke=c[0], sw=2, rx=14)
@@ -967,7 +967,7 @@ def rs14_srotas_13():
     """Draft schematic (faculty check): Charaka 13 srotas groups (note.rs.14, च. वि. ५/७-८)."""
     s = Svg(800, 650, "स्रोतस् — 13 समूह schematic (draft)",
             "Charaka 13 srotas in three groups: intake 3, dhatu 7, mala 3; Sushruta 11 pairs of yogavaha.")
-    s.header("स्रोतस् — 13 समूह", "चरक, च. वि. ५/७-८ (tiles, not anatomy)")
+    s.header("स्रोतस् — 13 समूह", "चरक, च. वि. ५/७-८")
     groups = [("प्रवेश (3)", "प्राण, उदक, अन्न", P["teal"]),
               ("धातु (7)", "रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र", P["saffron"]),
               ("मल (3)", "मूत्र, पुरीष, स्वेद", P["purple"])]
@@ -993,7 +993,7 @@ def rs15_kala_seven():
              ("शुक्रधरा", "७", P["teal"])]
     s = Svg(800, 600, "सप्त कला — क्रम schematic (draft)",
             "Seven kala name tiles in order, with the 5-6 sequence and dhatu-kala-ashaya boundary note.")
-    s.header("सप्त कला — क्रम", "सुश्रुत, सु. शा. ४/५-२१ (tiles, not anatomy)")
+    s.header("सप्त कला — क्रम", "सुश्रुत, सु. शा. ४/५-२१")
     for i, (name, num, c) in enumerate(names):
         col = i % 4
         row = i // 4
@@ -1012,7 +1012,7 @@ def rs16_panchapanchaka():
     """Draft schematic (faculty check): panchapanchaka five rows (note.rs.16, च. सू. ८/८-१२)."""
     s = Svg(800, 660, "पञ्चपञ्चक — पाँच पंक्तियाँ schematic (draft)",
             "Five rows of five: indriya, dravya, adhisthana, artha, buddhi, from Charaka Sutrasthana 8.")
-    s.header("पञ्चपञ्चक — पाँच पंक्तियाँ", "चरक, च. सू. ८/८-१२ (rows, not anatomy)")
+    s.header("पञ्चपञ्चक — पाँच पंक्तियाँ", "चरक, च. सू. ८/८-१२")
     rows = [("इन्द्रिय", "चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन", P["teal"]),
             ("द्रव्य", "ख, वायु, ज्योतिः, आपः, भूः", P["saffron"]),
             ("अधिष्ठान", "अक्षिणी, कर्णौ, नासिके, जिह्वा, त्वक्", P["purple"]),
@@ -1053,7 +1053,7 @@ def rs18_marma_107():
     """Draft schematic (faculty check): 107 marma classification sums (note.rs.18, सु. शा. ६/३-८)."""
     s = Svg(800, 640, "मर्म — 107 के योग schematic (draft)",
             "Four classification sums each totalling 107: kshetra, rachana, parinama and pramana.")
-    s.header("मर्म — 107 के योग", "सुश्रुत, सु. शा. ६/३-८ (numbers, not a body map)")
+    s.header("मर्म — 107 के योग", "सुश्रुत, सु. शा. ६/३-८")
     rows = [("क्षेत्र", "44 + 12 + 14 + 37 = 107", P["teal"]),
             ("रचना", "11 + 41 + 27 + 8 + 20 = 107", P["saffron"]),
             ("परिणाम", "19 + 33 + 3 + 44 + 8 = 107", P["purple"]),
@@ -1087,18 +1087,15 @@ def rs10_pramana_measures():
     s.line(268, 318, 532, 318, b[0], 4, 'stroke-dasharray="9 7"')
     s.line(268, 306, 268, 330, b[0], 4); s.line(532, 306, 532, 330, b[0], 4)
     s.text(258, 318, "विस्तार", 21, b[2], bold=True, anchor="end")
-    s.text(258, 344, "breadth", 17, MUTED, anchor="end")
     # उत्सेध beside the head
     s.line(300, 134, 300, 202, p_[0], 4); s.line(288, 134, 312, 134, p_[0], 4); s.line(288, 202, 312, 202, p_[0], 4)
     s.text(286, 176, "उत्सेध", 21, p_[2], bold=True, anchor="end")
     # आयाम full length
     s.line(600, 134, 600, 502, g[0], 4); s.line(588, 134, 612, 134, g[0], 4); s.line(588, 502, 612, 502, g[0], 4)
     s.text(618, 322, "आयाम", 22, g[2], bold=True)
-    s.text(618, 350, "length", 18, MUTED)
     # परिणाह round the head
     s.circle(400, 168, 52, stroke=c[0], sw=3, extra='stroke-dasharray="6 6"')
     s.text(468, 152, "परिणाह", 20, c[2], bold=True)
-    s.text(468, 176, "circumference", 17, MUTED)
     # footer rules
     s.rect(40, 516, 720, 66, fill=g[1], stroke=g[0], sw=2, rx=12)
     s.text(58, 544, "चरक: आयाम = विस्तार (लम्बाई = फैलाव)", 19, g[2], bold=True, maxw=690)
