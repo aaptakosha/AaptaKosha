@@ -1255,6 +1255,35 @@ def rs13_dhamani_karma():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 14 (visual pass)
+def rs14_srotas_mula():
+    """चरक's thirteen स्रोतस् with their मूल, in three bands (च. वि. ५/८, note.rs.14 §5)."""
+    s = Svg(800, 660, "स्रोतस् और उनके मूल",
+            "Thirteen channels in three bands with the root pair of each: intake, dhatu and mala.")
+    s.header("स्रोतस् और उनके मूल", "च. वि. ५/८, तेरह स्रोतस् तीन वर्गों में")
+    bands = [("आहार-वाहक", "teal", [("प्राणवह", "हृदय, महास्रोतस्"), ("उदकवह", "तालुमूल, क्लोम"), ("अन्नवह", "आमाशय, वाम पार्श्व")]),
+             ("धातु-वाहक", "saffron", [("रसवह", "हृदय, दश धमन्यः"), ("रक्तवह", "यकृत्, प्लीहा"), ("मांसवह", "स्नायु, त्वक्"),
+                                        ("मेदोवह", "वृक्कौ, वपावहन"), ("अस्थिवह", "मेद, जघन"), ("मज्जवह", "अस्थीनि, सन्धयः"),
+                                        ("शुक्रवह", "वृषणौ, शेफ")]),
+             ("मल-वाहक", "purple", [("मूत्रवह", "बस्ति, वङ्क्षणौ"), ("पुरीषवह", "पक्वाशय, स्थूलगुद"), ("स्वेदवह", "मेद, लोमकूप")])]
+    y = 126
+    for name, col, rows in bands:
+        c = P[col]
+        s.text(44, y + 18, name, 19, c[2], bold=True)
+        y += 30
+        for i in range(0, len(rows), 2):
+            pair = rows[i:i + 2]
+            for j, (nm, mul) in enumerate(pair):
+                x = 44 + j * 372
+                s.rect(x, y, 356, 40, fill=c[1], stroke=c[0], sw=2, rx=9)
+                s.text(x + 14, y + 27, nm, 20, c[2], bold=True, maxw=110)
+                s.text(x + 132, y + 27, mul, 17, INK, maxw=212)
+            y += 46
+        y += 6
+    s.text(400, 636, "मूल का युग्म याद रखें: हृदय-महास्रोतस्, तालुमूल-क्लोम, यकृत्-प्लीहा, वृक्क-वपावहन", 17, MUTED, anchor="middle", maxw=730)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1289,6 +1318,7 @@ FIGS = {
     "rs-13-dhamani-24": rs13_dhamani_24,
     "rs-13-dhamani-karma": rs13_dhamani_karma,
     "rs-14-srotas-13": rs14_srotas_13,
+    "rs-14-srotas-mula": rs14_srotas_mula,
     "rs-15-kala-seven": rs15_kala_seven,
     "rs-16-panchapanchaka": rs16_panchapanchaka,
     "rs-17-twacha-seven": rs17_twacha_seven,
