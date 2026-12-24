@@ -1148,7 +1148,7 @@ def rs11_ashaya_ladder():
     """The seven आशय in वाग्भट's order, chest to pelvis, with गर्भाशय eighth (note.rs.11 §6)."""
     s = Svg(800, 660, "आशय-सीढ़ी — वाग्भट का क्रम",
             "Seven receptacles from blood at the top to urine at the bottom, uterus as the eighth between pitta and pakva.")
-    s.header("आशय-सीढ़ी — वाग्भट का क्रम", "अ. हृ. शा. ३/१०–१२ · सु. शा. ५/८ · ऊपर से नीचे")
+    s.header("आशय-सीढ़ी — वाग्भट का क्रम", "अ. हृ. शा. ३/१०–१२, सु. शा. ५/८, ऊपर से नीचे")
     rows = [("रक्ताशय", "रक्त", "यकृत्-प्लीहा", "red"),
             ("श्लेष्माशय", "कफ", "वक्ष — फुप्फुस", "green"),
             ("आमाशय", "आम", "आमाशय", "saffron"),
@@ -1177,7 +1177,7 @@ def rs11_utpatti_map():
     """Which organ comes from which material (सु. शा. ४/२५-३१), note.rs.11 §8."""
     s = Svg(800, 580, "उत्पत्ति-चक्र — अङ्ग और उसकी सामग्री",
             "Eight organs paired with the material Sushruta derives them from: blood, froth, waste, essence.")
-    s.header("उत्पत्ति — कौन किससे", "सु. शा. ४/२५–३१ · युग्म याद रखें, सिद्धान्त नहीं")
+    s.header("उत्पत्ति — कौन किससे", "सु. शा. ४/२५–३१, युग्म याद रखें, सिद्धान्त नहीं")
     pairs = [("यकृत्, प्लीहा", "शोणित", "red"),
              ("फुप्फुस", "शोणित का फेन", "blue"),
              ("उण्डुक", "शोणित का किट्ट", "saffron"),
@@ -1204,10 +1204,10 @@ def rs12_sira_avedhya():
     """700 split by region and the 98 अवेध्य inside them (सु. शा. ७/२०-२१, note.rs.12 §6)."""
     s = Svg(800, 470, "अवेध्य सिरा — ९८ का क्षेत्र-वार नक्शा",
             "Three regions with their vessel counts and the non-puncturable vessels inside each: 16, 32, 50.")
-    s.header("अवेध्य सिरा — ९८ कहाँ हैं", "सु. शा. ७/२०–२१ · ४०० + १३६ + १६४ = ७००")
+    s.header("अवेध्य सिरा — ९८ कहाँ हैं", "सु. शा. ७/२०–२१, ४०० + १३६ + १६४ = ७००")
     cols = [("शाखा", "४०० सिरा", "१६ अवेध्य", "प्रति शाखा ४", "teal"),
-            ("कोष्ठ", "१३६ सिरा", "३२ अवेध्य", "श्रोणि ८ · पार्श्व २ · पृष्ठ ४ · उदर ४ · वक्ष १४", "saffron"),
-            ("ऊर्ध्वजत्रु", "१६४ सिरा", "५० अवेध्य", "ग्रीवा १६ · मुख २० · ललाट-शङ्ख-मूर्धा १४", "purple")]
+            ("कोष्ठ", "१३६ सिरा", "३२ अवेध्य", "श्रोणि ८, पार्श्व २, पृष्ठ ४, उदर ४, वक्ष १४", "saffron"),
+            ("ऊर्ध्वजत्रु", "१६४ सिरा", "५० अवेध्य", "ग्रीवा १६, मुख २०, ललाट-शङ्ख-मूर्धा १४", "purple")]
     w = 226
     for i, (name, total, av, sub, col) in enumerate(cols):
         c = P[col]
@@ -1216,7 +1216,7 @@ def rs12_sira_avedhya():
         s.text(x + w / 2, 168, name, 26, c[2], bold=True, anchor="middle")
         s.text(x + w / 2, 200, total, 21, INK, anchor="middle")
         s.text(x + w / 2, 248, av, 30, c[2], bold=True, anchor="middle")
-        for j, line in enumerate(sub.split(" · ")):
+        for j, line in enumerate(sub.split(", ")):
             s.text(x + w / 2, 276 + j * 20, line, 15, MUTED, anchor="middle", maxw=w - 16)
     s.rect(240, 340, 320, 62, fill=P["red"][1], stroke=P["red"][0], sw=3, rx=16)
     s.text(400, 372, "१६ + ३२ + ५० = ९८", 30, P["red"][2], bold=True, anchor="middle")
@@ -1230,8 +1230,8 @@ def rs13_dhamani_karma():
     """24 धमनी in three directions and what each group carries (सु. शा. ९/४-९, note.rs.13 §5-6)."""
     s = Svg(800, 520, "धमनी — २४ का विभाजन और कर्म",
             "Ten upward to the heart and thirty branches, ten downward through the pitta seat, four across to the hair follicles.")
-    s.header("धमनी — २४ का विभाजन और कर्म", "सु. शा. ९/३–९ · सभी नाभि-प्रभवा · हृदय पर ऊर्ध्वगा ३०")
-    groups = [("ऊर्ध्वगा", "१० → ३०", "इन्द्रिय-विषय, श्वास, जृम्भा, क्षुत्, हास्य, वाक्, रोदन", "blue"),
+    s.header("धमनी — २४ का विभाजन और कर्म", "सु. शा. ९/३–९, सभी नाभि-प्रभवा, हृदय पर ऊर्ध्वगा ३०")
+    groups = [("ऊर्ध्वगा", "१० से ३०", "इन्द्रिय-विषय, श्वास, जृम्भा, क्षुत्, हास्य, वाक्, रोदन", "blue"),
               ("अधोगा", "१०", "वात, मूत्र, पुरीष, शुक्र, आर्तव; पित्ताशय में रस-विवेचन", "saffron"),
               ("तिर्यग्गा", "४", "रोमकूपों में: स्वेद बाहर, लेप अंदर, स्पर्श-ज्ञान", "teal")]
     top, row = 132, 104
@@ -1251,7 +1251,7 @@ def rs13_dhamani_karma():
         out.append(line)
         for j, ln in enumerate(out[:2]):
             s.text(272, y + 34 + j * 24, ln, 18, INK, maxw=470)
-    s.text(400, 480, "चरक: २०० धमनी (च. शा. ७/१४) · हृदय से १० महामूल (च. सू. ३०/३) — संख्या और मूल अलग-अलग आचार्यों के", 17, MUTED, anchor="middle", maxw=740)
+    s.text(400, 480, "चरक: २०० धमनी (च. शा. ७/१४), हृदय से १० महामूल (च. सू. ३०/३) — संख्या और मूल अलग-अलग आचार्यों के", 17, MUTED, anchor="middle", maxw=740)
     return s
 
 
