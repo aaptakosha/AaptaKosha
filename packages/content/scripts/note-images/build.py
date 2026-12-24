@@ -2284,7 +2284,7 @@ def _chip(s, x, y, w, h, col, label, size=13):
 
 def ks25_vata_vriddhi_kshaya():
     s = Svg(800, 560, "वात — वृद्धि और क्षय",
-            "Ten vriddhi signs at Ashtanga Hridaya Sutra 11/5-6 and five kshaya signs at 11/15.")
+            "Ten vriddhi chips in the left column and five kshaya chips in the right, from Ashtanga Hridaya Sutra 11/5-6 and 11/15, with two footnote lines beneath.")
     s.header("वात — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/५–६     क्षय ११/१५")
     s.rect(34, 126, 732, 44, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
     s.text(400, 154, "वृद्धि में वात के गुण बढ़ते हैं, क्षय में उसका कर्म घटता है", 14, INK, anchor="middle", maxw=700)
