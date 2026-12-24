@@ -2383,29 +2383,30 @@ def ks18_immunity_boxes():
 
 
 def ks23_detrusor_sphincters():
-    s = Svg(800, 712, "बस्ति का भराव और त्याग — मूत्राशय-पेशी और दो संकोचनी",
+    s = Svg(800, 820, "बस्ति का भराव और त्याग — मूत्राशय-पेशी और दो संकोचनी",
             "Two blocks: storage, with the detrusor relaxed and both sphincters closed; voiding, with the detrusor "
             "contracting, the internal sphincter opening and the external sphincter released. Below, the two lesion patterns.")
-    s.header("बस्ति का भराव और त्याग", "मूत्राशय-पेशी और दो संकोचनी · S2–S4, पोंस और वल्कुट")
+    s.header("बस्ति का भराव और त्याग", "मूत्राशय-पेशी और दो संकोचनी · S2–S4, pons और वल्कुट")
     g, b, r = P["blue"], P["teal"], P["purple"]
     s.rect(40, 126, 720, 42, fill=g[1], stroke=g[0], sw=2, rx=10)
     s.text(58, 155, "भराव — रोक", 26, g[2], bold=True, maxw=680)
     for k, t in enumerate(["मूत्राशय-पेशी शिथिल रहती है — भरने में दाब नहीं बढ़ता",
                            "आन्तरिक संकोचनी बंद — अनैच्छिक, चिकनी पेशी",
-                           "बाह्य संकोचनी बंद — ऐच्छिक, रेखित पेशी, पुडेंडल तंत्रिका",
+                           "बाह्य संकोचनी बंद — ऐच्छिक, रेखित पेशी, pudendal तंत्रिका",
                            "पहली इच्छा ≈ १५० mL · पूर्ण संवेदना ≈ ३००–४०० mL"]):
         s.text(58, 205 + k * 40, t, 24, INK, maxw=690)
     s.rect(40, 366, 720, 42, fill=b[1], stroke=b[0], sw=2, rx=10)
     s.text(58, 395, "त्याग — खाली करना", 26, b[2], bold=True, maxw=680)
     for k, t in enumerate(["मूत्राशय-पेशी संकुचन — श्रोणि तंत्रिका, S2–S4",
                            "आन्तरिक संकोचनी खुलती है — स्वतः",
-                           "बाह्य संकोचनी ढीली होती है — पुडेंडल अवरोध हटता है",
-                           "पोंस का केंद्र समन्वय करता है · वल्कुट से ऐच्छिक नियंत्रण"]):
+                           "बाह्य संकोचनी ढीली होती है — pudendal अवरोध हटता है",
+                           "pons का केंद्र समन्वय करता है · वल्कुट से ऐच्छिक वश"]):
         s.text(58, 445 + k * 40, t, 24, INK, maxw=690)
-    s.rect(40, 612, 348, 56, fill=r[1], stroke=r[0], sw=2, rx=10)
-    s.text(58, 646, "सैक्रल से ऊपर घाव → स्वचालित प्रतिवर्त बस्ति", 19, r[2], maxw=320)
-    s.rect(412, 612, 348, 56, fill=r[1], stroke=r[0], sw=2, rx=10)
-    s.text(430, 646, "सैक्रल क्षति → शिथिल अतिप्रवाह बस्ति", 19, r[2], maxw=320)
+    s.text(58, 624, "घाव के दो रूप", 22, MUTED, bold=True, maxw=680)
+    s.rect(40, 642, 720, 48, fill=r[1], stroke=r[0], sw=2, rx=10)
+    s.text(58, 672, "sacral से ऊपर का घाव → स्वचालित प्रतिवर्त बस्ति", 20, r[2], maxw=690)
+    s.rect(40, 702, 720, 48, fill=r[1], stroke=r[0], sw=2, rx=10)
+    s.text(58, 732, "sacral या अभिवाही क्षति → शिथिल अतिप्रवाह बस्ति", 20, r[2], maxw=690)
     return s
 
 
