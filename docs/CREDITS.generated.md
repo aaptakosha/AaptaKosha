@@ -11,8 +11,8 @@ carry no third-party rights.
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 
-| Chapter | Source | Used for | Changes |
-|---|---|---|---|
-| rs11 | [Kidney](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/rs11/kidney/rein_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
-| rs17 | [Skin](https://smart.servier.com/smart_image/skin/) | packages/content/assets/figures/rs17/skin/skin.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
-| rs17 | skin-epidermis-crop.png (derived from skin.png) | packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png | cropped from peau.png at x 700-880, y 170-320 (the epidermal band); no other change |
+| Chapter | Plate | Note | Source | Used for | Changes |
+|---|---|---|---|---|---|
+| rs11 | rs-11-vrikka-plate | note.rs.11-koshtha-ashaya-sharira-koshthanga | [Kidney](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/rs11/kidney/rein_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
+| rs17 | rs-17-twacha-plate | note.rs.17-twacha-sharira-sapta-twak | [Skin](https://smart.servier.com/smart_image/skin/) | packages/content/assets/figures/rs17/skin/skin.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
+| rs17 | no plate yet | — | skin-epidermis-crop.png (derived from skin.png) | packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png | cropped from peau.png at x 700-880, y 170-320 (the epidermal band); no other change |

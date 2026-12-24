@@ -1072,9 +1072,14 @@ def rs18_marma_107():
 # ---------------------------------------------------------------- रचना शारीर 10 (visual pass)
 def rs10_pramana_measures():
     """The four measures on one body: उत्सेध, विस्तार, आयाम, परिणाह (note.rs.10 §5, च. वि. ८/११७)."""
-    s = Svg(800, 600, "चार माप — उत्सेध, विस्तार, आयाम, परिणाह",
+    # House page: 900 x 700 authored, rendered at x2 = 1800 x 1400, and the header lands on
+    # the house grid (title 116, sub 184, rule 220, margins 80). The body keeps its own
+    # coordinates inside one translate, so a figure migrates by moving the group, not by
+    # re-typing every number.
+    s = Svg(900, 700, "चार माप — उत्सेध, विस्तार, आयाम, परिणाह",
             "Labelled outline: vertical height उत्सेध, arm span विस्तार, full length आयाम, head circumference परिणाह.")
     s.header("चार माप — एक ही देह पर", "च. वि. ८/११७: उत्सेधविस्तारायामैर्यथाक्रमम्; परिणाह गोल अङ्गों का")
+    s.add('<g transform="translate(50,40)">')
     c = P["teal"]; b = P["blue"]; p_ = P["purple"]; g = P["green"]
     # body outline
     s.circle(400, 168, 34, fill=c[1], stroke=c[0], sw=3)
@@ -1100,6 +1105,7 @@ def rs10_pramana_measures():
     s.rect(40, 516, 720, 66, fill=g[1], stroke=g[0], sw=2, rx=12)
     s.text(58, 544, "चरक: आयाम = विस्तार (लम्बाई = फैलाव)", 19, g[2], bold=True, maxw=690)
     s.text(58, 570, "उदर १० विस्तार / १२ आयाम  |  उरः २४ विशाल / १२ उत्सेध  |  शिरः १६ उत्सेध / ३२ परिणाह", 17, INK, maxw=690)
+    s.add("</g>")
     return s
 
 
