@@ -44,7 +44,7 @@ const pages = [
   ["/samhita/bhavaprakasha/purva/nighantu-1", "/samhita/bhavaprakasha.nighantu.01"],
   ["/samhita/sushruta/uttaratantra", "kcard-off"],
   ["/samhita/sarangadhara/madhyama/1", "/practice/rb.bhaishajya-kalpana.set-1"],
-  ["/samhita", "/samhita/kashyap"],
+  ["/samhita", "/samhita/kashyapa"],
   ["/study/note.intro.charaka-samhita", "आयुर्वेददीपिका"],
   ["/samhita/charaka.sutra.06", "अनुवाद"],
   ["/samhita/charaka.sutra.06", "reader-toolbar"],
@@ -156,6 +156,11 @@ const pages = [
 // hyphens and the thirteen text ids whose /samhita slug changed. Each old URL must answer 308 with Location on
 // the new URL — a 200 would mean the old page is still served (or a soft redirect page) and a 404 means the
 // rename dropped a published link. The new URL is fetched below and must answer 200 on its own.
+//
+// A follow-up correction (Dec 2026) fixed five of those slugs against the Devanagari title on each note
+// (bhaishajya, rasatarangini, yogaratnakara, kashyapa, bhela). Both names each page has ever had are listed here, and every one of them
+// must land on the page in a single 308: the misspelt id was live for a few hours, so a reader who followed a
+// link in that window has to arrive at the corrected page too, not at a second redirect.
 const redirects = [
   ["/study/note.intro.ayurveda-prakasha", "/study/note.intro.ayurvedaprakasha"],
   ["/study/note.intro.ayurveda-prakasha/exam", "/study/note.intro.ayurvedaprakasha/exam"],
@@ -165,31 +170,37 @@ const redirects = [
   ["/study/note.intro.ayurvedic-formulary-of-india/exam", "/study/note.intro.ayurvedicformularyofindia/exam"],
   ["/study/note.intro.ayurvedic-pharmacopoeia-of-india", "/study/note.intro.ayurvedicpharmacopoeiaofindia"],
   ["/study/note.intro.ayurvedic-pharmacopoeia-of-india/exam", "/study/note.intro.ayurvedicpharmacopoeiaofindia/exam"],
-  ["/study/note.intro.bhaishajya-ratnavali", "/study/note.intro.bheshajyaratnavali"],
-  ["/study/note.intro.bhaishajya-ratnavali/exam", "/study/note.intro.bheshajyaratnavali/exam"],
+  ["/study/note.intro.bhaishajya-ratnavali", "/study/note.intro.bhaishajyaratnavali"],
+  ["/study/note.intro.bhaishajya-ratnavali/exam", "/study/note.intro.bhaishajyaratnavali/exam"],
+  ["/study/note.intro.bheshajyaratnavali", "/study/note.intro.bhaishajyaratnavali"],
+  ["/study/note.intro.bheshajyaratnavali/exam", "/study/note.intro.bhaishajyaratnavali/exam"],
   ["/study/note.intro.rasa-ratna-samuchchaya", "/study/note.intro.rasaratnasamuccaya"],
   ["/study/note.intro.rasa-ratna-samuchchaya/exam", "/study/note.intro.rasaratnasamuccaya/exam"],
-  ["/study/note.intro.rasa-tarangini", "/study/note.intro.rastarangini"],
-  ["/study/note.intro.rasa-tarangini/exam", "/study/note.intro.rastarangini/exam"],
+  ["/study/note.intro.rasa-tarangini", "/study/note.intro.rasatarangini"],
+  ["/study/note.intro.rasa-tarangini/exam", "/study/note.intro.rasatarangini/exam"],
+  ["/study/note.intro.rastarangini", "/study/note.intro.rasatarangini"],
+  ["/study/note.intro.rastarangini/exam", "/study/note.intro.rasatarangini/exam"],
   ["/study/note.intro.rasendra-sara-sangraha", "/study/note.intro.rasendrasarasangraha"],
   ["/study/note.intro.rasendra-sara-sangraha/exam", "/study/note.intro.rasendrasarasangraha/exam"],
   ["/study/note.intro.siddha-yoga-sangraha", "/study/note.intro.siddhayogasangraha"],
   ["/study/note.intro.siddha-yoga-sangraha/exam", "/study/note.intro.siddhayogasangraha/exam"],
-  ["/study/note.intro.yogaratnakara", "/study/note.intro.yogaratnakar"],
-  ["/study/note.intro.yogaratnakara/exam", "/study/note.intro.yogaratnakar/exam"],
+  ["/study/note.intro.yogaratnakar", "/study/note.intro.yogaratnakara"],
+  ["/study/note.intro.yogaratnakar/exam", "/study/note.intro.yogaratnakara/exam"],
   ["/samhita/ashtanga-sangraha", "/samhita/ashtangasangraha"],
   ["/samhita/ayurveda-prakasha", "/samhita/ayurvedaprakasha"],
   ["/samhita/ayurveda-sara-sangraha", "/samhita/ayurvedasarasangraha"],
   ["/samhita/ayurvedic-formulary-of-india", "/samhita/ayurvedicformularyofindia"],
   ["/samhita/ayurvedic-pharmacopoeia-of-india", "/samhita/ayurvedicpharmacopoeiaofindia"],
-  ["/samhita/bhaishajya-ratnavali", "/samhita/bheshajyaratnavali"],
-  ["/samhita/bhela", "/samhita/bhel"],
-  ["/samhita/kashyapa", "/samhita/kashyap"],
+  ["/samhita/bhaishajya-ratnavali", "/samhita/bhaishajyaratnavali"],
+  ["/samhita/bheshajyaratnavali", "/samhita/bhaishajyaratnavali"],
+  ["/samhita/bhel", "/samhita/bhela"],
+  ["/samhita/kashyap", "/samhita/kashyapa"],
   ["/samhita/rasa-ratna-samuchchaya", "/samhita/rasaratnasamuccaya"],
-  ["/samhita/rasa-tarangini", "/samhita/rastarangini"],
+  ["/samhita/rasa-tarangini", "/samhita/rasatarangini"],
+  ["/samhita/rastarangini", "/samhita/rasatarangini"],
   ["/samhita/rasendra-sara-sangraha", "/samhita/rasendrasarasangraha"],
   ["/samhita/siddha-yoga-sangraha", "/samhita/siddhayogasangraha"],
-  ["/samhita/yogaratnakara", "/samhita/yogaratnakar"],
+  ["/samhita/yogaratnakar", "/samhita/yogaratnakara"],
 ];
 
 const server = spawn("pnpm", ["exec", "next", "start", "-p", String(PORT)], { stdio: "inherit", env: process.env });
@@ -225,8 +236,10 @@ try {
   }
   const newUrls = [...new Set(redirects.map(([, to]) => to))];
   for (const url of newUrls) {
-    const res = await fetch(base + url);
-    if (res.status !== 200) failures.push(`${url}: new URL returned HTTP ${res.status}`);
+    // No redirect: the corrected URL (and an id a correction gave back its old name) is the page itself, so a
+    // Location here would mean one redirect still points at another.
+    const res = await fetch(base + url, { redirect: "manual" });
+    if (res.status !== 200) failures.push(`${url}: expected the page directly (200), got HTTP ${res.status}`);
     else console.log(`ok ${url} (200)`);
   }
   const csp = (await fetch(base + "/")).headers.get("content-security-policy") ?? "";
