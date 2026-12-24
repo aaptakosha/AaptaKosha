@@ -1836,6 +1836,104 @@ def ks23_mala_three():
 
 
 
+# --------------------------------------------------------------------- क्रिया 24
+def ks24_vision_optics():
+    s = Svg(800, 480, "दृष्टि का प्रकाशिक तन्त्र",
+            "The refractive surfaces with their powers, the near triad, and the age change that gives presbyopia.")
+    s.header("दृष्टि का प्रकाशिक तन्त्र", "कुल ५९–६० D · स्वच्छमण्डल ४०–४३ D स्थिर · लेंस १५–२० D परिवर्ती")
+    stages = [("प्रकाश", "किरणें भीतर", "blue"),
+              ("स्वच्छमण्डल", "४०–४३ D · स्थिर", "saffron"),
+              ("पुतली", "प्रकाश का नियंत्रण", "purple"),
+              ("लेंस", "१५–२० D · परिवर्ती", "teal"),
+              ("रेटिना", "प्रतिबिम्ब बनता है", "green")]
+    for i, (name, sub, col) in enumerate(stages):
+        c = P[col]; x = 34 + i * 150
+        s.rect(x, 132, 132, 92, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(x + 66, 168, name, 17, c[2], bold=True, anchor="middle")
+        s.text(x + 66, 194, sub, 12, INK, anchor="middle", maxw=120)
+        if i < 4:
+            s.arrow_right(x + 132, x + 148, 178, LINE, 2)
+    s.text(40, 258, "निकट दृष्टि का त्रिक — तीनों एक साथ, तीसरी तन्त्रिका से", 15, MUTED, bold=True)
+    triad = [("१. समंजन", "पक्ष्माभि संकुचन → ज़ोन्यूल शिथिल → लेंस उत्तल", "blue"),
+             ("२. पुतली संकुचन", "प्रकाश कम कर के प्रतिबिम्ब की गहराई बढ़ाता है", "purple"),
+             ("३. अभिसरण", "दोनों नेत्र भीतर की ओर, एक बिन्दु पर", "teal")]
+    for i, (name, body, col) in enumerate(triad):
+        c = P[col]; x = 34 + i * 250
+        s.rect(x, 272, 232, 74, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(x + 14, 296, name, 15, c[2], bold=True)
+        s.text(x + 14, 322, body, 12, INK, maxw=204)
+    s.text(400, 386, "४० वर्ष के बाद लेंस की लोच घटती है — समीप बिन्दु दूर होता जाता है, यही प्रेस्बायोपिया है", 14, MUTED, anchor="middle", maxw=740)
+    s.text(400, 420, "स्वच्छमण्डल शक्ति नहीं बदल सकता; समंजन केवल लेंस का काम है", 14, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks24_hearing_path():
+    s = Svg(800, 516, "श्रवण का मार्ग",
+            "Sound from the pinna to the organ of Corti with the middle-ear pressure gain, the place principle on the basilar membrane, and the two bedside tests.")
+    s.header("श्रवण का मार्ग", "२०–२०,००० Hz · मध्य कान का दाब-लाभ ≈ २० गुना")
+    chain = [("ध्वनि तरंग", "२०–२०,००० Hz", "blue"),
+             ("कर्णपटह", "बड़ा क्षेत्रफल", "saffron"),
+             ("अस्थियाँ", "मैलियस · इन्कस · स्टेपीज़", "purple"),
+             ("अंडाकार खिड़की", "छोटा क्षेत्रफल → दाब बढ़ता है", "teal"),
+             ("कर्णावर्त · कॉर्टि-अंग", "K+ एंडोलिम्फ से भीतर", "green")]
+    y = 132
+    for i, (name, sub, col) in enumerate(chain):
+        c = P[col]
+        s.rect(34, y, 300, 54, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(48, y + 24, name, 15, c[2], bold=True)
+        s.text(48, y + 44, sub, 12, INK, maxw=272)
+        if i < 4:
+            s.arrow_down(184, y + 54, y + 66, LINE, 2)
+        y += 66
+    s.text(356, 152, "तानवाला सिद्धान्त — कम्पन कहाँ अधिक", 15, MUTED, bold=True)
+    s.rect(360, 166, 406, 34, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=8)
+    s.text(372, 189, "आधार — संकरा व कठोर · ऊँचे स्वर (उच्च आवृत्ति)", 12, INK, maxw=384)
+    s.rect(360, 210, 406, 70, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=8)
+    s.text(372, 236, "शिखर — चौड़ा व लचीला", 13, P["blue"][2], bold=True)
+    s.text(372, 260, "नीचे स्वर (कम आवृत्ति)", 12, INK)
+    tests = [("चालक बाधा", "रिन्ने ऋणात्मक · वेबर बाधित कान की ओर", "saffron"),
+             ("संवेदी-तन्त्रिका बाधा", "रिन्ने धनात्मक · वेबर स्वस्थ कान की ओर", "green")]
+    for i, (name, body, col) in enumerate(tests):
+        c = P[col]; yy = 322 + i * 62
+        s.rect(356, yy, 410, 54, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(370, yy + 22, name, 14, c[2], bold=True)
+        s.text(370, yy + 42, body, 12, INK, maxw=382)
+    s.text(400, 478, "मध्य कान वायु से तरल में जाते ध्वनि का लगभग ९९% परावर्तन रोकता है — क्षेत्रफल और लीवर मिलकर", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks24_sleep_architecture():
+    s = Svg(800, 470, "रात की निद्रा की बनावट",
+            "A night of sleep as a step trace through the stages, the ninety-minute cycles with N3 early and REM toward morning, and the two processes that drive it.")
+    s.header("रात की निद्रा की बनावट", "९० मिनट के ४–६ चक्र · N3 पहले भाग में, REM प्रातः की ओर")
+    rows = [("जागना", 150, "blue"), ("N1", 190, "teal"), ("N2", 230, "green"), ("N3", 270, "purple"), ("REM", 310, "red")]
+    for name, yy, col in rows:
+        s.line(96, yy, 748, yy, LINE, 1)
+        s.text(34, yy + 5, name, 13, P[col][2], bold=True)
+    steps = [(96, 150), (130, 190), (170, 230), (215, 270), (275, 230), (305, 310), (345, 230),
+             (390, 270), (450, 230), (480, 310), (525, 230), (585, 310), (640, 190), (720, 150)]
+    d = "M%d,%d" % steps[0]
+    prev = steps[0]
+    for x, yy in steps[1:]:
+        d += " L%d,%d L%d,%d" % (x, prev[1], x, yy)
+        prev = (x, yy)
+    d += " L748,%d" % prev[1]
+    s.path(d, fill="none", stroke=P["blue"][0], sw=3)
+    for hx, lab in [(96, "०"), (250, "२"), (400, "४"), (555, "६"), (720, "८")]:
+        s.text(hx, 330, lab, 12, MUTED, anchor="middle")
+    s.text(742, 330, "घंटे", 12, MUTED, anchor="start")
+    s.text(400, 348, "एक रात — पहला भाग गहरा (N3), अन्त की ओर REM लम्बा होता जाता है", 13, MUTED, anchor="middle", maxw=720)
+    two = [("सर्केडियन", "SCN प्रकाश से · रात में पीनियल मेलाटोनिन", "blue"),
+           ("होमियोस्टैटिक", "जागने पर एडेनोसिन बढ़ता · कैफ़ीन उसका अवरोधक", "saffron")]
+    for i, (name, body, col) in enumerate(two):
+        c = P[col]; x = 34 + i * 380
+        s.rect(x, 362, 356, 58, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(x + 14, 384, name, 14, c[2], bold=True)
+        s.text(x + 14, 404, body, 12, INK, maxw=328)
+    s.text(400, 444, "ओरेक्सिन का नाश → नार्कोलेप्सी · REM में कंकाल-पेशी शिथिलता और स्वप्न", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1875,6 +1973,9 @@ FIGS = {
     "ks-23-nephron": ks23_nephron,
     "ks-23-excretion-flow": ks23_excretion_flow,
     "ks-23-mala-three": ks23_mala_three,
+    "ks-24-vision-optics": ks24_vision_optics,
+    "ks-24-hearing-path": ks24_hearing_path,
+    "ks-24-sleep-architecture": ks24_sleep_architecture,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
