@@ -2077,6 +2077,98 @@ def ks26_kapha_five_types():
     return s
 
 
+def ks27_asthi_chain():
+    s = Svg(800, 430, "अस्थि का स्थान",
+            "Bone as the fifth of the seven dhatus, fed by meda and feeding majja, with danta as its upadhatu and kesha-loma-nakha as its mala.")
+    s.header("अस्थि का स्थान", "च. चि. १५/१६ · सप्त-धातु क्रम में पाँचवाँ · उपधातु दन्त, मल केश-लोम-नख")
+    chain = ["रस", "रक्त", "मांस", "मेद", "अस्थि", "मज्जा", "शुक्र"]
+    cw, gap, y = 96, 12, 132
+    for i, name in enumerate(chain):
+        x = 34 + i * (cw + gap)
+        hero = name == "अस्थि"
+        c = P["teal"]
+        s.rect(x, y, cw, 56, fill=c[1] if hero else "#ffffff", stroke=c[0] if hero else LINE,
+               sw=3 if hero else 1.5, rx=10)
+        s.text(x + cw / 2, y + 36, name, 17 if hero else 15,
+               c[2] if hero else INK, bold=hero, anchor="middle", maxw=cw - 8)
+        if i < 6:
+            s.arrow_right(x + cw + 1, x + cw + gap - 1, y + 28, MUTED, 2)
+    s.text(34, y + 84, "पोषक — मेद", 13, MUTED)
+    s.text(766, y + 84, "पोष्य — मज्जा", 13, MUTED, anchor="end")
+    s.text(400, y + 84, "अस्थि दोनों ओर से जुड़ी है — वह बनती भी है और बनाती भी है", 13, MUTED, anchor="middle", maxw=520)
+    # two side-products
+    s.rect(34, 252, 356, 104, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
+    s.text(50, 280, "उपधातु — दन्त", 16, P["teal"][2], bold=True, maxw=324)
+    s.text(50, 306, "अस्थि के साथ रहने वाला सहायक ऊतक,", 13, INK, maxw=324)
+    s.text(50, 328, "मल नहीं — इसलिए उसका वर्ग अलग है", 13, MUTED, maxw=324)
+    s.rect(410, 252, 356, 104, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
+    s.text(426, 280, "मल — केश, लोम, नख", 16, P["saffron"][2], bold=True, maxw=324)
+    s.text(426, 306, "निर्माण के समय अलग होने वाले भाग;", 13, INK, maxw=324)
+    s.text(426, 328, "क्षय में इनका शदन लक्षण बनता है", 13, MUTED, maxw=324)
+    s.text(400, 386, "श्रेष्ठ कर्म धारण (अ. हृ. सू. ११/४) — पूरण मज्जा का कर्म है", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 410, "स्थान पाँचवाँ, पर क्रम में वही कर्म-संख्या पाँचवीं है", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks27_asthi_vata():
+    s = Svg(800, 480, "अस्थि-वात अपवाद",
+            "The general ashraya-ashrayi rule, and the one exception: bone and vata move in opposite directions because bone grows from tarpana.")
+    s.header("अस्थि-वात अपवाद", "अ. हृ. सू. ११/२६–२७ · आश्रय का नियम और उसका उलटा")
+    s.rect(34, 130, 732, 84, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(50, 160, "सामान्य नियम — आश्रय और आश्रयी साथ बढ़ते और साथ घटते हैं", 16, P["blue"][2], bold=True, maxw=700)
+    s.text(50, 190, "आश्रय ↑ → आश्रयी ↑ · आश्रय ↓ → आश्रयी ↓ (अ. हृ. सू. ११/२६ के बाद का सामान्य तर्क)", 13, INK, maxw=700)
+    # two panels
+    s.rect(34, 240, 356, 168, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
+    s.text(50, 270, "तर्पण — स्निग्ध, गुरु", 16, P["green"][2], bold=True, maxw=324)
+    s.text(50, 296, "कफ जैसा उपाय, इसलिए वात का शमन", 13, INK, maxw=324)
+    s.rect(50, 312, 150, 38, fill="#ffffff", stroke=P["green"][0], sw=1.5, rx=8)
+    s.text(125, 337, "अस्थि ↑", 15, P["green"][2], bold=True, anchor="middle")
+    s.rect(218, 312, 150, 38, fill="#ffffff", stroke=P["blue"][0], sw=1.5, rx=8)
+    s.text(293, 337, "वात ↓", 15, P["blue"][2], bold=True, anchor="middle")
+    s.text(50, 380, "यही वृद्धि की दिशा है", 13, MUTED, maxw=324)
+    s.rect(410, 240, 356, 168, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(426, 270, "रूक्ष, लघु, खर", 16, P["blue"][2], bold=True, maxw=324)
+    s.text(426, 296, "वात जैसा उपाय, इसलिए अस्थि का शोष", 13, INK, maxw=324)
+    s.rect(426, 312, 150, 38, fill="#ffffff", stroke=P["blue"][0], sw=1.5, rx=8)
+    s.text(501, 337, "अस्थि ↓", 15, P["blue"][2], bold=True, anchor="middle")
+    s.rect(594, 312, 150, 38, fill="#ffffff", stroke=P["blue"][0], sw=1.5, rx=8)
+    s.text(669, 337, "वात ↑", 15, P["blue"][2], bold=True, anchor="middle")
+    s.text(426, 380, "यही क्षय की दिशा है", 13, MUTED, maxw=324)
+    s.text(400, 436, "अ. हृ. सू. ११/२७ — प्रायो वृद्धिर्हि तर्पणात् · अस्थिमारुतयोर्नैवं", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 460, "इसीलिए अस्थि-क्षय वात-वृद्धि के साथ चलता है, वात-क्षय के साथ नहीं", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks27_asthi_vriddhi_kshaya():
+    s = Svg(800, 500, "अस्थि — वृद्धि और क्षय",
+            "Vriddhi signs from Ashtanga Hridaya Sutra 11/11 and kshaya signs from 11/19, whose second half belongs to majja.")
+    s.header("अस्थि — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/११ · क्षय ११/१९ (एक श्लोक में अस्थि और मज्जा)")
+    s.rect(34, 130, 356, 46, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
+    s.text(212, 160, "वृद्धि — अधिक होने पर", 16, P["green"][2], bold=True, anchor="middle", maxw=340)
+    s.rect(410, 130, 356, 46, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
+    s.text(588, 160, "क्षय — घटने पर", 16, P["red"][2], bold=True, anchor="middle", maxw=340)
+
+    def row(x, y, w, col, head, body, soft=False):
+        c = P[col]
+        s.rect(x, y, w, 62, fill=c[1] if soft else "#ffffff", stroke=c[0], sw=1.5, rx=10)
+        s.text(x + 14, y + 26, head, 15, c[2], bold=True, maxw=w - 28)
+        s.text(x + 14, y + 48, body, 13, INK, maxw=w - 28)
+
+    row(34, 190, 356, "green", "अध्यस्थि", "अस्थि पर अस्थि — ढाँचे से अधिक कठोर ऊतक")
+    row(34, 260, 356, "green", "अधिदन्त", "संख्या से अधिक दाँत")
+    row(410, 190, 356, "red", "अस्थितोद", "अस्थि में चुभने-बेधने जैसा दर्द — धारण टूटना")
+    row(410, 260, 356, "red", "शदन", "दन्त, केश और नख का गिरना-टूटना — मल का शदन")
+    s.rect(410, 334, 356, 34, fill=P["purple"][1], stroke=P["purple"][0], sw=1.5, rx=8)
+    s.text(588, 356, "उसी श्लोक का दूसरा आधा — मज्जा-क्षय", 14, P["purple"][2], bold=True, anchor="middle", maxw=340)
+    row(410, 378, 356, "purple", "सौषिर्य · भ्रम · तिमिर-दर्शन", "अस्थियों की गुहा खाली रह जाना; चक्कर और धुँधला दिखना", soft=True)
+    s.rect(34, 334, 356, 78, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(50, 360, "पहचान का आधार", 15, P["saffron"][2], bold=True, maxw=324)
+    s.text(50, 382, "अस्थि का कर्म धारण टूटता है,", 13, INK, maxw=324)
+    s.text(50, 402, "मज्जा का कर्म पूरण टूटता है", 13, INK, maxw=324)
+    s.text(400, 478, "'मज्जनि' पर ध्यान दें — वहीं से श्लोक अस्थि से मज्जा की ओर मुड़ता है", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -2125,6 +2217,9 @@ FIGS = {
     "ks-26-kapha-sites": ks26_kapha_sites,
     "ks-26-kapha-gunas": ks26_kapha_gunas,
     "ks-26-kapha-five-types": ks26_kapha_five_types,
+    "ks-27-asthi-chain": ks27_asthi_chain,
+    "ks-27-asthi-vata-exception": ks27_asthi_vata,
+    "ks-27-asthi-vriddhi-kshaya": ks27_asthi_vriddhi_kshaya,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
