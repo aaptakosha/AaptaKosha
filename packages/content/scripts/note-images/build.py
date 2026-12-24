@@ -2169,6 +2169,97 @@ def ks27_asthi_vriddhi_kshaya():
     return s
 
 
+def ks28_majja_chain():
+    s = Svg(800, 430, "मज्जा का स्थान",
+            "Majja as the sixth of the seven dhatus, made by asthi and making shukra, with no principal upadhatu and netra-vit as its mala.")
+    s.header("मज्जा का स्थान", "च. चि. १५/१६ · सप्त-धातु क्रम में छठा · उपधातु नहीं, मल नेत्र-विट्")
+    chain = ["रस", "रक्त", "मांस", "मेद", "अस्थि", "मज्जा", "शुक्र"]
+    cw, gap, y = 96, 12, 132
+    for i, name in enumerate(chain):
+        x = 34 + i * (cw + gap)
+        hero = name == "मज्जा"
+        c = P["purple"]
+        s.rect(x, y, cw, 56, fill=c[1] if hero else "#ffffff", stroke=c[0] if hero else LINE,
+               sw=3 if hero else 1.5, rx=10)
+        s.text(x + cw / 2, y + 36, name, 17 if hero else 15,
+               c[2] if hero else INK, bold=hero, anchor="middle", maxw=cw - 8)
+        if i < 6:
+            s.arrow_right(x + cw + 1, x + cw + gap - 1, y + 28, MUTED, 2)
+    s.text(34, y + 84, "पोषक — अस्थि", 13, MUTED)
+    s.text(766, y + 84, "पोष्य — शुक्र", 13, MUTED, anchor="end")
+    s.text(400, y + 84, "मज्जा ढाँचे की गुहा भरती है और उसका सार आगे शुक्र तक पहुँचाती है", 13, MUTED, anchor="middle", maxw=520)
+    s.rect(34, 252, 356, 104, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
+    s.text(50, 280, "उपधातु — कोई प्रधान नहीं", 16, P["purple"][2], bold=True, maxw=324)
+    s.text(50, 306, "स्रोत मज्जा को अपना सहायक ऊतक", 13, INK, maxw=324)
+    s.text(50, 328, "नहीं देते — यह इस अध्याय का अपवाद है", 13, MUTED, maxw=324)
+    s.rect(410, 252, 356, 104, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
+    s.text(426, 280, "मल — नेत्र-विट्", 16, P["saffron"][2], bold=True, maxw=324)
+    s.text(426, 306, "अक्षि-स्नेह — आँख का तैलीय स्राव,", 13, INK, maxw=324)
+    s.text(426, 328, "जो मज्जा के निर्माण में अलग रह जाता है", 13, MUTED, maxw=324)
+    s.text(400, 386, "श्रेष्ठ कर्म पूरण (अ. हृ. सू. ११/४) — धारण अस्थि का कर्म है", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 410, "क्षय में अस्थि की गुहा खाली रह जाती है — वही सौषिर्य है", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks28_majja_puran():
+    s = Svg(800, 440, "पूरण — गुहा का भरा और खाली होना",
+            "Two panels: a bone whose cavity is filled by majja in the normal state, and the same bone with an empty cavity, which is saushirya in majja kshaya.")
+    s.header("पूरण — गुहा का भरा और खाली होना", "अ. हृ. सू. ११/४ (पूरण) · ११/१९ (सौषिर्य, मज्जनि के बाद)")
+
+    def bone(x, y, w, h, filled, col):
+        c = P[col]
+        s.rect(x, y, w, h, fill="#fffdf8", stroke=c[0], sw=3, rx=26)
+        # inner cavity stops short of the caption strip so no text sits on a border
+        s.rect(x + 26, y + 16, w - 52, h - 74, fill=c[1] if filled else "#ffffff",
+               stroke=c[0], sw=2, rx=14)
+        if filled:
+            for i in range(10):
+                cx = x + 62 + (i % 5) * ((w - 124) / 4)
+                cy = y + 48 + (i // 5) * ((h - 132) / 1)
+                s.circle(cx, cy, 8, fill=c[0])
+            s.text(x + w / 2, y + h - 22, "गुहा भरी — मज्जा का पूरण", 13, c[2], anchor="middle", maxw=w - 40)
+        else:
+            s.text(x + w / 2, y + (h - 58) / 2 + 22, "गुहा खाली", 18, c[2], bold=True, anchor="middle", maxw=w - 40)
+            s.text(x + w / 2, y + h - 22, "सौषिर्य — मज्जा-क्षय", 13, c[2], anchor="middle", maxw=w - 40)
+
+    bone(34, 132, 356, 200, True, "purple")
+    bone(410, 132, 356, 200, False, "red")
+    s.text(212, 356, "प्रकृत — ढाँचा और भराव दोनों ठीक", 14, P["purple"][2], bold=True, anchor="middle", maxw=340)
+    s.text(588, 356, "क्षय — ढाँचा है, भराव नहीं", 14, P["red"][2], bold=True, anchor="middle", maxw=340)
+    s.text(400, 398, "क्षय के साथ भ्रम और तिमिर-दर्शन भी गिने गए हैं — तीनों एक ही श्लोक में", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 422, "पूरण का उलटा शब्द ही क्षय का लक्षण बन जाता है: भरा न रहना", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks28_majja_vriddhi_kshaya():
+    s = Svg(800, 480, "मज्जा — वृद्धि और क्षय",
+            "Vriddhi signs of majja from Sutra 11/11 and kshaya signs from 11/19 after majjani, with the kapha qualities that explain the heaviness.")
+    s.header("मज्जा — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/११ · क्षय ११/१९ (मज्जनि के बाद का आधा)")
+    s.rect(34, 130, 356, 46, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
+    s.text(212, 160, "वृद्धि — अधिक होने पर", 16, P["green"][2], bold=True, anchor="middle", maxw=340)
+    s.rect(410, 130, 356, 46, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
+    s.text(588, 160, "क्षय — घटने पर", 16, P["red"][2], bold=True, anchor="middle", maxw=340)
+
+    def row(x, y, w, col, head, body, soft=False):
+        c = P[col]
+        s.rect(x, y, w, 62, fill=c[1] if soft else "#ffffff", stroke=c[0], sw=1.5, rx=10)
+        s.text(x + 14, y + 26, head, 15, c[2], bold=True, maxw=w - 28)
+        s.text(x + 14, y + 48, body, 13, INK, maxw=w - 28)
+
+    row(34, 190, 356, "green", "नेत्र-गौरव", "आँखों में भारीपन — गुरु गुण का लक्षण")
+    row(34, 260, 356, "green", "अङ्ग-गौरव", "अंगों में भारीपन, स्नेह और बल की वृद्धि")
+    row(410, 190, 356, "red", "सौषिर्य", "अस्थियों की गुहा खाली — पूरण का अभाव")
+    row(410, 260, 356, "red", "भ्रम", "चक्कर — मज्जा-क्षय का लक्षण")
+    row(410, 330, 356, "red", "तिमिर-दर्शन", "धुँधला दिखना — मज्जनि के बाद का तीसरा लक्षण")
+    s.rect(34, 330, 356, 100, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(50, 356, "गुण से लक्षण तक", 15, P["saffron"][2], bold=True, maxw=324)
+    s.text(50, 380, "मज्जा कफ का आश्रय है, इसलिए", 13, INK, maxw=324)
+    s.text(50, 402, "वृद्धि में गुरु-स्निग्ध भारीपन बनकर", 13, INK, maxw=324)
+    s.text(50, 422, "दिखता है — याद रखने की कड़ी यही है", 13, MUTED, maxw=324)
+    s.text(400, 458, "गौरव वृद्धि में है, क्षय में नहीं — यह अन्तर सबसे अधिक पूछा जाता है", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -2220,6 +2311,9 @@ FIGS = {
     "ks-27-asthi-chain": ks27_asthi_chain,
     "ks-27-asthi-vata-exception": ks27_asthi_vata,
     "ks-27-asthi-vriddhi-kshaya": ks27_asthi_vriddhi_kshaya,
+    "ks-28-majja-chain": ks28_majja_chain,
+    "ks-28-majja-puran": ks28_majja_puran,
+    "ks-28-majja-vriddhi-kshaya": ks28_majja_vriddhi_kshaya,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,

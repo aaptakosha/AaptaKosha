@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "ks.majja-dhatu.set-1",
   "kind": "assessment",
-  "title_hi": "क्रिया शारीर — Majja Dhatu (मज्जा धातु) परीक्षा सेट 1 (Paper II इकाई 7; AaptaKosha editorial; draft)",
+  "title_hi": "क्रिया शारीर — मज्जा धातु परीक्षा सेट 1 (Paper II इकाई 7; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-KS",
   "mode": "chapter_revision",
   "status": "draft",
@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.majja-dhatu.set-1.q01",
-      "prompt_hi": "सप्त-धातु क्रम (रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र) में मज्जा का स्थान कौन-सा है?",
+      "prompt_hi": "सप्त-धातु क्रम में मज्जा का स्थान कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पञ्चम"
+          "text_hi": "पाँचवाँ धातु, क्योंकि वह अस्थि के बाद आती है"
         },
         {
           "option_id": "b",
-          "text_hi": "सप्तम"
+          "text_hi": "चौथा धातु, मेद के बाद"
         },
         {
           "option_id": "c",
-          "text_hi": "चतुर्थ"
+          "text_hi": "सातवाँ धातु, शुक्र के बाद"
         },
         {
           "option_id": "d",
-          "text_hi": "षष्ठ"
+          "text_hi": "छठा"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "मज्जा छठा धातु है — अस्थि के बाद और शुक्र से पहले (note §1, §9)।",
+      "explanation_hi": "च. चि. १५/१६ के क्रम (रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र) में मज्जा छठा धातु है — अस्थि के बाद और शुक्र से पहले।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -42,45 +42,15 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q02",
-      "prompt_hi": "च. चि. १५/१६ के निर्माण-क्रम में मज्जा से जुड़ा सही क्रम कौन-सा है?",
+      "prompt_hi": "अ. हृ. सू. ११/४ के अनुसार मज्जा का श्रेष्ठ कर्म क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मांस से मेद, मेद से अस्थि"
+          "text_hi": "धारण — शरीर को सहारा देना"
         },
         {
           "option_id": "b",
-          "text_hi": "अस्थि से मज्जा, मज्जा से शुक्र"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मज्जा से अस्थि, शुक्र से मज्जा"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "रस से रक्त, रक्त से शुक्र"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "'अस्थ्नो मज्जा ततः शुक्रं' — अस्थि से मज्जा और मज्जा से शुक्र बनता है; मज्जा दोनों के बीच का धातु है (note §3)।",
-      "refs": [
-        "note.kriya-sharir.28-majja-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.majja-dhatu.set-1.q03",
-      "prompt_hi": "अ. हृ. सू. ११/४ के श्रेष्ठ-कर्म क्रम में छठा कर्म कौन-सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "स्नेह"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "धारण"
+          "text_hi": "लेप — शरीर पर लेपन करना"
         },
         {
           "option_id": "c",
@@ -88,13 +58,43 @@
         },
         {
           "option_id": "d",
-          "text_hi": "लेप"
+          "text_hi": "प्रीणन — तृप्ति पहुँचाना"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "छठा कर्म पूरण मज्जा का श्रेष्ठ कर्म है — अस्थि के भीतर का भराव (note §1)।",
+      "explanation_hi": "अ. हृ. सू. ११/४ में 'धारणपूरणे' कहा गया है; पाँचवें स्थान पर धारण अस्थि का और छठे स्थान पर पूरण मज्जा का कर्म है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q03",
+      "prompt_hi": "मज्जा का प्रधान उपधातु क्या गिना गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नेत्र-विट्, क्योंकि वह मज्जा से अलग होता है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कोई प्रधान उपधातु नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अस्थि, क्योंकि मज्जा उसी के भीतर रहती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दन्त"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "स्रोत मज्जा को कोई प्रधान उपधातु नहीं देते — यही इस अध्याय का अपवाद है; दन्त अस्थि का उपधातु है और नेत्र-विट् मज्जा का मल।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -102,29 +102,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q04",
-      "prompt_hi": "मज्जा के उपधातु के विषय में सही कथन कौन-सा है?",
+      "prompt_hi": "मज्जा का मल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दन्त मज्जा का एक प्रधान उपधातु है"
+          "text_hi": "नेत्र-विट् (अक्षि-स्नेह)"
         },
         {
           "option_id": "b",
-          "text_hi": "स्तन्य मज्जा का प्रधान उपधातु है"
+          "text_hi": "स्वेद और मूत्र, क्योंकि दोनों स्राव हैं"
         },
         {
           "option_id": "c",
-          "text_hi": "कोई प्रधान उपधातु नहीं गिना गया है"
+          "text_hi": "दन्त और अस्थि"
         },
         {
           "option_id": "d",
-          "text_hi": "आर्तव मज्जा का एक प्रधान उपधातु है"
+          "text_hi": "केश, लोम और नख"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "मज्जा का कोई प्रधान उपधातु नहीं गिना गया है (note §4, §9)।",
+      "explanation_hi": "मज्जा का मल नेत्र-विट् अर्थात अक्षि-स्नेह है; केश, लोम और नख अस्थि के मल हैं, इसलिए दोनों को एक नहीं करना चाहिए।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -132,29 +132,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q05",
-      "prompt_hi": "मज्जा का मल कौन-सा बताया गया है?",
+      "prompt_hi": "मज्जा किस धातु से बनती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थि के मल — केश, लोम और नख"
+          "text_hi": "अस्थि"
         },
         {
           "option_id": "b",
-          "text_hi": "मूत्र"
+          "text_hi": "मांस"
         },
         {
           "option_id": "c",
-          "text_hi": "नेत्र-विट् (अक्षि-स्नेह)"
+          "text_hi": "मेद"
         },
         {
           "option_id": "d",
-          "text_hi": "स्वेद"
+          "text_hi": "शुक्र, क्योंकि क्रम चक्र की तरह चलता है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "मज्जा का मल नेत्र-विट् अर्थात् अक्षि-स्नेह है; केश-लोम अस्थि के मल हैं (note §4)।",
+      "explanation_hi": "च. चि. १५/१६ के अनुसार अस्थि से मज्जा बनती है; मेद अस्थि से पहले का धातु है और शुक्र मज्जा के बाद का।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -162,15 +162,15 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q06",
-      "prompt_hi": "अ. हृ. सू. ११/२६ के अनुसार श्लेष्मा (कफ) के आश्रयों में निम्नलिखित में से कौन-सा नहीं गिना जाएगा?",
+      "prompt_hi": "मज्जा से कौन-सा धातु बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रस"
+          "text_hi": "रस, क्योंकि वह सब धातुओं का आधार है"
         },
         {
           "option_id": "b",
-          "text_hi": "मज्जा"
+          "text_hi": "अस्थि"
         },
         {
           "option_id": "c",
@@ -178,13 +178,13 @@
         },
         {
           "option_id": "d",
-          "text_hi": "रक्त"
+          "text_hi": "मेद"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "कफ के आश्रय रस, मांस, मेद, मज्जा, शुक्र, मूत्र और पुरीष हैं; रक्त पित्त का आश्रय है (note §5)।",
+      "explanation_hi": "अस्थि से मज्जा और मज्जा से शुक्र बनता है (च. चि. १५/१६); क्रम उलटा लिखना सबसे सामान्य भूल है।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q07",
-      "prompt_hi": "अ. हृ. सू. ११/११ में मज्जा-वृद्धि का लक्षण कौन-सा है?",
+      "prompt_hi": "अ. हृ. सू. ११/२६ के अनुसार मज्जा किस दोष के आश्रयों में गिनी जाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अध्यस्थि और अधिदन्त उत्पत्ति"
+          "text_hi": "वायु"
         },
         {
           "option_id": "b",
-          "text_hi": "अस्थि-तोद"
+          "text_hi": "कफ"
         },
         {
           "option_id": "c",
-          "text_hi": "नेत्र और अंगों का गौरव"
+          "text_hi": "पित्त"
         },
         {
           "option_id": "d",
-          "text_hi": "श्वास और स्फिक्-लम्बन"
+          "text_hi": "रस, क्योंकि वह सब धातुओं का पोषक है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "मज्जा नेत्र और अंगों का गौरव करती है; अध्यस्थि-अधिदन्त अस्थि-वृद्धि के लक्षण हैं (note §6)।",
+      "explanation_hi": "११/२६ वायु को अस्थि में, पित्त को स्वेद-रक्त में और श्लेष्मा को 'शेषेषु' अर्थात शेष धातु-मलों में रखता है; मज्जा उन्हीं शेष में है।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -222,29 +222,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q08",
-      "prompt_hi": "मज्जा-वृद्धि में सामान्यतः किसकी वृद्धि मानी गई है?",
+      "prompt_hi": "अ. हृ. सू. ११/११ में मज्जा-वृद्धि का लक्षण कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शरीर में रूक्षता की वृद्धि"
+          "text_hi": "अस्थितोद और शदन"
         },
         {
           "option_id": "b",
-          "text_hi": "शून्यता"
+          "text_hi": "सौषिर्य और भ्रम"
         },
         {
           "option_id": "c",
-          "text_hi": "तिमिर-दर्शन (धुंधला दिखना)"
+          "text_hi": "अध्यस्थि और अधिदन्त — अस्थि पर अस्थि की वृद्धि और संख्या से अधिक दाँत"
         },
         {
           "option_id": "d",
-          "text_hi": "स्नेह और बल की वृद्धि"
+          "text_hi": "नेत्र और अङ्गों का गौरव"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "वृद्धि में स्नेह और बल की वृद्धि मानी गई है (note §6)।",
+      "explanation_hi": "उस श्लोक का अन्तिम पद 'मज्जा नेत्राङ्गगौरवम्' है — आँखों और अंगों का भारीपन; अध्यस्थि-अधिदन्त अस्थि की वृद्धि के हैं।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -252,29 +252,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q09",
-      "prompt_hi": "मज्जा-क्षय में अस्थियों में क्या बताया गया है?",
+      "prompt_hi": "अ. हृ. सू. ११/१९ में मज्जा-क्षय के लक्षण कौन-से हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सौषिर्य (खालीपन)"
+          "text_hi": "अल्प चेष्टा में श्वास और उदर-लम्बन"
         },
         {
           "option_id": "b",
-          "text_hi": "अध्यस्थि"
+          "text_hi": "अस्थितोद और दन्त-केश-नख का शदन"
         },
         {
           "option_id": "c",
-          "text_hi": "अस्थियों में घनत्व की वृद्धि"
+          "text_hi": "सौषिर्य, भ्रम और तिमिर-दर्शन"
         },
         {
           "option_id": "d",
-          "text_hi": "नेत्र और अंगों में गौरव"
+          "text_hi": "अध्यस्थि और अधिदन्त"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "मज्जा-क्षय में अस्थियों में सौषिर्य, भ्रम और तिमिर-दर्शन होता है — अ. हृ. सू. ११/१९ (note §7)।",
+      "explanation_hi": "श्लोक का दूसरा आधा 'अस्थ्नां मज्जनि सौषिर्यं भ्रमस्तिमिरदर्शनम्' मज्जा-क्षय के तीन लक्षण देता है; पहला आधा अस्थि का है।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -282,29 +282,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q10",
-      "prompt_hi": "अ. हृ. सू. ११/१९ के अनुसार मज्जा-क्षय के लक्षण-त्रय में कौन-सा सम्मिलित नहीं है?",
+      "prompt_hi": "'सौषिर्य' का अर्थ क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सौषिर्य"
+          "text_hi": "अस्थियों में चुभने जैसा दर्द"
         },
         {
           "option_id": "b",
-          "text_hi": "भ्रम"
+          "text_hi": "अस्थियों का कठोर हो जाना"
         },
         {
           "option_id": "c",
-          "text_hi": "अस्थि-तोद"
+          "text_hi": "नेत्र और अंगों में भारीपन, जो वृद्धि का लक्षण है"
         },
         {
           "option_id": "d",
-          "text_hi": "तिमिर-दर्शन"
+          "text_hi": "अस्थियों की गुहा का खाली या छिद्रिल हो जाना"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "अस्थि-तोद अस्थि-क्षय का लक्षण है; मज्जा-क्षय में सौषिर्य, भ्रम और तिमिर-दर्शन हैं (note §7)।",
+      "explanation_hi": "सौषिर्य का अर्थ है छिद्रिलता, खालीपन — पूरण-कर्म घटने से अस्थियों की गुहा भरी नहीं रहती; यह मज्जा-क्षय का लक्षण है।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -312,29 +312,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q11",
-      "prompt_hi": "पूरण-कर्म घटने से मज्जा-क्षय में अस्थियों के भीतर क्या अनुभव होगा?",
+      "prompt_hi": "अ. हृ. सू. ११/१९ में मज्जा का आधा किस शब्द से आरम्भ होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थियों में भराव की वृद्धि होगी"
+          "text_hi": "दन्तकेशनखादिषु"
         },
         {
           "option_id": "b",
-          "text_hi": "स्नेह-वृद्धि"
+          "text_hi": "अस्थ्नां मज्जनि"
         },
         {
           "option_id": "c",
-          "text_hi": "शून्यता और दुर्बलता"
+          "text_hi": "अस्थ्नि"
         },
         {
           "option_id": "d",
-          "text_hi": "अंग-गौरव"
+          "text_hi": "तिमिरदर्शनम्, क्योंकि वह श्लोक का अन्त है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "पूरण घटने से अस्थियों के भीतर का भराव कम होता है — शून्यता और दुर्बलता (note §7)।",
+      "explanation_hi": "'अस्थ्नां मज्जनि' अर्थात अस्थियों की मज्जा में — यही वह मोड़ है जहाँ श्लोक अस्थि से मज्जा की ओर जाता है।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -342,29 +342,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q12",
-      "prompt_hi": "श्रेष्ठ कर्मों की दृष्टि से सही युग्म कौन-सा है?",
+      "prompt_hi": "'पूरण' का अर्थ मज्जा के सन्दर्भ में क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थि-पूरण, मज्जा-धारण"
+          "text_hi": "अस्थि की गुहा को भरना"
         },
         {
           "option_id": "b",
-          "text_hi": "अस्थि-धारण, मज्जा-पूरण"
+          "text_hi": "शरीर को सहारा देना"
         },
         {
           "option_id": "c",
-          "text_hi": "दोनों के धारण"
+          "text_hi": "मल का निष्क्रमण कराना"
         },
         {
           "option_id": "d",
-          "text_hi": "दोनों के पूरण"
+          "text_hi": "इन्द्रियों को तृप्त करना"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "अस्थि का कर्म धारण और मज्जा का कर्म पूरण है — अ. हृ. सू. ११/४ (note §1, §4)।",
+      "explanation_hi": "पूरण का अर्थ है भरना — अस्थि की गुहा को भरना; धारण (सहारा देना) अस्थि का कर्म है।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -372,29 +372,29 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q13",
-      "prompt_hi": "मल की दृष्टि से सही युग्म कौन-सा है?",
+      "prompt_hi": "अस्थि और मज्जा के कर्म क्रम से कौन-से हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मज्जा का मल केश, लोम हैं, अस्थि का मल नेत्र-विट् है"
+          "text_hi": "धारण और पूरण"
         },
         {
           "option_id": "b",
-          "text_hi": "मज्जा का मल नेत्र-विट्, अस्थि के मल केश-लोम-नख"
+          "text_hi": "प्रीणन और जीवन"
         },
         {
           "option_id": "c",
-          "text_hi": "दोनों के मल समान हैं"
+          "text_hi": "लेप और स्नेह"
         },
         {
           "option_id": "d",
-          "text_hi": "मज्जा का मल दन्त, अस्थि का मल स्वेद"
+          "text_hi": "पूरण और धारण"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "मज्जा का मल नेत्र-विट् है; अस्थि के मल केश, लोम और नख हैं (note §4)।",
+      "explanation_hi": "अ. हृ. सू. ११/४ का क्रम धारण-पूरण है: पाँचवाँ धारण अस्थि का और छठा पूरण मज्जा का।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -402,29 +402,359 @@
     },
     {
       "question_id": "ks.majja-dhatu.set-1.q14",
-      "prompt_hi": "आयुर्वेदिक मज्जा-पूरण की आधुनिक अस्थि-मज्जा से तुलना के विषय में सही कथन कौन-सा है?",
+      "prompt_hi": "मज्जा-वृद्धि में गौरव किस गुण के कारण समझाया जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आयुर्वेदिक मज्जा का आधुनिक अस्थि-मज्जा से तादात्म्य सिद्ध होता है"
+          "text_hi": "चल और सूक्ष्म"
         },
         {
           "option_id": "b",
-          "text_hi": "तुलना अध्ययन-सहायक मात्र है, तादात्म्य सिद्ध नहीं होता"
+          "text_hi": "रूक्ष और खर"
         },
         {
           "option_id": "c",
-          "text_hi": "कार्य-क्षेत्र पूर्णतः समान है"
+          "text_hi": "गुरु और स्निग्ध"
         },
         {
           "option_id": "d",
-          "text_hi": "तुलना का कोई आधार नहीं है"
+          "text_hi": "लघु और विशद, क्योंकि उनसे शरीर हल्का होता है"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "मज्जा कफ का आश्रय है, इसलिए उसकी वृद्धि गुरु-स्निग्ध रूप में भारीपन बनकर दिखती है — यही गुण से लक्षण तक की कड़ी है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q15",
+      "prompt_hi": "मज्जा-क्षय में भ्रम का क्या अर्थ है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नींद न आना, जो वात-वृद्धि का लक्षण है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चक्कर आना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धुँधला दिखना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भूख न लगना"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "अस्थि के भीतर के भराव का भाव दोनों में मिलता है, पर तुलना मात्र अध्ययन-सहायक है (note §8)।",
+      "explanation_hi": "भ्रम का अर्थ चक्कर है और तिमिर-दर्शन का अर्थ धुँधला दिखना; दोनों ११/१९ में मज्जा-क्षय के साथ दिए गए हैं।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q16",
+      "prompt_hi": "मज्जा-क्षय में 'तिमिर-दर्शन' का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रात में न दिखना, जो केवल वात का लक्षण है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आँखों से स्राव होना, जो मल का लक्षण है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आँखों में भारीपन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धुँधला दिखना"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "तिमिर-दर्शन का अर्थ है धुँधला दिखना — मज्जा-क्षय का तीसरा लक्षण; आँख का स्राव नेत्र-विट् है, जो मल है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q17",
+      "prompt_hi": "अ. हृ. सू. ११/११ में एक साथ किन तीन धातुओं की वृद्धि दी गई है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रस, रक्त और मांस"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मेद, अस्थि और मज्जा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मज्जा, शुक्र और गर्भ, क्योंकि तीनों सार हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अस्थि, मज्जा और शुक्र"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "उस श्लोक में मेद (श्वास, स्फिक्-स्तन-उदर-लम्बन), अस्थि (अध्यस्थि, अधिदन्त) और मज्जा (नेत्राङ्गगौरव) — तीनों की वृद्धि है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q18",
+      "prompt_hi": "मज्जा के मलों में कौन सम्मिलित नहीं है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नेत्र-विट्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "नेत्र का तैलीय स्राव"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अक्षि-स्नेह, जो आँख का तैलीय स्राव है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केश, क्योंकि वह अस्थि का मल है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "केश अस्थि का मल है, मज्जा का नहीं; मज्जा का मल नेत्र-विट् अर्थात अक्षि-स्नेह है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q19",
+      "prompt_hi": "अ. हृ. सू. ११/४ में 'धारणपूरणे' किस अर्थ में आया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दो अलग धातुओं के दो कर्म — धारण और पूरण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल पूरण, क्योंकि श्लोक का विषय मज्जा है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल धारण, क्योंकि पूरण उसका विशेषण है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "एक ही धातु के दो पर्याय"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "यह समास दो कर्म जोड़ता है — धारण (अस्थि) और पूरण (मज्जा); इसीलिए दोनों धातु एक ही वाक्यांश में गिने जाते हैं।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q20",
+      "prompt_hi": "मज्जा-क्षय का लक्षण कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अध्यस्थि और अधिदन्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्नेह और बल की वृद्धि, जो वृद्धि के लक्षण हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अस्थियों में सौषिर्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नेत्र और अङ्गों का गौरव"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सौषिर्य मज्जा-क्षय का लक्षण है (११/१९); गौरव और स्नेह-बल की वृद्धि वृद्धि के लक्षण हैं।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q21",
+      "prompt_hi": "मज्जा-वृद्धि में 'स्नेह और बल' की वृद्धि किस आधार पर गिनी जाती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "च. चि. १५/१६ में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "repo Dhatu note के मज्जा-उपखण्ड में यह उल्लेख है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "किसी भी स्रोत में नहीं, यह केवल अनुमान है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अ. हृ. सू. ११/१९ में, जो क्षय का श्लोक है और जिसमें सौषिर्य आता है"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/११ में केवल नेत्राङ्गगौरव है; स्नेह और बल की वृद्धि repo Dhatu note के मज्जा-उपखण्ड से ली गई है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q22",
+      "prompt_hi": "अस्थि और मज्जा — दोनों का क्षय एक ही श्लोक में क्यों दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "क्योंकि दोनों एक ही ढाँचे के दो पक्ष हैं — ढाँचा और उसका भराव"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "क्योंकि दोनों का कर्म एक ही है — दोनों धारण करते हैं और दोनों का मल भी केश-नख है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "क्योंकि दोनों कफ के आश्रय हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "क्योंकि दोनों का मल एक ही है, अर्थात केश और नख"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "अस्थि धारण करती है और मज्जा पूरण; क्षय में एक में ढाँचा टूटता है और दूसरे में गुहा खाली रह जाती है, इसलिए दोनों एक ही श्लोक में आते हैं।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q23",
+      "prompt_hi": "मज्जा-क्षय से आगे किस धातु पर असर पड़ता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रस, क्योंकि वह सबसे पहला धातु है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अस्थि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शुक्र"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मेद"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "मज्जा से शुक्र बनता है (च. चि. १५/१६), इसलिए मज्जा-क्षय की अगली कड़ी शुक्र है; अस्थि मज्जा से पहले का धातु है।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q24",
+      "prompt_hi": "मज्जा के विषय में सही कथन कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "उपधातु है, मल नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उपधातु दन्त, मल केश-नख"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उपधातु नेत्र-विट्, मल अक्षि-स्नेह, जो एक ही वस्तु के दो नाम हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कोई प्रधान उपधातु नहीं, मल नेत्र-विट्"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "मज्जा का कोई प्रधान उपधातु नहीं गिना गया और मल नेत्र-विट् है; दन्त-केश-नख अस्थि के हैं।",
+      "refs": [
+        "note.kriya-sharir.28-majja-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.majja-dhatu.set-1.q25",
+      "prompt_hi": "मज्जा-क्षय में गौरव क्यों नहीं आता?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "क्योंकि गौरव वृद्धि का लक्षण है, क्षय का नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "क्योंकि गौरव केवल वात-वृद्धि में होता है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "क्योंकि गौरव केवल अस्थि का लक्षण है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "क्योंकि गौरव मज्जा से सम्बन्धित नहीं, वह केवल नेत्र-रोग का लक्षण है"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "गौरव अ. हृ. सू. ११/११ में मज्जा-वृद्धि के साथ आता है; क्षय में उसके विपरीत सौषिर्य, भ्रम और तिमिर-दर्शन गिने गए हैं।",
       "refs": [
         "note.kriya-sharir.28-majja-dhatu"
       ],
@@ -438,22 +768,103 @@
         {
           "question_id": "ks.majja-dhatu.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "मज्जा का सप्त-धातु क्रम में स्थान और श्रेष्ठ कर्म बताइए।"
+          "prompt_hi": "मज्जा का सप्त-धातु क्रम में स्थान और श्रेष्ठ कर्म बताइए।",
+          "answer_points": "Position: छठा धातु, after अस्थि and before शुक्र, from च. चि. १५/१६. श्रेष्ठ कर्म पूरण, the sixth word of अ. हृ. सू. ११/४, given joined with धारण as धारणपूरणे. पूरण = filling the cavity the frame leaves. Contrast धारण, अस्थि's कर्म. उपधातु: none principal. मल: नेत्र-विट्. Forward link: मज्जा से शुक्र.",
+          "explanation_hi": "मज्जा सप्त धातुओं में छठा है — अस्थि के बाद और शुक्र से पहले (च. चि. १५/१६)। इसका श्रेष्ठ कर्म पूरण है (अ. हृ. सू. ११/४), अर्थात अस्थि की गुहा को भरना; धारण अस्थि का कर्म है और दोनों श्लोक में 'धारणपूरणे' के रूप में साथ आते हैं। कोई प्रधान उपधातु नहीं, मल नेत्र-विट्, और मज्जा से आगे शुक्र बनता है।"
         },
         {
           "question_id": "ks.majja-dhatu.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "मज्जा के उपधातु-भाव और मल बताइए।"
+          "prompt_hi": "मज्जा के उपधातु-भाव और मल बताइए।",
+          "answer_points": "उपधातु: no principal one is recorded for मज्जा — the sources give it none, which is itself the examinable point. मल: नेत्र-विट्, also called अक्षि-स्नेह, the oily secretion of the eye. Distinguish from अस्थि, whose उपधातु is दन्त and whose मल are केश, लोम, नख. The मल is the classical statement that मज्जा's economy reaches the eye.",
+          "explanation_hi": "मज्जा का कोई प्रधान उपधातु नहीं गिना गया — यही इसका अपवाद है। मल नेत्र-विट् अर्थात अक्षि-स्नेह है, आँख का तैलीय स्राव। अस्थि के उपधातु दन्त और मल केश, लोम, नख हैं, इसलिए दोनों धातुओं के मल अलग रखें।"
         },
         {
           "question_id": "ks.majja-dhatu.set-1.w03",
           "kind": "laq",
-          "prompt_hi": "मज्जा-वृद्धि और मज्जा-क्षय के लक्षण बताइए।"
+          "prompt_hi": "मज्जा-वृद्धि और मज्जा-क्षय के लक्षण बताइए।",
+          "answer_points": "वृद्धि at अ. हृ. सू. ११/११: मज्जा नेत्राङ्गगौरवम् — heaviness of the eyes and limbs; the धातु note adds स्नेह and बल की वृद्धि. The same verse also gives मेद and अस्थि वृद्धि, so quote only the मज्जा words. क्षय at ११/१९ after मज्जनि: सौषिर्य (hollowness of the bones), भ्रम (giddiness), तिमिर-दर्शन (dim vision). गौरव belongs to वृद्धि and must not appear in the क्षय list.",
+          "explanation_hi": "वृद्धि (अ. हृ. सू. ११/११) — नेत्र और अङ्गों का गौरव; धातु नोट के अनुसार स्नेह और बल की वृद्धि भी। उसी श्लोक में मेद और अस्थि की वृद्धि भी है, इसलिए केवल मज्जा के शब्द लें। क्षय (११/१९, मज्जनि के बाद) — सौषिर्य, भ्रम और तिमिर-दर्शन। गौरव वृद्धि में है, क्षय में नहीं।"
         },
         {
           "question_id": "ks.majja-dhatu.set-1.w04",
           "kind": "laq",
-          "prompt_hi": "कफ के आश्रयों में मज्जा का स्थान समझाइए।"
+          "prompt_hi": "कफ के आश्रयों में मज्जा का स्थान समझाइए।",
+          "answer_points": "अ. हृ. सू. ११/२६ seats वायु in अस्थि, पित्त in स्वेद and रक्त, and कफ in शेषेषु — the remaining धातु and मल. मज्जा is among those remaining seats; the धातु note lists कफ's houses as रस, मांस, मेद, मज्जा, शुक्र, मूत्र and पुरीष. Consequence: मज्जा's वृद्धि signs are गुरु-स्निग्ध symptoms (गौरव), and unlike अस्थि there is no inversion with वात — the exception in ११/२७ belongs to अस्थि only.",
+          "explanation_hi": "अ. हृ. सू. ११/२६ वायु को अस्थि में, पित्त को स्वेद-रक्त में और कफ को 'शेषेषु' अर्थात शेष धातु-मलों में रखता है; मज्जा उन्हीं में है और धातु नोट कफ के घर रस, मांस, मेद, मज्जा, शुक्र, मूत्र और पुरीष गिनता है। इसीलिए मज्जा-वृद्धि गुरु-स्निग्ध रूप में गौरव बनकर दिखती है, और अस्थि की तरह यहाँ कोई अपवाद नहीं है।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w05",
+          "kind": "laq",
+          "prompt_hi": "अ. हृ. सू. ११/१९ को अस्थि और मज्जा में बाँटकर लिखिए और बताइए कि यह भेद परीक्षा में क्यों महत्वपूर्ण है।",
+          "answer_points": "First half: अस्थ्नि अस्थितोदः and शदनं दन्तकेशनखादिषु — अस्थि क्षय. Second half from अस्थ्नां मज्जनि: सौषिर्यं भ्रमस्तिमिरदर्शनम् — मज्जा क्षय. The pivot is मज्जनि. Why it matters: the two धातु have different कर्म (धारण and पूरण), so a frame failure and a filling failure are different signs; a question that offers सौषिर्य as an अस्थि sign, or शदन as a मज्जा sign, is testing this split. It is also the reason the two chapters are taught back to back.",
+          "explanation_hi": "पहला आधा — अस्थ्नि अस्थितोदः तथा दन्त-केश-नख का शदन, यह अस्थि-क्षय है। दूसरा आधा 'अस्थ्नां मज्जनि' से आरम्भ होकर सौषिर्य, भ्रम और तिमिर-दर्शन देता है, यह मज्जा-क्षय है। यह भेद इसलिए महत्वपूर्ण है कि दोनों के कर्म अलग हैं — धारण और पूरण — इसलिए ढाँचे की हानि और भराव की हानि के लक्षण भी अलग हैं।"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "ks.majja-dhatu.set-1.w01",
+          "kind": "saq",
+          "prompt_hi": "मज्जा का श्रेष्ठ कर्म",
+          "answer_points": "पूरण, sixth word of अ. हृ. सू. ११/४; धारण is अस्थि's.",
+          "explanation_hi": "पूरण (अ. हृ. सू. ११/४); धारण अस्थि का कर्म है।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w02",
+          "kind": "saq",
+          "prompt_hi": "मज्जा का मल",
+          "answer_points": "नेत्र-विट्, also called अक्षि-स्नेह — the eye's oily secretion; केश-लोम-नख belong to अस्थि.",
+          "explanation_hi": "नेत्र-विट्, अर्थात अक्षि-स्नेह — आँख का तैलीय स्राव; केश, लोम और नख अस्थि के मल हैं।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "मज्जा-वृद्धि का लक्षण",
+          "answer_points": "नेत्राङ्गगौरवम् at अ. हृ. सू. ११/११; the धातु note adds स्नेह and बल.",
+          "explanation_hi": "नेत्र और अङ्गों का गौरव (अ. हृ. सू. ११/११); धातु नोट स्नेह और बल की वृद्धि भी गिनता है।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "मज्जा-क्षय के लक्षण",
+          "answer_points": "सौषिर्य, भ्रम, तिमिर-दर्शन — अ. हृ. सू. ११/१९, after मज्जनि.",
+          "explanation_hi": "सौषिर्य, भ्रम और तिमिर-दर्शन — अ. हृ. सू. ११/१९, 'मज्जनि' के बाद का आधा।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "मज्जा किस दोष का आश्रय है",
+          "answer_points": "कफ, among the शेष धातु and मल at अ. हृ. सू. ११/२६; no inversion applies.",
+          "explanation_hi": "कफ — शेष धातु-मलों में (अ. हृ. सू. ११/२६); यहाँ कोई अपवाद लागू नहीं होता।"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "ks.majja-dhatu.set-1.w01",
+          "kind": "viva",
+          "prompt_hi": "मज्जा का श्रेष्ठ कर्म क्या है?",
+          "answer_points": "पूरण — filling the cavity of the frame, अ. हृ. सू. ११/४.",
+          "explanation_hi": "पूरण — अस्थि की गुहा भरना (अ. हृ. सू. ११/४)।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w02",
+          "kind": "viva",
+          "prompt_hi": "मज्जा का मल क्या है?",
+          "answer_points": "नेत्र-विट् (अक्षि-स्नेह).",
+          "explanation_hi": "नेत्र-विट् अर्थात अक्षि-स्नेह।"
+        },
+        {
+          "question_id": "ks.majja-dhatu.set-1.w03",
+          "kind": "viva",
+          "prompt_hi": "सौषिर्य किस धातु के क्षय का लक्षण है?",
+          "answer_points": "मज्जा, at अ. हृ. सू. ११/१९ after मज्जनि.",
+          "explanation_hi": "मज्जा का (अ. हृ. सू. ११/१९, मज्जनि के बाद)।"
         }
       ]
     }
