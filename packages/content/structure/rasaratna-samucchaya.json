@@ -1,0 +1,324 @@
+{
+  "text_id": "rasaratna-samucchaya",
+  "order": 10,
+  "title": {
+    "sa": "रसरत्नसमुच्चय",
+    "en": "Rasaratna Samuccaya"
+  },
+  "tagline": {
+    "en": "Rasashastra compendium — minerals, metals, apparatus and formulations",
+    "hi": "रसशास्त्र-संग्रह — खनिज, धातु, यन्त्र और योग"
+  },
+  "review_status": "ai_drafted",
+  "intro": {
+    "lineage": [
+      {
+        "sa": "वाग्भट्ट",
+        "en": "Vāgbhaṭa",
+        "role": {
+          "en": "author of the Rasaratnasamuccaya",
+          "hi": "रसरत्नसमुच्चय के रचयिता"
+        }
+      }
+    ],
+    "period": {
+      "en": "Commonly placed in the 13th century CE; the exact dating is unverified. The witnesses used here read the 1927 Calcutta edition (TextGrid) against the Poona 1890 edition (GRETIL), chapters 1–12; chapter 13 follows the SARIT-based 1927 text.",
+      "hi": "प्रायः १३वीं शती ई. में रखा जाता है; निश्चित काल-निर्णय अप्रमाणित है। यहाँ प्रयुक्त साक्ष्य १९२७ कलकत्ता संस्करण (TextGrid) की तुलना पूना १८९० संस्करण (GRETIL) से करते हैं, अध्याय १–१२; अध्याय १३ SARIT-आधारित १९२७ पाठ का अनुसरण करता है।"
+    },
+    "structure": {
+      "en": "30 adhyayas in one continuous sequence (the source marks no sthana division): 1–11 foundations — maharasa, uparasa, ratna, loha, initiation and laboratory, terminology, yantra, musha/koshthi/puta, parada-samskara · 12–27 disease-wise formulations · 28–30 loha-kalpa, visha-kalpa, rasa-kalpa. Chapters 1–13 are written in this library; 14–30 are listed with text pending.",
+      "hi": "३० अध्याय एक ही अविच्छिन्न क्रम में (स्रोत में स्थान-विभाजन अंकित नहीं): १–११ आधार — महारस, उपरस, रत्न, लोह, दीक्षा और रसशाला, परिभाषा, यन्त्र, मूषा/कोष्ठी/पुट, पारद-संस्कार · १२–२७ रोगवार योग · २८–३० लोह-कल्प, विष-कल्प, रस-कल्प। अध्याय १–१३ इस पुस्तकालय में लिखित हैं; १४–३० सूचीबद्ध हैं, पाठ शेष है।"
+    },
+    "importance": {
+      "en": "The compact rasashastra compendium: classification and purification of maharasas, uparasas, gems and metals, the apparatus chapters, and then formulation after formulation disease by disease. Read as historical literature, never as preparation or dosing instructions.",
+      "hi": "संक्षिप्त रसशास्त्र-संग्रह: महारसों, उपरसों, रत्नों और धातुओं का वर्गीकरण व शोधन, यन्त्र-अध्याय, और फिर रोग-दर-रोग योगों की श्रृंखला। इसे ऐतिहासिक साहित्य के रूप में पढ़ें, निर्माण या मात्रा-निर्देश के रूप में कभी नहीं।"
+    },
+    "commentaries": [
+      {
+        "name": {
+          "sa": "रसरत्नसमुच्चयबोधिनी",
+          "en": "Rasaratnasamuccaya-bodhinī"
+        },
+        "author": {
+          "en": "Āśubodha Vidyābhūṣaṇa and Nityabodha Vidyāratna",
+          "hi": "आशुबोध विद्याभूषण और नित्यबोध विद्यारत्न"
+        },
+        "period": {
+          "en": "1927 Calcutta edition",
+          "hi": "१९२७ कलकत्ता संस्करण"
+        }
+      }
+    ],
+    "exam_points": [
+      {
+        "en": "Eight maharasas (ch. 2) and eight uparasas (ch. 3) — the first classification to fix.",
+        "hi": "आठ महारस (अध्याय २) और आठ उपरस (अध्याय ३) — पहला वर्गीकरण जो पक्का करना है।"
+      },
+      {
+        "en": "Yantra (ch. 9), musha/koshthi/puta (ch. 10) and parada-samskara/bandha (ch. 11) — apparatus and the mercury-processing sequence.",
+        "hi": "यन्त्र (अध्याय ९), मूषा/कोष्ठी/पुट (अध्याय १०) और पारद-संस्कार/बन्ध (अध्याय ११) — उपकरण और पारद-प्रक्रिया क्रम।"
+      },
+      {
+        "en": "From chapter 12 the order turns disease-wise; chapters 28–30 are the loha-, visha- and rasa-kalpa.",
+        "hi": "अध्याय १२ से क्रम रोगवार हो जाता है; अध्याय २८–३० लोह-, विष- और रस-कल्प हैं।"
+      }
+    ]
+  },
+  "divisions": [
+    {
+      "id": "adhyaya",
+      "kind": "khanda",
+      "title": {
+        "sa": "अध्याय",
+        "en": "Adhyaya"
+      },
+      "gloss": {
+        "en": "Chapters 1–13 written; 14–30 listed, text pending",
+        "hi": "अध्याय १–१३ लिखित; १४–३० सूचीबद्ध, पाठ शेष"
+      },
+      "count": 30,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "rasaratna-samucchaya.01",
+          "sa": "रसोत्पत्तिः",
+          "iast": "Rasotpattiḥ"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "rasaratna-samucchaya.02",
+          "sa": "सहारसाष्टकशुद्ध्यादिनिरूपणम्",
+          "iast": "Sahārasāṣṭakaśuddhyādinirūpaṇam"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "rasaratna-samucchaya.03",
+          "sa": "उपरससाधारणरसनां शुद्ध्यादिनिरूपणम्",
+          "iast": "Uparasasādhāraṇarasānāṃ śuddhyādinirūpaṇam"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "rasaratna-samucchaya.04",
+          "sa": "रत्नानां शुद्ध्यादिनिरूपणम्",
+          "iast": "Ratnānāṃ śuddhyādinirūpaṇam"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "rasaratna-samucchaya.05",
+          "sa": "लोहानि",
+          "iast": "Lohāni"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "rasaratna-samucchaya.06",
+          "sa": "अध्यायः ६",
+          "iast": "Adhyāyaḥ 6"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "rasaratna-samucchaya.07",
+          "sa": "रसशाला",
+          "iast": "Rasāśālā"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "rasaratna-samucchaya.08",
+          "sa": "परिभाषा",
+          "iast": "Paribhāṣā"
+        },
+        {
+          "no": 9,
+          "label": "9",
+          "slug": "9",
+          "id": "rasaratna-samucchaya.09",
+          "sa": "यन्त्राणि",
+          "iast": "Yantrāṇi"
+        },
+        {
+          "no": 10,
+          "label": "10",
+          "slug": "10",
+          "id": "rasaratna-samucchaya.10",
+          "sa": "मूषाकोष्टिपुटानि",
+          "iast": "Mūṣākoṣṭhīpuṭāni"
+        },
+        {
+          "no": 11,
+          "label": "11",
+          "slug": "11",
+          "id": "rasaratna-samucchaya.11",
+          "sa": "पारदसंस्कारबन्धौ",
+          "iast": "Pāradasaṃskārabandhau"
+        },
+        {
+          "no": 12,
+          "label": "12",
+          "slug": "12",
+          "id": "rasaratna-samucchaya.12",
+          "sa": "अध्यायः १२",
+          "iast": "Adhyāyaḥ 12"
+        },
+        {
+          "no": 13,
+          "label": "13",
+          "slug": "13",
+          "id": "rasaratna-samucchaya.13",
+          "sa": "अध्यायः १३",
+          "iast": "Adhyāyaḥ 13"
+        },
+        {
+          "no": 14,
+          "label": "14",
+          "slug": "14",
+          "id": "rasaratna-samucchaya.14",
+          "sa": "अध्यायः १४",
+          "iast": "Adhyāyaḥ 14"
+        },
+        {
+          "no": 15,
+          "label": "15",
+          "slug": "15",
+          "id": "rasaratna-samucchaya.15",
+          "sa": "अध्यायः १५",
+          "iast": "Adhyāyaḥ 15"
+        },
+        {
+          "no": 16,
+          "label": "16",
+          "slug": "16",
+          "id": "rasaratna-samucchaya.16",
+          "sa": "अध्यायः १६",
+          "iast": "Adhyāyaḥ 16"
+        },
+        {
+          "no": 17,
+          "label": "17",
+          "slug": "17",
+          "id": "rasaratna-samucchaya.17",
+          "sa": "मूत्रकृच्छ्राश्मर्यादिचिकित्सनम्",
+          "iast": "Mūtrakṛcchrāśmaryyādicikitsanam"
+        },
+        {
+          "no": 18,
+          "label": "18",
+          "slug": "18",
+          "id": "rasaratna-samucchaya.18",
+          "sa": "विद्रध्यादिचिकित्सनम्",
+          "iast": "Vidradhyādicikitsanam"
+        },
+        {
+          "no": 19,
+          "label": "19",
+          "slug": "19",
+          "id": "rasaratna-samucchaya.19",
+          "sa": "उदरादिचिकित्सनम्",
+          "iast": "Udarādicikitsanam"
+        },
+        {
+          "no": 20,
+          "label": "20",
+          "slug": "20",
+          "id": "rasaratna-samucchaya.20",
+          "sa": "विसर्पादिचिकित्सनम्",
+          "iast": "Visarpādicikitsanam"
+        },
+        {
+          "no": 21,
+          "label": "21",
+          "slug": "21",
+          "id": "rasaratna-samucchaya.21",
+          "sa": "वातव्याध्यादिचिकित्सनम्",
+          "iast": "Vātavyādhyādicikitsanam"
+        },
+        {
+          "no": 22,
+          "label": "22",
+          "slug": "22",
+          "id": "rasaratna-samucchaya.22",
+          "sa": "बन्ध्यादिचिकित्सनम्",
+          "iast": "Bandhyādicikitsanam"
+        },
+        {
+          "no": 23,
+          "label": "23",
+          "slug": "23",
+          "id": "rasaratna-samucchaya.23",
+          "sa": "उन्मादवातादिचिकित्सनम्",
+          "iast": "Unmādavātādicikitsanam"
+        },
+        {
+          "no": 24,
+          "label": "24",
+          "slug": "24",
+          "id": "rasaratna-samucchaya.24",
+          "sa": "कर्णरोगादिचिकित्सनम्",
+          "iast": "Karṇarogādicikitsanam"
+        },
+        {
+          "no": 25,
+          "label": "25",
+          "slug": "25",
+          "id": "rasaratna-samucchaya.25",
+          "sa": "क्षुद्ररोगादिचिकित्सनम्",
+          "iast": "Kṣudrarogādicikitsanam"
+        },
+        {
+          "no": 26,
+          "label": "26",
+          "slug": "26",
+          "id": "rasaratna-samucchaya.26",
+          "sa": "जरारोगचिकित्सनम्",
+          "iast": "Jarārogacikitsanam"
+        },
+        {
+          "no": 27,
+          "label": "27",
+          "slug": "27",
+          "id": "rasaratna-samucchaya.27",
+          "sa": "वाजीकरणम्",
+          "iast": "Vājīkaraṇam"
+        },
+        {
+          "no": 28,
+          "label": "28",
+          "slug": "28",
+          "id": "rasaratna-samucchaya.28",
+          "sa": "लोहकल्पः",
+          "iast": "Lohakalpaḥ"
+        },
+        {
+          "no": 29,
+          "label": "29",
+          "slug": "29",
+          "id": "rasaratna-samucchaya.29",
+          "sa": "विषकल्पः",
+          "iast": "Viṣakalpaḥ"
+        },
+        {
+          "no": 30,
+          "label": "30",
+          "slug": "30",
+          "id": "rasaratna-samucchaya.30",
+          "sa": "रसकल्पः",
+          "iast": "Rasakalpaḥ"
+        }
+      ]
+    }
+  ]
+}

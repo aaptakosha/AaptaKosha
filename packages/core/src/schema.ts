@@ -164,7 +164,7 @@ export const SamhitaChapter = z.strictObject({
   schema_version: z.literal(SCHEMA_VERSION),
   content_id: ContentId,
   kind: z.literal("samhita_chapter"),
-  text_id: z.enum(["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha", "tarka-sangraha"]),
+  text_id: z.enum(["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha", "tarka-sangraha", "rasaratna-samucchaya"]),
   text_title_hi: Str,
   section_id: Str,
   section_title_hi: Str,
