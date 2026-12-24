@@ -34,6 +34,7 @@ ABSENCE_MARKERS = [
     "नहीं जोड़ा गया", "यहाँ नहीं मिलती", "यहाँ नहीं मिली",
     "मधुकोश टीका उपलब्ध नहीं", "इस पर मधुकोश टीका उपलब्ध नहीं",
     "व्याख्या नहीं दी गई है", "अलग व्याख्या यहाँ नहीं",
+    "नहीं ली गई है", "नहीं लिया गया", "यहाँ नहीं ली गई", "टीका नहीं है", "व्याख्या नहीं है",
 ]
 
 SANKHYA_DROP = [
@@ -81,6 +82,8 @@ def clause_has_absence(clause):
         return True
     if "टीका" in clause and "नहीं मिलती" in clause:
         return True
+    if ("व्याख्या" in clause or "टीका" in clause) and "नहीं" in clause and ("मिलती" in clause or "दी गई" in clause):
+        return True
     if "उपलब्ध" in clause and "नहीं" in clause and ("टीका" in clause or "व्याख्या" in clause):
         return True
     if re.match(r"^\(?\s*यह टीका-भाग\b.*का भाग है\.?$", clause.strip()):
@@ -92,56 +95,147 @@ def clause_has_absence(clause):
     return False
 
 
+ABS = ABSENCE_MARKERS
+
+CUE_PATS=[r'उपलब्ध[^।;]{0,80}?(?P<neg>नहीं)', r'(?:टीका|व्याख्या|शब्द-व्याख्या|पद-व्याख्या)[^।;]{0,60}?(?P<neg>नहीं)\s*(?:मिलती|मिली|दी गई|दिया|है)', r'अलग[^।;]{0,40}?(?P<neg>नहीं)\s*(?:मिलती|मिली|दी गई|दिया|है)', r'(?P<neg>नहीं)\s+(?:मिलती|मिली|दी गई|दिया|ली गई)', r'कुछ भी जोड़ा (?P<neg>नहीं)', r'कुछ (?P<neg>नहीं) गढ़ा', r'यहाँ (?P<neg>नहीं) (?:मिलती|मिली|ली गई|दिया)']
+META_TOKENS=('उपलब्ध','संयुक्त','समूह-टीका','दूसरी टीका','पहली टीका','कोष्ठक','यह टीका-भाग','ई-माधव में','केवल यही','कुछ भी जोड़ा','कुछ नहीं गढ़ा')
+INTRO_PATS=('इत्यादि','कहते हैं','कहा गया है','कहे गए हैं','पर्यन्त','का मत है','व्याख्या है','व्याख्या में','आरम्भ है','लक्षण कहते','की सूची का आरम्भ','कहा है','कहे जाते हैं','कहे गए','समझना चाहिए','कहा गया','उक्त है')
+DANGLE={'की','के','का','में','से','पर','और','तथा','है','हैं','वहाँ','पदों','शब्दों','पद','शब्द','अलग','भी','श्लोक'}
+def _dev_len(s): return len(re.sub(r'[^ऀ-ॿ]','',s or ''))
+def _clause_has_abs(c):
+    if clause_has_absence(c): return True
+    if any(m in c for m in ("नहीं ली गई","नहीं लिया गया","टीका नहीं है","व्याख्या नहीं है")): return True
+    if ("व्याख्या" in c or "टीका" in c) and "नहीं" in c and ("मिलती" in c or "दी गई" in c): return True
+    return False
+def _cue_pos(c):
+    cand=[]
+    for m in ABS:
+        i=c.find(m)
+        if i!=-1:
+            j=m.find('नहीं')
+            cand.append(i+j if j!=-1 else i)
+    for p in CUE_PATS:
+        mm=re.search(p,c)
+        if mm: cand.append(mm.start('neg'))
+    return min(cand) if cand else -1
+def _trim_dangle(prefix):
+    words=prefix.split()
+    while words and words[-1].strip(' ,;') in DANGLE: words.pop()
+    return ' '.join(words).strip()
+def _paren_abs_truncate(c):
+    idx=0
+    while True:
+        p=c.find('(',idx)
+        if p==-1: return c
+        close=c.find(')',p)
+        seg=c[p:close] if close!=-1 else c[p:]
+        if any(x in seg for x in ('नहीं मिलती','नहीं मिली','नहीं दी गई','नहीं दिया','नहीं ली गई','नहीं लिया गया','उपलब्ध नहीं','व्याख्या नहीं','टीका नहीं','नहीं है')):
+            return c[:p].strip()
+        if close==-1: return c
+        idx=close+1
+def _absence_prefix(c):
+    pos=_cue_pos(c)
+    if pos<=0: return ''
+    seg=c[:pos]
+    cand=None
+    idx=seg.rfind(', पर ')
+    if idx>0:
+        cand=seg[:idx]
+    else:
+        marks=list(re.finditer(r'॥[^॥]*॥', seg))
+        if marks:
+            last=marks[-1]; after=seg[last.end():]
+            if any(t in after for t in ('अलग','शब्दों','पदों','उपलब्ध','शब्द-व्याख्या','पद-व्याख्या')):
+                cand=seg[:last.end()]
+        if cand is None:
+            idx2=seg.rfind(', श्लोक')
+            if idx2>0 and ('पदों' in seg[idx2:] or 'अलग' in seg[idx2:]):
+                cand=seg[:idx2]
+        if cand is None:
+            cand=_trim_dangle(seg.strip())
+    cand=cand.strip()
+    if _dev_len(cand)<12: return ''
+    if _clause_has_abs(cand): return ''
+    if any(t in cand for t in META_TOKENS): return ''
+    if not any(p in cand for p in INTRO_PATS) and not re.search(r'‘[^’]{1,80}’\s*—', cand): return ''
+    return cand
+PURE_META=('संयुक्त समूह-टीका','संयुक्त टीका-खंड','समूह में सम्मिलित है','कोष्ठक में छपा है','कोष्ठक में दिया गया है')
+def _clean_clause(c):
+    c=c.strip()
+    if not c: return ''
+    c=_paren_abs_truncate(c)
+    if not c: return ''
+    if _dev_len(re.sub('[॥।]','',c))<2: return ''
+    if 'केवल यही' in c and ('परिचय' in c or 'सम्बन्धित भाग' in c): return ''
+    if any(p in c for p in PURE_META) and 'इत्यादि' not in c and 'कहते हैं' not in c: return ''
+    if re.search(r'यह टीका-भाग\b.*(का भाग है|उत्तरार्ध है|अन्तिम भाग है|प्रथम भाग)', c) and 'कहते हैं' not in c and 'कहा गया' not in c:
+        return ''
+    if _clause_has_abs(c):
+        return _absence_prefix(c)
+    return c
+def _matching_paren(t):
+    depth=0
+    for i,ch in enumerate(t):
+        if ch=='(': depth+=1
+        elif ch==')':
+            depth-=1
+            if depth==0: return i
+    return -1
+def _strip_leading_paren(t):
+    while t.startswith('('):
+        end=_matching_paren(t)
+        if end==-1: break
+        group=t[:end+1]
+        if any(x in group for x in ('संयुक्त','समूह-टीका','सम्बन्धित भाग','आंशिक','कोष्ठक','यह टीका-भाग','इस श्लोक के','इस टीका-भाग')) or _cue_pos(group)>=0:
+            t=t[end+1:].strip()
+        else: break
+    return t
 def clean_tika(raw):
-    if not raw or not raw.strip():
-        return None
-    t = raw.strip()
-    while t.startswith("आंशिक — "):
-        t = t[len("आंशिक — "):].strip()
-    if t.startswith("उपलब्ध"):
-        return None
-    t = re.sub(r"comm-[12]\b", "", t)
-    # drop trailing bracket tags like [आंशिक: ...]
-    t = re.sub(r"\s*\[[^\]]*\]\s*$", "", t).strip()
-    # sentence/clause filtering
-    kept_sentences = []
-    for sent in re.split(r"(?s)(?m)", t)[0].split("।") if False else t.split("।"):
-        if not re.search(r"[ऀ-ॿA-Za-z0-9]", sent):
-            continue
-        kept_clauses = []
-        for clause in sent.split(";"):
-            c = clause.strip()
-            if not c:
-                continue
-            paren = c.find("(")
-            if paren != -1 and ("नहीं दी गई" in c[paren:] or "नहीं दिया" in c[paren:] or "नहीं मिलती" in c[paren:]):
-                c = c[:paren].strip()
-                if not c:
+    if not raw or not raw.strip(): return None
+    t=raw.strip()
+    while t.startswith('आंशिक — '): t=t[len('आंशिक — '):].strip()
+    t=_strip_leading_paren(t)
+    t=re.sub(r'comm-[12]\b','',t)
+    t=re.sub(r'\s*\[[^\]]*\]\s*$','',t).strip()
+    kept=[]
+    for sent in t.split('।'):
+        s=sent.strip()
+        if not re.search(r'[ऀ-ॿA-Za-z0-9]', s): continue
+        # sentence-initial parenthetical handling
+        if s.startswith('('):
+            close=s.find(')')
+            if close!=-1:
+                group=s[:close+1]; rest=s[close+1:].strip()
+                if any(x in group for x in ('संयुक्त','समूह-टीका','सम्बन्धित भाग','आंशिक','कोष्ठक','यह टीका-भाग','इस श्लोक के','इस टीका-भाग')) or _cue_pos(group)>=0 or _clause_has_abs(group):
+                    if not rest: continue
+                    s=rest
+            else:
+                if any(x in s for x in ('संयुक्त','समूह-टीका','सम्बन्धित भाग','कोष्ठक','यह टीका-भाग','इस श्लोक के','इस टीका-भाग')) or _cue_pos(s)>=0:
                     continue
-            if clause_has_absence(c):
-                continue
-            kept_clauses.append(c)
-        if kept_clauses:
-            kept_sentences.append("; ".join(kept_clauses) + "।")
-    out = " ".join(kept_sentences).strip()
-    out = re.sub(r"\s+", " ", out)
-    # balance dangling parentheses from dropped clauses
-    while out.count("(") > out.count(")") and "(" in out:
-        out = out.replace("(", "", 1).strip()
-    while out.count(")") > out.count("(") and out.rstrip().endswith(")"):
-        out = out.rstrip()[:-1].strip()
-        if out.endswith("।"):
-            pass
-    out = re.sub(r"\s+", " ", out).strip()
-    while out.endswith(")।") and out.count(")") > out.count("("):
-        out = out[:-2].rstrip() + "।"
-    while out.endswith(")") and out.count(")") > out.count("("):
-        out = out[:-1].rstrip()
-    while out.endswith("।।"):
-        out = out[:-1]
-    if not re.search(r"[ऀ-ॿ]", out):
-        return None
-    if len(re.sub(r"[^ऀ-ॿ]", "", out)) < 12:
+        if s.startswith(')'): s=s[1:].strip()
+        clauses=[]
+        for clause in s.split(';'):
+            cc=_clean_clause(clause)
+            if cc: clauses.append(cc)
+        if clauses: kept.append('; '.join(clauses)+'।')
+    out=' '.join(kept).strip()
+    out=re.sub(r'\s+',' ',out)
+    while out.count('(')>out.count(')'):
+        stack=[];
+        for i,ch in enumerate(out):
+            if ch=='(': stack.append(i)
+            elif ch==')' and stack: stack.pop()
+        if not stack: break
+        j=stack[0]; out=(out[:j]+out[j+1:]).strip()
+    while out.count(')')>out.count('(') and out.rstrip().endswith(')'): out=out.rstrip()[:-1].strip()
+    out=re.sub(r'\s+',' ',out).strip()
+    while out.endswith(')।') and out.count(')')>out.count('('): out=out[:-2].rstrip()+'।'
+    while out.endswith(')') and out.count(')')>out.count('('): out=out[:-1].rstrip()
+    while out.endswith('।।'): out=out[:-1]
+    if not re.search(r'[ऀ-ॿ]',out): return None
+    if _dev_len(out)<12:
+        if re.search(r'‘[^’]{1,80}’\s*—', out) and not any(t in out for t in META_TOKENS) and not _clause_has_abs(out):
+            return out
         return None
     return out
 
@@ -894,6 +988,16 @@ def editorial_fix(notes_list, ch, note):
                 "Commentary will be attached to verified contiguous verse ranges.",
                 "Madhukosha commentary translation is included where the source text is available; where it is not available, no commentary is added.",
             )
+        if "अध्ययन-टिप्पणी" in t or "अध्ययन टिप्पणी" in t:
+            t = t.replace(
+                'प्रति-श्लोक हिन्दी अनुवाद और चुनिन्दा श्लोकों की "अध्ययन-टिप्पणी" AaptaKosha editorial हैं (AI-सहायता से मूल संस्कृत से लिखे गए)',
+                "प्रति-श्लोक हिन्दी अनुवाद AaptaKosha editorial है (AI-सहायता से मूल संस्कृत से लिखा गया)",
+            )
+            t = t.replace("अध्ययन-टिप्पणी और ", "")
+            t = t.replace("अध्ययन टिप्पणी और ", "")
+            t = t.replace(", अध्ययन-टिप्पणी", "")
+            t = t.replace("अध्ययन-टिप्पणी", "")
+            t = t.replace("अध्ययन टिप्पणी", "")
         out.append(t)
     if ch in (3, 4) and note.get("sankhya"):
         joined = " ".join(x for x in out if isinstance(x, str))
@@ -954,7 +1058,12 @@ def convert_existing(ch, note):
             v["vyakhya_hi"] = ov["vyakhya_hi"]
         if ov.get("vyakhya_en"):
             v["vyakhya_en"] = ov["vyakhya_en"]
-        tika_entries = [dict(e) for e in ov.get("tika", [])]
+        tika_entries = [
+            dict(e) for e in ov.get("tika", [])
+            if e.get("commentary_id") != "aaptakosha-note"
+            and "अध्ययन-टिप्पणी" not in (e.get("label_hi") or "")
+            and "अध्ययन टिप्पणी" not in (e.get("label_hi") or "")
+        ]
         mt = clean_tika(nv["tika_raw"]) if nv and nv["tika_raw"] else None
         if mt and not any(e.get("commentary_id") == "madhukosha" and e.get("text_hi") == mt for e in tika_entries):
             tika_entries.append({"commentary_id": "madhukosha", "label_hi": "मूल टीका (मधुकोश)", "text_hi": mt})
