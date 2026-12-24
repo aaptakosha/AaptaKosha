@@ -81,7 +81,8 @@ def _shape(sh):
     stroke = _colour(sh.get("stroke", "none"))
     sw = sh.get("sw", 1.6)
     dash = f' stroke-dasharray="{sh["dash"]}"' if sh.get("dash") else ""
-    common = f'fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{dash}'
+    clip = f' mask="url(#{sh["clip"]})"' if sh.get("clip") else ""
+    common = f'fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{dash}{clip}'
     if kind == "rect":
         rx = sh.get("rx", 0)
         return (f'<rect x="{sh["x"]}" y="{sh["y"]}" width="{sh["w"]}" height="{sh["h"]}" '
@@ -217,6 +218,13 @@ def build(spec, spec_path):
         rule = GRID["rule_y"] if spec.get("sub") else GRID["rule_y"] - 44
         parts.append(f'<line x1="{MARGIN}" y1="{rule}" x2="{w - MARGIN}" y2="{rule}" '
                      f'stroke="{c[0]}" stroke-width="3"/>')
+    for m in spec.get("masks", []):
+        src = (spec_path.parent / m["file"]).resolve()
+        # a mask, not a clipPath: Chrome does not clip to an image, but it does mask with
+        # one, using its luminance, so a white body on transparency cuts a rect to the contour
+        parts.append(f'<mask id="{m["id"]}" maskUnits="userSpaceOnUse" x="0" y="0" width="{w}" height="{h}">'
+                     f'<image href="{data_uri(src)}" x="{m["x"]}" y="{m["y"]}" width="{m["w"]}" '
+                     f'height="{m["h"]}" preserveAspectRatio="none"/></mask>')
     for sh in spec.get("shapes", []):
         if sh.get("under"):
             parts.append(_shape(sh))
@@ -286,7 +294,8 @@ def build(spec, spec_path):
                 left, right = x - tw / 2, x + tw / 2
             sx = left - 8 if tx < left else right + 8 if tx > right else x
             parts.append(f'<line x1="{sx}" y1="{y - 8}" x2="{tx}" y2="{ty}" stroke="{col[0]}" stroke-width="1.8"/>')
-            parts.append(f'<circle cx="{tx}" cy="{ty}" r="4.2" fill="{col[0]}"/>')
+            if lab.get("dot", True):
+                parts.append(f'<circle cx="{tx}" cy="{ty}" r="4.2" fill="{col[0]}"/>')
     parts.append(f'<text x="{w - MARGIN}" y="{GRID["brand_y"]}" font-size="{TYPE["small"]}" fill="#b5ad98" text-anchor="end">AaptaKosha</text>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
             f'font-family="{FONT}">' + "".join(parts) + "</svg>\n")

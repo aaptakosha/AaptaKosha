@@ -13,5 +13,17 @@
    "retrieved": "2026-12-25",
    "bytes": 172506
   }
+ ],
+ "derived": [
+  {
+   "file": "body-mask.png",
+   "derived_from": "silhouette.svg",
+   "changes": "the silhouette's filled interior rasterised at 900x909 as an alpha mask (opaque inside the contour, transparent outside), for clipping zone tints to the body",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Silhouette humain asexue anterieur posterieur by cdang (Christophe Dang Ngoc Chan), via Wikimedia Commons, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en). Derived from Silhouette femme homme anterieur posterieur.svg and Human Body.jpg.",
+   "retrieved": "2026-12-25",
+   "bytes": 11167
+  }
  ]
 }

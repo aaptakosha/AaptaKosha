@@ -6,6 +6,16 @@
  ],
  "title": "मर्म — चार क्षेत्र",
  "sub": "सु. शा. ६/५ · क्षेत्र-वार संख्या",
+ "masks": [
+  {
+   "id": "body",
+   "file": "../../../assets/figures/rs18/body/body-mask.png",
+   "x": 450,
+   "y": 300,
+   "w": 900,
+   "h": 909
+  }
+ ],
  "bases": [
   {
    "file": "../../../assets/figures/rs18/body/silhouette.svg",
@@ -15,5 +25,144 @@
    "h": 909
   }
  ],
- "labels": []
+ "shapes": [
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 301,
+   "w": 456,
+   "h": 199,
+   "fill": "#1f8a8633",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 500,
+   "w": 456,
+   "h": 298,
+   "fill": "#2f62b233",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 500,
+   "w": 118,
+   "h": 298,
+   "fill": "#7b4fb033",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 706,
+   "y": 500,
+   "w": 200,
+   "h": 298,
+   "fill": "#7b4fb033",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 798,
+   "w": 456,
+   "h": 412,
+   "fill": "#7b4fb033",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 906,
+   "y": 472,
+   "w": 444,
+   "h": 326,
+   "fill": "#c8862a33",
+   "clip": "body",
+   "under": true
+  }
+ ],
+ "labels": [
+  {
+   "t": "३७",
+   "x": 648,
+   "y": 492,
+   "anchor": "start",
+   "colour": "teal"
+  },
+  {
+   "t": "१२",
+   "x": 640,
+   "y": 730,
+   "anchor": "start",
+   "colour": "blue"
+  },
+  {
+   "t": "४४",
+   "x": 612,
+   "y": 900,
+   "anchor": "start",
+   "colour": "purple"
+  },
+  {
+   "t": "१४",
+   "x": 1152,
+   "y": 700,
+   "anchor": "start",
+   "colour": "saffron"
+  },
+  {
+   "t": "ऊर्ध्वजत्रु",
+   "x": 400,
+   "y": 404,
+   "anchor": "end",
+   "colour": "teal",
+   "to": [
+    500,
+    404
+   ],
+   "dot": false
+  },
+  {
+   "t": "उदर-उरः",
+   "x": 400,
+   "y": 734,
+   "anchor": "end",
+   "colour": "blue",
+   "to": [
+    556,
+    734
+   ],
+   "dot": false
+  },
+  {
+   "t": "शाखा",
+   "x": 400,
+   "y": 960,
+   "anchor": "end",
+   "colour": "purple",
+   "to": [
+    500,
+    960
+   ],
+   "dot": false
+  },
+  {
+   "t": "पृष्ठ",
+   "x": 1400,
+   "y": 734,
+   "anchor": "start",
+   "colour": "saffron",
+   "to": [
+    1244,
+    734
+   ],
+   "dot": false
+  }
+ ]
 }

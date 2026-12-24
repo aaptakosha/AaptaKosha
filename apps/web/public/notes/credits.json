@@ -58,6 +58,19 @@
     "rs-18-marma-kshetra-plate"
    ],
    "note": "note.rs.18-marma-sharira-saptottara-shata"
+  },
+  {
+   "chapter": "rs18",
+   "title": "body-mask.png (derived from silhouette.svg)",
+   "page": null,
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Silhouette humain asexue anterieur posterieur by cdang (Christophe Dang Ngoc Chan), via Wikimedia Commons, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en). Derived from Silhouette femme homme anterieur posterieur.svg and Human Body.jpg.",
+   "changes": "the silhouette's filled interior rasterised at 900x909 as an alpha mask (opaque inside the contour, transparent outside), for clipping zone tints to the body",
+   "file": "packages/content/assets/figures/rs18/body/body-mask.png",
+   "derived": true,
+   "plates": [],
+   "note": ""
   }
  ]
 }
