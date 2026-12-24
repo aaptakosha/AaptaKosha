@@ -58,6 +58,7 @@ A heading is not a question and nothing downstream can repair it, so these are c
 | 9 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w08 | one normal example | note.sanskrit.12-speaking-writing-revision | A referent for the request. The prompt names no topic or rule, and the note gives examples only inside named sections (section 4). |
 | 10 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w09 | one Ayurveda example | note.sanskrit.12-speaking-writing-revision | A referent for the request, same gap as the row above; no section labels an example as the Ayurveda example. |
 | 11 | sn.speaking-writing-revision.set-1 | sn.speaking-writing-revision.set-1.w11 | pronounce common Ayurveda terms correctly; | note.sanskrit.12-speaking-writing-revision | Pronunciation content. The note has none (उच्चारणस्थान and प्रयत्न belong to the वर्णमाला note); the nearest line is reading aloud in section 7. |
+| 12 | sa2.charaka-sutra.set-1 | sa2.charaka-sutra.set-1.w02 | Explain स्नेह व्यापद् and their management. | note.sa2.su13-sneha-adhyaya | The management of स्नेह व्यापद्. The note lists the व्यापद् names (तन्द्रा, उत्क्लेश, आनाह, ज्वर, स्तम्भ, कुष्ठ, कण्डू, पाण्डु) but gives no treatment and no verse for it. |
 
 ## C. Redundant prompts: work order if the sets are to be rewritten
 
@@ -135,5 +136,5 @@ Nothing has been rewritten on this basis. One row per pair.
 ## Running totals
 
 - Removed as not questions: 33
-- Skipped as unanswerable from the note: 11
+- Skipped as unanswerable from the note: 12
 - Redundant pairs found: 65
