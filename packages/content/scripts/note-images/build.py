@@ -1284,6 +1284,33 @@ def rs14_srotas_mula():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 15 (visual pass)
+def rs15_kala_ladder():
+    """Seven कला in Sushruta's order with seat and simile (सु. शा. ४/८-२१, note.rs.15 §5)."""
+    s = Svg(800, 610, "सप्त कला — क्रम, स्थान और उपमा",
+            "Seven membranes in order with the seat and the simile Sushruta gives for each.")
+    s.header("सप्त कला — क्रम, स्थान, उपमा", "सु. शा. ४/५–२१, मांसधरा से शुक्रधरा तक")
+    rows = [("मांसधरा", "मांस", "कीचड़ में बिस-मृणाल", "red"),
+            ("रक्तधरा", "रक्त, यकृत्-प्लीहा", "क्षीरी वृक्ष से दूध", "red"),
+            ("मेदोधरा", "मेद, मज्जा", "मेद-वसा-मज्जा का भेद", "saffron"),
+            ("श्लेष्मधरा", "सब सन्धियाँ", "स्नेह लगी धुरी पर चक्र", "teal"),
+            ("पुरीषधरा", "पक्वाशय, उण्डुक", "उण्डुक में मल-विभाग", "green"),
+            ("पित्तधरा", "पक्वाशय-द्वार", "ग्रहणी = अर्गला", "blue"),
+            ("शुक्रधरा", "सर्वशरीर", "दूध में घी, ईख में रस", "purple")]
+    top, row = 128, 62
+    for i, (name, seat, sim, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.circle(62, y + 22, 17, fill=c[0])
+        s.text(62, y + 29, "१२३४५६७"[i], 19, "#fff", bold=True, anchor="middle")
+        s.rect(92, y, 190, 44, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(110, y + 30, name, 22, c[2], bold=True, maxw=170)
+        s.text(300, y + 30, seat, 19, INK, maxw=200)
+        s.text(520, y + 30, sim, 17, MUTED, maxw=250)
+    s.text(400, 588, "वाग्भट: कला = धातु-आशय का क्लेद, ऊष्मा से पक्व, श्लेष्मा-स्नायु-अपरा से ढका", 17, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1320,6 +1347,7 @@ FIGS = {
     "rs-14-srotas-13": rs14_srotas_13,
     "rs-14-srotas-mula": rs14_srotas_mula,
     "rs-15-kala-seven": rs15_kala_seven,
+    "rs-15-kala-ladder": rs15_kala_ladder,
     "rs-16-panchapanchaka": rs16_panchapanchaka,
     "rs-17-twacha-seven": rs17_twacha_seven,
     "rs-18-marma-107": rs18_marma_107,
