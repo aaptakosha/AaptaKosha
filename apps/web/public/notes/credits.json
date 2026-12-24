@@ -1,0 +1,35 @@
+{
+ "generated": true,
+ "assets": [
+  {
+   "chapter": "ks23",
+   "title": "Kidney (coronal section, both sides)",
+   "page": "https://smart.servier.com/smart_image/kidney-overview/",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+   "changes": "cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added",
+   "file": "packages/content/assets/figures/ks23/kidney/rein_03.png"
+  },
+  {
+   "chapter": "ks23",
+   "title": "Kidney (coronal section, left kidney, cropped for the block)",
+   "page": "https://smart.servier.com/smart_image/kidney-overview/",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+   "changes": "cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added",
+   "file": "packages/content/assets/figures/ks23/kidney/rein_03-left-kidney.png"
+  },
+  {
+   "chapter": "ks23",
+   "title": "Nephron",
+   "page": "https://smart.servier.com/smart_image/smart-nephron-ov/",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added",
+   "file": "packages/content/assets/figures/ks23/kidney/nephron_03.png"
+  }
+ ]
+}
