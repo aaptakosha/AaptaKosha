@@ -15,6 +15,7 @@ House rules enforced here, so no author has to remember them:
 import base64
 import json
 import math
+import re
 import subprocess
 import sys
 import tempfile
@@ -39,6 +40,16 @@ MAX_UPSCALE = 1.25
 
 def data_uri(path):
     blob = path.read_bytes()
+    if path.suffix.lower() == ".svg":
+        # an SVG that carries width/height in points and no viewBox renders at those
+        # units in a corner of its box; give it the viewBox it should have had
+        txt = blob.decode("utf-8")
+        if "viewBox" not in txt.split(">", 1)[0]:
+            m = re.search(r'width="([\d.]+)(?:px)?"\s+height="([\d.]+)(?:px)?"', txt)
+            if m:
+                txt = txt.replace("<svg", f'<svg viewBox="0 0 {m.group(1)} {m.group(2)}"', 1)
+                blob = txt.encode("utf-8")
+        return "data:image/svg+xml;base64," + base64.b64encode(blob).decode()
     mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
     return f"data:{mime};base64,{base64.b64encode(blob).decode()}"
 

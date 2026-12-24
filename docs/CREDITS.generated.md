@@ -16,3 +16,12 @@ Images provided by Servier Medical Art (https://smart.servier.com/), licensed un
 | rs11 | rs-11-vrikka-plate | note.rs.11-koshtha-ashaya-sharira-koshthanga | [Kidney](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/rs11/kidney/rein_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
 | rs17 | rs-17-twacha-plate | note.rs.17-twacha-sharira-sapta-twak | [Skin](https://smart.servier.com/smart_image/skin/) | packages/content/assets/figures/rs17/skin/skin.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
 | rs17 | no plate yet | — | skin-epidermis-crop.png (derived from skin.png) | packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png | cropped from peau.png at x 700-880, y 170-320 (the epidermal band); no other change |
+
+## CC0 1.0 (1 asset)
+
+Silhouette humain asexue anterieur posterieur by cdang (Christophe Dang Ngoc Chan), via Wikimedia Commons, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en). Derived from Silhouette femme homme anterieur posterieur.svg and Human Body.jpg.
+
+
+| Chapter | Plate | Note | Source | Used for | Changes |
+|---|---|---|---|---|---|
+| rs18 | rs-18-marma-kshetra-plate | note.rs.18-marma-sharira-saptottara-shata | [Silhouette humain asexue anterieur posterieur (genderless human, anterior and posterior views)](https://commons.wikimedia.org/wiki/File:Silhouette_humain_asexue_anterieur_posterieur.svg) | packages/content/assets/figures/rs18/body/silhouette.svg | none to the drawing; a viewBox was added at compose time because the file carries width and height in points only; Devanagari labels and leader lines added |
