@@ -1695,7 +1695,6 @@ FIGS = {
     "rs-11-ashaya-ladder": rs11_ashaya_ladder,
     "rs-11-utpatti-map": rs11_utpatti_map,
     "rs-12-sira-700": rs12_sira_700,
-    "rs-12-sira-avedhya": rs12_sira_avedhya,
 
     "rs-13-dhamani-karma": rs13_dhamani_karma,
     "rs-14-srotas-13": rs14_srotas_13,
