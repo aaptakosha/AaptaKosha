@@ -1359,6 +1359,159 @@ def rs17_twacha_ladder():
     return s
 
 
+
+# ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
+def rs18_parinama_bhuta():
+    """परिणाम x भूत x फल: the five outcome classes and the element each follows (note.rs.18 §7, सु. शा. ६/८, १६)."""
+    s = Svg(800, 560, "परिणाम और भूत — पाँच वर्ग",
+            "Five rows: सद्यःप्राणहर 19 आग्नेय, कालान्तरप्राणहर 33 सौम्य-आग्नेय, विशल्यघ्न 3 वायव्य, वैकल्यकर 44 सौम्य, रुजाकर 8 अग्नि-वायु.")
+    s.header("परिणाम और भूत — पाँच वर्ग", "सु. शा. ६/८ (संख्या) · ६/१६ (भूत): फल वही होता है जो प्रधान भूत का स्वभाव है")
+    rows = [("सद्यःप्राणहर", "१९", "आग्नेय", "सात दिन के भीतर मरण", "red"),
+            ("कालान्तरप्राणहर", "३३", "सौम्य-आग्नेय", "कुछ समय बाद मरण", "saffron"),
+            ("विशल्यघ्न", "३", "वायव्य", "शल्य निकलने पर मरण", "blue"),
+            ("वैकल्यकर", "४४", "सौम्य", "अङ्ग विकल होना", "green"),
+            ("रुजाकर", "८", "अग्नि-वायु", "केवल पीड़ा", "purple")]
+    y = 138
+    # column heads
+    s.text(56, y, "वर्ग", 18, MUTED, bold=True)
+    s.text(300, y, "संख्या", 18, MUTED, bold=True, anchor="middle")
+    s.text(452, y, "प्रधान भूत", 18, MUTED, bold=True, anchor="middle")
+    s.text(636, y, "फल", 18, MUTED, bold=True, anchor="middle")
+    y += 10
+    for name, num, bhuta, phal, col in rows:
+        c = P[col]
+        y += 12
+        s.rect(40, y, 720, 62, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(56, y + 30, name, 24, c[2], bold=True, maxw=240)
+        s.text(56, y + 50, "", 14, MUTED)
+        s.text(300, y + 40, num, 26, c[2], bold=True, anchor="middle")
+        s.text(452, y + 40, bhuta, 21, INK, anchor="middle", maxw=170)
+        s.text(636, y + 40, phal, 19, INK, anchor="middle", maxw=240)
+        y += 62
+    s.rect(40, y + 22, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
+    s.text(58, y + 48, "योग १९ + ३३ + ३ + ४४ + ८ = १०७", 20, INK, bold=True, maxw=690)
+    s.text(58, y + 70, "वर्ग बदलने पर भूत बदलता है, भूत बदलने पर फल — संख्या याद रखने से पहले यही क्रम समझें", 17, MUTED, maxw=690)
+    return s
+
+
+def rs18_marma_question_chain():
+    """How to answer any मर्म question: name to रचना to क्षेत्र to परिणाम to भूत, then the trap pairs (note.rs.18 §4-9)."""
+    s = Svg(800, 600, "मर्म-प्रश्न का क्रम",
+            "Five steps from a marma name to its outcome class, with the four trap pairs that decide most objective questions.")
+    s.header("मर्म-प्रश्न का क्रम", "नाम से उत्तर तक — हर मर्म-प्रश्न इसी क्रम से हल होता है")
+    steps = [("१", "नाम", "मर्म कौन-सा?", "teal"),
+             ("२", "रचना", "मांस / सिरा / स्नायु\nअस्थि / सन्धि / धमनी", "blue"),
+             ("३", "क्षेत्र", "शाखा / उदर-उरः\nपृष्ठ / ऊर्ध्वजत्रु", "purple"),
+             ("४", "परिणाम", "सद्यः / कालान्तर / विशल्यघ्न\nवैकल्यकर / रुजाकर", "saffron"),
+             ("५", "भूत", "आग्नेय / सौम्य\nवायव्य / अग्नि-वायु", "green")]
+    w, gap, x0 = 130, 18, 40
+    for i, (num, head, sub, col) in enumerate(steps):
+        c = P[col]
+        x = x0 + i * (w + gap)
+        s.rect(x, 132, w, 126, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.circle(x + w / 2, 160, 16, fill=c[0])
+        s.text(x + w / 2, 167, num, 18, "#fff", bold=True, anchor="middle")
+        s.text(x + w / 2, 200, head, 22, c[2], bold=True, anchor="middle", maxw=w - 10)
+        for j, line in enumerate(sub.split("\n")):
+            s.text(x + w / 2, 226 + j * 22, line, 15, INK, anchor="middle", maxw=w - 6)
+        if i < 4:
+            s.arrow_right(x + w + 3, x + w + gap - 3, 195, MUTED, 3)
+    s.text(40, 296, "जहाँ उत्तर फँसता है — चार जोड़े", 21, INK, bold=True, maxw=720)
+    pairs = [("हृदय", "सिरा-मर्म, मांस नहीं", "सु. शा. ६/७"),
+             ("गुद", "मांस-मर्म भी, सद्यःप्राणहर भी", "सु. शा. ६/७, ९"),
+             ("अपाङ्ग", "सुश्रुत: सिरा · वाग्भट: स्नायु", "सु. शा. ६/७; अ. हृ. शा. ४/४१"),
+             ("सिरा / स्नायु", "४१-२७ सुश्रुत · ३७-२३ वाग्भट", "सु. शा. ६/४; अ. हृ. शा. ४/४२")]
+    y = 318
+    for i, (a, b, src) in enumerate(pairs):
+        col = P["red" if i % 2 == 0 else "saffron"]
+        s.rect(40, y, 720, 58, fill=col[1], stroke=col[0], sw=2, rx=12)
+        s.text(56, y + 26, a, 21, col[2], bold=True, maxw=170)
+        s.text(56, y + 47, b, 16, INK, maxw=470)
+        s.text(752, y + 36, src, 15, MUTED, anchor="end", maxw=230)
+        y += 64
+    s.text(40, y + 16, "संख्या-प्रश्न में पहले योग जाँचें: ४४ + १२ + १४ + ३७ = १०७ और १९ + ३३ + ३ + ४४ + ८ = १०७", 17, MUTED, maxw=720)
+    return s
+
+
+
+# ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
+def rs18_marma_four_lenses():
+    """The same 107 marma seen through four partitions (note.rs.18 §5-7; सु. शा. ६/४-८).
+
+    Four rails of equal length: every classification divides the whole 107, but in very
+    different proportions. That proportion, not the bare numbers, is what questions test.
+    """
+    s = Svg(900, 690, "एक ही १०७, चार दृष्टियाँ",
+            "Four proportional bars, each 107 units long: रचना 11-41-27-8-20, क्षेत्र 44-12-14-37, परिणाम 19-33-3-44-8, प्रमाण 29-16-4-4-54.")
+    s.header("एक ही १०७, चार दृष्टियाँ", "हर वर्गीकरण पूरे १०७ का बँटवारा है — पट्टी बराबर लम्बी, बँटवारा बिल्कुल अलग (सु. शा. ६/४–८)")
+
+    rows = [
+        ("रचना", "सु. शा. ६/४", [("मांस", 11, "teal"), ("सिरा", 41, "blue"), ("स्नायु", 27, "purple"),
+                                  ("अस्थि", 8, "green"), ("सन्धि", 20, "saffron")]),
+        ("क्षेत्र", "सु. शा. ६/५", [("शाखा", 44, "teal"), ("उदर-उरः", 12, "blue"),
+                                    ("पृष्ठ", 14, "purple"), ("ऊर्ध्वजत्रु", 37, "saffron")]),
+        ("परिणाम", "सु. शा. ६/८", [("सद्यः", 19, "red"), ("कालान्तर", 33, "saffron"), ("विशल्यघ्न", 3, "blue"),
+                                    ("वैकल्यकर", 44, "green"), ("रुजाकर", 8, "purple")]),
+        ("प्रमाण", "सु. शा. ६", [("पाणितल", 29, "teal"), ("१ अङ्गुल", 16, "blue"), ("२ अङ्गुल", 4, "purple"),
+                                 ("३ अङ्गुल", 4, "green"), ("½ अङ्गुल", 54, "saffron")]),
+    ]
+    dev = {0: "०", 1: "१", 2: "२", 3: "३", 4: "४", 5: "५", 6: "६", 7: "७", 8: "८", 9: "९"}
+    def dv(n):
+        return "".join(dev[int(c)] for c in str(n))
+
+    x0, rail_w, total = 210, 650, 107
+    unit = rail_w / total
+    y = 178
+    tops, bottom = [], 0
+    for name, src, segs in rows:
+        s.text(40, y + 22, name, 25, INK, bold=True)
+        s.text(40, y + 44, src, 15, MUTED)
+        x = x0
+        outside = []
+        for label, count, col in segs:
+            c = P[col]
+            w = count * unit
+            s.rect(x, y, w, 50, fill=c[1], stroke=c[0], sw=2, rx=6)
+            if w >= 62:
+                s.text(x + w / 2, y + 22, label, 16, c[2], bold=True, anchor="middle", maxw=w - 10)
+                s.text(x + w / 2, y + 42, dv(count), 18, c[2], bold=True, anchor="middle")
+            else:
+                outside.append([x + w / 2, f"{label} {dv(count)}", c[2]])
+            x += w
+        anchors = ["middle"] * len(outside)
+        for i in range(len(outside) - 1):
+            if outside[i + 1][0] - outside[i][0] < 110:
+                if anchors[i] == "middle":
+                    anchors[i] = "end"
+                if anchors[i + 1] == "middle":
+                    anchors[i + 1] = "start"
+        for (cx, label, colr), anc in zip(outside, anchors):
+            lx = cx + (-6 if anc == "end" else 6 if anc == "start" else 0)
+            tw = text_width(label, 15, True)
+            # keep the label inside the rail's span so nothing is clipped at the edges
+            if anc == "middle":
+                lx = min(max(lx, x0 + tw / 2 + 2), x0 + rail_w - tw / 2 - 2)
+            elif anc == "start" and lx + tw > x0 + rail_w - 2:
+                anc, lx = "end", cx - 6
+            elif anc == "end" and lx - tw < x0 + 2:
+                anc, lx = "start", cx + 6
+            s.line(cx, y - 12, cx, y - 2, colr, 2)
+            s.text(lx, y - 16, label, 15, colr, bold=True, anchor=anc)
+        tops.append(y)
+        bottom = y + 50
+        y += 118
+
+    for bx in (x0, x0 + rail_w):
+        s.line(bx, tops[0] - 34, bx, bottom + 14, MUTED, 2, 'stroke-dasharray="5 5"')
+    s.text(x0 + rail_w / 2, tops[0] - 20, "हर पट्टी ० से १०७ तक — कुल योग एक ही", 16, MUTED, anchor="middle")
+    s.text(x0 + rail_w - 4, tops[0] - 20, "= १०७", 17, MUTED, bold=True, anchor="end")
+
+    s.text(40, 620, "वाग्भट छठा भेद जोड़ते हैं — धमनी मर्म ९ (अ. हृ. शा. ४/४२); इसीलिए उनमें सिरा ३७ और स्नायु २३", 15, MUTED, maxw=820)
+    s.rect(40, 636, 820, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
+    s.text(58, 662, "सबसे छोटा वर्ग ३ मर्म का, सबसे बड़ा ५४ — परीक्षा संख्या नहीं, यही अनुपात पूछती है", 18, P["red"][2], bold=True, maxw=790)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1401,7 +1554,28 @@ FIGS = {
     "rs-17-twacha-seven": rs17_twacha_seven,
     "rs-17-twacha-ladder": rs17_twacha_ladder,
     "rs-18-marma-107": rs18_marma_107,
+    "rs-18-marma-four-lenses": rs18_marma_four_lenses,
 }
+
+
+def raster_png(svg_path, png_path, w, h, scale=2):
+    """Rasterise an SVG with headless Chrome (house rule: Chrome, never resvg)."""
+    import subprocess, tempfile, shutil
+    html = tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8")
+    html.write(
+        "<!doctype html><html><head><meta charset=\"utf-8\">"
+        "<style>html,body{margin:0;padding:0;background:transparent}img{display:block}</style></head>"
+        f'<body><img src="file://{svg_path}" width="{w}" height="{h}"></body></html>'
+    )
+    html.close()
+    chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
+    if not chrome:
+        raise SystemExit("no Chrome found for rasterising")
+    cmd = [chrome, "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+           "--allow-file-access-from-files", f"--force-device-scale-factor={scale}",
+           f"--window-size={w},{h}", f"--screenshot={png_path}", f"file://{html.name}"]
+    subprocess.run(cmd, check=True, capture_output=True, timeout=120)
+    Path(html.name).unlink(missing_ok=True)
 
 
 def main(only=None):
@@ -1410,9 +1584,9 @@ def main(only=None):
         if only and name not in only:
             continue
         fig = fn()
-        (OUT / f"{name}.svg").write_text(fig.render(), encoding="utf-8")
-        png = resvg_py.svg_to_bytes(svg_string=fig.render(for_raster=True), zoom=2, font_dirs=[str(Path.home() / ".fonts")])
-        (OUT / f"{name}.png").write_bytes(bytes(png))
+        svg_path = OUT / f"{name}.svg"
+        svg_path.write_text(fig.render(), encoding="utf-8")
+        raster_png(svg_path, OUT / f"{name}.png", fig.w, fig.h)
         print("wrote", name)
     for w in WARN:
         print("WARN", w)
