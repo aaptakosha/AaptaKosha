@@ -2009,6 +2009,74 @@ def ks25_vata_five_types():
     return s
 
 
+def ks26_kapha_sites():
+    s = Svg(800, 470, "कफ के स्थान",
+            "The ten seats of kapha at Ashtanga Hridaya Sutra 12/3 with उरस् as the prime seat, and the zone above the heart.")
+    s.header("कफ के स्थान", "अ. हृ. सू. १२/३ · दस स्थान, इनमें प्रधान उरस् (सुतरामुरः)")
+    prime = P["green"]
+    s.rect(34, 132, 200, 108, fill=prime[1], stroke=prime[0], sw=3, rx=12)
+    s.text(134, 164, "उरस्", 20, prime[2], bold=True, anchor="middle")
+    s.text(134, 188, "प्रधान स्थान", 13, prime[2], anchor="middle")
+    s.text(134, 212, "सुतरामुरः", 13, INK, anchor="middle")
+    rest = ["कण्ठ", "शिर", "क्लोम", "पर्व", "आमाशय", "रस", "मेद", "घ्राण", "जिह्वा"]
+    for i, name in enumerate(rest):
+        x = 252 + (i % 3) * 182; y = 132 + (i // 3) * 40
+        s.rect(x, y, 172, 32, fill="#ffffff", stroke=P["green"][0], sw=1.5, rx=8)
+        s.text(x + 86, y + 21, name, 13, INK, anchor="middle")
+    s.rect(34, 260, 732, 62, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
+    s.text(48, 284, "क्षेत्र — हृदय के ऊपर (अ. हृ. सू. १/८)", 14, INK, maxw=704)
+    s.text(48, 308, "क्षेत्र और प्रधान स्थान अलग प्रश्न हैं — क्षेत्र 'हृदय के ऊपर', प्रधान स्थान 'उरस्'", 13, MUTED)
+    s.text(400, 372, "क्लोम की पहचान पर मतभेद है — उसे अनिश्चित ही कहा जाना चाहिए", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 410, "कफ शरीर में व्याप्त है, किन्तु आश्रय ऊपर के भाग में लेता है", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks26_kapha_gunas():
+    s = Svg(800, 470, "कफ के गुण",
+            "Vagbhata's seven gunas and Charaka's seven, with the four they share and the three each holds alone.")
+    s.header("कफ के गुण", "वाग्भट सात (अ. हृ. सू. १/११) · चरक सात (च. सू. १/५९–६१)")
+    s.rect(34, 130, 340, 44, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
+    s.text(204, 158, "अष्टाङ्गहृदय — सात", 15, P["green"][2], bold=True, anchor="middle")
+    s.rect(410, 130, 356, 44, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=8)
+    s.text(588, 158, "चरक — सात", 15, P["blue"][2], bold=True, anchor="middle")
+    left = ["स्निग्ध", "शीत", "गुरु", "मन्द", "श्लक्ष्ण", "मृत्स्न", "स्थिर"]
+    right = ["गुरु", "शीत", "मृदु", "स्निग्ध", "मधुर", "स्थिर", "पिच्छिल"]
+    shared = {"गुरु", "शीत", "स्निग्ध", "स्थिर"}
+    for i in range(7):
+        y = 186 + i * 34
+        for x, name, col in [(34, left[i], "green"), (410, right[i], "blue")]:
+            c = P[col]
+            fill = c[1] if name in shared else "#ffffff"
+            s.rect(x, y, 160, 28, fill=fill, stroke=c[0], sw=1.5, rx=6)
+            s.text(x + 80, y + 19, name, 13, INK, anchor="middle")
+    s.text(204, 452, "साझा — गुरु, शीत, स्निग्ध, स्थिर (भरे हुए)", 12, MUTED, anchor="middle")
+    s.text(588, 452, "मृदु, मधुर, पिच्छिल केवल चरक में", 12, MUTED, anchor="middle")
+    return s
+
+
+def ks26_kapha_five_types():
+    s = Svg(800, 460, "कफ के पाँच भेद",
+            "The five divisions of kapha with seat and work, following Ashtanga Hridaya Sutra 12/16 to 12/18.")
+    s.header("कफ के पाँच भेद", "अ. हृ. सू. १२/१६–१८ · नाम ही कर्म है")
+    rows = [("अवलम्बक", "उरस्", "त्रिक और हृदय का अवलम्बन; अम्बुकर्म", "green"),
+            ("क्लेदक", "आमाशय", "अन्न-संघात का क्लेदन — भोजन को भिगोना", "saffron"),
+            ("बोधक", "जिह्वा", "रस-बोध — स्वाद की अनुभूति", "blue"),
+            ("तर्पक", "शिर", "इन्द्रियों का तर्पण — पोषण", "purple"),
+            ("श्लेषक", "सन्धि", "सन्धियों का संश्लेषण — बाँधना और चिकनाहट", "teal")]
+    y = 132
+    for name, seat, karma, col in rows:
+        c = P[col]
+        s.rect(34, y, 128, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(98, y + 32, name, 15, c[2], bold=True, anchor="middle")
+        s.rect(174, y, 110, 52, fill="#ffffff", stroke=c[0], sw=1.5, rx=8)
+        s.text(229, y + 32, seat, 13, INK, anchor="middle")
+        s.rect(296, y, 470, 52, fill="#ffffff", stroke=c[0], sw=1.5, rx=8)
+        s.text(310, y + 32, karma, 13, INK, maxw=444)
+        y += 60
+    s.text(400, 444, "अ-क्ले-बो-त-श्ले — स्थान भी इसी क्रम में: उरस्, आमाशय, जिह्वा, शिर, सन्धि", 13, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -2054,6 +2122,9 @@ FIGS = {
     "ks-25-vata-sites": ks25_vata_sites,
     "ks-25-vata-gunas": ks25_vata_gunas,
     "ks-25-vata-five-types": ks25_vata_five_types,
+    "ks-26-kapha-sites": ks26_kapha_sites,
+    "ks-26-kapha-gunas": ks26_kapha_gunas,
+    "ks-26-kapha-five-types": ks26_kapha_five_types,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
