@@ -27,16 +27,17 @@ def main():
     rows = []
     for src in sorted(ASSETS.glob("*/*/SOURCES.json")):
         doc = json.loads(src.read_text(encoding="utf-8"))
-        for a in doc.get("assets", []):
+        for a in doc.get("assets", []) + doc.get("derived", []):
             rows.append({
                 "chapter": doc.get("chapter", src.parents[1].name),
-                "title": a["title"],
-                "page": a["page"],
+                "title": a.get("title") or f"{a['file']} (derived from {a['derived_from']})",
+                "page": a.get("page"),
                 "licence": a["licence"],
                 "licence_url": a["licence_url"],
                 "attribution": a["attribution"],
                 "changes": a["changes"],
                 "file": str((src.parent / a["file"]).relative_to(ROOT)),
+                "derived": "derived_from" in a,
             })
 
     lines = [HEADER]
@@ -48,7 +49,8 @@ def main():
         lines.append(items[0]["attribution"] + "\n")
         lines.append("\n| Chapter | Source | Used for | Changes |\n|---|---|---|---|")
         for r in items:
-            lines.append(f"| {r['chapter']} | [{r['title']}]({r['page']}) | {r['file']} | {r['changes']} |")
+            src_cell = f"[{r['title']}]({r['page']})" if r["page"] else r["title"]
+            lines.append(f"| {r['chapter']} | {src_cell} | {r['file']} | {r['changes']} |")
     OUT_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
     OUT_JSON.write_text(json.dumps({"generated": True, "assets": rows}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(rows)} asset(s) -> {OUT_MD.relative_to(ROOT)}, {OUT_JSON.relative_to(ROOT)}")

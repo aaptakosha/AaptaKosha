@@ -9,7 +9,8 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
-   "file": "packages/content/assets/figures/rs11/kidney/rein_03.png"
+   "file": "packages/content/assets/figures/rs11/kidney/rein_03.png",
+   "derived": false
   },
   {
    "chapter": "rs17",
@@ -19,17 +20,19 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
-   "file": "packages/content/assets/figures/rs17/skin/skin.png"
+   "file": "packages/content/assets/figures/rs17/skin/skin.png",
+   "derived": false
   },
   {
    "chapter": "rs17",
-   "title": "Skin (epidermal band, cropped for the magnification inset)",
-   "page": "https://smart.servier.com/smart_image/skin/",
+   "title": "skin-epidermis-crop.png (derived from skin.png)",
+   "page": null,
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "cropped from peau.png at 700,170 180x150 and scaled up 2.1x for the magnification inset; source carries no lettering; Devanagari labels added",
-   "file": "packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png"
+   "changes": "cropped from peau.png at x 700-880, y 170-320 (the epidermal band); no other change",
+   "file": "packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png",
+   "derived": true
   }
  ]
 }
