@@ -460,9 +460,11 @@ renderer wraps both in `figure.note-figure`, so the pipeline carries:
 
 ```css
 figure.note-figure { break-inside: avoid; }
-figure.note-figure img { max-height: 80vh; }
 ```
 
-The `max-height` is what makes the rule work: without it a tall plate is taller than the
-page and the browser breaks it anyway, rule or no rule. This applies to every subject in
-the book, rs, ks, padarth and pv alike, because they share the renderer.
+The height cap that makes this bite belongs in print scope, not in the base rule: a
+print-only `max-height` on the same `img`, with `object-fit: contain`, is what stops a
+plate taller than the page from breaking anyway. In the base rule the same declaration
+costs every plate in a short window on screen and buys nothing, because the break we are
+avoiding only happens when paginating. This applies to every subject in the book, rs, ks,
+padarth and pv alike, because they share the renderer.
