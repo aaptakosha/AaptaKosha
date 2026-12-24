@@ -478,4 +478,8 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "sw.swasthavritta.set-1": () => import("../../data/assessments/sw.swasthavritta.set-1.json"),
   "sw.swasthavritta.set-2": () => import("../../data/assessments/sw.swasthavritta.set-2.json"),
   "sw.swasthavritta.set-3": () => import("../../data/assessments/sw.swasthavritta.set-3.json"),
+  "tarka.sangraha.01": () => import("../../data/samhita/tarka-sangraha/tarka.sangraha.01.json"),
+  "tarka.sangraha.02": () => import("../../data/samhita/tarka-sangraha/tarka.sangraha.02.json"),
+  "tarka.sangraha.03": () => import("../../data/samhita/tarka-sangraha/tarka.sangraha.03.json"),
+  "tarka.sangraha.04": () => import("../../data/samhita/tarka-sangraha/tarka.sangraha.04.json"),
 };
