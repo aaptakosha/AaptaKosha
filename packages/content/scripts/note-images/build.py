@@ -725,9 +725,9 @@ def rs02_paribhasha_numbers():
     items = [("कण्डरा", "16"), ("जाल", "16"), ("कूर्च", "6"), ("रज्जु", "4"),
              ("सेवनी", "7"), ("सङ्घात", "14"), ("सीमन्त", "14")]
     cols = [P["purple"], P["teal"], P["saffron"], P["green"], P["blue"], P["purple"], P["saffron"]]
-    s = Svg(800, 520, "परिभाषा शारीर — संख्या schematic (draft)",
+    s = Svg(800, 520, "परिभाषा शारीर — सङ्ख्या schematic (draft)",
             "Seven tiles with Sushruta counts: kandara 16, jala 16, kurcha 6, rajju 4, sevani 7, sanghata 14, simanta 14.")
-    s.header("परिभाषा — संख्या स्मरण", "सु. शा. ५/६ · 16-16-6-4-7-14-14")
+    s.header("परिभाषा — सङ्ख्या स्मरण", "सु. शा. ५/६ · 16-16-6-4-7-14-14")
     # first row 4 tiles, second row 3 tiles centred
     positions = [(40, 150), (220, 150), (400, 150), (580, 150), (130, 320), (310, 320), (490, 320)]
     for (term, num), (x, y), c in zip(items, positions, cols):
@@ -1221,7 +1221,7 @@ def ks17_erythropoiesis():
     s.header("erythropoiesis", "मज्जा में छह चरण, और उन्हें चलाने वाले कारक")
     stages = [("proerythroblast", "प्रथम प्रतिबद्ध कोशिका", "saffron"),
               ("basophil erythroblast", "haemoglobin आरम्भ", "saffron"),
-              ("polychromatophil", "मिश्रित रंजन", "teal"),
+              ("polychromatophil", "मिश्रित रञ्जन", "teal"),
               ("orthochromatic", "केन्द्रक बाहर निकलता है", "teal"),
               ("reticulocyte", "रक्त में, १–२ दिन में परिपक्व", "purple"),
               ("erythrocyte", "परिपक्व, लगभग १२० दिन", "green")]
@@ -1415,14 +1415,14 @@ def ks18_oja():
 
 # ---------------------------------------------------------------- क्रियाशरीर 19 हृदय और रस-संवहन
 def ks19_conduction():
-    s = Svg(800, 470, "हृदय का चालन तंत्र — conduction system",
+    s = Svg(800, 470, "हृदय का चालन तन्त्र — conduction system",
             "SA node to Purkinje fibres with the intrinsic rate at each pacemaker and the ECG wave each step produces.")
-    s.header("चालन तंत्र — क्रम और वेग", "SA node से Purkinje तंतु तक · और ECG पर उसका प्रतिबिम्ब")
+    s.header("चालन तन्त्र — क्रम और वेग", "SA node से Purkinje तन्तु तक · और ECG पर उसका प्रतिबिम्ब")
     steps = [("SA node", "७०–८०/मिनट", "P तरंग", "saffron"),
              ("अलिन्द पेशी", "एक कार्यात्मक संघट्ट", "—", "saffron"),
              ("AV node", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०", "blue"),
              ("His bundle · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०", "teal"),
-             ("Purkinje तंतु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
+             ("Purkinje तन्तु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
     y = 132
     for name, rate, ecg, col in steps:
         c = P[col]
@@ -1538,7 +1538,7 @@ ATP_LABEL = {"no": "ATP: नहीं चाहिए", "charged": "ATP: लग�
 def ks20_crossbridge():
     s = Svg(800, 500, "संकुचन का चक्र — excitation-contraction coupling",
             "From the nerve impulse to relaxation, with the three steps that need ATP and the site each drug acts on.")
-    s.header("संकुचन का चक्र", "तंत्रिका आवेग से पेशी-शिथिलन तक · ATP तीन बार")
+    s.header("संकुचन का चक्र", "तन्त्रिका आवेग से पेशी-शिथिलन तक · ATP तीन बार")
     steps = [("१. आवेग और युग्मन", "T-नलिका → DHP ग्राही → ryanodine ग्राही → Ca²⁺", "no", "slate"),
              ("२. calcium बंधन", "Ca²⁺ → troponin C → tropomyosin हटता है", "no", "saffron"),
              ("३. cross-bridge और power stroke", "myosin सिरा actin को खींचता है, Pi और ADP निकलते हैं", "charged", "teal"),
@@ -1739,7 +1739,7 @@ def ks22_ovarian_cycle():
     s.text(76, 316, "oestrogen से पुनर्रचना, ग्रंथियाँ सीधी", 14, INK, maxw=310)
     s.rect(408, 272, 332, 56, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=10)
     s.text(424, 296, "गर्भाशय — secretory (१५–२८)", 16, P["teal"][2], bold=True, maxw=302)
-    s.text(424, 316, "progesterone → कुंडलित ग्रंथि, glycogen", 13, INK, maxw=302)
+    s.text(424, 316, "progesterone → कुंडलित ग्रन्थि, glycogen", 13, INK, maxw=302)
     s.rect(60, 344, 680, 56, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=10)
     s.text(76, 368, "ऋतुस्राव (१–५) — progesterone-oestrogen की गिरावट से कार्यात्मक स्तर निकलता है", 16, P["slate"][2], bold=True, maxw=650)
     s.text(76, 390, "सर्पिल धमनी संकुचन और prostaglandin · hCG न मिले तो पीतपिण्ड लुप्त", 14, INK, maxw=650)
@@ -1789,7 +1789,7 @@ def ks23_excretion_flow():
     steps = [("१. छानना", "GFR १२५ mL/मिनट · शुद्ध दाब ≈ १० mmHg", "saffron"),
              ("२. पुनःशोषण", "समीपस्थ ६५% · पाश से सांद्रता", "teal"),
              ("३. स्राव और सांद्रण", "ADH, aldosterone · ५० से १२०० mOsm/L", "blue"),
-             ("४. बस्ति में संचय", "पहली इच्छा ≈ १५० mL · पूर्णता ३००–४०० mL", "purple"),
+             ("४. बस्ति में सञ्चय", "पहली इच्छा ≈ १५० mL · पूर्णता ३००–४०० mL", "purple"),
              ("५. त्याग", "S2–S4 प्रतिवर्त · pudendal ऐच्छिक नियंत्रण", "green")]
     y = 130
     for name, detail, col in steps:
@@ -1807,7 +1807,7 @@ def ks23_mala_three():
             "पुरीष, मूत्र and स्वेद with the karma सु. सू. १५ gives each, their srotas roots and the anjali measure.")
     s.header("तीन मल", "सु. सू. १५ · च. वि. ५/८ · च. शा. ७/१५")
     rows = [("पुरीष", "उपस्तम्भ · वायु-अग्नि धारण", "पक्वाशय + गुद", "७ अञ्जलि", "saffron"),
-            ("मूत्र", "बस्तिपूरण · विक्लेदन", "बस्ति + वंक्षण / शेफ", "४ अञ्जलि", "blue"),
+            ("मूत्र", "बस्तिपूरण · विक्लेदन", "बस्ति + वङ्क्षण / शेफ", "४ अञ्जलि", "blue"),
             ("स्वेद", "क्लेद · त्वक्सौकुमार्य", "मेद + लोमकूप", "दश अञ्जलि उदक में", "green")]
     y = 132
     for name, karma, root, meas, col in rows:
@@ -1872,7 +1872,7 @@ def ks24_hearing_path():
     chain = [("ध्वनि तरंग", "२०–२०,००० Hz", "blue"),
              ("कर्णपटह", "बड़ा क्षेत्रफल", "saffron"),
              ("अस्थियाँ", "malleus · incus · stapes", "purple"),
-             ("अंडाकार खिड़की", "छोटा क्षेत्रफल → दाब बढ़ता है", "teal"),
+             ("अण्डाकार खिड़की", "छोटा क्षेत्रफल → दाब बढ़ता है", "teal"),
              ("कर्णावर्त · Corti-अंग", "K+ endolymph से भीतर", "green")]
     y = 132
     for i, (name, sub, col) in enumerate(chain):
@@ -2057,7 +2057,7 @@ def ks26_kapha_five_types():
             "The five divisions of kapha with seat and work, following Ashtanga Hridaya Sutra 12/16 to 12/18.")
     s.header("कफ के पाँच भेद", "अ. हृ. सू. १२/१६–१८ · नाम ही कर्म है")
     rows = [("अवलम्बक", "उरस्", "त्रिक और हृदय का अवलम्बन; अम्बुकर्म", "green"),
-            ("क्लेदक", "आमाशय", "अन्न-संघात का क्लेदन — भोजन को भिगोना", "saffron"),
+            ("क्लेदक", "आमाशय", "अन्न-सङ्घात का क्लेदन — भोजन को भिगोना", "saffron"),
             ("बोधक", "जिह्वा", "रस-बोध — स्वाद की अनुभूति", "blue"),
             ("तर्पक", "शिर", "इन्द्रियों का तर्पण — पोषण", "purple"),
             ("श्लेषक", "सन्धि", "सन्धियों का संश्लेषण — बाँधना और चिकनाहट", "teal")]
@@ -2104,7 +2104,7 @@ def ks27_asthi_chain():
     s.text(426, 306, "निर्माण के समय अलग होने वाले भाग;", 13, INK, maxw=324)
     s.text(426, 328, "क्षय में इनका शदन लक्षण बनता है", 13, MUTED, maxw=324)
     s.text(400, 386, "श्रेष्ठ कर्म धारण (अ. हृ. सू. ११/४) — पूरण मज्जा का कर्म है", 13, MUTED, anchor="middle", maxw=740)
-    s.text(400, 410, "स्थान पाँचवाँ, पर क्रम में वही कर्म-संख्या पाँचवीं है", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 410, "स्थान पाँचवाँ, पर क्रम में वही कर्म-सङ्ख्या पाँचवीं है", 13, MUTED, anchor="middle", maxw=740)
     return s
 
 
@@ -2151,7 +2151,7 @@ def ks27_asthi_vriddhi_kshaya():
         s.text(x + 14, y + 48, body, 13, INK, maxw=w - 28)
 
     row(34, 190, 356, "neutral", "अध्यस्थि", "अस्थि पर अस्थि — ढाँचे से अधिक कठोर ऊतक")
-    row(34, 260, 356, "neutral", "अधिदन्त", "संख्या से अधिक दाँत")
+    row(34, 260, 356, "neutral", "अधिदन्त", "सङ्ख्या से अधिक दाँत")
     row(410, 190, 356, "neutral", "अस्थितोद", "अस्थि में चुभने-बेधने जैसा दर्द — धारण टूटना")
     row(410, 260, 356, "neutral", "शदन", "दन्त, केश और नख का गिरना-टूटना — मल का शदन")
     s.rect(410, 334, 356, 34, fill=P["purple"][1], stroke=P["purple"][0], sw=1.5, rx=8)
@@ -2243,7 +2243,7 @@ def ks28_majja_vriddhi_kshaya():
         s.text(x + 14, y + 48, body, 13, INK, maxw=w - 28)
 
     row(34, 190, 356, "neutral", "नेत्र-गौरव", "आँखों में भारीपन — गुरु गुण का लक्षण")
-    row(34, 260, 356, "neutral", "अङ्ग-गौरव", "अंगों में भारीपन, स्नेह और बल की वृद्धि")
+    row(34, 260, 356, "neutral", "अङ्ग-गौरव", "अङ्गों में भारीपन, स्नेह और बल की वृद्धि")
     row(410, 190, 356, "neutral", "सौषिर्य", "अस्थियों की गुहा खाली — पूरण का अभाव")
     row(410, 260, 356, "neutral", "भ्रम", "चक्कर — मज्जा-क्षय का लक्षण")
     row(410, 330, 356, "neutral", "तिमिर-दर्शन", "धुँधला दिखना — मज्जनि के बाद का तीसरा लक्षण")
@@ -2432,12 +2432,12 @@ def ks23_detrusor_sphincters():
     s.text(58, 155, "भराव — रोक", 26, g[2], bold=True, maxw=680)
     for k, t in enumerate(["मूत्राशय-पेशी शिथिल रहती है — भरने में दाब नहीं बढ़ता",
                            "आन्तरिक संकोचनी बंद — अनैच्छिक, चिकनी पेशी",
-                           "बाह्य संकोचनी बंद — ऐच्छिक, रेखित पेशी, pudendal तंत्रिका",
+                           "बाह्य संकोचनी बंद — ऐच्छिक, रेखित पेशी, pudendal तन्त्रिका",
                            "पहली इच्छा ≈ १५० mL · पूर्ण संवेदना ≈ ३००–४०० mL"]):
         s.text(58, 205 + k * 40, t, 24, INK, maxw=690)
     s.rect(40, 366, 720, 42, fill=b[1], stroke=b[0], sw=2, rx=10)
     s.text(58, 395, "त्याग — खाली करना", 26, b[2], bold=True, maxw=680)
-    for k, t in enumerate(["मूत्राशय-पेशी संकुचन — श्रोणि तंत्रिका, S2–S4",
+    for k, t in enumerate(["मूत्राशय-पेशी संकुचन — श्रोणि तन्त्रिका, S2–S4",
                            "आन्तरिक संकोचनी खुलती है — स्वतः",
                            "बाह्य संकोचनी ढीली होती है — pudendal अवरोध हटता है",
                            "pons का केंद्र समन्वय करता है · वल्कुट से ऐच्छिक वश"]):
