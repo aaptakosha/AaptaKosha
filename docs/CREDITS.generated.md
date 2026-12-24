@@ -6,7 +6,7 @@ source, the licence, and what we changed. Figures drawn from scratch are not lis
 carry no third-party rights.
 
 
-## CC BY 4.0 (6 assets)
+## CC BY 4.0 (7 assets)
 
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -18,4 +18,5 @@ Images provided by Servier Medical Art (https://smart.servier.com/), licensed un
 | ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, left kidney, cropped for the block)](https://smart.servier.com/smart_image/kidney-overview/) | cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added |
 | ks23 | ks-23-nephron-plate · ch23 §6 | [Nephron](https://smart.servier.com/smart_image/smart-nephron-ov/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
 | ks23 | ks-23-urinary-tract-plate · ch23 §8 | [Urinary tract (male), frontal view: kidneys, ureters, bladder, urethra](https://smart.servier.com/smart_image/urinary-tract-overview/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added |
+| ks24 | ks-24-ear-structures-plate · ch24 §5.1 | [Ear, coronal section: pinna, external canal, tympanic membrane, ossicles, cochlea, auditory nerve](https://smart.servier.com/smart_image/ear/) | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
 | ks24 | ks-24-eye-structures-plate · ch24 §4.1 | [Eye, sagittal section: cornea, iris, lens, vitreous, retina, sclera, optic nerve](https://smart.servier.com/smart_image/eye-structure-with-cataract/) | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
