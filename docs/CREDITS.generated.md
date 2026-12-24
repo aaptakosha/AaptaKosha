@@ -6,14 +6,15 @@ source, the licence, and what we changed. Figures drawn from scratch are not lis
 carry no third-party rights.
 
 
-## CC BY 4.0 (4 assets)
+## CC BY 4.0 (5 assets)
 
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 
-| Chapter | Source | Used for | Changes |
+| Chapter | Figure | Source | Changes |
 |---|---|---|---|
-| ks23 | [Kidney (coronal section, both sides)](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/ks23/kidney/rein_03.png | cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
-| ks23 | [Kidney (coronal section, left kidney, cropped for the block)](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/ks23/kidney/rein_03-left-kidney.png | cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added |
-| ks23 | [Nephron](https://smart.servier.com/smart_image/smart-nephron-ov/) | packages/content/assets/figures/ks23/kidney/nephron_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
-| ks23 | [Urinary tract (male), frontal view: kidneys, ureters, bladder, urethra](https://smart.servier.com/smart_image/urinary-tract-overview/) | packages/content/assets/figures/ks23/urinary/App_urinaire_homme.png | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added |
+| ks19 | ks-19-conduction-plate · ch19 §4 | [Heart, coronal section: the conduction system (sinoatrial node to Purkinje fibres)](https://smart.servier.com/smart_image/heart-conduction/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and impulse arrows added |
+| ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, both sides)](https://smart.servier.com/smart_image/kidney-overview/) | cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
+| ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, left kidney, cropped for the block)](https://smart.servier.com/smart_image/kidney-overview/) | cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added |
+| ks23 | ks-23-nephron-plate · ch23 §6 | [Nephron](https://smart.servier.com/smart_image/smart-nephron-ov/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
+| ks23 | ks-23-urinary-tract-plate · ch23 §8 | [Urinary tract (male), frontal view: kidneys, ureters, bladder, urethra](https://smart.servier.com/smart_image/urinary-tract-overview/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added |

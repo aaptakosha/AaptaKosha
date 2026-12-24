@@ -36,8 +36,11 @@ def main():
                 "licence_url": a["licence_url"],
                 "attribution": a["attribution"],
                 "changes": a["changes"],
+                "figures": a.get("figures", []),
                 "file": str((src.parent / a["file"]).relative_to(ROOT)),
             })
+
+    rows.sort(key=lambda r: (r["chapter"], r["figures"][0] if r["figures"] else "~"))
 
     lines = [HEADER]
     by_licence = {}
@@ -46,9 +49,10 @@ def main():
     for lic, items in sorted(by_licence.items()):
         lines.append(f"\n## {lic} ({len(items)} asset{'s' if len(items) != 1 else ''})\n")
         lines.append(items[0]["attribution"] + "\n")
-        lines.append("\n| Chapter | Source | Used for | Changes |\n|---|---|---|---|")
+        lines.append("\n| Chapter | Figure | Source | Changes |\n|---|---|---|---|")
         for r in items:
-            lines.append(f"| {r['chapter']} | [{r['title']}]({r['page']}) | {r['file']} | {r['changes']} |")
+            fig = ", ".join(r["figures"]) if r["figures"] else "—"
+            lines.append(f"| {r['chapter']} | {fig} | [{r['title']}]({r['page']}) | {r['changes']} |")
     OUT_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
     OUT_JSON.write_text(json.dumps({"generated": True, "assets": rows}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(rows)} asset(s) -> {OUT_MD.relative_to(ROOT)}, {OUT_JSON.relative_to(ROOT)}")

@@ -2,6 +2,19 @@
  "generated": true,
  "assets": [
   {
+   "chapter": "ks19",
+   "title": "Heart, coronal section: the conduction system (sinoatrial node to Purkinje fibres)",
+   "page": "https://smart.servier.com/smart_image/heart-conduction/",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and impulse arrows added",
+   "figures": [
+    "ks-19-conduction-plate · ch19 §4"
+   ],
+   "file": "packages/content/assets/figures/ks19/heart/coeur_13.png"
+  },
+  {
    "chapter": "ks23",
    "title": "Kidney (coronal section, both sides)",
    "page": "https://smart.servier.com/smart_image/kidney-overview/",
@@ -9,6 +22,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added",
+   "figures": [
+    "ks-23-nephron-plate · ch23 §6"
+   ],
    "file": "packages/content/assets/figures/ks23/kidney/rein_03.png"
   },
   {
@@ -19,6 +35,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added",
+   "figures": [
+    "ks-23-nephron-plate · ch23 §6"
+   ],
    "file": "packages/content/assets/figures/ks23/kidney/rein_03-left-kidney.png"
   },
   {
@@ -29,6 +48,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added",
+   "figures": [
+    "ks-23-nephron-plate · ch23 §6"
+   ],
    "file": "packages/content/assets/figures/ks23/kidney/nephron_03.png"
   },
   {
@@ -39,6 +61,9 @@
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added",
+   "figures": [
+    "ks-23-urinary-tract-plate · ch23 §8"
+   ],
    "file": "packages/content/assets/figures/ks23/urinary/App_urinaire_homme.png"
   }
  ]
