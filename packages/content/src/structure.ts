@@ -6,10 +6,11 @@ import ashtangaHridaya from "../structure/ashtanga-hridaya.json";
 import madhavaNidana from "../structure/madhava-nidana.json";
 import sarangadhara from "../structure/sarangadhara.json";
 import bhavaprakasha from "../structure/bhavaprakasha.json";
+import tarkaSangraha from "../structure/tarka-sangraha.json";
 import links from "./generated/chapter-links.json";
 
-/** In display order (Brihattrayi, then Laghutrayi, then Bhavaprakasha). */
-export const samhitaStructures = ([charaka, sushruta, ashtangaHridaya, madhavaNidana, sarangadhara, bhavaprakasha] as unknown as SamhitaStructure[])
+/** In display order (Brihattrayi, then Laghutrayi, then Bhavaprakasha, then the darshana primer). */
+export const samhitaStructures = ([charaka, sushruta, ashtangaHridaya, madhavaNidana, sarangadhara, bhavaprakasha, tarkaSangraha] as unknown as SamhitaStructure[])
   .slice()
   .sort((a, b) => a.order - b.order);
 
