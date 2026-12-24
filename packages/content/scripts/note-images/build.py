@@ -1225,6 +1225,106 @@ def ks16_swapna_types():
     s.text(400, 432, "दिवास्वप्न का स्वप्न, अति-ह्रस्व और अति-दीर्घ स्वप्न भी अफल — च. इ. ५/४४", 19, MUTED, anchor="middle", maxw=740)
     return s
 
+# ---------------------------------------------------------------- क्रियाशरीर 17 रक्त धातु
+def ks17_erythropoiesis():
+    s = Svg(800, 470, "एरिथ्रोपोएसिस — stages and control",
+            "The red cell line from proerythroblast to erythrocyte, with the site, the hormone that drives it and the raw materials.")
+    s.header("एरिथ्रोपोएसिस", "मज्जा में छह चरण, और उन्हें चलाने वाले कारक")
+    stages = [("प्रोएरिथ्रोब्लास्ट", "प्रथम प्रतिबद्ध कोशिका", "saffron"),
+              ("बेसोफिल एरिथ्रोब्लास्ट", "हीमोग्लोबिन आरम्भ", "saffron"),
+              ("पॉलीक्रोमैटोफिल", "मिश्रित रंजन", "teal"),
+              ("ऑर्थोक्रोमैटिक", "केन्द्रक बाहर निकलता है", "teal"),
+              ("रेटिकुलोसाइट", "रक्त में, १–२ दिन में परिपक्व", "purple"),
+              ("एरिथ्रोसाइट", "परिपक्व, लगभग १२० दिन", "green")]
+    x0, y0, bw, bh, gap = 34, 138, 232, 62, 14
+    for i, (name, note, col) in enumerate(stages):
+        c = P[col]
+        row, col_i = divmod(i, 3)
+        x = x0 + col_i * (bw + gap)
+        y = y0 + row * (bh + 40)
+        s.rect(x, y, bw, bh, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(x + 14, y + 26, name, 19, c[2], bold=True, maxw=bw - 28)
+        s.text(x + 14, y + 48, note, 16, INK, maxw=bw - 28)
+        if col_i < 2:
+            s.arrow_right(x + bw + 1, x + bw + gap - 1, y + bh / 2, LINE, 2)
+    # row 1 -> row 2 connector
+    s.line(x0 + 2 * (bw + gap) + bw / 2, y0 + bh, x0 + 2 * (bw + gap) + bw / 2, y0 + bh + 14, LINE, 2)
+    s.line(x0 + 2 * (bw + gap) + bw / 2, y0 + bh + 14, x0 + bw / 2, y0 + bh + 14, LINE, 2)
+    s.arrow_down(x0 + bw / 2, y0 + bh + 14, y0 + bh + 40, LINE, 2)
+    yb = y0 + 2 * (bh + 40) + 6
+    s.rect(34, yb, 356, 86, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(52, yb + 26, "नियंत्रण", 20, P["blue"][2], bold=True)
+    s.text(52, yb + 50, "ऊतकीय O₂ कमी → एरिथ्रोपोएटिन", 17, INK, maxw=326)
+    s.text(52, yb + 72, "≈९०% वृक्क से, शेष यकृत् से", 17, INK, maxw=326)
+    s.rect(410, yb, 356, 86, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
+    s.text(428, yb + 26, "कच्चा माल", 20, P["green"][2], bold=True)
+    s.text(428, yb + 50, "लोहा हीम के लिए · B12-फोलेट DNA के लिए", 17, INK, maxw=326)
+    s.text(428, yb + 72, "प्रोटीन, ताँबा, विटामिन C और B6", 17, INK, maxw=326)
+    return s
+
+
+def ks17_haemostasis():
+    s = Svg(800, 552, "रक्तस्राव की रोक — four steps and three pathways",
+            "The four steps of haemostasis and the extrinsic, intrinsic and common pathways with the test that reads each.")
+    s.header("रक्तस्राव की रोक", "चार चरण, और जमाव के तीन मार्ग")
+    steps = [("१. वाहिनी संकुचन", "मायोजेनिक स्फिंक्चर, TXA₂", "saffron"),
+             ("२. प्लेटलेट प्लग", "कोलेजन + vWF → आसंजन, ADP-TXA₂ → एकत्रीकरण", "saffron"),
+             ("३. जमाव", "फाइब्रिन प्लग को सील करता है", "teal"),
+             ("४. संहरण और फाइब्रिनोलिसिस", "प्लाज़्मिन, tPA से सक्रिय", "purple")]
+    y = 134
+    for name, note, col in steps:
+        c = P[col]
+        s.rect(34, y, 732, 54, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(54, y + 24, name, 20, c[2], bold=True, maxw=300)
+        s.text(54, y + 45, note, 17, INK, maxw=690)
+        y += 60
+    yb = y + 8
+    s.rect(34, yb, 232, 108, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(52, yb + 28, "बाह्य मार्ग", 19, P["blue"][2], bold=True)
+    s.text(52, yb + 54, "III + VII → X", 17, INK, maxw=200)
+    s.text(52, yb + 78, "तेज़; PT से परीक्षित", 16, INK, maxw=200)
+    s.rect(284, yb, 232, 108, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
+    s.text(302, yb + 28, "आन्तरिक मार्ग", 19, P["teal"][2], bold=True)
+    s.text(302, yb + 54, "XII → XI → IX+VIII → X", 16, INK, maxw=200)
+    s.text(302, yb + 78, "धीमा; aPTT से परीक्षित", 16, INK, maxw=200)
+    s.rect(534, yb, 232, 108, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
+    s.text(552, yb + 28, "सामान्य मार्ग", 19, P["red"][2], bold=True)
+    s.text(552, yb + 52, "Xa + V + Ca²⁺ + PL", 16, INK, maxw=200)
+    s.text(552, yb + 74, "→ थ्रोम्बिन → फाइब्रिन", 15, INK, maxw=205)
+    s.text(552, yb + 96, "XIII स्थिर करता है", 15, INK, maxw=200)
+    s.text(400, yb + 138, "विटामिन K पर निर्भर: II, VII, IX, X तथा प्रोटीन C और S · हीमोफीलिया A = VIII, B = IX", 16, MUTED, anchor="middle", maxw=700)
+    return s
+
+
+def ks17_rakta_dhatu():
+    s = Svg(800, 470, "रञ्जन — from रस to रक्त",
+            "The classical account: rasa reaches liver and spleen, is coloured by रञ्जक पित्त, and becomes रक्त; those organs are the root of रक्तवह स्रोतस्.")
+    s.header("रञ्जन — रस से रक्त", "सु. सू. १४/४–५ · च. वि. ५/७")
+    a = P["saffron"]; t = P["teal"]; g = P["red"]
+    s.rect(40, 140, 200, 88, fill=a[1], stroke=a[0], sw=2, rx=14)
+    s.text(140, 178, "रस", 26, a[2], bold=True, anchor="middle")
+    s.text(140, 206, "आप्य, जलीय भाग", 17, INK, anchor="middle")
+    s.arrow_right(246, 292, 184, LINE, 3)
+    s.rect(298, 140, 210, 88, fill=t[1], stroke=t[0], sw=2, rx=14)
+    s.text(403, 174, "यकृत् · प्लीहा", 23, t[2], bold=True, anchor="middle")
+    s.text(403, 202, "रञ्जक पित्त का स्थान", 17, INK, anchor="middle")
+    s.arrow_right(514, 556, 184, LINE, 3)
+    s.rect(562, 140, 198, 88, fill=g[1], stroke=g[0], sw=2, rx=14)
+    s.text(661, 178, "रक्त", 26, g[2], bold=True, anchor="middle")
+    s.text(661, 206, "विशुद्ध = रञ्जित, अविकृत", 16, INK, anchor="middle")
+    s.rect(40, 258, 720, 62, fill=g[1], stroke=g[0], sw=2, rx=12)
+    s.text(60, 286, "यकृत् और प्लीहा ही रक्तवह स्रोतस् के मूल हैं", 21, g[2], bold=True, maxw=680)
+    s.text(60, 308, "शोणितवहानां स्रोतसां यकृन्मूलं प्लीहा च — च. वि. ५/७", 18, INK, maxw=680)
+    s.rect(40, 334, 348, 96, fill=a[1], stroke=a[0], sw=2, rx=12)
+    s.text(58, 362, "मात्रा", 19, a[2], bold=True)
+    s.text(58, 386, "रक्त = अष्ट अञ्जलि", 18, INK, maxw=310)
+    s.text(58, 408, "रस = नव, उदक = दश (चरक)", 17, INK, maxw=310)
+    s.rect(412, 334, 348, 96, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
+    s.text(430, 362, "कार्य", 19, P["green"][2], bold=True)
+    s.text(430, 386, "वर्ण, मांस-पुष्टि, जीवन (सुश्रुत)", 17, INK, maxw=310)
+    s.text(430, 408, "बल, वर्ण, सुख, आयु (च. सू. २४/४)", 17, INK, maxw=310)
+    return s
+
 
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
@@ -1244,6 +1344,9 @@ FIGS = {
     "ks-16-nidra-mechanism": ks16_nidra_mechanism,
     "ks-16-nidra-types": ks16_nidra_types,
     "ks-16-swapna-types": ks16_swapna_types,
+    "ks-17-erythropoiesis": ks17_erythropoiesis,
+    "ks-17-haemostasis": ks17_haemostasis,
+    "ks-17-rakta-dhatu": ks17_rakta_dhatu,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
