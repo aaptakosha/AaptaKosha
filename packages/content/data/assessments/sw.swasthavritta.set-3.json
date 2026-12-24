@@ -318,12 +318,16 @@
         {
           "question_id": "sw.swasthavritta.set-3.w01",
           "kind": "laq",
-          "prompt_hi": "Describe the objectives of MCH care. Write in detail on antenatal care."
+          "prompt_hi": "Describe the objectives of MCH care. Write in detail on antenatal care.",
+          "answer_points": "MCH के उद्देश्य — मातृ, परिनवजात, शिशु और बाल मृत्यु तथा रुग्णता घटाना (MMR, IMR, NMR, PMR, U5MR), प्रजनन स्वास्थ्य तथा जन्म-अंतराल को बढ़ावा देना, और बालक का स्वस्थ विकास। प्रसव-पूर्व देखभाल (ANC) — शीघ्र पंजीकरण, प्रथम तिमाही में; भारत में कम से कम 4 ANC दौरे (पहला 12 सप्ताह में, फिर 14–26, 28–34 और 36 सप्ताह से प्रसव तक); WHO 2016 आठ संपर्क कहता है। प्रत्येक दौरे पर — भार, रक्तचाप, पाण्डुरता, शोफ, फंडल ऊँचाई, भ्रूण-हृदय; मूत्र में एल्ब्युमिन और शर्करा; Hb। जाँच — Hb, रक्त-समूह और Rh, मूत्र, रक्त-शर्करा, VDRL, HIV, HBsAg, अल्ट्रासाउंड। पूरक — आयरन-फोलिक अम्ल (60 मिग्रा तत्व + 500 µg फोलिक, 180 दिन गर्भावस्था में और 180 दिन प्रसव के बाद), कैल्शियम, प्रथम तिमाही के बाद कृमिनाशन; Td टीका। उच्च जोखिम — आयु 18 से कम या 35 से अधिक, ऊँचाई 145 सेमी से कम, पूर्व सिज़ेरियन या मृत-प्रसव, गम्भीर रक्ताल्पता, उच्च रक्तचाप, मधुमेह, जुड़वाँ, विपरीत स्थिति, Rh-ऋणात्मक; PMSMA के अंतर्गत हर माह की 9 तारीख को निःशुल्क विशेषज्ञ ANC।",
+          "explanation_hi": "नोट §4.2 उद्देश्य और सूचक गिनाता है, §4.3 में ANC का पूरा ढाँचा (पंजीकरण, दौरे, जाँच, पूरक, उच्च जोखिम की सूची, PMSMA) दिया है, और §5 का चित्र पूरे सातत्य को एक पंक्ति में रखता है; नोट यह भी चेताता है कि सार्वजनिक स्वास्थ्य के आँकड़े SRS/WHO के वर्तमान प्रकाशन से जाँचें।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w02",
           "kind": "laq",
-          "prompt_hi": "Write the national immunisation schedule. Add a note on the cold chain."
+          "prompt_hi": "Write the national immunisation schedule. Add a note on the cold chain.",
+          "answer_points": "UIP सारणी — जन्म: BCG, OPV-0, हेपेटाइटिस B जन्म-खुराक (24 घंटे के भीतर); 6 सप्ताह: OPV-1, पेंटावेलेंट-1, रोटावायरस-1, fIPV-1, PCV-1; 10 सप्ताह: OPV-2, पेंटावेलेंट-2, रोटावायरस-2; 14 सप्ताह: OPV-3, पेंटावेलेंट-3, रोटावायरस-3, fIPV-2, PCV-2; 9–12 माह: MR-1, JE-1 (स्थानिक जिलों में), PCV बूस्टर, विटामिन A प्रथम खुराक; 16–24 माह: MR-2, JE-2, DPT बूस्टर-1, OPV बूस्टर, विटामिन A दूसरी खुराक (फिर 6-6 माह पर 5 वर्ष तक); 5–6 वर्ष: DPT बूस्टर-2; 10 और 16 वर्ष: Td; गर्भवती: Td-1 गर्भावस्था के आरम्भ में, Td-2 चार सप्ताह बाद। कोल्ड चेन — टीके +2 से +8 °C पर ILR में रखे जाते हैं; OPV सबसे ऊष्मा-संवेदी है, इसलिए Vaccine Vial Monitor से उसकी स्थिति देखी जाती है; शीतल-श्रृंखला का टूटना टीके को निष्प्रभावी कर देता है।",
+          "explanation_hi": "नोट §4.6 की सारणी पूरी UIP सारणी देती है और स्मृति-सूत्र (Birth = B-O-H, 6-10-14 = O-P-R, 9 months = MR + JE + PCV-B + Vit A) उसे याद रखने का क्रम देता है; §6 की अंतिम पंक्ति कोल्ड चेन (+2 से +8 °C, OPV सबसे संवेदी, VVM) बताती है; नोट यह भी कहता है कि किसी भी नए परिवर्तन की पुष्टि MoHFW से करें।"
         }
       ]
     },
@@ -333,22 +337,30 @@
         {
           "question_id": "sw.swasthavritta.set-3.w03",
           "kind": "saq",
-          "prompt_hi": "Antenatal care"
+          "prompt_hi": "Antenatal care",
+          "answer_points": "ANC — शीघ्र पंजीकरण (प्रथम तिमाही), कम से कम 4 दौरे (WHO: 8 संपर्क); प्रत्येक दौरे पर भार, रक्तचाप, पाण्डुरता, शोफ, फंडल ऊँचाई, भ्रूण-हृदय, मूत्र में एल्ब्युमिन-शर्करा, Hb; जाँच — रक्त-समूह और Rh, रक्त-शर्करा, VDRL, HIV, HBsAg, अल्ट्रासाउंड; आयरन-फोलिक अम्ल 180 दिन और प्रसव के बाद 180 दिन, कैल्शियम, कृमिनाशन; Td टीकाकरण; उच्च-जोखिम पहचान और PMSMA।",
+          "explanation_hi": "नोट §4.3 पूरा ANC पैकेज सूचीबद्ध करता है और §1 में भी तीन चरण (antenatal, intranatal, postnatal) गिनाए गए हैं; §5 का चित्र ANC को सातत्य में उसी स्थान पर रखता है।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w04",
           "kind": "saq",
-          "prompt_hi": "Essential newborn care"
+          "prompt_hi": "Essential newborn care",
+          "answer_points": "आवश्यक नवजात देखभाल — शरीर सुखाना और गर्म रखना (skin-to-skin), जन्म के एक घंटे के भीतर स्तनपान, कोलोस्ट्रम, नाभि-नाल की देखभाल, विटामिन K 1 मिग्रा इंट्रामस्कुलर, आँखों की देखभाल, जन्म-खुराक के टीके और तौलना; कम जन्म-भार (<2500 ग्राम) में कंगारू मदर केयर, अतिरिक्त आहार और गर्माहट।",
+          "explanation_hi": "नोट §4.5 की \"Essential newborn care\" सूची यही सात बिंदु देती है और अगली पंक्ति में कम जन्म-भार की देखभाल जोड़ती है; §5 का चित्र भी PNC के साथ नवजात देखभाल (BF in 1 h, warmth, Vit K) को जोड़ता है।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w05",
           "kind": "saq",
-          "prompt_hi": "Janani Suraksha Yojana"
+          "prompt_hi": "Janani Suraksha Yojana",
+          "answer_points": "जननी सुरक्षा योजना (2005) — संस्थागत प्रसव को प्रोत्साहित करने के लिए नकद प्रोत्साहन; इसके साथ जननी शिशु सुरक्षा कार्यक्रम (2011) प्रसव, औषधियों, आहार, परिवहन और जाँच की निःशुल्क सुविधा देता है।",
+          "explanation_hi": "नोट §4.4 में दोनों योजनाएँ एक ही वाक्य में दी गई हैं — JSY (नकद प्रोत्साहन, 2005) और JSSK (निःशुल्क प्रसव, औषधि, आहार, परिवहन, 2011); §4.7 की कार्यक्रम-सूची भी इन्हें दोहराती है।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w06",
           "kind": "saq",
-          "prompt_hi": "Vitamin A prophylaxis"
+          "prompt_hi": "Vitamin A prophylaxis",
+          "answer_points": "विटामिन A प्रोफिलैक्सिस — 9 माह पर 1 लाख IU, फिर 5 वर्ष तक हर 6 माह पर 2 लाख IU (कुल 9 खुराक)।",
+          "explanation_hi": "नोट §4.5 की अंतिम पंक्ति यही खुराक-क्रम देती है, और §4.6 की सारणी भी 9–12 माह तथा 16–24 माह की पंक्तियों में विटामिन A को शामिल करती है।"
         }
       ]
     },
@@ -358,22 +370,30 @@
         {
           "question_id": "sw.swasthavritta.set-3.w07",
           "kind": "viva",
-          "prompt_hi": "Vaccines given at birth?"
+          "prompt_hi": "Vaccines given at birth?",
+          "answer_points": "जन्म पर — BCG, OPV-0 और हेपेटाइटिस B की जन्म-खुराक (24 घंटे के भीतर)।",
+          "explanation_hi": "नोट §4.6 की सारणी की पहली पंक्ति यही तीन टीके देती है, और स्मृति-सूत्र भी इसे \"Birth = B-O-H\" में समेटता है।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w08",
           "kind": "viva",
-          "prompt_hi": "Dose of Vitamin A at 9 months?"
+          "prompt_hi": "Dose of Vitamin A at 9 months?",
+          "answer_points": "9 माह पर 1 लाख IU (1,00,000 IU) विटामिन A; इसके बाद 5 वर्ष तक हर 6 माह पर 2 लाख IU।",
+          "explanation_hi": "नोट §4.5 की विटामिन A पंक्ति स्पष्ट कहती है — 1 लाख IU at 9 months, then 2 लाख IU every 6 months to 5 years (9 doses in all); §4.6 की सारणी भी 9–12 माह पर विटामिन A की पहली खुराक दिखाती है।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w09",
           "kind": "viva",
-          "prompt_hi": "When should breastfeeding start after birth?"
+          "prompt_hi": "When should breastfeeding start after birth?",
+          "answer_points": "जन्म के एक घंटे के भीतर — आवश्यक नवजात देखभाल में स्तनपान जन्म के 1 घंटे के भीतर शुरू करना शामिल है, कोलोस्ट्रम सहित।",
+          "explanation_hi": "नोट §4.5 की \"Essential newborn care\" पंक्ति में \"breastfeeding within 1 hour\" और कोलोस्ट्रम दोनों हैं; §5 का चित्र भी PNC चरण में \"BF in 1 h\" दोहराता है।"
         },
         {
           "question_id": "sw.swasthavritta.set-3.w10",
           "kind": "viva",
-          "prompt_hi": "Which vaccine is most heat-sensitive?"
+          "prompt_hi": "Which vaccine is most heat-sensitive?",
+          "answer_points": "OPV (पोलियो मुख-टीका) — सबसे अधिक ऊष्मा-संवेदी टीका; इसीलिए उसकी शक्ति Vaccine Vial Monitor से जाँची जाती है।",
+          "explanation_hi": "नोट §6 की कोल्ड-चेन पंक्ति स्पष्ट कहती है — vaccines are stored at +2 to +8 °C in ILRs; OPV is the most heat-sensitive; और §4.6 की सारणी हर आयु पर OPV की खुराकें दिखाती है, जिससे शीतल-श्रृंखला का महत्व समझ आता है।"
         }
       ]
     }
