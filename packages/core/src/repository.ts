@@ -24,7 +24,7 @@ export type RepositoryOptions = {
   validate?: boolean;
 };
 
-export const TEXT_ORDER = ["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha", "tarka-sangraha"] as const;
+export const TEXT_ORDER = ["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha", "tarka-sangraha", "rasaratna-samucchaya"] as const;
 
 export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   charaka: { hi: "चरकसंहिता", en: "Charaka Samhita" },
@@ -34,6 +34,7 @@ export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   sarangadhara: { hi: "शार्ङ्गधरसंहिता", en: "Sharangadhara Samhita" },
   bhavaprakasha: { hi: "भावप्रकाश", en: "Bhavaprakasha" },
   "tarka-sangraha": { hi: "तर्कसंग्रह", en: "Tarka Sangraha" },
+  "rasaratna-samucchaya": { hi: "रसरत्नसमुच्चय", en: "Rasaratna Samuccaya" },
 };
 
 export class ContentRepository {

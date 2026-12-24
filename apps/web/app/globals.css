@@ -661,10 +661,10 @@ html.auth-hint .landing { visibility: hidden; animation: locale-reveal 0s linear
 
 /* Important-shloka study layers (content rules §5) */
 .study-layers summary { cursor: pointer; }
-.shabdartha { display: flex; flex-wrap: wrap; gap: .35rem .9rem; margin: .4rem 0 0; }
-.shabdartha > div { display: inline-flex; gap: .3rem; }
-.shabdartha dt { font-weight: 600; }
-.shabdartha dd { margin: 0; }
+.shabdartha { margin: .4rem 0 0; }
+.shabdartha > div { display: block; margin-top: .25rem; }
+.shabdartha dt { display: inline; font-weight: 600; }
+.shabdartha dd { display: inline; margin: 0; }
 .shabdartha dd::before { content: "— "; opacity: .6; }
 
 /* full previous-year paper */

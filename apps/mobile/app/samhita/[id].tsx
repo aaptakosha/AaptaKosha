@@ -82,7 +82,7 @@ function VerseCard({ v, index, chapterId, summary, rs, tint, editing, setEditing
         <Collapsible title="पदच्छेद · अन्वय · शब्दार्थ" color={tint.label}>
           {v.padaccheda_sa ? <P2>{`पदच्छेद: ${v.padaccheda_sa}`}</P2> : null}
           {v.anvaya_sa ? <P2>{`अन्वय: ${v.anvaya_sa}`}</P2> : null}
-          {v.shabdartha?.length ? <P2>{v.shabdartha.map((w) => `${w.pada} — ${w.artha_hi}`).join(" · ")}</P2> : null}
+          {v.shabdartha?.length ? v.shabdartha.map((w, i) => (<P2 key={i}>{`${w.pada} — ${w.artha_hi}`}</P2>)) : null}
         </Collapsible>
       ) : null}
       {show("anuvad") && v.bhavartha_hi ? (<><Text style={ts.label}>भावार्थ</Text><Text style={[ts.hindi, { fontWeight: "700" }]} selectable>{v.bhavartha_hi}</Text></>) : null}
