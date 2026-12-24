@@ -2265,6 +2265,143 @@ def ks28_majja_vriddhi_kshaya():
     return s
 
 
+def _footnote(s, lines, box_bottom, x=400, size=12, gap=24, maxw=740, first_gap=24):
+    """Draw muted footnote lines below the last row of boxes.
+
+    box_bottom is the y of the bottom edge of the lowest box on the figure;
+    the first line is placed first_gap below it, so a footnote can never
+    collide with a row whose height changes.
+    """
+    for k, ln in enumerate(lines):
+        s.text(x, box_bottom + first_gap + gap * k, ln, size, MUTED, anchor="middle", maxw=maxw)
+
+
+def _chip(s, x, y, w, h, col, label, size=13):
+    c = P[col]
+    s.rect(x, y, w, h, fill="#ffffff", stroke=c[0], sw=1.5, rx=8)
+    s.text(x + w / 2, y + h / 2 + size * 0.36, label, size, INK, anchor="middle", maxw=w - 14)
+
+
+def ks25_vata_vriddhi_kshaya():
+    s = Svg(800, 560, "वात — वृद्धि और क्षय",
+            "Ten vriddhi signs at Ashtanga Hridaya Sutra 11/5-6 and five kshaya signs at 11/15.")
+    s.header("वात — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/५–६     क्षय ११/१५")
+    s.rect(34, 126, 732, 44, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
+    s.text(400, 154, "वृद्धि में वात के गुण बढ़ते हैं, क्षय में उसका कर्म घटता है", 14, INK, anchor="middle", maxw=700)
+    # vriddhi
+    s.rect(34, 186, 356, 40, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
+    s.text(212, 212, "वृद्धि — दस लक्षण", 15, P["green"][2], bold=True, anchor="middle", maxw=340)
+    up = ["कार्श्य", "कार्ष्ण्य", "उष्णकामत्व", "कम्प", "आनाह", "शकृद्ग्रह",
+          "बल-निद्रा-इन्द्रिय भ्रंश", "प्रलाप", "भ्रम", "दीनता"]
+    for i, name in enumerate(up):
+        x = 34 + (i % 2) * 182
+        y = 236 + (i // 2) * 48
+        _chip(s, x, y, 174, 40, "green", name, 12 if len(name) > 10 else 13)
+    # kshaya
+    s.rect(410, 186, 356, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
+    s.text(588, 212, "क्षय — पाँच लक्षण", 15, P["red"][2], bold=True, anchor="middle", maxw=340)
+    down = ["अङ्गसाद", "अल्प भाषित", "अल्प ईहित", "संज्ञामोह", "कफ-वृद्धि के रोग"]
+    for i, name in enumerate(down):
+        y = 236 + i * 48
+        _chip(s, 410, y, 356, 40, "red", name, 12 if len(name) > 10 else 13)
+    _footnote(s, ["वृद्धि की सूची 'वृद्धस्तु कुरुतेऽनिलः' से आरम्भ होती है — उससे पहले का डेढ़ श्लोक मलों के प्राकृत कर्म का है",
+                   "क्षय में वात घटता है और कफ बढ़ता है, इसलिए कफ-वृद्धि के रोग उभरते हैं"], 468)
+    return s
+
+
+def ks26_kapha_vriddhi_kshaya():
+    s = Svg(800, 560, "कफ — वृद्धि और क्षय",
+            "Ten vriddhi signs at Ashtanga Hridaya Sutra 11/7-8 and four kshaya signs at 11/16, with the guna each sign comes from.")
+    s.header("कफ — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/७–८     क्षय ११/१६")
+    s.rect(34, 126, 732, 44, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
+    s.text(400, 154, "कफ की वृद्धि गुरु और स्निग्ध बनकर दिखती है, क्षय में शून्यता और श्लथता", 14, INK, anchor="middle", maxw=700)
+    s.rect(34, 186, 356, 40, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
+    s.text(212, 212, "वृद्धि — दस लक्षण", 15, P["green"][2], bold=True, anchor="middle", maxw=340)
+    up = ["अग्निमान्द्य", "प्रसेक", "आलस्य", "गौरव", "श्वैत्य", "शैत्य", "श्लथ अङ्ग", "श्वास", "कास", "अतिनिद्रा"]
+    for i, name in enumerate(up):
+        x = 34 + (i % 2) * 182
+        y = 236 + (i // 2) * 48
+        _chip(s, x, y, 174, 40, "green", name, 13)
+    s.rect(410, 186, 356, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
+    s.text(588, 212, "क्षय — चार लक्षण", 15, P["red"][2], bold=True, anchor="middle", maxw=340)
+    down = ["भ्रम", "श्लेष्माशयों की शून्यता", "हृद्द्रव", "श्लथसंधिता"]
+    for i, name in enumerate(down):
+        y = 236 + i * 48
+        _chip(s, 410, y, 356, 40, "red", name, 12 if len(name) > 10 else 13)
+    s.rect(410, 440, 356, 92, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(426, 466, "गुण से लक्षण तक", 14, P["saffron"][2], bold=True, maxw=324)
+    s.text(426, 490, "गुरु से गौरव, स्निग्ध-मृत्स्न से प्रसेक,", 12, INK, maxw=324)
+    s.text(426, 510, "स्थिर से अतिनिद्रा और आलस्य", 12, INK, maxw=324)
+    _footnote(s, ["वृद्धि और क्षय दोनों में", "लक्षण उसी सात गुण से निकलते हैं"], 468, x=212, maxw=330)
+    _footnote(s, ["क्षय में गौरव नहीं आता — वह वृद्धि का लक्षण है"], 528)
+    return s
+
+
+def ks17_blood_groups():
+    s = Svg(800, 520, "रक्त समूह",
+            "ABO compatibility grid: which donor group can be given to which recipient, with the Rh rule beneath.")
+    s.header("रक्त समूह", "ABO तन्त्र — दाता का रक्त ग्राही को कब दिया जा सकता है")
+    groups = ["O", "A", "B", "AB"]
+    cw, ch, x0, y0 = 110, 56, 250, 172
+    s.text(x0 - 96 - 14, y0 + 2 * ch, "ग्राही", 13, MUTED, anchor="end")
+    s.text(x0 + 2 * cw, y0 - 52, "दाता", 13, MUTED, anchor="middle")
+    for j, g in enumerate(groups):
+        s.text(x0 + j * cw + cw / 2, y0 - 22, g, 15, INK, bold=True, anchor="middle")
+    ok = {("O", "O"), ("O", "A"), ("O", "B"), ("O", "AB"),
+          ("A", "A"), ("A", "AB"), ("B", "B"), ("B", "AB"), ("AB", "AB")}
+    for i, rec in enumerate(groups):
+        y = y0 + i * ch
+        s.rect(x0 - 96, y, 88, ch - 8, fill=P["blue"][1], stroke=P["blue"][0], sw=1.5, rx=8)
+        s.text(x0 - 52, y + 32, rec, 15, P["blue"][2], bold=True, anchor="middle")
+        for j, don in enumerate(groups):
+            x = x0 + j * cw
+            yes = (don, rec) in ok
+            col = P["green"] if yes else P["red"]
+            s.rect(x, y, cw - 8, ch - 8, fill=col[1] if yes else "#ffffff", stroke=col[0], sw=1.5, rx=8)
+            cx, cy = x + (cw - 8) / 2, y + (ch - 8) / 2
+            if yes:
+                s.circle(cx, cy, 11, fill=col[0])
+            else:
+                s.line(cx - 10, cy - 10, cx + 10, cy + 10, col[0], 4)
+                s.line(cx + 10, cy - 10, cx - 10, cy + 10, col[0], 4)
+    s.circle(70, 176, 10, fill=P["green"][0])
+    s.text(90, 181, "दे सकते हैं", 13, INK)
+    s.line(62, 208, 78, 224, P["red"][0], 4)
+    s.line(78, 208, 62, 224, P["red"][0], 4)
+    s.text(90, 221, "नहीं दे सकते", 13, INK)
+    s.rect(34, 412, 732, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(50, 436, "Rh का नियम: Rh- रक्त Rh+ को दिया जा सकता है; Rh+ रक्त Rh- को नहीं", 13, INK, maxw=700)
+    s.text(50, 458, "सर्वदाता O- और सर्वग्राही AB+ — पर व्यवहार में समूह-विशेष रक्त ही दिया जाता है", 13, MUTED, maxw=700)
+    s.text(400, 498, "नियम याद रखें: ग्राही के सीरम में जो प्रतिजन के विरुद्ध प्रतिरक्षी हैं, वे दाता के रक्त से न मिलें", 12, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks18_immunity_boxes():
+    s = Svg(800, 540, "रक्षा का वर्गीकरण",
+            "Four boxes: innate immunity, and acquired immunity split into active natural, active artificial and passive.")
+    s.header("रक्षा का वर्गीकरण", "जन्मजात और अर्जित — दो पक्ष, चार कोष्ठ")
+    boxes = [
+        (34, 130, "जन्मजात", "saffron",
+         "जन्म से उपलब्ध, विशिष्ट नहीं", "त्वक्, श्लेष्मा, अग्नि, सहज बल", "उदा. त्वचा की रुकावट"),
+        (410, 130, "अर्जित, सक्रिय, प्राकृतिक", "blue",
+         "रोग भोगकर बनी रक्षा", "शरीर स्वयं प्रतिरक्षी बनाता है", "उदा. एक बार का खसरा"),
+        (34, 310, "अर्जित, सक्रिय, कृत्रिम", "purple",
+         "टीके से बनी रक्षा", "मृत या निर्बल प्रतिजन दिए जाते हैं", "उदा. टीकाकरण"),
+        (410, 310, "अर्जित, निष्क्रिय", "teal",
+         "तैयार प्रतिरक्षी बाहर से", "शरीर स्वयं नहीं बनाता", "उदा. मातृ IgG, प्रतिविष"),
+    ]
+    for x, y, title, col, l1, l2, l3 in boxes:
+        c = P[col]
+        s.rect(x, y, 356, 156, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(x + 16, y + 30, title, 15, c[2], bold=True, maxw=324)
+        s.text(x + 16, y + 58, l1, 12, INK, maxw=324)
+        s.text(x + 16, y + 82, l2, 12, INK, maxw=324)
+        s.text(x + 16, y + 118, l3, 12, MUTED, maxw=324)
+    s.rect(34, 486, 732, 40, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(400, 512, "जन्मजात पहला घेरा है और अर्जित दूसरा; दोनों मिलकर व्याधिक्षमत्व बनाते हैं", 13, INK, anchor="middle", maxw=700)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -2319,6 +2456,10 @@ FIGS = {
     "ks-28-majja-chain": ks28_majja_chain,
     "ks-28-majja-puran": ks28_majja_puran,
     "ks-28-majja-vriddhi-kshaya": ks28_majja_vriddhi_kshaya,
+    "ks-25-vata-vriddhi-kshaya": ks25_vata_vriddhi_kshaya,
+    "ks-26-kapha-vriddhi-kshaya": ks26_kapha_vriddhi_kshaya,
+    "ks-17-blood-groups": ks17_blood_groups,
+    "ks-18-immunity-boxes": ks18_immunity_boxes,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
