@@ -23,6 +23,8 @@ P = {
     "red": ("#b2452f", "#fbe9e4", "#8e3423"),
     "blue": ("#2f62b2", "#e7eefa", "#234b8a"),
     "teal": ("#1f8a86", "#e2f4f3", "#146663"),
+    "brown": ("#8a5a2b", "#f6ecdf", "#6b4420"),
+    "slate": ("#5b6b7a", "#eef1f4", "#414d59"),
 }
 INK, MUTED, LINE, PAPER = "#2b2a24", "#6f6a5c", "#e9e1cf", "#fffdf8"
 # Dosha colours used across all note images

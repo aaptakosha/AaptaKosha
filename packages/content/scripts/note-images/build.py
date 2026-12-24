@@ -1501,11 +1501,11 @@ def ks20_sarcomere():
     s.line(40, y + 20, 760, y + 20, LINE, 2)
     for zx in (60, 740):
         s.line(zx, y, zx, y + 40, INK, 3)
-    s.rect(60, y + 8, 680, 24, fill=P["blue"][1], stroke=P["blue"][0], sw=1, rx=3)
-    s.rect(260, y + 8, 280, 24, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=3)
-    s.text(160, y + 26, "I band", 15, P["blue"][2], bold=True, anchor="middle")
-    s.text(400, y + 26, "A band", 16, P["red"][2], bold=True, anchor="middle")
-    s.text(640, y + 26, "I band", 15, P["blue"][2], bold=True, anchor="middle")
+    s.rect(60, y + 8, 680, 24, fill=P["slate"][1], stroke=P["slate"][0], sw=1, rx=3)
+    s.rect(260, y + 8, 280, 24, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=3)
+    s.text(160, y + 26, "I band", 15, P["slate"][2], bold=True, anchor="middle")
+    s.text(400, y + 26, "A band", 16, P["brown"][2], bold=True, anchor="middle")
+    s.text(640, y + 26, "I band", 15, P["slate"][2], bold=True, anchor="middle")
     s.rect(355, y + 8, 90, 24, fill="#ffffff", stroke=INK, sw=1, rx=2)
     s.text(400, y + 26, "H", 15, INK, bold=True, anchor="middle")
     # contracted
@@ -1514,18 +1514,18 @@ def ks20_sarcomere():
     s.line(40, y2 + 20, 760, y2 + 20, LINE, 2)
     for zx in (140, 660):
         s.line(zx, y2, zx, y2 + 40, INK, 3)
-    s.rect(140, y2 + 8, 520, 24, fill=P["blue"][1], stroke=P["blue"][0], sw=1, rx=3)
-    s.rect(260, y2 + 8, 280, 24, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=3)
-    s.text(196, y2 + 26, "I", 15, P["blue"][2], bold=True, anchor="middle")
-    s.text(400, y2 + 26, "A band — वही लम्बाई", 15, P["red"][2], bold=True, anchor="middle", maxw=266)
-    s.text(604, y2 + 26, "I", 15, P["blue"][2], bold=True, anchor="middle")
+    s.rect(140, y2 + 8, 520, 24, fill=P["slate"][1], stroke=P["slate"][0], sw=1, rx=3)
+    s.rect(260, y2 + 8, 280, 24, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=3)
+    s.text(196, y2 + 26, "I", 15, P["slate"][2], bold=True, anchor="middle")
+    s.text(400, y2 + 26, "A band — वही लम्बाई", 15, P["brown"][2], bold=True, anchor="middle", maxw=266)
+    s.text(604, y2 + 26, "I", 15, P["slate"][2], bold=True, anchor="middle")
     s.text(400, y2 + 58, "H क्षेत्र सिकुड़ा", 14, MUTED, anchor="middle")
-    s.rect(34, 306, 356, 92, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
-    s.text(52, 334, "घटते हैं", 19, P["green"][2], bold=True)
+    s.rect(34, 306, 356, 92, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
+    s.text(52, 334, "घटते हैं", 19, P["teal"][2], bold=True)
     s.text(52, 360, "I band और H क्षेत्र", 17, INK, maxw=320)
     s.text(52, 384, "Z रेखाएँ पास आती हैं", 16, INK, maxw=320)
-    s.rect(410, 306, 356, 92, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
-    s.text(428, 334, "स्थिर रहता है", 19, P["red"][2], bold=True)
+    s.rect(410, 306, 356, 92, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
+    s.text(428, 334, "स्थिर रहता है", 19, P["purple"][2], bold=True)
     s.text(428, 360, "A band — मोटे myosin की लम्बाई", 16, INK, maxw=320)
     s.text(428, 384, "filament सरकते हैं, सिकुड़ते नहीं", 16, INK, maxw=320)
     s.text(400, 434, "troponin में — T tropomyosin बाँधता, I अवरोध करता, C calcium बाँधता", 16, MUTED, anchor="middle", maxw=740)
@@ -1539,11 +1539,11 @@ def ks20_crossbridge():
     s = Svg(800, 500, "संकुचन का चक्र — excitation-contraction coupling",
             "From the nerve impulse to relaxation, with the three steps that need ATP and the site each drug acts on.")
     s.header("संकुचन का चक्र", "तंत्रिका आवेग से पेशी-शिथिलन तक · ATP तीन बार")
-    steps = [("१. आवेग और युग्मन", "T-नलिका → DHP ग्राही → ryanodine ग्राही → Ca²⁺", "no", "blue"),
+    steps = [("१. आवेग और युग्मन", "T-नलिका → DHP ग्राही → ryanodine ग्राही → Ca²⁺", "no", "slate"),
              ("२. calcium बंधन", "Ca²⁺ → troponin C → tropomyosin हटता है", "no", "saffron"),
              ("३. cross-bridge और power stroke", "myosin सिरा actin को खींचता है, Pi और ADP निकलते हैं", "charged", "teal"),
              ("४. अलगाव", "नया ATP बँधता है और सिरा अलग होता है", "yes", "purple"),
-             ("५. शिथिलन", "SERCA calcium को जलाशय में वापस भेजता है", "yes", "green")]
+             ("५. शिथिलन", "SERCA calcium को जलाशय में वापस भेजता है", "yes", "brown")]
     y = 130
     for name, detail, atp, col in steps:
         c = P[col]
@@ -2375,7 +2375,7 @@ def ks17_blood_groups():
         for j, don in enumerate(groups):
             x = x0 + j * cw
             yes = (don, rec) in ok
-            col = P["green"] if yes else P["red"]
+            col = P["teal"] if yes else P["slate"]
             s.rect(x, y, cw - 8, ch - 8, fill=col[1] if yes else "#ffffff", stroke=col[0], sw=1.5, rx=8)
             cx, cy = x + (cw - 8) / 2, y + (ch - 8) / 2
             if yes:
@@ -2383,10 +2383,10 @@ def ks17_blood_groups():
             else:
                 s.line(cx - 10, cy - 10, cx + 10, cy + 10, col[0], 4)
                 s.line(cx + 10, cy - 10, cx - 10, cy + 10, col[0], 4)
-    s.circle(70, 176, 10, fill=P["green"][0])
+    s.circle(70, 176, 10, fill=P["teal"][0])
     s.text(90, 181, "दे सकते हैं", 13, INK)
-    s.line(62, 208, 78, 224, P["red"][0], 4)
-    s.line(78, 208, 62, 224, P["red"][0], 4)
+    s.line(62, 208, 78, 224, P["slate"][0], 4)
+    s.line(78, 208, 62, 224, P["slate"][0], 4)
     s.text(90, 221, "नहीं दे सकते", 13, INK)
     s.rect(34, 412, 732, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(50, 436, "Rh का नियम: Rh- रक्त Rh+ को दिया जा सकता है; Rh+ रक्त Rh- को नहीं", 13, INK, maxw=700)
