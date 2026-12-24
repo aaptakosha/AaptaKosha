@@ -1070,12 +1070,12 @@ def rs18_marma_107():
 def ks15_atma_nature():
     s = Svg(800, 552, "आत्मा — four marks of च. सू. १/५६",
             "Four marks of आत्मा — निर्विकार, नित्य, चैतन्ये कारणम् and द्रष्टा — each with the error it rules out.")
-    s.header("आत्मा के चार लक्षण", "च. सू. १/५६ · each mark closes one wrong answer")
+    s.header("आत्मा के चार लक्षण", "च. सू. १/५६ · हर लक्षण एक गलत उत्तर काटता है")
     rows = [
-        ("निर्विकार", "it takes no modification", "आत्मा does not change when the शरीर or the मन changes", "saffron"),
-        ("नित्य", "not produced, not destroyed", "आत्मा is not a product of the धातु, as ओजस् and बल are", "green"),
-        ("चैतन्ये कारणम्", "cause of चैतन्य, with सत्त्व, भूतगुण and इन्द्रिय", "चैतन्य is not a property of मन alone", "purple"),
-        ("द्रष्टा", "it sees the क्रिया, it does not do it", "the करण act; आत्मा is not the कर्ता", "blue"),
+        ("निर्विकार", "कोई विकार नहीं", "शरीर या मन बदलने पर भी आत्मा नहीं बदलता", "saffron"),
+        ("नित्य", "न उत्पन्न, न नष्ट", "आत्मा धातुओं का उत्पाद नहीं — जैसे ओजस् और बल", "green"),
+        ("चैतन्ये कारणम्", "सत्त्व, भूतगुण और इन्द्रिय के साथ चैतन्य का कारण", "चैतन्य केवल मन का गुण नहीं", "purple"),
+        ("द्रष्टा", "क्रिया देखता है, करता नहीं", "करण करते हैं; आत्मा कर्ता नहीं", "blue"),
     ]
     y = 138
     for name, says, closes, col in rows:
@@ -1083,7 +1083,7 @@ def ks15_atma_nature():
         s.rect(34, y, 732, 92, fill=c[1], stroke=c[0], sw=2, rx=14)
         s.text(56, y + 34, name, 26, c[2], bold=True, maxw=300)
         s.text(56, y + 62, says, 20, INK, maxw=680)
-        s.text(56, y + 84, "rules out: " + closes, 17, MUTED, maxw=680)
+        s.text(56, y + 84, "काटता है: " + closes, 17, MUTED, maxw=680)
         y += 98
     return s
 
@@ -1091,7 +1091,7 @@ def ks15_atma_nature():
 def ks15_atma_karana():
     s = Svg(800, 470, "आत्मा, करण and ज्ञान",
             "Flow: आत्मा as ज्ञ and द्रष्टा, joined with करण (मन, बुद्धि, इन्द्रिय) giving ज्ञान; the three faults that stop it.")
-    s.header("ज्ञान का मार्ग", "च. शा. १/५४–५५ · the self knows only through करण")
+    s.header("ज्ञान का मार्ग", "च. शा. १/५४–५५ · आत्मा करण से ही जानता है")
     a = P["saffron"]; k = P["teal"]; j = P["green"]
     s.rect(40, 140, 200, 96, fill=a[1], stroke=a[0], sw=2, rx=14)
     s.text(140, 178, "आत्मा", 27, a[2], bold=True, anchor="middle")
@@ -1118,7 +1118,7 @@ def ks15_atma_karana():
 def ks15_atma_linga():
     s = Svg(800, 566, "जीवित and मृत — आत्मलिङ्ग",
             "Comparison of a living body where the आत्मलिङ्ग are present with a dead body where they are absent: शून्यागार and पञ्चत्व.")
-    s.header("जीवित या मृत — केवल लिङ्ग से", "च. शा. १/७०–७४ · the same body, judged by the presence of आत्मलिङ्ग")
+    s.header("जीवित या मृत — केवल लिङ्ग से", "च. शा. १/७०–७४ · वही शरीर, आत्मलिङ्ग की उपस्थिति से परखा")
     g = P["green"]; r = P["red"]
     s.rect(40, 136, 344, 46, fill=g[1], stroke=g[0], sw=2, rx=12)
     s.text(212, 168, "जीवित — लिङ्ग विद्यमान", 23, g[2], bold=True, anchor="middle")
