@@ -1518,6 +1518,100 @@ def rs18_marma_four_lenses():
     return s
 
 
+
+# ---------------------------------------------------------------- रचना शारीर 17 (anatomical idiom)
+def rs17_twacha_section():
+    """A section through the skin, with a magnified inset of the five thin layers (सु. शा. ४/४).
+
+    Drawn as a tissue block in true proportion: the five named rind layers together are a
+    seventh of the depth, so they get an inset and रोहिणी and मांसधरा get the block. Labels
+    name the layers and their measures; the diseases seated in each go in the caption.
+    """
+    s = Svg(900, 640, "त्वचा की सात परतें",
+            "Skin section: five thin layers magnified in an inset, रोहिणी and मांसधरा at full depth.")
+    s.header("त्वचा की सात परतें", "सु. शा. ४/४")
+
+    def band_path(pts_top, pts_bot):
+        d = f"M{pts_top[0][0]:.1f},{pts_top[0][1]:.1f}"
+        for px, py in pts_top[1:]:
+            d += f" L{px:.1f},{py:.1f}"
+        for px, py in reversed(pts_bot):
+            d += f" L{px:.1f},{py:.1f}"
+        return d + " Z"
+
+    def edge(xa, xb, y, amp=2.4, n=6):
+        return [(xa + (xb - xa) * i / n,
+                 y + (amp if i % 2 else -amp) * (1 if i % 3 else 0.5)) for i in range(n + 1)]
+
+    cols = ["teal", "blue", "purple", "green", "saffron", "red", "teal"]
+    thin = [("अवभासिनी", "१/१८", 1 / 18), ("लोहिता", "१/१६", 1 / 16), ("श्वेता", "१/१२", 1 / 12),
+            ("ताम्रा", "१/८", 1 / 8), ("वेदिनी", "१/५", 1 / 5)]
+    deep = [("रोहिणी", "१", 1), ("मांसधरा", "२", 2)]
+
+    # ---- main block, true proportion
+    mx0, mx1, mtop, mspan = 560, 780, 150, 400
+    total = sum(u for _, _, u in thin) + sum(u for _, _, u in deep)
+    k = mspan / total
+    bounds = [mtop]
+    for _, _, u in thin + deep:
+        bounds.append(bounds[-1] + u * k)
+    allrows = thin + deep
+    for i, (name, meas, u) in enumerate(allrows):
+        c = P[cols[i]]
+        s.path(band_path(edge(mx0, mx1, bounds[i]), edge(mx0, mx1, bounds[i + 1])),
+               fill=c[1], stroke="none", sw=0)
+    for i in range(1, len(bounds)):
+        pts = edge(mx0, mx1, bounds[i])
+        d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}" + "".join(f" L{px:.1f},{py:.1f}" for px, py in pts[1:])
+        s.path(d, fill="none", stroke=P[cols[min(i, len(cols) - 1)]][0], sw=2)
+
+    # skin surface
+    s.path(f"M{mx0},{mtop - 4}" + "".join(f" L{px:.1f},{py - 4:.1f}" for px, py in edge(mx0, mx1, mtop)[1:]),
+           fill="none", stroke="#8a6a4a", sw=4)
+    for i in range(10):
+        hx = mx0 + 14 + i * (mx1 - mx0 - 28) / 9
+        s.line(hx, mtop - 20, hx, mtop - 8, "#c2a789", 2)
+
+    # the two deep layers, labelled on the right
+    for j, (name, meas, u) in enumerate(deep):
+        i = len(thin) + j
+        c = P[cols[i]]
+        ty = (bounds[i] + bounds[i + 1]) / 2
+        s.line(mx1 - 26, ty, mx1 + 26, ty, c[0], 2)
+        s.circle(mx1 + 26, ty, 3.2, fill=c[0])
+        s.text(mx1 + 34, ty - 2, name, 17, c[2], bold=True)
+        s.text(mx1 + 34, ty + 16, meas + " व्रीहि", 13, MUTED)
+
+    # surface label, leader into the top band
+    s.line(mx1 - 40, mtop - 6, mx1 + 24, mtop - 26, "#8a6a4a", 2)
+    s.circle(mx1 - 40, mtop - 6, 3.2, fill="#8a6a4a")
+    s.text(mx1 + 30, mtop - 26, "सतह", 16, "#8a6a4a", bold=True)
+
+    # ---- inset: the five thin layers, magnified
+    ix0, ix1, itop, ispan = 84, 460, 160, 330
+    k2 = ispan / sum(u for _, _, u in thin)
+    ib = [itop]
+    for _, _, u in thin:
+        ib.append(ib[-1] + u * k2)
+    for i, (name, meas, u) in enumerate(thin):
+        c = P[cols[i]]
+        s.path(band_path(edge(ix0, ix1, ib[i], 1.8, 5), edge(ix0, ix1, ib[i + 1], 1.8, 5)),
+               fill=c[1], stroke="none", sw=0)
+        pts = edge(ix0, ix1, ib[i + 1], 1.8, 5)
+        d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}" + "".join(f" L{px:.1f},{py:.1f}" for px, py in pts[1:])
+        s.path(d, fill="none", stroke=c[0], sw=2)
+        ty = (ib[i] + ib[i + 1]) / 2
+        s.text(ix0 + 12, ty + 6, name, 18, c[2], bold=True, maxw=ix1 - ix0 - 100)
+        s.text(ix1 - 12, ty + 6, meas, 15, c[2], bold=True, anchor="end")
+
+    # inset frame + connector to the rind it magnifies
+    s.rect(ix0 - 6, itop - 14, ix1 - ix0 + 12, ispan + 22, fill="none", stroke=MUTED, sw=1.5, rx=10, extra='stroke-dasharray="7 5"')
+    s.line(ix1 + 6, itop - 6, mx0 - 4, bounds[0] - 2, MUTED, 1.5, 'stroke-dasharray="6 4"')
+    s.line(ix1 + 6, itop + ispan + 4, mx0 - 4, bounds[5] + 2, MUTED, 1.5, 'stroke-dasharray="6 4"')
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1559,6 +1653,7 @@ FIGS = {
     "rs-16-indriya-bhuta": rs16_indriya_bhuta,
     "rs-17-twacha-seven": rs17_twacha_seven,
     "rs-17-twacha-ladder": rs17_twacha_ladder,
+    "rs-17-twacha-section": rs17_twacha_section,
     "rs-18-marma-107": rs18_marma_107,
     "rs-18-marma-four-lenses": rs18_marma_four_lenses,
 }
