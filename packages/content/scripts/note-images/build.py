@@ -1579,6 +1579,93 @@ def ks20_mamsa_dhatu():
 
 
 
+# ---------------------------------------------------------------- क्रियाशरीर 21 मेद धातु
+def ks21_fat_storage():
+    s = Svg(800, 470, "मेद — storage and release",
+            "The fed state with lipoprotein lipase under insulin, and the fasting state with hormone-sensitive lipase under the counter-regulatory hormones.")
+    s.header("मेद का भंडारण और मुक्ति", "भीतर LPL · बाहर HSL")
+    a = P["green"]; b = P["saffron"]
+    s.rect(34, 130, 356, 130, fill=a[1], stroke=a[0], sw=2, rx=14)
+    s.text(52, 158, "भोजन के बाद — भंडारण", 19, a[2], bold=True, maxw=320)
+    s.text(52, 184, "इन्सुलिन → LPL सक्रिय", 17, INK, maxw=320)
+    s.text(52, 208, "काइलोमाइक्रॉन · VLDL से वसा-अम्ल", 16, INK, maxw=320)
+    s.text(52, 232, "ग्लिसरॉल-3-फॉस्फेट से पुनः एस्टरीकरण", 15, INK, maxw=320)
+    s.rect(410, 130, 356, 130, fill=b[1], stroke=b[0], sw=2, rx=14)
+    s.text(428, 158, "उपवास · व्यायाम · तनाव — मुक्ति", 19, b[2], bold=True, maxw=320)
+    s.text(428, 184, "HSL + ATGL ट्राइग्लिसराइड तोड़ते हैं", 15, INK, maxw=330)
+    s.text(428, 208, "एड्रेनालीन · ग्लूकागन · कॉर्टिसोल", 16, INK, maxw=320)
+    s.text(428, 232, "GH · थाइरॉइड — इन्सुलिन रोकता है", 15, INK, maxw=320)
+    s.arrow_right(392, 408, 195, LINE, 3)
+    s.rect(34, 278, 356, 74, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(52, 306, "मुक्त वसा-अम्ल + ग्लिसरॉल", 18, P["blue"][2], bold=True, maxw=320)
+    s.text(52, 332, "FFA एल्बुमिन पर बँधकर ऊतकों तक जाते हैं", 15, INK, maxw=330)
+    s.rect(410, 278, 356, 74, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
+    s.text(428, 306, "दीर्घ उपवास · अनियंत्रित मधुमेह", 17, P["purple"][2], bold=True, maxw=320)
+    s.text(428, 332, "यकृत् में कीटोन बॉडीज़ बनती हैं", 15, INK, maxw=320)
+    s.text(400, 386, "वसा = ९ kcal प्रति ग्राम · कार्बोहाइड्रेट और प्रोटीन = ४ · वसा सबसे सघन भंडार", 16, MUTED, anchor="middle", maxw=740)
+    s.text(400, 414, "श्वेत वसा जमा करती है · भूरी वसा UCP-1 से ऊष्मा बनाती है · आन्तरिक वसा अधिक हानिकारक", 15, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks21_sthaulya():
+    s = Svg(800, 500, "स्थौल्य का चक्र — the obesity cycle",
+            "Charaka's cycle: meda covers the pathways, vayu in the koshta fans agni, hunger and thirst rise, and only meda grows.")
+    s.header("स्थौल्य का चक्र", "च. सू. २१/४–६ · मेद मार्ग ढकता है, अग्नि बढ़ती है, भूख बढ़ती है")
+    g = P["red"]
+    boxes = [("१. अति-आहार, अव्यायाम, दिवास्वप्न", "गुरु-मधुर-शीत-स्निग्ध भोजन · बीज-स्वभाव", "saffron"),
+             ("२. मेद वृद्धि", "केवल मेद बढ़ता है, अन्य धातु नहीं", "red"),
+             ("३. मार्गावरोध", "मेद से स्रोतस् ढक जाते हैं", "red"),
+             ("४. कोष्ठ में वायु, अग्नि प्रदीप्त", "आहार शीघ्र पचता है, भूख-प्यास बढ़ती है", "teal"),
+             ("५. पुनः अति-आहार", "चक्र बंद हो जाता है", "purple")]
+    y = 132
+    for name, detail, col in boxes:
+        c = P[col]
+        s.rect(34, y, 732, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(52, y + 22, name, 18, c[2], bold=True, maxw=690)
+        s.text(52, y + 43, detail, 15, INK, maxw=690)
+        y += 58
+    s.text(400, 452, "आठ दोष — आयु-ह्रास · जव-उपरोध · कृच्छ्र-व्यवायता · दौर्बल्य · दौर्गन्ध्य · स्वेद-आबाध · क्षुधा · पिपासा", 15, MUTED, anchor="middle", maxw=740)
+    s.text(400, 476, "दुर्बलता का कारण — केवल मेद बढ़ता है, बल नहीं", 15, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks21_meda_dhatu():
+    s = Svg(800, 470, "मेद धातु — karma, root and quantity",
+            "मेद from मांस, its karma from सु. सू. १५, the root वृक्कौ and वपावहन, and the anjali measure against वसा.")
+    s.header("मेद धातु", "सु. सू. १५ · च. वि. ५/७ · च. शा. ७/१५")
+    a = P["saffron"]; g = P["red"]
+    s.rect(34, 130, 200, 66, fill=a[1], stroke=a[0], sw=2, rx=12)
+    s.text(134, 158, "मांस", 21, a[2], bold=True, anchor="middle")
+    s.text(134, 182, "तृतीय धातु", 14, INK, anchor="middle")
+    s.arrow_right(240, 288, 163, LINE, 3)
+    s.rect(292, 130, 216, 66, fill=g[1], stroke=g[0], sw=3, rx=12)
+    s.text(400, 158, "मेद", 21, g[2], bold=True, anchor="middle")
+    s.text(400, 182, "मेदोधात्वग्नि से", 14, INK, anchor="middle")
+    s.arrow_right(514, 562, 163, LINE, 3)
+    s.rect(566, 130, 200, 66, fill=a[1], stroke=a[0], sw=2, rx=12)
+    s.text(666, 158, "अस्थि", 21, a[2], bold=True, anchor="middle")
+    s.text(666, 182, "पंचम धातु", 14, INK, anchor="middle")
+    s.rect(34, 212, 356, 104, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
+    s.text(52, 240, "कर्म (सु. सू. १५)", 19, P["green"][2], bold=True)
+    s.text(52, 266, "स्नेह · स्वेद · दृढ़त्व", 17, INK, maxw=320)
+    s.text(52, 290, "अस्थियों की पुष्टि", 16, INK, maxw=320)
+    s.text(52, 310, "उपधातु स्नायु · मल स्वेद", 15, INK, maxw=320)
+    s.rect(410, 212, 356, 104, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
+    s.text(428, 240, "मूल (च. वि. ५/७)", 19, P["blue"][2], bold=True)
+    s.text(428, 266, "वृक्कौ और वपावहन", 18, INK, maxw=320)
+    s.text(428, 290, "परिवृक्क वसा और ओमेन्टम", 15, INK, maxw=320)
+    s.text(428, 310, "आन्तरिक वसा के स्थान", 15, INK, maxw=320)
+    s.rect(34, 330, 356, 74, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
+    s.text(52, 358, "प्रमाण (च. शा. ७/१५)", 18, P["purple"][2], bold=True)
+    s.text(52, 384, "मेद २ अञ्जलि · वसा ३ अञ्जलि", 16, INK, maxw=320)
+    s.rect(410, 330, 356, 74, fill=g[1], stroke=g[0], sw=2, rx=12)
+    s.text(428, 358, "क्षय (सु. सू. १५)", 18, g[2], bold=True)
+    s.text(428, 384, "प्लीहा-वृद्धि · सन्धि-शून्यता · रौक्ष्य · मेदुर-मांस-प्रार्थना", 14, INK, maxw=320)
+    s.text(400, 428, "मेद और वसा एक नहीं — वसा मांस की उपधातु है, मेद धातु", 16, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1609,6 +1696,9 @@ FIGS = {
     "ks-20-sarcomere": ks20_sarcomere,
     "ks-20-crossbridge": ks20_crossbridge,
     "ks-20-mamsa-dhatu": ks20_mamsa_dhatu,
+    "ks-21-fat-storage": ks21_fat_storage,
+    "ks-21-sthaulya": ks21_sthaulya,
+    "ks-21-meda-dhatu": ks21_meda_dhatu,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
