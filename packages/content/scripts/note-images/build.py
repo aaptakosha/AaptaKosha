@@ -1410,12 +1410,12 @@ def ks18_oja():
 def ks19_conduction():
     s = Svg(800, 470, "हृदय का चालन तंत्र — conduction system",
             "SA node to Purkinje fibres with the intrinsic rate at each pacemaker and the ECG wave each step produces.")
-    s.header("चालन तंत्र", "SA नोड से पुरकिंजे तंतु तक · और ECG पर उसका प्रतिबिम्ब")
+    s.header("चालन तंत्र — क्रम और वेग", "SA नोड से पुरकिंजे तंतु तक · और ECG पर उसका प्रतिबिम्ब")
     steps = [("SA नोड", "७०–८०/मिनट", "P तरंग", "saffron"),
              ("अलिन्द पेशी", "एक कार्यात्मक संघट्ट", "—", "saffron"),
              ("AV नोड", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०", "blue"),
              ("हिस बंडल · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०", "teal"),
-             ("पुरकिंजे तंतु", "१.५–४ m/s, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
+             ("पुरकिंजे तंतु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
     y = 132
     for name, rate, ecg, col in steps:
         c = P[col]
