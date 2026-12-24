@@ -1342,6 +1342,32 @@ def rs16_indriya_bhuta():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 17 (visual pass)
+def rs17_twacha_ladder():
+    """Seven त्वचा with thickness in vrihi fractions and the disease seated in each (सु. शा. ४/४)."""
+    s = Svg(800, 560, "सप्त त्वचा — प्रमाण और रोगाधिष्ठान",
+            "Seven skin layers from the outermost one-eighteenth of a rice grain to the two-grain fleshy layer, with their diseases.")
+    s.header("सप्त त्वचा — प्रमाण और रोगाधिष्ठान", "सु. शा. ४/४, मोटाई व्रीहि के भागों में")
+    rows = [("अवभासिनी", "1/18", "सिध्म, पद्मकण्टक", 22),
+            ("लोहिता", "1/16", "तिलकालक, न्यच्छ, व्यङ्ग", 32),
+            ("श्वेता", "1/12", "चर्मदल, अजगल्ली, मषक", 44),
+            ("ताम्रा", "1/8", "किलास, कुष्ठ", 62),
+            ("वेदिनी", "1/5", "कुष्ठ, विसर्प", 90),
+            ("रोहिणी", "1", "ग्रन्थि, अपची, अर्बुद, श्लीपद", 120),
+            ("मांसधरा", "2", "भगन्दर, विद्रधि, अर्श", 152)]
+    top = 130
+    for i, (name, num, dis, h) in enumerate(rows):
+        col = ["red", "saffron", "green", "blue", "teal", "purple", "red"][i]
+        c = P[col]
+        y = top + i * 58
+        s.rect(40, y, 108, h, fill=c[1], stroke=c[0], sw=2, rx=6)
+        s.text(150, y + 30, name, 21, c[2], bold=True, maxw=170)
+        s.text(330, y + 30, num, 20, INK, maxw=70)
+        s.text(410, y + 30, dis, 17, MUTED, maxw=340)
+    s.text(40, 546, "प्रमाण मांसल स्थानों का है, ललाट और सूक्ष्म अङ्गुलियों का नहीं · चरक: छह त्वचाएँ", 16, MUTED, maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1382,6 +1408,7 @@ FIGS = {
     "rs-16-panchapanchaka": rs16_panchapanchaka,
     "rs-16-indriya-bhuta": rs16_indriya_bhuta,
     "rs-17-twacha-seven": rs17_twacha_seven,
+    "rs-17-twacha-ladder": rs17_twacha_ladder,
     "rs-18-marma-107": rs18_marma_107,
 }
 
