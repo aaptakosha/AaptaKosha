@@ -4,6 +4,11 @@ Everything in this file is a claim that the notes make **without a verse or a te
 source is thin, or a number that varies by textbook. Everything not listed here is carried from the repository's own
 verse text (the notes' existing bodies and `packages/content/data/samhita/`) with wording unchanged.
 
+**What this file is for:** it is the worklist for the faculty check of these fourteen notes, not a record of what has
+been approved — nothing below is signed off until a faculty member ticks it. **Who acts on it:** the Ayurveda faculty
+reviewer reads each item against the source named, marks it verify, correct or approve, and every `correct` comes back
+to the content owner as one note edit.
+
 Branch: `content/y1-ks2-rich-mcq`. Range: chapters 15–28 of AyUG-KS (Kriya Sharir, second half).
 How to use: work down one chapter at a time. Each line is one thing to confirm. Tick `[x]` when you have checked it,
 and write `no` beside anything you reject — the note can then be corrected against this file.
