@@ -1143,6 +1143,62 @@ def rs10_pramana_flow():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 11 (visual pass)
+def rs11_ashaya_ladder():
+    """The seven आशय in वाग्भट's order, chest to pelvis, with गर्भाशय eighth (note.rs.11 §6)."""
+    s = Svg(800, 660, "आशय-सीढ़ी — वाग्भट का क्रम",
+            "Seven receptacles from blood at the top to urine at the bottom, uterus as the eighth between pitta and pakva.")
+    s.header("आशय-सीढ़ी — वाग्भट का क्रम", "अ. हृ. शा. ३/१०–१२ · सु. शा. ५/८ · ऊपर से नीचे")
+    rows = [("रक्ताशय", "रक्त", "यकृत्-प्लीहा", "red"),
+            ("श्लेष्माशय", "कफ", "वक्ष — फुप्फुस", "green"),
+            ("आमाशय", "आम", "आमाशय", "saffron"),
+            ("पित्ताशय", "पित्त", "ग्रहणी क्षेत्र", "blue"),
+            ("गर्भाशय", "स्त्रियों में अष्टम", "पित्त और पक्व के बीच", "purple"),
+            ("पक्वाशय", "पक्व", "स्थूलान्त्र", "teal"),
+            ("वाताशय", "वायु", "पेल्विक कोलन-गुद", "blue"),
+            ("मूत्राशय", "मूत्र", "बस्ति", "teal")]
+    top, row = 132, 60
+    for i, (name, dose, seat, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        dashed = name == "गर्भाशय"
+        s.rect(60, y, 300, row - 12, fill=c[1], stroke=c[0], sw=2, rx=10,
+               extra='stroke-dasharray="7 5"' if dashed else "")
+        s.text(78, y + 32, name, 24, c[2], bold=True, maxw=270)
+        s.text(372, y + 32, dose, 20, INK, maxw=200)
+        s.text(560, y + 32, seat, 18, MUTED, maxw=210)
+        if i < 7:
+            s.line(210, y + row - 12, 210, y + row - 2, LINE, 3)
+    s.text(400, 626, "सात आशय सबमें, गर्भाशय अष्टमः स्त्रीणाम् — केवल स्त्रियों में", 19, P["purple"][2], bold=True, anchor="middle", maxw=720)
+    return s
+
+
+def rs11_utpatti_map():
+    """Which organ comes from which material (सु. शा. ४/२५-३१), note.rs.11 §8."""
+    s = Svg(800, 580, "उत्पत्ति-चक्र — अङ्ग और उसकी सामग्री",
+            "Eight organs paired with the material Sushruta derives them from: blood, froth, waste, essence.")
+    s.header("उत्पत्ति — कौन किससे", "सु. शा. ४/२५–३१ · युग्म याद रखें, सिद्धान्त नहीं")
+    pairs = [("यकृत्, प्लीहा", "शोणित", "red"),
+             ("फुप्फुस", "शोणित का फेन", "blue"),
+             ("उण्डुक", "शोणित का किट्ट", "saffron"),
+             ("आन्त्र, गुद, बस्ति", "रक्त-श्लेष्म प्रसाद", "teal"),
+             ("जिह्वा", "कफ-शोणित-मांस सार", "green"),
+             ("हृदय", "शोणित-कफ प्रसाद", "purple"),
+             ("वृक्क (२)", "रक्त-मेद प्रसाद", "blue"),
+             ("वृषण (२)", "मांस-अस्र-कफ-मेद प्रसाद", "saffron")]
+    top, row = 130, 50
+    for i, (organ, mat, col) in enumerate(pairs):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 300, row - 10, fill="#fff", stroke=c[0], sw=2, rx=10)
+        s.text(60, y + 29, organ, 21, c[2], bold=True, maxw=270)
+        s.arrow_right(350, 400, y + 20, c[0], 3)
+        s.rect(410, y, 350, row - 10, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(428, y + 29, mat, 19, INK, maxw=320)
+    s.text(400, 556, "एक ही शोणित से तीन भिन्न उत्पत्तियाँ — सार, फेन और किट्ट", 18, MUTED, anchor="middle", maxw=720)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1170,6 +1226,8 @@ FIGS = {
     "rs-10-pramana-measures": rs10_pramana_measures,
     "rs-10-pramana-flow": rs10_pramana_flow,
     "rs-11-ashaya-seven": rs11_ashaya_seven,
+    "rs-11-ashaya-ladder": rs11_ashaya_ladder,
+    "rs-11-utpatti-map": rs11_utpatti_map,
     "rs-12-sira-700": rs12_sira_700,
     "rs-13-dhamani-24": rs13_dhamani_24,
     "rs-14-srotas-13": rs14_srotas_13,
