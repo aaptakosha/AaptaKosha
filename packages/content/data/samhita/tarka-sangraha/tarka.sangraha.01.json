@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "kind": "samhita_chapter",
+  "text_id": "tarka-sangraha",
+  "text_title_hi": "तर्कसंग्रह",
+  "section_id": "pariccheda",
+  "section_title_hi": "परिच्छेद",
+  "completeness": "full",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "sources": [
+    {
+      "name": "Tarka Sangraha (mula), tarka2 transcription — numbering source",
+      "url": "https://sanskritdocuments.org/doc_z_misc_major_works/tarka2.pdf",
+      "role": "sutra text and the sutra numbers displayed in this chapter"
+    },
+    {
+      "name": "Tarka Sangraha (mula) with Dipika",
+      "url": "https://sanskritdocuments.org/doc_z_misc_major_works/tarkasangraha.pdf",
+      "role": "reading reference for the text and the Dipika"
+    }
+  ],
+  "content_id": "tarka.sangraha.01",
+  "chapter_no": 1,
+  "title_hi": "प्रथम परिच्छेद — सप्त पदार्थों का उद्देश (सूत्र १–८)",
+  "title_en": "Tarka Sangraha, Pariccheda 1 (seven padarthas, sutras 1-8)",
+  "editorial_notes": [
+    "Sutra numbers are the tarka2 edition's own numbers (1-70), not a count within this chapter. The transcription runs continuously from 1 to 70 and marks no pariccheda boundaries, so the four-chapter division here is AaptaKosha editorial: chapters follow the source's own order, and each chapter's title states the sutra range it holds.",
+    "The source puts the pramana discussion (sutras 35-54) inside the guna-prakarana, between buddhi (34) and the remaining atma-gunas (55-64). The records are kept in the source's order, so those eight gunas sit in chapter 4, after the pramana chapter, and are not pulled back next to the other gunas.",
+    "Where the corpus splits one edition sutra into two records, the second carries the same number with a 'b' suffix: sutra 34 (buddhi) is split into 34 and 34b. The invocatory verse is unnumbered in this edition and is recorded as 000 with the label 'मङ्गल'.",
+    "The tika in every record is AaptaKosha editorial commentary in Hindi, written for Ayurvedic students; no modern Hindi tika is reproduced.",
+    "All seventy sutras of the tarka2 edition now have a record, plus the edition's unnumbered invocatory verse and the second half of sutra 34 (labelled 34b): 72 records in all."
+  ],
+  "verses": [
+    {
+      "verse_id": "tarka.sangraha.01.000",
+      "label": "मङ्गल",
+      "kind": "verse",
+      "section_hi": "मङ्गल-प्रार्थना",
+      "sanskrit": "निधाय हृदि विश्वेशं विधाय गुरुवन्दनम् । बालानां सुखबोधाय क्रियते तर्कसंग्रहः ॥",
+      "padaccheda_sa": "निधाय · हृदि · विश्वेशम् · विधाय · गुरु-वन्दनम् · बालानाम् · सुख-बोधाय · क्रियते · तर्क-संग्रहः",
+      "anvaya_sa": "विश्वेशं हृदि निधाय, गुरुवन्दनं विधाय, बालानां सुखबोधाय तर्कसंग्रहः क्रियते ।",
+      "shabdartha": [
+        {
+          "pada": "निधाय",
+          "artha_hi": "रखकर, स्थापित करके"
+        },
+        {
+          "pada": "विश्वेशम्",
+          "artha_hi": "जगत् के नियन्ता, ईश्वर"
+        },
+        {
+          "pada": "गुरुवन्दनम्",
+          "artha_hi": "गुरुजनों को नमस्कार"
+        },
+        {
+          "pada": "बालानाम्",
+          "artha_hi": "अल्पज्ञ, नए अध्येताओं के लिए"
+        },
+        {
+          "pada": "सुखबोधाय",
+          "artha_hi": "सहज ज्ञान के लिए"
+        }
+      ],
+      "bhavartha_hi": "ईश्वर को हृदय में रखकर और गुरुजनों को प्रणाम करके, नए अध्येताओं को सहज बोध हो इसलिए तर्कसंग्रह रचा जाता है।",
+      "anuvad_hi": "ईश्वर को हृदय में रखकर और गुरुजनों को प्रणाम करके, नए अध्येताओं को सहज बोध हो इसलिए तर्कसंग्रह रचा जाता है।",
+      "vyakhya_hi": "मङ्गल-श्लोक है, सूत्र नहीं — यह ग्रन्थ का प्रारम्भ-निवेदन है। 'बाल' का अर्थ यहाँ अल्पज्ञ अध्येता है, शिशु नहीं: दीपिका स्वयं कहती है कि ग्रहण-धारण कर सकने वाला ही यहाँ 'बाल' है। 'तर्क' शब्द यहाँ द्रव्य आदि पदार्थों का वाचक है, इसलिए 'तर्कसंग्रह' का अर्थ है पदार्थों का संक्षेप में स्वरूप-कथन — न कि विवाद-विद्या का संग्रह। (यह टीका आप्तकोश की अपनी है, किसी प्राचीन भाष्य का पाठ नहीं।)",
+      "vyakhya_en": "With the Lord placed in the heart and homage paid to the teachers, the Tarka Sangraha is composed for the easy understanding of beginners.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "मङ्गल-श्लोक है, सूत्र नहीं — यह ग्रन्थ का प्रारम्भ-निवेदन है। 'बाल' का अर्थ यहाँ अल्पज्ञ अध्येता है, शिशु नहीं: दीपिका स्वयं कहती है कि ग्रहण-धारण कर सकने वाला ही यहाँ 'बाल' है। 'तर्क' शब्द यहाँ द्रव्य आदि पदार्थों का वाचक है, इसलिए 'तर्कसंग्रह' का अर्थ है पदार्थों का संक्षेप में स्वरूप-कथन — न कि विवाद-विद्या का संग्रह। (यह टीका आप्तकोश की अपनी है, किसी प्राचीन भाष्य का पाठ नहीं।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition — unnumbered invocatory verse; the edition's numbering begins at 1 with the seven padarthas",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.001",
+      "label": "1",
+      "kind": "sutra",
+      "section_hi": "सप्त पदार्थ",
+      "sanskrit": "द्रव्यगुणकर्मसामान्यविशेषसमवायाऽभावाः सप्तपदार्थाः ॥",
+      "padaccheda_sa": "द्रव्य · गुण · कर्म · सामान्य · विशेष · समवाय · अभाव · सप्त-पदार्थाः",
+      "anvaya_sa": "द्रव्यं गुणः कर्म सामान्यं विशेषः समवायोऽभाव इति सप्त पदार्थाः ।",
+      "shabdartha": [
+        {
+          "pada": "द्रव्य",
+          "artha_hi": "गुण-कर्म का आश्रय"
+        },
+        {
+          "pada": "गुण",
+          "artha_hi": "द्रव्य में रहने वाला धर्म"
+        },
+        {
+          "pada": "कर्म",
+          "artha_hi": "गति-रूप क्रिया"
+        },
+        {
+          "pada": "सामान्य",
+          "artha_hi": "अनेक में एक-सा रहने वाला"
+        },
+        {
+          "pada": "विशेष",
+          "artha_hi": "नित्य द्रव्यों को अलग-अलग करने वाला"
+        },
+        {
+          "pada": "समवाय",
+          "artha_hi": "अविनाभावी सम्बन्ध"
+        },
+        {
+          "pada": "अभाव",
+          "artha_hi": "अभाव, न होना"
+        }
+      ],
+      "bhavartha_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय और अभाव — ये सात पदार्थ हैं।",
+      "anuvad_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय और अभाव — ये सात पदार्थ हैं।",
+      "vyakhya_hi": "यही तर्कसंग्रह का उद्देश-सूत्र है: पूरा ग्रन्थ इन सात को परिभाषित करता है। 'सात' का उल्लेख अधिक संख्या के निषेध के लिए है — अन्यथा गणना से ही सात सिद्ध होने पर 'सात' कहना व्यर्थ होता। अभाव को सातवाँ मानना ही न्याय-वैशेषिक को चार्वाक आदि से अलग करता है, और यहीं से चरक के छह पदार्थों (अभाव-रहित) से भेद बनता है। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Substance, quality, action, generality, particularity, inherence and absence: these are the seven categories.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "यही तर्कसंग्रह का उद्देश-सूत्र है: पूरा ग्रन्थ इन सात को परिभाषित करता है। 'सात' का उल्लेख अधिक संख्या के निषेध के लिए है — अन्यथा गणना से ही सात सिद्ध होने पर 'सात' कहना व्यर्थ होता। अभाव को सातवाँ मानना ही न्याय-वैशेषिक को चार्वाक आदि से अलग करता है, और यहीं से चरक के छह पदार्थों (अभाव-रहित) से भेद बनता है। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 1",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.002",
+      "label": "2",
+      "kind": "sutra",
+      "section_hi": "द्रव्य के भेद",
+      "sanskrit": "तत्र द्रव्याणि पृथिव्यप्तेजोवाय्वाकाशकालदिगात्ममनांसि नवैव ॥",
+      "padaccheda_sa": "तत्र · द्रव्याणि · पृथिवी · अप् · तेजस् · वायु · आकाश · काल · दिक् · आत्मन् · मनांसि · नव · एव",
+      "anvaya_sa": "तत्र द्रव्याणि पृथिवी, अप्, तेजस्, वायु, आकाशः, कालः, दिक्, आत्मा, मनः इति नव एव ।",
+      "shabdartha": [
+        {
+          "pada": "तत्र",
+          "artha_hi": "उन सात में से"
+        },
+        {
+          "pada": "नव एव",
+          "artha_hi": "केवल नौ ही"
+        }
+      ],
+      "bhavartha_hi": "उन सात पदार्थों में द्रव्य नौ ही हैं — पृथिवी, जल, तेज, वायु, आकाश, काल, दिक्, आत्मा और मन।",
+      "anuvad_hi": "उन सात पदार्थों में द्रव्य नौ ही हैं — पृथिवी, जल, तेज, वायु, आकाश, काल, दिक्, आत्मा और मन।",
+      "vyakhya_hi": "यह सूची आयुर्वेद के नव द्रव्य से अक्षरशः मिलती है, और यही अध्याय 4 (गुण) का आधार है। 'एव' का अर्थ है केवल — अर्थात् दसवें द्रव्य का निषेध। यहीं तमस् का प्रश्न उठता है: दीपिका-परम्परा में तमस् को दशम द्रव्य मानने का पक्ष भी चर्चा में आता है, पर मूल सूत्र 'नव एव' कहता है। आयुर्वेद में तमस् को दशम द्रव्य कहने की परम्परा इसी तनाव पर टिकी है। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Among the seven, the substances are nine: earth, water, fire, air, ether, time, direction, self and mind.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "यह सूची आयुर्वेद के नव द्रव्य से अक्षरशः मिलती है, और यही अध्याय 4 (गुण) का आधार है। 'एव' का अर्थ है केवल — अर्थात् दसवें द्रव्य का निषेध। यहीं तमस् का प्रश्न उठता है: दीपिका-परम्परा में तमस् को दशम द्रव्य मानने का पक्ष भी चर्चा में आता है, पर मूल सूत्र 'नव एव' कहता है। आयुर्वेद में तमस् को दशम द्रव्य कहने की परम्परा इसी तनाव पर टिकी है। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 2",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.003",
+      "label": "3",
+      "kind": "sutra",
+      "section_hi": "गुणों की गणना",
+      "sanskrit": "रूप-रस-गन्ध-स्पर्श-संख्या-परिमाण-पृथक्त्व-संयोग-विभाग-परत्व-अपरत्व-गुरुत्व-द्रवत्व-स्नेह-शब्द-बुद्धि-सुख-दुःख-इच्छा-द्वेष-प्रयत्न-धर्म-अधर्म-संस्काराः चतुर्विंशतिर्गुणाः ॥",
+      "padaccheda_sa": "रूप · रस · गन्ध · स्पर्श · संख्या · परिमाण · पृथक्त्व · संयोग · विभाग · परत्व · अपरत्व · गुरुत्व · द्रवत्व · स्नेह · शब्द · बुद्धि · सुख · दुःख · इच्छा · द्वेष · प्रयत्न · धर्म · अधर्म · संस्काराः · चतुर्विंशतिः · गुणाः",
+      "anvaya_sa": "रूपं, रसः, गन्धः, स्पर्शः, संख्या, परिमाणम्, पृथक्त्वम्, संयोगः, विभागः, परत्वम्, अपरत्वम्, गुरुत्वम्, द्रवत्वम्, स्नेहः, शब्दः, बुद्धिः, सुखम्, दुःखम्, इच्छा, द्वेषः, प्रयत्नः, धर्मः, अधर्मः, संस्कारः इति चतुर्विंशतिः गुणाः ।",
+      "shabdartha": [
+        {
+          "pada": "चतुर्विंशतिः",
+          "artha_hi": "चौबीस"
+        },
+        {
+          "pada": "संस्कारः",
+          "artha_hi": "वेग, भावना — मन और पदार्थ में पुनः-प्रवृत्ति का हेतु"
+        },
+        {
+          "pada": "धर्म/अधर्म",
+          "artha_hi": "शुभ-अशुभ संस्कार जो सुख-दुःख के हेतु हैं"
+        }
+      ],
+      "bhavartha_hi": "रूप, रस, गन्ध, स्पर्श, संख्या, परिमाण, पृथक्त्व, संयोग, विभाग, परत्व, अपरत्व, गुरुत्व, द्रवत्व, स्नेह, शब्द, बुद्धि, सुख, दुःख, इच्छा, द्वेष, प्रयत्न, धर्म, अधर्म और संस्कार — ये चौबीस गुण हैं।",
+      "anuvad_hi": "रूप, रस, गन्ध, स्पर्श, संख्या, परिमाण, पृथक्त्व, संयोग, विभाग, परत्व, अपरत्व, गुरुत्व, द्रवत्व, स्नेह, शब्द, बुद्धि, सुख, दुःख, इच्छा, द्वेष, प्रयत्न, धर्म, अधर्म और संस्कार — ये चौबीस गुण हैं।",
+      "vyakhya_hi": "यह सूची वैशेषिक-दर्शन की प्रसिद्ध चौबीस-गुण सूची है, और इसी से आयुर्वेद की ४१-गुण योजना का सम्बन्ध समझा जाता है: आयुर्वेद ने इसमें गुरु-लघु आदि बीस प्रयोग-गुण और परादि दस जोड़े। ध्यान दें कि इस सूची में **वेग अलग गुण नहीं** है — वह संस्कार में अन्तर्भूत है, और **धर्म-अधर्म** दो स्वतन्त्र गुण हैं। कई आधुनिक पाठ्यपुस्तकें वेग को चौबीस में गिनकर धर्म-अधर्म छोड़ देती हैं; मूल सूत्र यहाँ धर्म-अधर्म को गिनाता है। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Form, taste, smell, touch, number, measure, separateness, conjunction, disjunction, remoteness, nearness, heaviness, fluidity, viscidity, sound, cognition, pleasure, pain, desire, aversion, effort, merit, demerit and impression: these are the twenty-four qualities.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "यह सूची वैशेषिक-दर्शन की प्रसिद्ध चौबीस-गुण सूची है, और इसी से आयुर्वेद की ४१-गुण योजना का सम्बन्ध समझा जाता है: आयुर्वेद ने इसमें गुरु-लघु आदि बीस प्रयोग-गुण और परादि दस जोड़े। ध्यान दें कि इस सूची में **वेग अलग गुण नहीं** है — वह संस्कार में अन्तर्भूत है, और **धर्म-अधर्म** दो स्वतन्त्र गुण हैं। कई आधुनिक पाठ्यपुस्तकें वेग को चौबीस में गिनकर धर्म-अधर्म छोड़ देती हैं; मूल सूत्र यहाँ धर्म-अधर्म को गिनाता है। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 3",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.004",
+      "label": "4",
+      "kind": "sutra",
+      "section_hi": "कर्म के भेद",
+      "sanskrit": "उत्क्षेपणापक्षेपणाकुञ्चनप्रसारणगमनानि पञ्च कर्माणि ॥",
+      "padaccheda_sa": "उत्क्षेपण · अपक्षेपण · आकुञ्चन · प्रसारण · गमनानि · पञ्च · कर्माणि",
+      "anvaya_sa": "उत्क्षेपणम्, अपक्षेपणम्, आकुञ्चनम्, प्रसारणम्, गमनम् इति पञ्च कर्माणि ।",
+      "shabdartha": [
+        {
+          "pada": "उत्क्षेपण",
+          "artha_hi": "ऊपर फेंकना"
+        },
+        {
+          "pada": "अपक्षेपण",
+          "artha_hi": "नीचे गिराना"
+        },
+        {
+          "pada": "आकुञ्चन",
+          "artha_hi": "सिकोड़ना"
+        },
+        {
+          "pada": "प्रसारण",
+          "artha_hi": "फैलाना"
+        },
+        {
+          "pada": "गमन",
+          "artha_hi": "चलना — भ्रमण आदि इसी में"
+        }
+      ],
+      "bhavartha_hi": "ऊपर फेंकना, नीचे गिराना, सिकोड़ना, फैलाना और चलना — ये पाँच कर्म हैं।",
+      "anuvad_hi": "ऊपर फेंकना, नीचे गिराना, सिकोड़ना, फैलाना और चलना — ये पाँच कर्म हैं।",
+      "vyakhya_hi": "कर्म यहाँ गुण से भिन्न पदार्थ है: गुण निश्चेष्ट है, कर्म चेष्टा-रूप। भ्रमण, नर्तन आदि सब 'गमन' में अन्तर्भूत हैं, इसलिए पाँच से अधिक कर्म नहीं माने जाते — यही दीपिका का समाधान है और यही आयुर्वेद के पञ्चविध कर्म (वमन आदि) से भेद करना चाहिए: वहाँ कर्म का अर्थ चिकित्सीय क्रिया है, यहाँ दार्शनिक गति। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Throwing up, throwing down, contracting, expanding and going: these are the five actions.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "कर्म यहाँ गुण से भिन्न पदार्थ है: गुण निश्चेष्ट है, कर्म चेष्टा-रूप। भ्रमण, नर्तन आदि सब 'गमन' में अन्तर्भूत हैं, इसलिए पाँच से अधिक कर्म नहीं माने जाते — यही दीपिका का समाधान है और यही आयुर्वेद के पञ्चविध कर्म (वमन आदि) से भेद करना चाहिए: वहाँ कर्म का अर्थ चिकित्सीय क्रिया है, यहाँ दार्शनिक गति। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 4",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.005",
+      "label": "5",
+      "kind": "sutra",
+      "section_hi": "सामान्य",
+      "sanskrit": "परमपरं चेति द्विविधं सामान्यम् ॥",
+      "padaccheda_sa": "परम् · अपरम् · च · इति · द्विविधम् · सामान्यम्",
+      "anvaya_sa": "परं, अपरम् इति द्विविधं सामान्यम् ।",
+      "shabdartha": [
+        {
+          "pada": "परम्",
+          "artha_hi": "व्यापक — अधिक देश में रहने वाला (जैसे द्रव्यत्व)"
+        },
+        {
+          "pada": "अपरम्",
+          "artha_hi": "अल्पदेशवृत्ति — सीमित देश में रहने वाला (जैसे घटत्व)"
+        }
+      ],
+      "bhavartha_hi": "सामान्य दो प्रकार का है — पर (व्यापक) और अपर (सीमित)।",
+      "anuvad_hi": "सामान्य दो प्रकार का है — पर (व्यापक) और अपर (सीमित)।",
+      "vyakhya_hi": "सामान्य वह है जो अनेक में एक-सा रहता है — 'गोत्व' सब गायों में। आयुर्वेद में इसी को 'सामान्य' कहकर वृद्धि का कारण माना गया (च. सू. १/४४), पर वहाँ सामान्य का अर्थ समान गुण वाला द्रव्य है, यहाँ जाति। एक ही शब्द, दो स्तर — दोनों को मिलाना भूल है। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Generality is twofold: the higher, which extends widely, and the lower, which is limited in extent.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "सामान्य वह है जो अनेक में एक-सा रहता है — 'गोत्व' सब गायों में। आयुर्वेद में इसी को 'सामान्य' कहकर वृद्धि का कारण माना गया (च. सू. १/४४), पर वहाँ सामान्य का अर्थ समान गुण वाला द्रव्य है, यहाँ जाति। एक ही शब्द, दो स्तर — दोनों को मिलाना भूल है। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 5",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.006",
+      "label": "6",
+      "kind": "sutra",
+      "section_hi": "विशेष",
+      "sanskrit": "नित्यद्रव्यवृत्तयो विशेषास्त्वनन्ता एव ॥",
+      "padaccheda_sa": "नित्य-द्रव्य-वृत्तयः · विशेषाः · तु · अनन्ताः · एव",
+      "anvaya_sa": "नित्यद्रव्यवृत्तयः विशेषाः तु अनन्ताः एव ।",
+      "shabdartha": [
+        {
+          "pada": "नित्यद्रव्य",
+          "artha_hi": "पृथिवी आदि चार के परमाणु, और आकाश आदि पाँच — ये नित्य द्रव्य"
+        },
+        {
+          "pada": "अनन्ताः",
+          "artha_hi": "असंख्य"
+        }
+      ],
+      "bhavartha_hi": "नित्य द्रव्यों में रहने वाले विशेष अनन्त हैं।",
+      "anuvad_hi": "नित्य द्रव्यों में रहने वाले विशेष अनन्त हैं।",
+      "vyakhya_hi": "विशेष वह है जो नित्य द्रव्यों को एक-दूसरे से अलग पहचान देता है — दो परमाणु समान दिखें पर भिन्न हैं, यह विशेष के कारण। यह अवधारणा आयुर्वेद में कम आती है, पर पदार्थ-विज्ञान में इसके बिना अणु-वाद खड़ा नहीं होता। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "The particulars, which inhere in eternal substances, are infinite in number.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "विशेष वह है जो नित्य द्रव्यों को एक-दूसरे से अलग पहचान देता है — दो परमाणु समान दिखें पर भिन्न हैं, यह विशेष के कारण। यह अवधारणा आयुर्वेद में कम आती है, पर पदार्थ-विज्ञान में इसके बिना अणु-वाद खड़ा नहीं होता। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 6",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.007",
+      "label": "7",
+      "kind": "sutra",
+      "section_hi": "समवाय",
+      "sanskrit": "समवायस्त्वेक एव ॥",
+      "padaccheda_sa": "समवायः · तु · एकः · एव",
+      "anvaya_sa": "समवायः तु एकः एव ।",
+      "shabdartha": [
+        {
+          "pada": "एक एव",
+          "artha_hi": "केवल एक ही — उसके भेद नहीं"
+        }
+      ],
+      "bhavartha_hi": "समवाय एक ही है, उसके भेद नहीं होते।",
+      "anuvad_hi": "समवाय एक ही है, उसके भेद नहीं होते।",
+      "vyakhya_hi": "समवाय वह सम्बन्ध है जो टूट नहीं सकता — गुण अपने द्रव्य में, अंश अपने अंशी में, इसी से जुड़े रहते हैं। यह 'एक' इस अर्थ में है कि सम्बन्ध का स्वरूप एक ही है, चाहे वह किन्हीं दो में हो; चरक में समवाय छठा पदार्थ है और वहीं से द्रव्य-गुण का सम्बन्ध समझा जाता है (च. सू. १/५१)। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Inherence is one only; it has no varieties.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "समवाय वह सम्बन्ध है जो टूट नहीं सकता — गुण अपने द्रव्य में, अंश अपने अंशी में, इसी से जुड़े रहते हैं। यह 'एक' इस अर्थ में है कि सम्बन्ध का स्वरूप एक ही है, चाहे वह किन्हीं दो में हो; चरक में समवाय छठा पदार्थ है और वहीं से द्रव्य-गुण का सम्बन्ध समझा जाता है (च. सू. १/५१)। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 7",
+      "tier": "important"
+    },
+    {
+      "verse_id": "tarka.sangraha.01.008",
+      "label": "8",
+      "kind": "sutra",
+      "section_hi": "अभाव",
+      "sanskrit": "अभावश्चतुर्विधः — प्रागभावः, प्रध्वंसाभावः, अत्यन्ताभावः, अन्योन्याभावश्चेति ॥",
+      "padaccheda_sa": "अभावः · चतुर्विधः · प्रागभावः · प्रध्वंसाभावः · अत्यन्ताभावः · अन्योन्याभावः · च · इति",
+      "anvaya_sa": "अभावः चतुर्विधः — प्रागभावः, प्रध्वंसाभावः, अत्यन्ताभावः, अन्योन्याभावः इति ।",
+      "shabdartha": [
+        {
+          "pada": "प्रागभाव",
+          "artha_hi": "उत्पत्ति से पहले का अभाव (घट बनने से पहले घट का न होना)"
+        },
+        {
+          "pada": "प्रध्वंसाभाव",
+          "artha_hi": "नष्ट होने के बाद का अभाव"
+        },
+        {
+          "pada": "अत्यन्ताभाव",
+          "artha_hi": "कभी न होने वाला अभाव (आकाश में रूप नहीं)"
+        },
+        {
+          "pada": "अन्योन्याभाव",
+          "artha_hi": "परस्पर अभाव — घट घट नहीं, घट पट नहीं"
+        }
+      ],
+      "bhavartha_hi": "अभाव चार प्रकार का है — प्रागभाव, प्रध्वंसाभाव, अत्यन्ताभाव और अन्योन्याभाव।",
+      "anuvad_hi": "अभाव चार प्रकार का है — प्रागभाव, प्रध्वंसाभाव, अत्यन्ताभाव और अन्योन्याभाव।",
+      "vyakhya_hi": "अभाव को सातवाँ पदार्थ मानना ही न्याय-वैशेषिक की पहचान है; चरक ने अभाव को पदार्थ के रूप में नहीं गिना, इसीलिए उनके छह पदार्थ हैं। चिकित्सा में अभाव का व्यावहारिक रूप 'अभाव-सापेक्ष' निर्णय है — रोग का अभाव, बल का अभाव — पर उसे पदार्थ मानने से चरक बचते हैं। (आप्तकोश सम्पादकीय टीका।)",
+      "vyakhya_en": "Absence is fourfold: absence-before-origin, absence-after-destruction, absolute absence, and mutual absence.",
+      "tika": [
+        {
+          "commentary_id": "aaptakosha.editorial",
+          "label_hi": "आप्तकोश सम्पादकीय टीका",
+          "author": "AaptaKosha editorial",
+          "edition": "AaptaKosha, 2026 (original to this project)",
+          "text_hi": "अभाव को सातवाँ पदार्थ मानना ही न्याय-वैशेषिक की पहचान है; चरक ने अभाव को पदार्थ के रूप में नहीं गिना, इसीलिए उनके छह पदार्थ हैं। चिकित्सा में अभाव का व्यावहारिक रूप 'अभाव-सापेक्ष' निर्णय है — रोग का अभाव, बल का अभाव — पर उसे पदार्थ मानने से चरक बचते हैं। (आप्तकोश सम्पादकीय टीका।)"
+        }
+      ],
+      "source_locator": "Tarka Sangraha, tarka2 edition (sanskritdocuments), sutra 8",
+      "tier": "important"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "tarka.sangraha.01.unit-01",
+      "title_hi": "मङ्गल और सप्त पदार्थों का उद्देश",
+      "summary_hi": "मङ्गल-श्लोक के बाद ग्रन्थ सात पदार्थों की सूचना देता है और द्रव्य के नौ भेद गिनाता है — यही आगे की सारी परिभाषाओं का आधार है।",
+      "range": "मङ्गल, 1-8",
+      "verse_ids": [
+        "tarka.sangraha.01.000",
+        "tarka.sangraha.01.001",
+        "tarka.sangraha.01.002",
+        "tarka.sangraha.01.003",
+        "tarka.sangraha.01.004",
+        "tarka.sangraha.01.005",
+        "tarka.sangraha.01.006",
+        "tarka.sangraha.01.007",
+        "tarka.sangraha.01.008"
+      ]
+    }
+  ]
+}

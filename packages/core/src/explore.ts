@@ -141,6 +141,138 @@ export function chapterResources(node: CurriculumNode, entry: (id: string) => Re
   };
 }
 
+
+// ---------------------------------------------------------- Unit overview
+
+/** A condensed unit overview extracted from a study note's own text (Read tab). */
+export type UnitOverview = {
+  /** "At a glance" / "In one look" lines, condensed. */
+  summary: string[];
+  /** Learning objectives, when the note lists them. */
+  objectives: string[];
+  /** Key Sanskrit terms with their gloss, when the note lists them. */
+  terms: string[];
+};
+
+const cleanOverviewLine = (line: string): string =>
+  line
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "") // images
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") // links keep their text
+    .replace(/\*\*([^*]+)\*\*/g, "$1")
+    .replace(/==(.+?)==/g, "$1")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/^\s*(?:[-*+]|\d+[.)])\s+/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+type OverviewSection = { heading: string; lines: string[] };
+
+function overviewSections(bodyMd: string): OverviewSection[] {
+  const sections: OverviewSection[] = [{ heading: "", lines: [] }];
+  for (const line of bodyMd.split("\n")) {
+    // Level-2 heading by line scan (not a regex): starts with "## " or "##\t".
+    // A plain prefix check cannot backtrack on runs of spaces after "##".
+    const isH2 = line.startsWith("## ") || line.startsWith("##\t");
+    if (isH2) sections.push({ heading: line.slice(3).trim(), lines: [] });
+    else (sections[sections.length - 1] as OverviewSection).lines.push(line.endsWith("\r") ? line.slice(0, -1) : line);
+  }
+  return sections;
+}
+
+/** Lines of a [!KEY] box (or 🔑 KEY emoji box) inside a section, cleaned. */
+function keyBoxLines(lines: string[]): string[] {
+  const out: string[] = [];
+  let inKey = false;
+  for (const line of lines) {
+    if (/^>\s*\[!KEY\](\s|$)/i.test(line) || /^>\s*🔑\s*\*\*KEY\*\*/.test(line)) { inKey = true; continue; }
+    if (inKey) {
+      if (!line.startsWith(">")) break;
+      const text = cleanOverviewLine(line.replace(/^>\s?/, ""));
+      if (text) out.push(text);
+      if (out.length >= 6) break;
+    }
+  }
+  return out;
+}
+
+/** Plain prose paragraphs of a section (quote/callout/table/image lines excluded). */
+function proseLines(lines: string[], max: number, maxChars: number): string[] {
+  const out: string[] = [];
+  let chars = 0;
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line || line.startsWith(">") || line.startsWith("#") || line.startsWith("|") || line.startsWith("!") || line.startsWith("```") || line === "---") continue;
+    if (/^\*\*(NCISM subject|Professional year|Paper|NCISM topic|Syllabus unit|Teaching allocation|Term|PYQ|Exam pattern)\b/.test(line)) continue;
+    const text = cleanOverviewLine(line);
+    if (!text) continue;
+    out.push(text);
+    chars += text.length;
+    if (out.length >= max || chars >= maxChars) break;
+  }
+  return out;
+}
+
+function bulletLines(lines: string[], max: number): string[] {
+  const out: string[] = [];
+  for (const raw of lines) {
+    if (!/^\s*(?:[-*+]|\d+[.)])\s+/.test(raw)) continue;
+    const text = cleanOverviewLine(raw);
+    if (text) out.push(text);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+function termLines(lines: string[], max: number): string[] {
+  const out: string[] = [];
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (!line.startsWith("|")) continue;
+    const cells = line.split("|").slice(1, -1).map((c) => cleanOverviewLine(c));
+    if (cells.length < 2 || cells.every((c) => !c || /^-+$/.test(c))) continue;
+    const head = cells[0] ?? "";
+    if (/^term$/i.test(head) || /^sanskrit/i.test(head)) continue; // table header row
+    const rest = cells.slice(1).filter(Boolean).join(" — ");
+    out.push(rest ? `${head} — ${rest}` : head);
+    if (out.length >= max) break;
+  }
+  return out.length ? out : bulletLines(lines, max);
+}
+
+/**
+ * Condense a study note into a unit overview for the chapter Read tab: the note's own
+ * "At a glance"/KEY lines, its learning objectives and its key terms, each capped.
+ * Derived only from the note text — nothing is invented; a note without those sections
+ * yields whatever prose it does have, and a note with none yields undefined.
+ */
+export function unitOverview(bodyMd: string | undefined): UnitOverview | undefined {
+  if (!bodyMd) return undefined;
+  const sections = overviewSections(bodyMd);
+  const find = (re: RegExp) => sections.find((s) => re.test(s.heading));
+
+  const glance = find(/at a glance|in one look/i);
+  let summary = glance ? keyBoxLines(glance.lines) : [];
+  if (!summary.length && glance) summary = proseLines(glance.lines, 6, 900);
+  if (!summary.length) {
+    // No glance section: fall back to the note's opening prose (before its first heading).
+    summary = proseLines(sections[0]?.lines ?? [], 4, 700);
+  }
+  if (!summary.length) {
+    const first = sections.find((s) => s.heading && !/learning objectives/i.test(s.heading));
+    if (first) summary = proseLines(first.lines, 4, 700);
+  }
+
+  const objSection = find(/learning objectives/i);
+  const objectives = objSection ? bulletLines(objSection.lines, 8) : [];
+  if (!objectives.length && objSection) objectives.push(...proseLines(objSection.lines, 3, 400));
+
+  const termSection = find(/key sanskrit terms|sanskrit terms/i);
+  const terms = termSection ? termLines(termSection.lines, 10) : [];
+
+  if (!summary.length && !objectives.length && !terms.length) return undefined;
+  return { summary, objectives, terms };
+}
+
 /** Find a node anywhere in a subject by id. */
 export function findNode(nodes: readonly CurriculumNode[], nodeId: string): CurriculumNode | undefined {
   for (const n of nodes) {

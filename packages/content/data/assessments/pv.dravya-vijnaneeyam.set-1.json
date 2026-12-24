@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "content_id": "pv.dravya-vijnaneeyam.set-1",
+ "kind": "assessment",
+ "title_hi": "पदार्थ विज्ञानम् — अध्याय 3 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-PV",
+ "chapter_ref": "note.padartha-vijnanam.03-dravya-vijnaneeyam",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "curriculum_refs": [
+  "AyUG-PV"
+ ],
+ "questions": [
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q01",
+   "prompt_hi": "च. सू. १/५१ defines द्रव्य as",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "That which can be seen and touched, so that a substance is what the senses report"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "That in which कर्म and गुण rest and which is the समवायि कारण"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "That which moves by itself, since action is what marks a substance off from a quality"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "That which is made of the five भूत, so that every substance is material"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "यत्राश्रिताः कर्मगुणाः कारणं समवायि यत् तद्द्रव्यम्, so the definition is about support and inherent causation, not about solidity."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q02",
+   "prompt_hi": "In the second half of the same sutra, गुण is described as",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "समवायी and निश्चेष्ट"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "संयोगी and सचेष्ट"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "असमवायी and निश्चेष्ट"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "विभु and चेतन"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "The quality inheres but does not act, which is why only द्रव्य acts, and acts through its गुण."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q03",
+   "prompt_hi": "Which set of nine द्रव्य does the syllabus name?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पृथिवी, जल, तेजस्, वायु, आकाश, तन्मात्रा, मनस्, बुद्धि, अहंकार"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पृथिवी, जल, तेजस्, वायु, आकाश, प्राण, ओजस्, रस, रक्त"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय, काल, दिक्, मनस्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "पृथिवी, जल, तेजस्, वायु, आकाश, काल, दिक्, आत्मन्, मनस्"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "Five महाभूत and four that are not material, and the chapter treats तमस् as a tenth beyond the syllabus list."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q04",
+   "prompt_hi": "Why are काल and दिक् counted as द्रव्य?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Because they are made of आकाश, which is itself a substance and lends them its extension"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Because the schools agree on them, and a category no school disputes must be admitted"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Because action cannot be defined without the when and the where of it"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Because they are perceived by the eye, as every substance is perceived by some sense"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "The derivation of द्रव्य gives extension and holding together, not solidity, so what supports the definition of an action qualifies."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q05",
+   "prompt_hi": "Which महाभूत has a विशेष गुण that no other element shares?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "तेजस्, whose विशेष गुण is रूप, which no other element shares"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वायु, whose विशेष गुण is स्पर्श, which belongs to it alone"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "आकाश, whose विशेष गुण is शब्द, and शब्द is heard only in it"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "पृथिवी, whose विशेष गुण is गन्ध alone, and so the one element a single sense can identify"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "गन्ध is exclusive to पृथिवी, while शब्द, स्पर्श and रूप each belong to more than one element, which is why they cannot be used to identify an element on their own."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q06",
+   "prompt_hi": "तेजस् is described as the element of",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Room and porosity, since it makes space for whatever it heats"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Transformation, since it burns, ripens, splits and colours, and is known by what it does"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Cohesion and support, since it holds a thing together while it ripens"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Movement and dryness, since it drives what it touches to change"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "And its विशेष गुण, रूप, is shared, so its identity is carried by what it does rather than by what it alone possesses."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q07",
+   "prompt_hi": "वायु is the element of movement and dryness. Which pair of actions does the chapter give as its signature?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "प्रकाश and दहन, the marks of तेजस्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मार्दव and शौषिर्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "विचारण and विरूक्षण"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "संशोषण and स्तम्भन"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "Setting things moving and drying them out, with स्पर्श as its विशेष गुण although स्पर्श is not exclusive to it."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q08",
+   "prompt_hi": "आकाश is the only महाभूत whose रस is",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अव्यक्त, since आकाश has no manifest taste of its own"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मधुर, since आकाश takes the taste of whatever it holds"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कषाय, since आकाश is astringent by its own nature"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "लवण, since आकाश is the vehicle of the saline waters"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "Its actions are मार्दव, शौषिर्य and लाघव, and it is identified by room and porosity rather than by a taste a patient could report."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q09",
+   "prompt_hi": "According to च. सू. १/४६, ज्ञान arises from the सन्निकर्ष of",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "इन्द्रिय, अर्थ, सत्त्व and आत्मन्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मनस् and बुद्धि alone, since knowing is a mental event"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "शरीर, इन्द्रिय and प्राण, the three that keep a body alive"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "द्रव्य, गुण, कर्म and समवाय, the four that make up a thing"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "Which is why आत्मन् is not a bystander in perception and why a defect in सत्त्व disturbs knowing as surely as a defect in the sense organ."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q10",
+   "prompt_hi": "मनस् is described in च. सू. ८/४ as",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "The same as आत्मन्, since both are said to be अतीन्द्रिय and both all-pervading"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अतीन्द्रिय, also called सत्त्व and चेतस्, and what sets the senses to work"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "A महाभूत with its own विशेष गुण, since it is counted among the nine द्रव्य of the syllabus"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "The store of memory alone, since remembering is the only function the texts assign to it"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "It is not reached by the senses, it carries the same names as सत्त्व in the आयु definition, and it is what turns the senses on their objects."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q11",
+   "prompt_hi": "Which of these is not one of the six accounts of creation the syllabus names for this topic?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "तैत्तिरीयोपनिषद्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "शङ्कराचार्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "बौद्ध, who make the particular alone real and the universal a construction"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सांख्य-योग"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "The six are तैत्तिरीयोपनिषद्, न्याय-वैशेषिक, सांख्य-योग, शङ्कराचार्य, चरक and सुश्रुत, and they disagree, so each is stated separately rather than harmonised."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q12",
+   "prompt_hi": "तमस् is treated in this chapter as",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "A गुण of पृथिवी, since darkness is said to reside in the earth"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "A synonym for आकाश, since both are said to be without parts"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "A kind of मनस्, since both are said to be रजस्-dominated"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "A tenth द्रव्य, beyond the nine the syllabus names, added by some accounts and not by others"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "The syllabus list stops at nine, and the chapter records तमस् as the addition some accounts make, with its status stated rather than assumed."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q13",
+   "prompt_hi": "Everything material is पाञ्चभौतिक. How does the chapter divide it?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Into स्थूल and सूक्ष्म, by whether the senses can reach it"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Into भाव and अभाव"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Into द्रव्य and गुण"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Into चेतनावत् and अचेतन"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "च. सू. २६ gives the division by whether the thing carries consciousness, and a drug and a body can fall on either side of it."
+  },
+  {
+   "question_id": "pv.dravya-vijnaneeyam.set-1.q14",
+   "prompt_hi": "Which द्रव्य of the nine is grasped by inference and not by the senses?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पृथिवी"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मनस्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "वायु"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "जल"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.03-dravya-vijnaneeyam"
+   ],
+   "points": 1,
+   "explanation_hi": "मनस् is अतीन्द्रिय, which is why its disorders are read from conduct and speech rather than seen directly."
+  }
+ ]
+}

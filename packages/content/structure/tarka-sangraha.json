@@ -1,0 +1,158 @@
+{
+  "text_id": "tarka-sangraha",
+  "order": 9,
+  "title": {
+    "sa": "तर्कसंग्रह",
+    "en": "Tarka Sangraha"
+  },
+  "tagline": {
+    "en": "Nyaya-Vaisheshika padartha primer",
+    "hi": "न्याय-वैशेषिक पदार्थों का प्रवेश-ग्रन्थ"
+  },
+  "review_status": "ai_drafted",
+  "intro": {
+    "lineage": [
+      {
+        "sa": "गौतम",
+        "en": "Gautama",
+        "role": {
+          "en": "root of Nyaya",
+          "hi": "न्याय के मूलकार"
+        }
+      },
+      {
+        "sa": "कणाद",
+        "en": "Kanada",
+        "role": {
+          "en": "root of Vaisheshika",
+          "hi": "वैशेषिक के मूलकार"
+        }
+      },
+      {
+        "sa": "अन्नम्भट्ट",
+        "en": "Annambhatta",
+        "role": {
+          "en": "author of the Tarka Sangraha and of its Dipika",
+          "hi": "तर्कसंग्रह और उसकी दीपिका के रचयिता"
+        }
+      }
+    ],
+    "period": {
+      "en": "Second half of the 17th century CE. The dating rests on the Bombay Sanskrit Series edition (Athalye, 1918); treat any precise year as unverified.",
+      "hi": "१७वीं शताब्दी का उत्तरार्ध। काल-निर्णय बॉम्बे संस्कृत सीरीज़ के संस्करण (अथले, १९१८) पर टिका है; कोई निश्चित वर्ष अप्रमाणित मानें।"
+    },
+    "structure": {
+      "en": "4 paricchedas, 70 sutras plus the invocation: 1–8 padarthas, dravyas, gunas, karmas, abhava · 9–34 dravya-lakshana and the guna-prakarana · 35–54 the pramanas · 55–70 the atma-gunas to the close. The source marks no boundaries, so the four cuts are ours.",
+      "hi": "४ परिच्छेद, ७० सूत्र और मङ्गल-श्लोक: १–८ पदार्थ, द्रव्य, गुण, कर्म, अभाव · ९–३४ द्रव्य-लक्षण और गुण-प्रकरण · ३५–५४ प्रमाण · ५५–७० आत्म-गुण से समापन तक। स्रोत में परिच्छेद-सीमाएँ अङ्कित नहीं, ये चार विभाजन हमारे हैं।"
+    },
+    "importance": {
+      "en": "The shortest complete statement of the Nyaya-Vaisheshika padartha analysis, and the ground the Charaka padarthas rest on: his six are this list minus abhava, and his forty-one gunas grow out of these twenty-four.",
+      "hi": "न्याय-वैशेषिक पदार्थ-विश्लेषण का सबसे छोटा पूर्ण कथन, और वही भूमि जिस पर चरक के पदार्थ टिके हैं: उनके छह इस सूची में से अभाव हटाकर बने, और उनके इकतालीस गुण इन चौबीस से बढ़े।"
+    },
+    "commentaries": [
+      {
+        "name": {
+          "sa": "तर्कसंग्रहदीपिका",
+          "en": "Tarka-sangraha-dipika"
+        },
+        "author": {
+          "en": "Annambhatta",
+          "hi": "अन्नम्भट्ट"
+        },
+        "period": {
+          "en": "17th c. (by the author himself)",
+          "hi": "१७वीं शती (रचयिता स्वयं)"
+        }
+      },
+      {
+        "name": {
+          "sa": "न्यायबोधिनी",
+          "en": "Nyaya-bodhini"
+        },
+        "author": {
+          "en": "Govardhana Misra",
+          "hi": "गोवर्धन मिश्र"
+        },
+        "period": {
+          "en": "16th c. (latter half)",
+          "hi": "१६वीं शती (उत्तरार्ध)"
+        }
+      }
+    ],
+    "exam_points": [
+      {
+        "en": "Seven padarthas against Charaka's six — abhava is the difference (Paper I, Topic 2).",
+        "hi": "सात पदार्थ और चरक के छह — अन्तर अभाव का (पेपर I, विषय २)।"
+      },
+      {
+        "en": "Samavaya against samyoga, with the ayutasiddha test (Tarka Sangraha 68).",
+        "hi": "समवाय और संयोग, अयुतसिद्ध परीक्षा सहित (तर्कसंग्रह ६८)।"
+      },
+      {
+        "en": "Twenty-four gunas in their families, and Charaka's forty-one (Topic 4).",
+        "hi": "चौबीस गुण उनके वर्गों में, और चरक के इकतालीस (विषय ४)।"
+      },
+      {
+        "en": "Four pramanas and each darshana's count (Tarka Sangraha 35–54).",
+        "hi": "चार प्रमाण और प्रत्येक दर्शन की संख्या (तर्कसंग्रह ३५–५४)।"
+      },
+      {
+        "en": "Recitation: the mangala, the seven padarthas (1), the twenty-four gunas (3), the four abhavas (8).",
+        "hi": "कण्ठस्थ: मङ्गल, सात पदार्थ (१), चौबीस गुण (३), चार अभाव (८)।"
+      }
+    ]
+  },
+  "divisions": [
+    {
+      "id": "pariccheda",
+      "kind": "khanda",
+      "title": {
+        "sa": "परिच्छेद",
+        "en": "Pariccheda"
+      },
+      "gloss": {
+        "en": "Chapters, cut at the source's turning points",
+        "hi": "अध्याय, स्रोत के मोड़ों पर काटे गए"
+      },
+      "intro": {
+        "en": "The tarka2 transcription runs continuously and marks no section boundaries, so these four chapters are editorial cuts: uddesha, the dravyas and guna definitions, the pramanas, and what remains. Each title states its sutra range.",
+        "hi": "tarka2 प्रतिलिपि लगातार चलती है और किसी विभाग की सीमा अंकित नहीं करती, इसलिए ये चार अध्याय सम्पादकीय कट हैं: उद्देश, द्रव्य और गुण-लक्षण, प्रमाण, और शेष। हर शीर्षक अपनी सूत्र-सीमा बताता है।"
+      },
+      "count": 4,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "tarka.sangraha.01",
+          "sa": "सप्तपदार्थोद्देशः",
+          "iast": "Saptapadārthoddeśaḥ"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "tarka.sangraha.02",
+          "sa": "नव द्रव्याणि गुणलक्षणं च",
+          "iast": "Nava dravyāṇi guṇalakṣaṇaṃ ca"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "tarka.sangraha.03",
+          "sa": "प्रमाणं प्रत्यक्षमनुमानं च",
+          "iast": "Pramāṇaṃ pratyakṣam anumānaṃ ca"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "tarka.sangraha.04",
+          "sa": "शेषा आत्मगुणाः संस्कारः पदार्थाश्च",
+          "iast": "Śeṣā ātmaguṇāḥ saṃskāraḥ padārthāś ca"
+        }
+      ]
+    }
+  ]
+}

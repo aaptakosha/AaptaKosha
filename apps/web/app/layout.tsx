@@ -28,16 +28,15 @@ export const metadata: Metadata = {
   icons: { icon: "/icon.svg", apple: "/apple-touch-icon.png" },
   appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
   verification: { google: "n8FBjZtxiOoPEbOpMPkzFS_fjJE9_8WmRsmbJJrIwvY" },
+  // No openGraph.title/description/url here on purpose: Next fills them from each page's own
+  // title and description, so a chapter shares as that chapter instead of as the homepage.
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: DEFAULT_TITLE,
-    description: SITE_DESCRIPTION,
-    url: SITE_URL,
     locale: "en_IN",
     alternateLocale: ["hi_IN"],
   },
-  twitter: { card: "summary_large_image", title: DEFAULT_TITLE, description: SITE_DESCRIPTION },
+  twitter: { card: "summary_large_image" },
 };
 
 const sameAs = socialLinks.map((s) => s.href);

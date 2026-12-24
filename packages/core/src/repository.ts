@@ -24,7 +24,7 @@ export type RepositoryOptions = {
   validate?: boolean;
 };
 
-export const TEXT_ORDER = ["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha"] as const;
+export const TEXT_ORDER = ["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha", "tarka-sangraha", "rasaratna-samucchaya"] as const;
 
 export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   charaka: { hi: "चरकसंहिता", en: "Charaka Samhita" },
@@ -33,6 +33,8 @@ export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   "madhava-nidana": { hi: "माधवनिदान", en: "Madhava Nidana" },
   sarangadhara: { hi: "शार्ङ्गधरसंहिता", en: "Sharangadhara Samhita" },
   bhavaprakasha: { hi: "भावप्रकाश", en: "Bhavaprakasha" },
+  "tarka-sangraha": { hi: "तर्कसंग्रह", en: "Tarka Sangraha" },
+  "rasaratna-samucchaya": { hi: "रसरत्नसमुच्चय", en: "Rasaratna Samuccaya" },
 };
 
 export class ContentRepository {
@@ -65,14 +67,26 @@ export class ContentRepository {
     return this.registry.entries.filter((e) => e.subject_ids?.includes(subjectId) && (!kind || e.kind === kind));
   }
 
-  /** Samhita chapters grouped by text, in canonical text order. */
+  /**
+   * Samhita chapters grouped by text. Known texts come first in canonical order;
+   * any text present in the registry but not in TEXT_ORDER still appears, after
+   * them, so a new Samhita can never silently vanish from the library or search.
+   */
   samhitaLibrary(): { text_id: string; title: { hi: string; en: string }; chapters: RegistryEntry[] }[] {
-    const chapters = this.list("samhita_chapter");
-    return TEXT_ORDER.map((t) => ({
+    const byText = new Map<string, RegistryEntry[]>();
+    for (const c of this.list("samhita_chapter")) {
+      if (!c.text_id) continue;
+      const list = byText.get(c.text_id);
+      if (list) list.push(c);
+      else byText.set(c.text_id, [c]);
+    }
+    const known = (TEXT_ORDER as readonly string[]).filter((t) => byText.has(t));
+    const rest = [...byText.keys()].filter((t) => !(TEXT_ORDER as readonly string[]).includes(t)).sort();
+    return [...known, ...rest].map((t) => ({
       text_id: t,
       title: TEXT_TITLES[t] ?? { hi: t, en: t },
-      chapters: chapters.filter((c) => c.text_id === t),
-    })).filter((g) => g.chapters.length > 0);
+      chapters: byText.get(t) ?? [],
+    }));
   }
 
   /** The introduction note for a library text: a study_note "note.intro.*" whose registry entry carries that text_id. */

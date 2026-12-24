@@ -17,7 +17,7 @@ export default function SamhitaLibrary() {
       <div>
         <Breadcrumbs items={[{ label: { en: "Home", hi: "होम" }, href: "/" }, { label: { en: "Samhitas", hi: "संहिताएँ" } }]} />
         <h1><Bi en="Samhitas" hi="संहिताएँ" /></h1>
-        <p className="muted"><Bi en="Six classical texts, Sthana by Sthana and chapter by chapter. Chapters not yet in the library are shown as Coming soon." hi="छह शास्त्रीय ग्रन्थ, स्थान-क्रम और अध्याय-क्रम से। जो अध्याय अभी पुस्तकालय में नहीं हैं, वे “जल्द आ रहा है” दिखते हैं।" /></p>
+        <p className="muted"><Bi en="Classical texts, chapter by chapter. Chapters not yet in the library are shown as Coming soon." hi="शास्त्रीय ग्रन्थ, अध्याय-क्रम से। जो अध्याय अभी पुस्तकालय में नहीं हैं, वे “जल्द आ रहा है” दिखते हैं।" /></p>
       </div>
       <CardGrid>
         {structures.map((t) => {

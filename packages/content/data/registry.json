@@ -230,7 +230,7 @@
             "name": "रसरत्नसमुच्चय",
             "name_en": "Rasaratna Samuccaya",
             "kind": "rasashastra",
-            "status": "planned"
+            "status": "partial"
           },
           {
             "id": "rasatarangini",
@@ -5637,6 +5637,1122 @@
       "subject_ids": [
         "AyUG-RB"
       ]
+    },
+    {
+      "content_id": "tarka.sangraha.01",
+      "kind": "samhita_chapter",
+      "path": "samhita/tarka-sangraha/tarka.sangraha.01.json",
+      "title_hi": "प्रथम परिच्छेद — सप्त पदार्थों का उद्देश (सूत्र १–८)",
+      "title_en": "Tarka Sangraha, Pariccheda 1 (sutras 1-8)",
+      "text_id": "tarka-sangraha",
+      "section_id": "pariccheda",
+      "chapter_no": 1,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 478
+    },
+    {
+      "content_id": "tarka.sangraha.02",
+      "kind": "samhita_chapter",
+      "path": "samhita/tarka-sangraha/tarka.sangraha.02.json",
+      "title_hi": "द्वितीय परिच्छेद — नव द्रव्य और गुण-लक्षण (सूत्र ९–३४)",
+      "title_en": "Tarka Sangraha, Pariccheda 2 (sutras 9-34)",
+      "text_id": "tarka-sangraha",
+      "section_id": "pariccheda",
+      "chapter_no": 2,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 479
+    },
+    {
+      "content_id": "tarka.sangraha.03",
+      "kind": "samhita_chapter",
+      "path": "samhita/tarka-sangraha/tarka.sangraha.03.json",
+      "title_hi": "तृतीय परिच्छेद — प्रमाण, प्रत्यक्ष और अनुमान (सूत्र ३५–५४)",
+      "title_en": "Tarka Sangraha, Pariccheda 3 (sutras 35-54)",
+      "text_id": "tarka-sangraha",
+      "section_id": "pariccheda",
+      "chapter_no": 3,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 480
+    },
+    {
+      "content_id": "tarka.sangraha.04",
+      "kind": "samhita_chapter",
+      "path": "samhita/tarka-sangraha/tarka.sangraha.04.json",
+      "title_hi": "चतुर्थ परिच्छेद — शेष आत्म-गुण, संस्कार और पदार्थ (सूत्र ५५–७०)",
+      "title_en": "Tarka Sangraha, Pariccheda 4 (sutras 55-70)",
+      "text_id": "tarka-sangraha",
+      "section_id": "pariccheda",
+      "chapter_no": 4,
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "order": 481
+    },
+    {
+      "content_id": "madhava.nidana.18",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.18.json",
+      "title_hi": "पानात्ययादिनिदानम्",
+      "title_en": "Pānātyayādinidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 18,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.18.json",
+      "order": 482
+    },
+    {
+      "content_id": "madhava.nidana.19",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.19.json",
+      "title_hi": "दाहनिदानम्",
+      "title_en": "Dāhanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 19,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.19.json",
+      "order": 483
+    },
+    {
+      "content_id": "madhava.nidana.20",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.20.json",
+      "title_hi": "उन्मादनिदानम्",
+      "title_en": "Unmādanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 20,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.20.json",
+      "order": 484
+    },
+    {
+      "content_id": "madhava.nidana.21",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.21.json",
+      "title_hi": "अपस्मारनिदानम्",
+      "title_en": "Apasmāranidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 21,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.21.json",
+      "order": 485
+    },
+    {
+      "content_id": "madhava.nidana.22",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.22.json",
+      "title_hi": "वातव्याधिनिदानम्",
+      "title_en": "Vātavyādhinidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 22,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.22.json",
+      "order": 486
+    },
+    {
+      "content_id": "madhava.nidana.23",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.23.json",
+      "title_hi": "वातरक्तनिदानम्",
+      "title_en": "Vātaraktanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 23,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.23.json",
+      "order": 487
+    },
+    {
+      "content_id": "madhava.nidana.24",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.24.json",
+      "title_hi": "ऊरुस्तम्भनिदानम्",
+      "title_en": "Ūrustambhanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 24,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.24.json",
+      "order": 488
+    },
+    {
+      "content_id": "madhava.nidana.25",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.25.json",
+      "title_hi": "आमवातनिदानम्",
+      "title_en": "Āmavātanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 25,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.25.json",
+      "order": 489
+    },
+    {
+      "content_id": "madhava.nidana.26",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.26.json",
+      "title_hi": "शूलपरिणामशूलान्नद्रवशूलनिदानम्",
+      "title_en": "Śūlapariṇāmaśūlānnadravaśūlanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 26,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.26.json",
+      "order": 490
+    },
+    {
+      "content_id": "madhava.nidana.27",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.27.json",
+      "title_hi": "उदावर्तानाहनिदानम्",
+      "title_en": "Udāvartānāhanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 27,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.27.json",
+      "order": 491
+    },
+    {
+      "content_id": "madhava.nidana.28",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.28.json",
+      "title_hi": "गुल्मनिदानम्",
+      "title_en": "Gulmanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 28,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.28.json",
+      "order": 492
+    },
+    {
+      "content_id": "madhava.nidana.29",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.29.json",
+      "title_hi": "हृद्रोगनिदानम्",
+      "title_en": "Hṛdroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 29,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.29.json",
+      "order": 493
+    },
+    {
+      "content_id": "madhava.nidana.30",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.30.json",
+      "title_hi": "मूत्रकृच्छ्रनिदानम्",
+      "title_en": "Mūtrakṛcchranidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 30,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.30.json",
+      "order": 494
+    },
+    {
+      "content_id": "madhava.nidana.31",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.31.json",
+      "title_hi": "मूत्राघातनिदानम्",
+      "title_en": "Mūtrāghātanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 31,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.31.json",
+      "order": 495
+    },
+    {
+      "content_id": "madhava.nidana.32",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.32.json",
+      "title_hi": "अश्मरीनिदानम्",
+      "title_en": "Aśmarīnidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 32,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.32.json",
+      "order": 496
+    },
+    {
+      "content_id": "madhava.nidana.33",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.33.json",
+      "title_hi": "प्रमेहनिदानम्",
+      "title_en": "Pramehanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 33,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.33.json",
+      "order": 497
+    },
+    {
+      "content_id": "madhava.nidana.34",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.34.json",
+      "title_hi": "मेदोरोगनिदानम्",
+      "title_en": "Medoroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 34,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.34.json",
+      "order": 498
+    },
+    {
+      "content_id": "madhava.nidana.35",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.35.json",
+      "title_hi": "उदररोगनिदानम्",
+      "title_en": "Udararoganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 35,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.35.json",
+      "order": 499
+    },
+    {
+      "content_id": "madhava.nidana.36",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.36.json",
+      "title_hi": "शोथनिदानम्",
+      "title_en": "Śothanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 36,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.36.json",
+      "order": 500
+    },
+    {
+      "content_id": "madhava.nidana.37",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.37.json",
+      "title_hi": "वृद्धिनिदानम्",
+      "title_en": "Vṛddhinidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 37,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.37.json",
+      "order": 501
+    },
+    {
+      "content_id": "madhava.nidana.38",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.38.json",
+      "title_hi": "गलगण्डगण्डमालापचीग्रन्थ्यर्बुदनिदानम्",
+      "title_en": "Galagaṇḍagaṇḍamālāpacīgranthyarbudanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 38,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.38.json",
+      "order": 502
+    },
+    {
+      "content_id": "madhava.nidana.39",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.39.json",
+      "title_hi": "श्लीपदनिदानम्",
+      "title_en": "Ślīpadanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 39,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.39.json",
+      "order": 503
+    },
+    {
+      "content_id": "madhava.nidana.40",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.40.json",
+      "title_hi": "विद्रधिनिदानम्",
+      "title_en": "Vidradhinidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 40,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.40.json",
+      "order": 504
+    },
+    {
+      "content_id": "madhava.nidana.41",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.41.json",
+      "title_hi": "व्रणशोथनिदानम्",
+      "title_en": "Vraṇaśothanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 41,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.41.json",
+      "order": 505
+    },
+    {
+      "content_id": "madhava.nidana.42",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.42.json",
+      "title_hi": "शारीरव्रणनिदानम्",
+      "title_en": "Śārīravraṇanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 42,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.42.json",
+      "order": 506
+    },
+    {
+      "content_id": "madhava.nidana.43",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.43.json",
+      "title_hi": "सद्योव्रणनिदानम्",
+      "title_en": "Sadyovraṇanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 43,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.43.json",
+      "order": 507
+    },
+    {
+      "content_id": "madhava.nidana.44",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.44.json",
+      "title_hi": "भग्ननिदानम्",
+      "title_en": "Bhagnanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 44,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.44.json",
+      "order": 508
+    },
+    {
+      "content_id": "madhava.nidana.45",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.45.json",
+      "title_hi": "नाडीव्रणनिदानम्",
+      "title_en": "Nāḍīvraṇanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 45,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.45.json",
+      "order": 509
+    },
+    {
+      "content_id": "madhava.nidana.46",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.46.json",
+      "title_hi": "भगन्दरनिदानम्",
+      "title_en": "Bhagandaranidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 46,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.46.json",
+      "order": 510
+    },
+    {
+      "content_id": "madhava.nidana.47",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.47.json",
+      "title_hi": "उपदंशनिदानम्",
+      "title_en": "Upadaṃśanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 47,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.47.json",
+      "order": 511
+    },
+    {
+      "content_id": "madhava.nidana.48",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.48.json",
+      "title_hi": "शूकदोषनिदानम्",
+      "title_en": "Śūkadoṣanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 48,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.48.json",
+      "order": 512
+    },
+    {
+      "content_id": "madhava.nidana.49",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.49.json",
+      "title_hi": "कुष्ठनिदानम्",
+      "title_en": "Kuṣṭhanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 49,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.49.json",
+      "order": 513
+    },
+    {
+      "content_id": "madhava.nidana.50",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.50.json",
+      "title_hi": "शीतपित्तोदर्दकोठनिदानम्",
+      "title_en": "Śītapittodardakoṭhanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 50,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.50.json",
+      "order": 514
+    },
+    {
+      "content_id": "madhava.nidana.51",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.51.json",
+      "title_hi": "अम्लपित्तनिदानम्",
+      "title_en": "Amlapittanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 51,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.51.json",
+      "order": 515
+    },
+    {
+      "content_id": "madhava.nidana.52",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.52.json",
+      "title_hi": "विसर्पनिदानम्",
+      "title_en": "Visarpanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 52,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.52.json",
+      "order": 516
+    },
+    {
+      "content_id": "madhava.nidana.53",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.53.json",
+      "title_hi": "स्नायुकनिदानम्",
+      "title_en": "Snāyukanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 53,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.53.json",
+      "order": 517
+    },
+    {
+      "content_id": "madhava.nidana.54",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.54.json",
+      "title_hi": "विस्फोटनिदानम्",
+      "title_en": "Visphoṭanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 54,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.54.json",
+      "order": 518
+    },
+    {
+      "content_id": "madhava.nidana.55",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.55.json",
+      "title_hi": "मसूरिकानिदानम्",
+      "title_en": "Masūrikānidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 55,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.55.json",
+      "order": 519
+    },
+    {
+      "content_id": "madhava.nidana.56",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.56.json",
+      "title_hi": "क्षुद्ररोगनिदानम्",
+      "title_en": "Kṣudraroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 56,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.56.json",
+      "order": 520
+    },
+    {
+      "content_id": "madhava.nidana.57",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.57.json",
+      "title_hi": "मुखरोगनिदानम्",
+      "title_en": "Mukharoganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 57,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.57.json",
+      "order": 521
+    },
+    {
+      "content_id": "madhava.nidana.58",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.58.json",
+      "title_hi": "कर्णरोगनिदानम्",
+      "title_en": "Karṇaroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 58,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.58.json",
+      "order": 522
+    },
+    {
+      "content_id": "madhava.nidana.59",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.59.json",
+      "title_hi": "नासारोगनिदानम्",
+      "title_en": "Nāsāroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 59,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.59.json",
+      "order": 523
+    },
+    {
+      "content_id": "madhava.nidana.60",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.60.json",
+      "title_hi": "नेत्ररोगनिदानम्",
+      "title_en": "Netraroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 60,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.60.json",
+      "order": 524
+    },
+    {
+      "content_id": "madhava.nidana.61",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.61.json",
+      "title_hi": "शिरोरोगनिदानम्",
+      "title_en": "Śiroroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 61,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.61.json",
+      "order": 525
+    },
+    {
+      "content_id": "madhava.nidana.62",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.62.json",
+      "title_hi": "असृग्दरनिदानम्",
+      "title_en": "Asṛgdaranidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 62,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.62.json",
+      "order": 526
+    },
+    {
+      "content_id": "madhava.nidana.63",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.63.json",
+      "title_hi": "योनिव्यापन्निदानम्",
+      "title_en": "Yonivyāpannidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 63,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.63.json",
+      "order": 527
+    },
+    {
+      "content_id": "madhava.nidana.64",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.64.json",
+      "title_hi": "योनिकन्दनिदानम्",
+      "title_en": "Yonikandanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 64,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.64.json",
+      "order": 528
+    },
+    {
+      "content_id": "madhava.nidana.65",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.65.json",
+      "title_hi": "मूढगर्भनिदानम्",
+      "title_en": "Mūḍhagarbhanidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 65,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.65.json",
+      "order": 529
+    },
+    {
+      "content_id": "madhava.nidana.66",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.66.json",
+      "title_hi": "सूतिकारोगनिदानम्",
+      "title_en": "Sūtikāroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 66,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.66.json",
+      "order": 530
+    },
+    {
+      "content_id": "madhava.nidana.67",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.67.json",
+      "title_hi": "स्तनरोगनिदानम्",
+      "title_en": "Stanaroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 67,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.67.json",
+      "order": 531
+    },
+    {
+      "content_id": "madhava.nidana.68",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.68.json",
+      "title_hi": "बालरोगनिदानम्",
+      "title_en": "Bālaroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 68,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.68.json",
+      "order": 532
+    },
+    {
+      "content_id": "madhava.nidana.69",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.69.json",
+      "title_hi": "विषरोगनिदानम्",
+      "title_en": "Viṣaroganidānam",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 69,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.69.json",
+      "order": 533
+    },
+    {
+      "content_id": "madhava.nidana.70",
+      "kind": "samhita_chapter",
+      "path": "samhita/madhava-nidana/madhava.nidana.70.json",
+      "title_hi": "विषयानुक्रमणिका",
+      "title_en": "Viṣayānukramaṇikā",
+      "text_id": "madhava-nidana",
+      "section_id": "nidanasthana",
+      "chapter_no": 70,
+      "completeness": "full",
+      "provenance_path": "provenance/madhava.nidana.70.json",
+      "order": 534
+    },
+    {
+      "content_id": "pv.ayurveda-nirupana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.ayurveda-nirupana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 1 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 13,
+      "order": 535
+    },
+    {
+      "content_id": "pv.padartha-darshana-nirupana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.padartha-darshana-nirupana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 2 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 12,
+      "order": 536
+    },
+    {
+      "content_id": "pv.dravya-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.dravya-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 3 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 14,
+      "order": 537
+    },
+    {
+      "content_id": "pv.guna-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.guna-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 4 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 12,
+      "order": 538
+    },
+    {
+      "content_id": "pv.karma-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.karma-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 5 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 11,
+      "order": 539
+    },
+    {
+      "content_id": "pv.samanya-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.samanya-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 6 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 11,
+      "order": 540
+    },
+    {
+      "content_id": "pv.vishesha-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.vishesha-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 7 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 10,
+      "order": 541
+    },
+    {
+      "content_id": "pv.samavaya-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.samavaya-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 8 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 10,
+      "order": 542
+    },
+    {
+      "content_id": "pv.abhava-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.abhava-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 9 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 10,
+      "order": 543
+    },
+    {
+      "content_id": "pv.pariksha-vijnaneeyam.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.pariksha-vijnaneeyam.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 10 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 10,
+      "order": 544
+    },
+    {
+      "content_id": "pv.aptopadesha-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.aptopadesha-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 11 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 11,
+      "order": 545
+    },
+    {
+      "content_id": "pv.pratyaksha-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.pratyaksha-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 12 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 12,
+      "order": 546
+    },
+    {
+      "content_id": "pv.anumana-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.anumana-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 13 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 13,
+      "order": 547
+    },
+    {
+      "content_id": "pv.yukti-pariksha-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.yukti-pariksha-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 14 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 10,
+      "order": 548
+    },
+    {
+      "content_id": "pv.upamana-pramana.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.upamana-pramana.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 15 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 10,
+      "order": 549
+    },
+    {
+      "content_id": "pv.karya-karana-siddhanta.set-1",
+      "kind": "assessment",
+      "path": "assessments/pv.karya-karana-siddhanta.set-1.json",
+      "title_hi": "पदार्थ विज्ञानम् — अध्याय 16 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-PV"
+      ],
+      "question_count": 12,
+      "order": 550
+    },
+    {
+      "content_id": "rasaratna-samucchaya.01",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.01.json",
+      "title_hi": "रसोत्पत्ति अध्याय",
+      "title_en": "Rasotpatti — Origin of Rasa-shastra",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 1,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 551
+    },
+    {
+      "content_id": "rasaratna-samucchaya.02",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.02.json",
+      "title_hi": "अष्टमहारस अध्याय",
+      "title_en": "Ashtamaharasa — The Eight Maharasa",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 2,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 552
+    },
+    {
+      "content_id": "rasaratna-samucchaya.03",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.03.json",
+      "title_hi": "उपरस और साधारण रस अध्याय",
+      "title_en": "Uparasa and Sadharana Rasa",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 3,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 553
+    },
+    {
+      "content_id": "rasaratna-samucchaya.04",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.04.json",
+      "title_hi": "रत्न-शुद्धि आदि अध्याय",
+      "title_en": "Ratna-shuddhi — Purification of Gems",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 4,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 554
+    },
+    {
+      "content_id": "rasaratna-samucchaya.05",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.05.json",
+      "title_hi": "लोह अध्याय",
+      "title_en": "Lohas — Metals",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 5,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 555
+    },
+    {
+      "content_id": "rasaratna-samucchaya.06",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.06.json",
+      "title_hi": "गुरु-शिष्य लक्षण अध्याय",
+      "title_en": "Guru-shishya Lakshana",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 6,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 556
+    },
+    {
+      "content_id": "rasaratna-samucchaya.07",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.07.json",
+      "title_hi": "रसशाला अध्याय",
+      "title_en": "Rasashala — The Laboratory",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 7,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 557
+    },
+    {
+      "content_id": "rasaratna-samucchaya.08",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.08.json",
+      "title_hi": "परिभाषा अध्याय",
+      "title_en": "Paribhasha — Technical Terms",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 8,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 558
+    },
+    {
+      "content_id": "rasaratna-samucchaya.09",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.09.json",
+      "title_hi": "यंत्र अध्याय",
+      "title_en": "Yantra — Instruments",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 9,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 559
+    },
+    {
+      "content_id": "rasaratna-samucchaya.10",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.10.json",
+      "title_hi": "मूषा, कोष्ठी और पुट अध्याय",
+      "title_en": "Musha, Koshthi and Puta",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 10,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 560
+    },
+    {
+      "content_id": "rasaratna-samucchaya.11",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.11.json",
+      "title_hi": "पारद-संस्कार और बन्ध अध्याय",
+      "title_en": "Parada Samskara and Bandha",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 11,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "partial",
+      "order": 561
+    },
+    {
+      "content_id": "rasaratna-samucchaya.12",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.12.json",
+      "title_hi": "रोग-चिकित्सा अध्याय",
+      "title_en": "Roga-chikitsa — Disease Formulations",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 12,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "full",
+      "order": 562
+    },
+    {
+      "content_id": "rasaratna-samucchaya.13",
+      "kind": "samhita_chapter",
+      "path": "samhita/rasaratna-samucchaya/rasaratna-samucchaya.13.json",
+      "title_hi": "रक्तपित्त अध्याय",
+      "title_en": "Raktapitta",
+      "text_id": "rasaratna-samucchaya",
+      "section_id": "adhyaya",
+      "chapter_no": 13,
+      "subject_ids": [
+        "AyUG-RB"
+      ],
+      "completeness": "partial",
+      "order": 563
     }
   ]
 }

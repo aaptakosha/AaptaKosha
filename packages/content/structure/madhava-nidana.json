@@ -34,8 +34,8 @@
    "hi": "सामान्यतः ईसा की सातवीं–आठवीं शताब्दी।"
   },
   "structure": {
-   "en": "69 chapters, one for each disease or group of diseases, with no sthāna division. Here the chapters are grouped by body system for study — an AaptaKosha grouping, not the author's.",
-   "hi": "69 अध्याय, प्रत्येक एक रोग या रोग-समूह पर; स्थान-विभाग नहीं है। यहाँ अध्ययन हेतु अध्यायों को शरीर-तन्त्र के अनुसार समूहित किया गया है — यह AaptaKosha का वर्गीकरण है, ग्रन्थकार का नहीं।"
+   "en": "69 disease chapters, one for each disease or group of diseases, with no sthāna division, plus chapter 70 as the closing index (viṣayānukramaṇikā). Here the chapters are grouped by body system for study — an AaptaKosha grouping, not the author's.",
+   "hi": "69 रोग-अध्याय, प्रत्येक एक रोग या रोग-समूह पर; स्थान-विभाग नहीं है; इसके अतिरिक्त अध्याय 70 समापन-सूची (विषयानुक्रमणिका) है। यहाँ अध्ययन हेतु अध्यायों को शरीर-तन्त्र के अनुसार समूहित किया गया है — यह AaptaKosha का वर्गीकरण है, ग्रन्थकार का नहीं।"
   },
   "importance": {
    "en": "One of the Laghutrayī and the first classic devoted wholly to diagnosis. It gathers the nidāna of each disease from Caraka, Suśruta, Vāgbhaṭa and others.",
@@ -912,7 +912,7 @@
     "en": "Poisons and their signs.",
     "hi": "विष और उनके लक्षण।"
    },
-   "count": 1,
+   "count": 2,
    "chapters": [
     {
      "no": 69,
@@ -921,6 +921,14 @@
      "id": "madhava.nidana.69",
      "sa": "विषरोगनिदान",
      "iast": "Viṣaroganidāna"
+    },
+    {
+     "no": 70,
+     "label": "70",
+     "slug": "70-index",
+     "id": "madhava.nidana.70",
+     "sa": "विषयानुक्रमणिका",
+     "iast": "Viṣayānukramaṇikā"
     }
    ]
   }

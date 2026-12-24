@@ -46,7 +46,7 @@ export const Tika = z.strictObject({
   text_hi: Str,
 });
 
-export const VerseKind = z.enum(["verse", "half_verse", "prose", "colophon", "editorial", "supplementary"]);
+export const VerseKind = z.enum(["verse", "half_verse", "prose", "colophon", "editorial", "supplementary", "sutra"]);
 
 /** One shloka / passage. Reading order inside a chapter is the array order. */
 export const Verse = z.strictObject({
@@ -164,7 +164,7 @@ export const SamhitaChapter = z.strictObject({
   schema_version: z.literal(SCHEMA_VERSION),
   content_id: ContentId,
   kind: z.literal("samhita_chapter"),
-  text_id: z.enum(["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha"]),
+  text_id: z.enum(["charaka", "sushruta", "ashtanga-hridaya", "madhava-nidana", "sarangadhara", "bhavaprakasha", "tarka-sangraha", "rasaratna-samucchaya"]),
   text_title_hi: Str,
   section_id: Str,
   section_title_hi: Str,

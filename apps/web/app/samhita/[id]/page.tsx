@@ -12,6 +12,7 @@ import { VerseActions } from "@/components/verse-actions";
 import { content, titleOf } from "@/lib/content";
 import { chapterDescription, getText, structures } from "@/lib/structure";
 import { pageMeta } from "@/lib/seo";
+import { SITE_URL } from "@/lib/site";
 
 /**
  * /samhita/<text> — a Samhita's cover card and its Sthana/Khanda cards;
@@ -69,5 +70,30 @@ export default async function SamhitaIdPage({ params }: Params) {
     );
   }
   if (!content.has(id)) notFound();
-  return <ChapterReader ch={await content.get(id, "samhita_chapter")} page={1} />;
+  const ch = await content.get(id, "samhita_chapter");
+  const parentText = getText(ch.text_id ?? "");
+  const url = `${SITE_URL}/samhita/${id}`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    name: `${ch.title_hi} · ${parentText?.title.en ?? ch.text_id ?? ""}`,
+    description: chapterDescription(content.entry(id) ?? { content_id: id }) || undefined,
+    url,
+    inLanguage: ["sa", "hi", "en"],
+    learningResourceType: "chapter",
+    educationalLevel: "Undergraduate",
+    isAccessibleForFree: true,
+    ...(parentText ? { isPartOf: { "@type": "Book", name: parentText.title.en, url: `${SITE_URL}/samhita/${parentText.text_id}` } } : {}),
+    publisher: { "@id": `${SITE_URL}/#organization` },
+  };
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        // Static, trusted object built from content; escape "<" so it cannot close the script tag.
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
+      <ChapterReader ch={ch} page={1} />
+    </>
+  );
 }

@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "content_id": "pv.padartha-darshana-nirupana.set-1",
+ "kind": "assessment",
+ "title_hi": "पदार्थ विज्ञानम् — अध्याय 2 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-PV",
+ "chapter_ref": "note.padartha-vijnanam.02-padartha-darshana-nirupana",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "curriculum_refs": [
+  "AyUG-PV"
+ ],
+ "questions": [
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q01",
+   "prompt_hi": "पदार्थ is a षष्ठी-तत्पुरुष, पदस्य अर्थः. What does that derivation settle?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "That the list of पदार्थ must be closed at six, since a seventh would break the derivation"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "That only द्रव्य is real, and that गुण and कर्म are names for the behaviour of a substance"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "That a पदार्थ is a material substance, since a word is taken to name a thing in the world"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "That a पदार्थ is a knowable that can be named, which is why गुण and कर्म count"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "A category of the knowable rather than a stuff, so a quality and an action belong in the same list as a substance."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q02",
+   "prompt_hi": "Which list does च. सू. १/२८-२९ give?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "द्रव्य, गुण, कर्म, काल, दिक्, आत्मन्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, अभाव"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "द्रव्य, गुण, कर्म, सामान्य, विशेष, समवाय, अभाव"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "Charaka stops at six, and अभाव is the seventh only in the न्याय-वैशेषिक list."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q03",
+   "prompt_hi": "Why is समवाय the sixth पदार्थ in Charaka's list?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Because it is a substance in its own right, standing beside द्रव्य in the same list of six"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Because it is the relation of inseparable belonging that makes the other five a system, and without it they are only a list"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Because it is the most important of the six, since every other category depends on the relation it names"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Because it is the same as संयोग, and the two words are used interchangeably throughout the texts"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "Without it the six would be a list; with it, quality and action are tied to substance and the set works as a scheme."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q04",
+   "prompt_hi": "Which school's list of पदार्थ runs to seven by adding अभाव?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "न्याय-वैशेषिक, which adds अभाव as a seventh"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वेदान्त, which collapses every category into ब्रह्मन्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सांख्य, which counts twenty-five तत्त्व and no पदार्थ"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मीमांसा, which works with five categories and adds शक्ति"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "And Charaka does not make the addition, which is why the count is a question the chapter has to answer rather than assume."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q05",
+   "prompt_hi": "च. सू. १/४४-४५ gives सामान्य and विशेष their work. What is it?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Both increase, and only the measure of contact decides which of the two is at work"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सामान्य separates and विशेष unites, so a class is formed by difference and dissolved by likeness"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Both are static categories with no effect of their own, the effect belonging to the द्रव्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सामान्य unites and increases, विशेष separates and decreases, which is why the pair carries all the reasoning"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "सामान्यं वृद्धिकराणां and विशेषः ह्रासकराणां, which is what makes the pair the engine of Ayurvedic reasoning."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q06",
+   "prompt_hi": "Which three of the nine दर्शन are नास्तिक?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "योग, मीमांसा and वेदान्त"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "चार्वाक, बौद्ध and जैन, the three that do not accept the authority of the वेद"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सांख्य, योग and वेदान्त"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "न्याय, वैशेषिक and मीमांसा"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "The three that do not accept the authority of the वेद; the other six are आस्तिक."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q07",
+   "prompt_hi": "सांख्य traditionally enumerates",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Twenty-five तत्त्व, पुरुष together with the twenty-four that proceed from प्रकृति"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Six पदार्थ, the list that Charaka takes over and then works with"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Twenty-four गुण, the वैशेषिक count of qualities"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Seven पदार्थ, the count that adds अभाव to Charaka's six"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "पुरुष and प्रकृति with the twenty-three evolutes of प्रकृति give twenty-five."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q08",
+   "prompt_hi": "दर्शन is derived from दृश्, to see. What does the derivation make a दर्शन?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "A ritual procedure, since the word is used for the acts of a sacrifice"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "A school of grammar, since the word is used for the analysis of a sentence"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "A way of seeing, a systematic view of what there is"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "A revelation received from authority, since the schools rest on texts they did not write"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "Which is why the schools differ by what they see and how they argue it, not by which book they cite."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q09",
+   "prompt_hi": "On what ground does च. सू. ३०/२३ place आयुर्वेद outside the schools?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "It accepts all nine schools at once, so it cannot be placed inside any one of them without contradiction"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "It rejects प्रमाण altogether, and so stands outside the ground on which every school argues"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "It knows आयु by its own marks, स्वलक्षणतः, सुखासुखतः, हिताहिततः and प्रमाणाप्रमाणतः"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "It is older than the schools, and its categories were settled before any of them took shape"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "The verse gives the science its own means of knowing its subject, so it is not a sub-school of any दर्शन."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q10",
+   "prompt_hi": "Charaka's पदार्थ are all भाव. What does the भाव and अभाव division mark?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Whether a category is a positive existent or the absence of one"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Whether a category is Vedic or secular, since the schools divide on the authority of the वेद"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Whether a category belongs to the body or to the mind, since the two are treated separately"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Whether a category is eternal or momentary, since only the eternal can be a पदार्थ at all"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "Which is why अभाव can be discussed as a seventh category in one school and refused in another without either side misreading the other."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q11",
+   "prompt_hi": "A physician cannot place a finding under any of the six पदार्थ. On the chapter's reading, what follows?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "The finding is certainly a disorder of सत्त्व, since mind is the subtlest of the four components of आयु"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "The finding has not yet been classified, and the case is not yet stated in the science's terms"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "The finding is unimportant, since the six headings cover everything that can matter in a clinical case"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "The finding belongs to another science altogether, and Ayurveda has no vocabulary in which to state it"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "The six are the headings of a case, so a finding that fits none of them is unclassified rather than dismissed."
+  },
+  {
+   "question_id": "pv.padartha-darshana-nirupana.set-1.q12",
+   "prompt_hi": "Which pair does the chapter name as the engine of all Ayurvedic reasoning?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "द्रव्य and गुण"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "प्रत्यक्ष and अनुमान"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कर्म and समवाय"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सामान्य and विशेष"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "refs": [
+    "note.padartha-vijnanam.02-padartha-darshana-nirupana"
+   ],
+   "points": 1,
+   "explanation_hi": "Because every decision about increase and decrease runs through them, which is why chapters 6 and 7 are given to them separately."
+  }
+ ]
+}
