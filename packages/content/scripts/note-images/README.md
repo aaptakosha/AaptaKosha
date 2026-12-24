@@ -452,3 +452,17 @@ checked is a screenshot of a hand-written HTML page and the PDF is produced by a
 different call, a clean render proves nothing about the file that ships. Same HTML, same
 print options, same margins: then looking at a render is evidence, and a defect in the
 margins shows up in review instead of in print.
+
+**A figure and its caption must not be split across a page break.** The print CSS lets a
+figure element break at the foot of a page, so a plate lands on one page and its caption
+on the next, which reads as a plate with no source and a caption with no image. The
+renderer wraps both in `figure.note-figure`, so the pipeline carries:
+
+```css
+figure.note-figure { break-inside: avoid; }
+figure.note-figure img { max-height: 80vh; }
+```
+
+The `max-height` is what makes the rule work: without it a tall plate is taller than the
+page and the browser breaks it anyway, rule or no rule. This applies to every subject in
+the book, rs, ks, padarth and pv alike, because they share the renderer.
