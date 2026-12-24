@@ -2387,7 +2387,7 @@ def ks23_detrusor_sphincters():
             "Two blocks: storage, with the detrusor relaxed and both sphincters closed; voiding, with the detrusor "
             "contracting, the internal sphincter opening and the external sphincter released. Below, the two lesion patterns.")
     s.header("बस्ति का भराव और त्याग", "मूत्राशय-पेशी और दो संकोचनी · S2–S4, पोंस और वल्कुट")
-    g, b, r = P["green"], P["blue"], P["red"]
+    g, b, r = P["blue"], P["teal"], P["purple"]
     s.rect(40, 126, 720, 42, fill=g[1], stroke=g[0], sw=2, rx=10)
     s.text(58, 155, "भराव — रोक", 26, g[2], bold=True, maxw=680)
     for k, t in enumerate(["मूत्राशय-पेशी शिथिल रहती है — भरने में दाब नहीं बढ़ता",
