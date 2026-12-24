@@ -377,6 +377,26 @@ export const Assessment = z.strictObject({
       answer_key: z.enum(["final", "none"]),
     })
     .optional(),
+  /** Written questions (SAQ/LAQ/viva) with marks and answer points. Not MCQ-gradable: the app renders
+   *  them as a practice sheet, and the answer points are shown only after the attempt is submitted. */
+  written: z
+    .array(
+      z.strictObject({
+        heading: Str,
+        questions: z
+          .array(
+            z.strictObject({
+              kind: z.enum(["saq", "laq", "viva", "case"]),
+              prompt_hi: Str,
+              marks: z.number().positive(),
+              answer_points: Str,
+              refs: z.array(Str).optional(),
+            }),
+          )
+          .min(1),
+      }),
+    )
+    .optional(),
   questions: z.array(Question).min(1),
 });
 export type Assessment = z.infer<typeof Assessment>;

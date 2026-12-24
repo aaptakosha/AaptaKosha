@@ -1,0 +1,1352 @@
+{
+  "schema_version": 1,
+  "content_id": "pv.guna-vijnaneeyam.set-1",
+  "kind": "assessment",
+  "title_hi": "पदार्थ विज्ञान — गुण विज्ञानीयम् अभ्यास सेट 1 (Paper I इकाई 4; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-PV",
+  "chapter_ref": "note.padartha-vijnanam.04-guna-vijnaneeyam",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "provenance_note": "सभी 40 बहुविकल्पीय प्रश्न और 12 लिखित प्रश्न इसी संग्रह के अध्याय 4 नोट (note.padartha-vijnanam.04-guna-vijnaneeyam) से बनाए गए हैं; उत्तर-बिंदु हर प्रश्न के अपने सूत्र पर टिके हैं और उनमें सूत्र-संख्या दी गई है। यह सेट किसी परीक्षा-पत्र की नकल नहीं, AaptaKosha की संपादकीय रचना है।",
+  "questions": [
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q01",
+      "prompt_hi": "गुण का लक्षण किस सूत्र में दिया गया है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "च. सू. १/५१ — यत्राश्रिताः कर्मगुणाः"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "च. सू. १/४९ — सार्था गुर्वादयः"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "च. सू. २६/१३ — न तु केवलं गुणप्रभावात्"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "च. सू. ८/११ — पञ्चेन्द्रियार्थाः"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गुण का लक्षण च. सू. १/५१ में है: जो समवायी और निश्चेष्ट कारण है वह गुण (note §4.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q02",
+      "prompt_hi": "च. सू. १/५१ में गुण को 'निश्चेष्ट' कहने का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुण में अपनी कोई क्रिया नहीं; क्रिया द्रव्य करता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुण कभी नष्ट नहीं होता"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुण इन्द्रियों से ग्राह्य नहीं होता"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गुण केवल मन में रहता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "निश्चेष्ट = जिसकी अपनी चेष्टा नहीं; इसीलिए कहा जाता है कि द्रव्य कर्म करता है और गुण उस कर्म को उस जाति का बनाता है (note §4.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q03",
+      "prompt_hi": "गुण 'आश्रित' है — इसका व्यावहारिक अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "द्रव्य के बिना गुण स्वतंत्र पदार्थ नहीं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुण द्रव्य से पहले उत्पन्न होता है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुण द्रव्य का कारण है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गुण केवल औषध में पाया जाता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गुण द्रव्य में आश्रित रहता है; स्वतंत्र गुण इस पदार्थ-विज्ञान में मान्य नहीं (च. सू. १/५१; अ. हृ. सू. ९/४)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q04",
+      "prompt_hi": "चरक के अनुसार गुणों की संख्या और उनका विभाजन क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "४१ = सार्थ ५ + गुर्वादि २० + अध्यात्मिक ६ + परादि १०"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "३६ = सार्थ ५ + गुर्वादि २० + अध्यात्मिक ६ + परादि ५"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "२४ = विशेष ५ + संख्या-आदि ५ + परत्व-अपरत्व २ + आत्म ६ + शेष ६"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "४१ = सार्थ ५ + गुर्वादि १५ + अध्यात्मिक ६ + परादि १५"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. १/४९ चार समूह देता है और योग ४१ बैठता है: ५+२०+६+१० (note §4.3)। २४ वैशेषिक-न्याय की संख्या है।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q05",
+      "prompt_hi": "'सार्था गुर्वादयो बुद्धिः प्रयत्नान्ताः परादयः' — यह श्लोक क्या करता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुणों की गणना और कर्म का लक्षण, दोनों एक साथ देता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल कर्म के पाँच भेद गिनाता है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "द्रव्य के नौ भेद गिनाता है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "इन्द्रियों के पाँच अर्थ गिनाता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "इसी श्लोक के उत्तरार्ध 'प्रयत्नादि चेष्टितं कर्म' से कर्म का लक्षण भी निकलता है — यही पंचम अध्याय का बीज है (note §4.3)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q06",
+      "prompt_hi": "'बुद्धिः प्रयत्नान्ताः' से कौन-से गुण लिए जाते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "बुद्धि, इच्छा, द्वेष, सुख, दुःख, प्रयत्न"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल बुद्धि और प्रयत्न"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "सत्त्व, रजस्, तमस्"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "शब्द, स्पर्श, रूप, रस, गन्ध"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "यह छह अध्यात्मिक गुणों का समूह है, जो आत्मन् के गुण हैं (च. सू. १/४९; note §8)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q07",
+      "prompt_hi": "'गुर्वादयो … द्रवान्ताः' का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुरु से द्रव तक के बीस गुण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुरु से लेकर द्रव्य तक सब पदार्थ"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुरु और लघु, केवल दो गुण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गुरु आदि दस गुण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/१० दोनों सिरे देता है — गुरु से द्रव तक; इसी से बीस की गिनती तय होती है (note §6.1)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q08",
+      "prompt_hi": "तर्कसङ्ग्रह के २४ गुणों में वेग कहाँ है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "संस्कार में अन्तर्भूत; वेग अलग गुण नहीं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्वतंत्र गुण के रूप में गिनाया गया है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुरुत्व में अन्तर्भूत"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वेग और धर्म-अधर्म दोनों सूची में नहीं हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "तर्कसङ्ग्रह १/४ की सूची धर्म, अधर्म और संस्कार देती है; वेग उसमें अलग नहीं (note §4.4)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q09",
+      "prompt_hi": "तर्कसङ्ग्रह १/४ की चौबीस की सूची में शामिल नहीं है —",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "वेग"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "धर्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अधर्म"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "संस्कार"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "धर्म, अधर्म और संस्कार सूची में हैं; वेग नहीं। जो पाठ २४ में वेग जोड़कर धर्म-अधर्म छोड़ता है, वह सूत्र से भिन्न है (note §4.4)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q10",
+      "prompt_hi": "सांख्य में 'गुण' शब्द का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "प्रकृति के तीन अंश — सत्त्व, रजस्, तमस्"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "द्रव्य में रहने वाला निश्चेष्ट धर्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "इन्द्रियों के पाँच अर्थ"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "चरक के ४१ गुण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सांख्य में गुण द्रव्य का धर्म नहीं, प्रकृति की रचना करने वाले तीन अंश हैं — यही शब्द का दूसरा अर्थ है (सांख्यकारिका १२–१३; note §4.4)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q11",
+      "prompt_hi": "'त्रिगुण चरक के ४१ में से तीन हैं' — यह क्यों भूल है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "त्रिगुण सांख्य के प्रकृति-गुण हैं; ४१ की सूची में वह समूह ही नहीं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "क्योंकि त्रिगुण केवल मन में रहते हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "क्योंकि चरक २४ गुण मानते हैं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्योंकि त्रिगुण चार हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सत्त्व-रजस्-तमस् प्रकृति के अंश हैं, द्रव्याश्रित गुण नहीं; ४१ में ऐसा कोई समूह नहीं (note §4.4, §13)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q12",
+      "prompt_hi": "सार्थ गुण किस सूत्र में दिए गए हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "च. सू. ८/११ — पञ्चेन्द्रियार्थाः"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "च. सू. १/४९ — सार्था गुर्वादयः"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "च. सू. २६/२९ — परापरत्वे युक्तिश्च"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "अ. हृ. सू. ९/४ — गुर्वादयो गुणाः"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "पाँच इन्द्रियार्थ — शब्द, स्पर्श, रूप, रस, गन्ध — च. सू. ८/११ में (note §5.1)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q13",
+      "prompt_hi": "तर्कसङ्ग्रह के अनुसार रूप का लक्षण और भेद क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "चक्षुर्मात्रग्राह्य, सात प्रकार का"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "त्वग्ग्राह्य, तीन प्रकार का"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रसनग्राह्य, छह प्रकार का"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "घ्राणग्राह्य, दो प्रकार का"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "रूप = चक्षुर्मात्रग्राह्य; शुक्ल-नील-पीत-रक्त-हरित-कपिश-चित्र भेद से सात विध, पृथिवी-जल-तेज में (तर्कसङ्ग्रह २/१०; note §5.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q14",
+      "prompt_hi": "रस किन भूतों में रहता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पृथिवी और जल"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "पृथिवी मात्र"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पृथिवी, जल और तेजस्"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "चार भूतों में, आकाश छोड़कर"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "रस पृथिवी-जलवृत्ति है; पृथिवी में छह विध, जल में मधुर मात्र (तर्कसङ्ग्रह २/११; note §5.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q15",
+      "prompt_hi": "गन्ध किस भूत में मात्र रहता है और कितने प्रकार का है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पृथिवी में, दो प्रकार — सुरभि और असुरभि"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "जल में, दो प्रकार"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पृथिवी में, सात प्रकार"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सब भूतों में, दो प्रकार"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गन्ध पृथिवीमात्रवृत्ति और द्विविध है (तर्कसङ्ग्रह २/१२; note §5.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q16",
+      "prompt_hi": "स्पर्श तीन प्रकार का है और किन भूतों में रहता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पृथिवी, जल, तेजस् और वायु में — आकाश को छोड़कर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "केवल वायु में"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पाँचों भूतों में"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "पृथिवी और जल में"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "शीत जल में, उष्ण तेजस् में, अनुष्णाशीत पृथिवी और वायु में; आकाश में स्पर्श नहीं (तर्कसङ्ग्रह २/१३; note §5.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q17",
+      "prompt_hi": "शब्द किस महाभूत का विशेष गुण है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आकाश"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वायु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "तेजस्"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "पृथिवी"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "पाँच सार्थ गुणों में से शब्द आकाश का विशेष गुण है, जैसे गन्ध पृथिवी का (note §5.1–5.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q18",
+      "prompt_hi": "शब्द–आकाश–श्रोत्र के साथ कौन-सी जोड़ी सही है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रस–अप्–जिह्वा"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गन्ध–वायु–घ्राण"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रूप–पृथिवी–चक्षु"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्पर्श–तेजस्–त्वक्"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गन्ध पृथिवी का है, रूप तेजस् का, स्पर्श वायु का; रस–अप्–जिह्वा ही सही जोड़ी है (note §5.1)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q19",
+      "prompt_hi": "गुर्वादि गुण किस रूप में आते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दस विपरीत जोड़ों में"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "एक सीधी सूची में, बिना जोड़ों के"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "तीन वर्गों में"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल पाँच जोड़ों में"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गुरु-लघु, शीत-उष्ण, स्निग्ध-रूक्ष … इस प्रकार दस जोड़े; यही जोड़ी-विधि चिकित्सा का तरीका है (note §6.1)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q20",
+      "prompt_hi": "चरक ने पार्थिव द्रव्यों में कौन-से गुण प्रधान कहे हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुरु, खर, कठिन, मन्द, स्थिर, विशद, सान्द्र, स्थूल और गन्ध"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "उष्ण, तीक्ष्ण, सूक्ष्म, लघु, रूक्ष"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "लघु, शीत, रूक्ष, खर, विशद, सूक्ष्म"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मृदु, लघु, सूक्ष्म, श्लक्ष्ण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "पार्थिव द्रव्य इन गुणों में बहुल हैं और उपचय, संघात, गौरव, स्थैर्य करते हैं (च. सू. २६/११; note §6.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q21",
+      "prompt_hi": "आग्नेय द्रव्य क्या करते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दाह, पाक, प्रभा और वर्ण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "उपचय, संघात, गौरव, स्थैर्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रौक्ष्य, ग्लानि, विचार, लाघव"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मार्दव, सौषिर्य, लाघव"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "आग्नेय द्रव्य उष्ण-तीक्ष्ण-सूक्ष्म-लघु-रूक्ष-विशद और रूप-बहुल होते हैं; वे दाह, पाक, प्रभा और वर्ण करते हैं (च. सू. २६/११)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q22",
+      "prompt_hi": "वायव्य द्रव्यों के प्रधान गुण और कर्म क्या हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "लघु, शीत, रूक्ष, खर, विशद, सूक्ष्म, स्पर्श-बहुल; रौक्ष्य, ग्लानि, विचार, लाघव"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मृदु, लघु, सूक्ष्म, श्लक्ष्ण; मार्दव, सौषिर्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुरु, स्थिर, सान्द्र; उपचय, स्थैर्य"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "उष्ण, तीक्ष्ण, रूप-बहुल; दाह, पाक"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/११ वायव्य द्रव्यों को यही गुण और यही चार कर्म देता है (note §6.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q23",
+      "prompt_hi": "आकाशात्मक द्रव्य किन गुणों से युक्त हैं और क्या करते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "मृदु, लघु, सूक्ष्म, श्लक्ष्ण, शब्द-बहुल; मार्दव, सौषिर्य, लाघव"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुरु, स्थूल, सान्द्र; संघात, स्थैर्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उष्ण, तीक्ष्ण; दाह, पाक"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "शीत, स्निग्ध; क्लेद, मार्दव"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "आकाशात्मक द्रव्य मृदु, लघु, सूक्ष्म, श्लक्ष्ण और शब्द-बहुल हैं; वे मार्दव, सौषिर्य और लाघव करते हैं (च. सू. २६/११)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q24",
+      "prompt_hi": "परादि गुणों की सूची में कौन आता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "युक्ति"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुरु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "स्नेह"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "शब्द"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "पर, अपर, युक्ति, संख्या, संयोग, विभाग, पृथक्त्व, परिमाण, संस्कार, अभ्यास — ये दस परादि हैं (च. सू. २६/२९–३०)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q25",
+      "prompt_hi": "परादि गुण किस सूत्र में गिनाए गए हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "च. सू. २६/२९–३०"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "च. सू. १/५१"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "च. सू. ८/११"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "च. सू. १/५९"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "'परापरत्वे युक्तिश्च …' से परादि दस की सूची च. सू. २६/२९–३० में है (note §7.1)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q26",
+      "prompt_hi": "'संस्कारः करणं मतम्' — संस्कार का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "द्रव्य को संसाधित करना, तैयार करना"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "बार-बार दोहराना"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मापना"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "अलग करना"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "संस्कार = करण, अर्थात् द्रव्य को विधि से तैयार करना; अभ्यास अलग गुण है (च. सू. २६/३१–३४; note §7.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q27",
+      "prompt_hi": "अभ्यास का लक्षण क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "भावाभ्यसन, शीलन, सतत क्रिया"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दो द्रव्यों का मेल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "भागशः ग्रहण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "परिमाण का निर्धारण"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "'भावाभ्यसनमभ्यासः शीलनं सततक्रिया' — बार-बार करना ही अभ्यास है (च. सू. २६/३१–३४)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q28",
+      "prompt_hi": "पर और अपर का विचार किन सात स्थानों में होता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "देश, काल, वय, मान, पाक, वीर्य, रस"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "देश, काल, वय, बल, वर्ण, स्पर्श, गन्ध"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मान, संख्या, संयोग, विभाग, पृथक्त्व, संस्कार, अभ्यास"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दोष, दूष्य, स्रोतस्, अग्नि, कोष्ठ, प्रकृति, वय"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/३१ में यही सात स्थान गिनाए हैं जहाँ पर-अपर का निर्णय होता है (note §7.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q29",
+      "prompt_hi": "संयोग के विषय में चरक क्या कहते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दो या सब द्रव्यों के सहयोग से होता है और अनित्य है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "नित्य और अपरिवर्तनीय है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल औषधों में होता है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "विभाग का पर्याय है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "'द्रव्याणां द्वन्द्वसर्वैककर्मजोऽनित्य एव च' — संयोग अनित्य है; विभाग उसका विपरीत है (च. सू. २६/३१–३४)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q30",
+      "prompt_hi": "परादि गुण न जानने पर क्या होता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "चिकित्सा यथावत् नहीं चलती"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रोगी की मृत्यु निश्चित हो जाती है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "द्रव्य निष्फल नहीं होता"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल निदान गलत होता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "'चिकित्सा यैरविदितैर्न यथावत् प्रवर्तते' — इनके बिना चिकित्सा ठीक से नहीं चलती (च. सू. २६/३५; note §7.3)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q31",
+      "prompt_hi": "अध्यात्मिक गुण कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "बुद्धि, इच्छा, द्वेष, सुख, दुःख, प्रयत्न"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "शब्द, स्पर्श, रूप, रस, गन्ध"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पर, अपर, युक्ति, संख्या, संयोग, विभाग"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सत्त्व, रजस्, तमस्"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "ये छह आत्मन् के गुण हैं और मनोविकार तथा प्रज्ञापराध का द्वार हैं (च. सू. १/४९; note §8)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q32",
+      "prompt_hi": "'प्रयत्नादि चेष्टितं कर्म' — यह पंक्ति किस अध्याय की ओर संकेत करती है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "कर्म — पंचम अध्याय"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "द्रव्य — तृतीय अध्याय"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रस — षष्ठ अध्याय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दोष — विंशति अध्याय"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "कर्म का लक्षण 'प्रयत्न से आरम्भ होने वाली चेष्टा' यहीं से आता है; यह पंचम अध्याय का बीज है (note §4.3, §8)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q33",
+      "prompt_hi": "च. सू. १/५९ के अनुसार वात के सात गुण कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रूक्ष, शीत, लघु, सूक्ष्म, चल, विशद, खर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुरु, शीत, मृदु, स्निग्ध, मधुर, स्थिर, पिच्छिल"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उष्ण, तीक्ष्ण, द्रव, सर, स्निग्ध, लघु, विशद"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "लघु, रूक्ष, उष्ण, सूक्ष्म, सर, द्रव, विशद"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "वात रूक्ष, शीत, लघु, सूक्ष्म, चल, विशद और खर है; उसके विपरीत गुण वाले द्रव्य उसका शमन करते हैं (च. सू. १/५९)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q34",
+      "prompt_hi": "च. सू. १/६१ के अनुसार कफ के सात गुण कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुरु, शीत, मृदु, स्निग्ध, मधुर, स्थिर, पिच्छिल"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रूक्ष, शीत, लघु, सूक्ष्म, चल, विशद, खर"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उष्ण, तीक्ष्ण, लघु, रूक्ष, सर, द्रव, विशद"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गुरु, उष्ण, स्निग्ध, मधुर, सर, द्रव, पिच्छिल"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "कफ गुरु, शीत, मृदु, स्निग्ध, मधुर, स्थिर और पिच्छिल है; विपरीत गुणों से शांत होता है (च. सू. १/६१)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q35",
+      "prompt_hi": "'विपरीत गुण' नियम क्या कहता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "समान गुण बढ़ाता है, विपरीत गुण शमन करता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "विपरीत गुण सदा हानि करता है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुण से चिकित्सा नहीं होती"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "विपरीत गुण केवल वात में लागू होता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "यही द्रव्य-गुण-कर्म विचार का इंजन है: वात और कफ दोनों के लिए चरक यही नियम देते हैं (च. सू. १/५९, १/६१; note §9.1)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q36",
+      "prompt_hi": "च. सू. २६/१३ के अनुसार द्रव्य कितने प्रकार से कर्म करते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "तीन — द्रव्य-प्रभाव, गुण-प्रभाव, और दोनों मिलकर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दो — गुण-प्रभाव और वीर्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल गुण-प्रभाव से"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "चार — रस, वीर्य, विपाक, प्रभाव"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "'न तु केवलं गुणप्रभावादेव' — तीनों प्रभाव चरक ने नाम से गिनाए हैं (note §9.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q37",
+      "prompt_hi": "दो द्रव्यों के गुण समान हों पर कर्म भिन्न — इसका कारण क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "प्रभाव — द्रव्य-प्रभाव उनका भेद करता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुणों की गिनती में भूल होती है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "क्योंकि गुण निश्चेष्ट है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्योंकि रस सदा भिन्न होता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गुण विश्लेषण का भाग है, पूरा कारण नहीं; शेष प्रभाव है (च. सू. २६/१३; note §9.2)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q38",
+      "prompt_hi": "अष्टाङ्गहृदय, सूत्र ९/४ क्या कहता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुर्वादि गुण द्रव्य में रहते हैं, जिसका आश्रय रस है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुण ४१ हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "त्रिगुण प्रकृति के अंश हैं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गन्ध पृथिवी में मात्र रहता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "'गुर्वादयो गुणा द्रव्ये पृथिव्यादौ रसाश्रये' — यही आश्रित संबंध एक पंक्ति में (अ. हृ. सू. ९/४; note §9.3)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q39",
+      "prompt_hi": "मेदोरोग और स्थौल्य में कौन-से गुण सबसे अधिक वर्जनीय हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुरु और स्निग्ध"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रूक्ष और लघु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उष्ण और तीक्ष्ण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "विशद और खर"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "गुरु-स्निग्ध कफ और मेद को बढ़ाते हैं; इनके विपरीत रूक्ष-लघु-उष्ण वर्जन-चिकित्सा का आधार हैं (note §10)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q40",
+      "prompt_hi": "'गुरु का अर्थ high molecular weight है' — यह क्यों गलत है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "यह उपमा है, परिभाषा नहीं; गुरु द्रव्याश्रित गुण है जो भार और उपचय से पहचाना जाता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "क्योंकि गुरु का अर्थ भारी नहीं होता"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "क्योंकि आधुनिक विज्ञान गलत है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्योंकि गुरु अभौतिक है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "आधुनिक समानांतर कार्य की उपमा हैं, अनुवाद नहीं; गुरु की परिभाषा गुण के रूप में है (note §11)।",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    }
+  ],
+  "written": [
+    {
+      "heading": "SAQ — लघु उत्तर (2–5 अंक)",
+      "questions": [
+        {
+          "kind": "saq",
+          "prompt_hi": "गुण का लक्षण दीजिए और 'निश्चेष्ट' शब्द की संगति समझाइए।",
+          "marks": 3,
+          "answer_points": "च. सू. १/५१: समवायी तु निश्चेष्टः कारणं गुणः — गुण समवायी कारण है और निश्चेष्ट है, अर्थात् उसकी अपनी चेष्टा नहीं। इसीलिए गुण 'करता' नहीं; द्रव्य कर्म करता है और गुण उस कर्म को उस जाति का बनाता है। इसी बात को च. सू. २६/१३ दूसरी ओर से कहता है: द्रव्य केवल गुण-प्रभाव से कार्मुक नहीं होते। भूल: 'गुण क्रिया करता है' कहना।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01"
+          ]
+        },
+        {
+          "kind": "saq",
+          "prompt_hi": "चरक के ४१ गुणों का विभाजन लिखिए और प्रत्येक समूह का एक उदाहरण दीजिए।",
+          "marks": 3,
+          "answer_points": "च. सू. १/४९: सार्थ ५ (शब्द, स्पर्श, रूप, रस, गन्ध), गुर्वादि २० (गुरु से द्रव तक), अध्यात्मिक ६ (बुद्धि से प्रयत्न तक), परादि १० (पर से अभ्यास तक) — योग ४१। सार्थ इन्द्रियों के अर्थ हैं, गुर्वादि वे हैं जिनसे वैद्य औषध चुनता है, अध्यात्मिक आत्मन् के गुण हैं, परादि चिकित्सा-सिद्धि के उपाय हैं (२६/२९–३०, २६/३५)।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01"
+          ]
+        },
+        {
+          "kind": "saq",
+          "prompt_hi": "सांख्य के गुण और चरक के गुण में क्या भेद है? एक वाक्य में निर्णय दीजिए।",
+          "marks": 4,
+          "answer_points": "सांख्य में गुण प्रकृति के तीन अंश हैं — सत्त्व, रजस्, तमस्; वे द्रव्य के धर्म नहीं, द्रव्य जिनसे बना है वह सामग्री है (सांख्यकारिका १२–१३, योगसूत्र २/१९)। चरक में गुण द्रव्याश्रित, समवायी और निश्चेष्ट धर्म है, और ४१ हैं (च. सू. १/५१, १/४९)। निर्णय: शब्द एक, पदार्थ दो — इन्हें मिलाना मूल भूल है।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam"
+          ]
+        },
+        {
+          "kind": "saq",
+          "prompt_hi": "परादि गुण चिकित्सा में अनिवार्य क्यों हैं? दो उदाहरणों से समझाइए।",
+          "marks": 4,
+          "answer_points": "च. सू. २६/३५: चिकित्सा यैरविदितैर्न यथावत् प्रवर्तते। परिमाण = मात्रा, संयोग = किसके साथ मिलाया जाए, संस्कार = कैसे संसाधित किया जाए, अभ्यास = कितने समय तक दिया जाए, पर/अपर = देश-काल-वय-मान-पाक-वीर्य-रस में तीव्र या मन्द (२६/३१–३४)। अतः गुण चुनना पर्याप्त नहीं, मात्रा और योजना भी परादि से तय होती है।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam"
+          ]
+        },
+        {
+          "kind": "saq",
+          "prompt_hi": "अध्यात्मिक छह गुण कौन-से हैं और वे प्रज्ञापराध से कैसे जुड़ते हैं?",
+          "marks": 5,
+          "answer_points": "बुद्धि, इच्छा, द्वेष, सुख, दुःख, प्रयत्न (च. सू. १/४९, 'बुद्धिः प्रयत्नान्ताः')। ये आत्मन् के गुण हैं, इन्द्रियार्थ नहीं। बुद्धि का दुरुपयोग ही प्रज्ञापराध है, और च. सू. ११ उसे सब रोगों का मूल कहता है; इच्छा-द्वेष राग-द्वेष बनकर मनोविकार चलाते हैं; प्रयत्न से कर्म की ओर जाना होता है ('प्रयत्नादि चेष्टितं कर्म', १/४९)। भूल: इन्हें त्रिगुण या सार्थ गुण कहना।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "LAQ — दीर्घ उत्तर (8–10 अंक)",
+      "questions": [
+        {
+          "kind": "laq",
+          "prompt_hi": "गुण की व्युत्पत्ति, लक्षण, संख्या और महत्व क्रम से लिखिए।",
+          "marks": 10,
+          "answer_points": "व्युत्पत्ति: गुण् धातु से — आमन्त्रण और सेवन के अर्थ में; दो अर्थ निकलते हैं, 'जिसे बार-बार लिया जाए' और 'जो दूसरे की सेवा करे, अधीन हो' — दूसरा अर्थ तकनीकी है (टीका-परंपरा, सारांश)। लक्षण: च. सू. १/५१ — आश्रित, समवायी, निश्चेष्ट। संख्या: ४१ = ५+२०+६+१० (१/४९)। महत्व: दोष के गुण पढ़ो, विपरीत गुण चुनो (१/५९, १/६१); पर गुण ही सब कुछ नहीं — प्रभाव भी है (२६/१३); और गुण द्रव्य में ही रहता है (अ. हृ. सू. ९/४)। अंक-विभाजन: व्युत्पत्ति २, लक्षण ३, संख्या २, महत्व ३।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01",
+            "ashtanga.hridaya.sutra.09"
+          ]
+        },
+        {
+          "kind": "laq",
+          "prompt_hi": "पाँच सार्थ गुणों को भूत, इन्द्रिय और तर्कसङ्ग्रह के लक्षण के साथ तालिका में लिखिए।",
+          "marks": 10,
+          "answer_points": "च. सू. ८/११: पञ्चेन्द्रियार्थाः शब्दस्पर्शरूपरसगन्धाः। जोड़े: शब्द-आकाश-श्रोत्र; स्पर्श-वायु-त्वक्; रूप-तेजस्-चक्षु; रस-अप्-जिह्वा; गन्ध-पृथिवी-घ्राण। तर्कसङ्ग्रह २/१०–१३: रूप चक्षुर्मात्रग्राह्य, सप्तविध, पृथिवी-जल-तेज में; रस रसनग्राह्य, षड्विध, पृथिवी-जल में; गन्ध घ्राणग्राह्य, द्विविध, पृथिवी मात्र; स्पर्श त्वग्ग्राह्य, त्रिविध, चार भूतों में (आकाश छोड़कर); शब्द आकाश मात्र। निष्कर्ष: प्रत्येक गुण एक इन्द्रिय से ही ग्राह्य और एक या अधिक भूतों में वृत्ति — यही आयुर्वेद की 'अपनी इन्द्रिय, अपना अर्थ' धारणा का न्याय-आधार है।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.08",
+            "tarka.sangraha.02"
+          ]
+        },
+        {
+          "kind": "laq",
+          "prompt_hi": "गुर्वादि बीस गुणों के जोड़े दीजिए और चरक के अनुसार प्रत्येक महाभूत के प्रधान गुण तथा उनके कर्म लिखिए।",
+          "marks": 10,
+          "answer_points": "बीस = गुरु-लघु, शीत-उष्ण, स्निग्ध-रूक्ष, मन्द-तीक्ष्ण, स्थिर-चल, मृदु-कठिन, विशद-पिच्छिल, श्लक्ष्ण-खर, सूक्ष्म-स्थूल, सान्द्र-द्रव; सीमा 'गुर्वादयो … द्रवान्ताः' (२६/१०)। च. सू. २६/११: पार्थिव — गुरु खर कठिन मन्द स्थिर विशद सान्द्र स्थूल गन्ध-बहुल, कर्म उपचय-संघात-गौरव-स्थैर्य; आग्नेय — उष्ण तीक्ष्ण सूक्ष्म लघु रूक्ष विशद रूप-बहुल, कर्म दाह-पाक-प्रभा-वर्ण; वायव्य — लघु शीत रूक्ष खर विशद सूक्ष्म स्पर्श-बहुल, कर्म रौक्ष्य-ग्लानि-विचार-लाघव; आकाशात्मक — मृदु लघु सूक्ष्म श्लक्ष्ण शब्द-बहुल, कर्म मार्दव-सौषिर्य-लाघव। जल का स्वतंत्र उल्लेख इस सूत्र में नहीं; स्निग्ध-द्रव गुण उसके माध्यम से आते हैं — यह गैप नाम से बताया जाए।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam"
+          ]
+        },
+        {
+          "kind": "laq",
+          "prompt_hi": "गुणप्राधान्यता को प्रभाव के साथ समझाइए और विपरीत गुण चिकित्सा की सीमा बताइए।",
+          "marks": 8,
+          "answer_points": "पक्ष १: गुण कर्म तय करते हैं — वात रूक्ष-शीत-लघु-सूक्ष्म-चल-विशद-खर है, विपरीत गुण वाले द्रव्य उसे शांत करते हैं (१/५९); कफ गुरु-शीत-मृदु-स्निग्ध-मधुर-स्थिर-पिच्छिल है, विपरीत से शांत (१/६१)। पक्ष २: 'चिकित्सा यैरविदितैर्न यथावत् प्रवर्तते' (२६/३५) — गुण जानना अनिवार्य। सीमा: २६/१३ — द्रव्य द्रव्य-प्रभाव, गुण-प्रभाव या दोनों से कर्म करते हैं; इसलिए समान गुण वाले दो द्रव्य समान कर्म नहीं करते। निष्कर्ष: गुण विश्लेषण-योग्य भाग है, पूरा कारण नहीं; और विपरीत गुण नियम शमन का नियम है, मात्रा-काल-अग्नि का निर्णय परादि गुणों से होता है।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Viva — मौखिक (2–3 अंक)",
+      "questions": [
+        {
+          "kind": "viva",
+          "prompt_hi": "गुण निश्चेष्ट है तो द्रव्य कर्म कैसे करता है?",
+          "marks": 2,
+          "answer_points": "द्रव्य समवायी कारण है और उसमें कर्म रहता है; गुण केवल यह तय करता है कि कर्म किस जाति का होगा (च. सू. १/५१)। जैसे गुरु-स्निग्ध द्रव्य का कर्म उपचय-क्लेद की ओर जाता है, रूक्ष-लघु का शोष-लाघव की ओर (२६/११)।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01"
+          ]
+        },
+        {
+          "kind": "viva",
+          "prompt_hi": "तर्कसङ्ग्रह के २४ में वेग क्यों नहीं है?",
+          "marks": 2,
+          "answer_points": "तर्कसङ्ग्रह १/४ वेग को अलग गुण नहीं गिनाता; वह संस्कार में अन्तर्भूत है, और सूची में धर्म-अधर्म हैं। जो पाठ २४ में वेग जोड़कर धर्म-अधर्म छोड़ता है, वह सूत्र-पाठ से भिन्न है — इसे भूल से सुधारना नहीं, अंतर बताना चाहिए।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "tarka.sangraha.01"
+          ]
+        },
+        {
+          "kind": "viva",
+          "prompt_hi": "रोगी में कफ और मेद दोनों अधिक हैं — आप किन गुणों से सोचेंगे और क्यों?",
+          "marks": 3,
+          "answer_points": "कफ के गुण गुरु, शीत, मृदु, स्निग्ध, मधुर, स्थिर, पिच्छिल (१/६१); मेद भी गुरु-स्निग्ध को बढ़ाता है। अतः विपरीत गुण — रूक्ष, लघु, उष्ण, तीक्ष्ण, विशद, खर — चुनूँगा, पर मात्रा और काल परादि गुणों से तय करूँगा (परिमाण, संयोग, संस्कार, अभ्यास; २६/३१–३५), और यह भी याद रखूँगा कि समान गुण वाले दो द्रव्य समान कर्म नहीं करते (२६/१३)।",
+          "refs": [
+            "note.padartha-vijnanam.04-guna-vijnaneeyam",
+            "charaka.sutra.01"
+          ]
+        }
+      ]
+    }
+  ]
+}
