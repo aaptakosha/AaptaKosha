@@ -1666,6 +1666,97 @@ def ks21_meda_dhatu():
 
 
 
+# ---------------------------------------------------------------- क्रियाशरीर 22 शुक्र-आर्तव
+def ks22_hpo_axis():
+    s = Svg(800, 470, "पुरुष-अक्ष — the male axis",
+            "Pulsatile GnRH to FSH and LH, the two testicular cell types and their feedbacks, and the temperature requirement.")
+    s.header("पुरुष प्रजनन-अक्ष", "GnRH → FSH/LH → सर्टोली और लाइडिग")
+    a = P["blue"]; b = P["saffron"]; c = P["green"]
+    s.rect(300, 128, 200, 54, fill=a[1], stroke=a[0], sw=2, rx=12)
+    s.text(400, 160, "अधःश्चेतक — GnRH", 17, a[2], bold=True, anchor="middle")
+    s.arrow_down(400, 182, 208, LINE, 3)
+    s.rect(300, 212, 200, 46, fill=a[1], stroke=a[0], sw=2, rx=12)
+    s.text(400, 240, "पीयूष — FSH · LH", 17, a[2], bold=True, anchor="middle")
+    s.arrow_down(340, 258, 292, LINE, 2)
+    s.arrow_down(460, 258, 292, LINE, 2)
+    s.rect(34, 296, 340, 96, fill=b[1], stroke=b[0], sw=2, rx=12)
+    s.text(52, 322, "सर्टोली कोशिका (FSH)", 18, b[2], bold=True)
+    s.text(52, 346, "रक्त-वृषण अवरोध · पोषण · ABP", 15, INK, maxw=304)
+    s.text(52, 368, "इनहिबिन → FSH का नियंत्रण", 15, INK, maxw=304)
+    s.text(52, 386, "शुक्राणु-निर्माण ≈ ७४ दिन", 14, INK, maxw=304)
+    s.rect(410, 296, 356, 96, fill=c[1], stroke=c[0], sw=2, rx=12)
+    s.text(428, 322, "लाइडिग कोशिका (LH)", 18, c[2], bold=True)
+    s.text(428, 346, "टेस्टोस्टेरोन", 16, INK, maxw=320)
+    s.text(428, 368, "फीडबैक → अधःश्चेतक और पीयूष (LH)", 14, INK, maxw=320)
+    s.text(428, 386, "DHT (5α-रीडक्टेज़) · एस्ट्रोजन (एरोमेटेज़)", 13, INK, maxw=320)
+    s.text(400, 420, "वृषण शरीर के ताप से लगभग २ °C ठंडा — क्रिप्टोर्किडिज़्म और ऊष्मा शुक्राणु-निर्माण बिगाड़ते हैं", 15, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks22_ovarian_cycle():
+    s = Svg(800, 500, "स्त्री-चक्र — ovarian and uterine cycles together",
+            "The 28-day cycle: follicular phase with FSH and oestrogen, the LH surge and ovulation at day 14, the fixed luteal phase, and the matching endometrial phases.")
+    s.header("अंडाशयी और गर्भाशयी चक्र", "२८ दिन · फॉलिकुलर बदलती है, ल्यूटियल लगभग १४ दिन स्थिर")
+    # timeline
+    x0, x1, y = 60, 740, 150
+    s.line(x0, y, x1, y, INK, 3)
+    for d, lab in [(x0, "१"), (400, "१४"), (x1, "२८")]:
+        s.line(d, y - 8, d, y + 8, INK, 2)
+        s.text(d, y + 30, lab, 15, MUTED, anchor="middle")
+    s.text(400, y - 18, "अंडोत्सर्ग — LH सर्ज", 15, P["red"][2], bold=True, anchor="middle")
+    s.rect(60, 196, 340, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(76, 220, "फॉलिकुलर अवस्था (१–१४)", 17, P["saffron"][2], bold=True, maxw=310)
+    s.text(76, 242, "FSH → पुटिका; थेका एंड्रोजन, ग्रेनुलोसा एस्ट्रोजन", 11, INK, maxw=336)
+    s.rect(408, 196, 332, 60, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
+    s.text(424, 220, "ल्यूटियल अवस्था (१५–२८)", 17, P["purple"][2], bold=True, maxw=302)
+    s.text(424, 242, "पीतपिंड — प्रोजेस्टेरॉन + एस्ट्रोजन + इनहिबिन", 13, INK, maxw=302)
+    s.rect(60, 272, 340, 56, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
+    s.text(76, 296, "गर्भाशय — प्रोलिफरेटिव (६–१४)", 16, P["red"][2], bold=True, maxw=310)
+    s.text(76, 316, "एस्ट्रोजन से पुनर्रचना, ग्रंथियाँ सीधी", 14, INK, maxw=310)
+    s.rect(408, 272, 332, 56, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=10)
+    s.text(424, 296, "गर्भाशय — सेक्रेटरी (१५–२८)", 16, P["teal"][2], bold=True, maxw=302)
+    s.text(424, 316, "प्रोजेस्टेरॉन से ग्रंथियाँ कुंडलित, ग्लाइकोजन", 13, INK, maxw=302)
+    s.rect(60, 344, 680, 56, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
+    s.text(76, 368, "ऋतुस्राव (१–५) — प्रोजेस्टेरॉन-एस्ट्रोजन की गिरावट से कार्यात्मक स्तर निकलता है", 16, P["blue"][2], bold=True, maxw=650)
+    s.text(76, 390, "सर्पिल धमनी संकुचन और प्रोस्टाग्लैंडिन · hCG न मिले तो पीतपिंड लुप्त", 14, INK, maxw=650)
+    s.text(400, 428, "चक्र २१–३५ दिन · प्रवाह २–७ दिन · रक्तस्राव ३०–४० mL · ८० mL से अधिक = मेनोरेजिया", 15, MUTED, anchor="middle", maxw=740)
+    s.text(400, 452, "अंडोत्सर्ग के चिह्न — BBT ०.३–०.५ °C वृद्धि, स्पिनबार्काइट श्लेष्मा, मध्य-चक्र वेदना, LH किट", 14, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks22_shukra_artava():
+    s = Svg(800, 470, "शुक्र और आर्तव — two seeds, two roots",
+            "Shukra as the last dhatu, saumya, half an anjali with six karmas; artava from rasa, agneya, twelve to fifty, with ritukala of twelve nights.")
+    s.header("शुक्र और आर्तव", "च. शा. २/४ · च. वि. ५/७ · सु. सू. १४/६ · सु. शा. ३/६")
+    b = P["blue"]; r = P["red"]
+    s.rect(34, 128, 356, 118, fill=b[1], stroke=b[0], sw=2, rx=14)
+    s.text(52, 156, "शुक्र — अन्तिम धातु", 19, b[2], bold=True, maxw=320)
+    s.text(52, 182, "सौम्य · अर्ध अञ्जलि", 16, INK, maxw=320)
+    s.text(52, 206, "कर्म — धैर्य, च्यवन, प्रीति,", 15, INK, maxw=320)
+    s.text(52, 226, "देहबल, हर्ष, बीज", 15, INK, maxw=320)
+    s.text(52, 242, "मूल — वृषण-शेफ (चरक) · स्तन-वृषण (सुश्रुत)", 13, INK, maxw=320)
+    s.rect(410, 128, 356, 118, fill=r[1], stroke=r[0], sw=2, rx=14)
+    s.text(428, 156, "आर्तव — रस से, आग्नेय", 19, r[2], bold=True, maxw=320)
+    s.text(428, 182, "१२ वर्ष के बाद से ५० तक", 16, INK, maxw=320)
+    s.text(428, 206, "शुद्ध — शश-रक्त या लाक्षा-रस वर्ण,", 15, INK, maxw=320)
+    s.text(428, 226, "वस्त्र पर दाग न छोड़े", 15, INK, maxw=320)
+    s.text(428, 242, "मूल — गर्भाशय + आर्तववाहिनी धमनियाँ", 13, INK, maxw=320)
+    s.rect(34, 262, 356, 76, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
+    s.text(52, 290, "ऋतुकाल", 18, P["green"][2], bold=True)
+    s.text(52, 314, "आर्तव दिखने के बाद बारह रात्रि", 15, INK, maxw=320)
+    s.text(52, 332, "अदृष्टार्तव ऋतु — कुछ आचार्य", 14, INK, maxw=320)
+    s.rect(410, 262, 356, 76, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
+    s.text(428, 290, "दो पाठ", 18, P["purple"][2], bold=True)
+    s.text(428, 314, "बाह्यपुष्प — दृश्य रज", 15, INK, maxw=320)
+    s.text(428, 332, "अन्तःपुष्प — शुक्र से मिलने वाला बीज", 14, INK, maxw=320)
+    s.rect(34, 350, 732, 56, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
+    s.text(54, 374, "क्षय", 17, P["saffron"][2], bold=True, maxw=690)
+    s.text(54, 396, "शुक्र — मेढ्र-वृषण वेदना, मैथुन-अशक्ति, चिरात् प्रसेक · आर्तव — समय पर अभाव, अल्पता, योनि-वेदना", 13, INK, maxw=690)
+    s.text(400, 434, "आर्तव आग्नेय और शुक्र सौम्य — दोनों से बना गर्भ आग्नि-सोमीय (सु. सू. १४/७)", 15, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1699,6 +1790,9 @@ FIGS = {
     "ks-21-fat-storage": ks21_fat_storage,
     "ks-21-sthaulya": ks21_sthaulya,
     "ks-21-meda-dhatu": ks21_meda_dhatu,
+    "ks-22-hpo-axis": ks22_hpo_axis,
+    "ks-22-ovarian-cycle": ks22_ovarian_cycle,
+    "ks-22-shukra-artava": ks22_shukra_artava,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
