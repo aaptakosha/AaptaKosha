@@ -16,6 +16,11 @@ Every entry has a `content_id`, a `kind` and a `path`.
 | `dravya_set` | `data/dravya/` | 65 dravya cards (paryaya, rasa-panchaka, dosha karma, gana, indications, dose, kalpa) compiled from API Part I + Bhavaprakasha Nighantu — `review_status: needs_expert_review`. |
 | `daily_shloka_set` | `data/daily/` | Rotation used for "shloka of the day". |
 
+`redirects.json` (package root, outside `data/` because it is not content) records the ids that were
+renamed after their pages had been published. `apps/web/next.config.ts` turns each pair into permanent
+redirects for every route shape that served the old id, so a rename never breaks a shared link. Add a pair
+when an id is renamed; never remove one.
+
 `data/provenance/` keeps legacy fields that are not shown in the apps (quality
 gates, source reconciliation, alternate transcriptions) so nothing from the old
 repository was lost. It is not bundled into the apps.

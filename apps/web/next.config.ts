@@ -31,6 +31,36 @@ function contentAliasRedirects(): Redirect[] {
 }
 
 /**
+ * Renamed content ids (`note.intro.ayurveda-prakasha` → `note.intro.ayurvedaprakasha`) are the other half of
+ * the same job: a rename removes the old id from the registry, so no alias rule can find it and the published
+ * URL would 404. `packages/content/redirects.json` records each rename once, and every route shape that
+ * served the old id redirects permanently to the same page under the new id: /study/<content_id> (and its
+ * /exam page) for a study note, /samhita/<text_id> for a text.
+ */
+const ROUTE_BY_KIND: Record<string, { base: string; shapes: string[] }> = {
+  study_note: { base: "/study", shapes: ["", "/exam"] },
+  samhita_text: { base: "/samhita", shapes: [""] },
+};
+
+function renamedIdRedirects(): Redirect[] {
+  let renames: { kind: string; from: string; to: string }[];
+  try {
+    renames = JSON.parse(readFileSync(join(process.cwd(), "../../packages/content/redirects.json"), "utf8")).renamed_ids;
+  } catch {
+    return [];
+  }
+  const out: Redirect[] = [];
+  for (const { kind, from, to } of renames) {
+    const route = ROUTE_BY_KIND[kind];
+    if (!route) continue;
+    for (const shape of route.shapes) {
+      out.push({ source: `${route.base}/${from}${shape}`, destination: `${route.base}/${to}${shape}`, permanent: true });
+    }
+  }
+  return out;
+}
+
+/**
  * Content-Security-Policy. Pages are statically generated, so per-request nonces are not
  * available: inline scripts (Next's flight data, the locale/reader boot scripts, JSON-LD)
  * need 'unsafe-inline'. Everything else is pinned: our own origin, Supabase (auth + data,
@@ -79,6 +109,7 @@ const config: NextConfig = {
         permanent: true,
       })),
       ...contentAliasRedirects(),
+      ...renamedIdRedirects(),
       // Dravya "gudmar" was a duplicate of "meshshrungi" (Gymnema sylvestre), merged 11 Dec 2026.
       { source: "/dravya/gudmar", destination: "/dravya/meshshrungi", permanent: true },
       // Long samhita chapters are split into parts; part 1 is the chapter URL itself.
