@@ -1391,14 +1391,21 @@ def ks18_oja():
     s.text(428, 272, "अभिघात, धातु-क्षय, क्रोध, शोक,", 16, INK, maxw=320)
     s.text(428, 296, "चिन्ता, श्रम, क्षुधा", 16, INK, maxw=320)
     s.text(40, 340, "तीन अवस्थाएँ — क्रम में", 19, g[2], bold=True)
-    st = [("१. वैक्षण्य / व्यापत्", "विचलित, किन्तु अभी नष्ट नहीं", "saffron"),
-          ("२. विस्रंस", "आश्रय से ढलकना", "teal"),
-          ("३. क्षय", "वास्तविक ह्रास", "red")]
+    st = [("१. वैक्षण्य / व्यापत्", "विचलित, किन्तु अभी नष्ट नहीं", "saffron", None),
+          ("२. विस्रंस", "आश्रय से ढलकना", "teal", None),
+          ("३. क्षय", "वास्तविक ह्रास", "neutral", False)]
     x = 34
-    for name, note, col in st:
+    for name, note, col, arrow in st:
         c = P[col]
-        s.rect(x, 354, 232, 62, fill=c[1], stroke=c[0], sw=2, rx=10)
-        s.text(x + 14, 380, name, 18, c[2], bold=True, maxw=206)
+        fill = _hatch_fill(s, "o18", "#9a927e") if arrow is False else c[1]
+        s.rect(x, 354, 232, 62, fill=fill, stroke=c[0], sw=2, rx=10)
+        if arrow is False:
+            s.rect(x + 7, 361, 218, 48, fill="#fffdf8", stroke="none", sw=0, rx=7)
+        if arrow is not None:
+            _arrow(s, x + 22, 374, arrow, c[0], 7)
+            s.text(x + 40, 380, name, 18, c[2], bold=True, maxw=180)
+        else:
+            s.text(x + 14, 380, name, 18, c[2], bold=True, maxw=206)
         s.text(x + 14, 402, note, 15, INK, maxw=206)
         x += 244
     s.text(400, 444, "ओज और प्रतिरक्षा एक नहीं — सम्बन्ध केवल शैक्षणिक है", 16, MUTED, anchor="middle", maxw=700)
@@ -1622,16 +1629,20 @@ def ks21_sthaulya():
             "Charaka's cycle: meda covers the pathways, vayu in the koshta fans agni, hunger and thirst rise, and only meda grows.")
     s.header("स्थौल्य का चक्र", "च. सू. २१/४–६ · मेद मार्ग ढकता है, अग्नि बढ़ती है, भूख बढ़ती है")
     g = P["red"]
-    boxes = [("१. अति-आहार, अव्यायाम, दिवास्वप्न", "गुरु-मधुर-शीत-स्निग्ध भोजन · बीज-स्वभाव", "saffron"),
-             ("२. मेद वृद्धि", "केवल मेद बढ़ता है, अन्य धातु नहीं", "red"),
-             ("३. मार्गावरोध", "मेद से स्रोतस् ढक जाते हैं", "red"),
-             ("४. कोष्ठ में वायु, अग्नि प्रदीप्त", "आहार शीघ्र पचता है, भूख-प्यास बढ़ती है", "teal"),
-             ("५. पुनः अति-आहार", "चक्र बंद हो जाता है", "purple")]
+    boxes = [("१. अति-आहार, अव्यायाम, दिवास्वप्न", "गुरु-मधुर-शीत-स्निग्ध भोजन · बीज-स्वभाव", "saffron", None),
+             ("२. मेद वृद्धि", "केवल मेद बढ़ता है, अन्य धातु नहीं", "neutral", True),
+             ("३. मार्गावरोध", "मेद से स्रोतस् ढक जाते हैं", "neutral", None),
+             ("४. कोष्ठ में वायु, अग्नि प्रदीप्त", "आहार शीघ्र पचता है, भूख-प्यास बढ़ती है", "teal", None),
+             ("५. पुनः अति-आहार", "चक्र बंद हो जाता है", "purple", None)]
     y = 132
-    for name, detail, col in boxes:
+    for name, detail, col, arrow in boxes:
         c = P[col]
         s.rect(34, y, 732, 52, fill=c[1], stroke=c[0], sw=2, rx=10)
-        s.text(52, y + 22, name, 18, c[2], bold=True, maxw=690)
+        if arrow is not None:
+            _arrow(s, 62, y + 20, arrow, c[0], 8)
+            s.text(80, y + 22, name, 18, c[2], bold=True, maxw=660)
+        else:
+            s.text(52, y + 22, name, 18, c[2], bold=True, maxw=690)
         s.text(52, y + 43, detail, 15, INK, maxw=690)
         y += 58
     s.text(400, 452, "आठ दोष — आयु-ह्रास · जव-उपरोध · कृच्छ्र-व्यवायता · दौर्बल्य · दौर्गन्ध्य · स्वेद-आबाध · क्षुधा · पिपासा", 15, MUTED, anchor="middle", maxw=740)
@@ -1668,8 +1679,11 @@ def ks21_meda_dhatu():
     s.rect(34, 330, 356, 74, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
     s.text(52, 358, "प्रमाण (च. शा. ७/१५)", 18, P["purple"][2], bold=True)
     s.text(52, 384, "मेद २ अञ्जलि · वसा ३ अञ्जलि", 16, INK, maxw=320)
-    s.rect(410, 330, 356, 74, fill=g[1], stroke=g[0], sw=2, rx=12)
-    s.text(428, 358, "क्षय (सु. सू. १५)", 18, g[2], bold=True)
+    n = P["neutral"]
+    s.rect(410, 330, 356, 74, fill=_hatch_fill(s, "m21", "#9a927e"), stroke=n[0], sw=2, rx=12)
+    s.rect(417, 337, 342, 60, fill="#fffdf8", stroke="none", sw=0, rx=9)
+    _arrow(s, 436, 352, False, n[0], 7)
+    s.text(452, 358, "क्षय (सु. सू. १५)", 18, n[2], bold=True)
     s.text(428, 384, "प्लीहा-वृद्धि · सन्धि-शून्यता · रौक्ष्य · मेदुर-मांस-प्रार्थना", 14, INK, maxw=320)
     s.text(400, 428, "मेद और वसा एक नहीं — वसा मांस की उपधातु है, मेद धातु", 16, MUTED, anchor="middle", maxw=740)
     return s
@@ -2127,10 +2141,8 @@ def ks27_asthi_vriddhi_kshaya():
     s = Svg(800, 500, "अस्थि — वृद्धि और क्षय",
             "Vriddhi signs from Ashtanga Hridaya Sutra 11/11 and kshaya signs from 11/19, whose second half belongs to majja.")
     s.header("अस्थि — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/११ · क्षय ११/१९ (एक श्लोक में अस्थि और मज्जा)")
-    s.rect(34, 130, 356, 46, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
-    s.text(212, 160, "वृद्धि — अधिक होने पर", 16, P["green"][2], bold=True, anchor="middle", maxw=340)
-    s.rect(410, 130, 356, 46, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
-    s.text(588, 160, "क्षय — घटने पर", 16, P["red"][2], bold=True, anchor="middle", maxw=340)
+    _dir_head(s, 34, 130, 356, 46, True, "वृद्धि — अधिक होने पर", 16, "k27")
+    _dir_head(s, 410, 130, 356, 46, False, "क्षय — घटने पर", 16, "k27")
 
     def row(x, y, w, col, head, body, soft=False):
         c = P[col]
@@ -2138,10 +2150,10 @@ def ks27_asthi_vriddhi_kshaya():
         s.text(x + 14, y + 26, head, 15, c[2], bold=True, maxw=w - 28)
         s.text(x + 14, y + 48, body, 13, INK, maxw=w - 28)
 
-    row(34, 190, 356, "green", "अध्यस्थि", "अस्थि पर अस्थि — ढाँचे से अधिक कठोर ऊतक")
-    row(34, 260, 356, "green", "अधिदन्त", "संख्या से अधिक दाँत")
-    row(410, 190, 356, "red", "अस्थितोद", "अस्थि में चुभने-बेधने जैसा दर्द — धारण टूटना")
-    row(410, 260, 356, "red", "शदन", "दन्त, केश और नख का गिरना-टूटना — मल का शदन")
+    row(34, 190, 356, "neutral", "अध्यस्थि", "अस्थि पर अस्थि — ढाँचे से अधिक कठोर ऊतक")
+    row(34, 260, 356, "neutral", "अधिदन्त", "संख्या से अधिक दाँत")
+    row(410, 190, 356, "neutral", "अस्थितोद", "अस्थि में चुभने-बेधने जैसा दर्द — धारण टूटना", soft=True)
+    row(410, 260, 356, "neutral", "शदन", "दन्त, केश और नख का गिरना-टूटना — मल का शदन", soft=True)
     s.rect(410, 334, 356, 34, fill=P["purple"][1], stroke=P["purple"][0], sw=1.5, rx=8)
     s.text(588, 356, "उसी श्लोक का दूसरा आधा — मज्जा-क्षय", 14, P["purple"][2], bold=True, anchor="middle", maxw=340)
     row(410, 378, 356, "purple", "सौषिर्य · भ्रम · तिमिर-दर्शन", "अस्थियों की गुहा खाली रह जाना; चक्कर और धुँधला दिखना", soft=True)
@@ -2194,7 +2206,7 @@ def ks28_majja_puran():
         c = P[col]
         s.rect(x, y, w, h, fill="#fffdf8", stroke=c[0], sw=3, rx=26)
         # inner cavity stops short of the caption strip so no text sits on a border
-        s.rect(x + 26, y + 16, w - 52, h - 74, fill=c[1] if filled else "#ffffff",
+        s.rect(x + 26, y + 16, w - 52, h - 74, fill=c[1] if filled else _hatch_fill(s, "m28", "#9a927e"),
                stroke=c[0], sw=2, rx=14)
         if filled:
             for i in range(10):
@@ -2203,13 +2215,15 @@ def ks28_majja_puran():
                 s.circle(cx, cy, 8, fill=c[0])
             s.text(x + w / 2, y + h - 22, "गुहा भरी — मज्जा का पूरण", 13, c[2], anchor="middle", maxw=w - 40)
         else:
+            s.rect(x + w / 2 - 62, y + (h - 58) / 2 - 4, 124, 34, fill="#fffdf8", stroke="none", sw=0, rx=8)
             s.text(x + w / 2, y + (h - 58) / 2 + 22, "गुहा खाली", 18, c[2], bold=True, anchor="middle", maxw=w - 40)
             s.text(x + w / 2, y + h - 22, "सौषिर्य — मज्जा-क्षय", 13, c[2], anchor="middle", maxw=w - 40)
 
     bone(34, 132, 356, 200, True, "purple")
-    bone(410, 132, 356, 200, False, "red")
+    bone(410, 132, 356, 200, False, "neutral")
     s.text(212, 356, "प्रकृत — ढाँचा और भराव दोनों ठीक", 14, P["purple"][2], bold=True, anchor="middle", maxw=340)
-    s.text(588, 356, "क्षय — ढाँचा है, भराव नहीं", 14, P["red"][2], bold=True, anchor="middle", maxw=340)
+    _arrow(s, 470, 351, False, P["neutral"][0], 7)
+    s.text(600, 356, "क्षय — ढाँचा है, भराव नहीं", 14, P["neutral"][2], bold=True, anchor="middle", maxw=300)
     s.text(400, 398, "क्षय के साथ भ्रम और तिमिर-दर्शन भी गिने गए हैं — तीनों एक ही श्लोक में", 13, MUTED, anchor="middle", maxw=740)
     s.text(400, 422, "पूरण का उलटा शब्द ही क्षय का लक्षण बन जाता है: भरा न रहना", 13, MUTED, anchor="middle", maxw=740)
     return s
@@ -2219,10 +2233,8 @@ def ks28_majja_vriddhi_kshaya():
     s = Svg(800, 480, "मज्जा — वृद्धि और क्षय",
             "Vriddhi signs of majja from Sutra 11/11 and kshaya signs from 11/19 after majjani, with the kapha qualities that explain the heaviness.")
     s.header("मज्जा — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/११ · क्षय ११/१९ (मज्जनि के बाद का आधा)")
-    s.rect(34, 130, 356, 46, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
-    s.text(212, 160, "वृद्धि — अधिक होने पर", 16, P["green"][2], bold=True, anchor="middle", maxw=340)
-    s.rect(410, 130, 356, 46, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
-    s.text(588, 160, "क्षय — घटने पर", 16, P["red"][2], bold=True, anchor="middle", maxw=340)
+    _dir_head(s, 34, 130, 356, 46, True, "वृद्धि — अधिक होने पर", 16, "k28")
+    _dir_head(s, 410, 130, 356, 46, False, "क्षय — घटने पर", 16, "k28")
 
     def row(x, y, w, col, head, body, soft=False):
         c = P[col]
@@ -2230,11 +2242,11 @@ def ks28_majja_vriddhi_kshaya():
         s.text(x + 14, y + 26, head, 15, c[2], bold=True, maxw=w - 28)
         s.text(x + 14, y + 48, body, 13, INK, maxw=w - 28)
 
-    row(34, 190, 356, "green", "नेत्र-गौरव", "आँखों में भारीपन — गुरु गुण का लक्षण")
-    row(34, 260, 356, "green", "अङ्ग-गौरव", "अंगों में भारीपन, स्नेह और बल की वृद्धि")
-    row(410, 190, 356, "red", "सौषिर्य", "अस्थियों की गुहा खाली — पूरण का अभाव")
-    row(410, 260, 356, "red", "भ्रम", "चक्कर — मज्जा-क्षय का लक्षण")
-    row(410, 330, 356, "red", "तिमिर-दर्शन", "धुँधला दिखना — मज्जनि के बाद का तीसरा लक्षण")
+    row(34, 190, 356, "neutral", "नेत्र-गौरव", "आँखों में भारीपन — गुरु गुण का लक्षण")
+    row(34, 260, 356, "neutral", "अङ्ग-गौरव", "अंगों में भारीपन, स्नेह और बल की वृद्धि")
+    row(410, 190, 356, "neutral", "सौषिर्य", "अस्थियों की गुहा खाली — पूरण का अभाव", soft=True)
+    row(410, 260, 356, "neutral", "भ्रम", "चक्कर — मज्जा-क्षय का लक्षण", soft=True)
+    row(410, 330, 356, "neutral", "तिमिर-दर्शन", "धुँधला दिखना — मज्जनि के बाद का तीसरा लक्षण", soft=True)
     s.rect(34, 330, 356, 100, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(50, 356, "गुण से लक्षण तक", 15, P["saffron"][2], bold=True, maxw=324)
     s.text(50, 380, "मज्जा कफ का आश्रय है, इसलिए", 13, INK, maxw=324)
@@ -2255,10 +2267,42 @@ def _footnote(s, lines, box_bottom, x=400, size=12, gap=24, maxw=740, first_gap=
         s.text(x, box_bottom + first_gap + gap * k, ln, size, MUTED, anchor="middle", maxw=maxw)
 
 
-def _chip(s, x, y, w, h, col, label, size=13):
+def _chip(s, x, y, w, h, col, label, size=13, fill="#ffffff"):
     c = P[col]
-    s.rect(x, y, w, h, fill="#ffffff", stroke=c[0], sw=1.5, rx=8)
+    s.rect(x, y, w, h, fill=fill, stroke=c[0], sw=1.5, rx=8)
     s.text(x + w / 2, y + h / 2 + size * 0.36, label, size, INK, anchor="middle", maxw=w - 14)
+
+
+# वृद्धि and क्षय never ride on colour: वृद्धि is solid with an up arrow, क्षय is hatched with a down arrow,
+# so direction survives greyscale, a photocopy and red-green colour blindness, and red/green stay free for
+# dosha identity.
+P.setdefault("neutral", ("#9a927e", "#f3efe4", "#4a463c"))
+
+
+def _arrow(s, x, y, up, colour=MUTED, r=9):
+    if up:
+        s.path(f"M{x-r:g},{y+r*0.7:g} L{x:g},{y-r*0.9:g} L{x+r:g},{y+r*0.7:g} Z", fill=colour, stroke=colour, sw=1)
+    else:
+        s.path(f"M{x-r:g},{y-r*0.7:g} L{x:g},{y+r*0.9:g} L{x+r:g},{y-r*0.7:g} Z", fill=colour, stroke=colour, sw=1)
+
+
+def _hatch_fill(s, key, colour="#9a927e"):
+    pid = f"hatch-{key}"
+    if not any(pid in d for d in s.defs):
+        s.defs.append(
+            f'<pattern id="{pid}" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+            f'<line x1="0" y1="0" x2="0" y2="10" stroke="{colour}" stroke-width="2.5"/></pattern>')
+    return f"url(#{pid})"
+
+
+def _dir_head(s, x, y, w, h, up, label, size=15, key="h"):
+    n = P["neutral"]
+    fill = n[1] if up else _hatch_fill(s, f"{key}{'u' if up else 'd'}")
+    s.rect(x, y, w, h, fill=fill, stroke=n[0], sw=2, rx=8)
+    tw = text_width(label, size, bold=True)
+    s.rect(x + w / 2 + 12 - tw / 2 - 10, y + 6, tw + 20, h - 12, fill="#fffdf8" if not up else n[1], stroke="none", sw=0, rx=6)
+    s.text(x + w / 2 + 12, y + h / 2 + size * 0.36, label, size, n[2], bold=True, anchor="middle", maxw=w - 56)
+    _arrow(s, x + 24, y + h / 2, up, n[0], 8)
 
 
 def ks25_vata_vriddhi_kshaya():
@@ -2268,45 +2312,41 @@ def ks25_vata_vriddhi_kshaya():
     s.rect(34, 126, 732, 44, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
     s.text(400, 154, "वृद्धि में वात के गुण बढ़ते हैं, क्षय में उसका कर्म घटता है", 14, INK, anchor="middle", maxw=700)
     # vriddhi
-    s.rect(34, 186, 356, 40, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
-    s.text(212, 212, "वृद्धि — दस लक्षण", 15, P["green"][2], bold=True, anchor="middle", maxw=340)
+    _dir_head(s, 34, 186, 356, 40, True, "वृद्धि — दस लक्षण", 15, "k25")
     up = ["कार्श्य", "कार्ष्ण्य", "उष्णकामत्व", "कम्प", "आनाह", "शकृद्ग्रह",
           "बल-निद्रा-इन्द्रिय भ्रंश", "प्रलाप", "भ्रम", "दीनता"]
     for i, name in enumerate(up):
         x = 34 + (i % 2) * 182
         y = 236 + (i // 2) * 48
-        _chip(s, x, y, 174, 40, "green", name, 12 if len(name) > 10 else 13)
+        _chip(s, x, y, 174, 40, "neutral", name, 12 if len(name) > 10 else 13)
     # kshaya
-    s.rect(410, 186, 356, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
-    s.text(588, 212, "क्षय — पाँच लक्षण", 15, P["red"][2], bold=True, anchor="middle", maxw=340)
+    _dir_head(s, 410, 186, 356, 40, False, "क्षय — पाँच लक्षण", 15, "k25")
     down = ["अङ्गसाद", "अल्प भाषित", "अल्प ईहित", "संज्ञामोह", "श्लेष्मवृद्धि-रोग"]
     for i, name in enumerate(down):
         y = 236 + i * 48
-        _chip(s, 410, y, 356, 40, "red", name, 12 if len(name) > 10 else 13)
+        _chip(s, 410, y, 356, 40, "neutral", name, 12 if len(name) > 10 else 13, fill=P["neutral"][1])
     _footnote(s, ["वृद्धि की सूची 'वृद्धस्तु कुरुतेऽनिलः' से आरम्भ होती है — उससे पहले का डेढ़ श्लोक मलों के प्राकृत कर्म का है",
                    "क्षय में वात घटता है और कफ बढ़ता है, इसलिए कफ-वृद्धि के रोग उभरते हैं"], 468)
     return s
 
 
 def ks26_kapha_vriddhi_kshaya():
-    s = Svg(800, 560, "कफ — वृद्धि और क्षय",
+    s = Svg(800, 588, "कफ — वृद्धि और क्षय",
             "Ten vriddhi signs at Ashtanga Hridaya Sutra 11/7-8 and four kshaya signs at 11/16, with the guna each sign comes from.")
     s.header("कफ — वृद्धि और क्षय", "वृद्धि अ. हृ. सू. ११/७–८     क्षय ११/१६")
     s.rect(34, 126, 732, 44, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
     s.text(400, 154, "कफ की वृद्धि गुरु और स्निग्ध बनकर दिखती है, क्षय में शून्यता और श्लथता", 14, INK, anchor="middle", maxw=700)
-    s.rect(34, 186, 356, 40, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
-    s.text(212, 212, "वृद्धि — दस लक्षण", 15, P["green"][2], bold=True, anchor="middle", maxw=340)
+    _dir_head(s, 34, 186, 356, 40, True, "वृद्धि — दस लक्षण", 15, "k26")
     up = ["अग्निमान्द्य", "प्रसेक", "आलस्य", "गौरव", "श्वैत्य", "शैत्य", "श्लथाङ्ग", "श्वास", "कास", "अतिनिद्रा"]
     for i, name in enumerate(up):
         x = 34 + (i % 2) * 182
         y = 236 + (i // 2) * 48
-        _chip(s, x, y, 174, 40, "green", name, 13)
-    s.rect(410, 186, 356, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
-    s.text(588, 212, "क्षय — चार लक्षण", 15, P["red"][2], bold=True, anchor="middle", maxw=340)
+        _chip(s, x, y, 174, 40, "neutral", name, 13)
+    _dir_head(s, 410, 186, 356, 40, False, "क्षय — चार लक्षण", 15, "k26")
     down = ["भ्रम", "श्लेष्माशय-शून्यत्व", "हृद्द्रव", "श्लथसंधिता"]
     for i, name in enumerate(down):
         y = 236 + i * 48
-        _chip(s, 410, y, 356, 40, "red", name, 12 if len(name) > 10 else 13)
+        _chip(s, 410, y, 356, 40, "neutral", name, 12 if len(name) > 10 else 13, fill=P["neutral"][1])
     s.rect(410, 440, 356, 92, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(426, 466, "गुण से लक्षण तक", 14, P["saffron"][2], bold=True, maxw=324)
     s.text(426, 490, "गुरु से गौरव, स्निग्ध-मृत्स्न से प्रसेक,", 12, INK, maxw=324)
