@@ -1531,6 +1531,8 @@ def rs17_twacha_section():
             "Skin section: five thin layers magnified in an inset, रोहिणी and मांसधरा at full depth.")
     s.header("त्वचा की सात परतें", "सु. शा. ४/४")
 
+    P.setdefault("brown", ("#7a5636", "#eddfc8", "#5a3d24"))
+
     def band_path(pts_top, pts_bot):
         d = f"M{pts_top[0][0]:.1f},{pts_top[0][1]:.1f}"
         for px, py in pts_top[1:]:
@@ -1543,7 +1545,7 @@ def rs17_twacha_section():
         return [(xa + (xb - xa) * i / n,
                  y + (amp if i % 2 else -amp) * (1 if i % 3 else 0.5)) for i in range(n + 1)]
 
-    cols = ["teal", "blue", "purple", "green", "saffron", "red", "teal"]
+    cols = ["teal", "blue", "purple", "green", "saffron", "red", "brown"]
     thin = [("अवभासिनी", "१/१८", 1 / 18), ("लोहिता", "१/१६", 1 / 16), ("श्वेता", "१/१२", 1 / 12),
             ("ताम्रा", "१/८", 1 / 8), ("वेदिनी", "१/५", 1 / 5)]
     deep = [("रोहिणी", "१", 1), ("मांसधरा", "२", 2)]
@@ -1566,7 +1568,7 @@ def rs17_twacha_section():
         s.path(d, fill="none", stroke=P[cols[min(i, len(cols) - 1)]][0], sw=2)
 
     # skin surface
-    s.path(f"M{mx0},{mtop - 4}" + "".join(f" L{px:.1f},{py - 4:.1f}" for px, py in edge(mx0, mx1, mtop)[1:]),
+    s.path(f"M{mx0},{mtop - 7}" + "".join(f" L{px:.1f},{py - 7:.1f}" for px, py in edge(mx0, mx1, mtop)[1:]),
            fill="none", stroke="#8a6a4a", sw=4)
     for i in range(10):
         hx = mx0 + 14 + i * (mx1 - mx0 - 28) / 9
@@ -1606,8 +1608,12 @@ def rs17_twacha_section():
 
     # inset frame + connector to the rind it magnifies
     s.rect(ix0 - 6, itop - 14, ix1 - ix0 + 12, ispan + 22, fill="none", stroke=MUTED, sw=1.5, rx=10, extra='stroke-dasharray="7 5"')
-    s.line(ix1 + 6, itop - 6, mx0 - 4, bounds[0] - 2, MUTED, 1.5, 'stroke-dasharray="6 4"')
-    s.line(ix1 + 6, itop + ispan + 4, mx0 - 4, bounds[5] + 2, MUTED, 1.5, 'stroke-dasharray="6 4"')
+    bx = mx0 - 16
+    s.line(bx, bounds[0], bx, bounds[5], MUTED, 2)
+    s.line(bx - 6, bounds[0], bx + 6, bounds[0], MUTED, 2)
+    s.line(bx - 6, bounds[5], bx + 6, bounds[5], MUTED, 2)
+    s.line(ix1 + 6, itop - 6, bx, bounds[0], MUTED, 1.5, 'stroke-dasharray="6 4"')
+    s.line(ix1 + 6, itop + ispan + 4, bx, bounds[5], MUTED, 1.5, 'stroke-dasharray="6 4"')
     return s
 
 
