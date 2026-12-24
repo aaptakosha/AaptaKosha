@@ -1225,6 +1225,36 @@ def rs12_sira_avedhya():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 13 (visual pass)
+def rs13_dhamani_karma():
+    """24 धमनी in three directions and what each group carries (सु. शा. ९/४-९, note.rs.13 §5-6)."""
+    s = Svg(800, 520, "धमनी — २४ का विभाजन और कर्म",
+            "Ten upward to the heart and thirty branches, ten downward through the pitta seat, four across to the hair follicles.")
+    s.header("धमनी — २४ का विभाजन और कर्म", "सु. शा. ९/३–९ · सभी नाभि-प्रभवा · हृदय पर ऊर्ध्वगा ३०")
+    groups = [("ऊर्ध्वगा", "१० → ३०", "इन्द्रिय-विषय, श्वास, जृम्भा, क्षुत्, हास्य, वाक्, रोदन", "blue"),
+              ("अधोगा", "१०", "वात, मूत्र, पुरीष, शुक्र, आर्तव; पित्ताशय में रस-विवेचन", "saffron"),
+              ("तिर्यग्गा", "४", "रोमकूपों में: स्वेद बाहर, लेप अंदर, स्पर्श-ज्ञान", "teal")]
+    top, row = 132, 104
+    for i, (name, num, karma, col) in enumerate(groups):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 200, row - 22, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(140, y + 34, name, 26, c[2], bold=True, anchor="middle")
+        s.text(140, y + 62, num, 20, INK, anchor="middle")
+        s.rect(252, y, 508, row - 22, fill="#fff", stroke=c[0], sw=2, rx=12)
+        words, line, out = karma.split(" "), "", []
+        for w in words:
+            if len(line) + len(w) > 44:
+                out.append(line); line = w
+            else:
+                line = (line + " " + w).strip()
+        out.append(line)
+        for j, ln in enumerate(out[:2]):
+            s.text(272, y + 34 + j * 24, ln, 18, INK, maxw=470)
+    s.text(400, 480, "चरक: २०० धमनी (च. शा. ७/१४) · हृदय से १० महामूल (च. सू. ३०/३) — संख्या और मूल अलग-अलग आचार्यों के", 17, MUTED, anchor="middle", maxw=740)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1257,6 +1287,7 @@ FIGS = {
     "rs-12-sira-700": rs12_sira_700,
     "rs-12-sira-avedhya": rs12_sira_avedhya,
     "rs-13-dhamani-24": rs13_dhamani_24,
+    "rs-13-dhamani-karma": rs13_dhamani_karma,
     "rs-14-srotas-13": rs14_srotas_13,
     "rs-15-kala-seven": rs15_kala_seven,
     "rs-16-panchapanchaka": rs16_panchapanchaka,
