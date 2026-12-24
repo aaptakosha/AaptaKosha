@@ -152,6 +152,46 @@ const pages = [
   ["/samhita/sarangadhara", "Madhyama Khaṇḍa"],
 ];
 
+// Permanent redirects for renamed content ids (PR 12, Dec 2026): the ten intro notes whose content_id lost its
+// hyphens and the thirteen text ids whose /samhita slug changed. Each old URL must answer 308 with Location on
+// the new URL — a 200 would mean the old page is still served (or a soft redirect page) and a 404 means the
+// rename dropped a published link. The new URL is fetched below and must answer 200 on its own.
+const redirects = [
+  ["/study/note.intro.ayurveda-prakasha", "/study/note.intro.ayurvedaprakasha"],
+  ["/study/note.intro.ayurveda-prakasha/exam", "/study/note.intro.ayurvedaprakasha/exam"],
+  ["/study/note.intro.ayurveda-sara-sangraha", "/study/note.intro.ayurvedasarasangraha"],
+  ["/study/note.intro.ayurveda-sara-sangraha/exam", "/study/note.intro.ayurvedasarasangraha/exam"],
+  ["/study/note.intro.ayurvedic-formulary-of-india", "/study/note.intro.ayurvedicformularyofindia"],
+  ["/study/note.intro.ayurvedic-formulary-of-india/exam", "/study/note.intro.ayurvedicformularyofindia/exam"],
+  ["/study/note.intro.ayurvedic-pharmacopoeia-of-india", "/study/note.intro.ayurvedicpharmacopoeiaofindia"],
+  ["/study/note.intro.ayurvedic-pharmacopoeia-of-india/exam", "/study/note.intro.ayurvedicpharmacopoeiaofindia/exam"],
+  ["/study/note.intro.bhaishajya-ratnavali", "/study/note.intro.bheshajyaratnavali"],
+  ["/study/note.intro.bhaishajya-ratnavali/exam", "/study/note.intro.bheshajyaratnavali/exam"],
+  ["/study/note.intro.rasa-ratna-samuchchaya", "/study/note.intro.rasaratnasamuccaya"],
+  ["/study/note.intro.rasa-ratna-samuchchaya/exam", "/study/note.intro.rasaratnasamuccaya/exam"],
+  ["/study/note.intro.rasa-tarangini", "/study/note.intro.rastarangini"],
+  ["/study/note.intro.rasa-tarangini/exam", "/study/note.intro.rastarangini/exam"],
+  ["/study/note.intro.rasendra-sara-sangraha", "/study/note.intro.rasendrasarasangraha"],
+  ["/study/note.intro.rasendra-sara-sangraha/exam", "/study/note.intro.rasendrasarasangraha/exam"],
+  ["/study/note.intro.siddha-yoga-sangraha", "/study/note.intro.siddhayogasangraha"],
+  ["/study/note.intro.siddha-yoga-sangraha/exam", "/study/note.intro.siddhayogasangraha/exam"],
+  ["/study/note.intro.yogaratnakara", "/study/note.intro.yogaratnakar"],
+  ["/study/note.intro.yogaratnakara/exam", "/study/note.intro.yogaratnakar/exam"],
+  ["/samhita/ashtanga-sangraha", "/samhita/ashtangasangraha"],
+  ["/samhita/ayurveda-prakasha", "/samhita/ayurvedaprakasha"],
+  ["/samhita/ayurveda-sara-sangraha", "/samhita/ayurvedasarasangraha"],
+  ["/samhita/ayurvedic-formulary-of-india", "/samhita/ayurvedicformularyofindia"],
+  ["/samhita/ayurvedic-pharmacopoeia-of-india", "/samhita/ayurvedicpharmacopoeiaofindia"],
+  ["/samhita/bhaishajya-ratnavali", "/samhita/bheshajyaratnavali"],
+  ["/samhita/bhela", "/samhita/bhel"],
+  ["/samhita/kashyapa", "/samhita/kashyap"],
+  ["/samhita/rasa-ratna-samuchchaya", "/samhita/rasaratnasamuccaya"],
+  ["/samhita/rasa-tarangini", "/samhita/rastarangini"],
+  ["/samhita/rasendra-sara-sangraha", "/samhita/rasendrasarasangraha"],
+  ["/samhita/siddha-yoga-sangraha", "/samhita/siddhayogasangraha"],
+  ["/samhita/yogaratnakara", "/samhita/yogaratnakar"],
+];
+
 const server = spawn("pnpm", ["exec", "next", "start", "-p", String(PORT)], { stdio: "inherit", env: process.env });
 const stop = () => server.kill("SIGTERM");
 try {
@@ -171,6 +211,21 @@ try {
     if (res.status !== 200) failures.push(`${path}: HTTP ${res.status}`);
     else if (needle && !body.includes(needle)) failures.push(`${path}: missing "${needle}"`);
     else console.log(`ok ${path}`);
+  }
+  // Renamed ids: the old URL redirects permanently, and the new URL serves the page directly.
+  for (const [from, to] of redirects) {
+    const res = await fetch(base + from, { redirect: "manual" });
+    const location = res.headers.get("location") ?? "";
+    const expected = new URL(to, base).toString();
+    if (res.status !== 308) failures.push(`${from}: expected a permanent redirect (308), got HTTP ${res.status}`);
+    else if (location !== expected) failures.push(`${from}: expected Location ${expected}, got ${location || "(none)"}`);
+    else console.log(`ok ${from} → ${to} (308)`);
+  }
+  const newUrls = [...new Set(redirects.map(([, to]) => to))];
+  for (const url of newUrls) {
+    const res = await fetch(base + url);
+    if (res.status !== 200) failures.push(`${url}: new URL returned HTTP ${res.status}`);
+    else console.log(`ok ${url} (200)`);
   }
   const csp = (await fetch(base + "/")).headers.get("content-security-policy") ?? "";
   if (!csp.includes("frame-ancestors 'none'") || !csp.includes("supabase.co")) failures.push(`CSP header missing or incomplete: ${csp}`);
