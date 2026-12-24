@@ -1147,6 +1147,84 @@ def ks15_atma_linga():
     s.text(60, 516, "आत्मा के जाने पर: शरीर शून्यागार, अचेतन; केवल पाँच भूत शेष = पञ्चत्व", 20, r[2], bold=True, maxw=680)
     return s
 
+# ---------------------------------------------------------------- क्रियाशरीर 16 निद्रा
+def ks16_nidra_mechanism():
+    s = Svg(800, 500, "निद्रा कैसे आती है",
+            "Two accounts side by side: चरक's tired मन and इन्द्रिय withdrawing from objects, and सुश्रुत's चेतनास्थान covered by तम.")
+    s.header("निद्रा कैसे आती है — दो मार्ग", "चरक मन और इन्द्रिय से देखते हैं, सुश्रुत चेतनास्थान से")
+    a = P["saffron"]; t = P["teal"]
+    s.rect(40, 136, 344, 40, fill=a[1], stroke=a[0], sw=2, rx=10)
+    s.text(212, 163, "चरक — च. सू. २१/३५", 21, a[2], bold=True, anchor="middle")
+    s.rect(416, 136, 344, 40, fill=t[1], stroke=t[0], sw=2, rx=10)
+    s.text(588, 163, "सुश्रुत — सु. शा. ४/३४", 21, t[2], bold=True, anchor="middle")
+    rows = [
+        ("मन क्लान्त", "हृदय = चेतनास्थान"),
+        ("इन्द्रिय क्लमान्वित", "उस पर तम का आच्छादन"),
+        ("विषयों से निवृत्ति", "चेतना का संकोच"),
+        ("निद्रा", "निद्रा प्रवेश"),
+    ]
+    y = 190
+    for i, (l, r) in enumerate(rows):
+        col = P["green"] if i == 3 else (a if True else t)
+        s.rect(40, y, 344, 46, fill="#fff", stroke=a[0] if i < 3 else P["green"][0], sw=2, rx=10)
+        s.text(58, y + 30, l, 21, INK, maxw=310)
+        s.rect(416, y, 344, 46, fill="#fff", stroke=t[0] if i < 3 else P["green"][0], sw=2, rx=10)
+        s.text(434, y + 30, r, 21, INK, maxw=310)
+        if i < 3:
+            s.arrow_down(212, y + 48, y + 64, LINE, 2)
+            s.arrow_down(588, y + 48, y + 64, LINE, 2)
+        y += 64
+    s.text(400, 474, "दोनों में निद्रा चेतना का विषयों से हटना है; हेतु कफ और तम — शा. पू. ६/२४", 19, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks16_nidra_types():
+    s = Svg(800, 566, "निद्रा के सात भेद",
+            "Seven kinds of निद्रा with the verdict of च. सू. २१/५९: भूतधात्री, अघस्य मूल, and the five counted among diseases.")
+    s.header("निद्रा के सात भेद", "च. सू. २१/५८–५९ · केवल एक भूतधात्री है")
+    rows = [
+        ("तमोभवा", "तम से", "अघ का मूल", "red"),
+        ("श्लेष्मसमुद्भवा", "कफ से", "व्याधि", "saffron"),
+        ("मनःश्रमसम्भवा", "मन के श्रम से", "व्याधि", "saffron"),
+        ("शरीरश्रमसम्भवा", "शरीर के श्रम से", "व्याधि", "saffron"),
+        ("आगन्तुकी", "आगन्तुक कारण से", "व्याधि", "saffron"),
+        ("व्याध्यनुवर्तिनी", "व्याधि के साथ", "व्याधि", "saffron"),
+        ("रात्रिस्वभावप्रभवा", "रात्रि के स्वभाव से", "भूतधात्री", "green"),
+    ]
+    y = 134
+    for name, how, verdict, col in rows:
+        c = P[col]
+        s.rect(34, y, 732, 46, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(54, y + 30, name, 22, c[2], bold=True, maxw=250)
+        s.text(320, y + 30, how, 20, INK, maxw=220)
+        s.text(744, y + 30, verdict, 20, c[2], bold=True, anchor="end", maxw=200)
+        y += 52
+    s.text(400, 528, "सुश्रुत के तीन: तामसी, स्वाभाविकी, वैकारिकी — अन्तिम दो चरक के रात्रि-स्वभाव और व्याधि से मिलते हैं", 17, MUTED, anchor="middle", maxw=690)
+    return s
+
+
+def ks16_swapna_types():
+    s = Svg(800, 470, "स्वप्न के सात प्रकार",
+            "Seven kinds of dream from च. इ. ५/४३ with fruit: five अफल, भाविक and दोषज फलवान्.")
+    s.header("स्वप्न के सात प्रकार", "च. इ. ५/४३–४४ · केवल भाविक और दोषज फलवान्")
+    y = 140
+    for name, how in [("दृष्ट", "पहले देखा"), ("श्रुत", "पहले सुना"), ("अनुभूत", "पहले अनुभूत"), ("प्रार्थित", "प्रार्थना से"), ("कल्पित", "कल्पना से")]:
+        s.rect(40, y, 420, 42, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+        s.text(58, y + 28, name, 21, P["saffron"][2], bold=True, maxw=140)
+        s.text(196, y + 28, how, 20, INK, maxw=170)
+        s.text(442, y + 28, "अफल", 19, MUTED, anchor="end", maxw=60)
+        y += 48
+    s.rect(516, 140, 244, 34, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
+    s.text(638, 163, "फलवान्", 20, P["green"][2], bold=True, anchor="middle")
+    y2 = 182
+    for name, how in [("भाविक", "आगे होने का संकेत"), ("दोषज", "दोषों से उत्पन्न")]:
+        s.rect(516, y2, 244, 42, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
+        s.text(534, y2 + 28, name, 21, P["green"][2], bold=True, maxw=100)
+        s.text(626, y2 + 28, how, 18, INK, maxw=130)
+        y2 += 48
+    s.text(400, 432, "दिवास्वप्न का स्वप्न, अति-ह्रस्व और अति-दीर्घ स्वप्न भी अफल — च. इ. ५/४४", 19, MUTED, anchor="middle", maxw=740)
+    return s
+
 
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
@@ -1163,6 +1241,9 @@ FIGS = {
     "ks-15-atma-nature": ks15_atma_nature,
     "ks-15-atma-karana": ks15_atma_karana,
     "ks-15-atma-linga": ks15_atma_linga,
+    "ks-16-nidra-mechanism": ks16_nidra_mechanism,
+    "ks-16-nidra-types": ks16_nidra_types,
+    "ks-16-swapna-types": ks16_swapna_types,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
