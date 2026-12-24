@@ -6,13 +6,21 @@ source, the licence, and what we changed. Figures drawn from scratch are not lis
 carry no third-party rights.
 
 
-## CC BY 4.0 (7 assets)
+## CC BY 4.0 (15 assets)
 
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 
 | Chapter | Figure | Source | Changes |
 |---|---|---|---|
+| ks17 | ks-17-blood-plate · ch17 §4 | [Artery, cut open, with blood in the lumen](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/blood/) | scaled; source carries no lettering, so none was removed; Devanagari and Latin labels, leader lines added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Erythrocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/red-blood-cells/) | fitted to a square transparent canvas at build (cell-rbc.png); no lettering in source; label added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Neutrophil granulocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-neutrophil.png); label added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Eosinophil granulocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-eosinophil.png); label added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Basophil granulocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-basophil.png); label added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Lymphocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-lymphocyte.png); label added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Monocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-monocyte.png); label added |
+| ks17 | ks-17-blood-plate · ch17 §4 | [Platelet](https://smart.servier.com/smart_image/smart-platelet-view/) | fitted to a square transparent canvas at build (cell-platelet.png); label added |
 | ks19 | ks-19-conduction-plate · ch19 §4 | [Heart, coronal section: the conduction system (sinoatrial node to Purkinje fibres)](https://smart.servier.com/smart_image/heart-conduction/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and impulse arrows added |
 | ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, both sides)](https://smart.servier.com/smart_image/kidney-overview/) | cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
 | ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, left kidney, cropped for the block)](https://smart.servier.com/smart_image/kidney-overview/) | cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added |
