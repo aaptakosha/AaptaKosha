@@ -18,10 +18,10 @@ from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, text_width  # noqa: E4
 
 # FIGURE TEXT AND DEVANAGARI SHAPING — known limitation, read before editing labels.
 # The repha in a र् + consonant cluster is formed correctly by resvg, but Noto Sans Devanagari
-# anchors it high and detached from the headstroke, so at label sizes सर्टोली reads like सटॉली.
+# anchors it high and detached from the headstroke, so at label sizes Sertoli reads like सटॉली.
 # It is not a bold/regular difference (both weights are identical) and not a spelling error in the
 # source string. Where a Devanagari term is itself the heading of a label, carry the Latin term in
-# the parenthesis — सर्टोली कोशिका (Sertoli, FSH) — so the word stays unambiguous. Body prose and
+# the parenthesis — Sertoli कोशिका (Sertoli, FSH) — so the word stays unambiguous. Body prose and
 # the site's own page text (Noto Serif Devanagari) are unaffected; do not swap the figure font.
 OUT = Path(__file__).resolve().parents[4] / "apps/web/public/notes/img"
 
@@ -1247,7 +1247,7 @@ def ks17_erythropoiesis():
     s.text(52, yb + 72, "≈९०% वृक्क से, शेष यकृत् से", 17, INK, maxw=326)
     s.rect(410, yb, 356, 86, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
     s.text(428, yb + 26, "कच्चा माल", 20, P["green"][2], bold=True)
-    s.text(428, yb + 50, "लोहा हीम के लिए · B12-folate DNA के लिए", 17, INK, maxw=326)
+    s.text(428, yb + 50, "लोहा haem के लिए · B12-folate DNA के लिए", 17, INK, maxw=326)
     s.text(428, yb + 72, "protein, ताँबा, vitamin C और B6", 17, INK, maxw=326)
     return s
 
@@ -1256,10 +1256,10 @@ def ks17_haemostasis():
     s = Svg(800, 552, "रक्तस्राव की रोक — four steps and three pathways",
             "The four steps of haemostasis and the extrinsic, intrinsic and common pathways with the test that reads each.")
     s.header("रक्तस्राव की रोक", "चार चरण, और जमाव के तीन मार्ग")
-    steps = [("१. वाहिनी संकुचन", "myogenic स्फिंक्चर, TXA₂", "saffron"),
-             ("२. platelet प्लग", "कोलेजन + vWF → आसंजन, ADP-TXA₂ → एकत्रीकरण", "saffron"),
-             ("३. जमाव", "fibrin प्लग को सील करता है", "teal"),
-             ("४. संहरण और फाइब्रिनोलिसिस", "plasmin, tPA से सक्रिय", "purple")]
+    steps = [("१. वाहिनी संकुचन", "myogenic sphincter, TXA₂", "saffron"),
+             ("२. platelet plug", "collagen + vWF → आसंजन, ADP-TXA₂ → एकत्रीकरण", "saffron"),
+             ("३. जमाव", "fibrin plug को बंद कर देता है", "teal"),
+             ("४. संहरण और fibrinolysis", "plasmin, tPA से सक्रिय", "purple")]
     y = 134
     for name, note, col in steps:
         c = P[col]
@@ -1417,12 +1417,12 @@ def ks18_oja():
 def ks19_conduction():
     s = Svg(800, 470, "हृदय का चालन तंत्र — conduction system",
             "SA node to Purkinje fibres with the intrinsic rate at each pacemaker and the ECG wave each step produces.")
-    s.header("चालन तंत्र — क्रम और वेग", "SA नोड से पुरकिंजे तंतु तक · और ECG पर उसका प्रतिबिम्ब")
-    steps = [("SA नोड", "७०–८०/मिनट", "P तरंग", "saffron"),
+    s.header("चालन तंत्र — क्रम और वेग", "SA node से Purkinje तंतु तक · और ECG पर उसका प्रतिबिम्ब")
+    steps = [("SA node", "७०–८०/मिनट", "P तरंग", "saffron"),
              ("अलिन्द पेशी", "एक कार्यात्मक संघट्ट", "—", "saffron"),
-             ("AV नोड", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०", "blue"),
-             ("हिस बंडल · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०", "teal"),
-             ("पुरकिंजे तंतु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
+             ("AV node", "विलम्ब ≈ ०.१ सेकंड", "PR ०.१२–०.२०", "blue"),
+             ("His bundle · शाखाएँ", "निलय में तेज़ प्रसार", "QRS ०.०६–०.१०", "teal"),
+             ("Purkinje तंतु", "१.५–४ मी/से, सबसे तेज़", "निलय-विध्रुवण पूर्ण", "green")]
     y = 132
     for name, rate, ecg, col in steps:
         c = P[col]
@@ -1433,7 +1433,7 @@ def ks19_conduction():
         s.rect(608, y, 158, 52, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
         s.text(624, y + 33, ecg, 16, P["purple"][2], maxw=130)
         y += 58
-    s.text(400, 448, "AV विलम्ब से अलिन्द पहले खाली होते हैं · लम्बे अनुत्क्रमण काल से टिटेनस नहीं होता", 16, MUTED, anchor="middle", maxw=740)
+    s.text(400, 448, "AV विलम्ब से अलिन्द पहले खाली होते हैं · लम्बे अनुत्क्रमण काल से tetanus नहीं होता", 16, MUTED, anchor="middle", maxw=740)
     return s
 
 
@@ -1503,9 +1503,9 @@ def ks20_sarcomere():
         s.line(zx, y, zx, y + 40, INK, 3)
     s.rect(60, y + 8, 680, 24, fill=P["blue"][1], stroke=P["blue"][0], sw=1, rx=3)
     s.rect(260, y + 8, 280, 24, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=3)
-    s.text(160, y + 26, "I बैंड", 15, P["blue"][2], bold=True, anchor="middle")
-    s.text(400, y + 26, "A बैंड", 16, P["red"][2], bold=True, anchor="middle")
-    s.text(640, y + 26, "I बैंड", 15, P["blue"][2], bold=True, anchor="middle")
+    s.text(160, y + 26, "I band", 15, P["blue"][2], bold=True, anchor="middle")
+    s.text(400, y + 26, "A band", 16, P["red"][2], bold=True, anchor="middle")
+    s.text(640, y + 26, "I band", 15, P["blue"][2], bold=True, anchor="middle")
     s.rect(355, y + 8, 90, 24, fill="#ffffff", stroke=INK, sw=1, rx=2)
     s.text(400, y + 26, "H", 15, INK, bold=True, anchor="middle")
     # contracted
@@ -1517,17 +1517,17 @@ def ks20_sarcomere():
     s.rect(140, y2 + 8, 520, 24, fill=P["blue"][1], stroke=P["blue"][0], sw=1, rx=3)
     s.rect(260, y2 + 8, 280, 24, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=3)
     s.text(196, y2 + 26, "I", 15, P["blue"][2], bold=True, anchor="middle")
-    s.text(400, y2 + 26, "A बैंड — वही लम्बाई", 15, P["red"][2], bold=True, anchor="middle", maxw=266)
+    s.text(400, y2 + 26, "A band — वही लम्बाई", 15, P["red"][2], bold=True, anchor="middle", maxw=266)
     s.text(604, y2 + 26, "I", 15, P["blue"][2], bold=True, anchor="middle")
     s.text(400, y2 + 58, "H क्षेत्र सिकुड़ा", 14, MUTED, anchor="middle")
     s.rect(34, 306, 356, 92, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
     s.text(52, 334, "घटते हैं", 19, P["green"][2], bold=True)
-    s.text(52, 360, "I बैंड और H क्षेत्र", 17, INK, maxw=320)
+    s.text(52, 360, "I band और H क्षेत्र", 17, INK, maxw=320)
     s.text(52, 384, "Z रेखाएँ पास आती हैं", 16, INK, maxw=320)
     s.rect(410, 306, 356, 92, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
     s.text(428, 334, "स्थिर रहता है", 19, P["red"][2], bold=True)
-    s.text(428, 360, "A बैंड — मोटे myosin की लम्बाई", 16, INK, maxw=320)
-    s.text(428, 384, "फिलामेंट सरकते हैं, सिकुड़ते नहीं", 16, INK, maxw=320)
+    s.text(428, 360, "A band — मोटे myosin की लम्बाई", 16, INK, maxw=320)
+    s.text(428, 384, "filament सरकते हैं, सिकुड़ते नहीं", 16, INK, maxw=320)
     s.text(400, 434, "troponin में — T tropomyosin बाँधता, I अवरोध करता, C calcium बाँधता", 16, MUTED, anchor="middle", maxw=740)
     return s
 
@@ -1541,7 +1541,7 @@ def ks20_crossbridge():
     s.header("संकुचन का चक्र", "तंत्रिका आवेग से पेशी-शिथिलन तक · ATP तीन बार")
     steps = [("१. आवेग और युग्मन", "T-नलिका → DHP ग्राही → ryanodine ग्राही → Ca²⁺", "no", "blue"),
              ("२. calcium बंधन", "Ca²⁺ → troponin C → tropomyosin हटता है", "no", "saffron"),
-             ("३. cross-ब्रिज और पावर स्ट्रोक", "myosin सिरा actin को खींचता है, Pi और ADP निकलते हैं", "charged", "teal"),
+             ("३. cross-bridge और power stroke", "myosin सिरा actin को खींचता है, Pi और ADP निकलते हैं", "charged", "teal"),
              ("४. अलगाव", "नया ATP बँधता है और सिरा अलग होता है", "yes", "purple"),
              ("५. शिथिलन", "SERCA calcium को जलाशय में वापस भेजता है", "yes", "green")]
     y = 130
@@ -1555,7 +1555,7 @@ def ks20_crossbridge():
         y += 52
     s.rect(34, 400, 732, 56, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
     s.text(54, 424, "ATP के अभाव में सिरे जुड़े रह जाते हैं — मृत्यु-दृढ़ता", 18, P["red"][2], bold=True, maxw=690)
-    s.text(54, 446, "क्यूरेयर ग्राही अवरोधक · neostigmine esterase अवरोधक · myasthenia में ग्राही के विरुद्ध प्रतिपिण्ड", 14, INK, maxw=690)
+    s.text(54, 446, "curare ग्राही अवरोधक · neostigmine esterase अवरोधक · myasthenia: ग्राही-विरुद्ध प्रतिपिण्ड", 14, INK, maxw=690)
     return s
 
 
@@ -1674,7 +1674,7 @@ def ks21_meda_dhatu():
     s.rect(410, 212, 356, 104, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
     s.text(428, 240, "मूल (च. वि. ५/७)", 19, P["saffron"][2], bold=True)
     s.text(428, 266, "वृक्कौ और वपावहन", 18, INK, maxw=320)
-    s.text(428, 290, "परिवृक्क वसा और ओमेन्टम", 15, INK, maxw=320)
+    s.text(428, 290, "परिवृक्क वसा और omentum", 15, INK, maxw=320)
     s.text(428, 310, "आन्तरिक वसा के स्थान", 15, INK, maxw=320)
     s.rect(34, 330, 356, 74, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
     s.text(52, 358, "प्रमाण (च. शा. ७/१५)", 18, P["purple"][2], bold=True)
@@ -1694,7 +1694,7 @@ def ks21_meda_dhatu():
 def ks22_hpo_axis():
     s = Svg(800, 470, "पुरुष-अक्ष — the male axis",
             "Pulsatile GnRH to FSH and LH, the two testicular cell types and their feedbacks, and the temperature requirement.")
-    s.header("पुरुष प्रजनन-अक्ष", "GnRH → FSH/LH → सर्टोली और लेडिग")
+    s.header("पुरुष प्रजनन-अक्ष", "GnRH → FSH/LH → Sertoli और Leydig")
     a = P["blue"]; b = P["saffron"]; c = P["green"]
     s.rect(300, 128, 200, 54, fill=a[1], stroke=a[0], sw=2, rx=12)
     s.text(400, 160, "अधःश्चेतक — GnRH", 17, a[2], bold=True, anchor="middle")
@@ -1704,12 +1704,12 @@ def ks22_hpo_axis():
     s.arrow_down(340, 258, 292, LINE, 2)
     s.arrow_down(460, 258, 292, LINE, 2)
     s.rect(34, 296, 340, 96, fill=b[1], stroke=b[0], sw=2, rx=12)
-    s.text(52, 322, "सर्टोली कोशिका · FSH", 18, b[2], bold=True)
+    s.text(52, 322, "Sertoli कोशिका · FSH", 18, b[2], bold=True)
     s.text(52, 346, "रक्त-वृषण अवरोध · पोषण · ABP", 15, INK, maxw=304)
     s.text(52, 368, "inhibin → FSH का नियंत्रण", 15, INK, maxw=304)
     s.text(52, 386, "शुक्राणु-निर्माण ≈ ७४ दिन", 14, INK, maxw=304)
     s.rect(410, 296, 356, 96, fill=c[1], stroke=c[0], sw=2, rx=12)
-    s.text(428, 322, "लेडिग कोशिका · LH", 18, c[2], bold=True)
+    s.text(428, 322, "Leydig कोशिका · LH", 18, c[2], bold=True)
     s.text(428, 346, "testosterone", 16, INK, maxw=320)
     s.text(428, 368, "फीडबैक → अधःश्चेतक और पीयूष (LH)", 14, INK, maxw=320)
     s.text(428, 386, "DHT (5α-reductase) · oestrogen (aromatase)", 13, INK, maxw=320)
@@ -1730,7 +1730,7 @@ def ks22_ovarian_cycle():
     s.text(400, y - 18, "अंडोत्सर्ग — LH सर्ज", 15, P["red"][2], bold=True, anchor="middle")
     s.rect(60, 196, 340, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(76, 220, "follicular अवस्था (१–१४)", 17, P["saffron"][2], bold=True, maxw=310)
-    s.text(76, 242, "FSH → पुटिका; थेका androgen, ग्रेनुलोसा oestrogen", 11, INK, maxw=336)
+    s.text(76, 242, "FSH → पुटिका; theca androgen, granulosa oestrogen", 11, INK, maxw=336)
     s.rect(408, 196, 332, 60, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
     s.text(424, 220, "luteal अवस्था (१५–२८)", 17, P["purple"][2], bold=True, maxw=302)
     s.text(424, 242, "पीतपिंड — progesterone, oestrogen, inhibin", 13, INK, maxw=302)
@@ -1790,7 +1790,7 @@ def ks23_excretion_flow():
              ("२. पुनःशोषण", "समीपस्थ ६५% · पाश से सांद्रता", "teal"),
              ("३. स्राव और सांद्रण", "ADH, aldosterone · ५० से १२०० mOsm/L", "blue"),
              ("४. बस्ति में संचय", "पहली इच्छा ≈ १५० mL · पूर्णता ३००–४०० mL", "purple"),
-             ("५. त्याग", "S2–S4 प्रतिवर्त · पुडेंडल ऐच्छिक नियंत्रण", "green")]
+             ("५. त्याग", "S2–S4 प्रतिवर्त · pudendal ऐच्छिक नियंत्रण", "green")]
     y = 130
     for name, detail, col in steps:
         c = P[col]
@@ -1833,12 +1833,12 @@ def ks23_mala_three():
 def ks24_vision_optics():
     s = Svg(800, 480, "दृष्टि का प्रकाशिक तन्त्र",
             "The refractive surfaces with their powers, the near triad, and the age change that gives presbyopia.")
-    s.header("दृष्टि का प्रकाशिक तन्त्र", "कुल ५९–६० D · स्वच्छमण्डल ४०–४३ D स्थिर · नेत्रलेंस १५–२० D परिवर्ती")
+    s.header("दृष्टि का प्रकाशिक तन्त्र", "कुल ५९–६० D · स्वच्छमण्डल ४०–४३ D स्थिर · lens १५–२० D परिवर्ती")
     NEU = ("#8a8578", "#f3f1ea", "#5a564c")
     stages = [("प्रकाश", "किरणें भीतर", "neutral"),
               ("स्वच्छमण्डल", "४०–४३ D · स्थिर", "saffron"),
               ("परितारिका", "प्रकाश का नियंत्रण", "blue"),
-              ("नेत्रलेंस", "१५–२० D · परिवर्ती", "saffron"),
+              ("lens", "१५–२० D · परिवर्ती", "saffron"),
               ("दृष्टिपटल", "प्रतिबिम्ब बनता है", "purple")]
     for i, (name, sub, col) in enumerate(stages):
         c = P[col] if col in P else NEU; x = 34 + i * 150
@@ -1848,7 +1848,7 @@ def ks24_vision_optics():
         if i < 4:
             s.arrow_right(x + 132, x + 148, 178, LINE, 2)
     s.text(40, 258, "निकट दृष्टि का त्रिक — तीनों एक साथ, तीसरी तन्त्रिका से", 15, MUTED, bold=True)
-    triad = [("समायोजन", ["पक्ष्माभि संकुचन", "निलम्बन शिथिल → नेत्रलेंस उत्तल"], "saffron"),
+    triad = [("समायोजन", ["पक्ष्माभि संकुचन", "निलम्बन शिथिल → lens उत्तल"], "saffron"),
              ("परितारिका संकुचन", "प्रकाश कम कर के प्रतिबिम्ब की गहराई बढ़ाता है", "blue"),
              ("अभिसरण", "दोनों नेत्र भीतर की ओर, एक बिन्दु पर", "teal")]
     for i, (name, body, col) in enumerate(triad):
@@ -1860,8 +1860,8 @@ def ks24_vision_optics():
                 s.text(x + 14, 318 + k * 19, ln, 12, INK, maxw=204)
         else:
             s.text(x + 14, 322, body, 12, INK, maxw=204)
-    s.text(400, 386, "४० वर्ष के बाद नेत्रलेंस की लोच घटती है — समीप बिन्दु दूर होता जाता है, यही presbyopia है", 14, MUTED, anchor="middle", maxw=740)
-    s.text(400, 420, "स्वच्छमण्डल शक्ति नहीं बदल सकता; समायोजन केवल नेत्रलेंस का काम है", 14, MUTED, anchor="middle", maxw=740)
+    s.text(400, 386, "४० वर्ष के बाद lens की लोच घटती है — समीप बिन्दु दूर होता जाता है, यही presbyopia है", 14, MUTED, anchor="middle", maxw=740)
+    s.text(400, 420, "स्वच्छमण्डल शक्ति नहीं बदल सकता; समायोजन केवल lens का काम है", 14, MUTED, anchor="middle", maxw=740)
     return s
 
 
@@ -1871,7 +1871,7 @@ def ks24_hearing_path():
     s.header("श्रवण का मार्ग", "२०–२०,००० Hz · मध्य कान का दाब-लाभ ≈ २० गुना")
     chain = [("ध्वनि तरंग", "२०–२०,००० Hz", "blue"),
              ("कर्णपटह", "बड़ा क्षेत्रफल", "saffron"),
-             ("अस्थियाँ", "मैलियस · इन्कस · stapes", "purple"),
+             ("अस्थियाँ", "malleus · incus · stapes", "purple"),
              ("अंडाकार खिड़की", "छोटा क्षेत्रफल → दाब बढ़ता है", "teal"),
              ("कर्णावर्त · Corti-अंग", "K+ endolymph से भीतर", "green")]
     y = 132
@@ -1896,7 +1896,7 @@ def ks24_hearing_path():
         s.rect(356, yy, 410, 54, fill=c[1], stroke=c[0], sw=2, rx=10)
         s.text(370, yy + 22, name, 14, c[2], bold=True)
         s.text(370, yy + 42, body, 12, INK, maxw=382)
-    s.text(400, 478, "मध्य कान वायु से तरल में जाते ध्वनि का लगभग ९९% परावर्तन रोकता है — क्षेत्रफल और लीवर मिलकर", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 478, "मध्य कान वायु से तरल में जाते ध्वनि का लगभग ९९% परावर्तन रोकता है — क्षेत्रफल और liver मिलकर", 13, MUTED, anchor="middle", maxw=740)
     return s
 
 
@@ -1921,14 +1921,14 @@ def ks24_sleep_architecture():
         s.text(hx, 330, lab, 12, MUTED, anchor="middle")
     s.text(742, 330, "घंटे", 12, MUTED, anchor="start")
     s.text(400, 348, "एक रात — पहला भाग गहरा (N3), अन्त की ओर REM लम्बा होता जाता है", 13, MUTED, anchor="middle", maxw=720)
-    two = [("सर्केडियन", "SCN प्रकाश से · रात में पीनियल melatonin", "blue"),
-           ("होमियोस्टैटिक", "जागने पर adenosine बढ़ता · caffeine उसका अवरोधक", "saffron")]
+    two = [("circadian", "SCN प्रकाश से · रात में pineal melatonin", "blue"),
+           ("homeostatic", "जागने पर adenosine बढ़ता · caffeine उसका अवरोधक", "saffron")]
     for i, (name, body, col) in enumerate(two):
         c = P[col]; x = 34 + i * 380
         s.rect(x, 362, 356, 58, fill=c[1], stroke=c[0], sw=2, rx=10)
         s.text(x + 14, 384, name, 14, c[2], bold=True)
         s.text(x + 14, 404, body, 12, INK, maxw=328)
-    s.text(400, 444, "orexin का नाश → नार्कोलेप्सी · REM में कंकाल-पेशी शिथिलता और स्वप्न", 13, MUTED, anchor="middle", maxw=740)
+    s.text(400, 444, "orexin का नाश → narcolepsy · REM में कंकाल-पेशी शिथिलता और स्वप्न", 13, MUTED, anchor="middle", maxw=740)
     return s
 
 
@@ -2391,7 +2391,7 @@ def ks17_blood_groups():
     s.rect(34, 412, 732, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(50, 436, "Rh का नियम: Rh- रक्त Rh+ को दिया जा सकता है; Rh+ रक्त Rh- को नहीं", 13, INK, maxw=700)
     s.text(50, 458, "सर्वदाता O- और सर्वग्राही AB+ — पर व्यवहार में समूह-विशेष रक्त ही दिया जाता है", 13, MUTED, maxw=700)
-    s.text(400, 498, "नियम याद रखें: ग्राही के सीरम में जो प्रतिजनों के विरुद्ध प्रतिरक्षी हैं, वे दाता के रक्त से न मिलें", 12, MUTED, anchor="middle", maxw=740)
+    s.text(400, 498, "नियम याद रखें: ग्राही के serum में जो प्रतिजनों के विरुद्ध प्रतिरक्षी हैं, वे दाता के रक्त से न मिलें", 12, MUTED, anchor="middle", maxw=740)
     return s
 
 
