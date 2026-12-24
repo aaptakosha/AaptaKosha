@@ -24,10 +24,10 @@ export default function OpengraphImage() {
           <circle cx="256" cy="256" r="200" fill="#fbfaf6" />
           <path d="M256 90c70 88 110 144 110 205a110 110 0 1 1-220 0c0-61 40-117 110-205Z" fill="#24483d" />
         </svg>
-        <div style={{ display: "flex", flexDirection: "column" }}>
+        <div style={{ display: "flex", flexDirection: "column", width: 700, minWidth: 0 }}>
           <div style={{ fontSize: 96, fontWeight: 700, letterSpacing: -2 }}>AaptaKosha</div>
           <div style={{ fontSize: 40, marginTop: 12, color: "#d9e6dc" }}>Ancient Wisdom • Modern Learning</div>
-          <div style={{ fontSize: 30, marginTop: 36, color: "#b9cfc1", lineHeight: 1.4 }}>
+          <div style={{ fontSize: 30, marginTop: 36, color: "#b9cfc1", lineHeight: 1.4, display: "flex", flexWrap: "wrap" }}>
             Samhita with Hindi anuvad · NCISM BAMS curriculum · MCQs · Flashcards
           </div>
         </div>
