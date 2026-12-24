@@ -1461,7 +1461,7 @@ def ks19_cardiac_cycle():
     s.text(50, 455, "तेज़ गति पर अनुशिथिलन सबसे अधिक छोटा", 15, INK, maxw=326)
     s.rect(410, 410, 356, 54, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
     s.text(426, 434, "EDV १२० · ESV ५० · SV ७० mL", 16, P["green"][2], bold=True, maxw=326)
-    s.text(426, 455, "निक्षेपण अंश ५५–७०% · CO ≈ ५ L/मिनट", 15, INK, maxw=326)
+    s.text(426, 455, "निक्षेपण अंश ५५–७०% · CO ≈ ५ लीटर/मिनट", 15, INK, maxw=326)
     return s
 
 
@@ -1697,10 +1697,10 @@ def ks22_hpo_axis():
     s.header("पुरुष प्रजनन-अक्ष", "GnRH → FSH/LH → Sertoli और Leydig")
     a = P["blue"]; b = P["saffron"]; c = P["green"]
     s.rect(300, 128, 200, 54, fill=a[1], stroke=a[0], sw=2, rx=12)
-    s.text(400, 160, "अधःश्चेतक — GnRH", 17, a[2], bold=True, anchor="middle")
+    s.text(400, 160, "hypothalamus — GnRH", 17, a[2], bold=True, anchor="middle")
     s.arrow_down(400, 182, 208, LINE, 3)
     s.rect(300, 212, 200, 46, fill=a[1], stroke=a[0], sw=2, rx=12)
-    s.text(400, 240, "पीयूष — FSH · LH", 17, a[2], bold=True, anchor="middle")
+    s.text(400, 240, "pituitary — FSH · LH", 17, a[2], bold=True, anchor="middle")
     s.arrow_down(340, 258, 292, LINE, 2)
     s.arrow_down(460, 258, 292, LINE, 2)
     s.rect(34, 296, 340, 96, fill=b[1], stroke=b[0], sw=2, rx=12)
@@ -1711,7 +1711,7 @@ def ks22_hpo_axis():
     s.rect(410, 296, 356, 96, fill=c[1], stroke=c[0], sw=2, rx=12)
     s.text(428, 322, "Leydig कोशिका · LH", 18, c[2], bold=True)
     s.text(428, 346, "testosterone", 16, INK, maxw=320)
-    s.text(428, 368, "फीडबैक → अधःश्चेतक और पीयूष (LH)", 14, INK, maxw=320)
+    s.text(428, 368, "फीडबैक → hypothalamus और pituitary (LH)", 14, INK, maxw=320)
     s.text(428, 386, "DHT (5α-reductase) · oestrogen (aromatase)", 13, INK, maxw=320)
     s.text(400, 420, "वृषण शरीर के ताप से लगभग २ °C ठंडा — cryptorchidism और ऊष्मा शुक्राणु-निर्माण बिगाड़ते हैं", 15, MUTED, anchor="middle", maxw=740)
     return s
