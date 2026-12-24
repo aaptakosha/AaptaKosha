@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q01",
-      "prompt_hi": "The first antibody formed in a primary immune response",
+      "prompt_hi": "जन्मजात प्रतिरक्षा की विशेषता क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "IgG"
+          "text_hi": "विशिष्ट, स्मृतियुक्त और विलम्बित"
         },
         {
           "option_id": "b",
-          "text_hi": "IgM"
+          "text_hi": "तुरंत क्रियाशील, अविशिष्ट"
         },
         {
           "option_id": "c",
-          "text_hi": "IgA"
+          "text_hi": "केवल प्रतिपिण्ड द्वारा"
         },
         {
           "option_id": "d",
-          "text_hi": "IgE"
+          "text_hi": "केवल टीके से प्राप्त"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Pentamer; IgG dominates the secondary response.",
+      "explanation_hi": "जन्मजात प्रतिरक्षा जन्म से होती है, तुरंत क्रियाशील होती है और किसी एक प्रतिजन के लिए विशिष्ट नहीं होती; स्मृति अर्जित प्रतिरक्षा का गुण है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -42,29 +42,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q02",
-      "prompt_hi": "चरक के अनुसार ऋतु-विभाग और आयु से उत्पन्न बल",
+      "prompt_hi": "टीकाकरण किस श्रेणी में आता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सहज"
+          "text_hi": "सक्रिय प्राकृतिक प्रतिरक्षा"
         },
         {
           "option_id": "b",
-          "text_hi": "युक्तिकृत"
+          "text_hi": "निष्क्रिय प्राकृतिक प्रतिरक्षा"
         },
         {
           "option_id": "c",
-          "text_hi": "आहारज"
+          "text_hi": "सक्रिय कृत्रिम प्रतिरक्षा"
         },
         {
           "option_id": "d",
-          "text_hi": "कालज"
+          "text_hi": "निष्क्रिय कृत्रिम, तैयार प्रतिपिण्ड से"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "कालकृतमृतुविभागजं वयःकृतं च — च. सू. ११/३६।",
+      "explanation_hi": "टीका शरीर में स्वयं प्रतिपिण्ड तथा स्मृति-कोशिकाएँ बनवाता है, इसलिए वह सक्रिय कृत्रिम प्रतिरक्षा है; तैयार रोगक्षमता-ग्लोब्युलिन निष्क्रिय है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q03",
-      "prompt_hi": "चरक के अनुसार 'अव्याधिसह' शरीर नहीं है",
+      "prompt_hi": "माता से शिशु को गर्भ में मिलने वाली प्रतिरक्षा कौन-सी है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सममांसप्रमाण, समसंहनन शरीर"
+          "text_hi": "निष्क्रिय प्राकृतिक"
         },
         {
           "option_id": "b",
-          "text_hi": "अतिस्थूल शरीर"
+          "text_hi": "सक्रिय प्राकृतिक"
         },
         {
           "option_id": "c",
-          "text_hi": "अतिकृश शरीर"
+          "text_hi": "निष्क्रिय कृत्रिम"
         },
         {
           "option_id": "d",
-          "text_hi": "अल्पसत्त्व शरीर"
+          "text_hi": "सक्रिय कृत्रिम"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "अतिस्थूल, अतिकृश, अल्पसत्त्व आदि अव्याधिसह; विपरीत व्याधिसह — च. सू. २८/७।",
+      "explanation_hi": "माता का IgG अपरा पार करके शिशु को तैयार प्रतिपिण्ड देता है; शरीर स्वयं कुछ नहीं बनाता, इसलिए यह निष्क्रिय प्राकृतिक प्रतिरक्षा है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -102,29 +102,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q04",
-      "prompt_hi": "Which immunoglobulin crosses the placenta?",
+      "prompt_hi": "जन्मजात रक्षा में सबसे पहले पहुँचने वाली भक्षक कोशिका कौन है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "IgE"
+          "text_hi": "मोनोसाइट"
         },
         {
           "option_id": "b",
-          "text_hi": "IgM"
+          "text_hi": "महाभक्षी (मैक्रोफेज)"
         },
         {
           "option_id": "c",
-          "text_hi": "IgG"
+          "text_hi": "न्यूट्रोफिल"
         },
         {
           "option_id": "d",
-          "text_hi": "IgA"
+          "text_hi": "प्राकृतिक घातक कोशिका"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "IgG — Passive natural immunity of the newborn",
+      "explanation_hi": "संक्रमण के स्थान पर सबसे पहले न्यूट्रोफिल पहुँचते हैं और भक्षण के बाद नष्ट होकर पस बनाते हैं; मैक्रोफेज बाद में आते हैं।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -132,29 +132,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q05",
-      "prompt_hi": "चरक के अनुसार आहार और चेष्टा के योग से उत्पन्न बल",
+      "prompt_hi": "यकृत् में स्थित भक्षक कोशिकाएँ क्या कहलाती हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सहज"
+          "text_hi": "कुपफर कोशिकाएँ"
         },
         {
           "option_id": "b",
-          "text_hi": "युक्तिकृत"
+          "text_hi": "एल्वियोलर मैक्रोफेज"
         },
         {
           "option_id": "c",
-          "text_hi": "कालज"
+          "text_hi": "माइक्रोग्लिया"
         },
         {
           "option_id": "d",
-          "text_hi": "ऋतुज"
+          "text_hi": "डेन्ड्रिटिक कोशिकाएँ"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "युक्तिकृत — युक्तिकृतं पुनस्तद्यदाहारचेष्टायोगजम् — च. सू. ११/३६",
+      "explanation_hi": "यकृत् में कुपफर कोशिकाएँ, फुफ्फुस में एल्वियोलर मैक्रोफेज और मस्तिष्क में माइक्रोग्लिया होती हैं।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -162,29 +162,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q06",
-      "prompt_hi": "सुश्रुत के अनुसार 'तदेव बलमित्युच्यते' — यह किसके लिए कहा गया है?",
+      "prompt_hi": "पूरक (complement) का कौन-सा भाग लक्ष्य झिल्ली में छिद्र बनाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रक्त"
+          "text_hi": "C3b, जो ऑप्सोनिन का कार्य करता है"
         },
         {
           "option_id": "b",
-          "text_hi": "मांस"
+          "text_hi": "C5a, रसानुचुम्बकीय भाग"
         },
         {
           "option_id": "c",
-          "text_hi": "शुक्र"
+          "text_hi": "C5b से C9 तक का सम्मिश्र"
         },
         {
           "option_id": "d",
-          "text_hi": "ओज"
+          "text_hi": "C1q, प्रथम घटक"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "ओज — धातूनां यत् परं तेजस्तत् खल्वोजस्तदेव बलम् — सु. सू. १५/१९",
+      "explanation_hi": "C3b ऑप्सोनिन है, C5a रसानुचुम्बकीय है, और C5b से C9 तक का झिल्ली-आघात सम्मिश्र लक्ष्य झिल्ली में छिद्र बनाता है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q07",
-      "prompt_hi": "सहज बल — Meaning क्या है?",
+      "prompt_hi": "बुखार में अंतर्लसिका-1, अंतर्लसिका-6 और TNF किस माध्यम से कार्य करते हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "inborn strength of body and mind (constitutional)"
+          "text_hi": "सीधे शरीर-ताप नियंत्रक पर"
         },
         {
           "option_id": "b",
-          "text_hi": "strength by season and age"
+          "text_hi": "अधःश्चेतक में प्रोस्टाग्लैंडिन E₂ से"
         },
         {
           "option_id": "c",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "थाइमस पर"
         },
         {
           "option_id": "d",
-          "text_hi": "strength acquired by proper diet and activity"
+          "text_hi": "प्लीहा में लाल पल्प पर"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "सहज बल का Meaning: inborn strength of body and mind (constitutional) (note §3).",
+      "explanation_hi": "ये साइटोकाइन अधःश्चेतक में प्रोस्टाग्लैंडिन E₂ बढ़ाकर ताप-नियंत्रण बिंदु ऊपर उठा देते हैं, इसलिए बुखार आता है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -222,29 +222,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q08",
-      "prompt_hi": "Natural — Active (own antibodies/T cells; slow onset, long memory) क्या है?",
+      "prompt_hi": "MHC वर्ग I किस कोशिका को प्रतिजन दिखाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "inborn strength of body and mind (constitutional)"
+          "text_hi": "CD4 सहायक T कोशिका"
         },
         {
           "option_id": "b",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "CD8 घातक T कोशिका"
         },
         {
           "option_id": "c",
-          "text_hi": "after an infection"
+          "text_hi": "B कोशिका"
         },
         {
           "option_id": "d",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "प्राकृतिक घातक कोशिका"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "Natural का Active (own antibodies/T cells; slow onset, long memory): after an infection (note §4).",
+      "explanation_hi": "MHC वर्ग I सभी केन्द्रकयुक्त कोशिकाओं पर होता है और अन्तःकोशिकीय पेप्टाइड CD8 घातक T कोशिका को दिखाता है; वर्ग II CD4 को।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -252,29 +252,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q09",
-      "prompt_hi": "IgD — Key features क्या है?",
+      "prompt_hi": "MHC वर्ग II मुख्यतः किन कोशिकाओं पर होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "सभी केन्द्रकयुक्त कोशिकाओं पर"
         },
         {
           "option_id": "b",
-          "text_hi": "mainly a B-cell surface receptor"
+          "text_hi": "केवल लाल रक्त कोशिकाओं पर"
         },
         {
           "option_id": "c",
-          "text_hi": "most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement"
+          "text_hi": "डेन्ड्रिटिक, मैक्रोफेज और B कोशिकाओं पर"
         },
         {
           "option_id": "d",
-          "text_hi": "pentamer, largest; first antibody of the primary response; natural ABO antibodies; strong complement activator"
+          "text_hi": "केवल प्लेटलेट पर"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "IgD का Key features: mainly a B-cell surface receptor (note §4).",
+      "explanation_hi": "MHC वर्ग II प्रतिजन-प्रस्तुत करने वाली कोशिकाओं — डेन्ड्रिटिक, मैक्रोफेज और B — पर होता है और बाह्य प्रतिजन CD4 को दिखाता है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -282,29 +282,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q10",
-      "prompt_hi": "युक्तिकृत — Modern parallel (teaching bridge) क्या है?",
+      "prompt_hi": "प्राथमिक प्रतिरक्षा अनुक्रिया का मुख्य प्रतिपिण्ड कौन है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. सू. ११/३६"
+          "text_hi": "IgG"
         },
         {
           "option_id": "b",
-          "text_hi": "low immunity in neonates and elderly (immunosenescence); seasonal infections"
+          "text_hi": "IgM"
         },
         {
           "option_id": "c",
-          "text_hi": "built by diet, exercise, sleep, रसायन"
+          "text_hi": "IgA"
         },
         {
           "option_id": "d",
-          "text_hi": "acquired immunity incl. vaccination; nutrition and lifestyle"
+          "text_hi": "IgD"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "युक्तिकृत का Modern parallel (teaching bridge): acquired immunity incl. vaccination; nutrition and lifestyle (note §5).",
+      "explanation_hi": "प्राथमिक अनुक्रिया में पहले IgM बनता है, द्वितीयक में IgG; इसी कारण तीव्र संक्रमण में IgM का अकेला टाइटर रोगी की प्रतिरक्षा की कमी नहीं दर्शाता।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -312,29 +312,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q11",
-      "prompt_hi": "व्याधिसह / अव्याधिसह — Meaning क्या है?",
+      "prompt_hi": "अपरा (placenta) पार करने वाला एकमात्र प्रतिपिण्ड कौन है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "IgM"
         },
         {
           "option_id": "b",
-          "text_hi": "the essence (परम तेज) of all धातु; seat हृदय"
+          "text_hi": "IgA"
         },
         {
           "option_id": "c",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "IgG"
         },
         {
           "option_id": "d",
-          "text_hi": "strength by season and age"
+          "text_hi": "IgE"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "व्याधिसह / अव्याधिसह का Meaning: able / unable to withstand disease (note §3).",
+      "explanation_hi": "IgG ही अपरा पार करता है; इसीलिए नवजात की निष्क्रिय रक्षा माता के IgG से होती है और Rh रोग भी IgG anti-D का परिणाम है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -342,29 +342,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q12",
-      "prompt_hi": "Artificial — Active (own antibodies/T cells; slow onset, long memory) क्या है?",
+      "prompt_hi": "आँत, अश्रु और स्तन्य में मुख्य श्लेष्मीय प्रतिपिण्ड कौन है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "after an infection"
+          "text_hi": "IgA"
         },
         {
           "option_id": "b",
-          "text_hi": "च. सू. ११/३६; सु. सू. १५/१९"
+          "text_hi": "IgG"
         },
         {
           "option_id": "c",
-          "text_hi": "vaccination (live attenuated, killed, toxoid, subunit, mRNA)"
+          "text_hi": "IgE"
         },
         {
           "option_id": "d",
-          "text_hi": "च. सू. २८/७"
+          "text_hi": "IgD"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "Artificial का Active (own antibodies/T cells; slow onset, long memory): vaccination (live attenuated, killed, toxoid, subunit, mRNA) (note §4).",
+      "explanation_hi": "IgA स्रावी द्विलक है जिसमें स्रावी खण्ड होता है; यह अश्रु, लार, आँत और स्तन्य में श्लेष्मीय रक्षा देता है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -372,29 +372,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q13",
-      "prompt_hi": "IgE — Key features क्या है?",
+      "prompt_hi": "IgE मुख्यतः किन कोशिकाओं से बंधता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "लाल रक्त कोशिकाओं से"
         },
         {
           "option_id": "b",
-          "text_hi": "binds mast cells and basophils; allergy (type I) and helminths; lowest serum level"
+          "text_hi": "प्लेटलेट से"
         },
         {
           "option_id": "c",
-          "text_hi": "most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement"
+          "text_hi": "मास्ट कोशिका और बेसोफिल से"
         },
         {
           "option_id": "d",
-          "text_hi": "secretory (dimer with secretory piece) in tears, saliva, gut and colostrum/breast milk; mucosal defence"
+          "text_hi": "न्यूट्रोफिल से"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "IgE का Key features: binds mast cells and basophils; allergy (type I) and helminths; lowest serum level (note §4).",
+      "explanation_hi": "IgE मास्ट कोशिका तथा बेसोफिल से बंधता है और प्रकार I एलर्जी में हिस्टामिन छुड़ाता है; इसका सीरम स्तर सबसे कम होता है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -402,29 +402,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q14",
-      "prompt_hi": "सहज — Modern parallel (teaching bridge) क्या है?",
+      "prompt_hi": "प्रतिपिण्ड की संरचना में प्रतिजन कौन बाँधता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. सू. ११/३६; सु. सू. १५/१९"
+          "text_hi": "Fc भाग"
         },
         {
           "option_id": "b",
-          "text_hi": "low immunity in neonates and elderly (immunosenescence); seasonal infections"
+          "text_hi": "Fab भाग"
         },
         {
           "option_id": "c",
-          "text_hi": "inborn, from प्रकृति and parents' शुक्र-शोणित"
+          "text_hi": "भारी शृंखला का स्थिर भाग"
         },
         {
           "option_id": "d",
-          "text_hi": "innate immunity, genetic make-up (HLA type)"
+          "text_hi": "शर्करा भाग"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "सहज का Modern parallel (teaching bridge): innate immunity, genetic make-up (HLA type) (note §5).",
+      "explanation_hi": "Fab भाग प्रतिजन बाँधता है और Fc भाग कोशिका तथा पूरक से जुड़ता है; संरचना दो भारी और दो हल्की शृंखलाओं की होती है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -432,29 +432,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q15",
-      "prompt_hi": "बल — Meaning क्या है?",
+      "prompt_hi": "गेल और कूम्ब्स प्रकार IV अतिसंवेदनशीलता किससे होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "strength — physical, mental and resistive"
+          "text_hi": "IgE से"
         },
         {
           "option_id": "b",
-          "text_hi": "inborn strength of body and mind (constitutional)"
+          "text_hi": "प्रतिपिण्ड-कोशिका प्रतिजन से"
         },
         {
           "option_id": "c",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "प्रतिजन-प्रतिपिण्ड सम्मिश्र से"
         },
         {
           "option_id": "d",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "T कोशिका से, विलम्बित"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "बल का Meaning: strength — physical, mental and resistive (note §3).",
+      "explanation_hi": "प्रकार I IgE, II कोशिका-सतह प्रतिपिण्ड, III सम्मिश्र और IV विलम्बित T कोशिका-माध्यमित है; मान्टू परीक्षण प्रकार IV है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -462,29 +462,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q16",
-      "prompt_hi": "IgG — Key features क्या है?",
+      "prompt_hi": "मान्टू (ट्यूबरकुलिन) परीक्षण किस प्रकार की अतिसंवेदनशीलता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "प्रकार I"
         },
         {
           "option_id": "b",
-          "text_hi": "mainly a B-cell surface receptor"
+          "text_hi": "प्रकार II"
         },
         {
           "option_id": "c",
-          "text_hi": "most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement"
+          "text_hi": "प्रकार III"
         },
         {
           "option_id": "d",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "प्रकार IV"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "IgG का Key features: most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement (note §4).",
+      "explanation_hi": "मान्टू परीक्षण विलम्बित प्रकार IV है और 48 से 72 घंटे में पढ़ा जाता है; यह कोशिका-माध्यमित प्रतिरक्षा का प्रमाण भी है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -492,29 +492,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q17",
-      "prompt_hi": "कालज — Modern parallel (teaching bridge) क्या है?",
+      "prompt_hi": "स्व-सहनशीलता (tolerance) मुख्यतः कहाँ सीखी जाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. सू. २८/७"
+          "text_hi": "अस्थि-मज्जा में"
         },
         {
           "option_id": "b",
-          "text_hi": "low immunity in neonates and elderly (immunosenescence); seasonal infections"
+          "text_hi": "थाइमस में"
         },
         {
           "option_id": "c",
-          "text_hi": "acquired immunity incl. vaccination; nutrition and lifestyle"
+          "text_hi": "प्लीहा में"
         },
         {
           "option_id": "d",
-          "text_hi": "च. सू. ११/३६; सु. सू. १५/१९"
+          "text_hi": "लसीका गाँठ में"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "कालज का Modern parallel (teaching bridge): low immunity in neonates and elderly (immunosenescence); seasonal infections (note §5).",
+      "explanation_hi": "T कोशिकाओं की स्व-सहनशीलता मुख्यतः थाइमस में बनती है; उसके टूटने से स्वप्रतिरक्षा — जैसे प्रकार 1 मधुमेह — होती है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -522,29 +522,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q18",
-      "prompt_hi": "रसायन — Meaning क्या है?",
+      "prompt_hi": "व्याधिक्षमत्व के दो पक्ष कौन-से हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "केवल रोग को उत्पन्न न होने देना और बल न रोकना"
         },
         {
           "option_id": "b",
-          "text_hi": "strength — physical, mental and resistive"
+          "text_hi": "केवल उत्पन्न रोग की चिकित्सा और ओज की वृद्धि"
         },
         {
           "option_id": "c",
-          "text_hi": "strength acquired by proper diet and activity"
+          "text_hi": "रोग अनुत्पत्ति और उत्पन्न रोग का बल रोकना"
         },
         {
           "option_id": "d",
-          "text_hi": "rejuvenative therapy that builds धातु, ओज and बल"
+          "text_hi": "केवल ओज की वृद्धि और रसायन सेवन"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "रसायन का Meaning: rejuvenative therapy that builds धातु, ओज and बल (note §3).",
+      "explanation_hi": "चक्रपाणि व्याधिक्षमत्व को दो पक्षों में पढ़ते हैं — रोग को उत्पन्न ही न होने देना, और उत्पन्न रोग का बल रोकना (च. सू. २८/७)।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -552,29 +552,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q19",
-      "prompt_hi": "IgA — Key features क्या है?",
+      "prompt_hi": "चरक के अनुसार अव्याधिसह शरीर नहीं है —",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "secretory (dimer with secretory piece) in tears, saliva, gut and colostrum/breast milk; mucosal defence"
+          "text_hi": "अतिस्थूल शरीर"
         },
         {
           "option_id": "b",
-          "text_hi": "binds mast cells and basophils; allergy (type I) and helminths; lowest serum level"
+          "text_hi": "अतिकृश शरीर"
         },
         {
           "option_id": "c",
-          "text_hi": "mainly a B-cell surface receptor"
+          "text_hi": "अल्पाहारी शरीर"
         },
         {
           "option_id": "d",
-          "text_hi": "pentamer, largest; first antibody of the primary response; natural ABO antibodies; strong complement activator"
+          "text_hi": "सम्यक् पुष्ट, सुगठित शरीर"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "IgA का Key features: secretory (dimer with secretory piece) in tears, saliva, gut and colostrum/breast milk; mucosal defence (note §4).",
+      "explanation_hi": "अति स्थूल, अति कृश, अनिविष्ट मांस-शोणित-अस्थि, दुर्बल, असात्म्याहारोपचित, अल्पाहारी और अल्पसत्त्व शरीर अव्याधिसह हैं; इनके विपरीत शरीर व्याधिसह हैं।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -582,29 +582,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q20",
-      "prompt_hi": "युक्तिकृत — Meaning क्या है?",
+      "prompt_hi": "सहज बल का स्रोत क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "ऋतु और आयु"
         },
         {
           "option_id": "b",
-          "text_hi": "inborn, from प्रकृति and parents' शुक्र-शोणित"
+          "text_hi": "आहार और चेष्टा"
         },
         {
           "option_id": "c",
-          "text_hi": "built by diet, exercise, sleep, रसायन"
+          "text_hi": "शरीर और सत्त्व में जन्मजात प्राकृत बल"
         },
         {
           "option_id": "d",
-          "text_hi": "acquired immunity incl. vaccination; nutrition and lifestyle"
+          "text_hi": "रसायन सेवन"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "युक्तिकृत का Meaning: built by diet, exercise, sleep, रसायन (note §5).",
+      "explanation_hi": "सहज बल शरीर और सत्त्व में जन्मजात प्राकृत बल है; कालज बल ऋतु और आयु से तथा युक्तिकृत बल आहार-चेष्टा के योग से बनता है (च. सू. ११/३६)।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -612,29 +612,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q21",
-      "prompt_hi": "व्याधिक्षमत्व — Meaning क्या है?",
+      "prompt_hi": "कालज बल किससे उत्पन्न होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "strength by season and age"
+          "text_hi": "शुक्र-शोणित से"
         },
         {
           "option_id": "b",
-          "text_hi": "capacity to resist disease (immunity)"
+          "text_hi": "ऋतु-विभाग और आयु से"
         },
         {
           "option_id": "c",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "आहार और चेष्टा से"
         },
         {
           "option_id": "d",
-          "text_hi": "inborn strength of body and mind (constitutional)"
+          "text_hi": "टीकाकरण से"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "व्याधिक्षमत्व का Meaning: capacity to resist disease (immunity) (note §3).",
+      "explanation_hi": "कालज बल ऋतु-विभाग तथा आयु से उत्पन्न होता है — हेमन्त-शिशिर में अधिक और ग्रीष्म-वर्षा में अल्प; नवजात और वृद्ध की संवेदनशीलता इसी का आधुनिक पक्ष है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -642,29 +642,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q22",
-      "prompt_hi": "IgM — Key features क्या है?",
+      "prompt_hi": "टीकाकरण और नियमित व्यायाम किस बल को बढ़ाते हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "binds mast cells and basophils; allergy (type I) and helminths; lowest serum level"
+          "text_hi": "सहज बल"
         },
         {
           "option_id": "b",
-          "text_hi": "most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement"
+          "text_hi": "कालज बल"
         },
         {
           "option_id": "c",
-          "text_hi": "able / unable to withstand disease"
+          "text_hi": "युक्तिकृत बल"
         },
         {
           "option_id": "d",
-          "text_hi": "pentamer, largest; first antibody of the primary response; natural ABO antibodies; strong complement activator"
+          "text_hi": "ओज-क्षय"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "IgM का Key features: pentamer, largest; first antibody of the primary response; natural ABO antibodies; strong complement activator (note §4).",
+      "explanation_hi": "आहार, चेष्टा, निद्रा और रसायन से बना बल युक्तिकृत है; टीकाकरण उसी अर्जित युक्तिकृत बल का आधुनिक उदाहरण है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -672,29 +672,29 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q23",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §3: Key Sanskrit terms)",
+      "prompt_hi": "सुश्रुत के अनुसार ओज क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "व्याधिक्षमत्व — strength by season and age"
+          "text_hi": "रक्त का द्रव भाग"
         },
         {
           "option_id": "b",
-          "text_hi": "कालज बल — strength by season and age"
+          "text_hi": "रस से शुक्र तक धातुओं का परम तेज"
         },
         {
           "option_id": "c",
-          "text_hi": "व्याधिसह / अव्याधिसह — able / unable to withstand disease"
+          "text_hi": "मज्जा का मेद"
         },
         {
           "option_id": "d",
-          "text_hi": "बल — strength — physical, mental and resistive"
+          "text_hi": "वात का सूक्ष्म भाग"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "व्याधिक्षमत्व का Meaning: capacity to resist disease (immunity) है, strength by season and age नहीं (note §3).",
+      "explanation_hi": "सु. सू. १५/१९ में रस से शुक्र तक धातुओं का जो परम तेज है वही ओज है, और उसी को बल कहा गया है।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -702,29 +702,59 @@
     },
     {
       "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §4: Part A — Modern physiology (NCISM unit content))",
+      "prompt_hi": "चरक के अनुसार ओज शरीर में कहाँ स्थित है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "IgG — most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement"
+          "text_hi": "नाभि में"
         },
         {
           "option_id": "b",
-          "text_hi": "IgM — pentamer, largest; first antibody of the primary response; natural ABO antibodies; strong complement activator"
+          "text_hi": "हृदय में"
         },
         {
           "option_id": "c",
-          "text_hi": "IgD — most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement"
+          "text_hi": "मस्तिष्क में"
         },
         {
           "option_id": "d",
-          "text_hi": "IgA — secretory (dimer with secretory piece) in tears, saliva, gut and colostrum/breast milk; mucosal defence"
+          "text_hi": "अस्थि-मज्जा में"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "IgD का Key features: mainly a B-cell surface receptor है, most abundant (~75%); only one that crosses the placenta; secondary response; opsonises, activates complement नहीं (note §4).",
+      "explanation_hi": "च. सू. १७/७४ में हृदय में स्थित, शुद्ध, ईषत् सपीतक रूप को ओज कहा गया है और उसके नाश से मनुष्य नष्ट हो जाता है।",
+      "refs": [
+        "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.q25",
+      "prompt_hi": "ओज-क्षय का कारण नहीं है —",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अभिघात"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शोक और चिन्ता"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धातु-क्षय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सम्यक् आहार और निद्रा"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. सू. १५/२३ में अभिघात, धातु-क्षय, क्रोध, शोक, चिन्ता, श्रम और क्षुधा ओज-क्षय के कारण हैं; सम्यक् आहार-निद्रा ओज को पुष्ट करते हैं।",
       "refs": [
         "note.kriya-sharir.18-immunity-vyadhikshamatva-bala-ojas"
       ],
@@ -738,12 +768,16 @@
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "Classify immunity. Describe humoral and cell-mediated immunity."
+          "prompt_hi": "Classify immunity with a table of active and passive, natural and artificial, giving one example in each box. Then describe humoral immunity and cell-mediated immunity, naming the cells, the MHC class each uses and the effector mechanism.",
+          "answer_points": "Four boxes: सक्रिय/निष्क्रिय crossed with natural/artificial, one example each — vaccine = सक्रिय कृत्रिम, maternal IgG = निष्क्रिय प्राकृतिक. Humoral: B cell + antigen + T-helper signal → plasma cells → IgG, IgA, IgM, IgE, IgD. Cell-mediated: MHC I on nucleated cells → CD8 killing by perforin and granzyme; MHC II on APC → CD4 help with IL-2. One line on memory cells explaining the द्वितीयक response and boosters.",
+          "explanation_hi": "प्रतिरक्षा के चार खाने — सक्रिय/निष्क्रिय और प्राकृतिक/कृत्रिम; टीका सक्रिय कृत्रिम है और माता का IgG निष्क्रिय प्राकृतिक। अर्जित रक्षा में B कोशिकाएँ प्लाज़्मा कोशिका बनकर प्रतिपिण्ड देती हैं, तथा CD4 सहायता और CD8 घातकता से कोशिका-माध्यमित रक्षा चलती है; MHC I CD8 को और MHC II CD4 को प्रतिजन दिखाता है।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "Define व्याधिक्षमत्व. Describe त्रिविध बल and the relation of ओज and बल, and correlate with modern immunity."
+          "prompt_hi": "Define व्याधिक्षमत्व with its citation and its two powers. Describe त्रिविध बल with the source of each, state what ओज is and where it sits, and correlate the whole with modern immunity — marking clearly where the correlation stops.",
+          "answer_points": "व्याधिक्षमत्व: रोग-अनुत्पत्ति and रोग-बल-प्रतिघात, च. सू. २८/७, with चक्रपाणि's two-fold reading. त्रिविध बल: सहज (जन्मजात), कालज (ऋतु-आयु), युक्तिकृत (आहार-चेष्टा) — च. सू. ११/३६. ओज = परम तेज of रस to शुक्र, called बल, सु. सू. १५/१९; seated in the हृदय, शुद्ध, ईषत् सपीतक, च. सू. १७/७४. Correlation: barriers and vaccination for the first power, effective response for the second; say plainly that it is a teaching bridge, not identity.",
+          "explanation_hi": "व्याधिक्षमत्व के दो पक्ष रोग अनुत्पत्ति और उत्पन्न रोग का बल रोकना हैं (च. सू. २८/७)। बल तीन प्रकार का है — सहज, कालज और युक्तिकृत (च. सू. ११/३६)। ओज रस से शुक्र तक धातुओं का परम तेज है, उसी को बल कहा गया (सु. सू. १५/१९), और वह हृदय में स्थित है (च. सू. १७/७४)। आधुनिक प्रतिरक्षा से यह सम्बन्ध शैक्षणिक है, एकरूपता नहीं।"
         }
       ]
     },
@@ -753,27 +787,37 @@
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w03",
           "kind": "saq",
-          "prompt_hi": "Immunoglobulins — types and functions"
+          "prompt_hi": "Write short notes on the five classes of immunoglobulin, giving for each its structure, its typical site or role, and one clinical point a physician uses.",
+          "answer_points": "IgG: monomer, about 75 per cent, only placental class, द्वितीयक response, opsonises and fixes complement. IgA: secretory dimer with secretory piece, mucosa and colostrum. IgM: pentamer, प्राथमिक response, natural ABO antibodies, strongest complement activator. IgE: mast cells and basophils, type I allergy and helminths; IgD: B-cell receptor. Close with Fab binds antigen, Fc binds cells and complement.",
+          "explanation_hi": "IgG सर्वाधिक (लगभग ७५%) और एकमात्र अपरा-पारी प्रतिपिण्ड है; IgA स्रावी द्विलक के रूप में श्लेष्मा और स्तन्य में; IgM पंचलक और प्राथमिक अनुक्रिया का पहला; IgE मास्ट कोशिका पर प्रकार I एलर्जी में; IgD B-कोशिका का सतही ग्राही। Fab प्रतिजन बाँधता है और Fc कोशिका तथा पूरक से जुड़ता है।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "Primary and secondary immune response"
+          "prompt_hi": "Compare the primary and the secondary immune response on lag period, dominant immunoglobulin class, magnitude and duration, and state two clinical uses of the difference.",
+          "answer_points": "प्राथमिक: lag one to two weeks, mainly IgM, smaller and shorter. द्वितीयक: hours to days, mainly IgG, larger and longer, from memory B cells. Uses: booster doses and vaccine schedules; a raised IgG titre without IgM suggests past exposure or immunity rather than fresh infection.",
+          "explanation_hi": "प्राथमिक अनुक्रिया में एक से दो सप्ताह का विलम्ब, मुख्यतः IgM, छोटी और कम अवधि; द्वितीयक अनुक्रिया स्मृति कोशिकाओं से घंटों में, मुख्यतः IgG, बड़ी और दीर्घकालिक। इसी आधार पर बूस्टर मात्रा और टीका-अनुसूची बनती है।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "Hypersensitivity reactions"
+          "prompt_hi": "Describe the four types of hypersensitivity after Gell and Coombs, giving the mechanism and two examples of each, and name the test or clinical setting in which each type is commonly met.",
+          "answer_points": "I: IgE on mast cells — anaphylaxis, asthma; met in allergy practice. II: antibody against cell-surface antigen — transfusion reaction, Rh disease. III: immune complexes — serum sickness, post-streptococcal glomerulonephritis. IV: delayed T cell, 48 to 72 hours — Mantoux test, contact dermatitis.",
+          "explanation_hi": "प्रकार I IgE-माध्यमित (एनाफिलैक्सिस, दमा), प्रकार II कोशिका-सतह प्रतिपिण्ड (रक्त-आधान प्रतिक्रिया, Rh रोग), प्रकार III प्रतिजन-प्रतिपिण्ड सम्मिश्र (सीरम रोग, पश्च-स्ट्रेप्टोकोकल वृक्कशोथ), प्रकार IV विलम्बित T कोशिका (मान्टू परीक्षण, स्पर्श जनित त्वक्शोथ)।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w06",
           "kind": "saq",
-          "prompt_hi": "Innate immunity"
+          "prompt_hi": "Describe innate immunity under four heads — barriers, phagocytes, natural killer cells and the complement system — and add one line each on inflammation and fever as innate responses.",
+          "answer_points": "Barriers: skin, mucus and cilia, gastric acid, lysozyme, normal flora. Phagocytes: neutrophils first, then macrophages (Kupffer, alveolar, microglia); chemotaxis → opsonisation → phagocytosis → killing. NK cells kill virus-infected and tumour cells without prior sensitisation. Complement: C3b opsonises, C5a chemotaxis, C5b–C9 membrane attack; inflammation gives rubor, calor, tumor, dolor, functio laesa and fever through PGE₂.",
+          "explanation_hi": "जन्मजात रक्षा में त्वचा-श्लेष्मा के अवरोध, भक्षक कोशिकाएँ (पहले न्यूट्रोफिल, फिर मैक्रोफेज), प्राकृतिक घातक कोशिकाएँ और पूरक तंत्र आते हैं; शोथ के पाँच लक्षण और अधःश्चेतक में PGE₂ से बुखार भी इसी रक्षा का भाग हैं।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w07",
           "kind": "saq",
-          "prompt_hi": "अव्याधिसह शरीर (च. सू. २८/७)"
+          "prompt_hi": "अव्याधिसह शरीर — quote the operative line of च. सू. २८/७, list the seven bodies the verse names, and give the modern reading of each in one phrase.",
+          "answer_points": "Quote only: शरीराणि चातिस्थूलान्यतिकृशानि ... अव्याधिसहानि, विपरीतानि पुनर्व्याधिसहानि. Seven: अतिस्थूल, अतिकृश, अनिविष्ट मांस-शोणित-अस्थि, दुर्बल, असात्म्याहारोपचित, अल्पाहारी, अल्पसत्त्व. Modern reading: obesity, wasting, poor build, weakness, wrong nourishment, undernutrition, weak mind — each beside a known cause of poor immune outcome.",
+          "explanation_hi": "च. सू. २८/७ में अति स्थूल, अति कृश, अनिविष्ट मांस-शोणित-अस्थि, दुर्बल, असात्म्याहारोपचित, अल्पाहारी और अल्पसत्त्व शरीर अव्याधिसह कहे गए हैं; आधुनिक दृष्टि से ये मोटापा, क्षय, दुर्बल संरचना, दुर्बलता, अनुचित पोषण, कुपोषण और मानसिक दुर्बलता के निकट हैं।"
         }
       ]
     },
@@ -783,32 +827,44 @@
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w08",
           "kind": "viva",
-          "prompt_hi": "Which immunoglobulin crosses the placenta?"
+          "prompt_hi": "Which immunoglobulin crosses the placenta, and what are the two consequences of that fact for the newborn?",
+          "answer_points": "IgG — the only class that crosses the placenta. It gives the newborn passive natural immunity for the first months. It is also why Rh disease is an IgG anti-D problem, prevented by anti-D immunoglobulin.",
+          "explanation_hi": "केवल IgG अपरा पार करता है; इससे नवजात को प्रथम मासों की निष्क्रिय प्राकृतिक रक्षा मिलती है, और इसी कारण Rh रोग IgG anti-D का परिणाम होता है जिसकी रोक anti-D रोगक्षमता-ग्लोब्युलिन है।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w09",
           "kind": "viva",
-          "prompt_hi": "Which is the first antibody in a primary response?"
+          "prompt_hi": "Which is the first antibody formed in a primary response, and what does its presence or absence tell you at the bedside?",
+          "answer_points": "IgM — the pentamer, first in the प्राथमिक response. IgM alone suggests recent or current exposure. IgG without IgM suggests past exposure or vaccination rather than fresh infection.",
+          "explanation_hi": "प्राथमिक अनुक्रिया का पहला प्रतिपिण्ड IgM है; अकेला IgM ताज़ा संक्रमण की ओर संकेत करता है, जबकि बिना IgM के IgG पूर्व-संपर्क या टीकाकरण का चिह्न है।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w10",
           "kind": "viva",
-          "prompt_hi": "Which cells does HIV destroy?"
+          "prompt_hi": "Which cells does HIV destroy, and why does that single loss disable both arms of acquired immunity?",
+          "answer_points": "CD4 helper T cells. CD4 help with IL-2 drives B-cell antibody production and also licenses the CD8 response. So humoral and cell-mediated defence fall together, which is why opportunistic infection and tumours both appear.",
+          "explanation_hi": "HIV CD4 सहायक T कोशिकाओं को नष्ट करता है; चूँकि CD4 सहायता से ही B-कोशिका प्रतिपिण्ड और CD8 अनुक्रिया दोनों चलती हैं, इसलिए दोनों पक्ष साथ टूट जाते हैं।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w11",
           "kind": "viva",
-          "prompt_hi": "Name the three types of बल."
+          "prompt_hi": "Name the three types of बल with the source of each, and say which one a physician can actually build.",
+          "answer_points": "सहज — inborn, of शरीर and सत्त्व, from शुक्र-शोणित. कालज — from ऋतु-विभाग and आयु. युक्तिकृत — from आहार, चेष्टा, निद्रा and रसायन; this is the one a physician builds — च. सू. ११/३६.",
+          "explanation_hi": "सहज, कालज और युक्तिकृत — च. सू. ११/३६। सहज जन्मजात है, कालज ऋतु और आयु से आता है, और युक्तिकृत आहार-चेष्टा-निद्रा-रसायन से बनता है; चिकित्सक केवल युक्तिकृत बल ही बढ़ा सकता है।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w12",
           "kind": "viva",
-          "prompt_hi": "According to सुश्रुत, what is बल?"
+          "prompt_hi": "According to सुश्रुत, what is बल, and what are its functions? Give the citation.",
+          "answer_points": "बल is the परम् तेज of the dhatus from रस to शुक्र, and by this shastra's own conclusion that is ओज — सु. सू. १५/१९. Functions from सु. सू. १५/२०: स्थिरोपचित मांस, अप्रतिघात in all activities, प्रसन्न स्वर and वर्ण, and correct function of outer and inner करण.",
+          "explanation_hi": "सु. सू. १५/१९ के अनुसार रस से शुक्र तक धातुओं का परम तेज ही बल है; सु. सू. १५/२० में इसके कार्य — स्थिर पुष्ट मांस, चेष्टाओं में अवरोध का अभाव, प्रसन्न स्वर-वर्ण, और बाह्य-आभ्यन्तर करणों का सम्यक् कार्य।"
         },
         {
           "question_id": "ks.immunity-vyadhikshamatva-bala-ojas.set-1.w13",
           "kind": "viva",
-          "prompt_hi": "Which bodies are अव्याधिसह according to चरक?"
+          "prompt_hi": "Which bodies are अव्याधिसह according to चरक, and which body is व्याधिसह? Answer with the citation and the reasoning, not the list alone.",
+          "answer_points": "The seven अव्याधिसह bodies: अतिस्थूल, अतिकृश, अनिविष्ट मांस-शोणित-अस्थि, दुर्बल, असात्म्याहारोपचित, अल्पाहारी, अल्पसत्त्व — च. सू. २८/७. विपरीतानि पुनर्व्याधिसहानि: the opposites — well built, well nourished, adequate intake, strong mind — are व्याधिसह. Reasoning: the verse's three negations say अपथ्य, दोष-बल and शरीर all differ, so resistance is not equal in all bodies.",
+          "explanation_hi": "चरक अति स्थूल, अति कृश, अनिविष्ट मांस-शोणित-अस्थि, दुर्बल, असात्म्याहारोपचित, अल्पाहारी और अल्पसत्त्व शरीर को अव्याधिसह कहते हैं और इनके विपरीत शरीर को व्याधिसह (च. सू. २८/७); कारण यह है कि अपथ्य, दोषों का बल और शरीरों की प्रतिरोध-क्षमता — तीनों समान नहीं होते।"
         }
       ]
     }

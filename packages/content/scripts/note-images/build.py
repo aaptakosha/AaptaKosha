@@ -1326,6 +1326,97 @@ def ks17_rakta_dhatu():
     return s
 
 
+# ---------------------------------------------------------------- क्रियाशरीर 18 व्याधिक्षमत्व-बल-ओज
+def ks18_vyadhikshamatva():
+    s = Svg(800, 470, "व्याधिक्षमत्व — the two powers",
+            "Chakrapani's two-fold reading of च. सू. २८/७ and the seven bodies the verse calls अव्याधिसह.")
+    s.header("व्याधिक्षमत्व के दो पक्ष", "च. सू. २८/७ · रोग उत्पन्न न हो, और उत्पन्न रोग का बल रुके")
+    a = P["blue"]; b = P["green"]
+    s.rect(34, 132, 356, 118, fill=a[1], stroke=a[0], sw=2, rx=14)
+    s.text(52, 162, "१. रोग-अनुत्पत्ति", 22, a[2], bold=True)
+    s.text(52, 190, "रोग उत्पन्न ही न हो", 18, INK, maxw=320)
+    s.text(52, 214, "आधुनिक: त्वचा-श्लेष्मा अवरोध,", 16, INK, maxw=320)
+    s.text(52, 236, "जन्मजात रक्षा, टीकाकरण", 16, INK, maxw=320)
+    s.rect(410, 132, 356, 118, fill=b[1], stroke=b[0], sw=2, rx=14)
+    s.text(428, 162, "२. रोग-बल-प्रतिघात", 22, b[2], bold=True)
+    s.text(428, 190, "उत्पन्न रोग का बल रुके", 18, INK, maxw=320)
+    s.text(428, 214, "आधुनिक: प्रभावी प्रतिरक्षा अनुक्रिया", 16, INK, maxw=320)
+    s.text(428, 236, "और स्वस्थ होना", 16, INK, maxw=320)
+    s.text(40, 282, "अव्याधिसह शरीर — सात, प्रत्येक अलग", 20, P["red"][2], bold=True)
+    items = ["अतिस्थूल", "अतिकृश", "अनिविष्ट मांस-शोणित-अस्थि", "दुर्बल"]
+    items2 = ["असात्म्याहारोपचित", "अल्पाहारी", "अल्पसत्त्व"]
+    x = 34
+    for it in items:
+        w = 176
+        s.rect(x, 298, w, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
+        s.text(x + w / 2, 324, it, 14, P["red"][2], bold=True, anchor="middle", maxw=w - 12)
+        x += w + 8
+    x = 34
+    for it in items2:
+        w = 236
+        s.rect(x, 346, w, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
+        s.text(x + w / 2, 372, it, 16, P["red"][2], bold=True, anchor="middle", maxw=w - 12)
+        x += w + 8
+    s.text(400, 418, "विपरीत शरीर व्याधिसह होते हैं · तीन निषेध: अपथ्य, दोष-बल और शरीर सब समान नहीं", 17, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks18_trividha_bala():
+    s = Svg(800, 496, "त्रिविध बल — three kinds of strength",
+            "सहज, कालज and युक्तिकृत बल from च. सू. ११/३६ with their source and the modern teaching parallel.")
+    s.header("त्रिविध बल", "च. सू. ११/३६ · सहज, कालज, युक्तिकृत")
+    rows = [("सहज", "जन्मजात; शुक्र-शोणित से", "जन्मजात प्रतिरक्षा, HLA प्रकार", "blue"),
+            ("कालज", "ऋतु-विभाग और आयु से", "नवजात-वृद्ध, मौसमी संक्रमण", "saffron"),
+            ("युक्तिकृत", "आहार, चेष्टा, निद्रा, रसायन", "अर्जित प्रतिरक्षा, टीका, पोषण", "green")]
+    y = 136
+    for name, src, modern, col in rows:
+        c = P[col]
+        s.rect(34, y, 150, 86, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(109, y + 42, name, 24, c[2], bold=True, anchor="middle")
+        s.text(109, y + 68, "बल", 16, c[2], anchor="middle")
+        s.rect(196, y, 300, 86, fill="#ffffff", stroke=c[0], sw=2, rx=12)
+        s.text(212, y + 30, "स्रोत", 15, MUTED, bold=True)
+        s.text(212, y + 54, src, 17, INK, maxw=272)
+        s.rect(508, y, 258, 86, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(522, y + 30, "आधुनिक समानान्तर", 15, c[2], bold=True)
+        s.text(522, y + 54, modern, 15, INK, maxw=232)
+        y += 94
+    s.text(400, 460, "सहज बल दिया नहीं जा सकता; युक्तिकृत बल ही वह है जो चिकित्सक बढ़ा सकता है", 17, MUTED, anchor="middle", maxw=740)
+    return s
+
+
+def ks18_oja():
+    s = Svg(800, 470, "ओज — supreme essence, seat and loss",
+            "ओज as the परम तेज of all dhatus, called बल by सुश्रुत, seated in the heart per च. सू. १७/७४, with its causes of loss and three stages.")
+    s.header("ओज — धातुओं का परम तेज", "सु. सू. १५/१९–२० · च. सू. १७/७४ · सु. सू. १५/२३")
+    g = P["purple"]
+    s.rect(34, 132, 732, 74, fill=g[1], stroke=g[0], sw=2, rx=12)
+    s.text(54, 162, "रस → रक्त → मांस → मेद → अस्थि → मज्जा → शुक्र", 20, g[2], bold=True, maxw=690)
+    s.text(54, 190, "इन सबका जो परम तेज है वही ओज है — और उसी को बल कहा गया (सु. सू. १५/१९)", 17, INK, maxw=690)
+    s.rect(34, 218, 356, 92, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
+    s.text(52, 246, "स्थान और रूप", 19, P["red"][2], bold=True)
+    s.text(52, 272, "हृदय में स्थित, शुद्ध, ईषत् सपीतक", 17, INK, maxw=320)
+    s.text(52, 296, "उसके नाश से मनुष्य नष्ट होता है", 16, INK, maxw=320)
+    s.rect(410, 218, 356, 92, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
+    s.text(428, 246, "क्षय के कारण", 19, P["saffron"][2], bold=True)
+    s.text(428, 272, "अभिघात, धातु-क्षय, क्रोध, शोक,", 16, INK, maxw=320)
+    s.text(428, 296, "चिन्ता, श्रम, क्षुधा", 16, INK, maxw=320)
+    s.text(40, 340, "तीन अवस्थाएँ — क्रम में", 19, g[2], bold=True)
+    st = [("१. वैक्षण्य / व्यापत्", "विचलित, किन्तु अभी नष्ट नहीं", "saffron"),
+          ("२. विस्रंस", "आश्रय से ढलकना", "teal"),
+          ("३. क्षय", "वास्तविक ह्रास", "red")]
+    x = 34
+    for name, note, col in st:
+        c = P[col]
+        s.rect(x, 354, 232, 62, fill=c[1], stroke=c[0], sw=2, rx=10)
+        s.text(x + 14, 380, name, 18, c[2], bold=True, maxw=206)
+        s.text(x + 14, 402, note, 15, INK, maxw=206)
+        x += 244
+    s.text(400, 444, "ओज और प्रतिरक्षा एक नहीं — सम्बन्ध केवल शैक्षणिक है", 16, MUTED, anchor="middle", maxw=700)
+    return s
+
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1347,6 +1438,9 @@ FIGS = {
     "ks-17-erythropoiesis": ks17_erythropoiesis,
     "ks-17-haemostasis": ks17_haemostasis,
     "ks-17-rakta-dhatu": ks17_rakta_dhatu,
+    "ks-18-vyadhikshamatva": ks18_vyadhikshamatva,
+    "ks-18-trividha-bala": ks18_trividha_bala,
+    "ks-18-oja": ks18_oja,
     "sn-01-varna-sthana": sn01_varna_sthana,
     "sn-01-pratyahara": sn01_pratyahara,
     "rs-01-shadanga": rs01_shadanga,
