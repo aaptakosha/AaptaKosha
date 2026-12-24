@@ -172,4 +172,4 @@
 ## स्रोत
 
 - [Vedic Samhita — माधवनिदान, अध्याय 70](https://www.vedicsamhita.in/ayurveda/madhava/1/70) — 1913 Śrīveṅkaṭeśvara मुद्रित देवनागरी पाठ और माधुकोश।
-- [e-Madhava — 70. viṣayānukramaṇikā](https://sushrutaproject.github.io/eTexts/eMadhava/nidanas/70-visayanukramanika/) — 1955-आधारित मूल-पाठ और comm-1 माधुकोश।
+- [e-Madhava — 70. viṣayānukramaṇikā](https://sushrutaproject.github.io/eTexts/eMadhava/nidanas/70-visayanukramanika/) — 1955-आधारित मूल-पाठ और माधुकोश।

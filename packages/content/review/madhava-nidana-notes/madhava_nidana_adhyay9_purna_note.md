@@ -2,7 +2,7 @@
 
 Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.
 
-> संख्या-टिप्पणी: छपी (प्रिंट) संख्या के अनुसार कुल 14 श्लोक हैं; साइट पर भी 14 blocks और 4 Units हैं, कोई पूरक (supplement) नहीं है। ★ चिह्न साइट पर नहीं हैं; यहाँ लगाए गए ★ प्रस्तावित हैं। मूल पाठ e-Madhava (मूल + मधुकोश) से Vedic Samhita (1913) से cross-check किया गया है। e-Madhava में श्लोक 3 के बाद कोष्ठक में उद्धृत एक अर्ध-श्लोक (आमाशयाद् व्रजेदूर्ध्वम्...) मिलता है; वह साइट पर नहीं है और यहाँ अलग श्लोक के रूप में नहीं जोड़ा गया है — मधुकोश में भी उसकी अलग व्याख्या नहीं मिलती।
+मूल पाठ e-Madhava (मूल + मधुकोश) से Vedic Samhita (1913) से cross-check किया गया है।
 
 
 
