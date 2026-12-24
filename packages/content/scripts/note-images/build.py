@@ -1494,7 +1494,7 @@ def ks19_hridaya_rasa():
 def ks20_sarcomere():
     s = Svg(800, 470, "sarcomere — what shortens and what does not",
             "The sarcomere from Z line to Z line with the A band, I band and H zone, and what each does during contraction.")
-    s.header("sarcomere", "Z रेखा से Z रेखा · क्या घटता है, क्या स्थिर रहता है")
+    s.header("पेशी-खंड", "sarcomere · Z रेखा से Z रेखा · क्या घटता है, क्या स्थिर रहता है")
     # relaxed
     y = 150
     s.text(34, y - 12, "शिथिल", 17, MUTED, bold=True)
@@ -1733,7 +1733,7 @@ def ks22_ovarian_cycle():
     s.text(76, 242, "FSH → पुटिका; theca androgen, granulosa oestrogen", 11, INK, maxw=336)
     s.rect(408, 196, 332, 60, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
     s.text(424, 220, "luteal अवस्था (१५–२८)", 17, P["purple"][2], bold=True, maxw=302)
-    s.text(424, 242, "पीतपिंड — progesterone, oestrogen, inhibin", 13, INK, maxw=302)
+    s.text(424, 242, "पीतपिण्ड — progesterone, oestrogen, inhibin", 13, INK, maxw=302)
     s.rect(60, 272, 340, 56, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=10)
     s.text(76, 296, "गर्भाशय — proliferative (६–१४)", 16, P["brown"][2], bold=True, maxw=310)
     s.text(76, 316, "oestrogen से पुनर्रचना, ग्रंथियाँ सीधी", 14, INK, maxw=310)
@@ -1742,7 +1742,7 @@ def ks22_ovarian_cycle():
     s.text(424, 316, "progesterone → कुंडलित ग्रंथि, glycogen", 13, INK, maxw=302)
     s.rect(60, 344, 680, 56, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=10)
     s.text(76, 368, "ऋतुस्राव (१–५) — progesterone-oestrogen की गिरावट से कार्यात्मक स्तर निकलता है", 16, P["slate"][2], bold=True, maxw=650)
-    s.text(76, 390, "सर्पिल धमनी संकुचन और prostaglandin · hCG न मिले तो पीतपिंड लुप्त", 14, INK, maxw=650)
+    s.text(76, 390, "सर्पिल धमनी संकुचन और prostaglandin · hCG न मिले तो पीतपिण्ड लुप्त", 14, INK, maxw=650)
     s.text(400, 428, "चक्र २१–३५ दिन · प्रवाह २–७ दिन · रक्तस्राव ३०–४० mL · ८० mL से अधिक = menorrhagia", 15, MUTED, anchor="middle", maxw=740)
     s.text(400, 452, "अंडोत्सर्ग के चिह्न — BBT ०.३–०.५ °C वृद्धि, spinnbarkeit श्लेष्मा, मध्य-चक्र वेदना, LH किट", 14, MUTED, anchor="middle", maxw=740)
     return s
