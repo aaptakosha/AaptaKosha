@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { chapterResources, curriculumPaths, type CurriculumNode } from "@aaptakosha/core";
+import { chapterResources, curriculumPaths, unitOverview, type CurriculumNode } from "@aaptakosha/core";
 import { Bi } from "@/components/bi";
 import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard, type Chip } from "@/components/cards";
 import { ChapterHub } from "@/components/chapter-hub";
@@ -45,7 +45,7 @@ function Topics({ nodes }: { nodes: CurriculumNode[] }) {
     <ul className="ktopics">
       {nodes.map((n) => (
         <li key={n.node_id}>
-          <span className="code">{n.code}</span>{n.name}
+          <span className="code">{n.code}</span>{" "}{n.name}
           {n.children?.length ? <Topics nodes={n.children} /> : null}
         </li>
       ))}
@@ -67,6 +67,27 @@ export default async function UnitHub({ params }: Params) {
   const docs = await Promise.all(notes.map((e) => (e.kind === "study_note" ? content.get(e.content_id, "study_note") : undefined)));
   const status = new Map(notes.map((e, i) => [e.content_id, docs[i]?.review_status]));
 
+  // Real unit overview for the Read tab, condensed from the first linked note that yields one.
+  let overview: ReturnType<typeof unitOverview>;
+  let overviewNoteId: string | undefined;
+  for (let i = 0; i < notes.length && !overview; i++) {
+    const body = (docs[i] as { body_md?: string } | undefined)?.body_md;
+    const o = unitOverview(body);
+    const noteEntry = notes[i];
+    if (o && noteEntry && (o.summary.length || o.objectives.length || o.terms.length)) { overview = o; overviewNoteId = noteEntry.content_id; }
+  }
+  const hourParts = [
+    unit.node.lecture_hours ? `${unit.node.lecture_hours} lecture` : "",
+    unit.node.non_lecture_hours ? `${unit.node.non_lecture_hours} non-lecture` : "",
+  ].filter(Boolean);
+  const ncismLine = [
+    paper.label.en,
+    `Unit ${unit.node.code}`,
+    unit.node.term ? `Term ${unit.node.term}` : "",
+    unit.node.marks ? `${unit.node.marks} marks` : "",
+    hourParts.length ? `${hourParts.join(" + ")} hours` : "",
+  ].filter(Boolean).join(" · ");
+
   const read = (
     <div className="stack">
       {samhita.length > 0 && (
@@ -78,11 +99,53 @@ export default async function UnitHub({ params }: Params) {
           ))}
         </ul>
       )}
-      <section className="card">
-        <h3 className="section-title"><Bi en="Syllabus" hi="पाठ्यक्रम" /></h3>
-        <p className="muted small"><span className="code">{paper.code}.{unit.node.code}</span> {unit.node.name}</p>
-        {unit.node.children?.length ? <Topics nodes={unit.node.children} /> : <p className="muted small"><Bi en="No sub-topics listed." hi="उप-विषय सूचीबद्ध नहीं।" /></p>}
-      </section>
+      {overview && (
+        <section className="card">
+          <h3 className="section-title"><Bi en="Unit overview" hi="इकाई अवलोकन" /></h3>
+          <p className="muted small">{ncismLine}</p>
+          {overview.summary.length > 0 && (
+            <ul>
+              {overview.summary.map((line, i) => <li key={`s${i}`}>{line}</li>)}
+            </ul>
+          )}
+          {overview.objectives.length > 0 && (
+            <>
+              <p><strong><Bi en="Learning objectives" hi="अधिगम उद्देश्य" /></strong></p>
+              <ul>
+                {overview.objectives.map((line, i) => <li key={`o${i}`}>{line}</li>)}
+              </ul>
+            </>
+          )}
+          {overview.terms.length > 0 && (
+            <>
+              <p><strong><Bi en="Key Sanskrit terms" hi="मुख्य संस्कृत पद" /></strong></p>
+              <ul>
+                {overview.terms.map((line, i) => <li key={`t${i}`}>{line}</li>)}
+              </ul>
+            </>
+          )}
+          {unit.node.children?.length ? (
+            <>
+              <p><strong><Bi en="Syllabus topics" hi="पाठ्यक्रम विषय" /></strong></p>
+              <Topics nodes={unit.node.children} />
+            </>
+          ) : null}
+          {overviewNoteId && (
+            <p className="muted small">
+              <Link href={`/study/${overviewNoteId}`} prefetch={false}>
+                <Bi en="Read the full note" hi="पूरा नोट पढ़ें" /> →
+              </Link>
+            </p>
+          )}
+        </section>
+      )}
+      {!overview && (
+        <section className="card">
+          <h3 className="section-title"><Bi en="Syllabus" hi="पाठ्यक्रम" /></h3>
+          <p className="muted small"><span className="code">{paper.code}.{unit.node.code}</span>{" · "}{unit.node.name}</p>
+          {unit.node.children?.length ? <Topics nodes={unit.node.children} /> : <p className="muted small"><Bi en="No sub-topics listed." hi="उप-विषय सूचीबद्ध नहीं।" /></p>}
+        </section>
+      )}
     </div>
   );
 
