@@ -1078,6 +1078,71 @@ def rs18_marma_107():
 
 
 
+# ---------------------------------------------------------------- रचना शारीर 10 (visual pass)
+def rs10_pramana_measures():
+    """The four measures on one body: उत्सेध, विस्तार, आयाम, परिणाह (note.rs.10 §5, च. वि. ८/११७)."""
+    s = Svg(800, 600, "चार माप — उत्सेध, विस्तार, आयाम, परिणाह",
+            "Labelled outline: vertical height उत्सेध, arm span विस्तार, full length आयाम, head circumference परिणाह.")
+    s.header("चार माप — एक ही देह पर", "च. वि. ८/११७: उत्सेधविस्तारायामैर्यथाक्रमम्; परिणाह गोल अङ्गों का")
+    c = P["teal"]; b = P["blue"]; p_ = P["purple"]; g = P["green"]
+    # body outline
+    s.circle(400, 168, 34, fill=c[1], stroke=c[0], sw=3)
+    s.rect(352, 208, 96, 176, fill=c[1], stroke=c[0], sw=3, rx=26)
+    s.line(352, 236, 268, 300, c[0], 16)   # left arm
+    s.line(448, 236, 532, 300, c[0], 16)   # right arm
+    s.line(378, 384, 360, 502, c[0], 18)   # left leg
+    s.line(422, 384, 440, 502, c[0], 18)   # right leg
+    # विस्तार across the chest (arm to arm)
+    s.line(268, 318, 532, 318, b[0], 4, 'stroke-dasharray="9 7"')
+    s.line(268, 306, 268, 330, b[0], 4); s.line(532, 306, 532, 330, b[0], 4)
+    s.text(258, 318, "विस्तार", 21, b[2], bold=True, anchor="end")
+    s.text(258, 344, "breadth", 17, MUTED, anchor="end")
+    # उत्सेध beside the head
+    s.line(300, 134, 300, 202, p_[0], 4); s.line(288, 134, 312, 134, p_[0], 4); s.line(288, 202, 312, 202, p_[0], 4)
+    s.text(286, 176, "उत्सेध", 21, p_[2], bold=True, anchor="end")
+    # आयाम full length
+    s.line(600, 134, 600, 502, g[0], 4); s.line(588, 134, 612, 134, g[0], 4); s.line(588, 502, 612, 502, g[0], 4)
+    s.text(618, 322, "आयाम", 22, g[2], bold=True)
+    s.text(618, 350, "length", 18, MUTED)
+    # परिणाह round the head
+    s.circle(400, 168, 52, stroke=c[0], sw=3, extra='stroke-dasharray="6 6"')
+    s.text(468, 152, "परिणाह", 20, c[2], bold=True)
+    s.text(468, 176, "circumference", 17, MUTED)
+    # footer rules
+    s.rect(40, 516, 720, 66, fill=g[1], stroke=g[0], sw=2, rx=12)
+    s.text(58, 544, "चरक: आयाम = विस्तार (लम्बाई = फैलाव)", 19, g[2], bold=True, maxw=690)
+    s.text(58, 570, "उदर १० विस्तार / १२ आयाम  |  उरः २४ विशाल / १२ उत्सेध  |  शिरः १६ उत्सेध / ३२ परिणाह", 17, INK, maxw=690)
+    return s
+
+
+def rs10_pramana_flow():
+    """प्रमाण-परीक्षा का क्रम: measure to prognosis (note.rs.10 §11; सु. सू. ३५/१२, १४-१५)."""
+    s = Svg(800, 330, "प्रमाण-परीक्षा का क्रम",
+            "Five steps from taking the measure with one's own finger to the prognosis of आयु and बल.")
+    s.header("प्रमाण-परीक्षा का क्रम", "माप से निष्कर्ष तक — सु. सू. ३५/१२, १४–१५; च. वि. ८/११७")
+    steps = [("१", "इकाई तय", "अपनी अङ्गुलि,\nअपनी अञ्जलि", "teal"),
+             ("२", "चार माप", "उत्सेध / विस्तार\nआयाम / परिणाह", "blue"),
+             ("३", "तुलना", "आयाम = विस्तार\n(चरक)", "purple"),
+             ("४", "श्रेणी", "युक्त / मध्यम\nहीन / अधिक", "saffron"),
+             ("५", "फल", "आयु / बल / ओज\nवित्त", "green")]
+    w, gap = 128, 20
+    x0 = 40
+    for i, (num, head, sub, col) in enumerate(steps):
+        cc = P[col]
+        x = x0 + i * (w + gap)
+        s.rect(x, 132, w, 132, fill=cc[1], stroke=cc[0], sw=2, rx=14)
+        s.circle(x + w / 2, 160, 17, fill=cc[0])
+        s.text(x + w / 2, 167, num, 19, "#fff", bold=True, anchor="middle")
+        s.text(x + w / 2, 206, head, 22, cc[2], bold=True, anchor="middle", maxw=w - 12)
+        for j, line in enumerate(sub.split("\n")):
+            s.text(x + w / 2, 234 + j * 22, line, 17, INK, anchor="middle", maxw=w - 12)
+        if i < 4:
+            s.arrow_right(x + w + 4, x + w + gap - 4, 198, MUTED, 3)
+    s.rect(40, 284, 720, 30, fill="#fff", stroke=LINE, sw=2, rx=10)
+    s.text(400, 305, "नाप नहीं, श्रेणी उत्तर है — सुश्रुत का प्रयोजन आयु-ज्ञान है", 17, MUTED, anchor="middle", maxw=700)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1102,6 +1167,8 @@ FIGS = {
     "rs-07-peshi-500": rs07_peshi_500,
     "rs-08-kesha-danta-nakha": rs08_kesha_danta_nakha,
     "rs-10-pramana-anjali": rs10_pramana_anjali,
+    "rs-10-pramana-measures": rs10_pramana_measures,
+    "rs-10-pramana-flow": rs10_pramana_flow,
     "rs-11-ashaya-seven": rs11_ashaya_seven,
     "rs-12-sira-700": rs12_sira_700,
     "rs-13-dhamani-24": rs13_dhamani_24,

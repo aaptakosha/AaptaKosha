@@ -1,979 +1,861 @@
 {
-  "schema_version": 1,
-  "content_id": "rs.pramana-sharira.set-1",
-  "kind": "assessment",
-  "title_hi": "रचना शारीर — प्रमाण शारीर परीक्षा सेट 1 (Paper II इकाई 1; AaptaKosha editorial; draft)",
-  "subject_id": "AyUG-RS",
-  "mode": "chapter_revision",
-  "status": "draft",
-  "curriculum_refs": [
-    "AyUG-RS"
-  ],
-  "questions": [
+ "schema_version": 1,
+ "content_id": "rs.pramana-sharira.set-1",
+ "kind": "assessment",
+ "title_hi": "रचना शारीर — प्रमाण शारीर परीक्षा सेट 1 (Paper II इकाई 1; AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-RS",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "curriculum_refs": [
+  "AyUG-RS"
+ ],
+ "written": [
+  {
+   "heading": "Long answer — practice only",
+   "questions": [
     {
-      "question_id": "rs.pramana-sharira.set-1.q01",
-      "prompt_hi": "प्रमाण-शिक्षण का प्रयोजन सुश्रुत ने किसके ज्ञान से जोड़ा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "आयु के विज्ञान से"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल धन-प्राप्ति से"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल वर्ण-चित्रण से"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल भार-तौल से"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "अथ पुनरायुषो विज्ञानार्थमङ्गप्रत्यङ्गप्रमाणसारानुपदेक्ष्यामः — सु. सू. ३५/१२।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q02",
-      "prompt_hi": "प्रमाणयुक्त शरीर में चरक ने किन भावों को आश्रित बताया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल ज्वर, शूल और शोथ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "आयु, बल, ओज, सुख, ऐश्वर्य, वित्त और अन्य इष्ट भाव"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल केश, नख और दन्त"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल रस, रक्त और मेद"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "तत्रायुर्बलमोजः सुखमैश्वर्यं वित्तमिष्टाश्चापरे भावा भवन्त्यायत्ताः प्रमाणवति शरीरे — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q03",
-      "prompt_hi": "चरक के अनुसार सम्पूर्ण शरीर की लम्बाई कितनी है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१२० अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "८४ अङ्गुलि-पर्व"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "९६ अङ्गुलि-पर्व"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "१०८ अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "शरीरमङ्गुलिपर्वाणि चतुरशीतिः — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q04",
-      "prompt_hi": "चरक-क्रम में आयाम और विस्तार का संबंध क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "आयाम विस्तार के बराबर कहा गया है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "आयाम विस्तार से दुगुना है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "विस्तार आयाम से आधा है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "दोनों का कोई संबंध नहीं है"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "तदायामविस्तारसमं समुच्यते — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q05",
-      "prompt_hi": "उत्सेध, विस्तार और आयाम का क्रम चरक-प्रमाण में किस क्रम में लिया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "आयाम · उत्सेध · विस्तार"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "उत्सेध · विस्तार · आयाम"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "विस्तार · आयाम · उत्सेध"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "परिणाह · आयाम · उत्सेध"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "उत्सेधविस्तारायामैर्यथाक्रमम् — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q06",
-      "prompt_hi": "३½ हस्त को 24 अङ्गुल प्रति हस्त से गुणा करने पर 84 कैसे बनता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "3 × 24 = 72 अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "3.5 × 12 = 42 अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "3.5 × 24 = 84 अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "4 × 24 = 96 अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "८४ = ३½ हस्त × २४ अङ्गुल — चरक/वाग्भट रेखा का हिसाब (स्मरण-युक्ति)।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q07",
-      "prompt_hi": "अष्टाङ्गहृदय में शरीर का प्रमाण कितना बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "चार हाथ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "साढ़े तीन हाथ (3½ हस्त)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "तीन हाथ"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "पाँच हाथ — अष्टाङ्गहृदय-क्रम में शरीर की लम्बाई इससे बहुत अधिक बताई गई है"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "स्वं स्वं हस्त-त्रयं सार्धं वपुः — अ. हृ. शा. ३/१०६।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q08",
-      "prompt_hi": "सुश्रुत-क्रम में हस्त का प्रमाण कितना है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१४ अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१८ अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "२४ अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "३२ अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "चतुर्विंशत्यङ्गुलो हस्तः — सु. सू. ३५/१२।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q09",
-      "prompt_hi": "सुश्रुत-क्रम में पाद का प्रमाण कितना है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१४ अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "२४ अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१८ अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "१२ अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "चतुर्दशाङ्गुलायतः पादः — सु. सू. ३५/१२।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q10",
-      "prompt_hi": "सुश्रुत-क्रम में उरस् का विस्तार कितना है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "२४ अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१२ अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१८ अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "१० अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "अष्टादशाङ्गुलविस्तारमुरः — सु. सू. ३५/१२।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q11",
-      "prompt_hi": "चरक-क्रम में उदर का विस्तार और आयाम क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "विस्तार 24 अङ्गुल; आयाम 12 अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "विस्तार 16 अङ्गुल; परिणाह 32 अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "विस्तार 18 अङ्गुल; आयाम 14 अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "विस्तार 10 अङ्गुल; आयाम 12 अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "दशाङ्गुलविस्तारं द्वादशाङ्गुलमुदरम् — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q12",
-      "prompt_hi": "चरक-क्रम में उरस् का विशालत्व और उत्सेध क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "18 अङ्गुल विशाल; 14 अङ्गुल उत्सेध"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "10 अङ्गुल विशाल; 12 अङ्गुल आयाम"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "24 अङ्गुल विशाल; 12 अङ्गुल उत्सेध"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "16 अङ्गुल उत्सेध; 32 अङ्गुल परिणाह"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "चतुर्विशत्यङ्गुलविशालं द्वादशाङ्गुलोत्सेधमुरः — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q13",
-      "prompt_hi": "चरक-क्रम में शिर का उत्सेध और परिणाह क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "उत्सेध 16 अङ्गुल; परिणाह 32 अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "उत्सेध 12 अङ्गुल; विशाल 24 अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "आयाम 14 अङ्गुल; हस्त 24 अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "विस्तार 10 अङ्गुल; आयाम 12 अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "षोडशाङ्गुलोत्सेधं द्वात्रिंशदङ्गुलपरिणाहं शिरः — च. वि. ८/११७।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q14",
-      "prompt_hi": "सुश्रुत के अनुसार पुरुष और स्त्री में वीर्य-साम्य का काल कब माना गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "दोनों 16वें वर्ष में"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "दोनों 25वें वर्ष में"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "पुरुष 25वें वर्ष में; स्त्री 16वें वर्ष में"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "पुरुष 16वें; स्त्री 25वें वर्ष में"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "पञ्चविंशे ततो वर्षे पुमान् नारी तु षोडशे समत्वागतवीर्यौ — सु. सू. ३५/१३–१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q15",
-      "prompt_hi": "प्रमाण से युक्त देह के फल के रूप में सुश्रुत ने क्या कहा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल अल्प आयु निश्चित है, धन-सुख-बल का प्रमाण से कोई संबंध नहीं और मध्यम-हीन भेद भी नहीं बताया गया है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "प्रमाण से आयु का कोई संबंध नहीं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल धन बढ़ता है, आयु नहीं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "दीर्घ आयु और महान् वित्त; मध्यम से मध्यम, हीन से अल्प"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "युक्तः प्रमाणेनानेन … दीर्घमायुरवाप्नोति वित्तं च महदृच्छति — सु. सू. ३५/१३–१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q16",
-      "prompt_hi": "अञ्जलि-प्रमाण में उदक (जल) की मात्रा कितनी है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१० अञ्जलि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "९ अञ्जलि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "८ अञ्जलि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "१ अञ्जलि"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "दशोदकस्याञ्जलयः — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q17",
-      "prompt_hi": "चरक-क्रम में रक्त (शोणित) का अञ्जलि-प्रमाण कितना है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "९ अञ्जलि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "७ अञ्जलि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१० अञ्जलि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "८ अञ्जलि"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "अष्टौ शोणितस्य — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q18",
-      "prompt_hi": "पुरीष का अञ्जलि-प्रमाण कितना है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "७ अञ्जलि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "६ अञ्जलि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "८ अञ्जलि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "५ अञ्जलि"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "सप्त पुरीषस्य — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q19",
-      "prompt_hi": "अञ्जलि-सीढ़ी का सही अवरोही क्रम कौन सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "जल 9 · रस 10 वाला उलटा क्रम, रक्त 8 के बाद पुरीष 6, श्लेष्मा 7 और शेष सीढ़ी भी क्रमशः बिगड़ी हुई — पूरी सीढ़ी जानबूझकर उलटी-पलटी गई है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जल 10 · रक्त 8 · पुरीष 7 · श्लेष्मा 6 · पित्त 5 · मूत्र 4 · वसा 3 · मेद 2 · मज्जा 1"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मज्जा 10 · मेद 9 · वसा 8 · मूत्र 7 · रक्त 1"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "शुक्र 10 · मस्तिष्क 9 · ओज 8 · जल 1"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "क्रम च. शा. ७/१५ से लिया गया है।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q20",
-      "prompt_hi": "श्लेष्मा और पित्त के अञ्जलि-प्रमाण क्रमशः क्या हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "श्लेष्मा 6; पित्त 5"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "श्लेष्मा 5; पित्त 6"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "श्लेष्मा 7; पित्त 4"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "श्लेष्मा 6; पित्त 4"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "षट् श्लेष्मणः पञ्च पित्तस्य — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q21",
-      "prompt_hi": "मूत्र, वसा, मेद और मज्जा के अञ्जलि-प्रमाण क्रमशः क्या हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मूत्र 3; वसा 4; मेद 1; मज्जा 2"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "मूत्र 4; वसा 2; मेद 3; मज्जा 1"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मूत्र 5; वसा 4; मेद 3; मज्जा 2"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मूत्र 4; वसा 3; मेद 2; मज्जा 1"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "चत्वारो मूत्रस्य त्रयो वसायाः द्वौ मेदसः एको मज्जायाः — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q22",
-      "prompt_hi": "मस्तिष्क, शुक्र और श्लैष्मिक ओज का अञ्जलि-प्रमाण कितना बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "प्रत्येक 1 अञ्जलि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "प्रत्येक ½ अञ्जलि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "प्रत्येक 2 अञ्जलि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "प्रत्येक ¼ अञ्जलि"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "मस्तिष्कस्यार्धाञ्जलिः शुक्रस्य तावदेव … श्लैष्मिकस्यौजसः — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q23",
-      "prompt_hi": "अष्टाङ्गहृदय में प्रसृत किसे कहा गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "दो अञ्जलि की मात्रा"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "एक हस्त की लम्बाई"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "एक अपना प्रसृत = आधी अञ्जलि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "एक अङ्गुलि-पर्व"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "पृथक् स्व-प्रसृतं प्रोक्तम् ओजो-मस्तिष्क-रेतसाम् — अ. हृ. शा. ३/८१।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q24",
-      "prompt_hi": "वाग्भट ने अञ्जलि-सूची में स्तन्य और रज के प्रमाण क्या जोड़े?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "स्तन्य 4; रज 2"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "स्तन्य 2; रज 4"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्तन्य 1; रज 1"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "स्तन्य ½; रज ½"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "द्वाव् अञ्जली तु स्तन्यस्य चत्वारो रजसः स्त्रियाः — अ. हृ. शा. ३/८१।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q25",
-      "prompt_hi": "चरक के अनुसार अञ्जलि संख्याओं की प्रकृति कैसी है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "उत्कृष्ट प्रमाण; वृद्धि-ह्रास-योगी; तर्क्य"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "निश्चित और अपरिवर्तनीय मात्रा"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल तौल से मापी जाने वाली"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल शिशुओं में लागू"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "तत् परं प्रमाणमभिज्ञेयं तच्च वृद्धिह्रासयोगि तर्क्यमेव — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q26",
-      "prompt_hi": "“मज्जा 1 से जल 10 तक एक-एक बढ़ता है” — यह स्मरण-नियम किस सूची पर लागू होता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल अङ्गुलि-लम्बाई सूची पर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल सार-परीक्षा सूची पर"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "चरक/वाग्भट अञ्जलि-सीढ़ी पर (मज्जा 1 → जल 10)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल मर्म-संख्या सूची पर"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "मज्ज-मेदो-वसा…रसो जलं च … एकैकाञ्जलि-वर्धितम् — अ. हृ. शा. ३/८०।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q27",
-      "prompt_hi": "आधुनिक anthropometry में BMI का सूत्र क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "Height (cm) / weight (kg)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "Weight (kg) / height² (m²)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "Arm span + sitting height"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "Head circumference / chest circumference"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "BMI = kg/m² (आधुनिक anthropometry; शास्त्रीय इकाई-रूपांतरण नहीं)।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q28",
-      "prompt_hi": "सामान्य अनुपात में arm span ≈ height का आधुनिक महत्व क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "span हमेशा height से दुगुना होता है, आयु निश्चित जानी जाती है और माप केवल शिशुओं में ही किया जाता है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "span से आयु निश्चित-jानी जाती है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "span केवल शिशुओं में मापा जाता है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "span स्पष्ट अधिक हो तो Marfan जैसे संकेत की ओर ध्यान जाता है"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Arm span ≈ height normally; clearly greater span is a Marfan clue (आधुनिक correlation)।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q29",
-      "prompt_hi": "70 kg वयस्क में total body water लगभग कितना बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "शरीर-भार का लगभग 8% (~5 L)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शरीर-भार का लगभग 20% (~14 L)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "शरीर-भार का लगभग 5% (~3.5 L)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "शरीर-भार का लगभग 60% (~42 L)"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Total body water ≈60% body weight; blood ≈7–8% (आधुनिक textbook figures)।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.pramana-sharira.set-1.q30",
-      "prompt_hi": "अञ्जलि-मूल्य को लिटर में exact बदलने के विरुद्ध चेतावनी का आधार क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अञ्जलि कोई इकाई ही नहीं है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "चरक ने लिटर-रूपांतरण दिया है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सभी अञ्जलि-मूल्य अपरिवर्तनीय हैं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "इकाई व्यक्ति की अपनी अञ्जलि है और मूल्य उत्कृष्ट/परिवर्तनीय बताए गए हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "स्वाञ्जलि-आधार और वृद्धि-ह्रास-योगी कथन — च. शा. ७/१५।",
-      "refs": [
-        "note.rs.10-pramana-sharira-anguli-anjali"
-      ],
-      "points": 1
+     "question_id": "rs.pramana-sharira.set-1.w01",
+     "kind": "laq",
+     "prompt_hi": "प्रमाण शारीर की परिभाषा देते हुए चरक, सुश्रुत और अष्टाङ्गहृदय के अङ्गुलि-प्रमाण की तुलना कीजिए, और अञ्जलि-प्रमाण के साथ उसका प्रयोजन स्पष्ट कीजिए।",
+     "answer_points": "परिभाषा और स्व-अङ्गुलि/स्व-अञ्जलि का कारण · चरक ८४ अङ्गुलि-पर्व + आयाम = विस्तार + उदर १०×१२, उरः २४×१२, शिरः १६·३२ · सुश्रुत १२० अङ्गुल + हस्त २४, पाद १४, उरः १८ · वाग्भट ३½ हस्त = ८४ · इकाई-भेद संपादकीय · अञ्जलि: जल १० → मज्जा १ · ½ तीन भाव · प्रयोजन: आयु-ज्ञान और आयु-बल-वित्त",
+     "explanation_hi": "उत्तर की रीढ़ तीन बातें हैं। (१) परिभाषा — शरीर और अङ्ग-प्रत्यङ्गों का माप, सदा स्व-अङ्गुलि और स्व-अञ्जलि से, जिससे मान शरीर के अनुपात में रहता है (सु. सू. ३५/१२; च. वि. ८/११७)। (२) तीन संख्याएँ — चरक ८४ अङ्गुलि-पर्व (आयाम = विस्तार), सुश्रुत १२० अङ्गुल (हस्त २४, पाद १४, उरस्-विस्तार १८), वाग्भट ३½ हस्त = ८४ अङ्गुल। इकाई-भेद से ८४ और १२० का मेल बैठाना संपादकीय व्याख्या है, इसे संपादकीय कहकर लिखें। (३) प्रयोजन — आयु-विज्ञान (सु. सू. ३५/१२) और प्रमाणयुक्त देह में आयु, बल, ओज, सुख, ऐश्वर्य, वित्त का आश्रय (च. वि. ८/११७); अञ्जलि-सूची शरीर के भावों की मात्रा देती है और उत्कृष्ट, वृद्धि-ह्रास-योगी तथा तर्क्य है (च. शा. ७/१५)।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
     }
-  ],
-  "written": [
+   ]
+  },
+  {
+   "heading": "Short answer (short notes)",
+   "questions": [
     {
-      "heading": "Long answer — practice only",
-      "questions": [
-        {
-          "question_id": "rs.pramana-sharira.set-1.w01",
-          "kind": "laq",
-          "prompt_hi": "Describe प्रमाण शारीर: अङ्गुलि प्रमाण as per चरक and सुश्रुत and अञ्जलि प्रमाण, with clinical significance.",
-          "explanation_hi": "**प्रमाण शारीर** शरीर और उसके अङ्ग-प्रत्यङ्गों की माप का अध्ययन है, और माप सदा व्यक्ति की **अपनी अङ्गुलि** तथा **अपनी अञ्जलि** से होती है, जिससे मान हर शरीर के अनुपात में रहे। **चरक** — केवल शरीर **८४ अङ्गुलि-पर्व** ऊँचा, और आयाम विस्तार के बराबर अर्थात लम्बाई फैलाव के समान (च. वि. ८/११७); साथ ही उरः २४ अङ्गुल विशाल और १२ अङ्गुल ऊँचा, उदर १२ अङ्गुल, शिर १६ अङ्गुल ऊँचा और ३२ अङ्गुल परिणाह। **सुश्रुत** — पुरुषायाम **१२० अङ्गुल**, हस्त २४, पाद १४ और उरस्-विस्तार १८ अङ्गुल (सु. सू. ३५/१२); अष्टाङ्गहृदय शरीर को **साढ़े तीन हस्त** कहते हैं, जो ८४ अङ्गुल के बराबर है। **अञ्जलि प्रमाण** (च. शा. ७/१५) — जल १०, रस ९, रक्त ८, पुरीष ७, श्लेष्मा ६, पित्त ५, मूत्र ४, वसा ३, मेद २, मज्जा १ और मस्तिष्क, शुक्र तथा श्लैष्मिक ओज आधी अञ्जलि। **नैदानिक महत्त्व** — प्रमाण-युक्त शरीर में आयु, बल, ओज, सुख और ऐश्वर्य बताए गए हैं और हीन या अधिक प्रमाण में विपरीत; इसीलिए प्रमाण दशविध आतुर परीक्षा का अंग है और आधुनिक मापन (लम्बाई, फैलाव, परिधि, BMI) उसी तर्क की नई भाषा है।"
-        }
-      ]
+     "question_id": "rs.pramana-sharira.set-1.w02",
+     "kind": "saq",
+     "prompt_hi": "अञ्जलि प्रमाण (च. शा. ७/१५)",
+     "answer_points": "परिभाषा (स्व-अञ्जलि) · सूची जल १० से मज्जा १ तक · ½ तीन भाव · उत्कृष्ट/वृद्धि-ह्रास-योगी/तर्क्य · वाग्भट के स्तन्य २ व रज ४",
+     "explanation_hi": "अञ्जलि = दोनों हथेलियाँ मिलाकर, और माप अपनी अञ्जलि से। सूची: जल १०, रस ९, रक्त ८, पुरीष ७, श्लेष्मा ६, पित्त ५, मूत्र ४, वसा ३, मेद २, मज्जा १, और मस्तिष्क, शुक्र तथा श्लैष्मिक ओज ½ (च. शा. ७/१५)। चरक इन्हें उत्कृष्ट प्रमाण, वृद्धि-ह्रास-योगी और तर्क्य कहते हैं; वाग्भट इनमें स्तन्य २ और रज ४ जोड़ते हैं (अ. हृ. शा. ३/८१)।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
     },
     {
-      "heading": "Short answer (short notes)",
-      "questions": [
-        {
-          "question_id": "rs.pramana-sharira.set-1.w02",
-          "kind": "saq",
-          "prompt_hi": "अञ्जलि प्रमाण (च. शा. ७/१५)",
-          "explanation_hi": "**अञ्जलि** दोनों हथेलियों को मिलाकर बनने वाली मात्रा-इकाई है। च. शा. ७/१५ में — **जल १०, रस ९, रक्त ८, पुरीष ७, श्लेष्मा ६, पित्त ५, मूत्र ४, वसा ३, मेद २, मज्जा १**, और **मस्तिष्क, शुक्र तथा श्लैष्मिक ओज आधी अञ्जलि**। चरक स्वयं कहते हैं कि यह **परम प्रमाण** है, **वृद्धि-ह्रास-योगी** है और **तर्क्य** अर्थात अनुमान से जाना जाता है — इसलिए इन संख्याओं को निश्चित लीटर में न बदलें। वाग्भट इसमें **स्तन्य २ अञ्जलि** और **रज ४ अञ्जलि** जोड़ते हैं, और 'प्रसृत' को आधी अञ्जलि कहते हैं।"
-        },
-        {
-          "question_id": "rs.pramana-sharira.set-1.w03",
-          "kind": "saq",
-          "prompt_hi": "स्वाङ्गुलि प्रमाण",
-          "explanation_hi": "**स्वाङ्गुलि प्रमाण** का अर्थ है अपनी अङ्गुलि से माप। सुश्रुत कहते हैं देहः स्वैरङ्गुलैरेष यथावदनुकीर्तितः — शरीर अपनी अङ्गुलियों से ही कहा गया है (सु. सू. ३५/१२); चरक भी यथास्वेनाङ्गुलिप्रमाणेन कहते हैं (च. वि. ८/११७)। इसका कारण यह है कि माप अनुपात में रहे, न कि निश्चित सेंटीमीटर में, जिससे छोटे और बड़े दोनों शरीर एक ही मानदण्ड से परखे जा सकें।"
-        },
-        {
-          "question_id": "rs.pramana-sharira.set-1.w04",
-          "kind": "saq",
-          "prompt_hi": "प्रमाण परीक्षा का महत्त्व",
-          "explanation_hi": "प्रमाण-परीक्षा का महत्त्व दो स्तरों पर है। **आयु-ज्ञान** — सुश्रुत कहते हैं कि प्रमाण-युक्त पुरुष या स्त्री दीर्घ आयु पाता है और महद् वित्त प्राप्त करता है, मध्यम प्रमाण में मध्यम और हीन प्रमाण में अवर फल (सु. सू. ३५/१२); चरक कहते हैं कि आयु, बल, ओज, सुख और ऐश्वर्य प्रमाणवान् शरीर में आयत्त हैं और हीन-अधिक में विपरीत (च. वि. ८/११७)। **रोग-निर्णय** — प्रमाण दशविध आतुर परीक्षा का अंग है, इसलिए दोष-दूष्य की मात्रा और औषध-मात्रा भी प्रमाण के अनुपात से ठहरती है; माप के बिना मात्रा और बल का अनुमान अधूरा रहता है।"
-        }
-      ]
+     "question_id": "rs.pramana-sharira.set-1.w03",
+     "kind": "saq",
+     "prompt_hi": "स्वाङ्गुलि प्रमाण — क्यों अपनी अङ्गुलि?",
+     "answer_points": "सुश्रुत/चरक के शब्द · अनुपात बनाम निश्चित माप · वाग्भट का साढ़े तीन हस्त · अञ्जलि में भी वही सिद्धान्त",
+     "explanation_hi": "सुश्रुत 'स्वैरङ्गुलैः' और चरक 'यथास्वेनाङ्गुलिप्रमाणेन' कहते हैं (सु. सू. ३५/१२; च. वि. ८/११७)। कारण यह है कि माप व्यक्ति के अनुपात का है, न कि निश्चित लम्बाई का — छोटे और बड़े शरीर दोनों अपनी अङ्गुलि से प्रमाणयुक्त या हीन हो सकते हैं। इसी सिद्धान्त पर वाग्भट का 'स्वं स्वं हस्त-त्रयं सार्धम्' (अ. हृ. शा. ३/१०६) और अञ्जलि-प्रमाण भी खड़े हैं।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
     },
     {
-      "heading": "Viva",
-      "questions": [
-        {
-          "question_id": "rs.pramana-sharira.set-1.w05",
-          "kind": "viva",
-          "prompt_hi": "How many अङ्गुल is the body according to चरक and सुश्रुत?",
-          "explanation_hi": "**चरक ८४ अङ्गुलि-पर्व** — केवल शरीर की ऊँचाई, और आयाम विस्तार के बराबर (च. वि. ८/११७); अष्टाङ्गहृदय का **साढ़े तीन हस्त** इसी के बराबर है, क्योंकि हस्त २४ अङ्गुल का होता है। **सुश्रुत १२० अङ्गुल** (सु. सू. ३५/१२)। अंतर का सामान्य स्पष्टीकरण इकाई का भेद है — चरक का अङ्गुलि-पर्व और सुश्रुत का अङ्गुल — पर यह व्याख्या संपादकीय है, ग्रन्थ में कही गई नहीं; इसलिए दोनों संख्याएँ अपने-अपने आचार्य के नाम के साथ लिखें।"
-        },
-        {
-          "question_id": "rs.pramana-sharira.set-1.w06",
-          "kind": "viva",
-          "prompt_hi": "Why is one's own finger used?",
-          "explanation_hi": "क्योंकि माप का उद्देश्य अनुपात जानना है, निश्चित माप नहीं। अपनी अङ्गुलि और अपनी अञ्जलि से मापने पर बालक, स्त्री और पुरुष — सबका शरीर उसी मानदण्ड पर परखा जाता है, और लम्बाई तथा फैलाव की तुलना भी सीधी रहती है। इसीलिए सुश्रुत 'स्वैरङ्गुलैः' कहते हैं और चरक 'यथास्वेनाङ्गुलिप्रमाणेन' — दोनों का आशय यही है कि माप व्यक्ति के अपने शरीर से बाहर न जाए।"
-        },
-        {
-          "question_id": "rs.pramana-sharira.set-1.w07",
-          "kind": "viva",
-          "prompt_hi": "Which three are ½ अञ्जलि?",
-          "explanation_hi": "**तीन भाव आधी अञ्जलि** — **मस्तिष्क, शुक्र और श्लैष्मिक ओज**; शुक्र का प्रमाण 'तावदेव' अर्थात उतना ही और श्लैष्मिक ओज भी उतना ही कहा गया है (च. शा. ७/१५)। इससे पहले मज्जा एक अञ्जलि, मेद दो और वसा तीन अञ्जलि हैं।"
-        },
-        {
-          "question_id": "rs.pramana-sharira.set-1.w08",
-          "kind": "viva",
-          "prompt_hi": "What does वाग्भट add to the अञ्जलि list?",
-          "explanation_hi": "वाग्भट अञ्जलि-सूची में **स्तन्य दो अञ्जलि** और **स्त्री के रज चार अञ्जलि** जोड़ते हैं, तथा **प्रसृत** को **आधी अञ्जलि** बताते हैं (अ. हृ. शा. ३/८०–८१)। चरक की सूची में ये तीन नहीं हैं, इसलिए 'वाग्भट जोड़ते हैं' कहकर लिखना चाहिए।"
-        }
-      ]
+     "question_id": "rs.pramana-sharira.set-1.w04",
+     "kind": "saq",
+     "prompt_hi": "प्रमाण-परीक्षा का प्रयोजन",
+     "answer_points": "आयु-विज्ञान (सु. सू. ३५/१२) · तीन श्रेणियों का फल · चरक के आश्रित भाव · आतुर-परीक्षा में स्थान",
+     "explanation_hi": "सुश्रुत आयु-ज्ञान के लिए अङ्ग-प्रत्यङ्गों के प्रमाण और सार का उपदेश करते हैं (सु. सू. ३५/१२), और युक्त प्रमाण वाले को दीर्घ आयु तथा महान् वित्त, मध्यम को मध्यम और हीन को अल्प फल देते हैं (सु. सू. ३५/१४–१५)। चरक प्रमाणयुक्त शरीर में आयु, बल, ओज, सुख, ऐश्वर्य और वित्त को आश्रित बताते हैं (च. वि. ८/११७)। इसीलिए प्रमाण दशविध आतुर-परीक्षा का अङ्ग है, केवल नाप नहीं।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "heading": "Viva",
+   "questions": [
+    {
+     "question_id": "rs.pramana-sharira.set-1.w05",
+     "kind": "viva",
+     "prompt_hi": "चरक और सुश्रुत के अनुसार समग्र शरीर कितने अङ्गुल है, और इकाई क्या है?",
+     "answer_points": "८४ अङ्गुलि-पर्व · १२० अङ्गुल · ३½ हस्त · स्व-अङ्गुलि",
+     "explanation_hi": "चरक ८४ अङ्गुलि-पर्व (च. वि. ८/११७), सुश्रुत १२० अङ्गुल (सु. सू. ३५/१२), वाग्भट ३½ हस्त जो ८४ अङ्गुल के बराबर है (अ. हृ. शा. ३/१०६)। इकाई हर बार व्यक्ति की अपनी अङ्गुलि या हस्त है।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
+    },
+    {
+     "question_id": "rs.pramana-sharira.set-1.w06",
+     "kind": "viva",
+     "prompt_hi": "अपनी अङ्गुलि से मापने का शास्त्रीय कारण क्या है?",
+     "answer_points": "अनुपात · स्व-अङ्गुलि · हीन/अधिक की तुलना उसी शरीर से",
+     "explanation_hi": "क्योंकि प्रमाण शरीर के अनुपात का नाम है; स्व-अङ्गुलि से मापने पर हर शरीर अपने ही मान से आँका जाता है (सु. सू. ३५/१२; च. वि. ८/११७)।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
+    },
+    {
+     "question_id": "rs.pramana-sharira.set-1.w07",
+     "kind": "viva",
+     "prompt_hi": "कौन-से तीन भाव आधी अञ्जलि के हैं?",
+     "answer_points": "मस्तिष्क · शुक्र · श्लैष्मिक ओज · प्रसृत = ½ अञ्जलि",
+     "explanation_hi": "मस्तिष्क, शुक्र और श्लैष्मिक ओज (च. शा. ७/१५); वाग्भट इन्हीं को स्व-प्रसृत कहते हैं (अ. हृ. शा. ३/८१)।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
+    },
+    {
+     "question_id": "rs.pramana-sharira.set-1.w08",
+     "kind": "viva",
+     "prompt_hi": "अञ्जलि-सूची में वाग्भट क्या जोड़ते हैं?",
+     "answer_points": "स्तन्य २ · रज ४ · प्रसृत = ½ अञ्जलि",
+     "explanation_hi": "स्तन्य दो अञ्जलि और स्त्रियों का रज चार अञ्जलि (अ. हृ. शा. ३/८१), तथा ओज, मस्तिष्क और शुक्र के लिए प्रसृत शब्द।",
+     "refs": [
+      "note.rs.10-pramana-sharira-anguli-anjali"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "rs.pramana-sharira.set-1.q01",
+   "prompt_hi": "एक वैद्य दो रोगियों की लम्बाई अपनी ही अङ्गुलि से नापकर दोनों को 'प्रमाणयुक्त' कहता है। शास्त्र की दृष्टि से इसमें मुख्य दोष क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "माप सदा रोगी की अपनी अङ्गुलि से लिया जाता है, वैद्य की अङ्गुलि से नहीं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "माप केवल हस्त में लिया जाता है, अङ्गुलि में नहीं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "माप सेंटीमीटर में लेना चाहिए क्योंकि अङ्गुलि बदलती है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "माप केवल पुरुष में लिया जाता है, स्त्री में नहीं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सुश्रुत 'स्वैरङ्गुलैः' और चरक 'यथास्वेनाङ्गुलिप्रमाणेन' कहते हैं — माप व्यक्ति की अपनी अङ्गुलि से होता है (सु. सू. ३५/१२; च. वि. ८/११७)। इसीलिए छोटे और बड़े शरीर का मान उसी के अनुपात में रहता है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q02",
+   "prompt_hi": "सुश्रुत ने जिन चार को 'अङ्ग' कहकर उनके अवयवों को 'प्रत्यङ्ग' कहा, उनमें निम्न में से कौन सम्मिलित है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अङ्गुष्ठ"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सक्थि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "नासिका"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कर्ण"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "तत्राङ्गान्यन्तराधिसक्थिबाहुशिरांसि, तदवयवाः प्रत्यङ्गानीति — अन्तराधि, सक्थि, बाहु और शिर अङ्ग हैं; अङ्गुष्ठ, नासिका और कर्ण उनके अवयव होने से प्रत्यङ्ग हैं (सु. सू. ३५/१२)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q03",
+   "prompt_hi": "चरक के अनुसार किसी व्यक्ति का सम्पूर्ण शरीर ८४ अङ्गुलि-पर्व है। उसी व्यक्ति का विस्तार कितना माना जाएगा?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१२० अङ्गुल"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "४२ अङ्गुलि-पर्व"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "८४ अङ्गुलि-पर्व"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "१६८ अङ्गुलि-पर्व"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "तदायामविस्तारसमं समुच्यते — लम्बाई विस्तार के बराबर कही गई है (च. वि. ८/११७)। १२० सुश्रुत का माप है, चरक का नहीं।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q04",
+   "prompt_hi": "चरक ने शरीर-प्रमाण के तीन माप किस क्रम में गिनाए हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आयाम, उत्सेध, विस्तार"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "विस्तार, आयाम, उत्सेध"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "परिणाह, आयाम, उत्सेध"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उत्सेध, विस्तार, आयाम"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "उत्सेधविस्तारायामैर्यथाक्रमम् — यही क्रम चरक का है (च. वि. ८/११७); परिणाह उनकी सूची में नहीं, वह शिरः के वर्णन में आता है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q05",
+   "prompt_hi": "चरक के शिरः-प्रमाण में १६ और ३२ अङ्गुल क्रमशः क्या हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "उत्सेध और परिणाह"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "परिणाह और उत्सेध"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "विस्तार और आयाम"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "आयाम और विस्तार"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "षोडशाङ्गुलोत्सेधं द्वात्रिंशदङ्गुलपरिणाहं शिरः — सोलह ऊँचाई, बत्तीस परिधि (च. वि. ८/११७)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q06",
+   "prompt_hi": "चरक का उदर-प्रमाण 'दशाङ्गुलविस्तारं द्वादशाङ्गुलम्' किस क्रम में है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आयाम १०, विस्तार १२"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "विस्तार १०, आयाम १२"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उत्सेध १०, परिणाह १२"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "विस्तार १२, आयाम १०"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "दशाङ्गुलविस्तारं द्वादशाङ्गुलमुदरम् — विस्तार दस अङ्गुल, आयाम बारह अङ्गुल (च. वि. ८/११७)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q07",
+   "prompt_hi": "सुश्रुत के अनुसार हस्त और पाद का प्रमाण क्रमशः कितना है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१४ और २४ अङ्गुल"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१८ और २४ अङ्गुल"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "२४ और १४ अङ्गुल"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "२४ और १८ अङ्गुल"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "चतुर्विंशत्यङ्गुलो हस्तः और चतुर्दशाङ्गुलायतः पादः (सु. सू. ३५/१२)। १८ अङ्गुल उरस् का विस्तार है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q08",
+   "prompt_hi": "सुश्रुत का उरस्-विस्तार १८ अङ्गुल है, जबकि चरक उरः के लिए जो संख्या देते हैं वह है —",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१२ अङ्गुल उत्सेध"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१६ अङ्गुल उत्सेध"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "३२ अङ्गुल परिणाह"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "२४ अङ्गुल विशाल"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "चरक उरः को २४ अङ्गुल विशाल कहते हैं (च. वि. ८/११७), सुश्रुत १८ अङ्गुल विस्तार (सु. सू. ३५/१२); १२ उत्सेध उसी उरः की दूसरी संख्या है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q09",
+   "prompt_hi": "वाग्भट का 'स्वं स्वं हस्त-त्रयं सार्धम्' अङ्गुल में बदलने पर कितना होता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "८४ अङ्गुल"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१२० अङ्गुल"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "९६ अङ्गुल"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "७२ अङ्गुल"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "साढ़े तीन हस्त × २४ अङ्गुल = ८४ अङ्गुल (अ. हृ. शा. ३/१०६; हस्त = २४ अङ्गुल, सु. सू. ३५/१२) — यही चरक की रेखा है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q10",
+   "prompt_hi": "तीन आचार्यों में से किसका समग्र-शरीर माप 'अङ्गुलि-पर्व' की इकाई में गिना गया है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सुश्रुत"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "चरक"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "वाग्भट"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तीनों एक ही इकाई में"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "शरीरमङ्गुलिपर्वाणि चतुरशीतिः — चरक अङ्गुलि-पर्व गिनते हैं (च. वि. ८/११७); सुश्रुत अङ्गुल में १२०, वाग्भट हस्त में ३½ कहते हैं।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q11",
+   "prompt_hi": "चरक के ८४ और सुश्रुत के १२० के अन्तर के विषय में कौन-सा कथन ठीक है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "चरक ने स्वयं ८४ को १२० के बराबर लिखा है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सुश्रुत ने स्वयं १२० को अङ्गुलि-पर्व कहा है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "इकाई-भेद से समझाना संपादकीय व्याख्या है, दोनों संहिताओं का वाक्य नहीं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों संख्याएँ एक ही इकाई में हैं, केवल लेखन-भेद है"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "न चरक ने न सुश्रुत ने एक-दूसरे का माप खंडित किया; इकाई-भेद वाली व्याख्या अध्यापन-परंपरा और संपादकीय है, इसलिए उत्तर में इसे संपादकीय कहकर रखें (च. वि. ८/११७; सु. सू. ३५/१२)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q12",
+   "prompt_hi": "अञ्जलि-क्रम में जल (उदक) के ठीक बाद कौन-सा भाव आता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रक्त ८ अञ्जलि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पुरीष ७ अञ्जलि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मेद २ अञ्जलि"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रस ९ अञ्जलि"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "दशोदकस्याञ्जलयः … नवाञ्जलयः पूर्वस्याहारपरिणामधातोः, यं 'रस' इत्याचक्षते (च. शा. ७/१५) — जल १०, फिर रस ९।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q13",
+   "prompt_hi": "अञ्जलि-सीढ़ी में मज्जा से जल तक प्रत्येक सोपान पर मात्रा कितनी बढ़ती है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "एक अञ्जलि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "आधी अञ्जलि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दो अञ्जलि"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कोई नियम नहीं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "मज्ज-मेदो-वसा… रसो जलं च … एकैकाञ्जलि-वर्धितम् — प्रत्येक भाव एक-एक अञ्जलि बढ़ता है (अ. हृ. शा. ३/८०), और चरक की सूची भी १ से १० तक उसी क्रम में है (च. शा. ७/१५)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q14",
+   "prompt_hi": "चरक और वाग्भट दोनों में वे तीन भाव कौन हैं जिनका प्रमाण आधी अञ्जलि है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मज्जा, मेद, वसा"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मस्तिष्क, शुक्र, श्लैष्मिक ओज"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्तन्य, रज, ओज"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मूत्र, पुरीष, स्वेद"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "मस्तिष्कस्यार्धाञ्जलिः, शुक्रस्य तावदेव प्रमाणं, तावदेव श्लैष्मिकस्यौजसः (च. शा. ७/१५); वाग्भट इन्हीं तीनों को 'स्व-प्रसृत' कहते हैं (अ. हृ. शा. ३/८१)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q15",
+   "prompt_hi": "वाग्भट का 'प्रसृत' किस मात्रा का नाम है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दो अञ्जलि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "एक अञ्जलि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "एक हथेली, अर्थात् आधी अञ्जलि"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "एक हस्त"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "पृथक् स्व-प्रसृतं प्रोक्तम् ओजो-मस्तिष्क-रेतसाम् (अ. हृ. शा. ३/८१) — प्रसृत एक हथेली है, जो आधी अञ्जलि के बराबर है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q16",
+   "prompt_hi": "वाग्भट अञ्जलि-सूची में स्त्रियों के लिए जो दो माप जोड़ते हैं, वे हैं —",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "स्तन्य ४ अञ्जलि, रज २ अञ्जलि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "स्तन्य २ अञ्जलि, रज २ अञ्जलि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्तन्य ½ अञ्जलि, रज ½ अञ्जलि"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "स्तन्य २ अञ्जलि, रज ४ अञ्जलि"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "द्वावञ्जली तु स्तन्यस्य चत्वारो रजसः स्त्रियाः — स्तन्य दो अञ्जलि, स्त्रियों का रज चार अञ्जलि (अ. हृ. शा. ३/८१)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q17",
+   "prompt_hi": "चरक अञ्जलि-संख्याओं का स्वरूप किस रूप में बताते हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "उत्कृष्ट प्रमाण, वृद्धि-ह्रास-योगी और तर्क्य"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "निश्चित और अपरिवर्तनीय मात्रा"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल बालकों के लिए मान्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल मृत शरीर में गिनने योग्य"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "तत् परं प्रमाणमभिज्ञेयं, तच्च वृद्धिह्रासयोगि, तर्क्यमेव (च. शा. ७/१५) — ये उत्कृष्ट सीमाएँ हैं, इसलिए अनुमान से जानी जाती हैं।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q18",
+   "prompt_hi": "एक रोगी में रक्त की मात्रा आठ अञ्जलि से कम आँकी गई। चरक के कथन के अनुसार इसका ठीक अर्थ क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "माप ही अमान्य है, क्योंकि आठ अञ्जलि अपरिवर्तनीय है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "उत्कृष्ट प्रमाण से ह्रास संभव है, क्योंकि मान वृद्धि-ह्रास-योगी है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "रोगी में रक्त आठ से अधिक ही माना जाएगा"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रक्त का प्रमाण अञ्जलि में गिना ही नहीं जाता"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "चरक अञ्जलि-मूल्यों को उत्कृष्ट और वृद्धि-ह्रास-योगी कहते हैं (च. शा. ७/१५), इसलिए कम या अधिक मिलना संभव है; कमी का निदान अलग प्रश्न है, पर माप अमान्य नहीं होता।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q19",
+   "prompt_hi": "सुश्रुत के अनुसार पुरुष और स्त्री में वीर्य-साम्य किस वय में माना गया है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पुरुष १६वें वर्ष, स्त्री २५वें वर्ष"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "दोनों १६वें वर्ष"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "पुरुष २५वें वर्ष, स्त्री १६वें वर्ष"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों २५वें वर्ष"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "पञ्चविंशे ततो वर्षे पुमान् नारी तु षोडशे, समत्वागतवीर्यौ तौ जानीयात् कुशलो भिषक् (सु. सू. ३५/१३)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q20",
+   "prompt_hi": "सुश्रुत के अनुसार प्रमाण से युक्त देह वाले पुरुष या स्त्री को क्या फल मिलता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल बल, आयु नहीं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल धन, आयु नहीं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मध्यम आयु और अल्प धन"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दीर्घ आयु और महान् वित्त"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "युक्तः प्रमाणेनानेन पुमान् वा यदि वाऽङ्गना, दीर्घमायुरवाप्नोति वित्तं च महदृच्छति (सु. सू. ३५/१४–१५); मध्यम से मध्यम और हीन से अल्प फल कहा गया है।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q21",
+   "prompt_hi": "चरक ने प्रमाणयुक्त शरीर में किन भावों को आश्रित बताया है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आयु, बल, ओज, सुख, ऐश्वर्य, वित्त और अन्य इष्ट भाव"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल केश, दन्त और नख"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल रस, रक्त और मेद"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल ज्वर, शूल और शोथ"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "तत्रायुर्बलमोजः सुखमैश्वर्यं वित्तमिष्टाश्चापरे भावा भवन्त्यायत्ताः प्रमाणवति शरीरे (च. वि. ८/११७)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q22",
+   "prompt_hi": "वाग्भट 'न च यद् युक्तम् उद्रिक्तैरष्टाभिर्निन्दितैर्निजैः' से क्या कहते हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "साढ़े तीन हस्त से बड़ा शरीर सदा आयु पाता है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "उद्रिक्त निन्दित गुणों वाला शरीर सुख-आयु का पात्र नहीं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "आठ गुणों का होना ही आयु का चिह्न है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "हीन प्रमाण शरीर भी सुख-आयु का पात्र है"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "स्वं स्वं हस्त-त्रयं सार्धं वपुः पात्रं सुखायुषोः, न च यद् युक्तम् उद्रिक्तैरष्टाभिर्निन्दितैर्निजैः (अ. हृ. शा. ३/१०६) — प्रमाण ठीक होने पर भी बढ़े हुए निन्दित गुण उसे पात्र नहीं रहने देते।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q23",
+   "prompt_hi": "आधुनिक anthropometry में 'arm span ≈ height' किस शास्त्रीय कथन के सबसे निकट है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सुश्रुत का पुरुषायाम १२० अङ्गुल"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वाग्भट का साढ़े तीन हस्त"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "चरक का आयाम = विस्तार"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अञ्जलि-प्रमाण की सीढ़ी"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "तदायामविस्तारसमं समुच्यते (च. वि. ८/११७) का अर्थ लम्बाई = फैलाव है, जो सामान्य वयस्क में arm span ≈ height के रूप में मिलता है — यह सहसंबंध है, एकरूपता नहीं।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q24",
+   "prompt_hi": "किसी वयस्क में arm span लम्बाई से स्पष्ट अधिक मिले तो आधुनिक सहसंबंध में यह किसका संकेत माना जाता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सामान्य से कम आयु"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अधिक ओज"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सामान्य अनुपात"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Marfan syndrome जैसी संयोजी ऊतक व्याधि"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "सामान्य अनुपात में arm span ≈ height होता है; स्पष्ट अधिक span Marfan syndrome का संकेत है (आधुनिक सहसंबंध, शास्त्रीय प्रमाण का रूपांतरण नहीं)।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.pramana-sharira.set-1.q25",
+   "prompt_hi": "प्रमाण-परीक्षा के क्रम में सही अगला सोपान कौन-सा है — माप लेने के बाद?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "देह को युक्त, मध्यम या हीन/अधिक श्रेणी में रखकर आयु-बल का निष्कर्ष"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सीधे औषधि चुनना"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "माप को सेंटीमीटर में बदलना"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल लम्बाई दोहराकर लिखना"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सुश्रुत का प्रयोजन आयु-ज्ञान है (सु. सू. ३५/१२) और फल तीन श्रेणियों में बताया गया है (सु. सू. ३५/१४–१५); इसलिए माप का अन्त श्रेणी और निष्कर्ष है, संख्या नहीं।",
+   "refs": [
+    "note.rs.10-pramana-sharira-anguli-anjali"
+   ],
+   "points": 1
+  }
+ ]
 }

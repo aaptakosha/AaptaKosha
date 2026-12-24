@@ -31,8 +31,14 @@ WARN = []
 def text_width(s, size, bold=False):
     key = (size, bold)
     if key not in _fonts:
-        f = ImageFont.truetype(str(FONT_FILE), size)
-        f.set_variation_by_name("Bold" if bold else "Regular")
+        path = Path(str(FONT_FILE).replace(".ttf", "-Bold.ttf")) if bold else FONT_FILE
+        if not path.exists():
+            path = FONT_FILE
+        f = ImageFont.truetype(str(path), size)
+        try:
+            f.set_variation_by_name("Bold" if bold else "Regular")
+        except Exception:
+            pass  # static font build: weight comes from the separate -Bold file
         _fonts[key] = f
     return _fonts[key].getlength(s)
 
