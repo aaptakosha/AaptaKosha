@@ -996,13 +996,13 @@ def rs14_srotas_13():
 
 # ---------------------------------------------------------------- रचना शारीर 15-18 (Batch D schematics)
 def rs15_kala_seven():
-    """Draft schematic (faculty check): seven kala in Sushruta order (note.rs.15, सु. शा. ४/५-२१)."""
+    """Seven kala in Sushruta's order (note.rs.15, सु. शा. ४/५-२१)."""
     names = [("मांसधरा", "१", P["teal"]), ("रक्तधरा", "२", P["red"]),
              ("मेदोधरा", "३", P["saffron"]), ("श्लेष्मधरा", "४", P["blue"]),
              ("पुरीषधरा", "५", P["purple"]), ("पित्तधरा", "६", P["green"]),
              ("शुक्रधरा", "७", P["teal"])]
-    s = Svg(900, 700, "सप्त कला — क्रम schematic (draft)",
-            "Seven kala name tiles in order, with the 5-6 sequence and dhatu-kala-ashaya boundary note.")
+    s = Svg(900, 700, "सप्त कला — क्रम",
+            "Seven kala name tiles in Sushruta's order, with the dhatu-kala-ashaya definition and the 5-7 check line.")
     s.header("सप्त कला — क्रम", "सुश्रुत, सु. शा. ४/५-२१")
     s.add('<g transform="translate(50.0,30.0) scale(1)">')
     for i, (name, num, c) in enumerate(names):
@@ -1014,8 +1014,8 @@ def rs15_kala_seven():
         s.text(x + 82, y + 50, name, 23, c[2], bold=True, anchor="middle", maxw=155)
         s.text(x + 82, y + 84, num, 19, MUTED, anchor="middle")
     s.rect(40, 438, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, 474, "धातु | कला | आशय — बीच की मर्यादा", 23, INK, bold=True, anchor="middle", maxw=700)
-    s.text(400, 540, "क्रम-जाँच: 5 पुरीषधरा, 6 पित्तधरा, 7 शुक्रधरा", 20, MUTED, anchor="middle", maxw=720)
+    s.text(400, 474, "कला = धातु और आशय के बीच की मर्यादा — न धातु, न आशय", 21, INK, bold=True, anchor="middle", maxw=700)
+    s.text(400, 540, "क्रम-जाँच: 5 पुरीषधरा, 6 पित्तधरा, 7 शुक्रधरा — जो सर्वशरीरव्यापिनी है", 19, MUTED, anchor="middle", maxw=720)
     s.add("</g>")
     return s
 
@@ -1311,16 +1311,16 @@ def rs14_srotas_mula():
 # ---------------------------------------------------------------- रचना शारीर 15 (visual pass)
 def rs15_kala_ladder():
     """Seven कला in Sushruta's order with seat and simile (सु. शा. ४/८-२१, note.rs.15 §5)."""
-    s = Svg(900, 700, "सप्त कला — क्रम, स्थान और उपमा",
-            "Seven membranes in order with the seat and the simile Sushruta gives for each.")
-    s.header("सप्त कला — क्रम, स्थान, उपमा", "सु. शा. ४/५–२१, मांसधरा से शुक्रधरा तक")
+    s = Svg(900, 700, "सप्त कला — क्रम, स्थान, उपमा या भेद",
+            "Seven membranes in order with the seat, and either the simile Sushruta gives or the distinction he draws instead.")
+    s.header("सप्त कला — क्रम, स्थान, उपमा या भेद", "सु. शा. ४/५–२१ · उपमा १, २, ४, ७ को; ३, ५, ६ में भेद या कर्म")
     s.add('<g transform="translate(50.0,25.0) scale(1)">')
     rows = [("मांसधरा", "मांस", "कीचड़ में बिस-मृणाल", "red"),
             ("रक्तधरा", "रक्त, यकृत्-प्लीहा", "क्षीरी वृक्ष से दूध", "red"),
-            ("मेदोधरा", "मेद, मज्जा", "मेद-वसा-मज्जा का भेद", "saffron"),
+            ("मेदोधरा", "मेद, मज्जा", "भेद: मेद, वसा, मज्जा", "saffron"),
             ("श्लेष्मधरा", "सब सन्धियाँ", "स्नेह लगी धुरी पर चक्र", "teal"),
-            ("पुरीषधरा", "पक्वाशय, उण्डुक", "उण्डुक में मल-विभाग", "green"),
-            ("पित्तधरा", "पक्वाशय-द्वार", "ग्रहणी = अर्गला", "blue"),
+            ("पुरीषधरा", "पक्वाशय, उण्डुक", "कर्म: उण्डुक में मल-विभाग", "green"),
+            ("पित्तधरा", "पक्वाशय-द्वार", "भेद: ग्रहणी = अर्गला", "blue"),
             ("शुक्रधरा", "सर्वशरीर", "दूध में घी, ईख में रस", "purple")]
     top, row = 128, 62
     for i, (name, seat, sim, col) in enumerate(rows):
