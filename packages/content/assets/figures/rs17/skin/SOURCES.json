@@ -1,17 +1,29 @@
 {
-  "chapter": "rs17",
-  "assets": [
-    {
-      "file": "skin.png",
-      "title": "Skin",
-      "page": "https://smart.servier.com/smart_image/skin/",
-      "url": "https://smart.servier.com/wp-content/uploads/2016/10/peau.png",
-      "licence": "CC BY 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-      "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-      "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
-      "retrieved": "2026-12-25",
-      "bytes": 433193
-    }
-  ]
+ "chapter": "rs17",
+ "assets": [
+  {
+   "file": "skin.png",
+   "title": "Skin",
+   "page": "https://smart.servier.com/smart_image/skin/",
+   "url": "https://smart.servier.com/wp-content/uploads/2016/10/peau.png",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
+   "retrieved": "2026-12-25",
+   "bytes": 433193
+  },
+  {
+   "file": "skin-epidermis-crop.png",
+   "title": "Skin (epidermal band, cropped for the magnification inset)",
+   "page": "https://smart.servier.com/smart_image/skin/",
+   "url": "https://smart.servier.com/wp-content/uploads/2016/10/peau.png",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+   "changes": "cropped from peau.png at 700,170 180x150 and scaled up 2.1x for the magnification inset; source carries no lettering; Devanagari labels added",
+   "retrieved": "2026-12-25",
+   "bytes": 9790
+  }
+ ]
 }

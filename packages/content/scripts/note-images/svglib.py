@@ -29,16 +29,29 @@ WARN = []
 
 
 def text_width(s, size, bold=False):
+    """Width of the rendered text, measured with the face that will actually draw it.
+
+    Every label on a figure is bold, and a leader starts at the label's text edge, so
+    measuring bold text with the regular face puts the line inside its own word. The
+    order is: the Bold file, then a variable-font instance, then a synthetic widen, so
+    a box without the Bold file still errs on the wide side rather than the narrow one.
+    """
     key = (size, bold)
     if key not in _fonts:
-        path = Path(str(FONT_FILE).replace(".ttf", "-Bold.ttf")) if bold else FONT_FILE
-        if not path.exists():
-            path = FONT_FILE
+        bold_path = Path(str(FONT_FILE).replace(".ttf", "-Bold.ttf"))
+        path = bold_path if (bold and bold_path.exists()) else FONT_FILE
         f = ImageFont.truetype(str(path), size)
-        try:
-            f.set_variation_by_name("Bold" if bold else "Regular")
-        except Exception:
-            pass  # static font build: weight comes from the separate -Bold file
+        if bold:
+            try:
+                f.set_variation_by_name("Bold")
+            except Exception:
+                if not bold_path.exists():
+                    WARN.append(f"no Bold face at {bold_path}; bold text measured with the regular face")
+        else:
+            try:
+                f.set_variation_by_name("Regular")
+            except Exception:
+                pass
         _fonts[key] = f
     return _fonts[key].getlength(s)
 

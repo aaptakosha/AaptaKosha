@@ -93,6 +93,12 @@ Use this exact sentence, in `attribution` and anywhere the figure is credited in
 CC BY 4.0 requires three things and the record carries all three: the credit, the licence
 with its link, and an indication of what changed (`changes`).
 
+**Captions carry the credit and the corpus's review caveat.** The standing rule is that
+the faculty-check caveat lives in the caption and in Sources, and never inside the
+artwork. So a figure caption reads as the credit plus the review line, and the plate
+itself stays free of both: no DRAFT stamp, no review notice, no watermark inside the
+image.
+
 ## 4. How a figure declares what it needs
 
 A spec is a JSON file in `packages/content/scripts/note-images/compose/`, one per figure:
@@ -163,6 +169,14 @@ JSON and invisible in a thumbnail.
    - **Leaders.** No leader crosses another leader. Crossings read as a wiring diagram.
    - **Landings.** Each dot is on the structure its word names. Zoom if unsure: a dot
      10 px too deep lands in the next layer, which is the error that matters medically.
+   - **Depth, for any layered or banded subject.** Every dot must be verified inside its
+     own band, measured down the column, and no two labels on a layered subject may
+     resolve to the same boundary. The x-axis check is not a substitute: four dots spread
+     across the width and stacked on one boundary pass a spacing check and still assert
+     that four layers are one layer. This is the defect that two authors hit
+     independently on the skin asset, which is why it is a rule and not a tip.
+   - **When the bands are thinner than the art can separate.** No dot placement fixes
+     this. The answer is a magnification inset (see section 7), not better coordinates.
    - **Balance.** The art is centred, margins are even, the title clears the art.
 4. Fix the coordinates, recompose, look again. Two or three passes is normal.
 5. Only then commit.
@@ -181,11 +195,100 @@ for y in range(280, 760, 6):
 
 That one measurement is faster than three rounds of eyeballing.
 
-## 7. Before you commit
+## 7. The magnification inset
+
+When a subject's layers are too thin to be separated at the scale of the art, the figure
+gets a magnification inset. This is a named device, so two authors working the same
+subject on the same asset produce one treatment rather than two.
+
+It is a brace and a panel:
+
+- a **brace** (a short vertical rule with a tick at each end) on the block, spanning
+  exactly the bands that need separating;
+- two **dashed connectors** from the brace ends to the panel;
+- a **panel** holding the same art, cropped to the braced region and scaled up, so the
+  bands are far enough apart to carry a label each;
+- a **factor** in the panel corner, e.g. `×२`.
+
+The device does three jobs at once: it carries the proportion (the brace is a sliver of
+the block, the panel is large), it gives thin layers room to be labelled apart, and it
+stops several leaders converging on one boundary.
+
+Declare it in the spec with an `insets` array. The crop is a separate asset file, made
+once with PIL and recorded in `SOURCES.json` like any other:
+
+```json
+"insets": [{
+  "file": "../../../assets/figures/rs17/skin/skin-epidermis-crop.png",
+  "x": 590, "y": 110, "w": 380, "h": 317,
+  "bracket": [395, 222, 395, 280],
+  "conn": [[[395, 222], [590, 180]], [[395, 280], [590, 330]]],
+  "factor": "×२"
+}]
+```
+
+`bracket` is `[x, y_top, x, y_bottom]`. `conn` is a list of two-point segments, brace end
+to panel edge. Labels inside the panel need no `to`: they sit on their own band, which is
+the whole point of magnifying it. Labels on the block keep their leaders.
+
+Two rules that keep it honest. The panel shows the same art, not a redrawn schematic;
+and the panel's labels must sit at the depths measured in the crop, not spread evenly.
+
+## 8. Shapes, when the figure needs a primitive the inset does not cover
+
+A spec may carry a `shapes` array of drawing primitives, so a figure never needs its own
+script:
+
+```json
+"shapes": [
+  {"kind": "rect", "x": 20, "y": 20, "w": 100, "h": 60, "rx": 8,
+   "fill": "saffron", "stroke": "line", "sw": 2, "under": true},
+  {"kind": "line", "x1": 20, "y1": 120, "x2": 180, "y2": 120,
+   "stroke": "teal", "sw": 2, "dash": "6 5"},
+  {"kind": "path", "d": "M200 40 C 240 40 240 100 200 100", "fill": "none", "stroke": "red", "sw": 3}
+]
+```
+
+Three kinds only: `rect`, `line`, `path`. Each takes `fill`, `stroke`, `sw` and optional
+`dash`. Colours may be palette names from `svglib.py` (`saffron`, `teal`, `red`, `line`,
+`muted`, ...) or literal CSS values. Set `"under": true` to draw a shape beneath the base
+art, which is what a panel needs; everything else draws above the art and below the
+labels. A brace, a wavy cut edge or an arrow is a `path` with its own `d`, so no helper
+is needed for any of them.
+
+Specs written before `shapes` existed keep composing unchanged; the array is optional.
+
+## 9. Before you commit
 
 - [ ] `fetch_asset.py --check` says every declared file is present
 - [ ] `SOURCES.json` has the exact credit string, the licence URL and honest `changes`
 - [ ] `credits.py` has been run and its two outputs are in the commit
 - [ ] the PNG was opened at full size and every item in section 6 checked
-- [ ] the figure is embedded in the note and the caption carries no review caveat
+- [ ] the figure is embedded in the note and its caption carries the credit and the corpus's review caveat
 - [ ] nothing is pushed until the user says so
+
+## 10. Install notes
+
+- **Fonts.** `svglib.py` measures Devanagari with `~/.fonts/NotoSansDevanagari.ttf`. On a
+  fresh box `~/.fonts` may not exist, and text measurement fails until it does. Symlink or
+  copy `NotoSansDevanagari-Regular.ttf` and `NotoSansDevanagari-Bold.ttf` into `~/.fonts`
+  and the measurement works. Do this before the first compose, not after the first
+  broken label.
+- **Dependencies.** Pillow (text measurement), and headless Chrome (rasterising). Nothing
+  else. `build.py` is the older hand-drawn generator and needs `resvg-py`; it is not part
+  of this pipeline.
+
+## 11. Files that are regenerated, never merged
+
+`credits.py` writes two corpus-wide files:
+
+- `docs/CREDITS.generated.md`
+- `apps/web/public/notes/credits.json`
+
+Every branch that adds an asset touches them, so any two branches conflict there on
+merge. Do not resolve that conflict by hand. Whoever merges second takes their own
+branch's state and **reruns `credits.py`**, then commits the regenerated pair. The
+generated output is a pure function of the per-chapter `SOURCES.json` files, so a rerun
+is always correct and a hand merge is always a chance to lose an asset.
+
+The same applies to any future generated file listed at the top of its own header.
