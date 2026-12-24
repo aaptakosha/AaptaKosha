@@ -422,3 +422,33 @@ generated output is a pure function of the per-chapter `SOURCES.json` files, so 
 is always correct and a hand merge is always a chance to lose an asset.
 
 The same applies to any future generated file listed at the top of its own header.
+
+## 12. The PDF step, and page renders that tell the truth
+
+Every figure ends up in one book, so the print path is part of the pipeline and not an
+afterthought.
+
+**Chrome adds a header and a footer to a printed page unless you stop it.** By default
+`page.pdf()` prints the date and document title at the top and the source URL and
+`6/11` at the bottom. On a figure page that is a local file path and a timestamp in the
+margin of a printed book. Pass both templates as empty strings:
+
+```js
+await page.pdf({
+  path: out,
+  printBackground: true,          // or the paper colour and every soft fill drops out
+  displayHeaderFooter: true,      // required for the templates below to apply at all
+  headerTemplate: '<span></span>', // '' is treated as "use the default"
+  footerTemplate: '<span></span>',
+  margin: { top: '0', right: '0', bottom: '0', left: '0' },
+})
+```
+
+`printBackground: true` matters as much as the templates: without it the `PAPER`
+rectangle, every callout fill and every band panel print white.
+
+**A page render must come from the same path as the PDF.** If the render that gets
+checked is a screenshot of a hand-written HTML page and the PDF is produced by a
+different call, a clean render proves nothing about the file that ships. Same HTML, same
+print options, same margins: then looking at a render is evidence, and a defect in the
+margins shows up in review instead of in print.
