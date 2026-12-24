@@ -1289,7 +1289,7 @@ def ks17_rakta_dhatu():
     s = Svg(800, 470, "रञ्जन — from रस to रक्त",
             "The classical account: rasa reaches liver and spleen, is coloured by रञ्जक पित्त, and becomes रक्त; those organs are the root of रक्तवह स्रोतस्.")
     s.header("रञ्जन — रस से रक्त", "सु. सू. १४/४–५ · च. वि. ५/७")
-    a = P["saffron"]; t = P["teal"]; g = P["red"]
+    a = P["saffron"]; t = P["teal"]; g = P["brown"]
     s.rect(40, 140, 200, 88, fill=a[1], stroke=a[0], sw=2, rx=14)
     s.text(140, 178, "रस", 26, a[2], bold=True, anchor="middle")
     s.text(140, 206, "आप्य, जलीय भाग", 17, INK, anchor="middle")
@@ -1308,8 +1308,8 @@ def ks17_rakta_dhatu():
     s.text(58, 362, "मात्रा", 19, a[2], bold=True)
     s.text(58, 386, "रक्त = अष्ट अञ्जलि", 18, INK, maxw=310)
     s.text(58, 408, "रस = नव, उदक = दश (चरक)", 17, INK, maxw=310)
-    s.rect(412, 334, 348, 96, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
-    s.text(430, 362, "कार्य", 19, P["green"][2], bold=True)
+    s.rect(412, 334, 348, 96, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
+    s.text(430, 362, "कार्य", 19, P["teal"][2], bold=True)
     s.text(430, 386, "वर्ण, मांस-पुष्टि, जीवन (सुश्रुत)", 17, INK, maxw=310)
     s.text(430, 408, "बल, वर्ण, सुख, आयु (च. सू. २४/४)", 17, INK, maxw=310)
     return s
@@ -1727,21 +1727,21 @@ def ks22_ovarian_cycle():
     for d, lab in [(x0, "१"), (400, "१४"), (x1, "२८")]:
         s.line(d, y - 8, d, y + 8, INK, 2)
         s.text(d, y + 30, lab, 15, MUTED, anchor="middle")
-    s.text(400, y - 18, "अंडोत्सर्ग — LH सर्ज", 15, P["red"][2], bold=True, anchor="middle")
+    s.text(400, y - 18, "अंडोत्सर्ग — LH सर्ज", 15, P["brown"][2], bold=True, anchor="middle")
     s.rect(60, 196, 340, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(76, 220, "follicular अवस्था (१–१४)", 17, P["saffron"][2], bold=True, maxw=310)
     s.text(76, 242, "FSH → पुटिका; theca androgen, granulosa oestrogen", 11, INK, maxw=336)
     s.rect(408, 196, 332, 60, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=10)
     s.text(424, 220, "luteal अवस्था (१५–२८)", 17, P["purple"][2], bold=True, maxw=302)
     s.text(424, 242, "पीतपिंड — progesterone, oestrogen, inhibin", 13, INK, maxw=302)
-    s.rect(60, 272, 340, 56, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=10)
-    s.text(76, 296, "गर्भाशय — proliferative (६–१४)", 16, P["red"][2], bold=True, maxw=310)
+    s.rect(60, 272, 340, 56, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=10)
+    s.text(76, 296, "गर्भाशय — proliferative (६–१४)", 16, P["brown"][2], bold=True, maxw=310)
     s.text(76, 316, "oestrogen से पुनर्रचना, ग्रंथियाँ सीधी", 14, INK, maxw=310)
     s.rect(408, 272, 332, 56, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=10)
     s.text(424, 296, "गर्भाशय — secretory (१५–२८)", 16, P["teal"][2], bold=True, maxw=302)
     s.text(424, 316, "progesterone → कुंडलित ग्रंथि, glycogen", 13, INK, maxw=302)
-    s.rect(60, 344, 680, 56, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=10)
-    s.text(76, 368, "ऋतुस्राव (१–५) — progesterone-oestrogen की गिरावट से कार्यात्मक स्तर निकलता है", 16, P["blue"][2], bold=True, maxw=650)
+    s.rect(60, 344, 680, 56, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=10)
+    s.text(76, 368, "ऋतुस्राव (१–५) — progesterone-oestrogen की गिरावट से कार्यात्मक स्तर निकलता है", 16, P["slate"][2], bold=True, maxw=650)
     s.text(76, 390, "सर्पिल धमनी संकुचन और prostaglandin · hCG न मिले तो पीतपिंड लुप्त", 14, INK, maxw=650)
     s.text(400, 428, "चक्र २१–३५ दिन · प्रवाह २–७ दिन · रक्तस्राव ३०–४० mL · ८० mL से अधिक = menorrhagia", 15, MUTED, anchor="middle", maxw=740)
     s.text(400, 452, "अंडोत्सर्ग के चिह्न — BBT ०.३–०.५ °C वृद्धि, spinnbarkeit श्लेष्मा, मध्य-चक्र वेदना, LH किट", 14, MUTED, anchor="middle", maxw=740)
@@ -2391,7 +2391,7 @@ def ks17_blood_groups():
     s.rect(34, 412, 732, 60, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
     s.text(50, 436, "Rh का नियम: Rh- रक्त Rh+ को दिया जा सकता है; Rh+ रक्त Rh- को नहीं", 13, INK, maxw=700)
     s.text(50, 458, "सर्वदाता O- और सर्वग्राही AB+ — पर व्यवहार में समूह-विशेष रक्त ही दिया जाता है", 13, MUTED, maxw=700)
-    s.text(400, 498, "नियम याद रखें: ग्राही के serum में जो प्रतिजनों के विरुद्ध प्रतिरक्षी हैं, वे दाता के रक्त से न मिलें", 12, MUTED, anchor="middle", maxw=740)
+    s.text(400, 498, "नियम याद रखें: ग्राही के serum में जो प्रतिजनों के विरुद्ध प्रतिपिण्ड हैं, वे दाता के रक्त से न मिलें", 12, MUTED, anchor="middle", maxw=740)
     return s
 
 
@@ -2403,11 +2403,11 @@ def ks18_immunity_boxes():
         (34, 130, "जन्मजात", "saffron",
          "जन्म से उपलब्ध, विशिष्ट नहीं", "त्वक्, श्लेष्मा, अग्नि, सहज बल", "उदा. त्वचा की रुकावट"),
         (410, 130, "अर्जित, सक्रिय, प्राकृतिक", "blue",
-         "रोग भोगकर बनी रक्षा", "शरीर स्वयं प्रतिरक्षी बनाता है", "उदा. एक बार का खसरा"),
+         "रोग भोगकर बनी रक्षा", "शरीर स्वयं प्रतिपिण्ड बनाता है", "उदा. एक बार का खसरा"),
         (34, 310, "अर्जित, सक्रिय, कृत्रिम", "purple",
          "टीके से बनी रक्षा", "मृत या निर्बल प्रतिजन दिए जाते हैं", "उदा. टीकाकरण"),
         (410, 310, "अर्जित, निष्क्रिय", "teal",
-         "तैयार प्रतिरक्षी बाहर से", "शरीर स्वयं नहीं बनाता", "उदा. मातृ IgG, प्रतिविष"),
+         "तैयार प्रतिपिण्ड बाहर से", "शरीर स्वयं नहीं बनाता", "उदा. मातृ IgG, प्रतिविष"),
     ]
     for x, y, title, col, l1, l2, l3 in boxes:
         c = P[col]
