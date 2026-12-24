@@ -1,29 +1,33 @@
 {
   "schema_version": 1,
-  "note": "Content ids that were renamed after their pages had been published. A rename leaves nothing behind in registry.json, so the old id is recorded here once and apps/web/next.config.ts turns each pair into permanent redirects for every route shape that served it (/study/<content_id> and /study/<content_id>/exam for a study note, /samhita/<text_id> for a text). Add a pair when an id is renamed; never remove one.",
+  "note": "Content ids that were renamed after their pages had been published. A rename leaves nothing behind in registry.json, so the old id is recorded here once and apps/web/next.config.ts turns each pair into permanent redirects for every route shape that served it (/study/<content_id> and /study/<content_id>/exam for a study note, /samhita/<text_id> for a text). Add a pair when an id is renamed; never remove one. A pair may point at an id that was renamed again later (a spelling correction on top of a rename); next.config.ts follows the chain, so no redirect ever lands on another redirect. The one exception: if a correction gives an id back a name it held before, replace that pair, because its source is the live page again and a redirect for it would point at itself.",
   "renamed_ids": [
     { "kind": "study_note", "from": "note.intro.ayurveda-prakasha", "to": "note.intro.ayurvedaprakasha" },
     { "kind": "study_note", "from": "note.intro.ayurveda-sara-sangraha", "to": "note.intro.ayurvedasarasangraha" },
     { "kind": "study_note", "from": "note.intro.ayurvedic-formulary-of-india", "to": "note.intro.ayurvedicformularyofindia" },
     { "kind": "study_note", "from": "note.intro.ayurvedic-pharmacopoeia-of-india", "to": "note.intro.ayurvedicpharmacopoeiaofindia" },
     { "kind": "study_note", "from": "note.intro.bhaishajya-ratnavali", "to": "note.intro.bheshajyaratnavali" },
+    { "kind": "study_note", "from": "note.intro.bheshajyaratnavali", "to": "note.intro.bhaishajyaratnavali" },
     { "kind": "study_note", "from": "note.intro.rasa-ratna-samuchchaya", "to": "note.intro.rasaratnasamuccaya" },
     { "kind": "study_note", "from": "note.intro.rasa-tarangini", "to": "note.intro.rastarangini" },
+    { "kind": "study_note", "from": "note.intro.rastarangini", "to": "note.intro.rasatarangini" },
     { "kind": "study_note", "from": "note.intro.rasendra-sara-sangraha", "to": "note.intro.rasendrasarasangraha" },
     { "kind": "study_note", "from": "note.intro.siddha-yoga-sangraha", "to": "note.intro.siddhayogasangraha" },
-    { "kind": "study_note", "from": "note.intro.yogaratnakara", "to": "note.intro.yogaratnakar" },
+    { "kind": "study_note", "from": "note.intro.yogaratnakar", "to": "note.intro.yogaratnakara" },
     { "kind": "samhita_text", "from": "ashtanga-sangraha", "to": "ashtangasangraha" },
     { "kind": "samhita_text", "from": "ayurveda-prakasha", "to": "ayurvedaprakasha" },
     { "kind": "samhita_text", "from": "ayurveda-sara-sangraha", "to": "ayurvedasarasangraha" },
     { "kind": "samhita_text", "from": "ayurvedic-formulary-of-india", "to": "ayurvedicformularyofindia" },
     { "kind": "samhita_text", "from": "ayurvedic-pharmacopoeia-of-india", "to": "ayurvedicpharmacopoeiaofindia" },
     { "kind": "samhita_text", "from": "bhaishajya-ratnavali", "to": "bheshajyaratnavali" },
-    { "kind": "samhita_text", "from": "bhela", "to": "bhel" },
-    { "kind": "samhita_text", "from": "kashyapa", "to": "kashyap" },
+    { "kind": "samhita_text", "from": "bheshajyaratnavali", "to": "bhaishajyaratnavali" },
+    { "kind": "samhita_text", "from": "bhel", "to": "bhela" },
+    { "kind": "samhita_text", "from": "kashyap", "to": "kashyapa" },
     { "kind": "samhita_text", "from": "rasa-ratna-samuchchaya", "to": "rasaratnasamuccaya" },
     { "kind": "samhita_text", "from": "rasa-tarangini", "to": "rastarangini" },
+    { "kind": "samhita_text", "from": "rastarangini", "to": "rasatarangini" },
     { "kind": "samhita_text", "from": "rasendra-sara-sangraha", "to": "rasendrasarasangraha" },
     { "kind": "samhita_text", "from": "siddha-yoga-sangraha", "to": "siddhayogasangraha" },
-    { "kind": "samhita_text", "from": "yogaratnakara", "to": "yogaratnakar" }
+    { "kind": "samhita_text", "from": "yogaratnakar", "to": "yogaratnakara" }
   ]
 }

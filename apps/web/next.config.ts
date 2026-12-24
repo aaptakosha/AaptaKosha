@@ -36,6 +36,10 @@ function contentAliasRedirects(): Redirect[] {
  * URL would 404. `packages/content/redirects.json` records each rename once, and every route shape that
  * served the old id redirects permanently to the same page under the new id: /study/<content_id> (and its
  * /exam page) for a study note, /samhita/<text_id> for a text.
+ *
+ * An id can be renamed more than once (a spelling correction on top of a rename), so each old id is followed
+ * to the id that is live now and one redirect is emitted straight to it: a reader never takes two hops. An id
+ * whose chain leads back to itself is live again under its original name, and gets no redirect at all.
  */
 const ROUTE_BY_KIND: Record<string, { base: string; shapes: string[] }> = {
   study_note: { base: "/study", shapes: ["", "/exam"] },
@@ -49,10 +53,25 @@ function renamedIdRedirects(): Redirect[] {
   } catch {
     return [];
   }
+  const nextId = new Map<string, string>();
+  for (const { kind, from, to } of renames) nextId.set(`${kind}/${from}`, to);
+  /** The id that is live now for `from`, or undefined when that id needs no redirect (it is live itself). */
+  const finalId = (kind: string, from: string): string | undefined => {
+    let id = from;
+    for (let hops = 0; hops <= renames.length; hops++) {
+      const to = nextId.get(`${kind}/${id}`);
+      if (to === undefined) return id === from ? undefined : id;
+      id = to;
+    }
+    return undefined; // a cycle in the record: emit nothing rather than a redirect loop
+  };
+
   const out: Redirect[] = [];
-  for (const { kind, from, to } of renames) {
+  for (const { kind, from } of renames) {
     const route = ROUTE_BY_KIND[kind];
     if (!route) continue;
+    const to = finalId(kind, from);
+    if (!to) continue;
     for (const shape of route.shapes) {
       out.push({ source: `${route.base}/${from}${shape}`, destination: `${route.base}/${to}${shape}`, permanent: true });
     }
