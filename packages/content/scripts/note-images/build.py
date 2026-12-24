@@ -1677,7 +1677,7 @@ def ks21_meda_dhatu():
 def ks22_hpo_axis():
     s = Svg(800, 470, "पुरुष-अक्ष — the male axis",
             "Pulsatile GnRH to FSH and LH, the two testicular cell types and their feedbacks, and the temperature requirement.")
-    s.header("पुरुष प्रजनन-अक्ष", "GnRH → FSH/LH → सर्टोली और लाइडिग")
+    s.header("पुरुष प्रजनन-अक्ष", "GnRH → FSH/LH → सर्टोली और लेडिग")
     a = P["blue"]; b = P["saffron"]; c = P["green"]
     s.rect(300, 128, 200, 54, fill=a[1], stroke=a[0], sw=2, rx=12)
     s.text(400, 160, "अधःश्चेतक — GnRH", 17, a[2], bold=True, anchor="middle")
@@ -1692,7 +1692,7 @@ def ks22_hpo_axis():
     s.text(52, 368, "इनहिबिन → FSH का नियंत्रण", 15, INK, maxw=304)
     s.text(52, 386, "शुक्राणु-निर्माण ≈ ७४ दिन", 14, INK, maxw=304)
     s.rect(410, 296, 356, 96, fill=c[1], stroke=c[0], sw=2, rx=12)
-    s.text(428, 322, "लाइडिग कोशिका (Leydig, LH)", 18, c[2], bold=True)
+    s.text(428, 322, "लेडिग कोशिका (Leydig, LH)", 18, c[2], bold=True)
     s.text(428, 346, "टेस्टोस्टेरोन", 16, INK, maxw=320)
     s.text(428, 368, "फीडबैक → अधःश्चेतक और पीयूष (LH)", 14, INK, maxw=320)
     s.text(428, 386, "DHT (5α-रीडक्टेज़) · एस्ट्रोजन (एरोमेटेज़)", 13, INK, maxw=320)
