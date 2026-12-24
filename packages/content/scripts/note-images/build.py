@@ -1841,27 +1841,32 @@ def ks24_vision_optics():
     s = Svg(800, 480, "दृष्टि का प्रकाशिक तन्त्र",
             "The refractive surfaces with their powers, the near triad, and the age change that gives presbyopia.")
     s.header("दृष्टि का प्रकाशिक तन्त्र", "कुल ५९–६० D · स्वच्छमण्डल ४०–४३ D स्थिर · नेत्रलेंस १५–२० D परिवर्ती")
-    stages = [("प्रकाश", "किरणें भीतर", "blue"),
+    NEU = ("#8a8578", "#f3f1ea", "#5a564c")
+    stages = [("प्रकाश", "किरणें भीतर", "neutral"),
               ("स्वच्छमण्डल", "४०–४३ D · स्थिर", "saffron"),
-              ("परितारिका", "प्रकाश का नियंत्रण", "purple"),
-              ("नेत्रलेंस", "१५–२० D · परिवर्ती", "teal"),
-              ("दृष्टिपटल", "प्रतिबिम्ब बनता है", "green")]
+              ("परितारिका", "प्रकाश का नियंत्रण", "blue"),
+              ("नेत्रलेंस", "१५–२० D · परिवर्ती", "saffron"),
+              ("दृष्टिपटल", "प्रतिबिम्ब बनता है", "purple")]
     for i, (name, sub, col) in enumerate(stages):
-        c = P[col]; x = 34 + i * 150
+        c = P[col] if col in P else NEU; x = 34 + i * 150
         s.rect(x, 132, 132, 92, fill=c[1], stroke=c[0], sw=2, rx=12)
         s.text(x + 66, 168, name, 17, c[2], bold=True, anchor="middle")
         s.text(x + 66, 194, sub, 12, INK, anchor="middle", maxw=120)
         if i < 4:
             s.arrow_right(x + 132, x + 148, 178, LINE, 2)
     s.text(40, 258, "निकट दृष्टि का त्रिक — तीनों एक साथ, तीसरी तन्त्रिका से", 15, MUTED, bold=True)
-    triad = [("१. समायोजन", "पक्ष्माभि संकुचन → निलम्बन शिथिल → उत्तल", "blue"),
-             ("२. परितारिका संकुचन", "प्रकाश कम कर के प्रतिबिम्ब की गहराई बढ़ाता है", "purple"),
+    triad = [("१. समायोजन", ["पक्ष्माभि संकुचन", "निलम्बन शिथिल → नेत्रलेंस उत्तल"], "saffron"),
+             ("२. परितारिका संकुचन", "प्रकाश कम कर के प्रतिबिम्ब की गहराई बढ़ाता है", "blue"),
              ("३. अभिसरण", "दोनों नेत्र भीतर की ओर, एक बिन्दु पर", "teal")]
     for i, (name, body, col) in enumerate(triad):
         c = P[col]; x = 34 + i * 250
         s.rect(x, 272, 232, 74, fill=c[1], stroke=c[0], sw=2, rx=10)
         s.text(x + 14, 296, name, 15, c[2], bold=True)
-        s.text(x + 14, 322, body, 12, INK, maxw=204)
+        if isinstance(body, list):
+            for k, ln in enumerate(body):
+                s.text(x + 14, 318 + k * 19, ln, 12, INK, maxw=204)
+        else:
+            s.text(x + 14, 322, body, 12, INK, maxw=204)
     s.text(400, 386, "४० वर्ष के बाद नेत्रलेंस की लोच घटती है — समीप बिन्दु दूर होता जाता है, यही प्रेस्बायोपिया है", 14, MUTED, anchor="middle", maxw=740)
     s.text(400, 420, "स्वच्छमण्डल शक्ति नहीं बदल सकता; समायोजन केवल नेत्रलेंस का काम है", 14, MUTED, anchor="middle", maxw=740)
     return s
