@@ -1199,6 +1199,32 @@ def rs11_utpatti_map():
     return s
 
 
+# ---------------------------------------------------------------- रचना शारीर 12 (visual pass)
+def rs12_sira_avedhya():
+    """700 split by region and the 98 अवेध्य inside them (सु. शा. ७/२०-२१, note.rs.12 §6)."""
+    s = Svg(800, 470, "अवेध्य सिरा — ९८ का क्षेत्र-वार नक्शा",
+            "Three regions with their vessel counts and the non-puncturable vessels inside each: 16, 32, 50.")
+    s.header("अवेध्य सिरा — ९८ कहाँ हैं", "सु. शा. ७/२०–२१ · ४०० + १३६ + १६४ = ७००")
+    cols = [("शाखा", "४०० सिरा", "१६ अवेध्य", "प्रति शाखा ४", "teal"),
+            ("कोष्ठ", "१३६ सिरा", "३२ अवेध्य", "श्रोणि ८ · पार्श्व २ · पृष्ठ ४ · उदर ४ · वक्ष १४", "saffron"),
+            ("ऊर्ध्वजत्रु", "१६४ सिरा", "५० अवेध्य", "ग्रीवा १६ · मुख २० · ललाट-शङ्ख-मूर्धा १४", "purple")]
+    w = 226
+    for i, (name, total, av, sub, col) in enumerate(cols):
+        c = P[col]
+        x = 40 + i * (w + 26)
+        s.rect(x, 132, w, 176, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + w / 2, 168, name, 26, c[2], bold=True, anchor="middle")
+        s.text(x + w / 2, 200, total, 21, INK, anchor="middle")
+        s.text(x + w / 2, 248, av, 30, c[2], bold=True, anchor="middle")
+        for j, line in enumerate(sub.split(" · ")):
+            s.text(x + w / 2, 276 + j * 20, line, 15, MUTED, anchor="middle", maxw=w - 16)
+    s.rect(240, 340, 320, 62, fill=P["red"][1], stroke=P["red"][0], sw=3, rx=16)
+    s.text(400, 372, "१६ + ३२ + ५० = ९८", 30, P["red"][2], bold=True, anchor="middle")
+    s.text(400, 394, "अवेध्य सिरा कुल", 16, MUTED, anchor="middle")
+    s.text(400, 440, "ये लगभग सभी मर्म-क्षेत्र में पड़ती हैं — सिरावेध से पहले यही सूची देखी जाती है", 17, INK, anchor="middle", maxw=730)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1229,6 +1255,7 @@ FIGS = {
     "rs-11-ashaya-ladder": rs11_ashaya_ladder,
     "rs-11-utpatti-map": rs11_utpatti_map,
     "rs-12-sira-700": rs12_sira_700,
+    "rs-12-sira-avedhya": rs12_sira_avedhya,
     "rs-13-dhamani-24": rs13_dhamani_24,
     "rs-14-srotas-13": rs14_srotas_13,
     "rs-15-kala-seven": rs15_kala_seven,
