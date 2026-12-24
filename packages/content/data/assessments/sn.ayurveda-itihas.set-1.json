@@ -730,5 +730,77 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Describe आयुर्वेद अवतरण according to चरक and सुश्रुत."
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Write the history of Ayurveda in the Samhita period with the contributions of चरक and सुश्रुत."
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w03",
+          "kind": "laq",
+          "prompt_hi": "Describe the development of Ayurveda after independence, with regulatory and research bodies."
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "Contributions of वाग्भट"
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "Ayurveda in the अथर्ववेद"
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Contributions of दृढबल"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w07",
+          "kind": "viva",
+          "prompt_hi": "Who completed चरक संहिता?"
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w08",
+          "kind": "viva",
+          "prompt_hi": "Of which वेद is Ayurveda an उपाङ्ग?"
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "When was NCISM constituted?"
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "Name the six disciples of पुनर्वसु आत्रेय."
+        },
+        {
+          "question_id": "sn.ayurveda-itihas.set-1.w11",
+          "kind": "viva",
+          "prompt_hi": "Origin and the two lineages"
+        }
+      ]
+    }
   ]
 }

@@ -310,5 +310,67 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w01",
+          "kind": "laq",
+          "prompt_hi": "Describe षडुपक्रम with definitions, द्रव्य गुण, indications and सम्यक्/अति लक्षण (च. सू. २२)."
+        },
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w02",
+          "kind": "laq",
+          "prompt_hi": "Describe लङ्घन — types, indications by बल, सम्यक् and अतियोग लक्षण."
+        }
+      ]
+    },
+    {
+      "heading": "Short notes",
+      "questions": [
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w03",
+          "kind": "saq",
+          "prompt_hi": "Ten types of लङ्घन"
+        },
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w04",
+          "kind": "saq",
+          "prompt_hi": "सम्यक् लङ्घन लक्षण"
+        },
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w05",
+          "kind": "saq",
+          "prompt_hi": "Why उपक्रम are only six"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w06",
+          "kind": "viva",
+          "prompt_hi": "Define लङ्घन per Charaka."
+        },
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w07",
+          "kind": "viva",
+          "prompt_hi": "Which लङ्घन for the strong with heavy दोष?"
+        },
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w08",
+          "kind": "viva",
+          "prompt_hi": "Name the four संशुद्धि."
+        },
+        {
+          "question_id": "sa2.charaka-sutra.set-2.w09",
+          "kind": "viva",
+          "prompt_hi": "Opposite of रूक्षण?"
+        }
+      ]
+    }
   ]
 }

@@ -190,5 +190,42 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-subhashita.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Learning goal"
+        },
+        {
+          "question_id": "sn.ayurveda-subhashita.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "What to look for"
+        },
+        {
+          "question_id": "sn.ayurveda-subhashita.set-1.w03",
+          "kind": "laq",
+          "prompt_hi": "Revision card"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-subhashita.set-1.w04",
+          "kind": "viva",
+          "prompt_hi": "Learning goal का संक्षेप में वर्णन कीजिए?"
+        },
+        {
+          "question_id": "sn.ayurveda-subhashita.set-1.w05",
+          "kind": "viva",
+          "prompt_hi": "What to look for का संक्षेप में वर्णन कीजिए?"
+        }
+      ]
+    }
   ]
 }

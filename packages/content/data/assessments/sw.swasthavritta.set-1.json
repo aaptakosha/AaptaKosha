@@ -310,5 +310,72 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "sw.swasthavritta.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Define स्वस्थ according to सुश्रुत. Explain each component and compare it with the WHO definition of health."
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Write the aims and scope of स्वस्थवृत्त. Add the levels of prevention with Ayurvedic examples."
+        }
+      ]
+    },
+    {
+      "heading": "Short notes",
+      "questions": [
+        {
+          "question_id": "sw.swasthavritta.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "स्वस्थ लक्षण (सु. सू. १५/४१)"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "WHO definition and dimensions of health"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "Levels of prevention"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Spectrum of health"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sw.swasthavritta.set-1.w07",
+          "kind": "viva",
+          "prompt_hi": "Who defined स्वस्थ as समदोषः समाग्निश्च…?"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w08",
+          "kind": "viva",
+          "prompt_hi": "Which line of the verse covers mental health?"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "When was the WHO constitution adopted?"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "Which level of prevention does immunisation belong to?"
+        }
+      ]
+    }
   ]
 }

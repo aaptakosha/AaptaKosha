@@ -850,5 +850,97 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Explain the six कारक with their संज्ञा-सूत्र and विभक्ति-सूत्र, with one Ayurveda example each."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "What is वाच्य? Explain कर्तृवाच्य, कर्मवाच्य and भाववाच्य, and convert five sentences."
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "Define कर्म and करण with their पाणिनि सूत्र and one example each."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "Distinguish कारक from विभक्ति. Why is षष्ठी not a कारक?"
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "Explain ध्रुवमपायेऽपादानम् with धावतोऽश्वात् पतति."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Write five उपपदविभक्ति rules with examples (नमः, सह, विना, ऋते, अन्तरा)."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w07",
+          "kind": "saq",
+          "prompt_hi": "Identify the कारक of the underlined words: **न रागान्नाप्यविज्ञानादाहारानुपयोजयेत्** (रागात्, आहारान्)."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w08",
+          "kind": "saq",
+          "prompt_hi": "Charaka uses कारण and करण for physician and medicine — explain with च. वि. ८/६९–७०."
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "How many कारक are there? Name them."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "Which कारक is \"the most effective means\"? Give the सूत्र."
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w11",
+          "kind": "viva",
+          "prompt_hi": "In रामेण बाणेन हतो वाली, which word is कर्ता and which करण?"
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w12",
+          "kind": "viva",
+          "prompt_hi": "Why is हरिः प्रथमा in हरिः सेव्यते?"
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w13",
+          "kind": "viva",
+          "prompt_hi": "Which विभक्ति goes with नमः? With सह? With ऋते?"
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w14",
+          "kind": "viva",
+          "prompt_hi": "What is the आधार in कटे आस्ते, and of which type?"
+        },
+        {
+          "question_id": "sn.karaka-vibhakti.set-1.w15",
+          "kind": "viva",
+          "prompt_hi": "Charaka: who is कारण and what is करण in चिकित्सा?"
+        }
+      ]
+    }
   ]
 }

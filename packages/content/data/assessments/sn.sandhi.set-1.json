@@ -850,5 +850,102 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.sandhi.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Explain अच्सन्धि with all its sub-kinds, सूत्र, and an Ayurveda example for each."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Split the sandhi words of च. सू. १/४१–४२ and give the सूत्र of each."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w03",
+          "kind": "laq",
+          "prompt_hi": "Explain the visarga sandhi rules (विसर्जनीयस्य सः, अतो रोः, हशि च, रो रि, एतत्तदोः) with examples."
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sn.sandhi.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "Define सन्धि. How many main kinds are there?"
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "State the सूत्र for यण् सन्धि, with two examples."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Distinguish गुण and वृद्धि सन्धि with the सूत्र आद्गुणः and वृद्धिरेचि."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w07",
+          "kind": "saq",
+          "prompt_hi": "Split and name the सन्धि: ① योऽपूर्व ② आदावश्विनौ ③ भगवाञ्छक्रः ④ तैर्भवेद् ⑤ आयुर्वेदः."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w08",
+          "kind": "saq",
+          "prompt_hi": "Explain एचोऽयवायावः with हरये and नायकः."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w09",
+          "kind": "saq",
+          "prompt_hi": "What is प्रकृतिभाव? Give one example (हरी एतौ)."
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w10",
+          "kind": "saq",
+          "prompt_hi": "What is the सूत्र for the change of स्/त-वर्ग near श्/च-वर्ग? Give two examples."
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sn.sandhi.set-1.w11",
+          "kind": "viva",
+          "prompt_hi": "Which सन्धि is राग + आदि = रागादि?"
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w12",
+          "kind": "viva",
+          "prompt_hi": "Which सूत्र makes अत्र + इति = अत्रेति?"
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w13",
+          "kind": "viva",
+          "prompt_hi": "What happens to a visarga after अ before a soft consonant?"
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w14",
+          "kind": "viva",
+          "prompt_hi": "What is the difference between पूर्वरूप and पररूप?"
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w15",
+          "kind": "viva",
+          "prompt_hi": "Why is हरी एतौ not joined?"
+        },
+        {
+          "question_id": "sn.sandhi.set-1.w16",
+          "kind": "viva",
+          "prompt_hi": "Which सन्धि gives भगवाञ्छक्रः?"
+        }
+      ]
+    }
   ]
 }

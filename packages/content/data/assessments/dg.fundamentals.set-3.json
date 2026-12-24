@@ -310,5 +310,77 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "dg.fundamentals.set-3.w01",
+          "kind": "laq",
+          "prompt_hi": "Define pharmacokinetics. Describe the absorption, distribution, metabolism and excretion of drugs."
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w02",
+          "kind": "laq",
+          "prompt_hi": "Describe the mechanisms of drug action with examples."
+        }
+      ]
+    },
+    {
+      "heading": "Short notes",
+      "questions": [
+        {
+          "question_id": "dg.fundamentals.set-3.w03",
+          "kind": "saq",
+          "prompt_hi": "Routes of drug administration"
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w04",
+          "kind": "saq",
+          "prompt_hi": "First-pass metabolism"
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w05",
+          "kind": "saq",
+          "prompt_hi": "Therapeutic index"
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w06",
+          "kind": "saq",
+          "prompt_hi": "Factors modifying drug action"
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w07",
+          "kind": "saq",
+          "prompt_hi": "चरक's principle of knowing a drug (च. सू. १/१२४–१२६)"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "dg.fundamentals.set-3.w08",
+          "kind": "viva",
+          "prompt_hi": "What is half-life?"
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w09",
+          "kind": "viva",
+          "prompt_hi": "Bioavailability by the IV route?"
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w10",
+          "kind": "viva",
+          "prompt_hi": "Name a phase II reaction."
+        },
+        {
+          "question_id": "dg.fundamentals.set-3.w11",
+          "kind": "viva",
+          "prompt_hi": "Which spice alkaloid enhances bioavailability?"
+        }
+      ]
+    }
   ]
 }

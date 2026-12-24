@@ -310,5 +310,72 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "sw.swasthavritta.set-3.w01",
+          "kind": "laq",
+          "prompt_hi": "Describe the objectives of MCH care. Write in detail on antenatal care."
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w02",
+          "kind": "laq",
+          "prompt_hi": "Write the national immunisation schedule. Add a note on the cold chain."
+        }
+      ]
+    },
+    {
+      "heading": "Short notes",
+      "questions": [
+        {
+          "question_id": "sw.swasthavritta.set-3.w03",
+          "kind": "saq",
+          "prompt_hi": "Antenatal care"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w04",
+          "kind": "saq",
+          "prompt_hi": "Essential newborn care"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w05",
+          "kind": "saq",
+          "prompt_hi": "Janani Suraksha Yojana"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w06",
+          "kind": "saq",
+          "prompt_hi": "Vitamin A prophylaxis"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sw.swasthavritta.set-3.w07",
+          "kind": "viva",
+          "prompt_hi": "Vaccines given at birth?"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w08",
+          "kind": "viva",
+          "prompt_hi": "Dose of Vitamin A at 9 months?"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w09",
+          "kind": "viva",
+          "prompt_hi": "When should breastfeeding start after birth?"
+        },
+        {
+          "question_id": "sw.swasthavritta.set-3.w10",
+          "kind": "viva",
+          "prompt_hi": "Which vaccine is most heat-sensitive?"
+        }
+      ]
+    }
   ]
 }

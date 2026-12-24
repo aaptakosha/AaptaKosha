@@ -250,5 +250,47 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.panchatantra.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Prescribed section"
+        },
+        {
+          "question_id": "sn.panchatantra.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Why Pañcatantra is included"
+        },
+        {
+          "question_id": "sn.panchatantra.set-1.w03",
+          "kind": "laq",
+          "prompt_hi": "How to study a story"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sn.panchatantra.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "Examination focus"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sn.panchatantra.set-1.w05",
+          "kind": "viva",
+          "prompt_hi": "Why Pañcatantra is included का संक्षेप में वर्णन कीजिए?"
+        }
+      ]
+    }
   ]
 }

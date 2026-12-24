@@ -370,5 +370,47 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.chandas-alankara-text-reading.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "पद्य and गद्य"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sn.chandas-alankara-text-reading.set-1.w02",
+          "kind": "saq",
+          "prompt_hi": "Reading an Ayurvedic śloka"
+        }
+      ]
+    },
+    {
+      "heading": "Exam focus",
+      "questions": [
+        {
+          "question_id": "sn.chandas-alankara-text-reading.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "गद्य and पद्य"
+        },
+        {
+          "question_id": "sn.chandas-alankara-text-reading.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "पदच्छेद and अन्वय"
+        },
+        {
+          "question_id": "sn.chandas-alankara-text-reading.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "छन्द and अलंकार"
+        }
+      ]
+    }
   ]
 }

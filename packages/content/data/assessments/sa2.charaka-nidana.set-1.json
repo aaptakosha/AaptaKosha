@@ -310,5 +310,77 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Define निदान पञ्चक. Explain each limb with the shlokas of च. नि. १."
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Describe the निदान, सम्प्राप्ति and लक्षण of वातज, पित्तज and कफज ज्वर with a comparative table."
+        }
+      ]
+    },
+    {
+      "heading": "Short notes",
+      "questions": [
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "Types of सम्प्राप्ति (सङ्ख्या, प्राधान्य, विधि, विकल्प, बल-काल)"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "उपशय and its kinds"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "आगन्तुज ज्वर"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Role of घृत in जीर्ण ज्वर"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w07",
+          "kind": "viva",
+          "prompt_hi": "Synonyms of निदान?"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w08",
+          "kind": "viva",
+          "prompt_hi": "Which is the essential sign of ज्वर?"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "Which स्रोतस् are blocked in ज्वर?"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "Why is लङ्घन first in ज्वर?"
+        },
+        {
+          "question_id": "sa2.charaka-nidana.set-1.w11",
+          "kind": "viva",
+          "prompt_hi": "What is the eighth cause of ज्वर?"
+        }
+      ]
+    }
   ]
 }

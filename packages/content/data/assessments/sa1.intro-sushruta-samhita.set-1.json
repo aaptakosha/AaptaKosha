@@ -610,5 +610,72 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Write an introduction to सुश्रुत संहिता with its structure, commentaries and contributions to surgery."
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w02",
+          "kind": "saq",
+          "prompt_hi": "डल्हण and निबन्धसंग्रह"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "Contribution of सुश्रुत to plastic surgery"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "नागार्जुन as redactor"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w05",
+          "kind": "viva",
+          "prompt_hi": "How many chapters in सुश्रुत संहिता?"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w06",
+          "kind": "viva",
+          "prompt_hi": "Who wrote निबन्धसंग्रह?"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w07",
+          "kind": "viva",
+          "prompt_hi": "How many यन्त्र and शस्त्र?"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w08",
+          "kind": "viva",
+          "prompt_hi": "Which chapter describes शवच्छेदन?"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "Which part of गयदास's commentary survives?"
+        },
+        {
+          "question_id": "sa1.intro-sushruta-samhita.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "Who did पाठशुद्धि of सुश्रुत संहिता?"
+        }
+      ]
+    }
   ]
 }

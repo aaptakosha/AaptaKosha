@@ -235,6 +235,25 @@ for (const [cid, doc] of loaded) {
       // Every MCQ explains its keyed answer (Dec 2026: all 709 filled; new sets must ship with explanations).
       if (!q.explanation_hi?.trim()) err(`${q.question_id}: no explanation — every MCQ needs explanation_hi justifying the keyed answer`);
     }
+    // Written practice migrated from the notes (Dec 2026). A set may now be written-only, so the
+    // rule is "at least one question of either kind", and the answer fields are warnings while the
+    // migrated batch is being filled rather than errors that would block it from landing.
+    const writtenBlocks = doc.written ?? [];
+    const writtenQuestions = writtenBlocks.flatMap((b) => b.questions);
+    if (doc.questions.length + writtenQuestions.length === 0)
+      err(`${cid}: set has no questions at all — needs at least one MCQ or written question`);
+    for (const b of writtenBlocks)
+      if (!b.heading.trim()) err(`${cid}: written block with an empty heading`);
+    for (const q of writtenQuestions) {
+      claim(q.question_id, cid);
+      for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
+      if (!q.prompt_hi.trim()) err(`${q.question_id}: written question with an empty prompt`);
+      // A prompt that carries its own answer is a broken question, not a thin one.
+      if (/\?\s*[—–-]\s*\S/.test(q.prompt_hi))
+        err(`${q.question_id}: prompt carries its own answer after a dash — split it out`);
+      if (!q.answer_points?.trim()) warnings.push(`${q.question_id}: written question has no answer_points yet`);
+      if (!q.explanation_hi?.trim()) warnings.push(`${q.question_id}: written question has no explanation_hi yet`);
+    }
   }
   if (doc.kind === "flashcard_deck") {
     const reg = registry.entries.find((x) => x.content_id === cid);

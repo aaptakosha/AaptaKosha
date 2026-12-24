@@ -370,5 +370,37 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-translation-method.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "The seven-step method"
+        },
+        {
+          "question_id": "sn.ayurveda-translation-method.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Never translate in this order"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sn.ayurveda-translation-method.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "Technical terms"
+        },
+        {
+          "question_id": "sn.ayurveda-translation-method.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "Commentary use"
+        }
+      ]
+    }
   ]
 }

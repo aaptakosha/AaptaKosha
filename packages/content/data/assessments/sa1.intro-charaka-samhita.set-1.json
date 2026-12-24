@@ -730,5 +730,77 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "Write the history of चरक संहिता with its परम्परा, structure and commentaries."
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "Describe the contributions of चरक संहिता to आयुर्वेद."
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "दृढबल and his contribution"
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "8 स्थान of चरक संहिता"
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "अग्निवेश तन्त्र"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w06",
+          "kind": "viva",
+          "prompt_hi": "Who is the प्रतिसंस्कर्ता of चरक संहिता?"
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w07",
+          "kind": "viva",
+          "prompt_hi": "How many chapters did दृढबल add?"
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w08",
+          "kind": "viva",
+          "prompt_hi": "Which स्थान has 12 chapters?"
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "Who wrote जल्पकल्पतरु?"
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "Name the six disciples of आत्रेय."
+        },
+        {
+          "question_id": "sa1.intro-charaka-samhita.set-1.w11",
+          "kind": "viva",
+          "prompt_hi": "Which स्थान deals with अरिष्ट?"
+        }
+      ]
+    }
   ]
 }
