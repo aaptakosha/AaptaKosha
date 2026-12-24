@@ -19,7 +19,10 @@ Every entry has a `content_id`, a `kind` and a `path`.
 `redirects.json` (package root, outside `data/` because it is not content) records the ids that were
 renamed after their pages had been published. `apps/web/next.config.ts` turns each pair into permanent
 redirects for every route shape that served the old id, so a rename never breaks a shared link. Add a pair
-when an id is renamed; never remove one.
+when an id is renamed; never remove one. A pair may point at an id that was renamed again later: the config
+follows the chain and redirects straight to the id that is live now, in one hop. If a correction gives an id
+back a name it held before, replace that pair instead of keeping it, because the old name is the live page
+again and a redirect for it would point at itself.
 
 `data/provenance/` keeps legacy fields that are not shown in the apps (quality
 gates, source reconciliation, alternate transcriptions) so nothing from the old
