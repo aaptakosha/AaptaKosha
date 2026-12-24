@@ -1691,12 +1691,12 @@ FIGS = {
     "rs-10-pramana-anjali": rs10_pramana_anjali,
     "rs-10-pramana-measures": rs10_pramana_measures,
     "rs-10-pramana-flow": rs10_pramana_flow,
-    "rs-11-ashaya-seven": rs11_ashaya_seven,
+
     "rs-11-ashaya-ladder": rs11_ashaya_ladder,
     "rs-11-utpatti-map": rs11_utpatti_map,
     "rs-12-sira-700": rs12_sira_700,
     "rs-12-sira-avedhya": rs12_sira_avedhya,
-    "rs-13-dhamani-24": rs13_dhamani_24,
+
     "rs-13-dhamani-karma": rs13_dhamani_karma,
     "rs-14-srotas-13": rs14_srotas_13,
     "rs-14-srotas-mula": rs14_srotas_mula,
@@ -1704,11 +1704,9 @@ FIGS = {
     "rs-15-kala-ladder": rs15_kala_ladder,
     "rs-16-panchapanchaka": rs16_panchapanchaka,
     "rs-16-indriya-bhuta": rs16_indriya_bhuta,
-    "rs-17-twacha-seven": rs17_twacha_seven,
-    "rs-17-twacha-ladder": rs17_twacha_ladder,
-    "rs-17-twacha-section": rs17_twacha_section,
+
     "rs-18-marma-107": rs18_marma_107,
-    "rs-18-marma-four-lenses": rs18_marma_four_lenses,
+
 }
 
 
