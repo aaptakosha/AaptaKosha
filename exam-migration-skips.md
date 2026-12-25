@@ -141,3 +141,7 @@ Nothing has been rewritten on this basis. One row per pair.
 - Removed as not questions: 33
 - Skipped as unanswerable from the note: 15
 - Redundant pairs found: 65
+
+## MCQ explanations — skipped (could not ground in the item's own note)
+
+- `sa1.intro-sharangadhara-samhita.set-1.q18` (भैषज्य कल्पना — Where it is used): the note's section-3 table cell is the cross-reference code "AyUG-RB", a registry pointer, not a statement about भैषज्य कल्पना. Explaining the option would mean inventing what the code stands for. Left as is; needs a parent decision on whether the code should be expanded in the note.
