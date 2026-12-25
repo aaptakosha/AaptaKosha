@@ -16,6 +16,16 @@ export async function generateStaticParams() {
 
 type Params = { params: Promise<{ year: string; subject: string }> };
 
+/**
+ * The paper's own NCISM name when the curriculum gives it one. A name that says no more than the
+ * ordinal ("Paper I", "Paper 2") is treated as unnamed and the index label is used instead.
+ * Hindi has no paper name, so it keeps the ordinal label either way.
+ */
+function paperHeading(p: { node: { name: string }; label: { en: string } }): string {
+  const name = p.node.name?.trim();
+  return name && !/^paper\s*[ivx\d]+$/i.test(name) ? name : p.label.en;
+}
+
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { year, subject } = await params;
   const f = await findSubject(year, subject);
@@ -49,7 +59,8 @@ export default async function SubjectPage({ params }: Params) {
       {s.papers.map((p) => (
         <section key={p.code} className="kgroup">
           <div className="kgroup-head">
-            <h2><Bi en={p.label.en} hi={p.label.hi} /></h2>
+            {/* Paper heading: the curriculum's own name for the paper, ordinal only as a fallback. */}
+            <h2><Bi en={paperHeading(p)} hi={p.label.hi} /></h2>
             <span className="muted"><Bi en={`${p.units.length} units`} hi={`${p.units.length} इकाइयाँ`} /></span>
           </div>
           <CardGrid>

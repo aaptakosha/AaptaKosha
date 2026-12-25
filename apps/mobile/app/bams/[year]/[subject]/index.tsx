@@ -15,6 +15,15 @@ import { titlePair } from "../../../../src/title-pair";
 const entry = (id: string) => content.entry(id);
 
 /**
+ * The paper's own NCISM name when it says more than the ordinal ("Paper I", "Paper 2"); the ordinal
+ * label otherwise. Hindi has no paper name in the curriculum, so it keeps the ordinal label.
+ */
+const paperHeading = (p: { node: { name: string }; label: { en: string; hi: string } }, locale: "en" | "hi") => {
+  const name = p.node.name?.trim();
+  return locale === "en" && name && !/^paper\s*[ivx\d]+$/i.test(name) ? name : p.label[locale];
+};
+
+/**
  * One subject: cover, then each paper's units as cards (a unit with content opens its topic hub, where its notes live).
  * Notes are shown only inside units; notes not mapped to any unit appear in a small "Other notes" card at the bottom,
  * followed by a single link to the subject's full notes library.
@@ -42,7 +51,7 @@ export default function SubjectScreen() {
       </LevelCover>
       {s.papers.map((p) => (
         <View key={p.code} style={{ gap: 8 }}>
-          <GroupTitle>{p.label[locale]} · {locale === "hi" ? `${p.units.length} इकाइयाँ` : `${p.units.length} units`}</GroupTitle>
+          <GroupTitle>{paperHeading(p, locale)} · {locale === "hi" ? `${p.units.length} इकाइयाँ` : `${p.units.length} units`}</GroupTitle>
           {p.units.map((u) => {
             const chips: string[] = [];
             if (u.notes) chips.push(locale === "hi" ? `नोट्स ${u.notes}` : `Notes ${u.notes}`);
