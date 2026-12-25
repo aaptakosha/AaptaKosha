@@ -1319,7 +1319,123 @@ def rs16_indriya_bhuta():
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 17 (anatomical idiom)
+# ---------------------------------------------------------------- Dravyaguna Paper I
+def _wrap(s, size, maxw, bold=False):
+    """Greedy wrap of a long label into lines that fit maxw, measured with the real face."""
+    words, lines, cur = s.split(" "), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if text_width(t, size, bold) <= maxw or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def dg02_sapta_bheda():
+    rows = [
+        ("उत्पत्ति", "जाङ्गम · औद्भिद · पार्थिव", "च. सू. १/६८", "saffron"),
+        ("योनि", "वनस्पति · वानस्पत्य · वीरुध् · ओषधि", "च. सू. १/७२", "green"),
+        ("प्रयोग", "आहार · औषध · विष; बाह्य · आभ्यन्तर", "च. सू. २६/१२; ४/२९", "teal"),
+        ("प्रभाव", "रसायन · वाजीकरण · विषघ्न", "च. सू. २६/६७", "purple"),
+        ("दोषघ्न", "वातघ्न · पित्तघ्न · कफघ्न · द्विदोषघ्न · त्रिदोषघ्न", "च. सू. १/६६, २६/४३", "blue"),
+        ("रस", "एकरस से षड्रस — तिरसष्टि भेद", "च. सू. २६/१४–२३", "red"),
+        ("कर्म", "दीपन आदि; दशेमानी", "च. सू. ४", "saffron"),
+    ]
+    row, top, trunk = 88, 200, 108
+    s = Svg(800, top + row * len(rows) + 26, "द्रव्य के सात भेद — seven bases of classification",
+            "Tree of the seven bhedas of द्रव्य: उत्पत्ति (जाङ्गम, औद्भिद, पार्थिव), योनि (four plant kinds), "
+            "प्रयोग (आहार, औषध, विष), प्रभाव (specific power), दोषघ्न (वातघ्न, पित्तघ्न, कफघ्न), "
+            "रस (one to six rasas, 63 विकल्प) and कर्म (दीपन आदि, दशेमानी).")
+    s.header("द्रव्य के सात भेद",
+             "seven bases of classification · Paper I unit 2.2")
+    s.rect(300, 126, 200, 50, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=10)
+    s.text(400, 160, "द्रव्य", 30, P["saffron"][2], bold=True, anchor="middle")
+    s.line(trunk, 176, trunk, top + row * (len(rows) - 1) + 40, LINE, 4)
+    for i, (name, classes, ref, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.line(trunk, y + 32, 150, y + 32, c[0], 3)
+        s.circle(trunk, y + 32, 7, fill=c[0])
+        s.rect(150, y, 610, 74, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(168, y + 32, name, 27, c[2], bold=True, maxw=150)
+        lines = _wrap(classes, 22, 400)
+        for j, ln in enumerate(lines[:2]):
+            s.text(168, y + 60 + j * 24, ln, 22, INK, maxw=410)
+        s.text(742, y + 30, ref, 19, MUTED, anchor="end", maxw=180)
+    return s
+
+
+def dg04_rasa_sevanakrama():
+    steps = [
+        ("पेया → रसोत्तर", "अग्नि जगाना, बिना बोझ के", "saffron"),
+        ("स्निग्ध · अम्ल · स्वादु", "गुरु-स्निग्ध पहले, जो सहा जा सके", "green"),
+        ("अम्ल · लवण", "अग्नि और रुचि बढ़ाना", "teal"),
+        ("स्वादु · तिक्त", "मध्य का चरण", "blue"),
+        ("कषाय · कटुक", "अन्त में रूक्ष-लघु, जो अग्नि न बुझाए", "purple"),
+    ]
+    top, row = 152, 104
+    s = Svg(800, top + row * len(steps) + 128, "रस सेवनक्रम — the order of the six रस",
+            "Five-step order of रस after शुद्धि (च. सि. १२/६–८): पेया and रसोत्तर, then स्निग्ध-अम्ल-स्वादु, "
+            "then अम्ल-लवण, then स्वादु-तिक्त, then कषाय-कटुक; the rule is व्यत्यास, each रस against its "
+            "opposite, and the सात्म्य ladder runs एकरस (अवर) to सर्वरस (प्रवर), च. वि. १/१९.")
+    s.header("रस सेवनक्रम — the order of the six रस",
+             "च. सि. १२/६–८ · after शुद्धि · one रस at a time")
+    for i, (name, why, col) in enumerate(steps):
+        c = P[col]
+        y = top + i * row
+        if i:
+            s.arrow_down(96, y - 34, y + 2, c[0], 3)
+        s.circle(96, y + 34, 27, fill=c[0])
+        s.text(96, y + 44, "१२३४५"[i], 26, "#fff", bold=True, anchor="middle")
+        s.rect(140, y, 620, 70, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(160, y + 32, name, 27, c[2], bold=True, maxw=300)
+        s.text(160, y + 60, why, 21, INK, maxw=580)
+    yb = top + row * len(steps) + 6
+    s.rect(40, yb, 720, 46, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
+    s.text(60, yb + 30, "व्यत्यास — each रस against its opposite: स्निग्ध-रूक्ष, उष्ण-शीत", 22, P["saffron"][2], bold=True, maxw=680)
+    s.text(40, yb + 78, "सात्म्य: एकरस (अवर) → मध्य → सर्वरस (प्रवर) · च. वि. १/१९", 21, MUTED, maxw=720)
+    return s
+
+
+def dg10_mishraka_ganas():
+    rows = [
+        ("मूल — roots", "five पञ्चमूल", ["बृहत्पञ्चमूल · लघुपञ्चमूल", "वल्लीपञ्चमूल · कण्टकपञ्चमूल · तृणपञ्चमूल"], "saffron"),
+        ("वल्कल — bark", "five barks", ["पञ्चवल्कल"], "green"),
+        ("फल · बीज", "fruit and seed", ["त्रिफला · चतुर्बीज"], "teal"),
+        ("कटु · उष्ण", "pungent, three to six", ["त्रिकटु · चतुरुषण · पञ्चकोल · षडुषण"], "red"),
+        ("सुगन्ध", "aromatic", ["त्रिजातक · चतुरजातक"], "purple"),
+        ("तिक्त", "bitter, five", ["पञ्चतिक्त"], "blue"),
+        ("कृमिघ्न", "anthelmintic", ["त्रिमद"], "green"),
+        ("ज्वरघ्न", "fever", ["त्रिकर्षिक · चतुर्भद्र"], "saffron"),
+    ]
+    row, top = 84, 150
+    s = Svg(800, top + row * len(rows) + 54, "अठारह मिश्रक गण grouped by what they are built from",
+            "The eighteen मिश्रक गण of NCISM Paper I unit 12, grouped by construction: five पञ्चमूल (roots), "
+            "पञ्चवल्कल (bark), त्रिफला and चतुर्बीज (fruit and seed), त्रिकटु-चतुरुषण-पञ्चकोल-षडुषण (pungent), "
+            "त्रिजातक and चतुरजातक (aromatic), पञ्चतिक्त (bitter), त्रिमद (कृमिघ्न, लेखन) and "
+            "त्रिकर्षिक with चतुर्भद्र (ज्वरघ्न) — eighteen in all.")
+    s.header("अठारह मिश्रक गण",
+             "grouped by what each is built from · Paper I unit 12")
+    for i, (label, hint, ganas, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 720, 72, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(58, y + 32, label, 24, c[2], bold=True, maxw=240)
+        s.text(58, y + 58, hint, 18, MUTED, maxw=250)
+        for j, ln in enumerate(ganas[:2]):
+            s.text(330, y + 32 + j * 27, ln, 22, c[2], bold=True, maxw=420)
+    s.text(40, top + row * len(rows) + 22, "5 पञ्चमूल + 13 गण = 18 · कैयदेव निघण्टु ८, भा. प्र. नि. १/८८ (Note 10)", 18, MUTED, maxw=740)
+    return s
+
+
 FIGS = {
+    "dg-02-sapta-bheda": dg02_sapta_bheda,
+    "dg-04-rasa-sevanakrama": dg04_rasa_sevanakrama,
+    "dg-10-mishraka-ganas": dg10_mishraka_ganas,
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
     "rn-04-avarana": rn04_avarana,
