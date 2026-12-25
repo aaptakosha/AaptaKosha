@@ -43,6 +43,28 @@ def main(path):
     patch = json.load(open(path, encoding="utf-8"))
     target = os.path.join(ROOT, patch["set"])
     doc = json.load(open(target, encoding="utf-8"))
+    # Stem edits ("prompts"): only the mechanical removal of a leading list number
+    # and a doubled interrogative. Anything else is refused, because a stem change is
+    # the edit a student notices first if it goes wrong.
+    def _strip_stem(p):
+        # a leading list number only when the separator is followed by a space, so
+        # "30-minute daily practice" keeps its number
+        t = re.sub(r"^\s*[\(\[]?\s*[0-9\u0966-\u096F]{1,3}\s*[\)\]]?\s*(\u2014|\u2013|-|\.|:)\s+", "", p)
+        # a doubled interrogative: drop the last \u0915\u094D\u092F\u093E when the stem asks twice
+        if t.count("\u0915\u094D\u092F\u093E") >= 2 and re.search(r"\u0915\u094D\u092F\u093E\s*\u0939\u0948\s*[?\u0964]?$", t):
+            t = re.sub(r"\s*\u0915\u094D\u092F\u093E\s*\u0939\u0948(\s*[?\u0964]?$)", r"\1", t)
+        return t
+
+    for qid, new_prompt in (patch.get("prompts") or {}).items():
+        q = next((x for x in doc["questions"] if x["question_id"] == qid), None)
+        if q is None:
+            sys.exit("missing question %s" % qid)
+        expected = _strip_stem(q["prompt_hi"])
+        if new_prompt != expected:
+            sys.exit("refusing to reword stem %s: %r is not the mechanical strip of %r"
+                     % (qid, new_prompt, q["prompt_hi"]))
+        q["prompt_hi"] = new_prompt
+
     before = snapshot(doc)
     a0 = audit.analyse(doc)
 
