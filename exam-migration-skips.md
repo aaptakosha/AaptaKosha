@@ -156,3 +156,11 @@ Nothing has been rewritten on this basis. One row per pair.
 - `pv.guna-vijnaneeyam.set-1.q22` ("Pair क्या है?"): the key is Guru–Laghu, but Manda–Tikshna, Sandra–Drava and Shita–Ushna are all genuine gurvadi pairs too, and the question does not say which guna's pair is meant. Four correct options; needs the prompt narrowed, not an explanation.
 
 - `pv.anumana-pariksha-pramana.set-1.q21`: the prompt is a broken fragment — it reads `“There का अर्थ क्या है?` — so there is no question to answer. The key ("fire on the hill.") suggests it was meant to ask about the sadhya in the classic smoke-and-fire example. Needs the prompt rewritten, not an explanation.
+
+## MCQ explanations — skipped: the item's marked key is wrong, not merely unexplained
+
+- `pv.upamana-pramana.set-1.q18` ("Upamana का अर्थ क्या है?"): the key is "any comparison", while the substantive option "the Pramana associated with knowledge through comparison or similarity" is a distractor. Upamana is a pramana, not any comparison, so the key is wrong.
+- `pv.upamana-pramana.set-1.q20` ("Sadrishya (similarity) का अर्थ क्या है?"): the key is the fragment "important in Upamana". The substantive option — "an aid to understanding, not an automatic proof of therapeutic equivalence" — carries the meaning the question asks for.
+- `pv.yukti-pariksha-pramana.set-1.q18` ("Yukti का अर्थ क्या है?"): the key is "guessing the future", which is not yukti; the other three options ("just common sense", "an unsafe oversimplification", "independent of evidence") are all negatives, so the item has no correct option at all.
+
+These three need the key or the options corrected by whoever owns the item; writing an explanation would mean defending a wrong answer.
