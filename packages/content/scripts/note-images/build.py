@@ -1319,7 +1319,79 @@ def rs16_indriya_bhuta():
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 17 (anatomical idiom)
+def rb12_marana_types():
+    rows = [
+        ("अग्निपाक", "direct fire — मूषा or iron pan", "strong, short heat", "saffron"),
+        ("पुटपाक", "sealed शराव सम्पुट in fuel cakes (गोमयोपल, वनोपल)", "commonest; measured in पुट — वराह to भूधर", "green"),
+        ("कूपीपक्व", "कूपी packed in sand in a वालुकायन्त्र, gradual heat", "पारद-गन्धक योग; तलस्थ · मध्यस्थ · गलस्थ", "purple"),
+        ("भानुपाक", "sun, covered vessel, no fire", "delicate drugs, भावना-assisted", "teal"),
+        ("स्वांगशीत", "heated, then cooled in its own decoction", "drugs damaged by open heat", "blue"),
+    ]
+    row, top = 96, 158
+    s = Svg(800, top + row * len(rows) + 54, "मारण के पाँच प्रकार — the five types of मारण",
+            "The five types of मारण by heat source: अग्निपाक (direct fire), पुटपाक (sealed शराव सम्पुट in "
+            "fuel cakes, measured in पुट), कूपीपक्व (कूपी in a वालुकायन्त्र), भानुपाक (sun, no fire) and "
+            "स्वांगशीत (cooled in its own decoction); मारण ends when the भस्म is निरुत्थ and अपुनर्भव.")
+    s.header("मारण के पाँच प्रकार", "five types by heat source · ends at निरुत्थ")
+    for i, (name, how, note, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 720, 82, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(58, y + 34, name, 26, c[2], bold=True, maxw=200)
+        for j, ln in enumerate(_wrap(note, 17, 240)[:2]):
+            s.text(58, y + 58 + j * 20, ln, 17, MUTED, maxw=245)
+        for j, ln in enumerate(_wrap(how, 21, 400)):
+            s.text(320, y + 34 + j * 24, ln, 21, INK, maxw=420)
+    s.text(40, top + row * len(rows) + 22, "पुट is graded by fuel cakes: वराह · गज · कुक्कुट · भूधर (Note 12)", 18, MUTED, maxw=740)
+    return s
+
+
+def rb12_shodhana_sequence():
+    rows = [
+        ("स्वेदन", "steamed in a liquid (दोलायन्त्र)", "हिङ्गुल, मनःशिला", "saffron"),
+        ("मर्दन", "triturated with a liquid till dry", "धातु, उपरस", "green"),
+        ("ढालन", "molten metal poured into a liquid", "नाग, वङ्ग", "teal"),
+        ("निर्वाप", "red-hot metal quenched in a liquid", "ताम्र, लौह, वज्र", "red"),
+        ("निर्जलीकरण", "water of crystallisation driven off by heat", "कासीस, टङ्कण", "blue"),
+        ("निमज्जन", "soaked in a liquid, no heat", "वत्सनाभ, गुञ्जा", "purple"),
+        ("भावना", "triturated with a liquid till absorbed", "हिङ्गुल (AFI 2)", "green"),
+        ("भर्जन", "dry-roasted in a pan", "गैरिक (AFI 2)", "saffron"),
+    ]
+    row, top = 84, 152
+    s = Svg(800, top + row * len(rows) + 56, "शोधन की आठ विधियाँ — the eight techniques",
+            "The eight शोधन techniques named in the syllabus, with what each does and a drug it is used for: "
+            "स्वेदन, मर्दन, ढालन, निर्वाप, निर्जलीकरण, निमज्जन, भावना, भर्जन. निर्वाप quenches a red-hot metal; "
+            "निमज्जन only soaks, with no heat.")
+    s.header("शोधन की आठ विधियाँ", "eight techniques · the exam asks which for which drug")
+    for i, (name, how, use, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 720, 72, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(58, y + 32, name, 24, c[2], bold=True, maxw=200)
+        s.text(58, y + 58, use, 18, MUTED, maxw=210)
+        for j, ln in enumerate(_wrap(how, 21, 400)):
+            s.text(300, y + 34 + j * 24, ln, 21, INK, maxw=430)
+    s.text(40, top + row * len(rows) + 22, "निर्वाप ≠ निमज्जन: one quenches a red-hot metal, the other only soaks (Note 12)", 18, MUTED, maxw=740)
+    return s
+
+
+def _wrap(s, size, maxw, bold=False):
+    """Greedy wrap of a long label into lines that fit maxw, measured with the real face."""
+    words, lines, cur = s.split(" "), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if text_width(t, size, bold) <= maxw or not cur:
+            cur = t
+        else:
+            lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
 FIGS = {
+    "rb-12-marana-types": rb12_marana_types,
+    "rb-12-shodhana-sequence": rb12_shodhana_sequence,
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
     "rn-04-avarana": rn04_avarana,
