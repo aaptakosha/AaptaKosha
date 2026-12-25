@@ -50,6 +50,8 @@ const SAMHITA_ACCENT: Record<string, PaletteKey> = {
   "madhava-nidana": "ochre",
   sarangadhara: "plum",
   bhavaprakasha: "haridra",
+  "tarka-sangraha": "sona",
+  "rasaratna-samucchaya": "masi",
 };
 export function samhitaAccent(textId: string | undefined) {
   return palette[(textId && SAMHITA_ACCENT[textId]) || "neem"];
@@ -63,6 +65,29 @@ export const SAMHITA_SHORT: Record<string, { hi: string; en: string }> = {
   "madhava-nidana": { hi: "मा.नि.", en: "MN" },
   sarangadhara: { hi: "शा.", en: "Sha." },
   bhavaprakasha: { hi: "भा.प्र.", en: "BP" },
+  "tarka-sangraha": { hi: "त.", en: "TS" },
+  "rasaratna-samucchaya": { hi: "र.र.", en: "RRS" },
+  // Classics with an introduction but no chapters yet: their one-line "coming" rows still carry a code.
+  "ashtanga-sangraha": { hi: "अ.सं.", en: "AS" },
+  bhela: { hi: "भे.", en: "Bh." },
+  kashyapa: { hi: "का.", en: "Ka." },
+  yogaratnakara: { hi: "यो.र.", en: "YR" },
+  bhaishajyaratnavali: { hi: "भै.र.", en: "BR" },
+  chakradatta: { hi: "च.द.", en: "CD" },
+  vangasena: { hi: "व.", en: "Va." },
+  gadanigraha: { hi: "ग.नि.", en: "Gd." },
+  sahasrayoga: { hi: "सह.", en: "Sah." },
+  bhojanakutuhalam: { hi: "भो.कु.", en: "BK" },
+  kshemakutuhalam: { hi: "क्षे.कु.", en: "KK" },
+  basavarajeeyam: { hi: "वा.", en: "Ba." },
+  rasamrita: { hi: "रा.", en: "RA" },
+  rasatarangini: { hi: "र.त.", en: "RT" },
+  rasendrasarasangraha: { hi: "रे.सा.सं.", en: "RSS" },
+  siddhayogasangraha: { hi: "सि.यो.सं.", en: "SY" },
+  ayurvedaprakasha: { hi: "आ.प्र.", en: "AP" },
+  ayurvedasarasangraha: { hi: "आ.सा.सं.", en: "ASS" },
+  ayurvedicformularyofindia: { hi: "ए.एफ.आई.", en: "AFI" },
+  ayurvedicpharmacopoeiaofindia: { hi: "ए.पी.आई.", en: "API" },
 };
 
 export const radius = 14;

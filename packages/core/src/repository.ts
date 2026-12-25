@@ -35,6 +35,28 @@ export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   bhavaprakasha: { hi: "भावप्रकाश", en: "Bhavaprakasha" },
   "tarka-sangraha": { hi: "तर्कसंग्रह", en: "Tarka Sangraha" },
   "rasaratna-samucchaya": { hi: "रसरत्नसमुच्चय", en: "Rasaratna Samuccaya" },
+  // Classics the library has an introduction for but no chapters yet: they appear as one-line
+  // "coming" rows, so their names live here rather than being parsed from a note title.
+  "ashtanga-sangraha": { hi: "अष्टाङ्गसंग्रह", en: "Ashtanga Sangraha" },
+  bhela: { hi: "भेल संहिता", en: "Bhela Samhita" },
+  kashyapa: { hi: "काश्यप संहिता", en: "Kashyapa Samhita" },
+  yogaratnakara: { hi: "योगरत्नाकर", en: "Yoga Ratnakara" },
+  bhaishajyaratnavali: { hi: "भैषज्यरत्नावली", en: "Bhaishajya Ratnavali" },
+  chakradatta: { hi: "चक्रदत्त", en: "Chakradatta" },
+  vangasena: { hi: "वङ्गसेन संहिता", en: "Vangasena Samhita" },
+  gadanigraha: { hi: "गदनिग्रह", en: "Gadanigraha" },
+  sahasrayoga: { hi: "सहस्रयोग", en: "Sahasrayoga" },
+  bhojanakutuhalam: { hi: "भोजनकुतूहलम्", en: "Bhojanakutuhalam" },
+  kshemakutuhalam: { hi: "क्षेमकुतूहलम्", en: "Kshemakutuhalam" },
+  basavarajeeyam: { hi: "वासवराजीयम्", en: "Basavarajeeyam" },
+  rasamrita: { hi: "रसामृतम्", en: "Rasamritam" },
+  rasatarangini: { hi: "रसतरङ्गिणी", en: "Rasa Tarangini" },
+  rasendrasarasangraha: { hi: "रसेन्द्र सारसङ्ग्रह", en: "Rasendra Sara Sangraha" },
+  siddhayogasangraha: { hi: "सिद्धयोगसङ्ग्रह", en: "Siddha Yoga Sangraha" },
+  ayurvedaprakasha: { hi: "आयुर्वेदप्रकाश", en: "Ayurveda Prakasha" },
+  ayurvedasarasangraha: { hi: "आयुर्वेद सार सङ्ग्रह", en: "Ayurveda Sara Sangraha" },
+  ayurvedicformularyofindia: { hi: "आयुर्वेदिक फॉर्मुलरी ऑफ इंडिया", en: "Ayurvedic Formulary of India" },
+  ayurvedicpharmacopoeiaofindia: { hi: "आयुर्वेदिक फार्माकोपोया ऑफ इंडिया", en: "Ayurvedic Pharmacopoeia of India" },
 };
 
 export class ContentRepository {

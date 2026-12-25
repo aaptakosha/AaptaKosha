@@ -1,48 +1,90 @@
-import { StyleSheet, Text, View } from "react-native";
-import { countLabel, samhitaSthanas, TEXT_ORDER, TEXT_TITLES } from "@aaptakosha/core";
+import { countLabel, samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { LinkPress, ProgressBar, Screen } from "../../src/components/ui";
+import { StyleSheet, Text, View } from "react-native";
+import { ComingRow, LibraryGroupHead, LibraryRow } from "../../src/components/library-row";
+import { Screen } from "../../src/components/ui";
+import { LIBRARY_GROUPS, libraryGroupOf, libraryRankOf, type LibraryGroupId } from "../../src/library-texts";
 import { useApp } from "../../src/providers";
 import { colors, SAMHITA_SHORT, samhitaAccent } from "../../src/theme";
+import { titlePair } from "../../src/title-pair";
 
 const chapters = content.list("samhita_chapter");
 
-/** Samhita tab: every text as its own bordered card (colour tag, title, Devanagari name, counts, progress, chevron) → its Sthanas → chapters → verses. */
+type Row =
+  | { kind: "text"; id: string; title: { hi: string; en: string }; sthanas: number; held: number; soon: number; done: number }
+  | { kind: "coming"; id: string; title: { hi: string; en: string } };
+
+const fmt = (template: string, a: string | number, b?: string | number) =>
+  template.split("{a}").join(String(a)).split("{b}").join(String(b ?? ""));
+
+/**
+ * Samhita library: the texts the library holds as rows (colour spine, counts above the title, read
+ * progress on the row rule), the classics it has an introduction for as one-line "coming" rows, all
+ * under the group they belong to. Groups and their order live in src/library-texts.ts.
+ */
 export default function SamhitaTab() {
   const { t, locale, data } = useApp();
+
+  const rows: Row[] = [];
+  for (const text of content.samhitaLibrary()) {
+    const sthanas = samhitaSthanas(text.text_id, chapters);
+    const own = sthanas.flatMap((x) => x.chapters);
+    const live = sthanas.filter((x) => x.status === "live").length;
+    const done = own.filter((c) => data.progress[c.content_id]?.status === "completed").length;
+    rows.push({ kind: "text", id: text.text_id, title: text.title, sthanas: sthanas.length, held: own.length, soon: sthanas.length - live, done });
+  }
+  for (const entry of content.introNotesWithoutChapters()) {
+    if (!entry.text_id) continue;
+    rows.push({ kind: "coming", id: entry.text_id, title: TEXT_TITLES[entry.text_id] ?? { hi: entry.text_id, en: entry.text_id } });
+  }
+
+  const byGroup: Record<string, Row[]> = {};
+  for (const r of rows) (byGroup[libraryGroupOf(r.id)] ??= []).push(r);
+  for (const list of Object.values(byGroup))
+    list.sort((a, b) => {
+      if (a.kind !== b.kind) return a.kind === "text" ? -1 : 1;
+      const ra = libraryRankOf(a.id);
+      const rb = libraryRankOf(b.id);
+      return ra !== rb ? ra - rb : a.title.en.localeCompare(b.title.en);
+    });
+
+  const inLibrary = rows.filter((r) => r.kind === "text").length;
+  const sthanaLabel = (n: number) => `${n} ${n === 1 ? t("sthana") : t("sthanas")}`.toLowerCase();
+
   return (
     <Screen>
-      {TEXT_ORDER.map((textId) => {
-        const sthanas = samhitaSthanas(textId, chapters);
-        const own = sthanas.flatMap((s) => s.chapters);
-        const live = sthanas.filter((s) => s.status === "live").length;
-        const done = own.filter((c) => data.progress[c.content_id]?.status === "completed").length;
-        const accent = samhitaAccent(textId);
-        const title = TEXT_TITLES[textId] ?? { hi: textId, en: textId };
-        const meta = `${sthanas.length} ${t("sthanas")} · ${countLabel(locale, own.length, "chapters")}${live < sthanas.length ? ` · ${sthanas.length - live} ${t("coming_soon").toLowerCase()}` : ""}`;
+      <View style={st.head}>
+        <Text style={st.headSub}>{t("samhita_library_sub")}</Text>
+        <Text style={st.headCount}>{fmt(t("samhita_library_count"), inLibrary, rows.length)}</Text>
+      </View>
+      {LIBRARY_GROUPS.map((group: { id: LibraryGroupId; label: { en: string; hi: string } }) => {
+        const list = byGroup[group.id];
+        if (!list?.length) return null;
         return (
-          <LinkPress
-            key={textId}
-            href={{ pathname: "/library/[text]", params: { text: textId } }}
-            accessibilityLabel={`${title.en}, ${title.hi}. ${meta}`}
-            style={[st.card, { borderLeftColor: accent.strong }]}
-          >
-            <View style={st.body}>
-              <View style={[st.tag, { backgroundColor: accent.strong }]}>
-                <Text style={st.tagText}>{SAMHITA_SHORT[textId]?.[locale] ?? ""}</Text>
-              </View>
-              <Text style={[st.title, { color: accent.ink }]}>{locale === "hi" ? title.hi : title.en}</Text>
-              <Text style={st.sub}>{locale === "hi" ? title.en : title.hi}</Text>
-              <Text style={st.meta}>{meta}</Text>
-              {own.length ? (
-                <View style={st.progress}>
-                  <View style={{ flex: 1 }}><ProgressBar percent={(done / own.length) * 100} /></View>
-                  <Text style={st.meta}>{done}/{own.length}</Text>
-                </View>
-              ) : null}
-            </View>
-            <Text style={st.chev}>›</Text>
-          </LinkPress>
+          <View key={group.id} style={st.group}>
+            <LibraryGroupHead label={locale === "hi" ? group.label.hi : group.label.en} />
+            {list.map((r) => {
+              const pair = titlePair(locale, r.title.hi, r.title.en);
+              const code = SAMHITA_SHORT[r.id]?.[locale] ?? "";
+              if (r.kind === "coming") return <ComingRow key={r.id} code={code} main={pair.sa} sub={pair.en} mark={t("coming_soon")} />;
+              const meta = [sthanaLabel(r.sthanas), countLabel(locale, r.held, "chapters"), r.soon ? `${r.soon} ${t("coming_soon").toLowerCase()}` : ""]
+                .filter(Boolean)
+                .join(" · ");
+              return (
+                <LibraryRow
+                  key={r.id}
+                  href={{ pathname: "/library/[text]", params: { text: r.id } }}
+                  code={code}
+                  meta={meta}
+                  state={r.done === 0 ? t("not_started") : fmt(t("read_progress"), r.done, r.held)}
+                  main={pair.sa}
+                  sub={pair.en}
+                  accent={samhitaAccent(r.id).strong}
+                  progress={{ done: r.done, total: r.held }}
+                />
+              );
+            })}
+          </View>
         );
       })}
     </Screen>
@@ -50,29 +92,8 @@ export default function SamhitaTab() {
 }
 
 const st = StyleSheet.create({
-  card: {
-    flexDirection: "row",
-    alignItems: "center",
-    backgroundColor: colors.card,
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: colors.line,
-    borderLeftWidth: 5,
-    paddingVertical: 14,
-    paddingLeft: 14,
-    paddingRight: 8,
-    elevation: 2,
-    shadowColor: "#000",
-    shadowOpacity: 0.08,
-    shadowRadius: 6,
-    shadowOffset: { width: 0, height: 2 },
-  },
-  body: { flex: 1, gap: 4 },
-  tag: { alignSelf: "flex-start", borderRadius: 6, paddingHorizontal: 8, paddingVertical: 2, marginBottom: 2 },
-  tagText: { color: "#fff", fontWeight: "700", fontSize: 13 },
-  title: { fontSize: 19, lineHeight: 26, fontWeight: "700" },
-  sub: { fontSize: 15, lineHeight: 24, color: colors.muted },
-  meta: { fontSize: 13, lineHeight: 19, color: colors.muted },
-  progress: { flexDirection: "row", alignItems: "center", gap: 10, marginTop: 4 },
-  chev: { fontSize: 26, color: colors.muted, paddingLeft: 8 },
+  head: { flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: 10, marginBottom: 2 },
+  headSub: { flexShrink: 1, fontSize: 12.5, color: colors.muted },
+  headCount: { fontSize: 11.5, fontWeight: "700", color: colors.muted },
+  group: { marginTop: 4 },
 });

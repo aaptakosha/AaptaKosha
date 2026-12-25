@@ -1,41 +1,120 @@
-import { StyleSheet, View } from "react-native";
-import { countLabel, subjectName } from "@aaptakosha/core";
-import { GroupTitle, LevelCard } from "../../src/components/level-card";
-import { P, Screen, Tile } from "../../src/components/ui";
-import { aiapget, assessments, practiceSubjects, samhitaPractice } from "../../src/practice-data";
+import { BAMS_YEARS, countLabel } from "@aaptakosha/core";
+import { useState } from "react";
+import { Pressable, StyleSheet, Text, View } from "react-native";
+import { useCurricula } from "../../src/bams";
+import { LibraryRow } from "../../src/components/library-row";
+import { ComingSoon, Loading, P, Screen, Tile } from "../../src/components/ui";
+import { aiapget, assessments, practiceSubjects } from "../../src/practice-data";
 import { useApp } from "../../src/providers";
 import { scoreLine, scoreMatch } from "../../src/score";
-import { colors, palette, samhitaAccent } from "../../src/theme";
+import { colors, palette } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
 
 const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
 
-/** Practice tab: daily quiz, timed mock (best score), flashcards; then subject-wise, Samhita-wise and AIAPGET year cards. */
+type TabKey = "y1" | "y2" | "y3" | "aiapget";
+
+/**
+ * Practice tab: daily quiz, flashcards and the timed mock, then one professional year at a time —
+ * First, Second, Third, AIAPGET — with that year's papers listed under the tabs. A paper is one tap
+ * from the top instead of a card the reader scrolls past, and every set is reachable exactly once
+ * here: the samhita-wise list is gone because all of its sets already sit under their own paper.
+ * Year membership comes from the NCISM curriculum content, not a list in this file.
+ */
 export default function PracticeTab() {
   const { t, locale, data } = useApp();
-  const soon = t("coming_soon");
+  const curricula = useCurricula();
+  const [tab, setTab] = useState<TabKey>("y1");
+  if (!curricula) return <Loading />;
+
+  const tabs: { key: TabKey; label: string }[] = [
+    ...BAMS_YEARS.map((y) => ({ key: `y${y.year}` as TabKey, label: y.short[locale] })),
+    { key: "aiapget" as TabKey, label: "AIAPGET" },
+  ];
+  const year = tab === "aiapget" ? undefined : Number(tab.slice(1));
+  const curriculum = curricula.find((c) => c.year === year);
+  const papers = (curriculum?.subjects ?? []).map((s) => ({
+    subject: s,
+    sets: practiceSubjects.find((p) => p.id === s.subject_id)?.sets ?? [],
+  }));
+  const withSets = papers.filter((p) => p.sets.length > 0);
+  const questions = withSets.reduce((a, p) => a + p.sets.reduce((b, e) => b + (e.question_count ?? 0), 0), 0);
+
   return (
     <Screen>
       <View style={st.tiles}>
         <Tile href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} subtitle={t("daily_quiz_sub")} {...palette.nila} />
         <Tile href="/flashcards" icon="albums-outline" title={t("nav_flashcards")} subtitle="SM-2" {...palette.plum} />
       </View>
-      <LevelCard href="/mock" number="⏱" sa={locale === "hi" ? "समयबद्ध मॉक टेस्ट" : "Timed mock test"} en={countLabel(locale, totalQuestions, "questions")} extra={scoreLine(data.attempts, scoreMatch.mock(), locale)} accent={colors.sindoor} soonLabel={soon} />
 
-      <GroupTitle>{locale === "hi" ? "विषयानुसार" : "Subject-wise"}</GroupTitle>
-      {practiceSubjects.map((s) => (
-        <LevelCard key={s.id} href={{ pathname: "/practice/subject/[subject]", params: { subject: s.id } }} number={s.id.replace(/^AyUG-/, "")} {...titlePair(locale, subjectName(s.id, "hi"), subjectName(s.id, "en"))} chips={[`MCQ ${s.sets.reduce((a, e) => a + (e.question_count ?? 0), 0)}`, locale === "hi" ? `${s.sets.length} सेट` : `${s.sets.length} sets`]} extra={scoreLine(data.attempts, scoreMatch.subject(s.id), locale)} accent={colors.nila} soonLabel={soon} />
-      ))}
+      <LibraryRow
+        href="/mock"
+        code="MOCK"
+        meta={countLabel(locale, totalQuestions, "questions")}
+        state={scoreLine(data.attempts, scoreMatch.mock(), locale)}
+        main={locale === "hi" ? "समयबद्ध मॉक टेस्ट" : "Timed mock test"}
+        sub={locale === "hi" ? "Timed mock test" : "समयबद्ध मॉक टेस्ट"}
+        accent={colors.sindoor}
+      />
 
-      <GroupTitle>{locale === "hi" ? "संहितानुसार" : "Samhita-wise"}</GroupTitle>
-      {samhitaPractice.map((x) => (
-        <LevelCard key={x.text.text_id} href={x.chapters ? { pathname: "/practice/samhita/[text]", params: { text: x.text.text_id } } : undefined} {...titlePair(locale, x.text.title.sa, x.text.title.en)} chips={[`MCQ ${x.mcq}`, locale === "hi" ? `${x.chapters} अध्याय` : `${x.chapters} ch`]} accent={samhitaAccent(x.text.text_id).strong} soonLabel={soon} />
-      ))}
+      <View>
+        <View style={st.tabs} accessibilityRole="tablist">
+          {tabs.map((x) => {
+            const on = x.key === tab;
+            return (
+              <Pressable key={x.key} onPress={() => setTab(x.key)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={[st.tab, on && st.tabOn]}>
+                <Text style={[st.tabText, on && st.tabTextOn]} numberOfLines={1}>{x.label}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
 
-      <GroupTitle>AIAPGET</GroupTitle>
-      {aiapget.map((y) => (
-        <LevelCard key={y.year} href={{ pathname: "/practice/aiapget/[year]", params: { year: String(y.year) } }} number={String(y.year)} sa={`AIAPGET ${y.year}`} en={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"} chips={[`MCQ ${y.questions}`, locale === "hi" ? `${y.parts.length} भाग` : `${y.parts.length} parts`]} extra={scoreLine(data.attempts, scoreMatch.assessment(y.parts.map((p) => p.content_id)), locale)} accent={colors.sindoor} soonLabel={soon} />
-      ))}
+        {tab === "aiapget" ? (
+          <View style={st.list}>
+            {aiapget.map((y) => (
+              <LibraryRow
+                key={y.year}
+                href={{ pathname: "/practice/aiapget/[year]", params: { year: String(y.year) } }}
+                code={String(y.year)}
+                meta={[countLabel(locale, y.questions, "questions"), locale === "hi" ? `${y.parts.length} भाग` : `${y.parts.length} parts`].join(" · ")}
+                state={scoreLine(data.attempts, scoreMatch.assessment(y.parts.map((p) => p.content_id)), locale)}
+                main={`AIAPGET ${y.year}`}
+                sub={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"}
+                accent={colors.sindoor}
+              />
+            ))}
+          </View>
+        ) : withSets.length ? (
+          <>
+            <View style={st.sub}>
+              <Text style={st.subText}>{`${locale === "hi" ? curriculum?.title_hi ?? "" : curriculum?.title_en ?? ""} · ${papers.length} ${locale === "hi" ? "विषय" : "subjects"}`}</Text>
+              <Text style={st.subCount}>{`${countLabel(locale, questions, "questions")}`}</Text>
+            </View>
+            <View style={st.list}>
+              {withSets.map(({ subject, sets }) => {
+                const pair = titlePair(locale, subject.name_hi, subject.name_en);
+                return (
+                  <LibraryRow
+                    key={subject.subject_id}
+                    href={{ pathname: "/practice/subject/[subject]", params: { subject: subject.subject_id } }}
+                    code={subject.subject_id.replace(/^AyUG-/, "")}
+                    meta={[locale === "hi" ? `${sets.length} सेट` : `${sets.length} sets`, countLabel(locale, sets.reduce((a, e) => a + (e.question_count ?? 0), 0), "questions")].join(" · ")}
+                    state={scoreLine(data.attempts, scoreMatch.subject(subject.subject_id), locale)}
+                    main={pair.sa}
+                    sub={pair.en}
+                    accent={colors.nila}
+                  />
+                );
+              })}
+            </View>
+          </>
+        ) : (
+          <View style={{ marginTop: 12 }}>
+            <ComingSoon title={locale === "hi" ? curriculum?.title_hi ?? "" : curriculum?.title_en ?? ""} note={t("coming_soon_note")} />
+          </View>
+        )}
+      </View>
+
       <P muted small>{t("offline_ready")}</P>
     </Screen>
   );
@@ -43,4 +122,13 @@ export default function PracticeTab() {
 
 const st = StyleSheet.create({
   tiles: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
+  tabs: { flexDirection: "row", gap: 3, backgroundColor: colors.paperDeep, borderRadius: 13, padding: 3 },
+  tab: { flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 8, borderRadius: 10, borderWidth: 1, borderColor: "transparent" },
+  tabOn: { backgroundColor: colors.card, borderColor: colors.line },
+  tabText: { fontSize: 12.5, fontWeight: "600", letterSpacing: 0.2, color: colors.muted },
+  tabTextOn: { color: colors.forest, fontWeight: "700" },
+  sub: { flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: 10, marginTop: 10 },
+  subText: { flexShrink: 1, fontSize: 11.5, color: colors.muted },
+  subCount: { fontSize: 11.5, fontWeight: "700", color: colors.muted },
+  list: { marginTop: 2 },
 });
