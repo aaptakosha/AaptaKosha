@@ -418,6 +418,10 @@ for (const e of registry.entries) {
   const t = e as unknown as { content_id: string; title_hi?: string; title?: string; summary_hi?: string };
   scanMarkers(`${t.content_id} (title)`, [t.title_hi ?? "", t.title ?? "", t.summary_hi ?? ""].join("\n"));
 }
+// Scope, deliberately: this scans rendered text only — note bodies, assessment fields, registry
+// titles and SVG <text> labels. A marker sitting in a <style> block, an XML comment or a <title>/
+// <desc> is not rendered on the page and does not fail the build here; those were cleaned by hand
+// instead. Do not read a green gate as "no marker anywhere in the SVG".
 // A label cut off mid-string ("(Theories of tissue" with no closing bracket) is a truncated
 // string in the SVG source, which renders as a broken label inside a perfectly good box.
 const svgDir = join(webPublic, "notes", "img");
