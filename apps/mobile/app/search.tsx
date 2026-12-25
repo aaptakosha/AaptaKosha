@@ -23,6 +23,7 @@ const TYPE_KEYS: Record<SearchResultType, MessageKey> = {
   topic: "search_type_topic",
   dravya: "search_type_dravya",
   note: "search_type_note",
+  assessment: "search_type_assessment",
 };
 const NOTE_KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]);
 
