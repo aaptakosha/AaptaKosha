@@ -1,0 +1,4072 @@
+{
+  "schema_version": 1,
+  "content_id": "bhavaprakasha.nighantu.08",
+  "kind": "samhita_chapter",
+  "text_id": "bhavaprakasha",
+  "text_title_hi": "भावप्रकाश",
+  "section_id": "nighantu",
+  "section_title_hi": "भावप्रकाश निघण्टु (पूर्वखण्ड)",
+  "chapter_no": 8,
+  "title_hi": "धान्य वर्ग",
+  "title_sa": "धान्यवर्गः",
+  "title_en": "Dhānya Varga",
+  "completeness": "full",
+  "academic_only": true,
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "sources": [
+    {
+      "name": "CCRAS/NIIMH e-Nighantu (niimh.res.in) — भावप्रकाशनिघण्टुः",
+      "role": "Sanskrit text (primary witness)"
+    }
+  ],
+  "editorial_notes": [
+    "मूल पाठ CCRAS/NIIMH e-Nighantu से लिया गया है; पंक्ति-विभाजन और स्रोत-संयुक्त पद ज्यों-के-त्यों रखे गये हैं।",
+    "Hindi अनुवाद मूल पर आधारित AaptaKosha संपादकीय अनुवाद है, टीका-अनुवाद नहीं है (e-Nighantu में टीका/हिंदी स्तर उपलब्ध नहीं है); विशेषज्ञ समीक्षा लंबित।"
+  ],
+  "units": [
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-01",
+      "title_hi": "धान्यभेद",
+      "range": "1",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.001"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-02",
+      "title_hi": "शाल्यादिधान्यभेद",
+      "range": "2",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.002"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-03",
+      "title_hi": "शालिधान्यलक्षण",
+      "range": "3",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.003"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-04",
+      "title_hi": "जातिभेदेन शालिनाम",
+      "range": "4-6",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.004",
+        "bhavaprakasha.nighantu.08.005",
+        "bhavaprakasha.nighantu.08.006"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-05",
+      "title_hi": "शालिगुण",
+      "range": "7-13",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.007",
+        "bhavaprakasha.nighantu.08.008",
+        "bhavaprakasha.nighantu.08.009",
+        "bhavaprakasha.nighantu.08.010",
+        "bhavaprakasha.nighantu.08.011",
+        "bhavaprakasha.nighantu.08.012",
+        "bhavaprakasha.nighantu.08.013"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-06",
+      "title_hi": "रक्तशालि",
+      "range": "14-15",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.014",
+        "bhavaprakasha.nighantu.08.015"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-07",
+      "title_hi": "व्रीही",
+      "range": "16-20",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.016",
+        "bhavaprakasha.nighantu.08.017",
+        "bhavaprakasha.nighantu.08.018",
+        "bhavaprakasha.nighantu.08.019",
+        "bhavaprakasha.nighantu.08.020"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-08",
+      "title_hi": "षष्टिक",
+      "range": "21-23",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.021",
+        "bhavaprakasha.nighantu.08.022",
+        "bhavaprakasha.nighantu.08.023"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-09",
+      "title_hi": "शूकधान्य, यव",
+      "range": "24-27",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.024",
+        "bhavaprakasha.nighantu.08.025",
+        "bhavaprakasha.nighantu.08.026",
+        "bhavaprakasha.nighantu.08.027"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-10",
+      "title_hi": "गोधूम",
+      "range": "28-31",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.028",
+        "bhavaprakasha.nighantu.08.029",
+        "bhavaprakasha.nighantu.08.030",
+        "bhavaprakasha.nighantu.08.031"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-11",
+      "title_hi": "शिम्बीधान्य",
+      "range": "32",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.032"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-12",
+      "title_hi": "मुद्ग",
+      "range": "33-35",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.033",
+        "bhavaprakasha.nighantu.08.034",
+        "bhavaprakasha.nighantu.08.035"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-13",
+      "title_hi": "माष",
+      "range": "36-38",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.036",
+        "bhavaprakasha.nighantu.08.037",
+        "bhavaprakasha.nighantu.08.038"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-14",
+      "title_hi": "राजमाष",
+      "range": "39-40",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.039",
+        "bhavaprakasha.nighantu.08.040"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-15",
+      "title_hi": "निष्पाव",
+      "range": "41",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.041"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-16",
+      "title_hi": "वनमुद्ग",
+      "range": "42",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.042"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-17",
+      "title_hi": "मसूर",
+      "range": "43",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.043"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-18",
+      "title_hi": "आढकी",
+      "range": "44",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.044"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-19",
+      "title_hi": "चणक",
+      "range": "45-48",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.045",
+        "bhavaprakasha.nighantu.08.046",
+        "bhavaprakasha.nighantu.08.047",
+        "bhavaprakasha.nighantu.08.048"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-20",
+      "title_hi": "कलाय",
+      "range": "49",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.049"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-21",
+      "title_hi": "त्रिपुट",
+      "range": "50",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.050"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-22",
+      "title_hi": "कुलत्थ",
+      "range": "51-52",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.051",
+        "bhavaprakasha.nighantu.08.052"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-23",
+      "title_hi": "तिल",
+      "range": "53-55",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.053",
+        "bhavaprakasha.nighantu.08.054",
+        "bhavaprakasha.nighantu.08.055"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-24",
+      "title_hi": "अतसी",
+      "range": "56",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.056"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-25",
+      "title_hi": "तुवरी",
+      "range": "57",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.057"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-26",
+      "title_hi": "सर्षप",
+      "range": "58-60",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.058",
+        "bhavaprakasha.nighantu.08.059",
+        "bhavaprakasha.nighantu.08.060"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-27",
+      "title_hi": "राजिका, कृष्णराजिका",
+      "range": "61-62",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.061",
+        "bhavaprakasha.nighantu.08.062"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-28",
+      "title_hi": "क्षुद्रधान्य",
+      "range": "63",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.063"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-29",
+      "title_hi": "कङ्गु",
+      "range": "64-65",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.064",
+        "bhavaprakasha.nighantu.08.065"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-30",
+      "title_hi": "चीनाक",
+      "range": "66",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.066"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-31",
+      "title_hi": "श्यामाक",
+      "range": "67",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.067"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-32",
+      "title_hi": "कोद्रव",
+      "range": "68",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.068"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-33",
+      "title_hi": "चारुक",
+      "range": "69",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.069"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-34",
+      "title_hi": "वंशयव",
+      "range": "70",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.070"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-35",
+      "title_hi": "कुसुम्भबीज",
+      "range": "71",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.071"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-36",
+      "title_hi": "गवेधुक",
+      "range": "72",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.072"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-37",
+      "title_hi": "नीवार",
+      "range": "73",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.073"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.08.unit-38",
+      "title_hi": "यावनाल",
+      "range": "74-77",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.08.074",
+        "bhavaprakasha.nighantu.08.075",
+        "bhavaprakasha.nighantu.08.076",
+        "bhavaprakasha.nighantu.08.077"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.001",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "धान्य के पाँच भेद",
+      "sanskrit": "शालिधान्यं व्रीहिधान्यं शूकधान्यं तृतीयकम् ।\nशिम्बीधान्यं क्षुद्रधान्यमित्युक्तं धान्यपञ्चकम् ॥१॥",
+      "anuvad_hi": "श्लोक में धान्य के पाँच भेद कहे गए हैं — शालि, व्रीहि, शूक, शिम्बी और क्षुद्रधान्य।\nशूकधान्य को ‘तृतीयकम्’ कहा गया है, अर्थात् क्रम में तीसरा भेद; बाकी भेदों के उदाहरण अगले श्लोक में आते हैं।\nयह वर्ग-विभाजन पूरे वर्ग की रूपरेखा है; प्रत्येक भेद के लक्षण और गुण आगे अलग-अलग दिए गए हैं।",
+      "shabdartha": [
+        {
+          "pada": "शालिधान्यम्",
+          "artha_hi": "शालि धान्य"
+        },
+        {
+          "pada": "व्रीहिधान्यम्",
+          "artha_hi": "व्रीहि धान्य"
+        },
+        {
+          "pada": "शूकधान्यम्",
+          "artha_hi": "शूक (बाली की नोंक/शूक) वाला धान्य; तृतीयक"
+        },
+        {
+          "pada": "शिम्बीधान्यम्",
+          "artha_hi": "शिम्बी (फली) वाला धान्य"
+        },
+        {
+          "pada": "क्षुद्रधान्यम्",
+          "artha_hi": "क्षुद्र (छोटे दाने वाला) धान्य"
+        },
+        {
+          "pada": "धान्यपञ्चकम्",
+          "artha_hi": "धान्य का पाँच प्रकार का वर्ग"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.002",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "पञ्चभेदों के उदाहरण",
+      "sanskrit": "शालयो रक्तशाल्याद्या व्रीहयः षष्टिकादयः ।\nयवादिकं शूकधान्यं मुद्गाद्यं शिम्बिधान्यकम् ।\nकङ्ग्वादिकं क्षुद्रधान्यं तृणधान्यञ्च तत्स्मृतम् ॥२॥",
+      "anuvad_hi": "शालि भेद के उदाहरण रक्तशालि आदि बताए गए हैं और व्रीहि भेद के उदाहरण षष्टिक आदि कहे गए हैं।\nयव आदि शूकधान्य, मुद्ग आदि शिम्बीधान्य और कङ्गु आदि क्षुद्रधान्य बताए गए हैं।\nक्षुद्रधान्य को तृणधान्य भी स्मरण किया गया है — यह पर्याय-वाची स्मरण है, अलग भेद नहीं।",
+      "shabdartha": [
+        {
+          "pada": "रक्तशाल्याद्याः शालयः",
+          "artha_hi": "रक्तशालि आदि शालि"
+        },
+        {
+          "pada": "षष्टिकादयः व्रीहयः",
+          "artha_hi": "षष्टिक आदि व्रीहि"
+        },
+        {
+          "pada": "यवादिकम् शूकधान्यम्",
+          "artha_hi": "यव आदि शूकधान्य"
+        },
+        {
+          "pada": "मुद्गाद्यम् शिम्बिधान्यकम्",
+          "artha_hi": "मुद्ग आदि शिम्बीधान्य"
+        },
+        {
+          "pada": "कङ्ग्वादिकम् क्षुद्रधान्यम्",
+          "artha_hi": "कङ्गु आदि क्षुद्रधान्य"
+        },
+        {
+          "pada": "तृणधान्यम् तत् स्मृतम्",
+          "artha_hi": "उसे तृणधान्य भी स्मरण किया गया है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.003",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "हेमन्त शालि का लक्षण",
+      "sanskrit": "कण्डनेन विना शुक्ला हैमन्ताः शालयः स्मृताः ॥३॥",
+      "anuvad_hi": "इस एक-पंक्ति श्लोक में हेमन्त शालियों का लक्षण कहा गया है — कण्डन के बिना शुक्ल वर्ण वाले शालि हेमन्त माने गए हैं।\nश्लोक में गुण-कर्म का कथन नहीं है; यह केवल पहचान-लक्षण है।\n‘कण्डन’ पद का विस्तार श्लोक में नहीं दिया गया है, इसलिए उसे स्रोत-पद के रूप में ही रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "कण्डनेन विना",
+          "artha_hi": "कण्डन के बिना (स्रोत-पद)"
+        },
+        {
+          "pada": "शुक्लाः",
+          "artha_hi": "शुक्ल/सफेद वर्ण वाले"
+        },
+        {
+          "pada": "हैमन्ताः शालयः",
+          "artha_hi": "हेमन्त ऋतु के शालि"
+        },
+        {
+          "pada": "स्मृताः",
+          "artha_hi": "स्मरण किए गए/माने गए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.004",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "शालि-भेदों के नाम — प्रथम समूह",
+      "sanskrit": "रक्तशालिः सकलमः पाण्डुकः शकुनाहृतः ।\nसुगन्धकः कर्दमको महाशालिश्च दूषकः ॥४॥",
+      "anuvad_hi": "इस श्लोक में रक्तशालि, सकलम, पाण्डुक और शकुनाहृत — इन शालि-भेदों के नाम कहे गए हैं।\nउसके बाद सुगन्धक, कर्दमक, महाशालि और दूषक नाम भी इसी सूची में आते हैं।\nयह नाम-सूची है; इन भेदों के अलग गुण-कथन इस वर्ग में नहीं आए हैं, सामान्य शालिगुण आगे आता है।",
+      "shabdartha": [
+        {
+          "pada": "रक्तशालिः",
+          "artha_hi": "रक्तशालि"
+        },
+        {
+          "pada": "सकलमः",
+          "artha_hi": "सकलम"
+        },
+        {
+          "pada": "पाण्डुकः",
+          "artha_hi": "पाण्डुक"
+        },
+        {
+          "pada": "शकुनाहृतः",
+          "artha_hi": "शकुनाहृत"
+        },
+        {
+          "pada": "सुगन्धकः",
+          "artha_hi": "सुगन्धक"
+        },
+        {
+          "pada": "कर्दमकः",
+          "artha_hi": "कर्दमक"
+        },
+        {
+          "pada": "महाशालिः",
+          "artha_hi": "महाशालि"
+        },
+        {
+          "pada": "दूषकः",
+          "artha_hi": "दूषक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.005",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "शालि-भेदों के नाम — द्वितीय समूह",
+      "sanskrit": "पुष्पाण्डकः पुण्डरीकस्तथा महिषमस्तकः ।\nदीर्घशूकः काञ्चनको हायनो लोध्रपुष्पकः ॥५॥",
+      "anuvad_hi": "इस श्लोक में पुष्पाण्डक, पुण्डरीक, महिषमस्तक और दीर्घशूक नाम कहे गए हैं।\nकाञ्चनक, हायन और लोध्रपुष्पक नाम भी इसी श्लोक में जोड़े गए हैं।\nदो श्लोकों (४–५) में यह नाम-सूची दी गई है; अगले श्लोक में बताया गया है कि सूची सम्पूर्ण नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "पुष्पाण्डकः",
+          "artha_hi": "पुष्पाण्डक"
+        },
+        {
+          "pada": "पुण्डरीकः",
+          "artha_hi": "पुण्डरीक"
+        },
+        {
+          "pada": "महिषमस्तकः",
+          "artha_hi": "महिषमस्तक"
+        },
+        {
+          "pada": "दीर्घशूकः",
+          "artha_hi": "दीर्घशूक"
+        },
+        {
+          "pada": "काञ्चनकः",
+          "artha_hi": "काञ्चनक"
+        },
+        {
+          "pada": "हायनः",
+          "artha_hi": "हायन"
+        },
+        {
+          "pada": "लोध्रपुष्पकः",
+          "artha_hi": "लोध्रपुष्पक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.006",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "शालि-भेदों की बहुलता",
+      "sanskrit": "इत्याद्याः शालयः सन्ति बहवो बहुदेशजाः ।\nग्रन्थविस्तरभीतेस्ताः  समस्ता नात्र भाषिताः ॥६॥",
+      "anuvad_hi": "श्लोक में कहा गया है कि इस प्रकार के बहुत से शालि हैं, जो बहुत देशों में उत्पन्न होते हैं।\nग्रन्थ के विस्तार के भय से वे सब यहाँ नहीं कहे गए हैं — अर्थात् सूची जानबूझकर संक्षिप्त रखी गई है।\nइसलिए नाम-सूची को सम्पूर्ण मानना श्लोक के कथन के विरुद्ध होगा; यह सीमा श्लोक स्वयं बताता है।",
+      "shabdartha": [
+        {
+          "pada": "इत्याद्याः",
+          "artha_hi": "इत्यादि"
+        },
+        {
+          "pada": "बहवः शालयः सन्ति",
+          "artha_hi": "बहुत से शालि हैं"
+        },
+        {
+          "pada": "बहुदेशजाः",
+          "artha_hi": "बहुत देशों में उत्पन्न"
+        },
+        {
+          "pada": "ग्रन्थविस्तरभीतेः",
+          "artha_hi": "ग्रन्थ के विस्तार के भय से"
+        },
+        {
+          "pada": "समस्ताः नात्र भाषिताः",
+          "artha_hi": "सब यहाँ नहीं कहे गए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.007",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "शालि के सामान्य गुण",
+      "sanskrit": "शालयो मधुराः स्निग्धा बल्या बद्धाल्पवर्चसः ।\nकषाया लघवो रुच्याः स्वर्या वृष्याश्च बृंहणाः ॥७॥",
+      "anuvad_hi": "शालि मधुर, स्निग्ध और बल्य बताए गए हैं तथा वे मल को बाँधने वाले और अल्प मल करने वाले कहे गए हैं।\nइनके रस कषाय बताए गए हैं और ये लघु, रुच्य, स्वर्य, वृष्य तथा बृंहण कहे गए हैं।\nयह सामान्य शालि-वर्ग का गुण-कथन है; स्थान और रोपण-विधि के अनुसार विशेष भेद अगले श्लोकों में आते हैं।",
+      "shabdartha": [
+        {
+          "pada": "मधुराः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "स्निग्धाः",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "बल्याः",
+          "artha_hi": "बल देने वाले"
+        },
+        {
+          "pada": "बद्धाल्पवर्चसः",
+          "artha_hi": "मल को बाँधने वाले, अल्प मल करने वाले"
+        },
+        {
+          "pada": "कषायाः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "लघवः",
+          "artha_hi": "लघु/हल्के"
+        },
+        {
+          "pada": "रुच्याः",
+          "artha_hi": "रुचि देने वाले"
+        },
+        {
+          "pada": "स्वर्याः",
+          "artha_hi": "स्वर के लिए हित"
+        },
+        {
+          "pada": "वृष्याः",
+          "artha_hi": "वृष्य"
+        },
+        {
+          "pada": "बृंहणाः",
+          "artha_hi": "बृंहण"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.008",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "शालि: अल्प वात-कफ, दग्धमृज्जात",
+      "sanskrit": "अल्पानिलकफाः शीताः पित्तघ्ना मूत्रलास्तथा ।\nशालयो दग्धमृज्जाताः कषाया लघुपाकिनः ॥८॥",
+      "anuvad_hi": "शालि अल्पानिलकफ, शीतल और पित्तघ्न बताए गए हैं तथा मूत्रल भी कहे गए हैं।\nदग्धमृज्जात — अर्थात् दग्ध मृदा में उत्पन्न — शालि कषाय और लघुपाकी बताए गए हैं।\nअर्थात् उत्पत्ति-स्थान का भेद गुण में भी दर्ज है; अगले श्लोक में केदार-स्थान के शालि अलग से कहे गए हैं।",
+      "shabdartha": [
+        {
+          "pada": "अल्पानिलकफाः",
+          "artha_hi": "वात और कफ को अल्प करने वाले"
+        },
+        {
+          "pada": "शीताः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "पित्तघ्नाः",
+          "artha_hi": "पित्त को हटाने वाले"
+        },
+        {
+          "pada": "मूत्रलाः",
+          "artha_hi": "मूत्रल"
+        },
+        {
+          "pada": "दग्धमृज्जाताः",
+          "artha_hi": "दग्ध मृदा (जली हुई/पकी मिट्टी वाले स्थान) में उत्पन्न"
+        },
+        {
+          "pada": "कषायाः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "लघुपाकिनः",
+          "artha_hi": "लघु पाक वाले"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.009",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "कैदार शालि के गुण",
+      "sanskrit": "सृष्टमूत्रपुरीषाश्च रूक्षाः श्लेष्मापकर्षणाः ।\nकैदारा वातपित्तघ्ना गुरवः कफशुक्रलाः ।\nकषायाश्चाल्पवर्चस्का मेध्याश्चैव बलावहाः ॥९॥",
+      "anuvad_hi": "केदार में उत्पन्न शालि मूत्र और पुरीष को निकालने वाले, रूक्ष तथा श्लेष्मा को हटाने वाले बताए गए हैं।\nवे वात-पित्तघ्न, गुरु, कफ-शुक्र बढ़ाने वाले, कषाय, अल्पवर्चस्क, मेध्य और बल लाने वाले कहे गए हैं।\nयह स्थान-विशेष का गुण-कथन है; सामान्य शालि (७–८) से इसका भेद स्थान के कारण ही रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "सृष्टमूत्रपुरीषाः",
+          "artha_hi": "मूत्र और पुरीष को निकालने वाले"
+        },
+        {
+          "pada": "रूक्षाः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "श्लेष्मापकर्षणाः",
+          "artha_hi": "श्लेष्मा को हटाने वाले"
+        },
+        {
+          "pada": "कैदाराः",
+          "artha_hi": "केदार (खेत/क्यारी) में उत्पन्न"
+        },
+        {
+          "pada": "वातपित्तघ्नाः",
+          "artha_hi": "वात और पित्त को हटाने वाले"
+        },
+        {
+          "pada": "गुरवः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "कफशुक्रलाः",
+          "artha_hi": "कफ और शुक्र बढ़ाने वाले"
+        },
+        {
+          "pada": "मेध्याः",
+          "artha_hi": "मेधा के लिए हित"
+        },
+        {
+          "pada": "बलावहाः",
+          "artha_hi": "बल लाने वाले"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.010",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "स्थलज शालि के गुण",
+      "sanskrit": "स्थलजाः स्वादवः पित्तकफघ्ना वातपित्तदाः ।\nकिञ्चित्तिक्ताः कषायाश्च विपाके कटुका अपि ॥१०॥",
+      "anuvad_hi": "स्थलज शालि स्वादु बताए गए हैं और पित्त-कफघ्न कहे गए हैं, किन्तु वात-पित्त देने वाले भी कहे गए हैं।\nउनमें कुछ तिक्तता और कषायता बताई गई है तथा विपाक में कटुता कही गई है।\nअर्थात् स्थलज का गुण-चित्र कैदार (९) से भिन्न रखा गया है — वहाँ गुरुता थी, यहाँ लघुता का विपाक-कथन के साथ भेद है।",
+      "shabdartha": [
+        {
+          "pada": "स्थलजाः",
+          "artha_hi": "स्थल (ऊँची/सूखी भूमि) में उत्पन्न"
+        },
+        {
+          "pada": "स्वादवः",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "पित्तकफघ्नाः",
+          "artha_hi": "पित्त और कफ को हटाने वाले"
+        },
+        {
+          "pada": "वातपित्तदाः",
+          "artha_hi": "वात और पित्त देने/बढ़ाने वाले"
+        },
+        {
+          "pada": "किञ्चित्तिक्ताः",
+          "artha_hi": "कुछ तिक्त"
+        },
+        {
+          "pada": "कषायाः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "विपाके कटुकाः",
+          "artha_hi": "विपाक में कटु"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.011",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "वापित धान्य के गुण",
+      "sanskrit": "वापिता मधुरा वृष्या बल्याः पित्तप्रणाशनाः ।\nश्लेष्मलाश्चाल्पवर्चस्काः कषाया गुरवो हिमाः ॥११॥",
+      "anuvad_hi": "वापित धान्य मधुर, वृष्य और बल्य बताए गए हैं तथा पित्त का नाश करने वाले कहे गए हैं।\nवे श्लेष्मल, अल्पवर्चस्क, कषाय, गुरु और हिम भी कहे गए हैं।\nविधि-विशेष (वापित) का गुण-कथन यहाँ है; अवापित और रोपित से इसकी तुलना अगले श्लोक में आती है।",
+      "shabdartha": [
+        {
+          "pada": "वापिताः",
+          "artha_hi": "वापित (वपन/बोया गया) धान्य"
+        },
+        {
+          "pada": "मधुराः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "वृष्याः",
+          "artha_hi": "वृष्य"
+        },
+        {
+          "pada": "बल्याः",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "पित्तप्रणाशनाः",
+          "artha_hi": "पित्त का नाश करने वाले"
+        },
+        {
+          "pada": "श्लेष्मलाः",
+          "artha_hi": "श्लेष्मा बढ़ाने वाले"
+        },
+        {
+          "pada": "अल्पवर्चस्काः",
+          "artha_hi": "अल्प मल करने वाले"
+        },
+        {
+          "pada": "कषायाः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "गुरवः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "हिमाः",
+          "artha_hi": "हिम/शीतल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ११",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.012",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "अवापित, रोपित नवा और पुराणा",
+      "sanskrit": "वापितेभ्यो गुणैः किञ्चिद्धीनाः प्रोक्ता अवापिताः ।\nरोपितास्तु नवा वृष्याः पुराणा लघवः स्मृताः ॥१२॥",
+      "anuvad_hi": "श्लोक में कहा गया है कि अवापित धान्य वापितों से गुणों में कुछ हीन हैं।\nरोपितों में नवा वृष्य कहे गए हैं और पुराणे लघु स्मरण किए गए हैं।\nयहाँ नया-पुराना का भेद गुण से जोड़ा गया है; इसी नव-पुराण नियम का सामान्य कथन वर्ग के अंत (७५–७७) में फिर आता है।",
+      "shabdartha": [
+        {
+          "pada": "अवापिताः",
+          "artha_hi": "अवापित (न बुव-रोपित) धान्य"
+        },
+        {
+          "pada": "वापितेभ्यः किञ्चिद्धीनाः",
+          "artha_hi": "वापितों से कुछ हीन"
+        },
+        {
+          "pada": "रोपिताः नवाः",
+          "artha_hi": "नवे रोपित"
+        },
+        {
+          "pada": "वृष्याः",
+          "artha_hi": "वृष्य"
+        },
+        {
+          "pada": "पुराणाः",
+          "artha_hi": "पुराने"
+        },
+        {
+          "pada": "लघवः स्मृताः",
+          "artha_hi": "लघु स्मरण किए गए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.013",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "पुनः रोपित और छिन्नरूढ शालि",
+      "sanskrit": "येभ्यस्तु रोपिता भूयः शीघ्रपाका गुणाधिकाः ।\nछिन्नरूढा हिमा रूक्षा बल्याः पित्तकफापहाः ।\nबद्धविट्काः कषायाश्च लघवश्चाल्पतिक्तकाः ॥१३॥",
+      "anuvad_hi": "जिन शालियों को फिर से रोपा गया है, वे शीघ्रपाकी और गुणों में अधिक कहे गए हैं।\nछिन्नरूढ — अर्थात् काटने के बाद पुनः उगे — शालि हिम, रूक्ष और बल्य बताए गए हैं तथा पित्त-कफ को हटाते हैं।\nवे मल को बाँधने वाले, कषाय, लघु और अल्पतिक्तक भी कहे गए हैं; रोपण-क्रम का भेद यहाँ निर्णायक है।",
+      "shabdartha": [
+        {
+          "pada": "पुनः रोपिताः",
+          "artha_hi": "फिर से रोपे गए"
+        },
+        {
+          "pada": "शीघ्रपाकाः",
+          "artha_hi": "शीघ्र पकने वाले"
+        },
+        {
+          "pada": "गुणाधिकाः",
+          "artha_hi": "गुणों में अधिक"
+        },
+        {
+          "pada": "छिन्नरूढाः",
+          "artha_hi": "काटकर पुनः उगे (छिन्नरूढ)"
+        },
+        {
+          "pada": "हिमाः",
+          "artha_hi": "हिम/शीतल"
+        },
+        {
+          "pada": "रूक्षाः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "बद्धविट्काः",
+          "artha_hi": "मल को बाँधने वाले"
+        },
+        {
+          "pada": "अल्पतिक्तकाः",
+          "artha_hi": "थोड़े तिक्त"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.014",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "रक्तशालि सर्वश्रेष्ठ",
+      "sanskrit": "रक्तशालिर्वरस्तेषु बल्यो वर्ण्यस्त्रिदोषजित् ।\nचक्षुष्यो मूत्रलः स्वर्यः शुक्रलस्तृड्ज्वरापहः ॥१४॥",
+      "anuvad_hi": "सभी शालियों में रक्तशालि वर — श्रेष्ठ — कहा गया है।\nवह बल्य, वर्ण्य, त्रिदोषजित्, चक्षुष्य, मूत्रल, स्वर्य और शुक्रल बताया गया है तथा तृष्णा और ज्वर को हटाता है।\nयह श्रेष्ठता-कथन है; अगले श्लोक में इसके कर्मों का विस्तार और अन्य शालियों से तुलना आती है।",
+      "shabdartha": [
+        {
+          "pada": "रक्तशालिः वरः",
+          "artha_hi": "रक्तशालि श्रेष्ठ"
+        },
+        {
+          "pada": "बल्यः",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "वर्ण्यः",
+          "artha_hi": "वर्ण्य"
+        },
+        {
+          "pada": "त्रिदोषजित्",
+          "artha_hi": "त्रिदोष को जीतने वाला"
+        },
+        {
+          "pada": "चक्षुष्यः",
+          "artha_hi": "चक्षुष्य (नेत्रों के लिए हित)"
+        },
+        {
+          "pada": "मूत्रलः",
+          "artha_hi": "मूत्रल"
+        },
+        {
+          "pada": "स्वर्यः",
+          "artha_hi": "स्वर के लिए हित"
+        },
+        {
+          "pada": "शुक्रलः",
+          "artha_hi": "शुक्र बढ़ाने वाला"
+        },
+        {
+          "pada": "तृड्ज्वरापहः",
+          "artha_hi": "तृष्णा और ज्वर को हटाने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.015",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "रक्तशालि के कर्म",
+      "sanskrit": "विषव्रणश्वासकासदाहनुद् वह्निपुष्टिदः ।\nतस्मादल्पान्तरगुणाः शालयो महदादयः ॥१५॥",
+      "anuvad_hi": "रक्तशालि विष, व्रण, श्वास, कास और दाह को हटाने वाला बताया गया है तथा अग्नि को पुष्टि देने वाला कहा गया है।\nउससे महाशालि आदि अन्य शालि थोड़े कम गुण वाले कहे गए हैं — ‘अल्पान्तरगुणाः’ अर्थात् अंतर थोड़ा है, श्रेणी वही है।\nदो श्लोकों (१४–१५) में रक्तशालि का पूर्ण गुण-कर्म चित्र दिया गया है; व्रीहि-भेद अब आगे आता है।",
+      "shabdartha": [
+        {
+          "pada": "विषव्रणश्वासकासदाहनुत्",
+          "artha_hi": "विष, व्रण, श्वास, कास और दाह को हटाने वाला"
+        },
+        {
+          "pada": "वह्निपुष्टिदः",
+          "artha_hi": "अग्नि को पुष्टि देने वाला"
+        },
+        {
+          "pada": "तस्मात् अल्पान्तरगुणाः",
+          "artha_hi": "उससे थोड़े कम गुण वाले"
+        },
+        {
+          "pada": "महदादयः शालयः",
+          "artha_hi": "महाशालि आदि शालि"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.016",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "व्रीहि के भेद — नाम",
+      "sanskrit": "वार्षिकाः कण्डिताः शुक्ला व्रीहयश्चिरपाकिनः ।\nकृष्णव्रीहिः पाटलश्च कुक्कुटाण्डक इत्यपि ॥१६॥",
+      "anuvad_hi": "व्रीहियों में वार्षिक, कण्डित और शुक्ल भेद कहे गए हैं और वे चिरपाकी बताए गए हैं।\nकृष्णव्रीहि, पाटल और कुक्कुटाण्डक नाम भी इसी श्लोक में आते हैं।\nअगले तीन श्लोकों में इन नामों के लक्षण — वर्ण और आकृति — स्पष्ट किए गए हैं।",
+      "shabdartha": [
+        {
+          "pada": "वार्षिकाः",
+          "artha_hi": "वार्षिक"
+        },
+        {
+          "pada": "कण्डिताः",
+          "artha_hi": "कण्डित"
+        },
+        {
+          "pada": "शुक्लाः व्रीहयः",
+          "artha_hi": "शुक्ल व्रीहि"
+        },
+        {
+          "pada": "चिरपाकिनः",
+          "artha_hi": "चिरपाकी (देर से पकने वाले)"
+        },
+        {
+          "pada": "कृष्णव्रीहिः",
+          "artha_hi": "कृष्णव्रीहि"
+        },
+        {
+          "pada": "पाटलः",
+          "artha_hi": "पाटल"
+        },
+        {
+          "pada": "कुक्कुटाण्डकः",
+          "artha_hi": "कुक्कुटाण्डक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.017",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "व्रीहि-भेदों के नाम और कृष्णव्रीहि पहचान",
+      "sanskrit": "शालामुखो जतुमुख इत्याद्या व्रीहयः स्मृताः ।\nकृष्णव्रीहिः स विज्ञेयो यत्कृष्णतुषतण्डुलः ॥१७॥",
+      "anuvad_hi": "शालामुख और जतुमुख — इत्यादि व्रीहि स्मरण किए गए हैं, यह श्लोक कहता है।\nजिसका तुष काला और तण्डुल काला हो, वही कृष्णव्रीहि जाना जाए — यह पहचान-लक्षण दिया गया है।\nलक्षण नाम से नहीं, तुष-तण्डुल के वर्ण से बताया गया है; अगले श्लोकों में पाटल आदि के लक्षण आते हैं।",
+      "shabdartha": [
+        {
+          "pada": "शालामुखः",
+          "artha_hi": "शालामुख"
+        },
+        {
+          "pada": "जतुमुखः",
+          "artha_hi": "जतुमुख"
+        },
+        {
+          "pada": "इत्याद्याः व्रीहयः स्मृताः",
+          "artha_hi": "इत्यादि व्रीहि स्मरण किए गए"
+        },
+        {
+          "pada": "कृष्णव्रीहिः स विज्ञेयः",
+          "artha_hi": "वह कृष्णव्रीहि जाना जाए"
+        },
+        {
+          "pada": "कृष्णतुषतण्डुलः",
+          "artha_hi": "काला तुष और काला तण्डुल वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.018",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "पाटल और कुक्कुटाण्डक के लक्षण",
+      "sanskrit": "पाटलः पाटलापुष्पवर्णको व्रीहिरुच्यते ।\nकुक्कुटाण्डाकृतिर्व्रीहिः कुक्कुटाण्डक उच्यते ॥१८॥",
+      "anuvad_hi": "पाटल पुष्प के वर्ण वाला व्रीहि पाटल कहा गया है — वर्ण से लक्षण बताया गया है।\nकुक्कुट (मुर्गी) के अण्डे के आकार वाला व्रीहि कुक्कुटाण्डक कहा गया है — आकृति से लक्षण बताया गया है।\nदोनों लक्षण श्लोक में स्पष्ट हैं; गुण-कथन इनका अलग से नहीं है, सामान्य व्रीहिगुण आगे आता है।",
+      "shabdartha": [
+        {
+          "pada": "पाटलः",
+          "artha_hi": "पाटल"
+        },
+        {
+          "pada": "पाटलापुष्पवर्णकः",
+          "artha_hi": "पाटल पुष्प के वर्ण वाला"
+        },
+        {
+          "pada": "कुक्कुटाण्डकः उच्यते",
+          "artha_hi": "कुक्कुटाण्डक कहा जाता है"
+        },
+        {
+          "pada": "कुक्कुटाण्डाकृतिः व्रीहिः",
+          "artha_hi": "कुक्कुट के अण्डे के आकार वाला व्रीहि"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.019",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "शालामुख और जतुमुख के लक्षण",
+      "sanskrit": "शालामुखः कृष्णशूकः कृष्णतण्डुल उच्यते ।\nलाक्षावर्णं मुखं यस्य ज्ञेयो जतुमुखस्तु सः ॥१९॥",
+      "anuvad_hi": "शालामुख काला शूक और काला तण्डुल वाला बताया गया है।\nजिसका मुख लाख के वर्ण का हो, वह जतुमुख जाना जाए — यह लक्षण श्लोक में दिया गया है।\n‘मुख’ यहाँ बाली/धान्य के अग्रभाग के अर्थ में आया है; श्लोक में अन्य विस्तार नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "शालामुखः",
+          "artha_hi": "शालामुख"
+        },
+        {
+          "pada": "कृष्णशूकः",
+          "artha_hi": "काला शूक (बाली की नोंक) वाला"
+        },
+        {
+          "pada": "कृष्णतण्डुलः",
+          "artha_hi": "काला तण्डुल वाला"
+        },
+        {
+          "pada": "जतुमुखः",
+          "artha_hi": "जतुमुख"
+        },
+        {
+          "pada": "लाक्षावर्णम् मुखम्",
+          "artha_hi": "लाख के वर्ण का मुख"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक १९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.020",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "व्रीहि के गुण; कृष्णव्रीहि श्रेष्ठ",
+      "sanskrit": "व्रीहयः कथिताः पाके मधुरा वीर्यतो हिमाः ।\nअल्पाभिष्यन्दिनो बद्धवर्चस्काः षष्टिकैः समाः ।\nकृष्णव्रीहिर्वरस्तेषां तस्मादल्पगुणाः परे ॥२०॥",
+      "anuvad_hi": "व्रीहि पाक में मधुर और वीर्य में हिम बताए गए हैं तथा अल्पाभिष्यन्दी और मल को बाँधने वाले कहे गए हैं।\nवे गुणों में षष्टिकों के समान बताए गए हैं।\nउनमें कृष्णव्रीहि वर — श्रेष्ठ — कहा गया है और उससे अन्य अल्पगुण वाले कहे गए हैं।",
+      "shabdartha": [
+        {
+          "pada": "पाके मधुराः",
+          "artha_hi": "पाक में मधुर"
+        },
+        {
+          "pada": "वीर्यतः हिमाः",
+          "artha_hi": "वीर्य में हिम/शीतल"
+        },
+        {
+          "pada": "अल्पाभिष्यन्दिनः",
+          "artha_hi": "अल्प अभिष्यन्दी"
+        },
+        {
+          "pada": "बद्धवर्चस्काः",
+          "artha_hi": "मल को बाँधने वाले"
+        },
+        {
+          "pada": "षष्टिकैः समाः",
+          "artha_hi": "षष्टिकों के समान"
+        },
+        {
+          "pada": "कृष्णव्रीहिः वरः",
+          "artha_hi": "कृष्णव्रीहि श्रेष्ठ"
+        },
+        {
+          "pada": "तस्मात् अल्पगुणाः परे",
+          "artha_hi": "उससे अन्य अल्पगुण वाले"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.021",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "षष्टिक का लक्षण और भेद",
+      "sanskrit": "गर्भस्था एव ये पाकं यान्ति ते षष्टिका मताः ।\nषष्टिकः शतपुष्पश्च प्रमोदकमुकुन्दकौ ।\nमहाषष्टिक इत्याद्याः षष्टिकाः समुदाहृताः ।\nएतेऽपि व्रीहयः प्रोक्ता व्रीहिलक्षणदर्शनात् ॥२१॥",
+      "anuvad_hi": "जो गर्भ में ही पाक को प्राप्त होते हैं, वे षष्टिक माने गए हैं — यह लक्षण श्लोक का मुख्य कथन है।\nशतपुष्प, प्रमोदक, मुकुन्दक और महाषष्टिक — इत्यादि षष्टिक कहे गए हैं।\nये भी व्रीहि कहे गए हैं, क्योंकि इनमें व्रीहि-लक्षण दिखाई देता है; अर्थात् भेद होते हुए भी वर्गीकरण व्रीहि में है।",
+      "shabdartha": [
+        {
+          "pada": "गर्भस्थाः एव",
+          "artha_hi": "गर्भ में ही (गर्भावस्था में)"
+        },
+        {
+          "pada": "पाकं यान्ति",
+          "artha_hi": "पाक को प्राप्त होते हैं"
+        },
+        {
+          "pada": "षष्टिकाः मताः",
+          "artha_hi": "षष्टिक माने गए"
+        },
+        {
+          "pada": "शतपुष्पः",
+          "artha_hi": "शतपुष्प"
+        },
+        {
+          "pada": "प्रमोदकः",
+          "artha_hi": "प्रमोदक"
+        },
+        {
+          "pada": "मुकुन्दकः",
+          "artha_hi": "मुकुन्दक"
+        },
+        {
+          "pada": "महाषष्टिकः",
+          "artha_hi": "महाषष्टिक"
+        },
+        {
+          "pada": "व्रीहिलक्षणदर्शनात्",
+          "artha_hi": "व्रीहि-लक्षण दिखाई देने से"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २१",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.022",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "षष्टिक के गुण",
+      "sanskrit": "षष्टिका मधुरा शीता लघवो बद्धवर्चसः ।\nवातपित्तप्रशमनाः शालिभिः सदृशा गुणैः ॥२२॥",
+      "anuvad_hi": "षष्टिक मधुर, शीतल और लघु बताए गए हैं तथा मल को बाँधने वाले कहे गए हैं।\nवे वात-पित्त को शान्त करते हैं और गुणों में शालियों के सदृश बताए गए हैं।\nयह सामान्य षष्टिक-गुण है; इनमें श्रेष्ठ कौन है, यह अगले श्लोक में कहा गया है।",
+      "shabdartha": [
+        {
+          "pada": "मधुराः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "शीताः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "लघवः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "बद्धवर्चसः",
+          "artha_hi": "मल को बाँधने वाले"
+        },
+        {
+          "pada": "वातपित्तप्रशमनाः",
+          "artha_hi": "वात और पित्त को शान्त करने वाले"
+        },
+        {
+          "pada": "शालिभिः सदृशाः गुणैः",
+          "artha_hi": "गुणों में शालियों के सदृश"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.023",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "षष्टिकों में श्रेष्ठ षष्टिक",
+      "sanskrit": "षष्टिका प्रवरा तेषां लघ्वी स्निग्धा त्रिदोषजित् ।\nस्वाद्वी मृद्वी ग्राहिणी च बलदा ज्वरहारिणी ।\nरक्तशालिगुणैस्तुल्या ततः स्वल्पगुणाः परे ॥२३॥",
+      "anuvad_hi": "षष्टिकों में (मुख्य) षष्टिक प्रवर — श्रेष्ठ — बताया गया है।\nवह लघु, स्निग्ध, त्रिदोषजित्, स्वादु, मृदु, ग्राही, बल देने वाला और ज्वर को हटाने वाला कहा गया है।\nवह रक्तशालि के गुणों के तुल्य बताया गया है और उससे अन्य अल्पगुण वाले कहे गए हैं।",
+      "shabdartha": [
+        {
+          "pada": "षष्टिका प्रवरा",
+          "artha_hi": "षष्टिक श्रेष्ठ"
+        },
+        {
+          "pada": "लघ्वी",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "स्निग्धा",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "त्रिदोषजित्",
+          "artha_hi": "त्रिदोष को जीतने वाला"
+        },
+        {
+          "pada": "स्वाद्वी",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "मृद्वी",
+          "artha_hi": "मृदु"
+        },
+        {
+          "pada": "ग्राहिणी",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "बलदा",
+          "artha_hi": "बल देने वाला"
+        },
+        {
+          "pada": "ज्वरहारिणी",
+          "artha_hi": "ज्वर को हटाने वाला"
+        },
+        {
+          "pada": "रक्तशालिगुणैः तुल्या",
+          "artha_hi": "रक्तशालि के गुणों के तुल्य"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.024",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "यव के भेद",
+      "sanskrit": "यवस्तु सितशूकः स्यान्निःशूकोऽतियवः स्मृतः ।\nतोक्यस्तद्वत्स हरितस्ततः स्वल्पश्च कीर्तितः ॥२४॥",
+      "anuvad_hi": "यव सफेद शूक वाला बताया गया है और शूक-रहित यव अतियव स्मरण किया गया है।\nतोक्य, उसी प्रकार हरित और उससे स्वल्प भी कीर्तित कहे गए हैं — यह क्रम आगे के गुण-तुलना श्लोकों में स्पष्ट होता है।\nयह नाम और क्रम का श्लोक है; यव के गुण अगले श्लोकों में आते हैं।",
+      "shabdartha": [
+        {
+          "pada": "यवः",
+          "artha_hi": "यव"
+        },
+        {
+          "pada": "सितशूकः",
+          "artha_hi": "सफेद शूक वाला"
+        },
+        {
+          "pada": "निःशूकः",
+          "artha_hi": "शूक-रहित"
+        },
+        {
+          "pada": "अतियवः स्मृतः",
+          "artha_hi": "अतियव स्मरण किया गया"
+        },
+        {
+          "pada": "तोक्यः",
+          "artha_hi": "तोक्य"
+        },
+        {
+          "pada": "तद्वत् हरितः",
+          "artha_hi": "उसी प्रकार हरित"
+        },
+        {
+          "pada": "ततः स्वल्पश्च कीर्तितः",
+          "artha_hi": "उससे स्वल्प कीर्तित"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.025",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "यव के गुण — प्रथम भाग",
+      "sanskrit": "यवः कषायो मधुरः शीतलो लेखनो मृदुः ।\nव्रणेषु तिलवत्पथ्यो रूक्षो मेधाग्निवर्द्धनः ॥२५॥",
+      "anuvad_hi": "यव कषाय और मधुर, शीतल, लेखन और मृदु बताया गया है।\nव्रणों में वह तिल की तरह पथ्य कहा गया है तथा रूक्ष एवं मेधा-अग्नि बढ़ाने वाला बताया गया है।\nयह यव का पहला गुण-काथन है; विपाक और दोष-भाव अगले श्लोक में आता है।",
+      "shabdartha": [
+        {
+          "pada": "कषायः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "मधुरः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "लेखनः",
+          "artha_hi": "लेखन"
+        },
+        {
+          "pada": "मृदुः",
+          "artha_hi": "मृदु"
+        },
+        {
+          "pada": "व्रणेषु तिलवत् पथ्यः",
+          "artha_hi": "व्रणों में तिल की तरह पथ्य"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "मेधाग्निवर्द्धनः",
+          "artha_hi": "मेधा और अग्नि बढ़ाने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.026",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "यव के गुण — विपाक आदि",
+      "sanskrit": "कटुपाकोऽनभिष्यन्दी स्वर्यो बलकरो गुरुः ।\nबहुवातमलो वर्णस्थैर्यकारी च पिच्छिलः ॥२६॥",
+      "anuvad_hi": "यव कटुपाकी और अनभिष्यन्दी बताया गया है तथा स्वर्य, बलकर और गुरु कहा गया है।\nवह बहुत वात और मल करने वाला, वर्ण को स्थिर करने वाला और पिच्छिल बताया गया है।\nअर्थात् बलकारी होते हुए भी वात-मल बढ़ाने का दोष-भाव इसी श्लोक में दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "कटुपाकः",
+          "artha_hi": "कटु विपाक वाला"
+        },
+        {
+          "pada": "अनभिष्यन्दी",
+          "artha_hi": "अनभिष्यन्दी"
+        },
+        {
+          "pada": "स्वर्यः",
+          "artha_hi": "स्वर के लिए हित"
+        },
+        {
+          "pada": "बलकरः",
+          "artha_hi": "बल करने वाला"
+        },
+        {
+          "pada": "गुरुः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "बहुवातमलः",
+          "artha_hi": "बहुत वात और मल करने वाला"
+        },
+        {
+          "pada": "वर्णस्थैर्यकारी",
+          "artha_hi": "वर्ण को स्थिर करने वाला"
+        },
+        {
+          "pada": "पिच्छिलः",
+          "artha_hi": "पिच्छिल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.027",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "यव के कर्म और भेद-तुलना",
+      "sanskrit": "कण्ठत्वगामयश्लेष्मपित्तमेदःप्रणाशनः ।\nपीनसश्वासकासोरुस्तम्भलोहिततृट्प्रणुत् ।\nअस्मादतियवो न्यूनस्तोक्यो न्यूनतरस्ततः ॥२७॥",
+      "anuvad_hi": "यव कण्ठ और त्वचा के आमय, श्लेष्मा, पित्त और मेद का नाश करने वाला बताया गया है।\nवह पीनस, श्वास, कास, ऊरु-स्तम्भ, रक्त-विकार और तृष्णा को हटाता है — यह संयुक्त पद श्लोक में इसी क्रम में आया है।\nयव से अतियव न्यून और उससे तोक्य न्यूनतर कहा गया है; अर्थात् भेदों में क्रमशः गुण-ह्रास दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "कण्ठत्वगामयश्लेष्मपित्तमेदःप्रणाशनः",
+          "artha_hi": "कण्ठ और त्वचा के आमय, श्लेष्मा, पित्त और मेद का नाश करने वाला"
+        },
+        {
+          "pada": "पीनसश्वासकासोरुस्तम्भलोहिततृट्प्रणुत्",
+          "artha_hi": "पीनस, श्वास, कास, ऊरु-स्तम्भ, रक्त-विकार और तृष्णा को हटाने वाला (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "अतियवः न्यूनः",
+          "artha_hi": "अतियव न्यून"
+        },
+        {
+          "pada": "तोक्यः न्यूनतरः",
+          "artha_hi": "तोक्य उससे भी न्यून"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.028",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "गोधूम के भेद",
+      "sanskrit": "गोधूमः सुमनोऽपि स्यात्त्रिविधः स च कीर्तितः ।\nमहागोधूम इत्याख्यः पश्चाद्देशात्समागतः ।\nमधूली तु ततः किञ्चिदल्पा स मध्यदेशजा ।\nनिश्शूको दीर्घगोधूमः क्वचिन्नन्दीमुखाभिधः ॥२८॥",
+      "anuvad_hi": "श्लोक में गोधूम को सुमन भी कहा गया है और त्रिविध बताया गया है।\nमहागोधूम पश्चिम देश से आया हुआ कहा गया है और मधूली उससे कुछ अल्प, मध्यदेशजा बताई गई है।\nशूक-रहित दीर्घगोधूम कहीं-कहीं नन्दीमुख नाम से प्रसिद्ध कहा गया है; गुण-कथन आगे आता है।",
+      "shabdartha": [
+        {
+          "pada": "गोधूमः",
+          "artha_hi": "गोधूम (गेहूँ)"
+        },
+        {
+          "pada": "सुमनः",
+          "artha_hi": "सुमन (नाम)"
+        },
+        {
+          "pada": "त्रिविधः",
+          "artha_hi": "त्रिविध"
+        },
+        {
+          "pada": "महागोधूमः",
+          "artha_hi": "महागोधूम"
+        },
+        {
+          "pada": "पश्चाद्देशात् समागतः",
+          "artha_hi": "पश्चिम देश से आया हुआ"
+        },
+        {
+          "pada": "मधूली",
+          "artha_hi": "मधूली"
+        },
+        {
+          "pada": "मध्यदेशजा",
+          "artha_hi": "मध्यदेश में उत्पन्न"
+        },
+        {
+          "pada": "निःशूकः दीर्घगोधूमः",
+          "artha_hi": "शूक-रहित दीर्घगोधूम"
+        },
+        {
+          "pada": "नन्दीमुखाभिधः",
+          "artha_hi": "नन्दीमुख नाम वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.029",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "गोधूम के गुण",
+      "sanskrit": "गोधूमो मधुरः शीतो वातपित्तहरो गुरुः ।\nकफशुक्रप्रदो बल्यः स्निग्धः सन्धानकृत्सरः ॥२९॥",
+      "anuvad_hi": "गोधूम मधुर और शीतल बताया गया है तथा वात-पित्त को हटाने वाला और गुरु कहा गया है।\nवह कफ और शुक्र देने वाला, बल्य, स्निग्ध, सन्धान करने वाला और सर कहा गया है।\nयह सामान्य गोधूम का गुण है; मधूली और नन्दीमुख के विशेष गुण श्लोक ३१ में आते हैं।",
+      "shabdartha": [
+        {
+          "pada": "मधुरः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "शीतः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "वातपित्तहरः",
+          "artha_hi": "वात और पित्त को हटाने वाला"
+        },
+        {
+          "pada": "गुरुः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "कफशुक्रप्रदः",
+          "artha_hi": "कफ और शुक्र देने वाला"
+        },
+        {
+          "pada": "बल्यः",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "स्निग्धः",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "सन्धानकृत",
+          "artha_hi": "सन्धान करने वाला"
+        },
+        {
+          "pada": "सरः",
+          "artha_hi": "सर"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक २९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.030",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "गोधूम के कर्म",
+      "sanskrit": "जीवनो बृंहणो वर्ण्यो व्रण्यो रुच्यः स्थिरत्वकृत् ।\nपुराणयवगोधूमक्षौद्रजाङ्गलशूलभाक् ॥३०॥",
+      "anuvad_hi": "गोधूम जीवन, बृंहण, वर्ण्य और व्रण्य बताया गया है तथा रुच्य और स्थिरत्व करने वाला कहा गया है।\nअंतिम पद में पुराने यव, गोधूम, क्षौद्र और जाङ्गल के शूल का उल्लेख एक संयुक्त पद में आया है; विस्तार श्लोक में नहीं है।\nइसलिए इस पद को अलग-अलग वस्तुओं का गुण-कथन न मानकर स्रोत-संयुक्ति के रूप में ही रखना चाहिए।",
+      "shabdartha": [
+        {
+          "pada": "जीवनः",
+          "artha_hi": "जीवन"
+        },
+        {
+          "pada": "बृंहणः",
+          "artha_hi": "बृंहण"
+        },
+        {
+          "pada": "वर्ण्यः",
+          "artha_hi": "वर्ण्य"
+        },
+        {
+          "pada": "व्रण्यः",
+          "artha_hi": "व्रण्य"
+        },
+        {
+          "pada": "रुच्यः",
+          "artha_hi": "रुच्य"
+        },
+        {
+          "pada": "स्थिरत्वकृत्",
+          "artha_hi": "स्थिरत्व करने वाला"
+        },
+        {
+          "pada": "पुराणयवगोधूमक्षौद्रजाङ्गलशूलभाक्",
+          "artha_hi": "पुराने यव, गोधूम, क्षौद्र और जाङ्गल मांस के शूल (सूप) वाला — संयुक्त स्रोत-पद"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.031",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "मधूली और नन्दीमुख के गुण",
+      "sanskrit": "मधूली शीतला स्निग्धा पित्तघ्नी मधुरा लघुः ।\nशुक्रला बृंहणी पथ्या तद्वन्नन्दीमुखः स्मृतः ॥३१॥",
+      "anuvad_hi": "मधूली शीतल, स्निग्ध और पित्तघ्न बताई गई है तथा मधुर और लघु कही गई है।\nवह शुक्रल, बृंहण और पथ्य भी कही गई है और उसी प्रकार नन्दीमुख स्मरण किया गया है।\nअर्थात् मधूली का गुण-चित्र सामान्य गोधूम (२९–३०) से लघुता में भिन्न रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "मधूली",
+          "artha_hi": "मधूली"
+        },
+        {
+          "pada": "शीतला",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "स्निग्धा",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "पित्तघ्नी",
+          "artha_hi": "पित्तघ्न"
+        },
+        {
+          "pada": "मधुरा",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "शुक्रला",
+          "artha_hi": "शुक्रल"
+        },
+        {
+          "pada": "बृंहणी",
+          "artha_hi": "बृंहण"
+        },
+        {
+          "pada": "पथ्या",
+          "artha_hi": "पथ्य"
+        },
+        {
+          "pada": "तद्वत् नन्दीमुखः स्मृतः",
+          "artha_hi": "उसी प्रकार नन्दीमुख स्मरण किया गया"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३१",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.032",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "शिम्बीधान्य: नाम और सामान्य गुण",
+      "sanskrit": "शमीजाः शिम्बिजाः शिम्बीभवाः सूर्प्याश्च वैदलाः ।\nवैदला मधुरा रूक्षाः कषायाः कटुपाकिनः ।\nवातलाः कफपित्तघ्नबद्धमूत्रमला हिमाः ।\nऋते मुद्गमसूराभ्यामन्ये त्वाध्मानकारिणः ॥३२॥",
+      "anuvad_hi": "शमीज, शिम्बिज, शिम्बीभव, सूर्प्य और वैदल — ये नाम शिम्बीधान्य के कहे गए हैं।\nवैदल मधुर, रूक्ष और कषाय, कटु विपाक वाले, वातल, कफ-पित्तघ्न, मूत्र-मल को बाँधने वाले और हिम बताए गए हैं।\nमुद्ग और मसूर को छोड़कर अन्य सब आध्मानकारक कहे गए हैं — यह अपवाद श्लोक का निर्णायक कथन है।",
+      "shabdartha": [
+        {
+          "pada": "शमीजाः",
+          "artha_hi": "शमीज (शिम्बी से उत्पन्न)"
+        },
+        {
+          "pada": "शिम्बिजाः",
+          "artha_hi": "शिम्बिज"
+        },
+        {
+          "pada": "शिम्बीभवाः",
+          "artha_hi": "शिम्बीभव"
+        },
+        {
+          "pada": "सूर्प्याः",
+          "artha_hi": "सूर्प्य"
+        },
+        {
+          "pada": "वैदलाः",
+          "artha_hi": "वैदल"
+        },
+        {
+          "pada": "मधुराः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "रूक्षाः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "कषायाः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "कटुपाकिनः",
+          "artha_hi": "कटु विपाक वाले"
+        },
+        {
+          "pada": "वातलाः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "कफपित्तघ्नबद्धमूत्रमला",
+          "artha_hi": "कफ-पित्तघ्न, मूत्र-मल को बाँधने वाले"
+        },
+        {
+          "pada": "हिमाः",
+          "artha_hi": "हिम/शीतल"
+        },
+        {
+          "pada": "ऋते मुद्गमसूराभ्याम्",
+          "artha_hi": "मुद्ग और मसूर के बिना"
+        },
+        {
+          "pada": "आध्मानकारिणः",
+          "artha_hi": "आध्मान करने वाले"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.033",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "मुद्ग के गुण",
+      "sanskrit": "मुद्गो रूक्षो लघुर्ग्राही कफपित्तहरो हिमः ।\nस्वादुरल्पानिलो नेत्र्यो ज्वरघ्नो वनजस्तथा ॥३३॥",
+      "anuvad_hi": "मुद्ग रूक्ष, लघु और ग्राही बताया गया है तथा कफ-पित्त को हटाने वाला और हिम कहा गया है।\nवह स्वादु, अल्पानिल, नेत्र्य और ज्वरघ्न भी कहा गया है और वनज भी इसी प्रकार बताया गया है।\nशिम्बीधान्यों में मुद्ग का यह गुण-चित्र विशेष है; इसके भेदों का वर्ण-क्रम अगले श्लोक में आता है।",
+      "shabdartha": [
+        {
+          "pada": "मुद्गः",
+          "artha_hi": "मुद्ग (मूँग)"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "ग्राही",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "कफपित्तहरः",
+          "artha_hi": "कफ और पित्त को हटाने वाला"
+        },
+        {
+          "pada": "हिमः",
+          "artha_hi": "हिम/शीतल"
+        },
+        {
+          "pada": "स्वादुः",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "अल्पानिलः",
+          "artha_hi": "अल्प वात वाला"
+        },
+        {
+          "pada": "नेत्र्यः",
+          "artha_hi": "नेत्र्य"
+        },
+        {
+          "pada": "ज्वरघ्नः",
+          "artha_hi": "ज्वरघ्न"
+        },
+        {
+          "pada": "वनजः तथा",
+          "artha_hi": "और वनज (जंगली)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.034",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "मुद्ग के वर्ण-भेद",
+      "sanskrit": "मुद्गो बहुविधः श्यामो हरितः पीतकस्तथा ।\nश्वेतो रक्तश्च तेषान्तु पूर्वपूर्वो लघुः स्मृतः ॥३४॥",
+      "anuvad_hi": "मुद्ग बहुविध बताया गया है — श्याम, हरित, पीतक, श्वेत और रक्त।\nउनमें पूर्व-पूर्व (क्रमशः पहले कहे गए) लघु स्मरण किए गए हैं — अर्थात् श्याम सबसे लघु और अंत की ओर बढ़ते हुए गुरुता का क्रम है।\nयह वर्ण-क्रम केवल लघुता के क्रम के लिए कहा गया है; गुण-श्रेष्ठता का निर्णय अगले श्लोक में है।",
+      "shabdartha": [
+        {
+          "pada": "बहुविधः",
+          "artha_hi": "बहुविध"
+        },
+        {
+          "pada": "श्यामः",
+          "artha_hi": "श्याम"
+        },
+        {
+          "pada": "हरितः",
+          "artha_hi": "हरित"
+        },
+        {
+          "pada": "पीतकः",
+          "artha_hi": "पीतक"
+        },
+        {
+          "pada": "श्वेतः",
+          "artha_hi": "श्वेत"
+        },
+        {
+          "pada": "रक्तः",
+          "artha_hi": "रक्त"
+        },
+        {
+          "pada": "पूर्वपूर्वः लघुः स्मृतः",
+          "artha_hi": "पूर्व-पूर्व लघु स्मरण किया गया"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.035",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "मुद्गों में हरित श्रेष्ठ",
+      "sanskrit": "सुश्रुतेन पुनः प्रोक्तो हरितः प्रवरो गुणैः ।\nचरकादिभिरप्युक्त एष एव गुणाधिकः ॥३५॥",
+      "anuvad_hi": "श्लोक में कहा गया है कि सुश्रुत ने हरित मुद्ग को गुणों में प्रवर (श्रेष्ठ) फिर से कहा है।\nचरक आदि ने भी यही कहा है कि वह गुणों में अधिक है।\nअर्थात् वर्ण-क्रम (३४) की लघुता-श्रेणी से अलग यह गुण-श्रेष्ठता का कथन है, जो दो आचार्यों के मत के रूप में दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "सुश्रुतेन पुनः प्रोक्तः",
+          "artha_hi": "सुश्रुत ने फिर कहा"
+        },
+        {
+          "pada": "हरितः प्रवरः गुणैः",
+          "artha_hi": "हरित गुणों में प्रवर"
+        },
+        {
+          "pada": "चरकादिभिः अप्युक्तः",
+          "artha_hi": "चरक आदि ने भी कहा"
+        },
+        {
+          "pada": "गुणाधिकः",
+          "artha_hi": "गुणों में अधिक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.036",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "माष के गुण",
+      "sanskrit": "माषो गुरुः स्वादुपाकः स्निग्धो रुच्योऽनिलापहः ।\nस्रंसनस्तर्पणो बल्यः शुक्रलो बृंहणः परः ॥३६॥",
+      "anuvad_hi": "माष गुरु और स्वादुपाक बताया गया है तथा स्निग्ध, रुच्य और वात को हटाने वाला कहा गया है।\nवह स्रंसन, तर्पण, बल्य और शुक्रल बताया गया है तथा परम बृंहण कहा गया है।\nयह मुद्ग (३३) के विपरीत गुरु-बृंहण चित्र है; इसके विशिष्ट कर्म अगले श्लोक में आते हैं।",
+      "shabdartha": [
+        {
+          "pada": "माषः",
+          "artha_hi": "माष (उड़द)"
+        },
+        {
+          "pada": "गुरुः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "स्वादुपाकः",
+          "artha_hi": "स्वादु विपाक वाला"
+        },
+        {
+          "pada": "स्निग्धः",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "रुच्यः",
+          "artha_hi": "रुच्य"
+        },
+        {
+          "pada": "अनिलापहः",
+          "artha_hi": "वात को हटाने वाला"
+        },
+        {
+          "pada": "स्रंसनः",
+          "artha_hi": "स्रंसन (सरकाने वाला)"
+        },
+        {
+          "pada": "तर्पणः",
+          "artha_hi": "तर्पण"
+        },
+        {
+          "pada": "बल्यः",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "शुक्रलः",
+          "artha_hi": "शुक्रल"
+        },
+        {
+          "pada": "बृंहणः परः",
+          "artha_hi": "परम बृंहण"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.037",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "माष के कर्म",
+      "sanskrit": "भिन्नमूत्रमलः स्तन्यो मेदःपित्तकफप्रदः ।\nगुदकीलार्दितश्वासपक्तिशूलानि नाशयेत् ॥३७॥",
+      "anuvad_hi": "माष मूत्र और मल को भेदने वाला तथा स्तन्य बताया गया है।\nवह मेद, पित्त और कफ देने वाला भी कहा गया है — अर्थात् लाभ और दोष दोनों इसी श्लोक में दर्ज हैं।\nवह गुदकील, अर्दित, श्वास, पक्ति और शूल का नाश करता है, यह श्लोक का कर्म-कथन है, प्रयोग-विधि नहीं।",
+      "shabdartha": [
+        {
+          "pada": "भिन्नमूत्रमलः",
+          "artha_hi": "मूत्र और मल को भेदने/निकालने वाला"
+        },
+        {
+          "pada": "स्तन्यः",
+          "artha_hi": "स्तन्य"
+        },
+        {
+          "pada": "मेदःपित्तकफप्रदः",
+          "artha_hi": "मेद, पित्त और कफ देने वाला"
+        },
+        {
+          "pada": "गुदकीलार्दितश्वासपक्तिशूलानि नाशयेत्",
+          "artha_hi": "गुदकील, अर्दित, श्वास, पक्ति और शूल का नाश करे"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.038",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "कफ-पित्तकर द्रव्य-समूह",
+      "sanskrit": "कफपित्तकरा माषाः कफपित्तकरं दधि ।\nकफपित्तकरा मत्स्या वृन्ताकं कफपित्तकृत् ॥३८॥",
+      "anuvad_hi": "श्लोक में माष और दधि को कफ-पित्तकर कहा गया है।\nमत्स्य भी कफ-पित्तकर कहे गए हैं और वृन्ताक (बैंगन) कफ-पित्त करने वाला कहा गया है।\nयह समूह-कथन है; माष के व्यक्तिगत गुणों (३६–३७) के साथ इसे पढ़ने पर कफ-पित्त बढ़ाने का दोष स्पष्ट होता है।",
+      "shabdartha": [
+        {
+          "pada": "कफपित्तकराः माषाः",
+          "artha_hi": "माष कफ-पित्तकर"
+        },
+        {
+          "pada": "कफपित्तकरम् दधि",
+          "artha_hi": "दधि कफ-पित्तकर"
+        },
+        {
+          "pada": "कफपित्तकराः मत्स्याः",
+          "artha_hi": "मत्स्य कफ-पित्तकर"
+        },
+        {
+          "pada": "वृन्ताकम् कफपित्तकृत्",
+          "artha_hi": "वृन्ताक (बैंगन) कफ-पित्त करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.039",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "राजमाष के नाम और गुण",
+      "sanskrit": "राजमाषो महामाषश्चपलश्चबलः स्मृतः ।\nराजमाषो गुरुः स्वादुस्तुवरस्तर्पणः सरः ।\nरूक्षो वातकरो रुच्यः स्तन्यो भूरिबलप्रदः ॥३९॥",
+      "anuvad_hi": "राजमाष के नाम महामाष, चपल और चबल कहे गए हैं — अंतिम दो नाम श्लोक में संयुक्त पद के रूप में आए हैं।\nराजमाष गुरु, स्वादु, तुवर, तर्पण और सर बताया गया है तथा रूक्ष और वातकर भी कहा गया है।\nवह रुच्य, स्तन्य और बहुत बल देने वाला भी कहा गया है; अर्थात् बलकारी होते हुए वातकरता भी दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "राजमाषः",
+          "artha_hi": "राजमाष"
+        },
+        {
+          "pada": "महामाषः",
+          "artha_hi": "महामाष"
+        },
+        {
+          "pada": "चपलः",
+          "artha_hi": "चपल"
+        },
+        {
+          "pada": "चबलः",
+          "artha_hi": "चबल (स्रोत-संयुक्त पद में)"
+        },
+        {
+          "pada": "गुरुः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "स्वादुः",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "तुवरः",
+          "artha_hi": "तुवर/कषाय"
+        },
+        {
+          "pada": "तर्पणः",
+          "artha_hi": "तर्पण"
+        },
+        {
+          "pada": "सरः",
+          "artha_hi": "सर"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "वातकरः",
+          "artha_hi": "वातकर"
+        },
+        {
+          "pada": "रुच्यः",
+          "artha_hi": "रुच्य"
+        },
+        {
+          "pada": "स्तन्यः",
+          "artha_hi": "स्तन्य"
+        },
+        {
+          "pada": "भूरिबलप्रदः",
+          "artha_hi": "बहुत बल देने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ३९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.040",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "राजमाष के वर्ण-भेद",
+      "sanskrit": "श्वेतो रक्तस्तथा कृष्णस्त्रिविधः स प्रकीर्तितः ।\nयो महांस्तेषु भवति स एवोक्तो गुणाधिकः ॥४०॥",
+      "anuvad_hi": "राजमाष श्वेत, रक्त और कृष्ण — त्रिविध — कीर्तित कहा गया है।\nउनमें जो बड़ा है, वही गुणाधिक कहा गया है — अर्थात् आकार से गुण-श्रेणी तय की गई है।\nयहाँ वर्ण से नहीं, आकार से श्रेष्ठता का कथन है; मुद्ग (३४–३५) के वर्ण-क्रम से यह भिन्न आधार है।",
+      "shabdartha": [
+        {
+          "pada": "श्वेतः",
+          "artha_hi": "श्वेत"
+        },
+        {
+          "pada": "रक्तः",
+          "artha_hi": "रक्त"
+        },
+        {
+          "pada": "कृष्णः",
+          "artha_hi": "कृष्ण"
+        },
+        {
+          "pada": "त्रिविधः प्रकीर्तितः",
+          "artha_hi": "त्रिविध कीर्तित"
+        },
+        {
+          "pada": "महान्",
+          "artha_hi": "बड़ा"
+        },
+        {
+          "pada": "गुणाधिकः उक्तः",
+          "artha_hi": "गुणाधिक कहा गया"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.041",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "निष्पाव के नाम और गुण",
+      "sanskrit": "निष्पावो राजशिम्बिः स्याद्वल्लकः श्वेतशिम्बिकः ।\nनिष्पावो मधुरो रूक्षो विपाकेऽम्लो गुरुः सरः ।\nकषायः स्तन्यपित्तास्रमूत्रवातविबन्धकृत् ।\nविदाह्युष्णो विषश्लेष्मशोथहृच्छुक्रनाशनः ॥४१॥",
+      "anuvad_hi": "निष्पाव के नाम राजशिम्बि, वल्लक और श्वेतशिम्बिक कहे गए हैं।\nवह मधुर, रूक्ष, विपाक में अम्ल, गुरु, सर और कषाय बताया गया है तथा स्तन्य, पित्त, अस्र, मूत्र और वात का विबन्ध करने वाला कहा गया है।\nवह विदाही-उष्ण है तथा विष, श्लेष्मा, शोथ और हृदय-रोग को हटाता है, किन्तु शुक्र का नाश भी करता है — लाभ-दोष दोनों दर्ज हैं।",
+      "shabdartha": [
+        {
+          "pada": "निष्पावः",
+          "artha_hi": "निष्पाव"
+        },
+        {
+          "pada": "राजशिम्बिः",
+          "artha_hi": "राजशिम्बि"
+        },
+        {
+          "pada": "वल्लकः",
+          "artha_hi": "वल्लक"
+        },
+        {
+          "pada": "श्वेतशिम्बिकः",
+          "artha_hi": "श्वेतशिम्बिक"
+        },
+        {
+          "pada": "मधुरः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "विपाके अम्लः",
+          "artha_hi": "विपाक में अम्ल"
+        },
+        {
+          "pada": "गुरुः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "सरः",
+          "artha_hi": "सर"
+        },
+        {
+          "pada": "कषायः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "स्तन्यपित्तास्रमूत्रवातविबन्धकृत्",
+          "artha_hi": "स्तन्य, पित्त, अस्र, मूत्र और वात का विबन्ध करने वाला"
+        },
+        {
+          "pada": "विदाह्युष्णः",
+          "artha_hi": "विदाही और उष्ण"
+        },
+        {
+          "pada": "विषश्लेष्मशोथहृच्छुक्रनाशनः",
+          "artha_hi": "विष, श्लेष्मा, शोथ और हृदय-रोग को हटाने वाला तथा शुक्र का नाश करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४१",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.042",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "वनमुद्ग (मकुष्ठ) के गुण",
+      "sanskrit": "मकुष्ठो वनमुद्गः स्यान्मकुष्ठकमुकुष्ठकौ ।\nमकुष्ठो वातलो ग्राही कफपित्तहरो लघुः ।\nवह्निजिन्मधुरः पाके कृमिकृज्ज्वरनाशनः ॥४२॥",
+      "anuvad_hi": "मकुष्ठ को वनमुद्ग कहा गया है और मकुष्ठक तथा मुकुष्ठक भी इसके नाम कहे गए हैं।\nवह वातल, ग्राही, कफ-पित्तहर और लघु बताया गया है तथा अग्नि को जीतने वाला और पाक में मधुर कहा गया है।\nवह कृमि करने वाला भी कहा गया है और ज्वर का नाश करने वाला भी — दोष-भाव यहीं दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "मकुष्ठः",
+          "artha_hi": "मकुष्ठ"
+        },
+        {
+          "pada": "वनमुद्गः",
+          "artha_hi": "वनमुद्ग (जंगली मूँग)"
+        },
+        {
+          "pada": "मकुष्ठकमुकुष्ठकौ",
+          "artha_hi": "मकुष्ठक और मुकुष्ठक"
+        },
+        {
+          "pada": "वातलः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "ग्राही",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "कफपित्तहरः",
+          "artha_hi": "कफ-पित्तहर"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "वह्निजित्",
+          "artha_hi": "अग्नि को जीतने वाला"
+        },
+        {
+          "pada": "मधुरः पाके",
+          "artha_hi": "पाक में मधुर"
+        },
+        {
+          "pada": "कृमिकृत्",
+          "artha_hi": "कृमि करने वाला"
+        },
+        {
+          "pada": "ज्वरनाशनः",
+          "artha_hi": "ज्वरनाशक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.043",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "मसूर के नाम और गुण",
+      "sanskrit": "मङ्गल्यको मसूरः स्यान्मङ्गल्या च मसूरिका ।\nमसूरो मधुरः पाके संग्राही शीतलो लघुः ।\nकफपित्तास्रजिद्रूक्षो वातलो ज्वरनाशनः ॥४३॥",
+      "anuvad_hi": "मसूर के नाम मङ्गल्यको, मङ्गल्या और मसूरिका कहे गए हैं।\nमसूर पाक में मधुर, संग्राही, शीतल और लघु बताया गया है तथा कफ-पित्त-अस्र को जीतने वाला कहा गया है।\nवह रूक्ष और वातल भी कहा गया है और ज्वर का नाश करने वाला भी बताया गया है।",
+      "shabdartha": [
+        {
+          "pada": "मङ्गल्यको मसूरः",
+          "artha_hi": "मङ्गल्यको मसूर"
+        },
+        {
+          "pada": "मङ्गल्या",
+          "artha_hi": "मङ्गल्या"
+        },
+        {
+          "pada": "मसूरिका",
+          "artha_hi": "मसूरिका"
+        },
+        {
+          "pada": "मधुरः पाके",
+          "artha_hi": "पाक में मधुर"
+        },
+        {
+          "pada": "संग्राही",
+          "artha_hi": "संग्राही"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "कफपित्तास्रजित्",
+          "artha_hi": "कफ, पित्त और अस्र को जीतने वाला"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "वातलः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "ज्वरनाशनः",
+          "artha_hi": "ज्वरनाशक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.044",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "आढकी के नाम और गुण",
+      "sanskrit": "आढकी तुवरी चापि सा प्रोक्ता शणपुष्पिका ।\nआढकी तुवरा रूक्षा मधुरा शीतला लघुः ।\nग्राहिणी वातजननी वर्ण्या पित्तकफास्रजित् ॥४४॥",
+      "anuvad_hi": "आढकी को तुवरी और शणपुष्पिका भी कहा गया है।\nआढकी तुवरा, रूक्षा, मधुरा, शीतला और लघु बताई गई है तथा ग्राहिणी और वात उत्पन्न करने वाली कही गई है।\nवह वर्ण्या बताई गई है और पित्त-कफ-अस्र को जीतने वाली भी कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "आढकी",
+          "artha_hi": "आढकी (अरहर)"
+        },
+        {
+          "pada": "तुवरी",
+          "artha_hi": "तुवरी"
+        },
+        {
+          "pada": "शणपुष्पिका",
+          "artha_hi": "शणपुष्पिका"
+        },
+        {
+          "pada": "तुवरा",
+          "artha_hi": "तुवरा/कषाय"
+        },
+        {
+          "pada": "रूक्षा",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "मधुरा",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "शीतला",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "ग्राहिणी",
+          "artha_hi": "ग्राहिणी"
+        },
+        {
+          "pada": "वातजननी",
+          "artha_hi": "वात उत्पन्न करने वाली"
+        },
+        {
+          "pada": "वर्ण्या",
+          "artha_hi": "वर्ण्या"
+        },
+        {
+          "pada": "पित्तकफास्रजित्",
+          "artha_hi": "पित्त, कफ और अस्र को जीतने वाली"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.045",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "चणक के नाम और गुण",
+      "sanskrit": "चणको हरिमन्थः स्यात्सकलप्रिय इत्यपि ।\nचणकः शीतलो रूक्षः पित्तरक्तकफापहः ।\nलघुः कषायो विष्टम्भी वातलो ज्वरनाशनः ॥४५॥",
+      "anuvad_hi": "चणक को हरिमन्थ और सकलप्रिय भी कहा गया है।\nचणक शीतल, रूक्ष, पित्त-रक्त-कफ को हटाने वाला, लघु और कषाय बताया गया है।\nवह विष्टम्भी और वातल भी कहा गया है तथा ज्वर का नाश करने वाला भी बताया गया है।",
+      "shabdartha": [
+        {
+          "pada": "चणकः",
+          "artha_hi": "चणक (चना)"
+        },
+        {
+          "pada": "हरिमन्थः",
+          "artha_hi": "हरिमन्थ"
+        },
+        {
+          "pada": "सकलप्रियः",
+          "artha_hi": "सकलप्रिय"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "पित्तरक्तकफापहः",
+          "artha_hi": "पित्त, रक्त और कफ को हटाने वाला"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "कषायः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "विष्टम्भी",
+          "artha_hi": "विष्टम्भी"
+        },
+        {
+          "pada": "वातलः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "ज्वरनाशनः",
+          "artha_hi": "ज्वरनाशक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.046",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "चणक: भूनने के प्रकार",
+      "sanskrit": "स चाङ्गारेण सम्भृष्टस्तैलभृष्टश्च तद्गुणः ।\nआर्द्रभृष्टो बलकरो रोचनश्च प्रकीर्तितः ॥४६॥",
+      "anuvad_hi": "श्लोक में कहा गया है कि चणक अंगार से भूना हो या तेल में भूना हो, वह उसी गुण वाला होता है।\nआर्द्रभृष्ट चणक बलकर और रोचन कीर्तित कहा गया है — अर्थात् भूनने की विधि से गुण-भेद दर्ज है।\nयह विधि-भेद का कथन है; मात्रा या ताप का विवरण श्लोक में नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "अङ्गारेण सम्भृष्टः",
+          "artha_hi": "अंगार (कोयला/अग्नि) से भूना हुआ"
+        },
+        {
+          "pada": "तैलभृष्टः",
+          "artha_hi": "तेल में भूना हुआ"
+        },
+        {
+          "pada": "तद्गुणः",
+          "artha_hi": "वही गुण वाला"
+        },
+        {
+          "pada": "आर्द्रभृष्टः",
+          "artha_hi": "आर्द्र (गीला) भूना हुआ"
+        },
+        {
+          "pada": "बलकरः",
+          "artha_hi": "बलकर"
+        },
+        {
+          "pada": "रोचनः प्रकीर्तितः",
+          "artha_hi": "रोचन कीर्तित"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.047",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "चणक: शुष्कभृष्ट, स्विन्न, सूप",
+      "sanskrit": "शुष्कभृष्टोऽतिरूक्षश्च वातकुष्ठप्रकोपणः ।\nस्विन्नः पित्तकफो हन्यात् सूपः क्षोभकरो मतः ॥४७॥",
+      "anuvad_hi": "शुष्कभृष्ट चणक अत्यन्त रूक्ष बताया गया है और वात तथा कुष्ठ को प्रकुपित करने वाला कहा गया है।\nस्विन्न चणक पित्त-कफ का हनन करता है, यह कहा गया है, और सूप क्षोभकर माना गया है।\nअर्थात् एक ही द्रव्य के भिन्न संस्कारों (भूनना, उबालना, सूप बनाना) के गुण अलग-अलग दर्ज हैं।",
+      "shabdartha": [
+        {
+          "pada": "शुष्कभृष्टः",
+          "artha_hi": "शुष्क भूना हुआ"
+        },
+        {
+          "pada": "अतिरूक्षः",
+          "artha_hi": "अत्यन्त रूक्ष"
+        },
+        {
+          "pada": "वातकुष्ठप्रकोपणः",
+          "artha_hi": "वात और कुष्ठ को प्रकुपित करने वाला"
+        },
+        {
+          "pada": "स्विन्नः",
+          "artha_hi": "स्विन्न (उबला/पका हुआ)"
+        },
+        {
+          "pada": "पित्तकफः हन्यात्",
+          "artha_hi": "पित्त-कफ का हनन करे"
+        },
+        {
+          "pada": "सूपः",
+          "artha_hi": "सूप"
+        },
+        {
+          "pada": "क्षोभकरः मतः",
+          "artha_hi": "क्षोभकर माना गया"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.048",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "आर्द्र चणक के गुण",
+      "sanskrit": "आर्द्रोऽतिकोमलो रुच्यः पित्तशुक्रहरो हिमः ।\nकषायो वातलो ग्राही कफपित्तहरो लघुः ॥४८॥",
+      "anuvad_hi": "आर्द्र चणक अतिकोمل बताया गया है और रुच्य कहा गया है।\nवह पित्त और शुक्र को हटाने वाला, हिम, कषाय और वातल बताया गया है तथा ग्राही, कफ-पित्तहर और लघु भी कहा गया है।\nयह आर्द्र चणक का अलग गुण-चित्र है; शुष्क और भृष्ट चणक (४५–४७) से भिन्न।",
+      "shabdartha": [
+        {
+          "pada": "आर्द्रः",
+          "artha_hi": "आर्द्र (हरा/गीला)"
+        },
+        {
+          "pada": "अतिकोमलः",
+          "artha_hi": "अतिकोमल"
+        },
+        {
+          "pada": "रुच्यः",
+          "artha_hi": "रुच्य"
+        },
+        {
+          "pada": "पित्तशुक्रहरः",
+          "artha_hi": "पित्त और शुक्र को हटाने वाला"
+        },
+        {
+          "pada": "हिमः",
+          "artha_hi": "हिम/शीतल"
+        },
+        {
+          "pada": "कषायः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "वातलः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "ग्राही",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "कफपित्तहरः",
+          "artha_hi": "कफ-पित्तहर"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.049",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "कलाय के नाम और गुण",
+      "sanskrit": "कलायो वर्त्तुलः प्रोक्तः सतीनश्च हरेणुकः ।\nकलायो मधुरः स्वादुः पाके रूक्षश्च शीतलः ॥४९॥",
+      "anuvad_hi": "कलाय को वर्त्तुल (गोल) कहा गया है और सतीन तथा हरेणुक भी इसके नाम कहे गए हैं।\nकलाय मधुर और स्वादु बताया गया है तथा पाक में रूक्ष और शीतल कहा गया है।\nयह संक्षिप्त गुण-कथन है; कर्म का विस्तार इस श्लोक में नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "कलायः",
+          "artha_hi": "कलाय (मटर)"
+        },
+        {
+          "pada": "वर्त्तुलः प्रोक्तः",
+          "artha_hi": "गोल कहा गया"
+        },
+        {
+          "pada": "सतीनः",
+          "artha_hi": "सतीन"
+        },
+        {
+          "pada": "हरेणुकः",
+          "artha_hi": "हरेणुक"
+        },
+        {
+          "pada": "मधुरः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "स्वादुः",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "पाके रूक्षः",
+          "artha_hi": "पाक में रूक्ष"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ४९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.050",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "त्रिपुट के गुण और दोष",
+      "sanskrit": "त्रिपुटः खण्डिकोऽपि स्यात्कथ्यन्ते तद्गुणा अथ ।\nत्रिपुटो मधुरस्तिक्तस्तुवरो रूक्षणो भृशम् ।\nकफपित्तहरो रुच्यो ग्राहकः शीतलस्तथा ।\nकिन्तु खञ्जत्वपङ्गुत्वकारी वातातिकोपनः ॥५०॥",
+      "anuvad_hi": "त्रिपुट को खण्डिक भी कहा गया है और उसके गुण अब कहे जाते हैं, यह श्लोक कहता है।\nत्रिपुट मधुर, तिक्त और तुवर, बहुत रूक्षण करने वाला, कफ-पित्तहर, रुच्य, ग्राही और शीतल बताया गया है।\nकिन्तु वह खञ्जता और पङ्गुता करने वाला तथा वात का अति कोप करने वाला भी कहा गया है — दोष-भाव निर्णायक है।",
+      "shabdartha": [
+        {
+          "pada": "त्रिपुटः",
+          "artha_hi": "त्रिपुट"
+        },
+        {
+          "pada": "खण्डिकः",
+          "artha_hi": "खण्डिक"
+        },
+        {
+          "pada": "मधुरः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "तिक्तः",
+          "artha_hi": "तिक्त"
+        },
+        {
+          "pada": "तुवरः",
+          "artha_hi": "तुवर/कषाय"
+        },
+        {
+          "pada": "रूक्षणः भृशम्",
+          "artha_hi": "बहुत रूक्षण करने वाला"
+        },
+        {
+          "pada": "कफपित्तहरः",
+          "artha_hi": "कफ-पित्तहर"
+        },
+        {
+          "pada": "रुच्यः",
+          "artha_hi": "रुच्य"
+        },
+        {
+          "pada": "ग्राहकः",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "खञ्जत्वपङ्गुत्वकारी",
+          "artha_hi": "खञ्जता और पङ्गुता करने वाला"
+        },
+        {
+          "pada": "वातातिकोपनः",
+          "artha_hi": "वात का अति कोप करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.051",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "कुलत्थ के गुण — प्रथम भाग",
+      "sanskrit": "कुलत्थिका कुलत्थश्च कथ्यन्ते तद्गुणा अथ ।\nकुलत्थः कटुकः पाके कषायः पित्तरक्तकृत् ।\nलघुर्विदाही वीर्योष्णः श्वासकासकफानिलान् ॥५१॥",
+      "anuvad_hi": "कुलत्थिका और कुलत्थ कहकर उसके गुण कहे जा रहे हैं, यह श्लोक कहता है।\nकुलत्थ पाक में कटु और कषाय बताया गया है तथा पित्त और रक्त करने वाला कहा गया है।\nवह लघु, विदाही, वीर्य में उष्ण बताया गया है; निम्नलिखित कर्म-कथन आगे आता है।",
+      "shabdartha": [
+        {
+          "pada": "कुलत्थिका",
+          "artha_hi": "कुलत्थिका"
+        },
+        {
+          "pada": "कुलत्थः",
+          "artha_hi": "कुलत्थ (कुलथी)"
+        },
+        {
+          "pada": "कटुकः पाके",
+          "artha_hi": "पाक में कटु"
+        },
+        {
+          "pada": "कषायः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "पित्तरक्तकृत्",
+          "artha_hi": "पित्त और रक्त करने वाला"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "विदाही",
+          "artha_hi": "विदाही"
+        },
+        {
+          "pada": "वीर्योष्णः",
+          "artha_hi": "वीर्य में उष्ण"
+        },
+        {
+          "pada": "श्वासकासकफानिलान्",
+          "artha_hi": "श्वास, कास, कफ और वात को"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५१",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.052",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "कुलत्थ के कर्म",
+      "sanskrit": "हन्ति हिक्काऽश्मरीशुक्रदाहानाहान्सपीनसान् ।\nस्वेदसंग्राहको मेदोज्वरक्रिमिहरः परः ॥५२॥",
+      "anuvad_hi": "कुलत्थ हिक्का, अश्मरी, शुक्र-दोष, दाह, आनाह और पीनस का हनन करता है — यह संयुक्त पद श्लोक में इसी क्रम में आया है।\nवह स्वेद का संग्रह करने वाला बताया गया है।\nमेद, ज्वर और कृमि को हरने में वह परम कहा गया है; अर्थात् कर्म-विस्तार दो श्लोकों (५१–५२) में पूर्ण होता है।",
+      "shabdartha": [
+        {
+          "pada": "हन्ति",
+          "artha_hi": "हन्ता है/नाश करता है"
+        },
+        {
+          "pada": "हिक्काऽश्मरीशुक्रदाहानाहान्सपीनसान्",
+          "artha_hi": "हिक्का, अश्मरी, शुक्र-दोष, दाह, आनाह और पीनस सहित (संयुक्त पद)"
+        },
+        {
+          "pada": "स्वेदसंग्राहकः",
+          "artha_hi": "स्वेद का संग्रह करने वाला"
+        },
+        {
+          "pada": "मेदोज्वरक्रिमिहरः परः",
+          "artha_hi": "मेद, ज्वर और कृमि को हरने में परम"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.053",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "तिल के भेद, रस और विपाक",
+      "sanskrit": "तिलः कृष्णः सितो रक्तः सवर्ण्योऽल्पतिलः स्मृतः ।\nतिलो रसे कटुस्तिक्तो मधुरस्तुवरो गुरुः ।\nविपाके कटुकः स्वादुः स्निग्धोष्णः कफपित्तनुत् ॥५३॥",
+      "anuvad_hi": "तिल के भेद कृष्ण, श्वेत और रक्त कहे गए हैं तथा सवर्ण्य और अल्पतिल भी स्मरण किए गए हैं।\nतिल रस में कटु, तिक्त, मधुर और तुवर, गुरु बताया गया है तथा विपाक में कटु और स्वादु कहा गया है।\nवह स्निग्ध-उष्ण और कफ-पित्त को हटाने वाला भी कहा गया है; रस-बहुलता और विपाक का भेद इसी श्लोक में दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "तिलः",
+          "artha_hi": "तिल"
+        },
+        {
+          "pada": "कृष्णः",
+          "artha_hi": "कृष्ण"
+        },
+        {
+          "pada": "सितः",
+          "artha_hi": "सित/श्वेत"
+        },
+        {
+          "pada": "रक्तः",
+          "artha_hi": "रक्त"
+        },
+        {
+          "pada": "सवर्ण्यः",
+          "artha_hi": "सवर्ण्य"
+        },
+        {
+          "pada": "अल्पतिलः स्मृतः",
+          "artha_hi": "अल्पतिल स्मरण किया गया"
+        },
+        {
+          "pada": "रसे कटुस्तिक्तः",
+          "artha_hi": "रस में कटु, तिक्त"
+        },
+        {
+          "pada": "मधुरस्तुवरः गुरुः",
+          "artha_hi": "मधुर, तुवर, गुरु"
+        },
+        {
+          "pada": "विपाके कटुकः स्वादुः",
+          "artha_hi": "विपाक में कटु और स्वादु"
+        },
+        {
+          "pada": "स्निग्धोष्णः कफपित्तनुत्",
+          "artha_hi": "स्निग्ध-उष्ण, कफ-पित्त को हटाने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.054",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "तिल के कर्म",
+      "sanskrit": "बल्यः केश्यो हिमस्पर्शस्त्वच्यः स्तन्यो व्रणे हितः ।\nदन्त्योऽल्पमूत्रकृद् ग्राही वातघ्नोऽग्निमतिप्रदः ॥५४॥",
+      "anuvad_hi": "तिल बल्य और केश्य बताया गया है तथा हिमस्पर्श, त्वच्य, स्तन्य और व्रणों में हित कहा गया है।\nवह दन्त्य, अल्प मूत्र करने वाला, ग्राही और वातघ्न बताया गया है तथा अग्नि और मति देने वाला कहा गया है।\nयह कर्म-सूची है; मात्रा, तेल-संस्कार या प्रयोग-विधि श्लोक में नहीं दी गई है।",
+      "shabdartha": [
+        {
+          "pada": "बल्यः",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "केश्यः",
+          "artha_hi": "केश्य (केशों के लिए हित)"
+        },
+        {
+          "pada": "हिमस्पर्शः",
+          "artha_hi": "हिमस्पर्श (छूने में शीतल)"
+        },
+        {
+          "pada": "त्वच्यः",
+          "artha_hi": "त्वच्य"
+        },
+        {
+          "pada": "स्तन्यः",
+          "artha_hi": "स्तन्य"
+        },
+        {
+          "pada": "व्रणे हितः",
+          "artha_hi": "व्रण में हित"
+        },
+        {
+          "pada": "दन्त्यः",
+          "artha_hi": "दन्त्य"
+        },
+        {
+          "pada": "अल्पमूत्रकृत्",
+          "artha_hi": "अल्प मूत्र करने वाला"
+        },
+        {
+          "pada": "ग्राही",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "वातघ्नः",
+          "artha_hi": "वातघ्न"
+        },
+        {
+          "pada": "अग्निमतिप्रदः",
+          "artha_hi": "अग्नि और मति देने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.055",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "तिलों में कृष्ण श्रेष्ठ",
+      "sanskrit": "कृष्णः श्रेष्ठतमस्तेषु शुक्रलो मध्यमः सितः ।\nअन्ये हीनतरः प्रोक्तास्तज्ज्ञै रक्तादयस्तिलाः ॥५५॥",
+      "anuvad_hi": "तिलों में कृष्ण श्रेष्ठतम कहा गया है और शुक्रल बताया गया है।\nमध्यम श्वेत कहा गया है और रक्त आदि अन्य तिल हीनतर कहे गए हैं — यह क्रम तज्ज्ञों के मत के रूप में दर्ज है।\nअर्थात् वर्ण-क्रम से गुण-श्रेणी तय की गई है; कृष्ण > श्वेत > रक्तादि।",
+      "shabdartha": [
+        {
+          "pada": "कृष्णः श्रेष्ठतमः",
+          "artha_hi": "कृष्ण श्रेष्ठतम"
+        },
+        {
+          "pada": "शुक्रलः",
+          "artha_hi": "शुक्रल"
+        },
+        {
+          "pada": "मध्यमः सितः",
+          "artha_hi": "मध्यम श्वेत"
+        },
+        {
+          "pada": "अन्ये हीनतराः प्रोक्ताः",
+          "artha_hi": "अन्य हीनतर कहे गए"
+        },
+        {
+          "pada": "रक्तादयः तिलाः",
+          "artha_hi": "रक्त आदि तिल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.056",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "अतसी के नाम और गुण",
+      "sanskrit": "अतसी नीलपुष्पी च पार्वती स्यादुमा क्षुमा ।\nअतसी मधुरा तिक्ता स्निग्धा पाके कटुर्गुरुः ।\nउष्णा दृक्छुक्रवातघ्नी कफपित्तविनाशिनी ॥५६॥",
+      "anuvad_hi": "अतसी के नाम नीलपुष्पी, पार्वती, उमा और क्षुमा कहे गए हैं।\nअतसी मधुरा, तिक्ता और स्निग्धा बताई गई है तथा पाक में कटुः और गुरु कही गई है।\nवह उष्णा, दृग्-शुक्र-वातघ्नी और कफ-पित्तविनाशिनी भी कही गई है — अर्थात् रस, विपाक और कर्म तीनों दर्ज हैं।",
+      "shabdartha": [
+        {
+          "pada": "अतसी",
+          "artha_hi": "अतसी (अलसी)"
+        },
+        {
+          "pada": "नीलपुष्पी",
+          "artha_hi": "नीलपुष्पी"
+        },
+        {
+          "pada": "पार्वती",
+          "artha_hi": "पार्वती"
+        },
+        {
+          "pada": "उमा",
+          "artha_hi": "उमा"
+        },
+        {
+          "pada": "क्षुमा",
+          "artha_hi": "क्षुमा"
+        },
+        {
+          "pada": "मधुरा",
+          "artha_hi": "मधुरा"
+        },
+        {
+          "pada": "तिक्ता",
+          "artha_hi": "तिक्ता"
+        },
+        {
+          "pada": "स्निग्धा",
+          "artha_hi": "स्निग्धा"
+        },
+        {
+          "pada": "पाके कटुः गुरुः",
+          "artha_hi": "पाक में कटु, गुरु"
+        },
+        {
+          "pada": "उष्णा",
+          "artha_hi": "उष्ण"
+        },
+        {
+          "pada": "दृक्छुक्रवातघ्नी",
+          "artha_hi": "दृष्टि, शुक्र और वात का हनन करने वाली (दृक् = दृष्टि)"
+        },
+        {
+          "pada": "कफपित्तविनाशिनी",
+          "artha_hi": "कफ-पित्त का विनाश करने वाली"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.057",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "तुवरी के गुण",
+      "sanskrit": "तुवरी ग्राहिणी प्रोक्ता लघ्वी कफविषास्रजित् ।\nतीक्ष्णोष्णा वह्निदा कण्डूकुष्ठकोष्ठक्रिमिप्रणुत् ॥५७॥",
+      "anuvad_hi": "तुवरी ग्राहिणी कही गई है और लघु बताई गई है तथा कफ-विष-अस्र को जीतने वाली कही गई है।\nवह तीक्ष्ण-उष्ण और अग्नि देने वाली बताई गई है तथा कण्डू, कुष्ठ और कोष्ठ-कृमि को हटाने वाली कही गई है।\nयह संक्षिप्त परंतु पूर्ण गुण-कर्म कथन है; मात्रा या विधि श्लोक में नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "तुवरी",
+          "artha_hi": "तुवरी"
+        },
+        {
+          "pada": "ग्राहिणी प्रोक्ता",
+          "artha_hi": "ग्राहिणी कही गई"
+        },
+        {
+          "pada": "लघ्वी",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "कफविषास्रजित्",
+          "artha_hi": "कफ, विष और अस्र को जीतने वाली"
+        },
+        {
+          "pada": "तीक्ष्णोष्णा",
+          "artha_hi": "तीक्ष्ण-उष्ण"
+        },
+        {
+          "pada": "वह्निदा",
+          "artha_hi": "वह्नि (अग्नि) देने वाली"
+        },
+        {
+          "pada": "कण्डूकुष्ठकोष्ठक्रिमिप्रणुत्",
+          "artha_hi": "कण्डू, कुष्ठ, कोष्ठ-कृमि को हटाने वाली"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.058",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "सर्षप के नाम",
+      "sanskrit": "सर्षपः कटुकः स्नेहस्तुन्तुभश्च कदम्बकः ।\nगौरस्तु सर्षपः प्राज्ञैः सिद्धार्थ इति कथ्यते ॥५८॥",
+      "anuvad_hi": "सर्षप के नाम कटुक, स्नेह, तुन्तुभ और कदम्बक कहे गए हैं — ‘स्नेह’ यहाँ स्रोत-पद के रूप में रखा गया है।\nगौर सर्षप को प्राज्ञों द्वारा सिद्धार्थ कहा जाता है, यह श्लोक कहता है।\nनाम-सूची के बाद सर्षप के गुण अगले श्लोक में आते हैं; गौर-रक्त भेद की तुलना श्लोक ६० में है।",
+      "shabdartha": [
+        {
+          "pada": "सर्षपः",
+          "artha_hi": "सर्षप (सरसों)"
+        },
+        {
+          "pada": "कटुकः",
+          "artha_hi": "कटुक"
+        },
+        {
+          "pada": "स्नेहः",
+          "artha_hi": "स्नेह — स्रोत-पद (विस्तार श्लोक में नहीं)"
+        },
+        {
+          "pada": "तुन्तुभः",
+          "artha_hi": "तुन्तुभ"
+        },
+        {
+          "pada": "कदम्बकः",
+          "artha_hi": "कदम्बक"
+        },
+        {
+          "pada": "गौरः सर्षपः",
+          "artha_hi": "गौर सर्षप"
+        },
+        {
+          "pada": "सिद्धार्थः इति कथ्यते",
+          "artha_hi": "सिद्धार्थ कहा जाता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.059",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "सर्षप के गुण",
+      "sanskrit": "सर्षपस्तु रसे पाके कटुः स्निग्धः सतिक्तकः ।\nतीक्ष्णोष्णः कफवातघ्नो रक्तपित्ताग्निवर्धनः ॥५९॥",
+      "anuvad_hi": "सर्षप रस और पाक दोनों में कटु बताया गया है तथा स्निग्ध और तिक्त सहित कहा गया है।\nवह तीक्ष्ण-उष्ण और कफ-वातघ्न बताया गया है, किन्तु रक्त, पित्त और अग्नि बढ़ाने वाला भी कहा गया है।\nअर्थात् कफ-वात हरने के साथ रक्त-पित्त बढ़ाने का दोष-भाव भी इसी श्लोक में दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "रसे पाके कटुः",
+          "artha_hi": "रस और पाक में कटु"
+        },
+        {
+          "pada": "स्निग्धः",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "सतिक्तकः",
+          "artha_hi": "तिक्त सहित"
+        },
+        {
+          "pada": "तीक्ष्णोष्णः",
+          "artha_hi": "तीक्ष्ण-उष्ण"
+        },
+        {
+          "pada": "कफवातघ्नः",
+          "artha_hi": "कफ-वातघ्न"
+        },
+        {
+          "pada": "रक्तपित्ताग्निवर्धनः",
+          "artha_hi": "रक्त, पित्त और अग्नि बढ़ाने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ५९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.060",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "सर्षप के कर्म; गौर श्रेष्ठ",
+      "sanskrit": "रक्षोहरो जयेत्कण्डूं कुष्ठकोष्ठक्रिमिग्रहान् ।\nयथा रक्तस्तथा गौरः किन्तु गौरो वरो मतः ॥६०॥",
+      "anuvad_hi": "सर्षप रक्षोहर बताया गया है और वह कण्डू, कुष्ठ, कोष्ठ-कृमि तथा ग्रहों को जीतता है, यह कहा गया है।\nरक्त सर्षप जैसा है, वैसा ही गौर भी है, किन्तु गौर वर माना गया है — अर्थात् गुण समान, श्रेणी में गौर ऊपर।\nयह तुलना-कथन है; प्रयोग-विधि श्लोक में नहीं दी गई है।",
+      "shabdartha": [
+        {
+          "pada": "रक्षोहरः",
+          "artha_hi": "रक्षोहर (राक्षसों को हटाने वाला — स्रोत-पद)"
+        },
+        {
+          "pada": "जयेत् कण्डूम्",
+          "artha_hi": "कण्डू को जीते"
+        },
+        {
+          "pada": "कुष्ठकोष्ठक्रिमिग्रहान्",
+          "artha_hi": "कुष्ठ, कोष्ठ-कृमि और ग्रहों को"
+        },
+        {
+          "pada": "यथा रक्तः तथा गौरः",
+          "artha_hi": "जैसा रक्त, वैसा गौर"
+        },
+        {
+          "pada": "किन्तु गौरः वरः मतः",
+          "artha_hi": "किन्तु गौर वर माना गया"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.061",
+      "label": "61",
+      "kind": "verse",
+      "section_hi": "राजिका के नाम",
+      "sanskrit": "राजी तु राजिका तीक्ष्णगन्धा क्षुज्जनिकासुरी ।\nक्षवः क्षुताभिजनकः कृमिकृत्कृष्णसर्षपः ॥६१॥",
+      "anuvad_hi": "राजी को राजिका, तीक्ष्णगन्धा, क्षुज्जनिका और असुरी भी कहा गया है।\nक्षव को क्षुताभिजनक — छींक उत्पन्न करने वाला — कहा गया है तथा कृमिकृत् और कृष्णसर्षप भी इसके नाम कहे गए हैं।\nयह नाम-सूची है; गुण-कथन अगले श्लोक में आता है और कृष्णराजिका का विशेष उल्लेख भी वहीं है।",
+      "shabdartha": [
+        {
+          "pada": "राजी",
+          "artha_hi": "राजी"
+        },
+        {
+          "pada": "राजिका",
+          "artha_hi": "राजिका"
+        },
+        {
+          "pada": "तीक्ष्णगन्धा",
+          "artha_hi": "तीक्ष्ण गन्ध वाली"
+        },
+        {
+          "pada": "क्षुज्जनिका",
+          "artha_hi": "क्षुज्जनिका (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "असुरी",
+          "artha_hi": "असुरी"
+        },
+        {
+          "pada": "क्षवः",
+          "artha_hi": "क्षव"
+        },
+        {
+          "pada": "क्षुताभिजनकः",
+          "artha_hi": "क्षुत (छींक) को उत्पन्न करने वाला"
+        },
+        {
+          "pada": "कृमिकृत्",
+          "artha_hi": "कृमि करने वाला"
+        },
+        {
+          "pada": "कृष्णसर्षपः",
+          "artha_hi": "कृष्णसर्षप"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६१",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.062",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "राजिका के गुण",
+      "sanskrit": "राजिका कफपित्तघ्नी तीक्ष्णोष्णा रक्तपित्तकृत् ।\nकिञ्चिदूक्षाग्निदा कण्डूकुष्ठकोष्ठक्रिमीन्हरेत् ।\nअतितीक्ष्णा विशेषेण तद्वत्कृष्णापि राजिका ॥६२॥",
+      "anuvad_hi": "राजिका कफ-पित्तघ्न बताई गई है और तीक्ष्ण-उष्ण कही गई है, किन्तु रक्त-पित्त करने वाली भी कही गई है।\nवह कुछ रूक्षा और अग्नि देने वाली बताई गई है तथा कण्डू, कुष्ठ और कोष्ठ-कृमियों को हरती है।\nवह विशेष रूप से अतितीक्ष्ण कही गई है और उसी प्रकार कृष्णा राजिका भी बताई गई है।",
+      "shabdartha": [
+        {
+          "pada": "कफपित्तघ्नी",
+          "artha_hi": "कफ-पित्तघ्न"
+        },
+        {
+          "pada": "तीक्ष्णोष्णा",
+          "artha_hi": "तीक्ष्ण-उष्ण"
+        },
+        {
+          "pada": "रक्तपित्तकृत्",
+          "artha_hi": "रक्त-पित्त करने वाली"
+        },
+        {
+          "pada": "किञ्चिदूक्षा",
+          "artha_hi": "कुछ रूक्षा"
+        },
+        {
+          "pada": "अग्निदा",
+          "artha_hi": "अग्नि देने वाली"
+        },
+        {
+          "pada": "कण्डूकुष्ठकोष्ठक्रिमीन्हरेत्",
+          "artha_hi": "कण्डू, कुष्ठ और कोष्ठ-कृमियों को हरे"
+        },
+        {
+          "pada": "अतितीक्ष्णा विशेषेण",
+          "artha_hi": "विशेष रूप से अतितीक्ष्ण"
+        },
+        {
+          "pada": "तद्वत् कृष्णापि राजिका",
+          "artha_hi": "उसी प्रकार कृष्णा राजिका भी"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.063",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "क्षुद्रधान्य के नाम और गुण",
+      "sanskrit": "क्षुद्रधान्यं कुधान्यं च तृणधान्यमिति स्मृतम् ।\nक्षुद्रधान्यमनुष्णं स्यात्कषायं लघु लेखनम् ।\nमधुरं कटुकं पाके रूक्षं च क्लेदशोषकम् ।\nवातकृद् बद्धविट्कं च पित्तरक्तकफापहम् ॥६३॥",
+      "anuvad_hi": "क्षुद्रधान्य को कुधान्य और तृणधान्य भी स्मरण किया गया है।\nक्षुद्रधान्य अनुष्ण, कषाय, लघु और लेखन बताया गया है तथा मधुर और पाक में कटु कहा गया है।\nवह रूक्ष, क्लेद का शोषण करने वाला, वात करने वाला और मल को बाँधने वाला बताया गया है, तथा पित्त-रक्त-कफ को हटाने वाला भी कहा गया है।",
+      "shabdartha": [
+        {
+          "pada": "क्षुद्रधान्यम्",
+          "artha_hi": "क्षुद्रधान्य"
+        },
+        {
+          "pada": "कुधान्यम्",
+          "artha_hi": "कुधान्य"
+        },
+        {
+          "pada": "तृणधान्यम् इति स्मृतम्",
+          "artha_hi": "तृणधान्य स्मरण किया गया"
+        },
+        {
+          "pada": "अनुष्णम्",
+          "artha_hi": "अनुष्ण"
+        },
+        {
+          "pada": "कषायम्",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "लेखनम्",
+          "artha_hi": "लेखन"
+        },
+        {
+          "pada": "मधुरम्",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "कटुकम् पाके",
+          "artha_hi": "पाक में कटु"
+        },
+        {
+          "pada": "रूक्षम्",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "क्लेदशोषकम्",
+          "artha_hi": "क्लेद का शोषण करने वाला"
+        },
+        {
+          "pada": "वातकृत्",
+          "artha_hi": "वात करने वाला"
+        },
+        {
+          "pada": "बद्धविट्कम्",
+          "artha_hi": "मल को बाँधने वाला"
+        },
+        {
+          "pada": "पित्तरक्तकफापहम्",
+          "artha_hi": "पित्त, रक्त और कफ को हटाने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.064",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "कङ्गु के भेद",
+      "sanskrit": "स्त्रियां कङ्गुप्रियंगू द्वे कृष्णा रक्ता सिता तथा ।\nपीता चतुर्विधा कङ्गुस्ताम्रा पीता वरा स्मृता ॥६४॥",
+      "anuvad_hi": "स्त्रियों के नामों में कङ्गु और प्रियङ्गु कहे गए हैं — ‘स्त्रियां’ यहाँ नाम-परम्परा का संकेत है।\nकङ्गु कृष्णा, रक्ता, सिता और पीता — चतुर्विध — बताई गई है।\nताम्रा और पीता वर (श्रेष्ठ) स्मरण की गई हैं — अर्थात् चार भेदों में दो की श्रेष्ठता दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "कङ्गुप्रियङ्गू",
+          "artha_hi": "कङ्गु और प्रियङ्गु"
+        },
+        {
+          "pada": "कृष्णा",
+          "artha_hi": "कृष्णा"
+        },
+        {
+          "pada": "रक्ता",
+          "artha_hi": "रक्ता"
+        },
+        {
+          "pada": "सिता तथा",
+          "artha_hi": "और सिता"
+        },
+        {
+          "pada": "पीता चतुर्विधा कङ्गुः",
+          "artha_hi": "पीता — इस प्रकार कङ्गु चतुर्विध"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.065",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "कङ्गु के गुण",
+      "sanskrit": "कङ्गुस्तु भग्नसन्धानवातकृद् बृंहणी गुरुः ।\nरूक्षा श्लेष्महराऽतीव वाजिनां गुणकृद् भृशम् ॥६५॥",
+      "anuvad_hi": "कङ्गु भग्न का सन्धान करने वाला और वात करने वाला बताया गया है तथा बृंहण और गुरु कही गई है।\nवह रूक्ष और अत्यन्त श्लेष्मा हरने वाली बताई गई है।\nअश्वों के लिए वह बहुत गुण करने वाली कही गई है — यह पशु-प्रयोग का कथन है, मनुष्य की मात्रा इसमें नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "भग्नसन्धानवातकृत्",
+          "artha_hi": "भग्न का सन्धान करने वाला और वात करने वाला"
+        },
+        {
+          "pada": "बृंहणी",
+          "artha_hi": "बृंहण"
+        },
+        {
+          "pada": "गुरुः",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "रूक्षा",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "श्लेष्महरा अतीव",
+          "artha_hi": "अत्यन्त श्लेष्मा हरने वाली"
+        },
+        {
+          "pada": "वाजिनाम् गुणकृत् भृशम्",
+          "artha_hi": "अश्वों के लिए बहुत गुण करने वाली"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.066",
+      "label": "66",
+      "kind": "verse",
+      "section_hi": "चीनाक के नाम और गुण-सूत्र",
+      "sanskrit": "चीनाकः काककङ्गुश्च सुश्लक्ष्णः श्लक्ष्णकः स्मृतः ।\nचीनाकः कङ्गुभेदोऽस्ति स ज्ञेयः कङ्गुवद् गुणैः ॥६६॥",
+      "anuvad_hi": "चीनाक के नाम काककङ्गु, सुश्लक्ष्ण और श्लक्ष्णक स्मरण किए गए हैं।\nचीनाक कङ्गु का भेद बताया गया है और वह कङ्गु के समान गुणों से जाना जाए, यह कहा गया है।\nअर्थात् इसके गुण अलग से नहीं कहे गए हैं; कङ्गु (६५) के गुण ही इसके लिए सूत्र हैं।",
+      "shabdartha": [
+        {
+          "pada": "चीनाकः",
+          "artha_hi": "चीनाक"
+        },
+        {
+          "pada": "काककङ्गुः",
+          "artha_hi": "काककङ्गु"
+        },
+        {
+          "pada": "सुश्लक्ष्णः",
+          "artha_hi": "सुश्लक्ष्ण"
+        },
+        {
+          "pada": "श्लक्ष्णकः स्मृतः",
+          "artha_hi": "श्लक्ष्णक स्मरण किया गया"
+        },
+        {
+          "pada": "कङ्गुभेदः अस्ति",
+          "artha_hi": "कङ्गु का भेद है"
+        },
+        {
+          "pada": "कङ्गुवद् गुणैः ज्ञेयः",
+          "artha_hi": "कङ्गु के समान गुणों से जाना जाए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.067",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "श्यामाक के नाम और गुण",
+      "sanskrit": "श्यामाकः श्यामकः श्यामस्त्रिबीजः स्यादविप्रियः ।\nसुकुमारो राजधान्यं तृणबीजोत्तमश्च सः ।\nश्यामाकः शोषणो रूक्षो वातलः कफपित्तहृत् ॥६७॥",
+      "anuvad_hi": "श्यामाक के नाम श्यामक, श्याम, त्रिबीज और अविप्रिय कहे गए हैं तथा सुकुमार, राजधान्य और तृणबीजों में उत्तम भी कहा गया है।\nश्यामाक शोषण, रूक्ष और वातल बताया गया है तथा कफ-पित्त को हरने वाला कहा गया है।\nयह क्षुद्रधान्य-समूह का संक्षिप्त गुण-कथन है; अन्य क्षुद्रधान्यों के साथ इसकी तुलना तालिका में सार-रूप में रखी गई है।",
+      "shabdartha": [
+        {
+          "pada": "श्यामाकः",
+          "artha_hi": "श्यामाक"
+        },
+        {
+          "pada": "श्यामकः",
+          "artha_hi": "श्यामक"
+        },
+        {
+          "pada": "श्यामः",
+          "artha_hi": "श्याम"
+        },
+        {
+          "pada": "त्रिबीजः",
+          "artha_hi": "त्रिबीज"
+        },
+        {
+          "pada": "अविप्रियः",
+          "artha_hi": "अविप्रिय"
+        },
+        {
+          "pada": "सुकुमारः",
+          "artha_hi": "सुकुमार"
+        },
+        {
+          "pada": "राजधान्यम्",
+          "artha_hi": "राजधान्य"
+        },
+        {
+          "pada": "तृणबीजोत्तमः",
+          "artha_hi": "तृणबीजों में उत्तम"
+        },
+        {
+          "pada": "शोषणः",
+          "artha_hi": "शोषण"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "वातलः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "कफपित्तहृत्",
+          "artha_hi": "कफ-पित्त हरने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.068",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "कोद्रव और उद्दाल के गुण",
+      "sanskrit": "कोद्रवः कोरदूषः स्यादुद्दालो वनकोद्रवः ।\nकोद्रवो वातलो ग्राही हिमपित्तकफापहः ।\nउद्दालस्तु भवेदुष्णो ग्राही वातकरो भृशम् ॥६८॥",
+      "anuvad_hi": "कोद्रव को कोरदूष भी कहा गया है और उद्दाल को वनकोद्रव भी कहा गया है।\nकोद्रव वातल, ग्राही और पित्त-कफ को हटाने वाला बताया गया है।\nउद्दाल उष्ण होता है और ग्राही तथा बहुत वात करने वाला कहा गया है — दोनों का भेद वीर्य में दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "कोद्रवः",
+          "artha_hi": "कोद्रव"
+        },
+        {
+          "pada": "कोरदूषः",
+          "artha_hi": "कोरदूष"
+        },
+        {
+          "pada": "उद्दालः",
+          "artha_hi": "उद्दाल"
+        },
+        {
+          "pada": "वनकोद्रवः",
+          "artha_hi": "वनकोद्रव"
+        },
+        {
+          "pada": "वातलः",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "ग्राही",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "हिमपित्तकफापहः",
+          "artha_hi": "हिम-पित्त-कफ को हटाने वाला (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "उष्णः भवेत्",
+          "artha_hi": "उष्ण होता है"
+        },
+        {
+          "pada": "वातकरः भृशम्",
+          "artha_hi": "बहुत वात करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६८",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.069",
+      "label": "69",
+      "kind": "verse",
+      "section_hi": "चारुक के गुण",
+      "sanskrit": "चारुकः शरबीजः स्यात्कथ्यन्ते तद्गुणा अथ ।\nचारुको मधुरो रूक्षो रक्तपित्तकफापहः ।\nशीतलो लघुवृष्यश्च कषायो वातकोपनः ॥६९॥",
+      "anuvad_hi": "चारुक को शरबीज कहा गया है और अब उसके गुण कहे जा रहे हैं, यह श्लोक कहता है।\nचारुक मधुर, रूक्ष, रक्त-पित्त-कफ को हटाने वाला, शीतल, लघु, वृष्य और कषाय बताया गया है।\nवह वात को प्रकुपित करने वाला भी कहा गया है — लाभ-दोष दोनों दर्ज हैं।",
+      "shabdartha": [
+        {
+          "pada": "चारुकः",
+          "artha_hi": "चारुक"
+        },
+        {
+          "pada": "शरबीजः स्यात्",
+          "artha_hi": "शरबीज हो"
+        },
+        {
+          "pada": "मधुरः",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "रक्तपित्तकफापहः",
+          "artha_hi": "रक्त, पित्त और कफ को हटाने वाला"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "लघुः",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "वृष्यः",
+          "artha_hi": "वृष्य"
+        },
+        {
+          "pada": "कषायः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "वातकोपनः",
+          "artha_hi": "वात को प्रकुपित करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ६९",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.070",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "वंशयव के गुण",
+      "sanskrit": "यवा वंशभवा रूक्षाः कषायाः कटुपाकिनः ।\nबद्धमूत्राः कफघ्नाश्च वातपित्तकराः सराः ॥७०॥",
+      "anuvad_hi": "वंश से उत्पन्न यव रूक्ष और कषाय बताए गए हैं तथा कटु विपाक वाले कहे गए हैं।\nवे मूत्र को बाँधने वाले और कफघ्न बताए गए हैं, किन्तु वात-पित्त करने वाले और सर भी कहे गए हैं।\nसामान्य यव (२५–२७) से यह भेद बाँधने के भाव में दर्ज है; अन्य गुण समान क्रम में हैं।",
+      "shabdartha": [
+        {
+          "pada": "यवाः वंशभवाः",
+          "artha_hi": "वंश (बाँस) से उत्पन्न यव — स्रोत-बहुवचन रूप"
+        },
+        {
+          "pada": "रूक्षाः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "कषायाः",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "कटुपाकिनः",
+          "artha_hi": "कटु विपाक वाले"
+        },
+        {
+          "pada": "बद्धमूत्राः",
+          "artha_hi": "मूत्र को बाँधने वाले"
+        },
+        {
+          "pada": "कफघ्नाः",
+          "artha_hi": "कफघ्न"
+        },
+        {
+          "pada": "वातपित्तकराः",
+          "artha_hi": "वात-पित्त करने वाले"
+        },
+        {
+          "pada": "सराः",
+          "artha_hi": "सर"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७०",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.071",
+      "label": "71",
+      "kind": "verse",
+      "section_hi": "कुसुम्भबीज (वरटा) के गुण",
+      "sanskrit": "कुसुम्भबीजं वरटा सैव प्रोक्ता वरट्टिका ।\nवरटा मधुरा स्निग्धा रक्तपित्तकफापहा ।\nकषाया शीतला गुर्वी स्यादवृष्याऽनिलापहा ॥७१॥",
+      "anuvad_hi": "कुसुम्भबीज को वरटा कहा गया है और उसी को वरट्टिका भी कहा गया है — दोनों रूप स्रोत में इसी प्रकार आए हैं।\nवरटा मधुरा, स्निग्धा, रक्त-पित्त-कफ को हटाने वाली, कषाया, शीतला और गुर्वी बताई गई है।\nवह अवृष्या भी कही गई है और वात को हटाने वाली भी — अर्थात् वृष्यता का अभाव स्पष्ट दर्ज है।",
+      "shabdartha": [
+        {
+          "pada": "कुसुम्भबीजम्",
+          "artha_hi": "कुसुम्भबीज (कुसुम का बीज)"
+        },
+        {
+          "pada": "वरटा",
+          "artha_hi": "वरटा"
+        },
+        {
+          "pada": "वरट्टिका",
+          "artha_hi": "वरट्टिका (स्रोत-रूप)"
+        },
+        {
+          "pada": "मधुरा",
+          "artha_hi": "मधुरा"
+        },
+        {
+          "pada": "स्निग्धा",
+          "artha_hi": "स्निग्धा"
+        },
+        {
+          "pada": "रक्तपित्तकफापहा",
+          "artha_hi": "रक्त, पित्त और कफ को हटाने वाली"
+        },
+        {
+          "pada": "कषाया",
+          "artha_hi": "कषाया"
+        },
+        {
+          "pada": "शीतला",
+          "artha_hi": "शीतला"
+        },
+        {
+          "pada": "गुर्वी",
+          "artha_hi": "गुर्वी"
+        },
+        {
+          "pada": "अवृष्या",
+          "artha_hi": "अवृष्या"
+        },
+        {
+          "pada": "अनिलापहा",
+          "artha_hi": "वात को हटाने वाली"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७१",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.072",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "गवेधु के नाम और गुण",
+      "sanskrit": "गवेधुका तु विद्वद्भिर्गवेधुः कथिता स्त्रियाम् ।\nगवेधुः कटुका स्वाद्वी कार्श्यकृत्कफनाशिनी ॥७२॥",
+      "anuvad_hi": "गवेधुका को विद्वानों द्वारा गवेधु कहा गया है, यह लिंग-भेद का कथन श्लोक में रखा गया है।\nगवेधु कटुका और स्वाद्वी बताई गई है तथा कार्श्य करने वाली और कफ का नाश करने वाली कही गई है।\nयह संक्षिप्त गुण-कथन है; अन्य कर्म का विस्तार श्लोक में नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "गवेधुका",
+          "artha_hi": "गवेधुका"
+        },
+        {
+          "pada": "विद्वद्भिः",
+          "artha_hi": "विद्वानों द्वारा"
+        },
+        {
+          "pada": "गवेधुः कथिता स्त्रियाम्",
+          "artha_hi": "गवेधु (पुल्लिंग) स्त्रीलिंग में कथित — स्रोत-क्रम"
+        },
+        {
+          "pada": "कटुका",
+          "artha_hi": "कटुका"
+        },
+        {
+          "pada": "स्वाद्वी",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "कार्श्यकृत्",
+          "artha_hi": "कार्श्य (कृशता) करने वाली"
+        },
+        {
+          "pada": "कफनाशिनी",
+          "artha_hi": "कफनाशिनी"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७२",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.073",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "नीवार के नाम और गुण",
+      "sanskrit": "प्रसाधिका तु नीवारस्तृणान्नमिति च स्मृतम् ।\nनीवारः शीतलो ग्राही पित्तघ्नः कफवातकृत् ॥७३॥",
+      "anuvad_hi": "नीवार को प्रसाधिका और तृणान्न भी स्मरण किया गया है।\nनीवार शीतल, ग्राही और पित्तघ्न बताया गया है, किन्तु कफ और वात करने वाला भी कहा गया है।\nयह जंगली तृणधान्य का संक्षिप्त गुण-कथन है; लाभ-दोष दोनों एक ही श्लोक में दर्ज हैं।",
+      "shabdartha": [
+        {
+          "pada": "प्रसाधिका",
+          "artha_hi": "प्रसाधिका"
+        },
+        {
+          "pada": "नीवारः",
+          "artha_hi": "नीवार"
+        },
+        {
+          "pada": "तृणान्नम् इति स्मृतम्",
+          "artha_hi": "तृणान्न स्मरण किया गया"
+        },
+        {
+          "pada": "शीतलः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "ग्राही",
+          "artha_hi": "ग्राही"
+        },
+        {
+          "pada": "पित्तघ्नः",
+          "artha_hi": "पित्तघ्न"
+        },
+        {
+          "pada": "कफवातकृत्",
+          "artha_hi": "कफ और वात करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७३",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.074",
+      "label": "74",
+      "kind": "verse",
+      "section_hi": "यावनाल के नाम और गुण",
+      "sanskrit": "(यवनालो यावनालः शिखरी वृत्ततण्डुलः ।\nदीर्घनालो दीर्घशरः क्षेत्रक्षुश्चेक्षुपत्रकः) ।\nयावनालो हिमः स्वादुर्लोहितः श्लेष्मपित्तजित् ।\nअवृष्यस्तुवरो रूक्षः क्लेदकृत्कथितो लघुः ॥७४॥",
+      "anuvad_hi": "श्लोक की पहली दो पंक्तियाँ कोष्ठकों के भीतर यवनाल, यावनाल, शिखरी, वृत्ततण्डुल, दीर्घनाल, दीर्घशर, क्षेत्रक्षु और इक्षुपत्रक नाम देती हैं; वे स्रोत-क्रम अनुसार ज्यों-की-त्यों रखी गई हैं।\nयावनाल हिम और स्वादु बताया गया है तथा श्लेष्मा-पित्त को जीतने वाला कहा गया है; ‘लोहितः’ पद स्रोत में इसी क्रम में आया है।\nवह अवृष्य, तुवर, रूक्ष और क्लेद करने वाला बताया गया है तथा लघु कथित भी कहा गया है।",
+      "shabdartha": [
+        {
+          "pada": "यवनालः",
+          "artha_hi": "यवनाल"
+        },
+        {
+          "pada": "यावनालः",
+          "artha_hi": "यावनाल (ज्वार)"
+        },
+        {
+          "pada": "शिखरी",
+          "artha_hi": "शिखरी"
+        },
+        {
+          "pada": "वृत्ततण्डुलः",
+          "artha_hi": "वृत्ततण्डुल"
+        },
+        {
+          "pada": "दीर्घनालः",
+          "artha_hi": "दीर्घनाल"
+        },
+        {
+          "pada": "दीर्घशरः",
+          "artha_hi": "दीर्घशर"
+        },
+        {
+          "pada": "क्षेत्रक्षुः",
+          "artha_hi": "क्षेत्रक्षु"
+        },
+        {
+          "pada": "इक्षुपत्रकः",
+          "artha_hi": "इक्षुपत्रक"
+        },
+        {
+          "pada": "हिमः स्वादुः",
+          "artha_hi": "हिम, स्वादु"
+        },
+        {
+          "pada": "लोहितः",
+          "artha_hi": "लोहित — स्रोत-पद (विस्तार श्लोक में नहीं)"
+        },
+        {
+          "pada": "श्लेष्मपित्तजित्",
+          "artha_hi": "श्लेष्मा और पित्त को जीतने वाला"
+        },
+        {
+          "pada": "अवृष्यः",
+          "artha_hi": "अवृष्य"
+        },
+        {
+          "pada": "तुवरः",
+          "artha_hi": "तुवर"
+        },
+        {
+          "pada": "रूक्षः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "क्लेदकृत्",
+          "artha_hi": "क्लेद करने वाला"
+        },
+        {
+          "pada": "लघुः कथितः",
+          "artha_hi": "लघु कथित"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७४",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.075",
+      "label": "75",
+      "kind": "verse",
+      "section_hi": "सब नया धान्य गुरु-श्लेष्मकर",
+      "sanskrit": "धान्यं सर्वं नवं स्वादु गुरु श्लेष्मकरं स्मृतम् ।\nतत्तु वर्षोषितं पथ्यं यतो लघुतरं हि तम् ॥७५॥",
+      "anuvad_hi": "श्लोक में कहा गया है कि सब नया धान्य स्वादु, गुरु और श्लेष्मकर स्मरण किया गया है।\nएक वर्ष तक रखा हुआ धान्य पथ्य कहा गया है, क्योंकि वह लघुतर होता है।\nयह सामान्य नियम है; अगले श्लोक में वर्षोषित धान्य के गौरव-त्याग की व्याख्या आती है।",
+      "shabdartha": [
+        {
+          "pada": "सर्वम् धान्यम् नवम्",
+          "artha_hi": "सब नया धान्य"
+        },
+        {
+          "pada": "स्वादु",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "गुरु",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "श्लेष्मकरम् स्मृतम्",
+          "artha_hi": "श्लेष्मकर स्मरण किया गया"
+        },
+        {
+          "pada": "वर्षोषितम्",
+          "artha_hi": "वर्ष (एक वर्ष) तक रखा हुआ"
+        },
+        {
+          "pada": "पथ्यम्",
+          "artha_hi": "पथ्य"
+        },
+        {
+          "pada": "लघुतरम् हि",
+          "artha_hi": "क्योंकि लघुतर होता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७५",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.076",
+      "label": "76",
+      "kind": "verse",
+      "section_hi": "वर्षोषित धान्य: गौरव त्याग, वीर्य नहीं",
+      "sanskrit": "वर्षोषितं सर्वधान्यं गौरवं परिमुञ्चति ।\nन तु त्यजति वीर्यं स्वं क्रमान्मुञ्चत्यतः परम् ॥७६॥",
+      "anuvad_hi": "वर्ष तक रखा सब धान्य गौरव को छोड़ देता है, यह श्लोक कहता है।\nकिन्तु वह अपने वीर्य को नहीं छोड़ता; इसके बाद क्रम से (वीर्य) छोड़ता है।\nअर्थात् एक वर्ष में गुरुता जाती है, वीर्य बाद में क्रमशः क्षीण होता है — यही काल-सीमा श्लोक का मुख्य कथन है।",
+      "shabdartha": [
+        {
+          "pada": "वर्षोषितम् सर्वधान्यम्",
+          "artha_hi": "वर्ष तक रखा सब धान्य"
+        },
+        {
+          "pada": "गौरवम् परिमुञ्चति",
+          "artha_hi": "गौरव को छोड़ देता है"
+        },
+        {
+          "pada": "न तु त्यजति वीर्यम् स्वम्",
+          "artha_hi": "किन्तु अपने वीर्य को नहीं छोड़ता"
+        },
+        {
+          "pada": "क्रमात् मुञ्चति अतः परम्",
+          "artha_hi": "इसके बाद क्रम से छोड़ता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७६",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.08.077",
+      "label": "77",
+      "kind": "verse",
+      "section_hi": "नवे यव-गोधूम-तिल-माष ही हित",
+      "sanskrit": "एतेषु यवगोधूमतिलमाषा नवा हिताः ।\nपुराणा विरसा रूक्षा न तथा गुणकारिणः ॥७७॥",
+      "anuvad_hi": "इन सबमें यव, गोधूम, तिल और माष नवे ही हित कहे गए हैं — यह सामान्य नियम (७५–७६) का अपवाद है।\nपुराने (ये चार) विरस, रूक्ष और वैसे गुणकारी नहीं कहे गए हैं।\nअर्थात् वर्षोषित धान्य सामान्यतः पथ्य है, किन्तु इन चारों में नवता ही हित कही गई है; पुराने इन चारों के लिए गुण-हानि का कथन है।",
+      "shabdartha": [
+        {
+          "pada": "यवगोधूमतिलमाषाः",
+          "artha_hi": "यव, गोधूम, तिल और माष"
+        },
+        {
+          "pada": "नवाः हिताः",
+          "artha_hi": "नवे ही हित"
+        },
+        {
+          "pada": "पुराणाः",
+          "artha_hi": "पुराने"
+        },
+        {
+          "pada": "विरसाः",
+          "artha_hi": "विरस"
+        },
+        {
+          "pada": "रूक्षाः",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "न तथा गुणकारिणः",
+          "artha_hi": "वैसे गुणकारी नहीं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, धान्य वर्ग, श्लोक ७७",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    }
+  ],
+  "study_aids": [
+    {
+      "aid_id": "bhavaprakasha.nighantu.08.aid-01",
+      "type": "comparison_table",
+      "title_hi": "धान्यपञ्चक और प्रत्येक भेद के उदाहरण (श्लोक १–२, ३२, ६३)",
+      "columns": [
+        "भेद",
+        "श्लोक-उदाहरण (सार)",
+        "विशेष स्मरण"
+      ],
+      "rows": [
+        [
+          "शालि (१–२)",
+          "रक्तशालि आदि",
+          "हेमन्त शालि का लक्षण अलग (३)"
+        ],
+        [
+          "व्रीहि (२)",
+          "षष्टिक आदि",
+          "षष्टिक भी व्रीहि — लक्षण से (२१)"
+        ],
+        [
+          "शूक (२)",
+          "यव आदि",
+          "गोधूम भी इसी क्रम में आगे (२८)"
+        ],
+        [
+          "शिम्बी (२, ३२)",
+          "मुद्ग आदि",
+          "मुद्ग-मसूर छोड़कर अन्य आध्मानकारक (३२)"
+        ],
+        [
+          "क्षुद्र / तृण (२, ६३)",
+          "कङ्गु आदि",
+          "कुधान्य = तृणधान्य स्मृत (६३)"
+        ]
+      ],
+      "note_hi": "तालिका में केवल श्लोक-कथन सार-रूप में हैं; प्रत्येक भेद का पूर्ण शब्दार्थ और विस्तृत अनुवाद सम्बद्ध श्लोक के नीचे दिया गया है।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.08.aid-02",
+      "type": "comparison_table",
+      "title_hi": "शालि: स्थान, विधि और श्रेष्ठता (श्लोक ७–१५)",
+      "columns": [
+        "प्रकार",
+        "गुण-कथन (सार)"
+      ],
+      "rows": [
+        [
+          "सामान्य शालि (७–८)",
+          "मधुर, स्निग्ध, बल्य, कषाय, लघु, बृंहण; अल्पानिलकफ, शीत, पित्तघ्न, मूत्रल; दग्धमृज्जात कषाय-लघुपाकी"
+        ],
+        [
+          "कैदार (९)",
+          "मूत्र-पुरीष निकालने वाले, रूक्ष, वातपित्तघ्न, गुरु, कफशुक्रल, मेध्य, बलावह"
+        ],
+        [
+          "स्थलज (१०)",
+          "स्वादु, पित्तकफघ्न किंतु वातपित्तदा; किञ्चित्तिक्त-कषाय, विपाके कटु"
+        ],
+        [
+          "वापित / अवापित / रोपित (११–१२)",
+          "वापित मधुर-वृष्य-बल्य-पित्तप्रणाशन; अवापित किञ्चिद्धीन; रोपित नवा वृष्य, पुराणा लघु"
+        ],
+        [
+          "पुनःरोपित / छिन्नरूढ (१३)",
+          "शीघ्रपाका-गुणाधिक; छिन्नरूढ हिम-रूक्ष-बल्य, पित्तकफापह, लघु, अल्पतिक्त"
+        ],
+        [
+          "रक्तशालि (१४–१५)",
+          "वर; त्रिदोषजित्, चक्षुष्य, मूत्रल, शुक्रल, तृड्ज्वरापह; विष-व्रण-श्वास-कास-दाहनुत्, वह्निपुष्टिद"
+        ]
+      ],
+      "note_hi": "प्रत्येक प्रकार का पूर्ण शब्दार्थ और विस्तृत हिंदी अनुवाद सम्बद्ध श्लोक के नीचे दिया गया है।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.08.aid-03",
+      "type": "comparison_table",
+      "title_hi": "शिम्बीधान्यों की तुलना (श्लोक ३२–५२)",
+      "columns": [
+        "द्रव्य",
+        "रस / पाक / वीर्य (सार)",
+        "मुख्य कर्म / दोष (सार)"
+      ],
+      "rows": [
+        [
+          "मुद्ग (३३–३५)",
+          "रूक्ष, लघु, ग्राही, हिम, स्वादु, अल्पानिल",
+          "कफपित्तहर, नेत्र्य, ज्वरघ्न; हरित प्रवर (सुश्रुत-चरक मत)"
+        ],
+        [
+          "माष (३६–३८)",
+          "गुरु, स्वादुपाक, स्निग्ध, बृंहण पर",
+          "बल्य, शुक्रल, स्तन्य; कफपित्तकर समूह में"
+        ],
+        [
+          "राजमाष (३९–४०)",
+          "गुरु, स्वादु, तुवर, तर्पण, सर, रूक्ष",
+          "रुच्य, स्तन्य, भूरिबलप्रद; वातकर भी; बड़ा गुणाधिक"
+        ],
+        [
+          "निष्पाव (४१)",
+          "मधुर, रूक्ष, विपाके अम्ल, गुरु, कषाय, उष्ण-विदाही",
+          "स्तन्य-पित्तास्र-मूत्र-वातविबन्धकृत्; शुक्रनाशन"
+        ],
+        [
+          "वनमुद्ग (४२)",
+          "वातल, ग्राही, लघु, पाके मधुर",
+          "कफपित्तहर, ज्वरनाशन; वह्निजित्, कृमिकृत्"
+        ],
+        [
+          "मसूर (४३)",
+          "पाके मधुर, संग्राही, शीतल, लघु, रूक्ष",
+          "कफपित्तास्रजित्, ज्वरनाशन; वातल"
+        ],
+        [
+          "आढकी (४४)",
+          "तुवरा, रूक्षा, मधुरा, शीतला, लघु",
+          "ग्राहिणी, वर्ण्या, पित्तकफास्रजित्; वातजननी"
+        ],
+        [
+          "चणक (४५–४८)",
+          "शीतल, रूक्ष, लघु, कषाय, विष्टम्भी",
+          "पित्तरक्तकफापह, ज्वरनाशन; भृष्ट/स्विन्न/आर्द्र भेद अलग (४६–४८)"
+        ],
+        [
+          "कलाय (४९)",
+          "मधुर, स्वादु, पाके रूक्ष, शीतल",
+          "संक्षिप्त गुण-कथन; कर्म-विस्तार नहीं"
+        ],
+        [
+          "त्रिपुट (५०)",
+          "मधुर-तिक्त-तुवर, भृशम् रूक्षण, शीतल",
+          "कफपित्तहर, ग्राही; खञ्जत्व-पङ्गुत्वकारी, वातातिकोपन"
+        ],
+        [
+          "कुलत्थ (५१–५२)",
+          "पाके कटु, कषाय, लघु, विदाही, वीर्योष्ण",
+          "हिक्का-अश्मरी-दाह-आनाह-पीनस हन्ति; मेदोज्वरक्रिमिहर"
+        ]
+      ],
+      "note_hi": "तालिका में केवल श्लोक-कथन सार-रूप में हैं; विवादास्पद संयुक्त पदों (जैसे ५२) को शब्दार्थ में स्रोत-रूप में ही रखा गया है।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.08.aid-04",
+      "type": "comparison_table",
+      "title_hi": "तिल-आदि और सर्षप-समूह (श्लोक ५३–६२, ७१)",
+      "columns": [
+        "द्रव्य",
+        "रस / पाक / वीर्य (सार)",
+        "मुख्य कर्म / दोष (सार)"
+      ],
+      "rows": [
+        [
+          "तिल (५३–५५)",
+          "रसे कटु-तिक्त-मधुर-तुवर, गुरु; विपाके कटु-स्वादु; स्निग्धोष्ण",
+          "बल्य, केश्य, त्वच्य, स्तन्य, व्रणे हित; कृष्ण श्रेष्ठतम, श्वेत मध्यम"
+        ],
+        [
+          "अतसी (५६)",
+          "मधुरा-तिक्ता-स्निग्धा; पाके कटु, गुरु; उष्णा",
+          "दृक्छुक्रवातघ्नी, कफपित्तविनाशिनी"
+        ],
+        [
+          "तुवरी (५७)",
+          "ग्राहिणी, लघु, तीक्ष्णोष्णा",
+          "कफविषास्रजित्, वह्निदा, कण्डू-कुष्ठ-कोष्ठक्रिमिप्रणुत्"
+        ],
+        [
+          "सर्षप (५८–६०)",
+          "रसे पाके कटु, स्निग्ध, सतिक्तक, तीक्ष्णोष्ण",
+          "कफवातघ्न; रक्तपित्ताग्निवर्धन; गौर वर (रक्त के समान गुण)"
+        ],
+        [
+          "राजिका (६१–६२)",
+          "तीक्ष्णोष्णा, किञ्चिदूक्षा, अतितीक्ष्णा",
+          "कफपित्तघ्नी; रक्तपित्तकृत्; कण्डू-कुष्ठ-कोष्ठक्रिमिहर"
+        ],
+        [
+          "कुसुम्भबीज (७१)",
+          "मधुरा, स्निग्धा, कषाया, शीतला, गुर्वी",
+          "रक्तपित्तकफापहा, अनिलापहा; अवृष्या"
+        ]
+      ],
+      "note_hi": "प्रत्येक द्रव्य का पूर्ण विवरण सम्बद्ध श्लोक के नीचे दिया गया है; तेल-विधि या मात्रा तालिका में नहीं जोड़ी गई है।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.08.aid-05",
+      "type": "comparison_table",
+      "title_hi": "क्षुद्रधान्य और नया-पुराना नियम (श्लोक ६३–७७, १२)",
+      "columns": [
+        "द्रव्य / नियम",
+        "गुण-कथन (सार)"
+      ],
+      "rows": [
+        [
+          "क्षुद्रधान्य सामान्य (६३)",
+          "अनुष्ण, कषाय, लघु, लेखन, मधुर, पाके कटु, रूक्ष, क्लेदशोषक, वातकृत्, बद्धविट्, पित्तरक्तकफापह"
+        ],
+        [
+          "कङ्गु (६४–६५)",
+          "चतुर्विध; ताम्रा-पीता वरा; भग्नसन्धान, वातकृत्, बृंहणी, गुरु, रूक्षा, श्लेष्महरा; वाजिनां गुणकृत्"
+        ],
+        [
+          "चीनाक (६६)",
+          "कङ्गुभेद; कङ्गुवद् गुणैः ज्ञेयः"
+        ],
+        [
+          "श्यामाक-कोद्रव-चारुक (६७–६९)",
+          "श्यामाक शोषण-रूक्ष-वातल-कफपित्तहृत्; कोद्रव वातल-ग्राही-पित्तकफापह, उद्दाल उष्ण-वातकर; चारुक मधुर-रूक्ष-शीतल-लघु-वृष्य-कषाय, वातकोपन"
+        ],
+        [
+          "वंशयव-वरटा-गवेधु-नीवार (७०–७३)",
+          "वंशयव रूक्ष-कषाय-कटुपाकी, मूत्रबन्धक, कफघ्न, वातपित्तकर; वरटा मधुरा-स्निग्धा-गुर्वी-अवृष्या; गवेधु कटुका-स्वाद्वी-कार्श्यकृत्-कफनाशिनी; नीवार शीतल-ग्राही-पित्तघ्न, कफवातकृत्"
+        ],
+        [
+          "यावनाल (७४)",
+          "हिम, स्वादु, श्लेष्मपित्तजित्; अवृष्य, तुवर, रूक्ष, क्लेदकृत्, लघु (कोष्ठक-नामपंक्तियाँ अलग)"
+        ],
+        [
+          "नया-पुराना नियम (७५–७७; cf. १२)",
+          "सर्वं नवं स्वादु गुरु श्लेष्मकरम्; वर्षोषितं पथ्यं (लघुतर); वर्षोषित गौरवं मुञ्चति, वीर्यं न तु त्यजति; अपवाद: यव-गोधूम-तिल-माषा नवा हिताः, पुराणा विरसा रूक्षाः न तथा गुणकारिणः"
+        ]
+      ],
+      "note_hi": "तालिका में केवल श्लोक-कथन सार-रूप में हैं।"
+    }
+  ],
+  "colophon": "इति श्रीलटकनमिश्रतनयश्रीभावमिश्रविरचिते भावप्रकाशे\nपूर्वखण्डे मिश्रप्रकरणे नवमो धान्यवर्गः समाप्तः ।"
+}

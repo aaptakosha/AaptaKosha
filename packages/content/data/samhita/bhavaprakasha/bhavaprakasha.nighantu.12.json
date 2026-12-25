@@ -1,0 +1,3730 @@
+{
+  "schema_version": 1,
+  "content_id": "bhavaprakasha.nighantu.12",
+  "kind": "samhita_chapter",
+  "text_id": "bhavaprakasha",
+  "text_title_hi": "भावप्रकाश",
+  "section_id": "nighantu",
+  "section_title_hi": "भावप्रकाश निघण्टु (पूर्वखण्ड)",
+  "chapter_no": 12,
+  "title_hi": "वारि वर्ग",
+  "title_sa": "वारिवर्गः",
+  "title_en": "Vāri Varga",
+  "completeness": "full",
+  "academic_only": true,
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "sources": [
+    {
+      "name": "CCRAS/NIIMH e-Nighantu (niimh.res.in) — भावप्रकाशनिघण्टुः",
+      "role": "Sanskrit text (primary witness)"
+    }
+  ],
+  "editorial_notes": [
+    "मूल पाठ CCRAS/NIIMH e-Nighantu से लिया गया है; पंक्ति-विभाजन और स्रोत-संयुक्त पद ज्यों-के-त्यों रखे गये हैं।",
+    "Hindi अनुवाद मूल पर आधारित AaptaKosha संपादकीय अनुवाद है, टीका-अनुवाद नहीं है (e-Nighantu में टीका/हिंदी स्तर उपलब्ध नहीं है); विशेषज्ञ समीक्षा लंबित।"
+  ],
+  "units": [
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-01",
+      "title_hi": "वारिनाम",
+      "range": "1-2",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.001",
+        "bhavaprakasha.nighantu.12.002"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-02",
+      "title_hi": "वारिभेद",
+      "range": "3",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.003"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-03",
+      "title_hi": "धाराजल",
+      "range": "4-7",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.004",
+        "bhavaprakasha.nighantu.12.005",
+        "bhavaprakasha.nighantu.12.006",
+        "bhavaprakasha.nighantu.12.007"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-04",
+      "title_hi": "धाराजलभेद",
+      "range": "8",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.008"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-05",
+      "title_hi": "गाङ्ग, सामुद्रजल",
+      "range": "9-14",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.009",
+        "bhavaprakasha.nighantu.12.010",
+        "bhavaprakasha.nighantu.12.011",
+        "bhavaprakasha.nighantu.12.012",
+        "bhavaprakasha.nighantu.12.013",
+        "bhavaprakasha.nighantu.12.014"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-06",
+      "title_hi": "अनार्तवजल",
+      "range": "15",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.015"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-07",
+      "title_hi": "करकाभवजल",
+      "range": "16-17",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.016",
+        "bhavaprakasha.nighantu.12.017"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-08",
+      "title_hi": "तुषारजल",
+      "range": "18-19",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.018",
+        "bhavaprakasha.nighantu.12.019"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-09",
+      "title_hi": "हैमजल",
+      "range": "20-21",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.020",
+        "bhavaprakasha.nighantu.12.021"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-10",
+      "title_hi": "भौमजल, जाङगलादिजल",
+      "range": "22-28",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.022",
+        "bhavaprakasha.nighantu.12.023",
+        "bhavaprakasha.nighantu.12.024",
+        "bhavaprakasha.nighantu.12.025",
+        "bhavaprakasha.nighantu.12.026",
+        "bhavaprakasha.nighantu.12.027",
+        "bhavaprakasha.nighantu.12.028"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-11",
+      "title_hi": "नादेयजल",
+      "range": "29-33",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.029",
+        "bhavaprakasha.nighantu.12.030",
+        "bhavaprakasha.nighantu.12.031",
+        "bhavaprakasha.nighantu.12.032",
+        "bhavaprakasha.nighantu.12.033"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-12",
+      "title_hi": "औद्भिदजल",
+      "range": "34-35",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.034",
+        "bhavaprakasha.nighantu.12.035"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-13",
+      "title_hi": "नैर्झरजल",
+      "range": "36-37",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.036",
+        "bhavaprakasha.nighantu.12.037"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-14",
+      "title_hi": "सारसजल",
+      "range": "38-39",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.038",
+        "bhavaprakasha.nighantu.12.039"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-15",
+      "title_hi": "ताडागजल",
+      "range": "40-41",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.040",
+        "bhavaprakasha.nighantu.12.041"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-16",
+      "title_hi": "वाप्यजल",
+      "range": "42-43",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.042",
+        "bhavaprakasha.nighantu.12.043"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-17",
+      "title_hi": "कौपजल",
+      "range": "44-45",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.044",
+        "bhavaprakasha.nighantu.12.045"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-18",
+      "title_hi": "चौञ्ज्यजल",
+      "range": "46-48",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.046",
+        "bhavaprakasha.nighantu.12.047",
+        "bhavaprakasha.nighantu.12.048"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-19",
+      "title_hi": "पाल्वलजल",
+      "range": "49",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.049"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-20",
+      "title_hi": "विकिरजल",
+      "range": "50-51",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.050",
+        "bhavaprakasha.nighantu.12.051"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-21",
+      "title_hi": "कैदारजल",
+      "range": "52",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.052"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-22",
+      "title_hi": "वृष्टिजल",
+      "range": "53",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.053"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-23",
+      "title_hi": "ऋत्वनुसार जलगुण",
+      "range": "54-61",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.054",
+        "bhavaprakasha.nighantu.12.055",
+        "bhavaprakasha.nighantu.12.056",
+        "bhavaprakasha.nighantu.12.057",
+        "bhavaprakasha.nighantu.12.058",
+        "bhavaprakasha.nighantu.12.059",
+        "bhavaprakasha.nighantu.12.060",
+        "bhavaprakasha.nighantu.12.061"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-24",
+      "title_hi": "जलग्रहणकाल",
+      "range": "62",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.062"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-25",
+      "title_hi": "जलपानविधि",
+      "range": "63",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.063"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-26",
+      "title_hi": "शीतजलपान",
+      "range": "64",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.064"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-27",
+      "title_hi": "शीतलजलपाननिषेध",
+      "range": "65-66",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.065",
+        "bhavaprakasha.nighantu.12.066"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-28",
+      "title_hi": "अल्पजलपान",
+      "range": "67",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.067"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-29",
+      "title_hi": "जलपान आवश्यकता",
+      "range": "68",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.068"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-30",
+      "title_hi": "पानीय प्राणधारक",
+      "range": "69-70",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.069",
+        "bhavaprakasha.nighantu.12.070"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-31",
+      "title_hi": "गुणकारी जल",
+      "range": "71",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.071"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-32",
+      "title_hi": "निन्दितजल",
+      "range": "72-75",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.072",
+        "bhavaprakasha.nighantu.12.073",
+        "bhavaprakasha.nighantu.12.074",
+        "bhavaprakasha.nighantu.12.075"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-33",
+      "title_hi": "दूषितजल निर्दोषकरणविधि",
+      "range": "76-79",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.076",
+        "bhavaprakasha.nighantu.12.077",
+        "bhavaprakasha.nighantu.12.078",
+        "bhavaprakasha.nighantu.12.079"
+      ]
+    },
+    {
+      "unit_id": "bhavaprakasha.nighantu.12.unit-34",
+      "title_hi": "पीतजल पाककाल",
+      "range": "80",
+      "verse_ids": [
+        "bhavaprakasha.nighantu.12.080"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.001",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "जल के नाम",
+      "sanskrit": "पानीयं सलिलं नीरं कीलालं जलमम्बु च ।\nआपो वार्वारि कं तोयं पयः पाथस्तथोदकम् ।\nजीवनं वनमम्भोऽर्णोऽमृतं घनरसोऽपि च ॥१॥",
+      "anuvad_hi": "श्लोक जल के पर्याय गिनाता है: पानीय, सलिल, नीर, कीलाल, जल और अम्बु।\nदूसरी पंक्ति में आपः, वार्, वारि, क, तोय, पयस्, पाथस् तथा उदक नाम रखे गये हैं।\nतीसरी पंक्ति जीवन, वन, अम्भस्, अर्णस्, अमृत और घनरस को भी उसी जल-अर्थ में रखती है; ‘वनमम्भोऽर्णोऽमृतं’ स्रोत-संयुक्त रूप है और मूल में यथावत् रखा गया है।\nयह श्लोक केवल नाम-परिभाषा का है; जल के गुण अगले श्लोक में कहे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "पानीयं",
+          "artha_hi": "पीने का जल"
+        },
+        {
+          "pada": "सलिलं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "नीरं",
+          "artha_hi": "नीर"
+        },
+        {
+          "pada": "कीलालं",
+          "artha_hi": "कीलाल (जल-पर्याय)"
+        },
+        {
+          "pada": "जलमम्बु च",
+          "artha_hi": "जल और पानी"
+        },
+        {
+          "pada": "आपो वार्वारि कं",
+          "artha_hi": "आपः, वार्, वारि, क — जल-पर्याय"
+        },
+        {
+          "pada": "तोयं",
+          "artha_hi": "तोय (जल)"
+        },
+        {
+          "pada": "पयः",
+          "artha_hi": "पयस् (जल)"
+        },
+        {
+          "pada": "पाथस्तथोदकम्",
+          "artha_hi": "पाथस् तथा उदक"
+        },
+        {
+          "pada": "जीवनं",
+          "artha_hi": "जीवन (धारक जल)"
+        },
+        {
+          "pada": "वनमम्भोऽर्णोऽमृतं",
+          "artha_hi": "वन, अम्भस्, अर्णस्, अमृत — स्रोत-संयुक्त पंक्ति"
+        },
+        {
+          "pada": "घनरसोऽपि च",
+          "artha_hi": "तथा घनरस भी"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.002",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "पानीय के गुण",
+      "sanskrit": "पानीयं श्रमनाशनं क्लमहरं मूर्च्छापिपासापहं तन्द्राच्छर्दिविबन्धहृद्बलकरं निद्राहरं तर्पणम् ।\nहृद्यं गुप्तरसं ह्यजीर्णशमकं नित्यं हितं शीतलं लघ्वच्छं रसकारणं निगदितं पीयूषवज्जीवनम् ॥२॥",
+      "anuvad_hi": "श्लोक जल को श्रमनाशक, क्लमहर, मूर्च्छा-पिपासा-अपहारी, निद्राहर और तर्पण कहता है।\n‘तन्द्राच्छर्दिविबन्धहृद्बलकरं’ स्रोत-संयुक्त पद है; उसे मूल-पंक्ति में तोड़ा नहीं गया है और अर्थ-विस्तार में उसी पद-समूह को रखा गया है, अलग दावा नहीं बढ़ाया गया है।\nजल को हृद्य, गुप्तरस, अजीर्णशामक, नित्य हितकर, शीतल, लघु, स्वच्छ और रसकारण भी कहा गया है।\nअन्त में जल को पीयूष-समान जीवन बताया गया है; यह समस्त-वर्ग का सामान्य गुण-कथन है, विशेष जल-भेदों के गुण आगे पृथक्-पृथक् आयेंगे।",
+      "shabdartha": [
+        {
+          "pada": "पानीयं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "श्रमनाशनं",
+          "artha_hi": "श्रम का नाश करने वाला"
+        },
+        {
+          "pada": "क्लमहरं",
+          "artha_hi": "क्लम (थकान) हरने वाला"
+        },
+        {
+          "pada": "मूर्च्छापिपासापहं",
+          "artha_hi": "मूर्च्छा और पिपासा हरने वाला (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "तन्द्राच्छर्दिविबन्धहृद्बलकरं",
+          "artha_hi": "तन्द्रा, छर्दि, विबन्ध तथा हृद्बल-कर (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "निद्राहरं",
+          "artha_hi": "निद्रा हरने वाला"
+        },
+        {
+          "pada": "तर्पणम्",
+          "artha_hi": "तर्पण करने वाला"
+        },
+        {
+          "pada": "हृद्यं",
+          "artha_hi": "हृद्य"
+        },
+        {
+          "pada": "गुप्तरसं",
+          "artha_hi": "गुप्त रस वाला"
+        },
+        {
+          "pada": "ह्यजीर्णशमकं",
+          "artha_hi": "अजीर्ण का शमन करने वाला"
+        },
+        {
+          "pada": "नित्यं हितं शीतलं",
+          "artha_hi": "नित्य हितकर और शीतल"
+        },
+        {
+          "pada": "लघ्वच्छं",
+          "artha_hi": "लघु और स्वच्छ"
+        },
+        {
+          "pada": "रसकारणं",
+          "artha_hi": "रस का कारण"
+        },
+        {
+          "pada": "पीयूषवज्जीवनम्",
+          "artha_hi": "अमृत-समान जीवन"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.003",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "जल के दो भेद",
+      "sanskrit": "पानीयं मुनिभिः प्रोक्तं दिव्यं भौममिति द्विधा ।\nदिव्यं चतुर्विधं प्रोक्तं धाराजं करकाभवम् ।\nतौषारञ्च तथा हैमं तेषु धारं गुणाधिकम् ॥३॥",
+      "anuvad_hi": "मुनियों द्वारा जल दिव्य और भौम — इस प्रकार दोविध कहा गया है।\nदिव्य जल चारविध प्रोक्त है: धाराज, करकाभव, तौषार और हैम।\nउन चारों में धार जल को गुणाधिक कहा गया है।\nयह विभाजन-श्लोक है; प्रत्येक भेद की परिभाषा और गुण अब पृथक् श्लोकों में आयेंगे।",
+      "shabdartha": [
+        {
+          "pada": "पानीयं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "मुनिभिः",
+          "artha_hi": "मुनियों द्वारा"
+        },
+        {
+          "pada": "प्रोक्तं",
+          "artha_hi": "कहा गया है"
+        },
+        {
+          "pada": "दिव्यं भौममिति",
+          "artha_hi": "दिव्य और भौम"
+        },
+        {
+          "pada": "द्विधा",
+          "artha_hi": "दो प्रकार से"
+        },
+        {
+          "pada": "दिव्यं",
+          "artha_hi": "दिव्य (जल)"
+        },
+        {
+          "pada": "चतुर्विधं",
+          "artha_hi": "चार प्रकार का"
+        },
+        {
+          "pada": "प्रोक्तं",
+          "artha_hi": "कहा गया है"
+        },
+        {
+          "pada": "धाराजं",
+          "artha_hi": "धाराज"
+        },
+        {
+          "pada": "करकाभवम्",
+          "artha_hi": "करका-भव (ओलाजन्य)"
+        },
+        {
+          "pada": "तौषारञ्च",
+          "artha_hi": "तथा तौषार"
+        },
+        {
+          "pada": "तथा हैमं",
+          "artha_hi": "तथा हैम"
+        },
+        {
+          "pada": "तेषु",
+          "artha_hi": "उनमें"
+        },
+        {
+          "pada": "धारं",
+          "artha_hi": "धार (जल)"
+        },
+        {
+          "pada": "गुणाधिकम्",
+          "artha_hi": "गुणों में अधिक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.004",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "धाराजल की परिभाषा — पहला कथन",
+      "sanskrit": "धाराभिः पतितं तोयं गृहीतं स्थूलवाससा ।\nशिलायां वा सुधायां वा धौतायां पतितञ्च तत् ॥४॥",
+      "anuvad_hi": "धाराजल की परिभाषा में कहा गया है कि धाराओं से गिरा हुआ जल स्थूल वस्त्र से ग्रहण किया जाये।\nअथवा वह जल धुली हुई शिला पर अथवा धुली हुई सुधा पर गिरा हो।\nदोनों स्थितियों को धार-ग्रहण में रखा गया है; श्लोक में वस्त्र की बुनावट या शिला-सुधा की मात्रा नहीं कही गई है।\nअगले श्लोक में धार जल को रखने के पात्रों की सूची आती है।",
+      "shabdartha": [
+        {
+          "pada": "धाराभिः",
+          "artha_hi": "धाराओं से"
+        },
+        {
+          "pada": "पतितं",
+          "artha_hi": "गिरा हुआ"
+        },
+        {
+          "pada": "तोयं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "गृहीतं",
+          "artha_hi": "ग्रहण किया गया"
+        },
+        {
+          "pada": "स्थूलवाससा",
+          "artha_hi": "स्थूल वस्त्र से"
+        },
+        {
+          "pada": "शिलायां वा",
+          "artha_hi": "अथवा शिला पर"
+        },
+        {
+          "pada": "सुधायां वा",
+          "artha_hi": "अथवा सुधा पर"
+        },
+        {
+          "pada": "धौतायां",
+          "artha_hi": "धुली हुई पर"
+        },
+        {
+          "pada": "पतितञ्च तत्",
+          "artha_hi": "और उस पर गिरा हुआ वह"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.005",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "धाराजल — पात्रों का कथन",
+      "sanskrit": "सौवर्णे राजते ताम्रे स्फाटिके काचनिर्मिते ।\nभाजने मृण्मये वापि स्थापितं धारमुच्यते ॥५॥",
+      "anuvad_hi": "स्वर्ण, चाँदी, ताम्र, स्फटिक और काँच-निर्मित पात्र में रखा जल धार कहा जाता है।\nमृण्मय पात्र में स्थापित जल को भी धारमुच्यते कहा गया है।\nयह सूची अगले श्लोक के गुण-कथन से पहले धार जल की पहचान का भाग है।\nश्लोक में पात्र-भेद से गुण-भेद नहीं कहा गया; पात्र केवल ‘धार’ नाम के आधार हैं।",
+      "shabdartha": [
+        {
+          "pada": "सौवर्णे",
+          "artha_hi": "स्वर्ण के"
+        },
+        {
+          "pada": "राजते",
+          "artha_hi": "चाँदी के"
+        },
+        {
+          "pada": "ताम्रे",
+          "artha_hi": "ताम्र के"
+        },
+        {
+          "pada": "स्फाटिके",
+          "artha_hi": "स्फटिक के"
+        },
+        {
+          "pada": "काचनिर्मिते",
+          "artha_hi": "काँच से निर्मित"
+        },
+        {
+          "pada": "भाजने",
+          "artha_hi": "पात्र में"
+        },
+        {
+          "pada": "मृण्मये वापि",
+          "artha_hi": "अथवा मृण्मय भी"
+        },
+        {
+          "pada": "स्थापितं",
+          "artha_hi": "स्थापित किया गया"
+        },
+        {
+          "pada": "धारमुच्यते",
+          "artha_hi": "धार कहा जाता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.006",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "धारजल के गुण",
+      "sanskrit": "धारं नीरं त्रिदोषघ्नमनिर्देश्यरसं लघु ।\nसौम्यं रसायनं बल्यं तर्पणं ह्लादि जीवनम् ॥६॥",
+      "anuvad_hi": "धार जल को त्रिदोषघ्न और लघु बताया गया है।\nउसका रस अनिर्देश्य कहा गया है — अर्थात् श्लोक उसका किसी एक निर्दिष्ट रस में समावेश नहीं करता।\nधार जल सौम्य, रसायन, बल्य, तर्पण, ह्लादकर और जीवन बताया गया है।\nइन गुणों में त्रिदोषघ्नता और अनिर्देश्य-रसता इस जल की विशेष पहचान के रूप में रखी गई हैं।",
+      "shabdartha": [
+        {
+          "pada": "धारं नीरं",
+          "artha_hi": "धार जल"
+        },
+        {
+          "pada": "त्रिदोषघ्नम्",
+          "artha_hi": "त्रिदोषघ्न"
+        },
+        {
+          "pada": "अनिर्देश्यरसं",
+          "artha_hi": "अनिर्देश्य रस वाला"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "सौम्यं",
+          "artha_hi": "सौम्य"
+        },
+        {
+          "pada": "रसायनं",
+          "artha_hi": "रसायन"
+        },
+        {
+          "pada": "बल्यं",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "तर्पणं",
+          "artha_hi": "तर्पण"
+        },
+        {
+          "pada": "ह्लादि",
+          "artha_hi": "आह्लादकर"
+        },
+        {
+          "pada": "जीवनम्",
+          "artha_hi": "जीवन"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.007",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "धारजल के अन्य गुण",
+      "sanskrit": "पाचनं मतिकृन्मूर्च्छातन्द्रादाहश्रमक्लमान् ।\nतृष्णां हरति चात्यर्थं विशेषात्प्रावृषि स्थितम् ॥७॥",
+      "anuvad_hi": "धार जल को पाचन और मतिकृत् कहा गया है।\nवह मूर्च्छा, तन्द्रा, दाह, श्रम और क्लम को हरता है, तथा तृष्णा को अत्यन्त हरता है।\nश्लोक विशेष रूप से प्रावृष् (वर्षा) में स्थित धारजल का उल्लेख करता है; ‘विशेषात्प्रावृषि स्थितम्’ स्रोत-संयुक्त पद है।\nयह गुण-कथन पिछले श्लोक के सामान्य गुणों के बाद विशिष्ट ऋतु-सन्दर्भ जोड़ता है।",
+      "shabdartha": [
+        {
+          "pada": "पाचनं",
+          "artha_hi": "पाचन"
+        },
+        {
+          "pada": "मतिकृत्",
+          "artha_hi": "बुद्धि करने वाला"
+        },
+        {
+          "pada": "मूर्च्छातन्द्रादाहश्रमक्लमान्",
+          "artha_hi": "मूर्च्छा, तन्द्रा, दाह, श्रम और क्लम को"
+        },
+        {
+          "pada": "तृष्णां",
+          "artha_hi": "तृष्णा को"
+        },
+        {
+          "pada": "हरति",
+          "artha_hi": "हरता है"
+        },
+        {
+          "pada": "चात्यर्थं",
+          "artha_hi": "और अत्यन्त"
+        },
+        {
+          "pada": "विशेषात्प्रावृषि स्थितम्",
+          "artha_hi": "विशेषकर वर्षा-ऋतु में स्थित (स्रोत-संयुक्त पद)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.008",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "धाराजल के दो भेद",
+      "sanskrit": "धाराजलं च द्विविधं गाङ्गसामुद्रभेदतः ॥८॥",
+      "anuvad_hi": "श्लोक कहता है कि धाराजल गाङ्ग और सामुद्र भेद से दोविध है।\nयह एक-पंक्ति का भेद-कथन है; गाङ्ग जल की पहचान और सामुद्र जल के गुण अगले श्लोकों में आते हैं।\nश्लोक में दोनों भेदों के गुण यहाँ नहीं कहे गये हैं।\n‘गाङ्गसामुद्रभेदतः’ स्रोत-संयुक्त पद है और मूल-पंक्ति में यथावत् रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "धाराजलं",
+          "artha_hi": "धाराजल"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "द्विविधं",
+          "artha_hi": "दो प्रकार का"
+        },
+        {
+          "pada": "गाङ्गसामुद्रभेदतः",
+          "artha_hi": "गाङ्ग और सामुद्र-भेद से"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.009",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "गाङ्ग-वर्षा का कथन",
+      "sanskrit": "आकाशगङ्गासम्बन्धिजलमादाय दिग्गजाः ।\nमेघैरन्तरिता वृष्टिं कुर्वन्तीति वचः सताम् ॥९॥",
+      "anuvad_hi": "श्लोक सत्पुरुषों के वचन के रूप में कहता है कि दिग्गज आकाशगङ्गासम्बन्धी जल लेकर मेघों से अन्तरित होकर वृष्टि करते हैं।\nयह कथन गाङ्ग जल की उत्पत्ति-परम्परा के रूप में रखा गया है; श्लोक इसे ‘सताम् वचः’ कहकर प्रस्तुत करता है।\n‘आकाशगङ्गासम्बन्धिजलमादाय’ स्रोत-संयुक्त पद है और मूल-पंक्ति में तोड़ा नहीं गया है।\nइस श्लोक में गाङ्ग जल के गुण नहीं कहे गये; गुण पहचान-श्लोक के बाद आते हैं।",
+      "shabdartha": [
+        {
+          "pada": "आकाशगङ्गासम्बन्धिजलमादाय",
+          "artha_hi": "आकाशगङ्गा-सम्बन्धी जल लेकर (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "दिग्गजाः",
+          "artha_hi": "दिग्गज"
+        },
+        {
+          "pada": "मेघैः",
+          "artha_hi": "मेघों से"
+        },
+        {
+          "pada": "अन्तरिता",
+          "artha_hi": "अन्तरित होकर"
+        },
+        {
+          "pada": "वृष्टिं कुर्वन्तीति",
+          "artha_hi": "वृष्टि करते हैं — ऐसा"
+        },
+        {
+          "pada": "वचः सताम्",
+          "artha_hi": "सत्पुरुषों का वचन है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.010",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "गाङ्गजल — आश्विन और चरक-वचन",
+      "sanskrit": "गाङ्गमाश्वयुजे मासि प्रायो वर्षति वारिदः ।\nसर्वथा तज्जलं ज्ञेयं तथैव चरके वचः ॥१०॥",
+      "anuvad_hi": "श्लोक कहता है कि आश्विन मास में मेघ प्रायः गाङ्ग जल बरसाता है।\nउस जल को सर्वथा उसी प्रकार जानना चाहिए, और ऐसी ही बात चरक में वचन के रूप में कही गई है।\nयह श्लोक काल-सन्दर्भ देता है; गाङ्ग जल की परीक्षा अगले श्लोक में है।\nश्लोक में ‘प्रायः’ शब्द रखा गया है; इसलिए कथन निरपवाद नियम के रूप में नहीं बढ़ाया गया है।",
+      "shabdartha": [
+        {
+          "pada": "गाङ्गम्",
+          "artha_hi": "गाङ्ग (जल)"
+        },
+        {
+          "pada": "आश्वयुजे मासि",
+          "artha_hi": "आश्विन मास में"
+        },
+        {
+          "pada": "प्रायो",
+          "artha_hi": "प्रायः"
+        },
+        {
+          "pada": "वर्षति",
+          "artha_hi": "बरसाता है"
+        },
+        {
+          "pada": "वारिदः",
+          "artha_hi": "मेघ"
+        },
+        {
+          "pada": "सर्वथा",
+          "artha_hi": "सर्वथा"
+        },
+        {
+          "pada": "तज्जलं ज्ञेयं",
+          "artha_hi": "वह जल जानना चाहिए"
+        },
+        {
+          "pada": "तथैव",
+          "artha_hi": "उसी प्रकार"
+        },
+        {
+          "pada": "चरके वचः",
+          "artha_hi": "चरक में वचन है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.011",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "गाङ्गजल की पहचान",
+      "sanskrit": "स्थापिते हेमजे पात्रे राजते मृण्मयेऽपि वा ।\nशाल्यन्नं येन संसिक्तं भवेदक्लेदि वर्णवत् ।\nतद् गाङ्गं सर्वदोषघ्नं ज्ञेयं सामुद्रमन्यथा ॥११॥",
+      "anuvad_hi": "गाङ्ग पहचान का आधार यह कहा गया है कि स्वर्ण, चाँदी अथवा मृण्मय पात्र में रखा जल, जिससे शालि-अन्न सिंचा/भिगोया जाये, अक्लेदि और वर्णवान् हो।\nऐसा जल गाङ्ग और सर्वदोषघ्न जानना चाहिए।\nअन्यथा — अर्थात् इस पहचान के विपरीत लक्षण मिलने पर — उसे सामुद्र जानना कहा गया है।\nयह श्लोक गाङ्ग-सामुद्र भेद की व्यावहारिक परीक्षा है; सामुद्र के गुण अगले श्लोक में कहे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "स्थापिते",
+          "artha_hi": "स्थापित किये गये"
+        },
+        {
+          "pada": "हेमजे पात्रे",
+          "artha_hi": "स्वर्ण-पात्र में"
+        },
+        {
+          "pada": "राजते",
+          "artha_hi": "चाँदी के"
+        },
+        {
+          "pada": "मृण्मयेऽपि वा",
+          "artha_hi": "अथवा मृण्मय भी"
+        },
+        {
+          "pada": "शाल्यन्नं",
+          "artha_hi": "शालि-अन्न"
+        },
+        {
+          "pada": "येन",
+          "artha_hi": "जिससे"
+        },
+        {
+          "pada": "संसिक्तं",
+          "artha_hi": "सिंचा/भिगोया गया"
+        },
+        {
+          "pada": "भवेदक्लेदि",
+          "artha_hi": "अक्लेदि हो"
+        },
+        {
+          "pada": "वर्णवत्",
+          "artha_hi": "वर्णवान्"
+        },
+        {
+          "pada": "तद् गाङ्गं",
+          "artha_hi": "वह गाङ्ग"
+        },
+        {
+          "pada": "सर्वदोषघ्नं ज्ञेयं",
+          "artha_hi": "सर्वदोषघ्न जानना चाहिए"
+        },
+        {
+          "pada": "सामुद्रमन्यथा",
+          "artha_hi": "अन्यथा सामुद्र"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥११॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.012",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "सामुद्रजल के गुण",
+      "sanskrit": "तत्तु सक्षारलवणं शुक्रदृष्टिबलापहम् ।\nविस्रञ्च दोषलं तीक्ष्णं सर्वकर्मसु नो हितम् ॥१२॥",
+      "anuvad_hi": "सामुद्र जल को क्षार-लवण सहित बताया गया है।\nवह शुक्र, दृष्टि और बल का अपहारी, विस्र, दोषल और तीक्ष्ण कहा गया है।\nश्लोक स्पष्ट कहता है कि वह सभी कर्मों में हित नहीं है।\nयह कथन पिछले श्लोक की ‘अन्यथा सामुद्र’ पहचान से जुड़ा है; गाङ्ग के सर्वदोषघ्न कथन के विपरीत यह सामुद्र का दोष-कथन है।",
+      "shabdartha": [
+        {
+          "pada": "तत्तु",
+          "artha_hi": "वह तो"
+        },
+        {
+          "pada": "सक्षारलवणं",
+          "artha_hi": "क्षार और लवण सहित"
+        },
+        {
+          "pada": "शुक्रदृष्टिबलापहम्",
+          "artha_hi": "शुक्र, दृष्टि और बल हरने वाला"
+        },
+        {
+          "pada": "विस्रञ्च",
+          "artha_hi": "तथा विस्र (दुर्गन्धयुक्त)"
+        },
+        {
+          "pada": "दोषलं",
+          "artha_hi": "दोषल"
+        },
+        {
+          "pada": "तीक्ष्णं",
+          "artha_hi": "तीक्ष्ण"
+        },
+        {
+          "pada": "सर्वकर्मसु",
+          "artha_hi": "सभी कर्मों में"
+        },
+        {
+          "pada": "नो हितम्",
+          "artha_hi": "हित नहीं है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.013",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "आश्विन में सामुद्रजल",
+      "sanskrit": "सामुद्रं त्वाश्विने मासि गुणैर्गाङ्गवदादिशेत् ।\nयतोऽगस्त्यस्य दिव्यर्षेरुदयात्सकलं जलम् ॥१३॥",
+      "anuvad_hi": "आश्विन मास में सामुद्र जल को गुणों में गाङ्ग-वत् आदेश करने को कहा गया है।\nकारण यह बताया गया है कि दिव्य ऋषि अगस्त्य के उदय से सकल जल (उसी प्रकार का) हो जाता है।\nयह कथन सामुद्र जल के सामान्य दोष-कथन का मास-विशेष अपवाद है।\nश्लोककाल-सीमा आश्विन मास तक रखी गई है; अन्य मासों में सामुद्र के गुण पिछले श्लोक वाले ही माने जायेंगे।",
+      "shabdartha": [
+        {
+          "pada": "सामुद्रं",
+          "artha_hi": "सामुद्र (जल)"
+        },
+        {
+          "pada": "त्वाश्विने मासि",
+          "artha_hi": "तो आश्विन मास में"
+        },
+        {
+          "pada": "गुणैर्गाङ्गवदादिशेत्",
+          "artha_hi": "गुणों में गाङ्ग-वत् आदेश करना चाहिए"
+        },
+        {
+          "pada": "यतोऽगस्त्यस्य",
+          "artha_hi": "क्योंकि अगस्त्य के"
+        },
+        {
+          "pada": "दिव्यर्षेरुदयात्सकलं जलम्",
+          "artha_hi": "दिव्य ऋषि के उदय से सकल जल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.014",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "निर्मल दिव्यजल और वर्षा में सविषता",
+      "sanskrit": "निर्मलं निर्विषं स्वादु शुक्रलं स्याददोषलम् ।\nफूत्कारविषवातेन नागानां व्योमचारिणाम् ।\nवर्षासु सविषं तोयं दिव्यमप्याश्विनं विना ॥१४॥",
+      "anuvad_hi": "श्लोक दिव्य जल को निर्मल, निर्विष, स्वादु, शुक्रल और अदोषल कहता है।\nदूसरी ओर वर्षाओं में आकाशचारी नागों के फुङ्कार-विष-वायु से जल सविष हो जाता है।\nआश्विन मास को छोड़कर दिव्य जल भी वर्षाओं में सविष बताया गया है — यही पिछले श्लोक के आश्विन-अपवाद का कारण-कथन है।\nयहाँ ‘आश्विनं विना’ अपवाद स्पष्ट रखा गया है; सब दिव्य जल पर सविषता का नियम लागू नहीं किया गया है।",
+      "shabdartha": [
+        {
+          "pada": "निर्मलं",
+          "artha_hi": "निर्मल"
+        },
+        {
+          "pada": "निर्विषं",
+          "artha_hi": "निर्विष"
+        },
+        {
+          "pada": "स्वादु",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "शुक्रलं",
+          "artha_hi": "शुक्रल"
+        },
+        {
+          "pada": "स्याददोषलम्",
+          "artha_hi": "हो, अदोषल"
+        },
+        {
+          "pada": "फूत्कारविषवातेन",
+          "artha_hi": "फुङ्कार के विष-वायु से"
+        },
+        {
+          "pada": "नागानां",
+          "artha_hi": "नागों के"
+        },
+        {
+          "pada": "व्योमचारिणाम्",
+          "artha_hi": "आकाश में विचरण करने वालों के"
+        },
+        {
+          "pada": "वर्षासु",
+          "artha_hi": "वर्षाओं में"
+        },
+        {
+          "pada": "सविषं",
+          "artha_hi": "सविष"
+        },
+        {
+          "pada": "तोयं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "दिव्यमप्याश्विनं विना",
+          "artha_hi": "आश्विन को छोड़कर दिव्य भी"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.015",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "अनार्तवजल",
+      "sanskrit": "अनार्तवं प्रमुञ्चन्ति वारि वारिधरास्तु यत् ।\nतत्त्रिदोषाय सर्वेषां देहिनां परिकीर्तितम् ॥१५॥",
+      "anuvad_hi": "अनार्तव जल वह है जिसे मेघ ऋतु के बाहर छोड़ते हैं।\nवह जल सभी देहधारियों के लिये त्रिदोष के रूप में परिकीर्तित है।\nयह श्लोक अनार्तव वर्षा को दिव्य जल के भीतर ही दोषयुक्त भेद के रूप में रखता है।\nश्लोक में ‘सर्वेषां देहिनां’ कहा गया है; इसलिए दोष-कथन किसी विशेष देह-प्रकार तक सीमित नहीं किया गया है।",
+      "shabdartha": [
+        {
+          "pada": "अनार्तवं",
+          "artha_hi": "ऋतु के बाहर"
+        },
+        {
+          "pada": "प्रमुञ्चन्ति",
+          "artha_hi": "छोड़ते हैं"
+        },
+        {
+          "pada": "वारि",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "वारिधरास्तु यत्",
+          "artha_hi": "मेघ जो"
+        },
+        {
+          "pada": "तत्त्रिदोषाय",
+          "artha_hi": "वह त्रिदोष के लिए"
+        },
+        {
+          "pada": "सर्वेषां देहिनां",
+          "artha_hi": "सभी देहधारियों के"
+        },
+        {
+          "pada": "परिकीर्तितम्",
+          "artha_hi": "परिकीर्तित है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.016",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "करकाभव जल की परिभाषा",
+      "sanskrit": "दिव्यवाय्वग्निसंयोगात् संहताः खात्पतन्ति याः ।\nपाषाणखण्डवच्चापस्ताः कारक्योऽमृतोपमाः ॥१६॥",
+      "anuvad_hi": "करकाभव जल की उत्पत्ति दिव्य वायु और अग्नि के संयोग से कही गई है।\nआकाश से पाषाण-खण्डों के समान जो संहत जल गिरते हैं, वे कारकी कहे गये हैं और अमृत-समान बताये गये हैं।\nयह परिभाषा-श्लोक है; इन कारकी बूँदों के गुण अगले श्लोक में कहे गये हैं।\n‘अमृतोपमाः’ समानता-कथन है; अमृत के गुण यहाँ नहीं गिनाये गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "दिव्यवाय्वग्निसंयोगात्",
+          "artha_hi": "दिव्य वायु और अग्नि के संयोग से"
+        },
+        {
+          "pada": "संहताः",
+          "artha_hi": "संहत हुए"
+        },
+        {
+          "pada": "खात्पतन्ति याः",
+          "artha_hi": "आकाश से गिरते हैं (जो)"
+        },
+        {
+          "pada": "पाषाणखण्डवच्चापः",
+          "artha_hi": "पाषाण-खण्डों के समान जल"
+        },
+        {
+          "pada": "ताः कारक्योऽमृतोपमाः",
+          "artha_hi": "वे कारकी (ओलावृष्टि-बूँदें) अमृत-समान हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.017",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "करकाजल के गुण",
+      "sanskrit": "करकाजं जलं रूक्षं विशदं गुरु च स्थिरम् ।\nदारुणं शीतलं सान्द्रं पित्तहृत्कफवातकृत् ॥१७॥",
+      "anuvad_hi": "करकाज जल को रूक्ष, विशद, गुरु और स्थिर बताया गया है।\nवह दारुण, शीतल और सान्द्र भी कहा गया है।\nअन्तिम पद में उसे पित्तहृत् और कफवातकृत् कहा गया है; ‘पित्तहृत्कफवातकृत्’ स्रोत-संयुक्त पद है।\nयहाँ गुरुता के साथ पित्तहृतता और कफवातकृतता साथ रखी गई हैं; श्लोक उन्हें अलग-अलग नहीं सुलझाता।",
+      "shabdartha": [
+        {
+          "pada": "करकाजं जलं",
+          "artha_hi": "करका से उत्पन्न जल"
+        },
+        {
+          "pada": "रूक्षं",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "विशदं",
+          "artha_hi": "विशद"
+        },
+        {
+          "pada": "गुरु च",
+          "artha_hi": "और गुरु"
+        },
+        {
+          "pada": "स्थिरम्",
+          "artha_hi": "स्थिर"
+        },
+        {
+          "pada": "दारुणं",
+          "artha_hi": "दारुण"
+        },
+        {
+          "pada": "शीतलं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "सान्द्रं",
+          "artha_hi": "सान्द्र"
+        },
+        {
+          "pada": "पित्तहृत्कफवातकृत्",
+          "artha_hi": "पित्त हरने वाला, कफ और वात करने वाला (स्रोत-संयुक्त पद)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.018",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "तुषारजल की परिभाषा",
+      "sanskrit": "अपि नद्याः समुद्रान्ते वह्निरापस्तदुद्भवाः ।\nधूमावयवनिर्मुक्तास्तुषाराख्यास्तु ताः स्मृताः ॥१८॥",
+      "anuvad_hi": "श्लोक नदी के समुद्रान्त और वह्नि से उत्पन्न जल का उल्लेख करता है।\nधूम-अवयवों से निर्मुक्त उन जलों को तुषार नाम से स्मृत कहा गया है।\nपरिभाषा का केन्द्र ‘धूमावयवनिर्मुक्ताः’ और ‘तुषाराख्याः’ पदों में है; श्लोक इस उत्पत्ति-क्रम को इससे आगे नहीं खोलता।\nयह परिभाषा-श्लोक है; तुषारजल के गुण अगले श्लोक में कहे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "अपि नद्याः समुद्रान्ते",
+          "artha_hi": "नदी के समुद्रान्त में भी"
+        },
+        {
+          "pada": "वह्निरापस्तदुद्भवाः",
+          "artha_hi": "वह्नि; उससे उत्पन्न जल"
+        },
+        {
+          "pada": "धूमावयवनिर्मुक्ताः",
+          "artha_hi": "धूम-अवयवों से निर्मुक्त"
+        },
+        {
+          "pada": "तुषाराख्यास्तु ताः स्मृताः",
+          "artha_hi": "वे तुषार नाम से स्मृत हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.019",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "तुषाराम्बु के गुण",
+      "sanskrit": "अपथ्याः प्राणिनां प्रायो भूरुहाणां तु नाहिताः ।\nतुषाराम्बु हिमं रूक्षं स्याद्वातलमपित्तलम् ।\nकफोरुस्तम्भकण्ठाग्निमेहगण्डादिरोगनुत् ॥१९॥",
+      "anuvad_hi": "तुषारजल प्राणियों के लिये प्रायः अपथ्य बताया गया है, परन्तु वृक्षों के लिये अहित नहीं कहा गया है।\nउसे हिम, रूक्ष, वातल और अपित्तल कहा गया है।\nअन्तिम स्रोत-संयुक्त पद में कफ, ऊरुस्तम्भ, कण्ठाग्नि, मेह, गण्ड आदि रोगों का नाश करने वाला कहा गया है।\nयहाँ ‘प्रायः’ शब्द रखा गया है; इसलिए अपथ्यता को निरपवाद नियम नहीं बनाया गया है।",
+      "shabdartha": [
+        {
+          "pada": "अपथ्याः",
+          "artha_hi": "अपथ्य"
+        },
+        {
+          "pada": "प्राणिनां प्रायो",
+          "artha_hi": "प्राणियों के लिये प्रायः"
+        },
+        {
+          "pada": "भूरुहाणां तु नाहिताः",
+          "artha_hi": "परन्तु वृक्षों के लिये अहित नहीं"
+        },
+        {
+          "pada": "तुषाराम्बु",
+          "artha_hi": "तुषार-जल"
+        },
+        {
+          "pada": "हिमं",
+          "artha_hi": "हिम (शीत)"
+        },
+        {
+          "pada": "रूक्षं",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "स्याद्वातलम्",
+          "artha_hi": "वातल हो"
+        },
+        {
+          "pada": "अपित्तलम्",
+          "artha_hi": "अपित्तल"
+        },
+        {
+          "pada": "कफोरुस्तम्भकण्ठाग्निमेहगण्डादिरोगनुत्",
+          "artha_hi": "कफ, ऊरुस्तम्भ, कण्ठाग्नि, मेह, गण्ड आदि रोगों का नाश करने वाला (स्रोत-संयुक्त पद)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥१९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.020",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "हैमजल की परिभाषा",
+      "sanskrit": "हिमवच्छिखरादिभ्यो द्रवीभूयाभिवर्षति ।\nयत्तदेव हिमं हैमं जलमाहुर्मनीषिणः ॥२०॥",
+      "anuvad_hi": "हैमजल की परिभाषा है: हिमालय के शिखर आदि से द्रव होकर जो बरसता है।\nमनीषियों ने उसी को हिम और हैम जल कहा है।\nयह परिभाषा-श्लोक है; हैमजल के गुण अगले श्लोक में कहे गये हैं।\nश्लोक में ‘हिम’ और ‘हैम’ दोनों नाम एक ही जल के लिये रखे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "हिमवच्छिखरादिभ्यो",
+          "artha_hi": "हिमवान् के शिखर आदि से"
+        },
+        {
+          "pada": "द्रवीभूयाभिवर्षति",
+          "artha_hi": "द्रव होकर बरसता है"
+        },
+        {
+          "pada": "यत्तदेव हिमं हैमं जलमाहुर्मनीषिणः",
+          "artha_hi": "जो वही हिम है, हैम जल मनीषियों ने कहा है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.021",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "हैमजल के गुण",
+      "sanskrit": "हिमाम्बु शीतं पित्तघ्नं गुरु वातविवर्द्धनम् ।\nऔर्वानलधूमेरितमम्बु समुद्रस्य यद्घनीभूतम् ।\nपवनानीतमुदीच्यां तद्धिममिति कथ्यते सद्धिः ।\nहिमन्तु शीतलं रूक्षं दारुणं सूक्ष्ममित्यपि ।\nन तद् दूषयते वातं न च पित्तं न वा कफम् ॥२१॥",
+      "anuvad_hi": "हिमाम्बु को शीत, पित्तघ्न, गुरु और वातविवर्द्धन बताया गया है।\nऔर्वानल के धूम से प्रेरित समुद्र का घनीभूत जल, जो पवन से उत्तर की ओर लाया गया हो, सत्पुरुषों द्वारा हिम कहा जाता है; यह पंक्ति स्रोत में ज्यों-की-त्यों रखी गई है।\nहिम को शीतल, रूक्ष, दारुण और सूक्ष्म भी कहा गया है।\nअन्त में श्लोक कहता है कि वह न वात को दूषित करता है, न पित्त को, न कफ को; गुरुता-वातवृद्धि और अदोषता के कथन साथ-साथ रखे गये हैं, श्लोक उन्हें सुलझाता नहीं है।",
+      "shabdartha": [
+        {
+          "pada": "हिमाम्बु",
+          "artha_hi": "हिम-जल"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीत"
+        },
+        {
+          "pada": "पित्तघ्नं",
+          "artha_hi": "पित्तघ्न"
+        },
+        {
+          "pada": "गुरु",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "वातविवर्द्धनम्",
+          "artha_hi": "वात-विवर्द्धन"
+        },
+        {
+          "pada": "और्वानलधूमेरितमम्बु समुद्रस्य यद्घनीभूतम्",
+          "artha_hi": "और्वानल के धूम से प्रेरित समुद्र का जो घनीभूत जल (स्रोत-पंक्ति)"
+        },
+        {
+          "pada": "पवनानीतमुदीच्यां",
+          "artha_hi": "उत्तर की ओर पवन से लाया गया"
+        },
+        {
+          "pada": "तद्धिममिति कथ्यते सद्धिः",
+          "artha_hi": "वह हिम इस प्रकार सत्पुरुषों द्वारा कहा जाता है"
+        },
+        {
+          "pada": "हिमन्तु शीतलं रूक्षं दारुणं सूक्ष्ममित्यपि",
+          "artha_hi": "परन्तु हिम शीतल, रूक्ष, दारुण, सूक्ष्म भी है"
+        },
+        {
+          "pada": "न तद् दूषयते वातं न च पित्तं न वा कफम्",
+          "artha_hi": "वह वात को दूषित नहीं करता, न पित्त को, न कफ को"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.022",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "भौमजल के तीन भेद",
+      "sanskrit": "भौममम्भो निगदितं प्रथमं त्रिविधं बुधैः ।\nजाङ्गलं परमानूपं ततः साधारणं क्रमात् ॥२२॥",
+      "anuvad_hi": "भौम जल बुधजनों द्वारा पहले तीनविध कहा गया है।\nक्रम से जाङ्गल, परमानूप और साधारण — ये तीन भेद बताये गये हैं।\nयह वर्गीकरण-श्लोक है; प्रत्येक भेद के देश-लक्षण अगले श्लोकों में कहे गये हैं।\n‘परमानूपं’ स्रोत-रूप है; उसके आगे अर्थ यहाँ नहीं बढ़ाया गया है।",
+      "shabdartha": [
+        {
+          "pada": "भौममम्भो",
+          "artha_hi": "भौम जल"
+        },
+        {
+          "pada": "निगदितं",
+          "artha_hi": "कहा गया है"
+        },
+        {
+          "pada": "प्रथमं",
+          "artha_hi": "पहले"
+        },
+        {
+          "pada": "त्रिविधं",
+          "artha_hi": "तीन प्रकार का"
+        },
+        {
+          "pada": "बुधैः",
+          "artha_hi": "बुद्धिमानों द्वारा"
+        },
+        {
+          "pada": "जाङ्गलं",
+          "artha_hi": "जाङ्गल"
+        },
+        {
+          "pada": "परमानूपं",
+          "artha_hi": "परमानूप"
+        },
+        {
+          "pada": "ततः साधारणं क्रमात्",
+          "artha_hi": "तत्पश्चात् क्रम से साधारण"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.023",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "जाङ्गल देश और जल",
+      "sanskrit": "अल्पोदकोऽल्पवृक्षश्च पित्तवातामयान्वितः ।\nज्ञातव्यो जाङ्गलो देशस्तत्रत्यं जाङ्गलं जलम् ॥२३॥",
+      "anuvad_hi": "जाङ्गल देश का लक्षण अल्प जल, अल्प वृक्ष और पित्त-वात रोगों से युक्त होना बताया गया है।\nऐसे देश को जाङ्गल जानना चाहिए, और वहाँ के जल को जाङ्गल कहा गया है।\nयह देश-लक्षण से जल-नाम का नियम है; जाङ्गल जल के गुण दो श्लोक बाद कहे गये हैं।\nश्लोक में देश के लक्षण पहले और जल का नाम बाद में रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "अल्पोदको",
+          "artha_hi": "अल्प जल वाला"
+        },
+        {
+          "pada": "अल्पवृक्षश्च",
+          "artha_hi": "और अल्प वृक्षों वाला"
+        },
+        {
+          "pada": "पित्तवातामयान्वितः",
+          "artha_hi": "पित्त-वात रोगों से युक्त"
+        },
+        {
+          "pada": "ज्ञातव्यो जाङ्गलो देशः",
+          "artha_hi": "जाङ्गल देश जानना चाहिए"
+        },
+        {
+          "pada": "तत्रत्यं जाङ्गलं जलम्",
+          "artha_hi": "वहाँ का जल जाङ्गल है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.024",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "आनूप देश और जल",
+      "sanskrit": "बह्वम्बुर्बहुवृक्षश्च वातश्लेष्मामयान्वितः ।\nदेशोऽनूप इति ख्यात आनूपं तद्भवं जलम् ॥२४॥",
+      "anuvad_hi": "आनूप देश बहुत जल, बहुत वृक्ष और वात-श्लेष्म रोगों से युक्त बताया गया है।\nऐसा देश अनूप प्रसिद्ध है, और उससे उत्पन्न जल आनूप कहा गया है।\nयह श्लोक पिछले श्लोक के जाङ्गल-लक्षण के विपरीत अनूप-लक्षण देता है।\nजल का नाम देश से उत्पन्न होने के आधार पर रखा गया है; गुण अगले श्लोकों में आयेंगे।",
+      "shabdartha": [
+        {
+          "pada": "बह्वम्बुः",
+          "artha_hi": "बहुत जल वाला"
+        },
+        {
+          "pada": "बहुवृक्षश्च",
+          "artha_hi": "और बहुत वृक्षों वाला"
+        },
+        {
+          "pada": "वातश्लेष्मामयान्वितः",
+          "artha_hi": "वात-श्लेष्म रोगों से युक्त"
+        },
+        {
+          "pada": "देशोऽनूप इति ख्यात",
+          "artha_hi": "देश अनूप इस प्रकार प्रसिद्ध है"
+        },
+        {
+          "pada": "आनूपं तद्भवं जलम्",
+          "artha_hi": "उससे उत्पन्न जल आनूप है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.025",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "साधारण देश और जल",
+      "sanskrit": "मिश्रचिह्नस्तु यो देशः स हि साधारणः स्मृतः ।\nतस्मिन्देशे यदुदकं तत्तु साधारणं स्मृतम् ॥२५॥",
+      "anuvad_hi": "मिश्र-चिह्न वाला देश साधारण स्मृत बताया गया है।\nउस देश में जो जल है, वह साधारण स्मृत है।\nयह श्लोक जाङ्गल और आनूप के बीच तीसरे देश-भेद का लक्षण देता है।\n‘मिश्रचिह्न’ से श्लोक का तात्पर्य दोनों पूर्व-लक्षणों का मिला हुआ चिह्न है; इससे आगे देश की कोई अन्य पहचान यहाँ नहीं जोड़ी गई है।",
+      "shabdartha": [
+        {
+          "pada": "मिश्रचिह्नस्तु यो देशः",
+          "artha_hi": "जो देश मिश्र-चिह्न वाला है"
+        },
+        {
+          "pada": "स हि साधारणः स्मृतः",
+          "artha_hi": "वह साधारण स्मृत है"
+        },
+        {
+          "pada": "तस्मिन्देशे यदुदकं",
+          "artha_hi": "उस देश में जो जल है"
+        },
+        {
+          "pada": "तत्तु साधारणं स्मृतम्",
+          "artha_hi": "वह साधारण स्मृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.026",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "जाङ्गल जल के गुण",
+      "sanskrit": "जाङ्गलं सलिलं रूक्षं लवणं लघु पित्तनुत् ।\nवह्निकृत्कफहृत्पथ्यं विकारान्हरते बहून् ॥२६॥",
+      "anuvad_hi": "जाङ्गल जल को रूक्ष, लवण और लघु बताया गया है।\nवह पित्तनुत्, वह्निकृत्, कफहृत् और पथ्य कहा गया है।\nश्लोक अन्त में कहता है कि वह बहुत विकारों को हरता है।\n‘बहून्’ विकारों की सूची श्लोक में नहीं दी गई; यहाँ भी केवल ‘बहुत विकार’ तक रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "जाङ्गलं सलिलं",
+          "artha_hi": "जाङ्गल जल"
+        },
+        {
+          "pada": "रूक्षं",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "लवणं",
+          "artha_hi": "लवण"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "पित्तनुत्",
+          "artha_hi": "पित्त का नाश करने वाला"
+        },
+        {
+          "pada": "वह्निकृत्",
+          "artha_hi": "अग्नि करने वाला"
+        },
+        {
+          "pada": "कफहृत्",
+          "artha_hi": "कफ हरने वाला"
+        },
+        {
+          "pada": "पथ्यं",
+          "artha_hi": "पथ्य"
+        },
+        {
+          "pada": "विकारान्हरते बहून्",
+          "artha_hi": "बहुत विकारों को हरता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.027",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "आनूप जल के गुण",
+      "sanskrit": "आनूपं वार्यभिष्यन्दि स्वादु स्निग्धं घनं गुरु ।\nवह्निहृत्कफकृद्धृद्यं विकारान्हरते बहून् ॥२७॥",
+      "anuvad_hi": "आनूप जल को अभिष्यन्दि, स्वादु, स्निग्ध, घन और गुरु बताया गया है।\nवह वह्निहृत्, कफकृत् और हृद्य कहा गया है।\nश्लोक अन्त में कहता है कि वह बहुत विकारों को हरता है; विकारों की सूची श्लोक में नहीं दी गई है।\nयह कथन जाङ्गल जल के रूक्ष-लघु-पथ्य कथन से विपरीत दिशा में रखा गया है; दोनों साथ-साथ रखे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "आनूपं वारि",
+          "artha_hi": "आनूप जल"
+        },
+        {
+          "pada": "अभिष्यन्दि",
+          "artha_hi": "अभिष्यन्दि"
+        },
+        {
+          "pada": "स्वादु",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "स्निग्धं",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "घनं",
+          "artha_hi": "घन"
+        },
+        {
+          "pada": "गुरु",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "वह्निहृत्",
+          "artha_hi": "वह्नि हरने वाला"
+        },
+        {
+          "pada": "कफकृत्",
+          "artha_hi": "कफ करने वाला"
+        },
+        {
+          "pada": "हृद्यं",
+          "artha_hi": "हृद्य"
+        },
+        {
+          "pada": "विकारान्हरते बहून्",
+          "artha_hi": "बहुत विकारों को हरता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.028",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "साधारण जल के गुण",
+      "sanskrit": "साधारणं तु मधुरं दीपनं शीतलं लघु ।\nतर्पणं रोचनं तृष्णादाहदोषत्रयप्रणुत् ॥२८॥",
+      "anuvad_hi": "साधारण जल को मधुर, दीपन, शीतल और लघु बताया गया है।\nउसे तर्पण और रोचन भी कहा गया है।\nअन्तिम स्रोत-संयुक्त पद में तृष्णा, दाह और दोषत्रय का प्रणाशक कहा गया है।\nयह कथन जाङ्गल और आनूप जल के गुणों के बाद तीसरे भौम-भेद का गुण है।",
+      "shabdartha": [
+        {
+          "pada": "साधारणं तु",
+          "artha_hi": "साधारण तो"
+        },
+        {
+          "pada": "मधुरं",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "दीपनं",
+          "artha_hi": "दीपन"
+        },
+        {
+          "pada": "शीतलं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "तर्पणं",
+          "artha_hi": "तर्पण"
+        },
+        {
+          "pada": "रोचनं",
+          "artha_hi": "रोचन"
+        },
+        {
+          "pada": "तृष्णादाहदोषत्रयप्रणुत्",
+          "artha_hi": "तृष्णा, दाह और दोषत्रय का प्रणाशक (स्रोत-संयुक्त पद)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.029",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "नादेयजल — परिभाषा और गुण",
+      "sanskrit": "नद्या नदस्य वा नीरं नादेयमिति कीर्तितम् ।\nनादेयमुदकं रूक्षं वातलं लघु दीपनम् ।\nअनभिष्यन्दि विशदं कटुकं कफपित्तनुत् ॥२९॥",
+      "anuvad_hi": "नदी अथवा नद का जल नादेय कीर्तित बताया गया है।\nउसी श्लोक में नादेय जल को रूक्ष, वातल, लघु और दीपन कहा गया है।\nवह अनभिष्यन्दि, विशद और कटु बताया गया है, तथा कफ-पित्तनुत् कहा गया है।\nयह श्लोक परिभाषा और गुण दोनों एक साथ देता है; नदियों के भेद अगले श्लोकों में आयेंगे।",
+      "shabdartha": [
+        {
+          "pada": "नद्या नदस्य वा नीरं",
+          "artha_hi": "नदी अथवा नद का जल"
+        },
+        {
+          "pada": "नादेयमिति कीर्तितम्",
+          "artha_hi": "नादेय इस प्रकार कीर्तित है"
+        },
+        {
+          "pada": "नादेयमुदकं",
+          "artha_hi": "नादेय जल"
+        },
+        {
+          "pada": "रूक्षं",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "वातलं",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "दीपनम्",
+          "artha_hi": "दीपन"
+        },
+        {
+          "pada": "अनभिष्यन्दि",
+          "artha_hi": "अनभिष्यन्दि"
+        },
+        {
+          "pada": "विशदं",
+          "artha_hi": "विशद"
+        },
+        {
+          "pada": "कटुकं",
+          "artha_hi": "कटु"
+        },
+        {
+          "pada": "कफपित्तनुत्",
+          "artha_hi": "कफ-पित्त का नाशक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥२९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.030",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "नदियों के सामान्य भेद",
+      "sanskrit": "नद्यः शीघ्रवहा लघ्व्यः सर्वा याश्चामलोदकाः ।\nगुर्व्यः शैवलसंछन्ना मन्दगाः कलुषाश्च याः ॥३०॥",
+      "anuvad_hi": "शीघ्र बहने वाली नदियाँ लघु कही गई हैं, और वे सब जिनका जल निर्मल है वे भी लघु बताई गई हैं।\nगुरु वे नदियाँ कही गई हैं जो शैवाल से आच्छन्न हैं, मन्द गति वाली हैं और कलुष हैं।\nयह श्लोक नदियों के जल-गुण का सामान्य नियम है; विशेष नदियों के नाम अगले श्लोकों में आते हैं।\nश्लोक में गति और निर्मलता को लघुता का आधार, तथा शैवाल-मन्दता-कलुषता को गुरुता का आधार रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "नद्यः शीघ्रवहा",
+          "artha_hi": "नदियाँ शीघ्र-बहने वाली"
+        },
+        {
+          "pada": "लघ्व्यः",
+          "artha_hi": "लघु हैं"
+        },
+        {
+          "pada": "सर्वा याश्चामलोदकाः",
+          "artha_hi": "और जिन सब का जल निर्मल है"
+        },
+        {
+          "pada": "गुर्व्यः",
+          "artha_hi": "गुरु हैं"
+        },
+        {
+          "pada": "शैवलसंछन्ना",
+          "artha_hi": "शैवाल से आच्छन्न"
+        },
+        {
+          "pada": "मन्दगाः",
+          "artha_hi": "मन्द गति वाली"
+        },
+        {
+          "pada": "कलुषाश्च याः",
+          "artha_hi": "और जो कलुष हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.031",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "हिमवत्-प्रभव नदियाँ",
+      "sanskrit": "हिमवत्प्रभवाः पथ्या नद्योऽश्माहतपाथसः ।\nगङ्गाशतद्रुसरयूयमुनाद्या गुणोत्तमाः ॥३१॥",
+      "anuvad_hi": "हिमवान् से उत्पन्न नदियाँ पथ्य कही गई हैं; उनका जल पाषाण पर आहत बताया गया है।\nगङ्गा, शतद्रु, सरयू, यमुना आदि को गुणों में उत्तम कहा गया है।\nपहली पंक्ति में ‘अश्माहतपाथसः’ स्रोत-संयुक्त पद है और मूल-पंक्ति में यथावत् रखा गया है।\nयह श्लोक नदी-विशेषों का प्रशंसा-कथन है; सामान्य नदी-नियम पिछले श्लोक में आया है।",
+      "shabdartha": [
+        {
+          "pada": "हिमवत्प्रभवाः",
+          "artha_hi": "हिमवान् से उत्पन्न"
+        },
+        {
+          "pada": "पथ्या",
+          "artha_hi": "पथ्य हैं"
+        },
+        {
+          "pada": "नद्योऽश्माहतपाथसः",
+          "artha_hi": "पाषाण पर आहत जल वाली नदियाँ"
+        },
+        {
+          "pada": "गङ्गाशतद्रुसरयूयमुनाद्या",
+          "artha_hi": "गङ्गा, शतद्रु, सरयू, यमुना आदि"
+        },
+        {
+          "pada": "गुणोत्तमाः",
+          "artha_hi": "गुणों में उत्तम हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.032",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "सह्य-प्रभव नदियाँ",
+      "sanskrit": "सह्यशैलभवा नद्यो वेणागोदावरीमुखाः ।\nकुर्वंति प्रायशः कुष्ठमीषद्वातकफावहाः ॥३२॥",
+      "anuvad_hi": "सह्य शैल से उत्पन्न नदियाँ — वेणा, गोदावरी आदि मुख वाली — बताई गई हैं।\nवे प्रायः कुष्ठ करती हैं और किञ्चित् वात-कफ लाने वाली कही गई हैं।\n‘प्रायशः’ शब्द रखा गया है; इसलिए कुष्ठ-कथन को निरपवाद नहीं बनाया गया है।\nयह कथन पिछले श्लोक की हिमवत्-प्रभव नदियों के पथ्य-उत्तम कथन के विपरीत रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "सह्यशैलभवा नद्यो",
+          "artha_hi": "सह्य शैल से उत्पन्न नदियाँ"
+        },
+        {
+          "pada": "वेणागोदावरीमुखाः",
+          "artha_hi": "वेणा, गोदावरी आदि मुख वाली"
+        },
+        {
+          "pada": "कुर्वंति प्रायशः कुष्ठम्",
+          "artha_hi": "प्रायः कुष्ठ करती हैं"
+        },
+        {
+          "pada": "ईषद्वातकफावहाः",
+          "artha_hi": "किञ्चित् वात-कफ लाने वाली"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.033",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "देश-भेद से जल-गुण",
+      "sanskrit": "नदीसरस्तडागस्थे कूपप्रस्रवणादिजे ।\nउदके देशभेदेन गुणान्दोषांश्च लक्षयेत् ॥३३॥",
+      "anuvad_hi": "श्लोक कहता है कि नदी, सरस्, तडाग, कूप, प्रस्रवण आदि में स्थित अथवा उनसे उत्पन्न जल में गुणों और दोषों को देश-भेद से लक्षयेत् — अर्थात् जानना-देखना चाहिए।\nयह सामान्य सिद्धान्त है कि एक ही स्रोत-प्रकार के जल में भी देश के अनुसार गुण-दोष भिन्न हो सकते हैं।\nइसलिए आगे के स्रोत-विशेष गुणों को देश-सन्दर्भ के साथ पढ़ना चाहिए।\nश्लोक में देश-भेद की सूची नहीं दी गई; केवल नियम दिया गया है।",
+      "shabdartha": [
+        {
+          "pada": "नदीसरस्तडागस्थे",
+          "artha_hi": "नदी, सरस् और तडाग में स्थित"
+        },
+        {
+          "pada": "कूपप्रस्रवणादिजे",
+          "artha_hi": "कूप, प्रस्रवण आदि से उत्पन्न"
+        },
+        {
+          "pada": "उदके",
+          "artha_hi": "जल में"
+        },
+        {
+          "pada": "देशभेदेन",
+          "artha_hi": "देश-भेद से"
+        },
+        {
+          "pada": "गुणान्दोषांश्च लक्षयेत्",
+          "artha_hi": "गुणों और दोषों को लक्षयेत् — जानना/देखना चाहिए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.034",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "औद्भिदजल की परिभाषा",
+      "sanskrit": "विदार्य भूमिं निम्नां यन्महत्या धारया स्रवेत् ।\nतत्तोयमौद्भिदं नाम वदन्तीति महर्षयः ॥३४॥",
+      "anuvad_hi": "औद्भिदजल की परिभाषा है: निम्न भूमि को विदीर्ण करके जो जल महती धारा से स्रवित होता है।\nउसे औद्भिद नाम से महर्षिगण कहते हैं, यह श्लोक कहता है।\nयह परिभाषा-श्लोक है; औद्भिदजल के गुण अगले श्लोक में कहे गये हैं।\nश्लोक में स्रोत की धारा का आकार ‘महत्या धारया’ विशेषण से रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "विदार्य भूमिं निम्नां",
+          "artha_hi": "निम्न भूमि को विदीर्ण करके"
+        },
+        {
+          "pada": "यन्महत्या धारया स्रवेत्",
+          "artha_hi": "जो बड़ी धारा से बहता/स्रवित होता है"
+        },
+        {
+          "pada": "तत्तोयमौद्भिदं नाम",
+          "artha_hi": "वह जल औद्भिद नाम है"
+        },
+        {
+          "pada": "वदन्तीति महर्षयः",
+          "artha_hi": "महर्षिगण ऐसा कहते हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.035",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "औद्भिदजल के गुण",
+      "sanskrit": "औद्भिदं वारि पित्तघ्नमविदाह्यतिशीतलम् ।\nप्रीणनं मधुरं बल्यमीषद्वातकरं लघु ॥३५॥",
+      "anuvad_hi": "औद्भिद जल को पित्तघ्न, अविदाही, अतिशीतल और प्रीणन बताया गया है।\nउसे मधुर, बल्य और लघु भी कहा गया है।\nकिञ्चित् वातकर होने का कथन साथ रखा गया है; ‘ईषद्’ से उसकी मात्रा सीमित रखी गई है।\nयह गुण-कथन पिछले श्लोक की परिभाषा पर आधारित है।",
+      "shabdartha": [
+        {
+          "pada": "औद्भिदं वारि",
+          "artha_hi": "औद्भिद जल"
+        },
+        {
+          "pada": "पित्तघ्नम्",
+          "artha_hi": "पित्तघ्न"
+        },
+        {
+          "pada": "अविदाह्यतिशीतलम्",
+          "artha_hi": "अविदाही और अतिशीतल (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "प्रीणनं",
+          "artha_hi": "प्रीणन"
+        },
+        {
+          "pada": "मधुरं",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "बल्यम्",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "ईषद्वातकरं",
+          "artha_hi": "किञ्चित् वात करने वाला"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.036",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "नैर्झरजल की परिभाषा",
+      "sanskrit": "शैलसानुस्रवद्वारिप्रवाहो निर्झरो झरः ।\nस तु प्रस्रवणश्चापि तत्रत्यं नैर्झरं जलम् ॥३६॥",
+      "anuvad_hi": "शैल-सानु से बहने वाले वारि-प्रवाह को निर्झर और झर कहा गया है।\nउसे प्रस्रवण भी बताया गया है, और वहाँ का जल नैर्झर कहा गया है।\nयह परिभाषा-श्लोक है; नैर्झरजल के गुण अगले श्लोक में कहे गये हैं।\n‘शैलसानुस्रवद्वारिप्रवाहो’ स्रोत-संयुक्त पद है और मूल-पंक्ति में यथावत् रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "शैलसानुस्रवद्वारिप्रवाहो",
+          "artha_hi": "शैल-सानु से स्रवित वारि-प्रवाह (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "निर्झरो झरः",
+          "artha_hi": "निर्झर, झर है"
+        },
+        {
+          "pada": "स तु प्रस्रवणश्चापि",
+          "artha_hi": "वह प्रस्रवण भी है"
+        },
+        {
+          "pada": "तत्रत्यं नैर्झरं जलम्",
+          "artha_hi": "वहाँ का जल नैर्झर है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.037",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "नैर्झरजल के गुण",
+      "sanskrit": "नैर्झरं रुचिकृन्नीरं कफघ्नं दीपनं लघु ।\nमधुरं कटुपाकं च वातलं स्यादपित्तलम् ॥३७॥",
+      "anuvad_hi": "नैर्झर जल को रुचिकृत्, कफघ्न, दीपन और लघु बताया गया है।\nउसे मधुर और कटु-पाक भी कहा गया है।\nवातल और अपित्तल होने का कथन साथ रखा गया है।\nयह गुण-कथन पिछले श्लोक की परिभाषा के बाद आता है; श्लोक में आगे कोई प्रयोग-विधि नहीं जोड़ी गई है।",
+      "shabdartha": [
+        {
+          "pada": "नैर्झरं",
+          "artha_hi": "नैर्झर (जल)"
+        },
+        {
+          "pada": "रुचिकृत्",
+          "artha_hi": "रुचि करने वाला"
+        },
+        {
+          "pada": "नीरं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "कफघ्नं",
+          "artha_hi": "कफघ्न"
+        },
+        {
+          "pada": "दीपनं",
+          "artha_hi": "दीपन"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "मधुरं",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "कटुपाकं च",
+          "artha_hi": "और कटु-पाक"
+        },
+        {
+          "pada": "वातलं स्यादपित्तलम्",
+          "artha_hi": "वातल हो, अपित्तल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.038",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "सारसजल की परिभाषा",
+      "sanskrit": "नद्याः शैलादिरुद्धाया यत्र संश्रित्य तिष्ठति ।\nतत्सरोजलसंज्ञं च तदम्भः सारसं स्मृतम् ॥३८॥",
+      "anuvad_hi": "सारसजल की परिभाषा है: शैल आदि से रुद्ध नदी का जल जहाँ आश्रय लेकर ठहरता है।\nउसे सरोजल-संज्ञक कहा गया है, और वह जल सारस स्मृत बताया गया है।\nयह परिभाषा-श्लोक है; सारसजल के गुण अगले श्लोक में कहे गये हैं।\nश्लोक में ठहरने की स्थिति को नाम का आधार रखा गया है; बाँध-निर्माण की विधि नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "नद्याः शैलादिरुद्धाया",
+          "artha_hi": "शैल आदि से रुद्ध नदी के"
+        },
+        {
+          "pada": "यत्र संश्रित्य तिष्ठति",
+          "artha_hi": "जहाँ [जल] आश्रय लेकर ठहरता है"
+        },
+        {
+          "pada": "तत्सरोजलसंज्ञं च",
+          "artha_hi": "वह सरोजल-संज्ञक है"
+        },
+        {
+          "pada": "तदम्भः सारसं स्मृतम्",
+          "artha_hi": "वह जल सारस स्मृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.039",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "सारसजल के गुण",
+      "sanskrit": "सारसं सलिलं बल्यं तृष्णाघ्नं मधुरं लघु ।\nरोचनं तुवरं रूक्षं बद्धमूत्रमलं स्मृतम् ॥३९॥",
+      "anuvad_hi": "सारस जल को बल्य, तृष्णाघ्न, मधुर और लघु बताया गया है।\nउसे रोचन, तुवर और रूक्ष भी कहा गया है।\nबद्ध मूत्र-मल वाला स्मृत कहकर श्लोक अन्त करता है।\nयह गुण-कथन पिछले श्लोक की परिभाषा पर आधारित है; मूत्र-मल बन्ध का तात्पर्य श्लोक में आगे नहीं खोला गया है।",
+      "shabdartha": [
+        {
+          "pada": "सारसं सलिलं",
+          "artha_hi": "सारस जल"
+        },
+        {
+          "pada": "बल्यं",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "तृष्णाघ्नं",
+          "artha_hi": "तृष्णाघ्न"
+        },
+        {
+          "pada": "मधुरं",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "रोचनं",
+          "artha_hi": "रोचन"
+        },
+        {
+          "pada": "तुवरं",
+          "artha_hi": "तुवर"
+        },
+        {
+          "pada": "रूक्षं",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "बद्धमूत्रमलं स्मृतम्",
+          "artha_hi": "बद्ध मूत्र-मल वाला स्मृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥३९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.040",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "ताडागजल की परिभाषा",
+      "sanskrit": "प्रशस्तभूमिभागस्थो बहुसंवत्सरोषितः ।\nजलाशयस्तडागः स्यात्ताडागं तज्जलं स्मृतम् ॥४०॥",
+      "anuvad_hi": "ताडागजल की परिभाषा है: प्रशस्त भूमि-भाग में स्थित और बहुत वर्षों से उषित जलाशय तडाग होता है।\nउसका जल ताडाग स्मृत बताया गया है।\nयह परिभाषा-श्लोक है; ताडागजल के गुण अगले श्लोक में कहे गये हैं।\nश्लोक में दीर्घकाल तक स्थित रहने को तडाग-पहचान का भाग रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "प्रशस्तभूमिभागस्थो",
+          "artha_hi": "प्रशस्त भूमि-भाग में स्थित"
+        },
+        {
+          "pada": "बहुसंवत्सरोषितः",
+          "artha_hi": "बहुत वर्षों से उषित"
+        },
+        {
+          "pada": "जलाशयस्तडागः स्यात्",
+          "artha_hi": "जलाशय तडाग हो"
+        },
+        {
+          "pada": "ताडागं तज्जलं स्मृतम्",
+          "artha_hi": "उसका जल ताडाग स्मृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.041",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "ताडागमुदक के गुण",
+      "sanskrit": "ताडागमुदकं स्वादु कषायं कटुपाकि च ।\nवातलं बद्धविण्मूत्रमसृक्पित्तकफापहम् ॥४१॥",
+      "anuvad_hi": "ताडाग जल को स्वादु, कषाय और कटु-पाक बताया गया है।\nउसे वातल भी कहा गया है।\nअन्तिम स्रोत-संयुक्त पद में बद्ध विट्-मूत्र वाला और असृक्, पित्त तथा कफ का अपहारी कहा गया है।\n‘बद्धविण्मूत्रमसृक्पित्तकफापहम्’ मूल-पंक्ति में यथावत् रखा गया है; उसे अलग-अलग दावों में नहीं बढ़ाया गया है।",
+      "shabdartha": [
+        {
+          "pada": "ताडागमुदकं",
+          "artha_hi": "ताडाग जल"
+        },
+        {
+          "pada": "स्वादु",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "कषायं",
+          "artha_hi": "कषाय"
+        },
+        {
+          "pada": "कटुपाकि च",
+          "artha_hi": "और कटु-पाक"
+        },
+        {
+          "pada": "वातलं",
+          "artha_hi": "वातल"
+        },
+        {
+          "pada": "बद्धविण्मूत्रमसृक्पित्तकफापहम्",
+          "artha_hi": "बद्ध विट्-मूत्र वाला, असृक्-पित्त-कफ का अपहारी (स्रोत-संयुक्त पद)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.042",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "वाप्यजल की परिभाषा",
+      "sanskrit": "पाषाणैरिष्टकाभिर्वा बद्धः कूपो बृहत्तरः ।\nससोपानो भवेद्वापी तज्जलं वाप्यमुच्यते ॥४२॥",
+      "anuvad_hi": "वाप्यजल की परिभाषा है: पाषाणों अथवा ईंटों से बद्ध किया गया बृहत्तर कूप, सोपान सहित हो तो वापी होती है।\nउसका जल वाप्य कहा जाता है।\nयह परिभाषा-श्लोक है; वाप्यजल के रस-भेद से गुण अगले श्लोक में कहे गये हैं।\nश्लोक में वापी को कूप से बड़ा और सोपानयुक्त रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "पाषाणैरिष्टकाभिर्वा",
+          "artha_hi": "पाषाणों अथवा ईंटों से"
+        },
+        {
+          "pada": "बद्धः कूपो बृहत्तरः",
+          "artha_hi": "बद्ध किया गया बृहत्तर कूप"
+        },
+        {
+          "pada": "ससोपानो भवेद्वापी",
+          "artha_hi": "सोपान सहित वापी होती है"
+        },
+        {
+          "pada": "तज्जलं वाप्यमुच्यते",
+          "artha_hi": "उसका जल वाप्य कहा जाता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.043",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "वाप्यजल — रस-भेद से गुण",
+      "sanskrit": "वाप्यं वारि यदि क्षारं पित्तकृत्कफवातहृत् ।\nतदेव मिष्टं कफकृद्वातपित्तहरं भवेत् ॥४३॥",
+      "anuvad_hi": "वाप्य जल यदि क्षार हो तो पित्तकृत् और कफवातहृत् कहा गया है।\nवही जल मिष्ट हो तो कफकृत् और वातपित्तहर होता है।\nयह श्लोक एक ही स्रोत-जल में रस-भेद से गुण-भेद बताता है।\nश्लोक में क्षार और मिष्ट दो ही स्थितियाँ रखी गई हैं; अन्य रसों का कथन यहाँ नहीं जोड़ा गया है।",
+      "shabdartha": [
+        {
+          "pada": "वाप्यं वारि यदि क्षारं",
+          "artha_hi": "वाप्य जल यदि क्षार हो"
+        },
+        {
+          "pada": "पित्तकृत्कफवातहृत्",
+          "artha_hi": "पित्त करने वाला, कफ-वात हरने वाला"
+        },
+        {
+          "pada": "तदेव मिष्टं",
+          "artha_hi": "वही मिष्ट हो तो"
+        },
+        {
+          "pada": "कफकृत्",
+          "artha_hi": "कफ करने वाला"
+        },
+        {
+          "pada": "वातपित्तहरं भवेत्",
+          "artha_hi": "वात-पित्त हरने वाला होता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.044",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "कौपजल की परिभाषा",
+      "sanskrit": "भूमौ खातोऽल्पविस्तारो गम्भीरो मण्डलाकृतिः ।\nबद्धोऽबद्धः स कूपः स्यात्तदम्भः कौपमुच्यते ॥४४॥",
+      "anuvad_hi": "कौपजल की परिभाषा है: भूमि में खोदा गया, अल्प-विस्तार वाला, गम्भीर और मण्डलाकार — बद्ध अथवा अबद्ध — वह कूप होता है।\nउसका जल कौप कहा जाता है।\nयह परिभाषा-श्लोक है; कौपजल के रस-भेद से गुण अगले श्लोक में कहे गये हैं।\nश्लोक में कूप के बद्ध-अबद्ध दोनों रूप रखे गये हैं; दोनों का जल कौप ही कहा गया है।",
+      "shabdartha": [
+        {
+          "pada": "भूमौ खातोऽल्पविस्तारो",
+          "artha_hi": "भूमि में खोदा गया, अल्प-विस्तार वाला"
+        },
+        {
+          "pada": "गम्भीरो मण्डलाकृतिः",
+          "artha_hi": "गम्भीर, मण्डलाकार"
+        },
+        {
+          "pada": "बद्धोऽबद्धः स कूपः स्यात्",
+          "artha_hi": "बद्ध अथवा अबद्ध वह कूप होता है"
+        },
+        {
+          "pada": "तदम्भः कौपमुच्यते",
+          "artha_hi": "उसका जल कौप कहा जाता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.045",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "कौपजल — रस-भेद से गुण",
+      "sanskrit": "कौपं पयो यदि स्वादु त्रिदोषघ्नं हितं लघु ।\nतत्क्षारं कफवातघ्नं दीपनं पित्तकृत्परम् ॥४५॥",
+      "anuvad_hi": "कौप जल यदि स्वादु हो तो त्रिदोषघ्न, हित और लघु बताया गया है।\nवह क्षार हो तो कफवातघ्न और दीपन कहा गया है, साथ ही परम पित्तकृत् भी बताया गया है।\nयह श्लोक पिछले श्लोक के समान रस-भेद से गुण-भेद का नियम देता है।\nयहाँ स्वादु और क्षार दो स्थितियाँ रखी गई हैं; श्लोक उन्हें विपरीत गुणों के साथ प्रस्तुत करता है।",
+      "shabdartha": [
+        {
+          "pada": "कौपं पयो यदि स्वादु",
+          "artha_hi": "कौप जल यदि स्वादु हो"
+        },
+        {
+          "pada": "त्रिदोषघ्नं",
+          "artha_hi": "त्रिदोषघ्न"
+        },
+        {
+          "pada": "हितं",
+          "artha_hi": "हित"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "तत्क्षारं",
+          "artha_hi": "वह क्षार हो तो"
+        },
+        {
+          "pada": "कफवातघ्नं",
+          "artha_hi": "कफ-वातघ्न"
+        },
+        {
+          "pada": "दीपनं",
+          "artha_hi": "दीपन"
+        },
+        {
+          "pada": "पित्तकृत्परम्",
+          "artha_hi": "परम पित्त करने वाला"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.046",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "चौञ्ज्यजल की परिभाषा",
+      "sanskrit": "शिलाकीर्णं स्वयं श्वभ्रं नीलाञ्जनसमोदकम् ।\nलतावितानसंच्छन्नं चौंज्यमित्यभिधीयते ॥४६॥",
+      "anuvad_hi": "शिलाओं से कीर्ण, स्वयं बना गर्त, नीलाञ्जन-समान जल वाला और लता-वितान से आच्छन्न — चौंज्य इस प्रकार अभिधीयते कहा गया है।\n‘चौंज्यम्’ आगे के श्लोकों के ‘चौञ्ज्यम्’ रूप से भिन्न स्रोत-रूप में आता है; मूल-पंक्ति ज्यों-की-त्यों रखी गई है।\nयह परिभाषा-श्लोक है; चौञ्ज्यजल के गुण श्लोक ४८ में कहे गये हैं।\nश्लोक में जल का वर्ण नीलाञ्जन-समान कहा गया है; उसकी उत्पत्ति-विधि नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "शिलाकीर्णं",
+          "artha_hi": "शिलाओं से कीर्ण"
+        },
+        {
+          "pada": "स्वयं श्वभ्रं",
+          "artha_hi": "स्वयं [बना] गर्त"
+        },
+        {
+          "pada": "नीलाञ्जनसमोदकम्",
+          "artha_hi": "नीलाञ्जन-समान जल वाला"
+        },
+        {
+          "pada": "लतावितानसंच्छन्नं",
+          "artha_hi": "लता-वितान से आच्छन्न"
+        },
+        {
+          "pada": "चौंज्यमित्यभिधीयते",
+          "artha_hi": "चौंज्य इस प्रकार अभिधीयते (स्रोत-रूप)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.047",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "चौञ्ज्य — अन्य मत और चौण्ड्य-नाम",
+      "sanskrit": "अश्मादिभिरबद्धं यत्तच्चौञ्ज्यमिति वा परे ।\nयत्रत्यमुदकं चौण्ड्यं मुनिभिस्तदुदाहृतम् ॥४७॥",
+      "anuvad_hi": "दूसरा मत यह कहा गया है कि पाषाण आदि से अबद्ध जो [गर्त] है, वह भी चौञ्ज्य है।\nवहाँ का जल चौण्ड्य कहा गया है, और वह मुनियों द्वारा उदाहृत बताया गया है।\n‘चौञ्ज्यम्’ और ‘चौण्ड्यम्’ दोनों स्रोत-रूपों में रखे गये हैं; एकीकृत या सुधारा नहीं गया है।\nयह श्लोक परिभाषा का पूरक है; गुण अगले श्लोक में कहे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "अश्मादिभिरबद्धं यत्तच्चौञ्ज्यमिति वा परे",
+          "artha_hi": "पाषाण आदि से अबद्ध जो है, वह चौञ्ज्य — ऐसा अन्य [कहते हैं] (स्रोत-संयुक्त पंक्ति)"
+        },
+        {
+          "pada": "यत्रत्यमुदकं चौण्ड्यं",
+          "artha_hi": "वहाँ का जल चौण्ड्य है"
+        },
+        {
+          "pada": "मुनिभिस्तदुदाहृतम्",
+          "artha_hi": "मुनियों द्वारा वह उदाहृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.048",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "चौञ्ज्यजल के गुण",
+      "sanskrit": "चौञ्ज्यं वह्निकरं नीरं रूक्षं कफहरं लघु ।\nमधुरं पित्तनुद्रुच्यं पाचनं विशदं स्मृतम् ॥४८॥",
+      "anuvad_hi": "चौञ्ज्य जल को वह्निकर, रूक्ष, कफहर और लघु बताया गया है।\nउसे मधुर, पित्तनुत्, रुच्य, पाचन और विशद स्मृत कहा गया है।\nयह गुण-कथन पिछले दो श्लोकों की चौञ्ज्य-परिभाषा पर आधारित है।\nश्लोक में ‘चौञ्ज्यं’ रूप आता है; चौण्ड्य-जल के लिये पृथक् गुण यहाँ नहीं कहे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "चौञ्ज्यं वह्निकरं नीरं",
+          "artha_hi": "चौञ्ज्य जल वह्निकर है"
+        },
+        {
+          "pada": "रूक्षं",
+          "artha_hi": "रूक्ष"
+        },
+        {
+          "pada": "कफहरं",
+          "artha_hi": "कफहर"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "मधुरं",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "पित्तनुद्रुच्यं",
+          "artha_hi": "पित्तनुत् और रुच्य"
+        },
+        {
+          "pada": "पाचनं",
+          "artha_hi": "पाचन"
+        },
+        {
+          "pada": "विशदं स्मृतम्",
+          "artha_hi": "विशद स्मृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.049",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "पाल्वलजल — परिभाषा और गुण",
+      "sanskrit": "अल्पं सरः पल्वलं स्याद्यत्र चन्द्रर्क्षगे रवौ ।\nन तिष्ठति जलं किञ्चित्तत्रत्यं वारि पाल्वलम् ।\nपाल्वलं वार्यभिष्यन्दि गुरु स्वादु त्रिदोषकृत् ॥४९॥",
+      "anuvad_hi": "अल्प सरोवर को पल्वल कहा गया है; जहाँ सूर्य चन्द्र के नक्षत्र में हो वहाँ कोई जल नहीं ठहरता, वहाँ का जल पाल्वल बताया गया है।\n‘पल्वलम्’ और ‘पाल्वलम्’ दोनों स्रोत-रूप श्लोक में आते हैं और यथावत् रखे गये हैं।\nपाल्वल जल को अभिष्यन्दि, गुरु, स्वादु और त्रिदोषकृत् कहा गया है।\nसूर्य की स्थिति का कथन श्लोक-कथन के रूप में ही दिया गया है; उसकी व्याख्या यहाँ नहीं बढ़ाई गई है।",
+      "shabdartha": [
+        {
+          "pada": "अल्पं सरः पल्वलं स्याद्",
+          "artha_hi": "अल्प सरोवर पल्वल हो"
+        },
+        {
+          "pada": "यत्र चन्द्रर्क्षगे रवौ",
+          "artha_hi": "जहाँ सूर्य चन्द्र के नक्षत्र में हो"
+        },
+        {
+          "pada": "न तिष्ठति जलं किञ्चित्",
+          "artha_hi": "कोई जल नहीं ठहरता"
+        },
+        {
+          "pada": "तत्रत्यं वारि पाल्वलम्",
+          "artha_hi": "वहाँ का जल पाल्वल है"
+        },
+        {
+          "pada": "पाल्वलं वार्यभिष्यन्दि",
+          "artha_hi": "पाल्वल जल अभिष्यन्दि है"
+        },
+        {
+          "pada": "गुरु स्वादु त्रिदोषकृत्",
+          "artha_hi": "गुरु, स्वादु, त्रिदोषकृत्"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥४९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.050",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "विकिरजल की परिभाषा",
+      "sanskrit": "नद्यादिनिकटे भूमिर्या भवेद्वालुकामयी ।\nउद्भाव्यते ततो यत्तु तज्जलं विकिरं विदुः ॥५०॥",
+      "anuvad_hi": "नदी आदि के निकट जो भूमि वालुकामयी हो, उससे जो जल उद्भावित किया जाये, उसे विकिर जानते हैं।\nयह परिभाषा-श्लोक है; विकिरजल के गुण अगले श्लोक में कहे गये हैं।\nदोनों पंक्तियों में ‘उद्भाव्यते’ क्रिया से जल-प्राप्ति का तरीका रखा गया है।\nश्लोक में खोदने की गहराई या विधि नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "नद्यादिनिकटे भूमिर्या भवेद्वालुकामयी",
+          "artha_hi": "नदी आदि के निकट जो भूमि वालुकामयी हो"
+        },
+        {
+          "pada": "उद्भाव्यते ततो यत्तु",
+          "artha_hi": "जो उससे उद्भावित/निकाला जाये"
+        },
+        {
+          "pada": "तज्जलं विकिरं विदुः",
+          "artha_hi": "उस जल को विकिर जानते हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.051",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "विकिरजल के गुण",
+      "sanskrit": "विकिरं शीतलं स्वच्छं निर्दोषं लघु च स्मृतम् ।\nतुवरं स्वादु पित्तघ्नं क्षारं तत्पित्तलं मनाक् ॥५१॥",
+      "anuvad_hi": "विकिर जल को शीतल, स्वच्छ, निर्दोष और लघु स्मृत कहा गया है।\nउसे तुवर, स्वादु और पित्तघ्न भी बताया गया है।\nक्षार होने पर वह मनाक् — अर्थात् अल्प — पित्तल कहा गया है।\nयहाँ रस-भेद से गुण-भेद का कथन ‘मनाक्’ शब्द से सीमित रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "विकिरं शीतलं स्वच्छं निर्दोषं लघु च स्मृतम्",
+          "artha_hi": "विकिर शीतल, स्वच्छ, निर्दोष और लघु स्मृत है"
+        },
+        {
+          "pada": "तुवरं",
+          "artha_hi": "तुवर"
+        },
+        {
+          "pada": "स्वादु",
+          "artha_hi": "स्वादु"
+        },
+        {
+          "pada": "पित्तघ्नं",
+          "artha_hi": "पित्तघ्न"
+        },
+        {
+          "pada": "क्षारं तत्पित्तलं मनाक्",
+          "artha_hi": "क्षार हो तो वह मनाक् पित्तल"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.052",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "कैदारजल — परिभाषा और गुण",
+      "sanskrit": "केदारः क्षेत्रमुद्दिष्टं कैदारं तज्जलं स्मृतम् ।\nकैदारं वार्यभिष्यन्दि मधुरं गुरु दोषकृत् ॥५२॥",
+      "anuvad_hi": "केदार क्षेत्र उद्दिष्ट बताया गया है, और उसका जल कैदार स्मृत है।\nकैदार जल को अभिष्यन्दि, मधुर, गुरु और दोषकृत् कहा गया है।\nयह श्लोक परिभाषा और गुण एक साथ देता है।\nश्लोक में क्षेत्र का लक्षण नहीं खोला गया; केवल ‘क्षेत्रमुद्दिष्टम्’ कहा गया है।",
+      "shabdartha": [
+        {
+          "pada": "केदारः क्षेत्रमुद्दिष्टं",
+          "artha_hi": "केदार क्षेत्र उद्दिष्ट है"
+        },
+        {
+          "pada": "कैदारं तज्जलं स्मृतम्",
+          "artha_hi": "उसका जल कैदार स्मृत है"
+        },
+        {
+          "pada": "कैदारं वार्यभिष्यन्दि",
+          "artha_hi": "कैदार जल अभिष्यन्दि है"
+        },
+        {
+          "pada": "मधुरं",
+          "artha_hi": "मधुर"
+        },
+        {
+          "pada": "गुरु",
+          "artha_hi": "गुरु"
+        },
+        {
+          "pada": "दोषकृत्",
+          "artha_hi": "दोषकृत्"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.053",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "वार्षिकजल",
+      "sanskrit": "वार्षिकं तदहर्वृष्टं भूमिस्थमहितं जलम् ।\nत्रिरात्रमुषितं तत्तु प्रसन्नममृतोपमम् ॥५३॥",
+      "anuvad_hi": "वार्षिक जल उसी दिन वर्षा से गिरा हुआ बताया गया है; भूमि पर स्थित होने पर वह अहित कहा गया है।\nतीन रात्रि तक उषित वह जल प्रसन्न और अमृत-समान बताया गया है।\nयहाँ समय-सीमा ‘त्रिरात्रम्’ स्पष्ट रखी गई है; इससे पहले का तात्कालिक भूमि-स्थित जल अहित कहा गया है।\n‘अमृतोपमम्’ समानता-कथन है; अमृत के गुण यहाँ नहीं गिनाये गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "वार्षिकं",
+          "artha_hi": "वार्षिक (जल)"
+        },
+        {
+          "pada": "तदहर्वृष्टं",
+          "artha_hi": "उसी दिन वर्षा से गिरा हुआ"
+        },
+        {
+          "pada": "भूमिस्थमहितम् जलम्",
+          "artha_hi": "भूमि पर स्थित अहित जल"
+        },
+        {
+          "pada": "त्रिरात्रमुषितं तत्तु",
+          "artha_hi": "तीन रात्रि उषित वह तो"
+        },
+        {
+          "pada": "प्रसन्नममृतोपमम्",
+          "artha_hi": "प्रसन्न, अमृत-समान है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.054",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "हेमन्त में सारस और ताडागजल",
+      "sanskrit": "हेमन्ते सारसं तोयं ताडागं वा हितं स्मृतम् ।\nहेमन्ते विहितं तोयं शिशिरेऽपि प्रशस्यते ॥५४॥",
+      "anuvad_hi": "हेमन्त ऋतु में सारस जल अथवा ताडाग जल हित स्मृत बताया गया है।\nहेमन्त में विहित जल शिशिर ऋतु में भी प्रशस्त कहा गया है।\nयह ऋतु-अनुसार जल-चयन का आरम्भ है; मास-वार चयन आगे के श्लोकों में आता है।\nश्लोक में ‘विहित’ जल का आशय पूर्व-कथित हित जल से है; यहाँ पुनः परिभाषा नहीं दी गई है।",
+      "shabdartha": [
+        {
+          "pada": "हेमन्ते",
+          "artha_hi": "हेमन्त ऋतु में"
+        },
+        {
+          "pada": "सारसं तोयं",
+          "artha_hi": "सारस जल"
+        },
+        {
+          "pada": "ताडागं वा",
+          "artha_hi": "अथवा ताडाग"
+        },
+        {
+          "pada": "हितं स्मृतम्",
+          "artha_hi": "हित स्मृत है"
+        },
+        {
+          "pada": "हेमन्ते विहितं तोयं",
+          "artha_hi": "हेमन्त में विहित जल"
+        },
+        {
+          "pada": "शिशिरेऽपि प्रशस्यते",
+          "artha_hi": "शिशिर में भी प्रशस्त है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.055",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "वसन्त-ग्रीष्म में प्रशस्त जल",
+      "sanskrit": "वसन्तग्रीष्मयोः कौपं वाप्यं वा नैर्झरं जलम् ।\nनादेयं वारि नादेयं वसन्तग्रीष्मयोर्बुधैः ॥५५॥",
+      "anuvad_hi": "वसन्त और ग्रीष्म में कौप, वाप्य अथवा नैर्झर जल प्रशस्त बताया गया है।\nउसी ऋतु-द्वय में नादेय जल को ‘न आदेय’ — अर्थात् नहीं लेना — बुधों द्वारा कहा गया है।\n‘नादेयं वारि नादेयं’ स्रोत-पुनरावृत्ति मूल में यथावत् रखी गई है; अर्थ में दूसरा ‘नादेयं’ निषेध-रूप में पढ़ा गया है।\nयह ऋतु-अनुसार चयन है; श्लोक में कारण नहीं जोड़ा गया है।",
+      "shabdartha": [
+        {
+          "pada": "वसन्तग्रीष्मयोः",
+          "artha_hi": "वसन्त और ग्रीष्म में"
+        },
+        {
+          "pada": "कौपं",
+          "artha_hi": "कौप (जल)"
+        },
+        {
+          "pada": "वाप्यं वा",
+          "artha_hi": "अथवा वाप्य"
+        },
+        {
+          "pada": "नैर्झरं जलम्",
+          "artha_hi": "नैर्झर जल"
+        },
+        {
+          "pada": "नादेयं वारि नादेयं",
+          "artha_hi": "नादेय जल न आदेय है (स्रोत-पुनरावृत्ति-रूप)"
+        },
+        {
+          "pada": "वसन्तग्रीष्मयोर्बुधैः",
+          "artha_hi": "वसन्त-ग्रीष्म में बुधों द्वारा"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.056",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "प्रावृष् में प्रशस्त जल",
+      "sanskrit": "विषवद्वनवृक्षाणां पत्राद्यैर्दूषितं यतः ।\nऔद्भिदं वान्तरिक्षं वा कौपं वा प्रावृषि स्मृतम् ॥५६॥",
+      "anuvad_hi": "प्रावृष् ऋतु में औद्भिद, आन्तरिक्ष अथवा कौप जल स्मृत बताया गया है।\nकारण के रूप में कहा गया है कि [अन्य जल] वन-वृक्षों के पत्र आदि से विषवत् दूषित होता है।\n‘विषवद्वनवृक्षाणां पत्राद्यैर्दूषितं यतः’ स्रोत-संयुक्त पंक्ति है और मूल में यथावत् रखी गई है।\nयह चयन पिछले श्लोक के वसन्त-ग्रीष्म चयन के क्रम में आता है।",
+      "shabdartha": [
+        {
+          "pada": "विषवद्वनवृक्षाणां पत्राद्यैर्दूषितं यतः",
+          "artha_hi": "क्योंकि वन-वृक्षों के पत्र आदि से विषवत् दूषित [जल] है (स्रोत-संयुक्त पंक्ति)"
+        },
+        {
+          "pada": "औद्भिदं",
+          "artha_hi": "औद्भिद (जल)"
+        },
+        {
+          "pada": "वान्तरिक्षं वा",
+          "artha_hi": "अथवा आन्तरिक्ष"
+        },
+        {
+          "pada": "कौपं वा",
+          "artha_hi": "अथवा कौप"
+        },
+        {
+          "pada": "प्रावृषि स्मृतम्",
+          "artha_hi": "प्रावृष् में स्मृत है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.057",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "शरद् में नादेय और अंशूदक",
+      "sanskrit": "शस्तं शरदि नादेयं नीरमंशूदकं परम् ।\nदिवा रविकरैर्जुष्टं निशि शीतकरांशुभिः ॥५७॥",
+      "anuvad_hi": "शरद् ऋतु में नादेय जल प्रशस्त बताया गया है, और अंशूदक नीर परम कहा गया है।\nअंशूदक दिन में सूर्य की किरणों से जुष्ट और रात्रि में शीतकर (चन्द्रमा) की किरणों से जुष्ट बताया गया है।\nयह श्लोक अंशूदक की परिभाषा देता है; उसके गुण अगले श्लोक में कहे गये हैं।\nश्लोक में ‘जुष्ट’ का आशय किरणों से संयुक्त/सेवित है; खुला रखने की विधि यहाँ नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "शस्तं शरदि नादेयं",
+          "artha_hi": "शरद् में नादेय प्रशस्त है"
+        },
+        {
+          "pada": "नीरमंशूदकं परम्",
+          "artha_hi": "नीर अंशूदक परम है"
+        },
+        {
+          "pada": "दिवा रविकरैर्जुष्टं",
+          "artha_hi": "दिन में सूर्य-किरणों से जुष्ट"
+        },
+        {
+          "pada": "निशि शीतकरांशुभिः",
+          "artha_hi": "रात्रि में चन्द्रमा की किरणों से"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.058",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "अंशूदक के गुण",
+      "sanskrit": "ज्ञेयमंशूदकं नाम स्निग्धं दोषत्रयापहम् ।\nअनभिष्यन्दि निर्दोषमान्तरिक्षजलोपमम् ।\nबल्यं रसायनं मेध्यं शीतं लघु सुधासमम् ॥५८॥",
+      "anuvad_hi": "अंशूदक नाम जानने को कहा गया है; उसे स्निग्ध और दोषत्रयापह बताया गया है।\nवह अनभिष्यन्दि, निर्दोष और आन्तरिक्षजल के समान कहा गया है।\nउसे बल्य, रसायन, मेध्य, शीत, लघु और सुधा-समान भी बताया गया है।\n‘आन्तरिक्षजलोपमम्’ और ‘सुधासमम्’ समानता-कथन हैं; उनके गुण यहाँ अलग से नहीं गिनाये गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "ज्ञेयमंशूदकं नाम",
+          "artha_hi": "अंशूदक नाम जानना चाहिए"
+        },
+        {
+          "pada": "स्निग्धं",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "दोषत्रयापहम्",
+          "artha_hi": "दोषत्रय का अपहारक"
+        },
+        {
+          "pada": "अनभिष्यन्दि",
+          "artha_hi": "अनभिष्यन्दि"
+        },
+        {
+          "pada": "निर्दोषम्",
+          "artha_hi": "निर्दोष"
+        },
+        {
+          "pada": "आन्तरिक्षजलोपमम्",
+          "artha_hi": "आन्तरिक्ष जल के समान"
+        },
+        {
+          "pada": "बल्यं",
+          "artha_hi": "बल्य"
+        },
+        {
+          "pada": "रसायनं",
+          "artha_hi": "रसायन"
+        },
+        {
+          "pada": "मेध्यं",
+          "artha_hi": "मेध्य"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीत"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "सुधासमम्",
+          "artha_hi": "सुधा-समान"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.059",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "मास-अनुसार जल — पौष से चैत्र",
+      "sanskrit": "पौषे वारि सरोजातं माघे तत्तु तडागजम् ।\nफाल्गुने कूपसम्भूतं चैत्रे चौञ्ज्यं हितम् मतम् ॥५९॥",
+      "anuvad_hi": "पौष मास में सरस् से उत्पन्न जल बताया गया है।\nमाघ मास में तडागज, फाल्गुन में कूप से सम्भूत जल रखा गया है।\nचैत्र में चौञ्ज्य जल हित मत बताया गया है; ‘हितम् मतम्’ के बीच स्रोत का अन्तराल मूल-पंक्ति में यथावत् रखा गया है।\nयह मास-वार चयन-सूची का पहला श्लोक है।",
+      "shabdartha": [
+        {
+          "pada": "पौषे",
+          "artha_hi": "पौष मास में"
+        },
+        {
+          "pada": "वारि सरोजातं",
+          "artha_hi": "सरस् से उत्पन्न जल"
+        },
+        {
+          "pada": "माघे तत्तु तडागजम्",
+          "artha_hi": "माघ में वह तडागज है"
+        },
+        {
+          "pada": "फाल्गुने कूपसम्भूतं",
+          "artha_hi": "फाल्गुन में कूप से सम्भूत"
+        },
+        {
+          "pada": "चैत्रे चौञ्ज्यं हितम् मतम्",
+          "artha_hi": "चैत्र में चौञ्ज्य हित मत है (स्रोत-पंक्ति)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥५९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.060",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "मास-अनुसार जल — वैशाख से श्रावण",
+      "sanskrit": "वैशाखे नैर्झरं नीरं ज्येष्ठे शस्तं तथौद्भिदम् ।\nआषाढे शस्यते कौपं श्रावणे दिव्यमेव च ॥६०॥",
+      "anuvad_hi": "वैशाख मास में नैर्झर जल बताया गया है।\nज्येष्ठ में औद्भिद भी प्रशस्त कहा गया है, और आषाढ में कौप प्रशस्त बताया गया है।\nश्रावण मास में दिव्य जल ही रखा गया है।\nयह सूची पिछले श्लोक की क्रम-सूची जारी रखती है; प्रत्येक मास का जल पृथक्-पृथक् नाम से दिया गया है।",
+      "shabdartha": [
+        {
+          "pada": "वैशाखे",
+          "artha_hi": "वैशाख मास में"
+        },
+        {
+          "pada": "नैर्झरं नीरं",
+          "artha_hi": "नैर्झर जल"
+        },
+        {
+          "pada": "ज्येष्ठे शस्तं तथौद्भिदम्",
+          "artha_hi": "ज्येष्ठ में औद्भिद भी प्रशस्त है"
+        },
+        {
+          "pada": "आषाढे शस्यते कौपं",
+          "artha_hi": "आषाढ में कौप प्रशस्त है"
+        },
+        {
+          "pada": "श्रावणे दिव्यमेव च",
+          "artha_hi": "और श्रावण में दिव्य ही"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.061",
+      "label": "61",
+      "kind": "verse",
+      "section_hi": "मास-अनुसार जल — भाद्र से मार्गशीर्ष",
+      "sanskrit": "भाद्रे कौप्यं पयः शस्तमाश्विने चौण्ड्यमेव च ।\nकार्तिके मार्गशीर्षे च जलमात्रं प्रशस्यते ॥६१॥",
+      "anuvad_hi": "भाद्र मास में ‘कौप्यं पयः’ प्रशस्त बताया गया है; कौप्य और पयस् दोनों स्रोत-रूप यथावत् रखे गये हैं।\nआश्विन में चौण्ड्य ही रखा गया है, और कार्तिक तथा मार्गशीर्ष में जलमात्र प्रशस्त बताया गया है।\nमास-वार सूची इस श्लोक के साथ पूर्ण होती है; पूरे वर्ष के बारह मासों के जल यहाँ क्रम से आ गये हैं।\nकार्तिक-मार्गशीर्ष में किसी एक स्रोत का नाम न देकर ‘जलमात्र’ कहा गया है; उसे किसी विशेष स्रोत में सीमित नहीं किया गया है।",
+      "shabdartha": [
+        {
+          "pada": "भाद्रे",
+          "artha_hi": "भाद्र मास में"
+        },
+        {
+          "pada": "कौप्यं पयः शस्तम्",
+          "artha_hi": "कौप्य पयस् प्रशस्त है (स्रोत-रूप)"
+        },
+        {
+          "pada": "आश्विने चौण्ड्यमेव च",
+          "artha_hi": "और आश्विन में चौण्ड्य ही"
+        },
+        {
+          "pada": "कार्तिके मार्गशीर्षे च",
+          "artha_hi": "कार्तिक और मार्गशीर्ष में"
+        },
+        {
+          "pada": "जलमात्रं प्रशस्यते",
+          "artha_hi": "जलमात्र प्रशस्त है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.062",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "भौमजल का ग्रहण-काल",
+      "sanskrit": "भौमानामम्भसां प्रायो ग्रहणं प्रातरिष्यते ।\nशीतत्वं निर्मलत्वञ्च यतस्तेषां मतो गुणः ॥६२॥",
+      "anuvad_hi": "भौम जलों का ग्रहण प्रायः प्रातःकाल में इष्ट बताया गया है।\nकारण यह कहा गया है कि शीतत्व और निर्मलत्व उनका मत गुण है।\n‘प्रायः’ शब्द रखा गया है; इसलिए प्रातः-ग्रहण को निरपवाद नियम नहीं बनाया गया है।\nयह काल-नियम है; अगले श्लोकों में जल-पान की मात्रा और अवस्थाएँ कही गई हैं।",
+      "shabdartha": [
+        {
+          "pada": "भौमानामम्भसां प्रायो ग्रहणं प्रातरिष्यते",
+          "artha_hi": "भौम जलों का ग्रहण प्रायः प्रातः इष्ट है"
+        },
+        {
+          "pada": "शीतत्वं निर्मलत्वञ्च",
+          "artha_hi": "शीतत्व और निर्मलत्व"
+        },
+        {
+          "pada": "यतस्तेषां मतो गुणः",
+          "artha_hi": "क्योंकि उनका मत (माना गया) गुण है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.063",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "जल-पान की मात्रा-विधि",
+      "sanskrit": "अत्यम्बुपानान्न विपच्यतेऽन्नं निरम्बुपानाच्च स एव दोषः ।\nतस्मान्नरो वह्निविवर्धनाय मुहुर्मुहुर्वारि पिबेदभूरि ॥६३॥",
+      "anuvad_hi": "अत्यम्बुपान से अन्न नहीं पचता, और निरम्बुपान से भी वही दोष बताया गया है।\nइसलिये अग्नि-विवर्धन के लिये मनुष्य को बार-बार जल पीना कहा गया है — ‘अभूरि’ स्रोत-रूप रखा गया है।\nयह श्लोक जल-पान की मात्रा का संतुलन-कथन है; दोनों अतिरेक दोषयुक्त कहे गये हैं।\n‘अभूरि’ की मात्रा श्लोक में अंकों या माप में नहीं दी गई; यहाँ भी वही शब्द रखा गया है।",
+      "shabdartha": [
+        {
+          "pada": "अत्यम्बुपानान्न विपच्यतेऽन्नं",
+          "artha_hi": "अत्यम्बु-पान से अन्न नहीं पचता"
+        },
+        {
+          "pada": "निरम्बुपानाच्च स एव दोषः",
+          "artha_hi": "और निरम्बु-पान से भी वही दोष है"
+        },
+        {
+          "pada": "तस्मान्नरो वह्निविवर्धनाय",
+          "artha_hi": "इसलिये मनुष्य अग्नि-विवर्धन के लिये"
+        },
+        {
+          "pada": "मुहुर्मुहुर्वारि पिबेदभूरि",
+          "artha_hi": "बार-बार जल पिये — अभूरि (स्रोत-रूप)"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.064",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "शीतजल — प्रशस्त अवस्थाएँ",
+      "sanskrit": "मूर्च्छापित्तोष्णदाहेषु विषे रक्ते मदात्यये ।\nश्रमे भ्रमे विदग्धेऽन्ने तमके वमथौ तथा ।\nऊर्ध्वगे रक्तपित्ते च शीतमम्बुः प्रशस्यते ॥६४॥",
+      "anuvad_hi": "शीताम्बु मूर्च्छा, पित्तोष्ण, दाह, विष, रक्त, मदात्यय, श्रम, भ्रम, विदग्ध अन्न, तमक और वमन में प्रशस्त बताया गया है।\nऊर्ध्वग रक्तपित्त में भी शीताम्बु प्रशस्त कहा गया है।\nयह अवस्था-सूची है; क्रियापद अन्तिम पंक्ति में रखा गया है।\nश्लोक में कोई मात्रा या तापमान-विधि नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "मूर्च्छापित्तोष्णदाहेषु",
+          "artha_hi": "मूर्च्छा, पित्तोष्ण और दाह में"
+        },
+        {
+          "pada": "विषे",
+          "artha_hi": "विष में"
+        },
+        {
+          "pada": "रक्ते",
+          "artha_hi": "रक्त [दोष] में"
+        },
+        {
+          "pada": "मदात्यये",
+          "artha_hi": "मदात्यय में"
+        },
+        {
+          "pada": "श्रमे भ्रमे विदग्धेऽन्ने तमके वमथौ तथा",
+          "artha_hi": "श्रम, भ्रम, विदग्ध अन्न, तमक और वमन में"
+        },
+        {
+          "pada": "ऊर्ध्वगे रक्तपित्ते च शीतमम्बुः प्रशस्यते",
+          "artha_hi": "और ऊर्ध्वग रक्तपित्त में शीताम्बु प्रशस्त है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.065",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "शीताम्बु-वर्जन — सूची का पहला भाग",
+      "sanskrit": "पार्श्वशूले प्रतिश्याये वातरोगे गलग्रहे ।\nआध्माने स्तिमिते कोष्ठे सद्यःशुद्धौ नवज्वरे ॥६५॥",
+      "anuvad_hi": "यह श्लोक शीताम्बु-वर्जन की अवस्था-सूची का पहला भाग है: पार्श्वशूल, प्रतिश्याय, वातरोग और गलग्रह।\nसूची आगे आध्मान, स्तिमित कोष्ठ, सद्यःशुद्धि और नवज्वर तक जाती है।\nवर्जन का क्रियापद अगले श्लोक में आता है; यहाँ केवल अवस्थाएँ गिनाई गई हैं।\nश्लोक में प्रत्येक अवस्था का कारण नहीं खोला गया है; केवल नाम दिये गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "पार्श्वशूले",
+          "artha_hi": "पार्श्वशूल में"
+        },
+        {
+          "pada": "प्रतिश्याये",
+          "artha_hi": "प्रतिश्याय में"
+        },
+        {
+          "pada": "वातरोगे",
+          "artha_hi": "वातरोग में"
+        },
+        {
+          "pada": "गलग्रहे",
+          "artha_hi": "गलग्रह में"
+        },
+        {
+          "pada": "आध्माने",
+          "artha_hi": "आध्मान में"
+        },
+        {
+          "pada": "स्तिमिते कोष्ठे",
+          "artha_hi": "स्तिमित कोष्ठ में"
+        },
+        {
+          "pada": "सद्यःशुद्धौ",
+          "artha_hi": "सद्यःशुद्धि में"
+        },
+        {
+          "pada": "नवज्वरे",
+          "artha_hi": "नवज्वर में"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.066",
+      "label": "66",
+      "kind": "verse",
+      "section_hi": "शीताम्बु का वर्जन",
+      "sanskrit": "अरुचिग्रहणीगुल्मश्वासकासेषु विद्रधौ ।\nहिक्कायां स्नेहपाने च शीताम्बु परिवर्जयेत् ॥६६॥",
+      "anuvad_hi": "शीताम्बु का वर्जन अरुचि, ग्रहणी, गुल्म, श्वास, कास और विद्रधि में कहा गया है।\nहिक्का में और स्नेहपान में भी शीताम्बु परिवर्जनीय बताया गया है।\nयह निषेध-श्लोक पिछले श्लोक की सूची के साथ पूर्ण होता है; दोनों श्लोकों की अवस्थाओं में शीताम्बु नहीं लेना कहा गया है।\n‘विद्रधौ’ द्विवचन-रूप स्रोत में रखा गया है और मूल-पंक्ति में यथावत् है।",
+      "shabdartha": [
+        {
+          "pada": "अरुचिग्रहणीगुल्मश्वासकासेषु विद्रधौ",
+          "artha_hi": "अरुचि, ग्रहणी, गुल्म, श्वास, कास और विद्रधि [द्विवचन] में (स्रोत-संयुक्त पंक्ति)"
+        },
+        {
+          "pada": "हिक्कायां",
+          "artha_hi": "हिक्का में"
+        },
+        {
+          "pada": "स्नेहपाने च",
+          "artha_hi": "और स्नेहपान में"
+        },
+        {
+          "pada": "शीताम्बु परिवर्जयेत्",
+          "artha_hi": "शीताम्बु का वर्जन करना चाहिए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.067",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "अल्प जल-पान की अवस्थाएँ",
+      "sanskrit": "अरोचके प्रतिश्याये मन्देऽग्नौ श्वयथौ क्षये ।\nमुखप्रसेके जठरे कुष्ठे नेत्रामये ज्वरे ।\nव्रणे च मधुमेहे च पिबेत्पानीयमल्पकम् ॥६७॥",
+      "anuvad_hi": "अल्प पानीय पीने की अवस्थाएँ कही गई हैं: अरोचक, प्रतिश्याय, मन्द अग्नि, श्वयथु और क्षय।\nमुखप्रसेक, जठर, कुष्ठ, नेत्रामय, ज्वर, व्रण और मधुमेह में भी अल्प पानीय पीना कहा गया है।\nयह सूची पिछले श्लोक के पूर्ण वर्जन से भिन्न है; यहाँ जल बिल्कुल त्यागने को नहीं, अल्प मात्रा में पीने को कहा गया है।\nश्लोक में अल्प की मात्रा अंकों में नहीं दी गई है।",
+      "shabdartha": [
+        {
+          "pada": "अरोचके",
+          "artha_hi": "अरोचक में"
+        },
+        {
+          "pada": "प्रतिश्याये",
+          "artha_hi": "प्रतिश्याय में"
+        },
+        {
+          "pada": "मन्देऽग्नौ",
+          "artha_hi": "मन्द अग्नि में"
+        },
+        {
+          "pada": "श्वयथौ क्षये",
+          "artha_hi": "श्वयथु और क्षय में"
+        },
+        {
+          "pada": "मुखप्रसेके जठरे कुष्ठे नेत्रामये ज्वरे",
+          "artha_hi": "मुखप्रसेक, जठर, कुष्ठ, नेत्रामय और ज्वर में"
+        },
+        {
+          "pada": "व्रणे च मधुमेहे च पिबेत्पानीयमल्पकम्",
+          "artha_hi": "और व्रण तथा मधुमेह में अल्प पानीय पिये"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.068",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "तृष्णा में जल का निषेध नहीं",
+      "sanskrit": "जीवनं जीविनां जीवौ जगत् सर्वन्तु तन्मयम् ।\nनातोऽत्यन्तनिषेधेन कदाचिद्वारि वार्यते ॥६८॥",
+      "anuvad_hi": "जल को जीवियों का जीवन बताया गया है, और समस्त जगत तन्मय कहा गया है।\n‘सर्वन्तु’ स्रोत-रूप है; अर्थ में ‘समस्त जगत’ रखा गया है और मूल-पंक्ति यथावत् रखी गई है।\nइसलिये अत्यन्त निषेध से कभी जल नहीं रोकना चाहिए, यह श्लोक कहता है।\nयह कथन पिछले श्लोकों के वर्जन-नियमों की सीमा बताता है; निरपवाद किसी अवस्था में जल रोकने को नहीं कहा गया है।",
+      "shabdartha": [
+        {
+          "pada": "जीवनं जीविनां जीवौ",
+          "artha_hi": "जीवियों का जीवन, जीव [द्विवचन-रूप]"
+        },
+        {
+          "pada": "जगत् सर्वन्तु तन्मयम्",
+          "artha_hi": "समस्त जगत तन्मय है (स्रोत-रूप ‘सर्वन्तु’)"
+        },
+        {
+          "pada": "नातोऽत्यन्तनिषेधेन कदाचिद्वारि वार्यते",
+          "artha_hi": "इसलिये अत्यन्त निषेध से कभी जल नहीं रोका जाता"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.069",
+      "label": "69",
+      "kind": "verse",
+      "section_hi": "तृषा-आर्त के लिये पानीय",
+      "sanskrit": "तृष्णा गरीयसी घोरा सद्यःप्राणविनाशिनी ।\nतस्माद् देयं तृषाऽर्त्ताय पानीयं प्राणधारणम् ॥६९॥",
+      "anuvad_hi": "तृष्णा को अत्यन्त गुरु और घोर बताया गया है, और सद्यः प्राण-विनाशिनी कही गई है।\nइसलिये तृषा-आर्त को प्राण-धारक पानीय देना चाहिए।\nयह श्लोक पिछले श्लोक के ‘कभी जल न रोधे’ नियम का तृष्णा-विशेष उदाहरण है।\nश्लोक में देना ‘देयम्’ कहा गया है; मात्रा या विधि यहाँ नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "तृष्णा गरीयसी घोरा",
+          "artha_hi": "तृष्णा अत्यन्त गुरु और घोर है"
+        },
+        {
+          "pada": "सद्यःप्राणविनाशिनी",
+          "artha_hi": "सद्यः प्राण-विनाशिनी"
+        },
+        {
+          "pada": "तस्माद् देयं तृषाऽर्त्ताय",
+          "artha_hi": "इसलिये तृषा-आर्त को देना चाहिए"
+        },
+        {
+          "pada": "पानीयं प्राणधारणम्",
+          "artha_hi": "प्राण-धारक पानीय"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥६९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.070",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "तृषित की अवस्था और जल-रोध का निषेध",
+      "sanskrit": "तृषितो मोहमायाति मोहात्प्राणान्विमुञ्चति ।\nअतः सर्वास्ववस्थासु न क्वचिद्वारि वारयेत् ॥७०॥",
+      "anuvad_hi": "तृषित मनुष्य मोह को प्राप्त होता है, और मोह से प्राणों को छोड़ता है, यह श्लोक कहता है।\nइसलिये सभी अवस्थाओं में कहीं भी जल नहीं रोकना चाहिए।\nयह कथन दो श्लोक पहले के अत्यन्त-निषेध-वर्जन का सामान्य नियम है।\nश्लोक में ‘सर्वास्ववस्थासु’ और ‘न क्वचित्’ दोनों निरपवाद शब्द रखे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "तृषितो मोहमायाति",
+          "artha_hi": "तृषित मोह को प्राप्त होता है"
+        },
+        {
+          "pada": "मोहात्प्राणान्विमुञ्चति",
+          "artha_hi": "मोह से प्राणों को छोड़ता है"
+        },
+        {
+          "pada": "अतः सर्वास्ववस्थासु",
+          "artha_hi": "इसलिये सभी अवस्थाओं में"
+        },
+        {
+          "pada": "न क्वचिद्वारि वारयेत्",
+          "artha_hi": "कहीं भी जल न रोके"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.071",
+      "label": "71",
+      "kind": "verse",
+      "section_hi": "गुणवान् जल की परिभाषा",
+      "sanskrit": "अगन्धमव्यक्तरसं सुशीतं तर्षनाशनम् ।\nस्वच्छं लघु च हृद्यञ्च तोयं गुणवदुच्यते ॥७१॥",
+      "anuvad_hi": "गुणवान् जल वह बताया गया है जो गन्ध-रहित और अव्यक्त-रस हो।\nउसे सुशीत, तर्ष-नाशक, स्वच्छ, लघु और हृद्य भी कहा गया है।\nयह परिभाषा-श्लोक निन्दित जल के लक्षणों से पहले गुणवत् जल का मानदण्ड देता है।\nश्लोक में ‘अव्यक्तरसम्’ रखा गया है; रस की अनुपस्थिति/अनिर्दिष्टता गुणवत् लक्षण है।",
+      "shabdartha": [
+        {
+          "pada": "अगन्धम्",
+          "artha_hi": "गन्ध-रहित"
+        },
+        {
+          "pada": "अव्यक्तरसम्",
+          "artha_hi": "अव्यक्त रस वाला"
+        },
+        {
+          "pada": "सुशीतं",
+          "artha_hi": "सुशीत"
+        },
+        {
+          "pada": "तर्षनाशनम्",
+          "artha_hi": "तर्ष-नाशक"
+        },
+        {
+          "pada": "स्वच्छं",
+          "artha_hi": "स्वच्छ"
+        },
+        {
+          "pada": "लघु च",
+          "artha_hi": "और लघु"
+        },
+        {
+          "pada": "हृद्यञ्च",
+          "artha_hi": "और हृद्य"
+        },
+        {
+          "pada": "तोयं गुणवदुच्यते",
+          "artha_hi": "जल गुणवत् कहा जाता है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७१॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.072",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "निन्दित जल — पहला लक्षण-समूह",
+      "sanskrit": "पिच्छिलं कृमिलं क्लिन्नं पर्णशैवालकर्दमैः ।\nविवर्णं विरसं सान्द्रं दुर्गन्धं न हितं जलम् ॥७२॥",
+      "anuvad_hi": "निन्दित जल के लक्षण कहे गये हैं: पिच्छिल, कृमिल, क्लिन्न, पत्र-शैवाल-कर्दम से युक्त।\nवह विवर्ण, विरस, सान्द्र और दुर्गन्धयुक्त बताया गया है, और हित नहीं कहा गया है।\n‘पर्णशैवालकर्दमैः’ स्रोत-संयुक्त पद है और मूल-पंक्ति में यथावत् रखा गया है।\nयह लक्षण-सूची है; अगले श्लोक में इसी का दूसरा समूह आता है।",
+      "shabdartha": [
+        {
+          "pada": "पिच्छिलं",
+          "artha_hi": "पिच्छिल"
+        },
+        {
+          "pada": "कृमिलं",
+          "artha_hi": "कृमिल"
+        },
+        {
+          "pada": "क्लिन्नं",
+          "artha_hi": "क्लिन्न"
+        },
+        {
+          "pada": "पर्णशैवालकर्दमैः",
+          "artha_hi": "पत्र, शैवाल और कर्दम से"
+        },
+        {
+          "pada": "विवर्णं",
+          "artha_hi": "विवर्ण"
+        },
+        {
+          "pada": "विरसं",
+          "artha_hi": "विरस"
+        },
+        {
+          "pada": "सान्द्रं",
+          "artha_hi": "सान्द्र"
+        },
+        {
+          "pada": "दुर्गन्धं न हितं जलम्",
+          "artha_hi": "दुर्गन्धयुक्त जल हित नहीं है"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७२॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.073",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "निन्दित जल — दूसरा लक्षण-समूह",
+      "sanskrit": "कलुषं छन्नमम्भोजपर्णनीलीतृणादिभिः ।\nदुःस्पर्शनमसंस्पृष्टं सौरचान्द्रमरीचिभिः ॥७३॥",
+      "anuvad_hi": "निन्दित जल का दूसरा लक्षण-समूह कलुषता और कमल-पत्र, नील, तृण आदि से आच्छन्न होना बताया गया है।\nउसे दुःस्पर्श और सूर्य-चन्द्र की किरणों से असंस्पृष्ट भी कहा गया है।\n‘अम्भोजपर्णनीलीतृणादिभिः’ और ‘सौरचान्द्रमरीचिभिः’ स्रोत-संयुक्त पद हैं।\nयह श्लोक केवल लक्षण देता है; इस जल के परिणाम अगले दो श्लोकों में कहे गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "कलुषं",
+          "artha_hi": "कलुष"
+        },
+        {
+          "pada": "छन्नमम्भोजपर्णनीलीतृणादिभिः",
+          "artha_hi": "कमल-पत्र, नील-तृण आदि से आच्छन्न (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "दुःस्पर्शनमसंस्पृष्टं",
+          "artha_hi": "दुःस्पर्श, असंस्पृष्ट"
+        },
+        {
+          "pada": "सौरचान्द्रमरीचिभिः",
+          "artha_hi": "सूर्य-चन्द्र की किरणों से"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७३॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.074",
+      "label": "74",
+      "kind": "verse",
+      "section_hi": "वर्जनीय जल — अनार्तव और वार्षिक",
+      "sanskrit": "अनार्तवं वार्षिकं तु प्रथमं तच्च भूमिगम् ।\nव्यापन्नं परिहर्तव्यं सर्वदोषप्रकोपनम् ॥७४॥",
+      "anuvad_hi": "वर्जनीय जल के रूप में अनार्तव जल, वार्षिक पहला जल, और भूमि गया हुआ जल रखा गया है।\nव्यापन्न जल परिहर्तव्य बताया गया है, और सर्वदोष-प्रकोपक कहा गया है।\nयह सूची पिछले दो श्लोकों के लक्षणों के बाद त्याज्य-जल का नाम-समूह है।\nश्लोक में ‘प्रथमं’ वार्षिक के पहले जल के लिये रखा गया है; वह श्लोक ५३ के उसी दिन के भूमि-स्थित अहित कथन से मेल खाता है।",
+      "shabdartha": [
+        {
+          "pada": "अनार्तवं",
+          "artha_hi": "ऋतु-बाह्य"
+        },
+        {
+          "pada": "वार्षिकं तु प्रथमं",
+          "artha_hi": "और वार्षिक — पहला"
+        },
+        {
+          "pada": "तच्च भूमिगम्",
+          "artha_hi": "और वह भूमि गया हुआ"
+        },
+        {
+          "pada": "व्यापन्नं परिहर्तव्यं",
+          "artha_hi": "व्यापन्न [जल] परिहर्तव्य है"
+        },
+        {
+          "pada": "सर्वदोषप्रकोपनम्",
+          "artha_hi": "सर्वदोष-प्रकोपक"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७४॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.075",
+      "label": "75",
+      "kind": "verse",
+      "section_hi": "निन्दित जल के परिणाम",
+      "sanskrit": "तत्कुर्यात्स्नानपानाभ्यां तृष्णाध्मानचिरज्वरान् ।\nकासाग्निमान्द्याभिष्यन्दकण्डूगण्डादिकं तथा ॥७५॥",
+      "anuvad_hi": "निन्दित जल स्नान और पान — दोनों मार्गों से — तृष्णा, आध्मान और चिरज्वर करता है, यह श्लोक कहता है।\nसाथ ही कास, अग्निमान्द्य, अभिष्यन्द, कण्डू, गण्ड आदि भी करता बताया गया है।\nयह परिणाम-कथन पिछले श्लोक के वर्जनीय जल पर आधारित है।\nश्लोक में स्नान और पान दोनों को कारण-मार्ग रखा गया है; केवल पान तक सीमित नहीं किया गया है।",
+      "shabdartha": [
+        {
+          "pada": "तत्कुर्यात्स्नानपानाभ्यां",
+          "artha_hi": "वह स्नान और पान दोनों से करता है"
+        },
+        {
+          "pada": "तृष्णाध्मानचिरज्वरान्",
+          "artha_hi": "तृष्णा, आध्मान और चिरज्वर को"
+        },
+        {
+          "pada": "कासाग्निमान्द्याभिष्यन्दकण्डूगण्डादिकं तथा",
+          "artha_hi": "तथा कास, अग्निमान्द्य, अभिष्यन्द, कण्डू, गण्ड आदि को"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७५॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.076",
+      "label": "76",
+      "kind": "verse",
+      "section_hi": "दूषित जल का दोषनिवारण — पहला चरण",
+      "sanskrit": "निन्दितं चापि पानीयं क्वथितं सूर्यतापितम् ।\nसुवर्णं रजतं लौहं पाषाणं सिकतामपि ॥७६॥",
+      "anuvad_hi": "निन्दित पानीय के लिये भी क्वथित और सूर्य-तापित उपाय कहे गये हैं।\nस्वर्ण, रजत, लौह, पाषाण और सिकता के सम्पर्क का भी उल्लेख है।\nयह दोषनिवारण-खण्ड का पहला श्लोक है; विधि के विस्तार अगले श्लोक में आते हैं।\nश्लोक में प्रत्येक उपाय की मात्रा या समय नहीं दिया गया है।",
+      "shabdartha": [
+        {
+          "pada": "निन्दितं चापि पानीयं",
+          "artha_hi": "निन्दित भी पानीय"
+        },
+        {
+          "pada": "क्वथितं",
+          "artha_hi": "क्वथित"
+        },
+        {
+          "pada": "सूर्यतापितम्",
+          "artha_hi": "सूर्य-तापित"
+        },
+        {
+          "pada": "सुवर्णं रजतं लौहं पाषाणं सिकतामपि",
+          "artha_hi": "स्वर्ण, रजत, लौह, पाषाण, सिकता भी"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७६॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.077",
+      "label": "77",
+      "kind": "verse",
+      "section_hi": "दूषित जल — तापन, निर्वापण और सुवासना",
+      "sanskrit": "भृशं सन्ताप्य निर्वाप्य सप्तधा साधितं तथा ।\nकर्पूरजातिपुन्नागपाटलादिसुवासितम् ॥७७॥",
+      "anuvad_hi": "दूषित जल को अत्यन्त तपाकर, निर्वापित करके, सात बार साधित करने का कथन है।\nकर्पूर, जाति, पुन्नाग, पाटल आदि से सुवासित करने का भी उल्लेख है।\nयह विधि-श्लोक है; श्लोक में तपाने के पात्र या अग्नि की मात्रा नहीं कही गई है।\n‘सप्तधा’ सात बार का स्पष्ट क्रम रखता है; उसे अन्य संख्या में नहीं बदला गया है।",
+      "shabdartha": [
+        {
+          "pada": "भृशं सन्ताप्य",
+          "artha_hi": "अत्यन्त तपाकर"
+        },
+        {
+          "pada": "निर्वाप्य",
+          "artha_hi": "निर्वापित करके"
+        },
+        {
+          "pada": "सप्तधा साधितं तथा",
+          "artha_hi": "सात बार साधित भी"
+        },
+        {
+          "pada": "कर्पूरजातिपुन्नागपाटलादिसुवासितम्",
+          "artha_hi": "कर्पूर, जाति, पुन्नाग, पाटल आदि से सुवासित"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७७॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.078",
+      "label": "78",
+      "kind": "verse",
+      "section_hi": "शुद्ध जल के लक्षण",
+      "sanskrit": "शुचि सान्द्रपटस्रावि क्षुद्रजन्तुविवर्जितम् ।\nस्वच्छं कनकमुक्ताद्यैः शुद्धं स्याद्दोषवर्जितम् ॥७८॥",
+      "anuvad_hi": "शुद्ध जल को शुचि, घने वस्त्र से स्रावित, क्षुद्र जन्तुओं से वर्जित और स्वच्छ बताया गया है।\nस्वर्ण, मुक्ता आदि से शुद्ध हुआ जल दोषवर्जित होता है, यह श्लोक कहता है।\nयह शुद्धि के बाद के लक्षण बताता है; विधि पिछले श्लोकों में आई है।\n‘कनकमुक्ताद्यैः’ में स्वर्ण और मुक्ता आदि रखे गये हैं; आदि से अन्य द्रव्य यहाँ नहीं जोड़े गये हैं।",
+      "shabdartha": [
+        {
+          "pada": "शुचि",
+          "artha_hi": "शुचि"
+        },
+        {
+          "pada": "सान्द्रपटस्रावि",
+          "artha_hi": "घने वस्त्र से स्रावित"
+        },
+        {
+          "pada": "क्षुद्रजन्तुविवर्जितम्",
+          "artha_hi": "क्षुद्र जन्तुओं से वर्जित"
+        },
+        {
+          "pada": "स्वच्छं",
+          "artha_hi": "स्वच्छ"
+        },
+        {
+          "pada": "कनकमुक्ताद्यैः",
+          "artha_hi": "स्वर्ण, मुक्ता आदि से"
+        },
+        {
+          "pada": "शुद्धं स्याद्दोषवर्जितम्",
+          "artha_hi": "शुद्ध हो, दोषवर्जित"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७८॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.079",
+      "label": "79",
+      "kind": "verse",
+      "section_hi": "जल-प्रसादन के द्रव्य",
+      "sanskrit": "पर्णमूलविषग्रन्थिमुक्ताकनकशैवलैः ।\nगोमेदेन च वस्त्रेण कुर्यादम्बुप्रसादनम् ॥७९॥",
+      "anuvad_hi": "जल-प्रसादन के लिये पत्र, मूल, विषग्रन्थि, मुक्ता, कनक और शैवाल रखे गये हैं।\nगोमेद और वस्त्र से भी अम्बु-प्रसादन करना चाहिए, यह श्लोक कहता है।\n‘पर्णमूलविषग्रन्थिमुक्ताकनकशैवलैः’ स्रोत-संयुक्त पद है और मूल-पंक्ति में यथावत् रखा गया है।\nयह प्रसादन-द्रव्यों की सूची है; प्रत्येक द्रव्य की मात्रा श्लोक में नहीं कही गई है।",
+      "shabdartha": [
+        {
+          "pada": "पर्णमूलविषग्रन्थिमुक्ताकनकशैवलैः",
+          "artha_hi": "पत्र, मूल, विषग्रन्थि, मुक्ता, कनक और शैवाल से (स्रोत-संयुक्त पद)"
+        },
+        {
+          "pada": "गोमेदेन च वस्त्रेण",
+          "artha_hi": "और गोमेद तथा वस्त्र से"
+        },
+        {
+          "pada": "कुर्यादम्बुप्रसादनम्",
+          "artha_hi": "जल का प्रसादन करना चाहिए"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥७९॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    },
+    {
+      "verse_id": "bhavaprakasha.nighantu.12.080",
+      "label": "80",
+      "kind": "verse",
+      "section_hi": "पीत जल का पचन-काल",
+      "sanskrit": "पीतं जलं जीर्यति यामयुग्माद्यामैकमात्राच्छृतशीतलञ्च ।\nतदर्धमात्रेण शृतं कदुष्णं पयःप्रपाके त्रय एव कालाः ॥८०॥",
+      "anuvad_hi": "पीत साधारण जल दो याम में जीर्ण होता है, यह श्लोक कहता है।\nक्वथित करके ठण्डा किया गया जल एक याम-मात्र में, और क्वथित कदुष्ण उससे आधे — अर्थात् अर्ध याम — मात्र में जीर्ण होता है।\nपयः-प्रपाक में ये तीन ही काल बताये गये हैं।\nकाल की इकाई श्लोक में ‘याम’ रखी गई है; उसे घंटों में यहाँ नहीं बदला गया है।",
+      "shabdartha": [
+        {
+          "pada": "पीतं जलं जीर्यति यामयुग्माद्",
+          "artha_hi": "पीत जल दो याम में जीर्ण होता है"
+        },
+        {
+          "pada": "यामैकमात्राच्छृतशीतलञ्च",
+          "artha_hi": "और क्वथित-शीतल एक याम-मात्र से"
+        },
+        {
+          "pada": "तदर्धमात्रेण शृतं कदुष्णं",
+          "artha_hi": "उसके अर्ध-मात्र से क्वथित कदुष्ण (जीर्ण होता है)"
+        },
+        {
+          "pada": "पयःप्रपाके त्रय एव कालाः",
+          "artha_hi": "पयः-प्रपाक में ये तीन ही काल हैं"
+        }
+      ],
+      "source_locator": "भावप्रकाश निघण्टु, वारि वर्ग, श्लोक ॥८०॥",
+      "verification_status": "sanskrit_source_verified_enighantu_ccras_niimh; anuvad_ai_drafted_2026_12",
+      "tier": "unimportant"
+    }
+  ],
+  "study_aids": [
+    {
+      "aid_id": "bhavaprakasha.nighantu.12.aid-01",
+      "type": "comparison_table",
+      "title_hi": "जल का वर्गीकरण (श्लोक ३, २१–२५)",
+      "columns": [
+        "मुख्य भेद",
+        "उप-भेद",
+        "श्लोक",
+        "टिप्पणी"
+      ],
+      "rows": [
+        [
+          "दिव्य",
+          "धाराज, करकाभव, तौषार, हैम",
+          "३",
+          "इनमें धार गुणाधिक कहा गया है"
+        ],
+        [
+          "भौम",
+          "जाङ्गल, परमानूप, साधारण (क्रमशः)",
+          "२२",
+          "देश-लक्षणों से पहचाने जाते हैं"
+        ]
+      ],
+      "note_hi": "तालिका मार्गदर्शन है; प्रत्येक श्लोक का पूर्ण शब्दार्थ और विस्तृत अनुवाद नीचे सम्बद्ध श्लोक के साथ है।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.12.aid-02",
+      "type": "comparison_table",
+      "title_hi": "धारजल, गाङ्ग और सामुद्र: पहचान और गुण (श्लोक ४–१५)",
+      "columns": [
+        "जल",
+        "परिभाषा/पहचान-श्लोक",
+        "गुण-कथन"
+      ],
+      "rows": [
+        [
+          "धारजल",
+          "४–५: स्थूल वस्त्र से ग्रहण; स्वर्णादि पात्रों में स्थापित",
+          "६–७: त्रिदोषघ्न, अनिर्देश्यरस, लघु, सौम्य, रसायन, बल्य, तर्पण, पाचन, मतिकृत्"
+        ],
+        [
+          "गाङ्ग",
+          "९–११: आश्विन में प्रायः वर्षा; शाल्यन्न-परीक्षा",
+          "११: सर्वदोषघ्न"
+        ],
+        [
+          "सामुद्र",
+          "११: अन्यथा (अर्थात् गाङ्ग-परीक्षा-विपरीत)",
+          "१२: सक्षारलवण, शुक्र-दृष्टि-बलापह; १३: आश्विन में गाङ्गवत् गुण"
+        ],
+        [
+          "अनार्तव",
+          "१५: ऋतु-बाह्य वर्षा",
+          "१५: सभी देहधारियों के लिये त्रिदोषाय परिकीर्तित"
+        ]
+      ],
+      "note_hi": "यह सूचक केवल खोज में सहायक है; करकाज (१६–१७), तुषार (१८–१९) और हैम (२०–२१) जलों के गुण सम्बद्ध श्लोकों के नीचे हैं।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.12.aid-03",
+      "type": "comparison_table",
+      "title_hi": "भौमजल के प्रकार: परिभाषा और गुण (श्लोक २२–५३)",
+      "columns": [
+        "जल-प्रकार",
+        "परिभाषा-श्लोक",
+        "गुण-कथन"
+      ],
+      "rows": [
+        [
+          "जाङ्गल / आनूप / साधारण",
+          "२३ / २४ / २५ (देश-लक्षण)",
+          "२६ / २७ / २८"
+        ],
+        [
+          "नादेय",
+          "२९ (परिभाषा सहित)",
+          "२९: रूक्ष, वातल, लघु, दीपन, अनभिष्यन्दि, विशद, कटु, कफपित्तनुत्"
+        ],
+        [
+          "नदियाँ (सामान्य)",
+          "३०–३२",
+          "शीघ्रवहा निर्मल लघु; हिमवत्प्रभव पथ्य; सह्यप्रभव प्रायः कुष्ठकर"
+        ],
+        [
+          "औद्भिद",
+          "३४",
+          "३५: पित्तघ्न, अविदाही, अतिशीतल, प्रीणन, मधुर, बल्य, ईषद्वातकर, लघु"
+        ],
+        [
+          "नैर्झर",
+          "३६",
+          "३७: रुचिकृत्, कफघ्न, दीपन, लघु, मधुर, कटुपाक, वातल, अपित्तल"
+        ],
+        [
+          "सारस",
+          "३८",
+          "३९: बल्य, तृष्णाघ्न, मधुर, लघु, रोचन, तुवर, रूक्ष, बद्धमूत्रमल"
+        ],
+        [
+          "ताडाग",
+          "४०",
+          "४१: स्वादु, कषाय, कटुपाक, वातल, बद्धविण्मूत्र, असृक्पित्तकफापह"
+        ],
+        [
+          "वाप्य",
+          "४२",
+          "४३: क्षार हो तो पित्तकृत् कफवातहृत्; मिष्ट हो तो कफकृत् वातपित्तहर"
+        ],
+        [
+          "कौप",
+          "४४",
+          "४५: स्वादु हो तो त्रिदोषघ्न हित लघु; क्षार हो तो कफवातघ्न दीपन परम पित्तकृत्"
+        ],
+        [
+          "चौञ्ज्य",
+          "४५–४७",
+          "४८: वह्निकर, रूक्ष, कफहर, लघु, मधुर, पित्तनुत्, रुच्य, पाचन, विशद"
+        ],
+        [
+          "पाल्वल",
+          "४९ (परिभाषा सहित)",
+          "४९: अभिष्यन्दि, गुरु, स्वादु, त्रिदोषकृत्"
+        ],
+        [
+          "विकिर",
+          "५०",
+          "५१: शीतल, स्वच्छ, निर्दोष, लघु, तुवर, स्वादु, पित्तघ्न; क्षार हो तो मनाक् पित्तल"
+        ],
+        [
+          "कैदार",
+          "५२ (परिभाषा सहित)",
+          "५२: अभिष्यन्दि, मधुर, गुरु, दोषकृत्"
+        ]
+      ],
+      "note_hi": "रस-भेद से गुण-भेद केवल वहीं दिया गया है जहाँ श्लोक में दिया गया है (वाप्य ४३, कौप ४५, विकिर ५१)।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.12.aid-04",
+      "type": "comparison_table",
+      "title_hi": "ऋतु और मास के अनुसार प्रशस्त जल (श्लोक ५३–६१)",
+      "columns": [
+        "समय",
+        "प्रशस्त जल",
+        "श्लोक"
+      ],
+      "rows": [
+        [
+          "हेमन्त (तथा शिशिर में भी हेमन्त-विहित)",
+          "सारस अथवा ताडाग",
+          "५३"
+        ],
+        [
+          "वसन्त, ग्रीष्म",
+          "कौप, वाप्य अथवा नैर्झर; नादेय न आदेय",
+          "५४"
+        ],
+        [
+          "प्रावृष्",
+          "औद्भिद, आन्तरिक्ष अथवा कौप",
+          "५५"
+        ],
+        [
+          "शरद्",
+          "नादेय; अंशूदक परम",
+          "५६–५७"
+        ],
+        [
+          "पौष",
+          "सरस् से उत्पन्न",
+          "५८"
+        ],
+        [
+          "माघ",
+          "तडागज",
+          "५८"
+        ],
+        [
+          "फाल्गुन",
+          "कूप से सम्भूत",
+          "५८"
+        ],
+        [
+          "चैत्र",
+          "चौञ्ज्य हित मत",
+          "५८"
+        ],
+        [
+          "वैशाख",
+          "नैर्झर",
+          "५९"
+        ],
+        [
+          "ज्येष्ठ",
+          "औद्भिद (भी)",
+          "५९"
+        ],
+        [
+          "आषाढ",
+          "कौप",
+          "५९"
+        ],
+        [
+          "श्रावण",
+          "दिव्य ही",
+          "५९"
+        ],
+        [
+          "भाद्र",
+          "कौप्य पयस् (स्रोत-रूप)",
+          "६०"
+        ],
+        [
+          "आश्विन",
+          "चौण्ड्य ही",
+          "६०"
+        ],
+        [
+          "कार्तिक, मार्गशीर्ष",
+          "जलमात्र",
+          "६०"
+        ]
+      ],
+      "note_hi": "मास-क्रम पौष से प्रारम्भ होकर मार्गशीर्ष तक पूर्ण है; प्रत्येक मास का जल सम्बद्ध श्लोक में ही है।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.12.aid-05",
+      "type": "comparison_table",
+      "title_hi": "शीतजल और अल्पजल की अवस्थाएँ (श्लोक ६३–६६)",
+      "columns": [
+        "कथन",
+        "अवस्थाएँ",
+        "श्लोक"
+      ],
+      "rows": [
+        [
+          "शीताम्बु प्रशस्त",
+          "मूर्च्छा, पित्तोष्ण, दाह, विष, रक्त, मदात्यय, श्रम, भ्रम, विदग्ध अन्न, तमक, वमन, ऊर्ध्वग रक्तपित्त",
+          "६३"
+        ],
+        [
+          "शीताम्बु वर्जित",
+          "पार्श्वशूल, प्रतिश्याय, वातरोग, गलग्रह, आध्मान, स्तिमित कोष्ठ, सद्यःशुद्धि, नवज्वर; अरुचि, ग्रहणी, गुल्म, श्वास, कास, विद्रधि, हिक्का, स्नेहपान",
+          "६४–६५"
+        ],
+        [
+          "अल्प पानीय पिये",
+          "अरोचक, प्रतिश्याय, मन्द अग्नि, श्वयथु, क्षय, मुखप्रसेक, जठर, कुष्ठ, नेत्रामय, ज्वर, व्रण, मधुमेह",
+          "६६"
+        ]
+      ],
+      "note_hi": "यह सूचक केवल खोज में सहायक है; पूर्ण अवस्था-सूचियाँ सम्बद्ध श्लोकों के नीचे हैं।"
+    },
+    {
+      "aid_id": "bhavaprakasha.nighantu.12.aid-06",
+      "type": "comparison_table",
+      "title_hi": "गुणवत् जल, निन्दित जल, दोषनिवारण और पचन-काल (श्लोक ७०–८०)",
+      "columns": [
+        "विषय",
+        "सार-संकेत",
+        "श्लोक"
+      ],
+      "rows": [
+        [
+          "गुणवत् जल",
+          "अगन्ध, अव्यक्तरस, सुशीत, तर्षनाशक, स्वच्छ, लघु, हृद्य",
+          "७१"
+        ],
+        [
+          "निन्दित जल के लक्षण",
+          "पिच्छिल, कृमिल, क्लिन्न, पत्र-शैवाल-कर्दमयुक्त; कलुष, आच्छन्न, दुःस्पर्श, सूर्य-चन्द्र-किरण-असंस्पृष्ट",
+          "७२–७३"
+        ],
+        [
+          "वर्जनीय जल",
+          "अनार्तव, वार्षिक प्रथम, भूमिगम्, व्यापन्न",
+          "७४"
+        ],
+        [
+          "परिणाम",
+          "स्नान-पान से तृष्णा, आध्मान, चिरज्वर, कास, अग्निमान्द्य, अभिष्यन्द, कण्डू, गण्ड आदि",
+          "७५"
+        ],
+        [
+          "दोषनिवारण",
+          "क्वथित, सूर्यतापित; स्वर्णादि सम्पर्क; भृश-तापन-निर्वापण सप्तधा साधन; कर्पूरादि से सुवासना",
+          "७६–७७"
+        ],
+        [
+          "शुद्धि के लक्षण/द्रव्य",
+          "शुचि, सान्द्रपटस्रावि, क्षुद्रजन्तुवर्जित, स्वच्छ; पत्र-मूल-विषग्रन्थि-मुक्ता-कनक-शैवाल, गोमेद, वस्त्र से प्रसादन",
+          "७८–७९"
+        ],
+        [
+          "पचन-काल",
+          "साधारण पीत जल: दो याम; क्वथित-शीतल: एक याम; क्वथित कदुष्ण: अर्ध याम — पयःप्रपाक में तीन ही काल",
+          "८०"
+        ]
+      ],
+      "note_hi": "काल की इकाई श्लोक में ‘याम’ रखी गई है; घंटों में परिवर्तन यहाँ नहीं किया गया है।"
+    }
+  ],
+  "colophon": "इति श्रीलटकनमिश्रतनयश्रीभावमिश्रविरचिते भावप्रकाशे\nपूर्वखण्डे मिश्रप्रकरणे त्रयोदशो वारिवर्गः समाप्तः ।"
+}
