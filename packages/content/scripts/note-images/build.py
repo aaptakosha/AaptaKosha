@@ -1425,6 +1425,63 @@ def at32_metallic():
 
 
 # ---------------------------------------------------------------- Dravyaguna Paper I
+
+def rb12_marana_types():
+    rows = [
+        ("अग्निपाक", "direct fire — मूषा or iron pan", "strong, short heat", "saffron"),
+        ("पुटपाक", "sealed शराव सम्पुट in fuel cakes (गोमयोपल, वनोपल)", "commonest; measured in पुट — वराह to भूधर", "green"),
+        ("कूपीपक्व", "कूपी packed in sand in a वालुकायन्त्र, gradual heat", "पारद-गन्धक योग; तलस्थ · मध्यस्थ · गलस्थ", "purple"),
+        ("भानुपाक", "sun, covered vessel, no fire", "delicate drugs, भावना-assisted", "teal"),
+        ("स्वांगशीत", "heated, then cooled in its own decoction", "drugs damaged by open heat", "blue"),
+    ]
+    row, top = 96, 158
+    s = Svg(800, top + row * len(rows) + 54, "मारण के पाँच प्रकार — the five types of मारण",
+            "The five types of मारण by heat source: अग्निपाक (direct fire), पुटपाक (sealed शराव सम्पुट in "
+            "fuel cakes, measured in पुट), कूपीपक्व (कूपी in a वालुकायन्त्र), भानुपाक (sun, no fire) and "
+            "स्वांगशीत (cooled in its own decoction); मारण ends when the भस्म is निरुत्थ and अपुनर्भव.")
+    s.header("मारण के पाँच प्रकार", "five types by heat source · ends at निरुत्थ")
+    for i, (name, how, note, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 720, 82, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(58, y + 34, name, 26, c[2], bold=True, maxw=200)
+        for j, ln in enumerate(_wrap(note, 17, 240)[:2]):
+            s.text(58, y + 58 + j * 20, ln, 17, MUTED, maxw=245)
+        for j, ln in enumerate(_wrap(how, 21, 400)):
+            s.text(320, y + 34 + j * 24, ln, 21, INK, maxw=420)
+    s.text(40, top + row * len(rows) + 22, "पुट is graded by fuel cakes: वराह · गज · कुक्कुट · भूधर (Note 12)", 18, MUTED, maxw=740)
+    return s
+
+
+def rb12_shodhana_sequence():
+    rows = [
+        ("स्वेदन", "steamed in a liquid (दोलायन्त्र)", "हिङ्गुल, मनःशिला", "saffron"),
+        ("मर्दन", "triturated with a liquid till dry", "धातु, उपरस", "green"),
+        ("ढालन", "molten metal poured into a liquid", "नाग, वङ्ग", "teal"),
+        ("निर्वाप", "red-hot metal quenched in a liquid", "ताम्र, लौह, वज्र", "red"),
+        ("निर्जलीकरण", "water of crystallisation driven off by heat", "कासीस, टङ्कण", "blue"),
+        ("निमज्जन", "soaked in a liquid, no heat", "वत्सनाभ, गुञ्जा", "purple"),
+        ("भावना", "triturated with a liquid till absorbed", "हिङ्गुल (AFI 2)", "green"),
+        ("भर्जन", "dry-roasted in a pan", "गैरिक (AFI 2)", "saffron"),
+    ]
+    row, top = 84, 152
+    s = Svg(800, top + row * len(rows) + 56, "शोधन की आठ विधियाँ — the eight techniques",
+            "The eight शोधन techniques named in the syllabus, with what each does and a drug it is used for: "
+            "स्वेदन, मर्दन, ढालन, निर्वाप, निर्जलीकरण, निमज्जन, भावना, भर्जन. निर्वाप quenches a red-hot metal; "
+            "निमज्जन only soaks, with no heat.")
+    s.header("शोधन की आठ विधियाँ", "eight techniques · the exam asks which for which drug")
+    for i, (name, how, use, col) in enumerate(rows):
+        c = P[col]
+        y = top + i * row
+        s.rect(40, y, 720, 72, fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(58, y + 32, name, 24, c[2], bold=True, maxw=200)
+        s.text(58, y + 58, use, 18, MUTED, maxw=210)
+        for j, ln in enumerate(_wrap(how, 21, 400)):
+            s.text(300, y + 34 + j * 24, ln, 21, INK, maxw=430)
+    s.text(40, top + row * len(rows) + 22, "निर्वाप ≠ निमज्जन: one quenches a red-hot metal, the other only soaks (Note 12)", 18, MUTED, maxw=740)
+    return s
+
+
 def _wrap(s, size, maxw, bold=False):
     """Greedy wrap of a long label into lines that fit maxw, measured with the real face."""
     words, lines, cur = s.split(" "), [], ""
@@ -1438,7 +1495,6 @@ def _wrap(s, size, maxw, bold=False):
     if cur:
         lines.append(cur)
     return lines
-
 
 def dg02_sapta_bheda():
     rows = [
@@ -1472,8 +1528,6 @@ def dg02_sapta_bheda():
             s.text(168, y + 60 + j * 24, ln, 22, INK, maxw=410)
         s.text(742, y + 30, ref, 19, MUTED, anchor="end", maxw=180)
     return s
-
-
 def dg04_rasa_sevanakrama():
     steps = [
         ("पेया → रसोत्तर", "अग्नि जगाना, बिना बोझ के", "saffron"),
@@ -1504,8 +1558,6 @@ def dg04_rasa_sevanakrama():
     s.text(60, yb + 30, "व्यत्यास — each रस against its opposite: स्निग्ध-रूक्ष, उष्ण-शीत", 22, P["saffron"][2], bold=True, maxw=680)
     s.text(40, yb + 78, "सात्म्य: एकरस (अवर) → मध्य → सर्वरस (प्रवर) · च. वि. १/१९", 21, MUTED, maxw=720)
     return s
-
-
 def dg10_mishraka_ganas():
     rows = [
         ("मूल — roots", "five पञ्चमूल", ["बृहत्पञ्चमूल · लघुपञ्चमूल", "वल्लीपञ्चमूल · कण्टकपञ्चमूल · तृणपञ्चमूल"], "saffron"),
@@ -1535,9 +1587,6 @@ def dg10_mishraka_ganas():
             s.text(330, y + 32 + j * 27, ln, 22, c[2], bold=True, maxw=420)
     s.text(40, top + row * len(rows) + 22, "5 पञ्चमूल + 13 गण = 18 · कैयदेव निघण्टु ८, भा. प्र. नि. १/८८ (Note 10)", 18, MUTED, maxw=740)
     return s
-
-
-
 # ---------------------------------------------------------------- स्वस्थवृत्त 09
 def sw09_shatchakra():
     """Six centres on one axis, with the three nadis drawn as the channels."""
@@ -1572,8 +1621,6 @@ def sw09_shatchakra():
             s.text(cx + 96, y + 26, bhuta, 18, MUTED, maxw=280)
     s.text(cx, 790, "सुषुम्ना", 24, P["saffron"][2], bold=True, anchor="middle")
     return s
-
-
 def sw09_bandha():
     """Three locks, three places: throat, abdomen, perineum."""
     s = Svg(800, 720, "तीन बन्ध — where each lock is",
@@ -1599,7 +1646,6 @@ def sw09_bandha():
         s.text(482, y + 48, how, 19, INK, maxw=300)
     s.text(40, 700, "A bandha without the breath is a posture. With it, it is a valve.", 20, MUTED, maxw=720)
     return s
-
 def rn40_jwara_avastha():
     """ज्वर की तीन अवस्थाएँ — आम, पच्यमान, पक्व, with what changes at each (note.roga-nidan.40)."""
     s = Svg(800, 700, "ज्वर की तीन अवस्थाएँ — आम, पच्यमान, पक्व",
@@ -1683,6 +1729,8 @@ FIGS = {
     "rn-63-vata-gata": rn63_vata_gata,
     "rn-40-jwara-avastha": rn40_jwara_avastha,
     "rn-38-prameha-varga": rn38_prameha_varga,
+    "rb-12-marana-types": rb12_marana_types,
+    "rb-12-shodhana-sequence": rb12_shodhana_sequence,
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
     "rn-04-avarana": rn04_avarana,
