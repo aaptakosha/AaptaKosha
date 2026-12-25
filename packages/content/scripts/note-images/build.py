@@ -1027,24 +1027,36 @@ def rs16_panchapanchaka():
 
 
 def rs18_marma_107():
-    """Draft schematic (faculty check): 107 marma classification sums (note.rs.18, सु. शा. ६/३-८)."""
-    s = Svg(900, 700, "मर्म — 107 के योग schematic (draft)",
-            "Four classification sums each totalling 107: kshetra, rachana, parinama and pramana.")
-    s.header("मर्म — 107 के योग", "सुश्रुत, सु. शा. ६/३-८")
-    s.add('<g transform="translate(50.0,10.0) scale(1)">')
-    rows = [("क्षेत्र", "44 + 12 + 14 + 37 = 107", P["teal"]),
-            ("रचना", "11 + 41 + 27 + 8 + 20 = 107", P["saffron"]),
-            ("परिणाम", "19 + 33 + 3 + 44 + 8 = 107", P["purple"]),
-            ("प्रमाण", "29 + 16 + 4 + 4 + 54 = 107", P["blue"])]
-    y = 150
-    for label, eq, c in rows:
-        s.rect(40, y, 720, 92, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(62, y + 58, label, 28, c[2], bold=True, maxw=220)
-        s.text(740, y + 58, eq, 27, INK, bold=True, anchor="end", maxw=480)
-        y += 112
-    s.text(400, y + 28, "प्रत्येक वर्गीकरण का योग 107", 21, MUTED, anchor="middle")
+    """Four partitions of the same 107 marma, each drawn to scale (सु. शा. ६/३-८, note.rs.18 §7)."""
+    s = Svg(1800, 1400, "मर्म — एक ही १०७, चार वर्गीकरण",
+            "Four ways of dividing the same 107 marma, each bar drawn to scale with its parts in Sushruta's order.",
+            design=(900, 700))
+    s.header("मर्म — एक ही १०७, चार वर्गीकरण", "सु. शा. ६/३–८ · हर पंक्ति का योग १०७")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    teal = P["teal"]
+    bars = [("रचना", [(11, "मांस"), (41, "सिरा"), (27, "स्नायु"), (8, "अस्थि"), (20, "सन्धि")]),
+            ("क्षेत्र", [(44, "शाखा"), (12, "उदर-उरः"), (14, "पृष्ठ"), (37, "ऊर्ध्वजत्रु")]),
+            ("परिणाम", [(19, "सद्यः"), (33, "कालान्तर"), (3, "विशल्यघ्न"), (44, "वैकल्यकर"), (8, "रुजाकर")]),
+            ("प्रमाण", [(29, "पाणितल"), (16, "१ अङ्गुल"), (4, "२ अङ्गुल"), (4, "३ अङ्गुल"), (54, "½ अङ्गुल")])]
+    x0, unit = 210, 530 / 107.0
+    y = 176
+    dev = "०१२३४५६७८९"
+    for head, parts in bars:
+        s.text(44, y + 32, head, 21, MUTED, bold=True, maxw=150)
+        x = x0
+        for n, name in parts:
+            w = n * unit
+            s.rect(x, y + 8, w - 3, 44, fill=teal[1], stroke=teal[0], sw=1.6, rx=4)
+            if w >= 42:
+                s.text(x + w / 2 - 1, y + 37, "".join(dev[int(d)] for d in str(n)), 19, teal[2], bold=True, anchor="middle")
+            x += w
+        s.text(x0 + 530 + 14, y + 37, "= १०७", 19, INK, bold=True)
+        s.text(x0, y + 76, " · ".join(name for _, name in parts), 17, MUTED, maxw=540)
+        y += 116
+    s.text(44, y + 20, "वाग्भट छठा रचना-भेद जोड़ते हैं — धमनी मर्म ९ (अ. हृ. शा. ४/४२)", 17, MUTED, maxw=780)
     s.add("</g>")
     return s
+
 
 
 
