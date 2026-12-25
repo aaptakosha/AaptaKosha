@@ -1092,7 +1092,7 @@ def ks15_atma_karana():
     s = Svg(800, 470, "आत्मा, करण and ज्ञान",
             "Flow: आत्मा as ज्ञ and द्रष्टा, joined with करण (मन, बुद्धि, इन्द्रिय) giving ज्ञान; the three faults that stop it.")
     s.header("ज्ञान का मार्ग", "च. शा. १/५४–५५ · आत्मा करण से ही जानता है")
-    a = P["saffron"]; k = P["teal"]; j = P["green"]
+    a = P["saffron"]; k = P["teal"]; j = P["slate"]
     s.rect(40, 140, 200, 96, fill=a[1], stroke=a[0], sw=2, rx=14)
     s.text(140, 178, "आत्मा", 27, a[2], bold=True, anchor="middle")
     s.text(140, 208, "ज्ञ · द्रष्टा · नित्य", 19, INK, anchor="middle")
@@ -1105,7 +1105,7 @@ def ks15_atma_karana():
     s.rect(556, 140, 204, 96, fill=j[1], stroke=j[0], sw=2, rx=14)
     s.text(658, 178, "ज्ञान", 27, j[2], bold=True, anchor="middle")
     s.text(658, 208, "प्रवर्तते", 19, INK, anchor="middle")
-    r = P["red"]
+    r = P["brown"]
     s.rect(40, 268, 720, 130, fill=r[1], stroke=r[0], sw=2, rx=14)
     s.text(62, 300, "करण में दोष हो तो ज्ञान नहीं होता", 23, r[2], bold=True, maxw=680)
     s.text(62, 332, "अवैमल्य — करण मलिन (सङ्क्लिष्ट दर्पण): विक्षिप्त मन, मद, मूर्च्छा", 20, INK, maxw=690)
@@ -1119,7 +1119,7 @@ def ks15_atma_linga():
     s = Svg(800, 566, "जीवित and मृत — आत्मलिङ्ग",
             "Comparison of a living body where the आत्मलिङ्ग are present with a dead body where they are absent: शून्यागार and पञ्चत्व.")
     s.header("जीवित या मृत — केवल लिङ्ग से", "च. शा. १/७०–७४ · वही शरीर, आत्मलिङ्ग की उपस्थिति से परखा")
-    g = P["green"]; r = P["red"]
+    g = P["teal"]; r = P["slate"]
     s.rect(40, 136, 344, 46, fill=g[1], stroke=g[0], sw=2, rx=12)
     s.text(212, 168, "जीवित — लिङ्ग विद्यमान", 23, g[2], bold=True, anchor="middle")
     s.rect(416, 136, 344, 46, fill=r[1], stroke=r[0], sw=2, rx=12)
@@ -1154,10 +1154,10 @@ def ks16_nidra_mechanism():
     ]
     y = 190
     for i, (l, r) in enumerate(rows):
-        col = P["green"] if i == 3 else (a if True else t)
-        s.rect(40, y, 344, 46, fill="#fff", stroke=a[0] if i < 3 else P["green"][0], sw=2, rx=10)
+        col = P["brown"] if i == 3 else (a if True else t)
+        s.rect(40, y, 344, 46, fill="#fff", stroke=a[0] if i < 3 else P["brown"][0], sw=2, rx=10)
         s.text(58, y + 30, l, 21, INK, maxw=310)
-        s.rect(416, y, 344, 46, fill="#fff", stroke=t[0] if i < 3 else P["green"][0], sw=2, rx=10)
+        s.rect(416, y, 344, 46, fill="#fff", stroke=t[0] if i < 3 else P["brown"][0], sw=2, rx=10)
         s.text(434, y + 30, r, 21, INK, maxw=310)
         if i < 3:
             s.arrow_down(212, y + 48, y + 64, LINE, 2)
@@ -1203,12 +1203,12 @@ def ks16_swapna_types():
         s.text(196, y + 28, how, 20, INK, maxw=170)
         s.text(442, y + 28, "अफल", 19, MUTED, anchor="end", maxw=60)
         y += 48
-    s.rect(516, 140, 244, 34, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=8)
-    s.text(638, 163, "फलवान्", 20, P["green"][2], bold=True, anchor="middle")
+    s.rect(516, 140, 244, 34, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=8)
+    s.text(638, 163, "फलवान्", 20, P["teal"][2], bold=True, anchor="middle")
     y2 = 182
     for name, how in [("भाविक", "आगे होने का संकेत"), ("दोषज", "दोषों से उत्पन्न")]:
-        s.rect(516, y2, 244, 42, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=10)
-        s.text(534, y2 + 28, name, 21, P["green"][2], bold=True, maxw=100)
+        s.rect(516, y2, 244, 42, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=10)
+        s.text(534, y2 + 28, name, 21, P["teal"][2], bold=True, maxw=100)
         s.text(626, y2 + 28, how, 18, INK, maxw=130)
         y2 += 48
     s.text(400, 432, "दिवास्वप्न का स्वप्न, अति-ह्रस्व और अति-दीर्घ स्वप्न भी अफल — च. इ. ५/४४", 19, MUTED, anchor="middle", maxw=740)
@@ -1224,7 +1224,7 @@ def ks17_erythropoiesis():
               ("polychromatophil", "मिश्रित रञ्जन", "teal"),
               ("orthochromatic", "केन्द्रक बाहर निकलता है", "teal"),
               ("reticulocyte", "रक्त में, १–२ दिन में परिपक्व", "purple"),
-              ("erythrocyte", "परिपक्व, लगभग १२० दिन", "green")]
+              ("erythrocyte", "परिपक्व, लगभग १२० दिन", "brown")]
     x0, y0, bw, bh, gap = 34, 138, 232, 62, 14
     for i, (name, note, col) in enumerate(stages):
         c = P[col]
@@ -1241,12 +1241,12 @@ def ks17_erythropoiesis():
     s.line(x0 + 2 * (bw + gap) + bw / 2, y0 + bh + 14, x0 + bw / 2, y0 + bh + 14, LINE, 2)
     s.arrow_down(x0 + bw / 2, y0 + bh + 14, y0 + bh + 40, LINE, 2)
     yb = y0 + 2 * (bh + 40) + 6
-    s.rect(34, yb, 356, 86, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
-    s.text(52, yb + 26, "नियंत्रण", 20, P["blue"][2], bold=True)
+    s.rect(34, yb, 356, 86, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=12)
+    s.text(52, yb + 26, "नियंत्रण", 20, P["slate"][2], bold=True)
     s.text(52, yb + 50, "ऊतकीय O₂ कमी → erythropoietin", 17, INK, maxw=326)
     s.text(52, yb + 72, "≈९०% वृक्क से, शेष यकृत् से", 17, INK, maxw=326)
-    s.rect(410, yb, 356, 86, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
-    s.text(428, yb + 26, "कच्चा माल", 20, P["green"][2], bold=True)
+    s.rect(410, yb, 356, 86, fill=P["neutral"][1], stroke=P["neutral"][0], sw=2, rx=12)
+    s.text(428, yb + 26, "कच्चा माल", 20, P["neutral"][2], bold=True)
     s.text(428, yb + 50, "लोहा haem के लिए · B12-folate DNA के लिए", 17, INK, maxw=326)
     s.text(428, yb + 72, "protein, ताँबा, vitamin C और B6", 17, INK, maxw=326)
     return s
@@ -1268,16 +1268,16 @@ def ks17_haemostasis():
         s.text(54, y + 45, note, 17, INK, maxw=690)
         y += 60
     yb = y + 8
-    s.rect(34, yb, 232, 108, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
-    s.text(52, yb + 28, "बाह्य मार्ग", 19, P["blue"][2], bold=True)
+    s.rect(34, yb, 232, 108, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=12)
+    s.text(52, yb + 28, "बाह्य मार्ग", 19, P["slate"][2], bold=True)
     s.text(52, yb + 54, "III + VII → X", 17, INK, maxw=200)
     s.text(52, yb + 78, "तेज़; PT से परीक्षित", 16, INK, maxw=200)
     s.rect(284, yb, 232, 108, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
     s.text(302, yb + 28, "आन्तरिक मार्ग", 19, P["teal"][2], bold=True)
     s.text(302, yb + 54, "XII → XI → IX+VIII → X", 16, INK, maxw=200)
     s.text(302, yb + 78, "धीमा; aPTT से परीक्षित", 16, INK, maxw=200)
-    s.rect(534, yb, 232, 108, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
-    s.text(552, yb + 28, "सामान्य मार्ग", 19, P["red"][2], bold=True)
+    s.rect(534, yb, 232, 108, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=12)
+    s.text(552, yb + 28, "सामान्य मार्ग", 19, P["brown"][2], bold=True)
     s.text(552, yb + 52, "Xa + V + Ca²⁺ + PL", 16, INK, maxw=200)
     s.text(552, yb + 74, "→ thrombin → fibrin", 15, INK, maxw=205)
     s.text(552, yb + 96, "XIII स्थिर करता है", 15, INK, maxw=200)
@@ -1320,7 +1320,7 @@ def ks18_vyadhikshamatva():
     s = Svg(800, 470, "व्याधिक्षमत्व — the two powers",
             "Chakrapani's two-fold reading of च. सू. २८/७ and the seven bodies the verse calls अव्याधिसह.")
     s.header("व्याधिक्षमत्व के दो पक्ष", "च. सू. २८/७ · रोग उत्पन्न न हो, और उत्पन्न रोग का बल रुके")
-    a = P["blue"]; b = P["green"]
+    a = P["slate"]; b = P["teal"]
     s.rect(34, 132, 356, 118, fill=a[1], stroke=a[0], sw=2, rx=14)
     s.text(52, 162, "१. रोग-अनुत्पत्ति", 22, a[2], bold=True)
     s.text(52, 190, "रोग उत्पन्न ही न हो", 18, INK, maxw=320)
@@ -1331,20 +1331,20 @@ def ks18_vyadhikshamatva():
     s.text(428, 190, "उत्पन्न रोग का बल रुके", 18, INK, maxw=320)
     s.text(428, 214, "आधुनिक: प्रभावी प्रतिरक्षा अनुक्रिया", 16, INK, maxw=320)
     s.text(428, 236, "और स्वस्थ होना", 16, INK, maxw=320)
-    s.text(40, 282, "अव्याधिसह शरीर — सात, प्रत्येक अलग", 20, P["red"][2], bold=True)
+    s.text(40, 282, "अव्याधिसह शरीर — सात, प्रत्येक अलग", 20, P["brown"][2], bold=True)
     items = ["अतिस्थूल", "अतिकृश", "अनिविष्ट मांस-शोणित-अस्थि", "दुर्बल"]
     items2 = ["असात्म्याहारोपचित", "अल्पाहारी", "अल्पसत्त्व"]
     x = 34
     for it in items:
         w = 176
-        s.rect(x, 298, w, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
-        s.text(x + w / 2, 324, it, 14, P["red"][2], bold=True, anchor="middle", maxw=w - 12)
+        s.rect(x, 298, w, 40, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=8)
+        s.text(x + w / 2, 324, it, 14, P["brown"][2], bold=True, anchor="middle", maxw=w - 12)
         x += w + 8
     x = 34
     for it in items2:
         w = 236
-        s.rect(x, 346, w, 40, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=8)
-        s.text(x + w / 2, 372, it, 16, P["red"][2], bold=True, anchor="middle", maxw=w - 12)
+        s.rect(x, 346, w, 40, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=8)
+        s.text(x + w / 2, 372, it, 16, P["brown"][2], bold=True, anchor="middle", maxw=w - 12)
         x += w + 8
     s.text(400, 418, "विपरीत शरीर व्याधिसह होते हैं · तीन निषेध: अपथ्य, दोष-बल और शरीर सब समान नहीं", 17, MUTED, anchor="middle", maxw=740)
     return s
@@ -1382,8 +1382,8 @@ def ks18_oja():
     s.rect(34, 132, 732, 74, fill=g[1], stroke=g[0], sw=2, rx=12)
     s.text(54, 162, "रस → रक्त → मांस → मेद → अस्थि → मज्जा → शुक्र", 20, g[2], bold=True, maxw=690)
     s.text(54, 190, "इन सबका जो परम तेज है वही ओज है — और उसी को बल कहा गया (सु. सू. १५/१९)", 17, INK, maxw=690)
-    s.rect(34, 218, 356, 92, fill=P["red"][1], stroke=P["red"][0], sw=2, rx=12)
-    s.text(52, 246, "स्थान और रूप", 19, P["red"][2], bold=True)
+    s.rect(34, 218, 356, 92, fill=P["brown"][1], stroke=P["brown"][0], sw=2, rx=12)
+    s.text(52, 246, "स्थान और रूप", 19, P["brown"][2], bold=True)
     s.text(52, 272, "हृदय में स्थित, शुद्ध, ईषत् सपीतक", 17, INK, maxw=320)
     s.text(52, 296, "उसके नाश से मनुष्य नष्ट होता है", 16, INK, maxw=320)
     s.rect(410, 218, 356, 92, fill=P["saffron"][1], stroke=P["saffron"][0], sw=2, rx=12)
@@ -1478,7 +1478,7 @@ def ks19_hridaya_rasa():
     s = Svg(800, 470, "हृदय-रस संवहन — hridaya as mahamula",
             "हृदय as the great root holding para ojas, the ten dhamanis of चरक and the twenty-four of सुश्रुत, and व्यान spreading रस by विक्षेप.")
     s.header("हृदय-रस संवहन", "च. सू. ३० · च. वि. ५/७ · च. चि. १५/३६ · सु. सू. १४/३")
-    g = P["red"]
+    g = P["brown"]
     s.rect(280, 128, 240, 74, fill=g[1], stroke=g[0], sw=2, rx=14)
     s.text(400, 158, "हृदय", 26, g[2], bold=True, anchor="middle")
     s.text(400, 186, "महामूल · पर ओज · चेतना", 16, INK, anchor="middle")
@@ -1572,7 +1572,7 @@ def ks20_mamsa_dhatu():
     s = Svg(800, 470, "मांस धातु — formation, karma and root",
             "मांस as the third dhatu from रक्त, its लेपन karma, its upadhatu and mala, and स्नायु with त्वक् as the srotas root.")
     s.header("मांस धातु", "सु. सू. १४/१० · च. वि. ५/७ · च. चि. १५/१७")
-    a = P["saffron"]; g = P["red"]
+    a = P["saffron"]; g = P["brown"]
     s.rect(34, 132, 168, 70, fill=a[1], stroke=a[0], sw=2, rx=12)
     s.text(118, 162, "रस", 22, a[2], bold=True, anchor="middle")
     s.text(118, 186, "प्रथम धातु", 15, INK, anchor="middle")
@@ -1588,12 +1588,12 @@ def ks20_mamsa_dhatu():
     s.rect(676, 132, 90, 70, fill=a[1], stroke=a[0], sw=2, rx=12)
     s.text(721, 162, "मेद", 20, a[2], bold=True, anchor="middle")
     s.text(721, 186, "चतुर्थ", 14, INK, anchor="middle")
-    s.rect(34, 222, 356, 96, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
-    s.text(52, 250, "उपधातु और मल", 19, P["green"][2], bold=True)
+    s.rect(34, 222, 356, 96, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=12)
+    s.text(52, 250, "उपधातु और मल", 19, P["slate"][2], bold=True)
     s.text(52, 276, "उपधातु — वसा और छह त्वक्-स्तर", 16, INK, maxw=320)
     s.text(52, 300, "मल — ख-मल (कान, नाक, नेत्र)", 16, INK, maxw=320)
-    s.rect(410, 222, 356, 96, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=12)
-    s.text(428, 250, "स्रोतस् मूल", 19, P["blue"][2], bold=True)
+    s.rect(410, 222, 356, 96, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
+    s.text(428, 250, "स्रोतस् मूल", 19, P["purple"][2], bold=True)
     s.text(428, 276, "स्नायु और त्वक् (च. वि. ५/७)", 16, INK, maxw=320)
     s.text(428, 300, "पेशी स्नायु से बँधती, त्वक् से ढकी", 16, INK, maxw=320)
     s.rect(34, 334, 732, 76, fill=g[1], stroke=g[0], sw=2, rx=12)
@@ -1637,7 +1637,7 @@ def ks21_sthaulya():
     s = Svg(800, 500, "स्थौल्य का चक्र — the obesity cycle",
             "Charaka's cycle: meda covers the pathways, vayu in the koshta fans agni, hunger and thirst rise, and only meda grows.")
     s.header("स्थौल्य का चक्र", "च. सू. २१/४–६ · मेद मार्ग ढकता है, अग्नि बढ़ती है, भूख बढ़ती है")
-    g = P["red"]
+    g = P["brown"]
     boxes = [("१. अति-आहार, अव्यायाम, दिवास्वप्न", "गुरु-मधुर-शीत-स्निग्ध भोजन · बीज-स्वभाव", "saffron", None),
              ("२. मेद वृद्धि", "केवल मेद बढ़ता है, अन्य धातु नहीं", "neutral", True),
              ("३. मार्गावरोध", "मेद से स्रोतस् ढक जाते हैं", "neutral_plain", None),
@@ -1761,7 +1761,7 @@ def ks22_shukra_artava():
     s = Svg(800, 470, "शुक्र और आर्तव — two seeds, two roots",
             "Shukra as the last dhatu, saumya, half an anjali with six karmas; artava from rasa, agneya, twelve to fifty, with ritukala of twelve nights.")
     s.header("शुक्र और आर्तव", "च. शा. २/४ · च. वि. ५/७ · सु. सू. १४/६ · सु. शा. ३/६")
-    b = P["blue"]; r = P["red"]
+    b = P["slate"]; r = P["brown"]
     s.rect(34, 128, 356, 118, fill=b[1], stroke=b[0], sw=2, rx=14)
     s.text(52, 156, "शुक्र — अन्तिम धातु", 19, b[2], bold=True, maxw=320)
     s.text(52, 182, "सौम्य · अर्ध अञ्जलि", 16, INK, maxw=320)
@@ -1774,8 +1774,8 @@ def ks22_shukra_artava():
     s.text(428, 206, "शुद्ध — शश-रक्त या लाक्षा-रस वर्ण,", 15, INK, maxw=320)
     s.text(428, 226, "वस्त्र पर दाग न छोड़े", 15, INK, maxw=320)
     s.text(428, 242, "मूल — गर्भाशय + आर्तववाहिनी धमनियाँ", 13, INK, maxw=320)
-    s.rect(34, 262, 356, 76, fill=P["green"][1], stroke=P["green"][0], sw=2, rx=12)
-    s.text(52, 290, "ऋतुकाल", 18, P["green"][2], bold=True)
+    s.rect(34, 262, 356, 76, fill=P["teal"][1], stroke=P["teal"][0], sw=2, rx=12)
+    s.text(52, 290, "ऋतुकाल", 18, P["teal"][2], bold=True)
     s.text(52, 314, "आर्तव दिखने के बाद बारह रात्रि", 15, INK, maxw=320)
     s.text(52, 332, "अदृष्टार्तव ऋतु — कुछ आचार्य", 14, INK, maxw=320)
     s.rect(410, 262, 356, 76, fill=P["purple"][1], stroke=P["purple"][0], sw=2, rx=12)
@@ -1878,11 +1878,11 @@ def ks24_hearing_path():
     s = Svg(800, 516, "श्रवण का मार्ग",
             "Sound from the pinna to the organ of Corti with the middle-ear pressure gain, the place principle on the basilar membrane, and the two bedside tests.")
     s.header("श्रवण का मार्ग", "२०–२०,००० Hz · मध्य कान का दाब-लाभ ≈ २० गुना")
-    chain = [("ध्वनि तरंग", "२०–२०,००० Hz", "blue"),
+    chain = [("ध्वनि तरंग", "२०–२०,००० Hz", "slate"),
              ("कर्णपटह", "बड़ा क्षेत्रफल", "saffron"),
              ("अस्थियाँ", "malleus · incus · stapes", "purple"),
              ("अण्डाकार खिड़की", "छोटा क्षेत्रफल → दाब बढ़ता है", "teal"),
-             ("कर्णावर्त · Corti-अंग", "K+ endolymph से भीतर", "green")]
+             ("कर्णावर्त · Corti-अंग", "K+ endolymph से भीतर", "brown")]
     y = 132
     for i, (name, sub, col) in enumerate(chain):
         c = P[col]
@@ -1893,13 +1893,13 @@ def ks24_hearing_path():
             s.arrow_down(184, y + 54, y + 66, LINE, 2)
         y += 66
     s.text(356, 152, "तानवाला सिद्धान्त — कम्पन कहाँ अधिक", 15, MUTED, bold=True)
-    s.rect(360, 166, 406, 34, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=8)
+    s.rect(360, 166, 406, 34, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=8)
     s.text(372, 189, "आधार — संकरा व कठोर · ऊँचे स्वर (उच्च आवृत्ति)", 12, INK, maxw=384)
-    s.rect(360, 210, 406, 70, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=8)
-    s.text(372, 236, "शिखर — चौड़ा व लचीला", 13, P["blue"][2], bold=True)
+    s.rect(360, 210, 406, 70, fill=P["slate"][1], stroke=P["slate"][0], sw=2, rx=8)
+    s.text(372, 236, "शिखर — चौड़ा व लचीला", 13, P["slate"][2], bold=True)
     s.text(372, 260, "नीचे स्वर (कम आवृत्ति)", 12, INK)
     tests = [("चालक बाधा", "रिन्ने ऋणात्मक · वेबर बाधित कान की ओर", "saffron"),
-             ("संवेदी-तन्त्रिका बाधा", "रिन्ने धनात्मक · वेबर स्वस्थ कान की ओर", "green")]
+             ("संवेदी-तन्त्रिका बाधा", "रिन्ने धनात्मक · वेबर स्वस्थ कान की ओर", "brown")]
     for i, (name, body, col) in enumerate(tests):
         c = P[col]; yy = 322 + i * 62
         s.rect(356, yy, 410, 54, fill=c[1], stroke=c[0], sw=2, rx=10)
@@ -1913,10 +1913,12 @@ def ks24_sleep_architecture():
     s = Svg(800, 470, "रात की निद्रा की बनावट",
             "A night of sleep as a step trace through the stages, the ninety-minute cycles with N3 early and REM toward morning, and the two processes that drive it.")
     s.header("रात की निद्रा की बनावट", "९० मिनट के ४–६ चक्र · N3 पहले भाग में, REM प्रातः की ओर")
-    rows = [("जागना", 150, "blue"), ("N1", 190, "teal"), ("N2", 230, "green"), ("N3", 270, "purple"), ("REM", 310, "red")]
-    for name, yy, col in rows:
+    # Stage labels carry no colour: the graph holds the structure, and five hues on a five-item
+    # list would imply each stage owns a colour that means something somewhere else.
+    rows = [("जागना", 150), ("N1", 190), ("N2", 230), ("N3", 270), ("REM", 310)]
+    for name, yy in rows:
         s.line(96, yy, 748, yy, LINE, 1)
-        s.text(34, yy + 5, name, 13, P[col][2], bold=True)
+        s.text(34, yy + 5, name, 13, INK, bold=True)
     steps = [(96, 150), (130, 190), (170, 230), (215, 270), (275, 230), (305, 310), (345, 230),
              (390, 270), (450, 230), (480, 310), (525, 230), (585, 310), (640, 190), (720, 150)]
     d = "M%d,%d" % steps[0]
@@ -1925,12 +1927,12 @@ def ks24_sleep_architecture():
         d += " L%d,%d L%d,%d" % (x, prev[1], x, yy)
         prev = (x, yy)
     d += " L748,%d" % prev[1]
-    s.path(d, fill="none", stroke=P["blue"][0], sw=3)
+    s.path(d, fill="none", stroke=P["slate"][0], sw=3)
     for hx, lab in [(96, "०"), (250, "२"), (400, "४"), (555, "६"), (720, "८")]:
         s.text(hx, 330, lab, 12, MUTED, anchor="middle")
     s.text(742, 330, "घंटे", 12, MUTED, anchor="start")
     s.text(400, 348, "एक रात — पहला भाग गहरा (N3), अन्त की ओर REM लम्बा होता जाता है", 13, MUTED, anchor="middle", maxw=720)
-    two = [("circadian", "SCN प्रकाश से · रात में pineal melatonin", "blue"),
+    two = [("circadian", "SCN प्रकाश से · रात में pineal melatonin", "slate"),
            ("homeostatic", "जागने पर adenosine बढ़ता · caffeine उसका अवरोधक", "saffron")]
     for i, (name, body, col) in enumerate(two):
         c = P[col]; x = 34 + i * 380
