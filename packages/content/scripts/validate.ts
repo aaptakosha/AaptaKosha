@@ -18,6 +18,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import {
+  CALLOUT_KINDS,
   IMAGE_LINE_RE,
   Registry,
   SCHEMAS_BY_KIND,
@@ -368,6 +369,20 @@ const counts = registry.entries.reduce<Record<string, number>>((a, e) => ((a[e.k
 console.log(`registry: ${registry.entries.length} entries`, counts);
 console.log(`ids checked: ${globalIds.size}`);
 console.log("study notes by review_status:", noteReviewCounts);
+// A marker that is not an accepted callout kind renders as literal text on the page
+// ("[!DIAGRAM] …" in a cream quote block), which is a content defect, not a style choice.
+const CALLOUT_SET = new Set<string>(CALLOUT_KINDS as readonly string[]);
+for (const e of registry.entries) {
+  if (e.kind !== "study_note" && e.kind !== "study_module") continue;
+  if (!existsSync(join(dataDir, e.path))) continue;
+  const doc = read(e.path) as { body_md?: string; exam_md?: string };
+  const text = (doc.body_md ?? "") + "\n" + (doc.exam_md ?? "");
+  for (const m of text.matchAll(/\[!([A-Za-z]+)\]/g)) {
+    const kind = (m[1] ?? "").toLowerCase();
+    if (!CALLOUT_SET.has(kind)) err(`${e.content_id}: [!${m[1]}] is not a callout kind (accepted: ${[...CALLOUT_SET].join(", ")})`);
+  }
+}
+
 for (const w of warnings) console.warn(`warning: ${w}`);
 if (errors.length) {
   for (const e of errors.slice(0, 100)) console.error(`error: ${e}`);
