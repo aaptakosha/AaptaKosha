@@ -1,1309 +1,1181 @@
 {
-  "schema_version": 1,
-  "content_id": "rs.marma-sharira.set-1",
-  "kind": "assessment",
-  "title_hi": "रचना शारीर — मर्म शारीर परीक्षा सेट 1 (Paper II इकाई 9; AaptaKosha editorial; draft)",
-  "subject_id": "AyUG-RS",
-  "mode": "chapter_revision",
-  "status": "draft",
-  "curriculum_refs": [
-    "AyUG-RS"
-  ],
-  "questions": [
+ "schema_version": 1,
+ "content_id": "rs.marma-sharira.set-1",
+ "kind": "assessment",
+ "title_hi": "रचना शारीर — मर्म शारीर परीक्षा सेट 1 (Paper II इकाई 9; AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-RS",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "curriculum_refs": [
+  "AyUG-RS"
+ ],
+ "written": [
+  {
+   "heading": "Long answer — practice only",
+   "questions": [
     {
-      "question_id": "rs.marma-sharira.set-1.q01",
-      "prompt_hi": "सुश्रुत के अनुसार मर्म किसका सन्निपात है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल मांस, सिरा और स्नायु का"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अस्थियों के छिद्र, सन्धियों की गुहा और मज्जा के त्रि-समागम का"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मांस, सिरा, स्नायु, अस्थि और सन्धि का"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "पाँचों धातुओं के समागम का"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "मर्माणि मांससिरास्नाय्वस्थिसन्धिसन्निपाताः — सु. शा. ६/१५।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q02",
-      "prompt_hi": "वाग्भट के अनुसार मर्म का लक्षण-युग्म कौन-सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "नियमित स्पन्दन और बिना पीड़ा की नरमता"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "विषम स्पन्दन और दबाने पर पीड़ा"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल स्पन्दन की अनुपस्थिति और शीतलता"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "रक्तस्राव और अस्थि-भंग का स्पष्ट चिह्न"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "विषमं स्पन्दनं यत्र पीडिते रुक् च मर्म तत् — अ. हृ. शा. ४/३७–३८ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q03",
-      "prompt_hi": "मर्म पर आघात इसलिए गंभीर है क्योंकि —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "उनमें स्वभावतः प्राण विशेष रूप से रहते हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "उनमें केवल रक्त अधिक रहता है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "उनमें केवल स्नायु अधिक रहता है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "वे शरीर के मांसल स्थानों में होते हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "तेषु स्वभावत एव विशेषेण प्राणास्तिष्ठन्ति तस्मान्मर्मस्वभिहतास्तांस्तान् भावानापद्यन्ते — सु. शा. ६/१५।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q04",
-      "prompt_hi": "उदर-उरः क्षेत्र के १२ मर्मों की रचना कैसे है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "आठ एकल मर्म + दो युग्म"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "गुद, बस्ति, नाभि, हृदय + चार युग्म"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "छह एकल मर्म + तीन युग्म"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "बारहों एकल मर्म, कोई युग्म-रचना इस क्षेत्र में नहीं है"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "उदरोरसोर्द्वादश — सु. शा. ६/५; note की सारणी में गुद-बस्ति-नाभि-हृदय और स्तनमूल-स्तनरोहित-अपलाप-अपस्तम्भ के युग्म दिए हैं।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q05",
-      "prompt_hi": "एक सक्थि (टाँग) में ११ मर्मों का समूह है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "गुद से हृदय तक की कोष्ठ-सूची"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कटीकतरुण से अंस तक की पृष्ठ-सूची"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "क्षिप्र से विटप तक की शाखा-सूची"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "नीला से अधिपति तक की ऊर्ध्वजत्रु-सूची"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "तेषामेकादशैकस्मिन् सक्थि भवन्ति एतेनेतरसक्थि बाहू च व्याख्यातौ — सु. शा. ६/५।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q06",
-      "prompt_hi": "सक्थि-11 और बाहु-11 की सूचियों में स्थान-भेद किस त्रिक में दिखता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सक्थि में गुल्फ-जानु-विटप; बाहु में मणिबन्ध-कूर्पर-कक्षधर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सक्थि में मणिबन्ध-कूर्पर-कक्षधर; बाहु में गुल्फ-जानु-विटप"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दोनों सूचियाँ नामतः पूर्णतः समान हैं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सक्थि में कूर्च; बाहु में सीमन्त — केवल यही भेद"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "note की क्षेत्र-सारणी में सक्थि-बाहु के 11-11 नाम और उनका भेद दिया है; मूल संख्या सु. शा. ६/५ में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q07",
-      "prompt_hi": "ऊर्ध्वजत्रु मर्मों में मातृका की संख्या है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "४ — धमनी-समूह की संख्या"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "२ — कृकाटिका-युग्म की संख्या"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "५ — सीमन्त-सन्धियों की संख्या"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "८"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "ग्रीवां प्रत्यूर्ध्वं सप्तत्रिंशत् — सु. शा. ६/५; note की ऊर्ध्वजत्रु-सूची में मातृका 8 सिराएँ दी हैं।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q08",
-      "prompt_hi": "पृष्ठ क्षेत्र के १४ मर्म कितने युग्मों में हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१४ एकल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "७ युग्म"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "४ युग्म और ६ एकल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "११ युग्म"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "चतुर्दश पृष्ठे — सु. शा. ६/५; note में कटीकतरुण, कुकुन्दर, नितम्ब, पार्श्वसन्धि, बृहती, अंसफलक, अंस के सात युग्म हैं।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q09",
-      "prompt_hi": "रचना के अनुसार सिरा-मर्मों की संख्या है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "२७ — स्नायु-मर्मों की संख्या"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "२० — सन्धि-मर्मों की संख्या"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "८ — अस्थि-मर्मों की संख्या"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "४१"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "एकचत्वारिंशत् सिरामर्माणि — सु. शा. ६/४ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q10",
-      "prompt_hi": "अस्थि-मर्मों के नाम किस पंक्ति में आए हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "जानु, कूर्पर, गुल्फ, मणिबन्ध, सीमन्त"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कटीकतरुण, नितम्ब, अंसफलक और शङ्ख"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "तलहृदय, इन्द्रबस्ति, गुद, स्तनरोहित"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "नीला, मन्या, मातृका, शृङ्गाटक"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "कटीकतरुण नितम्बांसफलकशङ्खास्त्वस्थिमर्माण — सु. शा. ६/७ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q11",
-      "prompt_hi": "सन्धि-मर्मों के नाम-समूह में कौन-सा युग्म सम्मिलित है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "उर्वी और लोहिताक्ष"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "क्षिप्र और इन्द्रबस्ति"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्तनमूल और स्तनरोहित"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "जानु और कूर्पर"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "जानु कूर्परसीमन्ताधिपतिगुल्फमणिबन्धकुकुन्दरावर्तकृकाटिकाश्चेति सन्धिमर्माणि — सु. शा. ६/७ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q12",
-      "prompt_hi": "हृदय मर्म की रचना किस वर्ग में रखी गई है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सिरा-मर्म"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "मांस-मर्म"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्नायु-मर्म"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अस्थि-मर्म"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "note की रचना-सारणी में हृदय 1 सिरा-मर्म गिना है; सिरा-गणना सु. शा. ६/४ (अंश) में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q13",
-      "prompt_hi": "बस्ति मर्म की रचना किस वर्ग में रखी गई है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सिरा-मर्म"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अस्थि-मर्म"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सन्धि-मर्म"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "स्नायु-मर्म"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "note की रचना-सारणी में बस्ति 1 स्नायु-मर्म है; स्नायु-समूह सु. शा. ६/७ (अंश) में आया है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q14",
-      "prompt_hi": "मांस-मर्मों के नाम (चार प्रकार) हैं —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "तलहृदय, इन्द्रबस्ति, गुद, स्तनरोहित"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "नीला, मन्या, मातृका, शृङ्गाटक"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "नीला, मन्या, मातृका और शृङ्गाटक के सिरा-समूह के रूप में"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "जानु, कूर्पर, गुल्फ, मणिबन्ध"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "तत्र तलहृदयेन्द्रबस्तिगुदस्तनरोहितानि मांसमर्माणि — सु. शा. ६/७ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q15",
-      "prompt_hi": "परिणाम के अनुसार कालान्तरप्राणहर मर्मों की संख्या है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१९ — सद्यःप्राणहरों की संख्या"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "४४ — वैकल्यकरों की संख्या"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "८ — रुजाकरों की संख्या"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "३३"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "कालान्तरप्राणहराणि त्रयस्त्रिंशत् — सु. शा. ६/८।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q16",
-      "prompt_hi": "परिणाम के अनुसार वैकल्यकर मर्मों की संख्या है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "३३ — कालान्तरप्राणहरों की संख्या"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१९ — सद्यःप्राणहरों की संख्या"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "३ — विशल्यघ्नों की संख्या"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "४४"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "चतुश्चत्वारिंशद्वैकल्यकराणि — सु. शा. ६/८; नामावली सु. शा. ६/९–१४ में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q17",
-      "prompt_hi": "रुजाकर मर्मों के नाम-समूह में कौन से हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "जानु, कूर्पर, कुकुन्दर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "उत्क्षेप (2), स्थपनी (1)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "गुल्फ (2), मणिबन्ध (2), कूर्चशिर (2+2)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "शृङ्गाटक, अधिपति, शङ्ख"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "गुल्फौ द्वौ मणिबन्धौ द्वौ द्वे द्वे कूर्चशिरांसि च, रुजाकराणि जानीयादष्टावेतानि — सु. शा. ६/९–१४।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q18",
-      "prompt_hi": "विशल्यघ्न मर्मों में शल्य निकालते ही मृत्यु का कारण है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "रक्त का पूर्णतः सूख जाना"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अग्नि-गुणों का शीघ्र क्षीण होना"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सोम का प्राण-अवलंबन छोड़ देना"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मर्मस्थानाश्रित वायु का निकल जाना"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "विशल्यप्राणहराणि वायव्यानि … उद्धृतमात्रे तु शल्ये मर्मस्थानाश्रितो वायुर्निष्क्रामति — सु. शा. ६/१६ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q19",
-      "prompt_hi": "सद्यःप्राणहर मर्म आग्नेय क्यों कहे गए हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सोम की स्थिरता से प्राण को सहारा देने से, देर तक जिलाने से"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अग्नि-गुण शीघ्र क्षीण होने से तुरंत नष्ट करते हैं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "वायु के रुके रहने से शल्य सहित जिलाने से"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "श्लेष्मा के स्नेह से सन्धि चलाने से"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "सद्यःप्राणहराण्याग्नेयानि अग्निगुणेष्वाशु क्षीणेषु क्षपयन्ति — सु. शा. ६/१६ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q20",
-      "prompt_hi": "वैकल्यकर मर्म सौम्य क्यों कहे गए हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सोम स्थिरता-शीतलता से प्राण का अवलंबन करता है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अग्नि-गुण शीघ्र क्षीण हो जाते हैं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "शल्यमुख से वायु रुका रहता है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "वायु-गुण से अंग भ्रमण करता है"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "वैकल्यकराणि सौम्यानि सोमो हि स्थिरत्वाच्छत्याच्च प्राणावलम्बनं करोति — सु. शा. ६/१६ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q21",
-      "prompt_hi": "कालान्तरप्राणहर मर्म किस अवधि में मारते हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सात रात के भीतर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शल्य निकालते ही"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "पक्ष या मास में"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "कभी मारते ही नहीं हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "कालान्तरप्राणहराणि पक्षान्मासाद्वा — सु. शा. ६/२३।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q22",
-      "prompt_hi": "सद्यःप्राणहर मर्म किस अवधि के भीतर मारते हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "एक पक्ष के भीतर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "एक मास के भीतर"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "वर्ष भर के भीतर"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सात रात (७ रात्रि) के भीतर"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "सद्यःप्राणहराणि सप्तरात्राभ्यन्तरान्मारयन्ति — सु. शा. ६/२३।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q23",
-      "prompt_hi": "क्षिप्र मर्मों के विषय में अपवाद-टिप्पणी है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "वे केवल रुजा उत्पन्न करते हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "वे कभी मृत्यु नहीं करते हैं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "कभी-कभी शीघ्र भी मार देते हैं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "वे केवल वैकल्य उत्पन्न करते हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "तेष्वपि तु क्षिप्राणि कदाचिदाशु मारयन्ति — सु. शा. ६/२३; क्षिप्राणि विद्धमात्राणि … कालान्तरेण च भी कहा है (सु. शा. ६/९–१४)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q24",
-      "prompt_hi": "मर्म के किनारे (अन्ते) विद्ध होने पर क्या होता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "दोनों तुरंत मार देते हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सद्यःप्राणहर कालान्तर में मारता; कालान्तरप्राणहर वैकल्य देता है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दोनों केवल रुजा देते हैं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "दोनों का कोई प्रभाव नहीं होता"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "सद्यःप्राणहरमन्ते विद्धं कालान्तरेण मारयति, कालान्तरप्राणहरमन्ते विद्धं वैकल्यमापादयति — सु. शा. ६/२२ (अंश)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q25",
-      "prompt_hi": "एक अङ्गुल प्रमाण वाले मर्मों में कौन-सा समूह है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "गुल्फ और मणिबन्ध"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जानु और कूर्पर"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "उर्वी, कूर्चशिर, विटप, कक्षधर, पार्श्वसन्धि, स्तनमूल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "हृदय, बस्ति, गुद और नाभि के स्वपाणितल-प्रमाण समूह के रूप में"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "उर्व्यः शिरांसि विटपे च सकक्षपार्श्वे एकैकमङ्गुलमितं स्तनपूर्वमूलम् — सु. शा. ६/२८–२९; स्तनमूल-प्रमाण की † व्याख्या note में खुली है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q26",
-      "prompt_hi": "दो अङ्गुल प्रमाण वाले मर्म हैं —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मणिबन्ध और गुल्फ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जानु और कूर्पर"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "उर्वी और विटप"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "हृदय और नाभि"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "विद्ध्य्ङ्गुलद्वयमितं मणिबन्धगुल्फं — सु. शा. ६/२८–२९।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q27",
-      "prompt_hi": "जानु और कूर्पर का प्रमाण-युग्म है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "२ अङ्गुल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "३ अङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१ अङ्गुल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "स्वपाणितल"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "त्रीण्येव जानुसपरं सह कूर्पराभ्याम् — सु. शा. ६/२८–२९।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q28",
-      "prompt_hi": "स्वपाणितल-प्रमाण समूह में कौन-सा मर्म सम्मिलित है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "गुल्फ (2)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जानु (2)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "कूर्च (4)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "उर्वी (4)"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "हृद्बस्तिकूर्चगुदनाभि … तानि स्वपाणितलकुञ्चितसंमितानि — सु. शा. ६/२८–२९; गले के 12 का † बिंदु अलग से खुला है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q29",
-      "prompt_hi": "प्रमाण-समूहों से शेष अर्धाङ्गुल मर्मों की गणना है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "५४"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "२९ — स्वपाणितल समूह"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१६ — एक-अङ्गुल समूह"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "८ — दो व तीन अङ्गुल समूह"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "शेषाण्यवेहि परिविस्तरतोऽङ्गुलार्धम् — सु. शा. ६/२८–२९; 107−29−16−4−4=54 की जाँच note के प्रमाण-योग में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q30",
-      "prompt_hi": "शस्त्रकर्म के विषय में मर्म-निर्देश है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मर्म पर ही शस्त्र चलाना चाहिए"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पार्श्व-आघात का कोई भय नहीं है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मर्म-स्थान बचाकर शस्त्र-कर्म करना चाहिए"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "प्रमाण देखना आवश्यक नहीं है"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "एतत्प्रमाणमभिवीक्ष्य … शस्त्रेण कर्मकरणं परिहृत्य कार्यम्; मर्मसदनं परिवर्जनीयम् — सु. शा. ६/३०।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q31",
-      "prompt_hi": "मर्मों में प्रायः क्या स्थित बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल वात-पित्त-कफ दोष"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सोम, मारुत, तेज, रज, सत्त्व, तम और भूतात्मा"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल सप्त धातुएँ"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल पञ्चभूतों के विकार"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "सोममारुततेजांसि रजःसत्त्वतमांसि च, मर्मसु प्रायशः पुंसां भूतात्मा चावतिष्ठते — सु. शा. ६/३५।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q32",
-      "prompt_hi": "चरक के दस प्राणायतनों में पहले छह कौन से हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "ओज, शुक्र, शोणित, मांस, मूर्धा, कण्ठ"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "हृदय, बस्ति, शिर, नाभि, गुद, कण्ठ"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सभी दस ही मर्म-गणित हैं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मूर्धा, कण्ठ, हृदय, नाभि, गुद, बस्ति"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "दश प्राणायतनानि; तद्यथा- मूर्धा, कण्ठः, हृदयं, नाभिः, गुदं, बस्तिः, ओजः, शुक्रं, शोणितं, मांसमिति; तेषु षट् पूर्वाणि मर्मसङ्ख्यातानि — च. शा. ७/९।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q33",
-      "prompt_hi": "क्षिप्र मर्म का स्थान है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अङ्गुष्ठ और अङ्गुलि के बीच"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "तालु के मध्य में"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "जानु के मध्य में"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "नाभि के चारों ओर"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "note की १०७-सारणी में क्षिप्र (स्नायु, कालान्तरप्राणहर) का स्थान अङ्गुष्ठ-अङ्गुलि-मध्य दिया है; कालान्तर-समूह सु. शा. ६/९–१४ में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q34",
-      "prompt_hi": "तलहृदय मर्म तल में कहाँ स्थित बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अङ्गुष्ठ के मूल में"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पार्ष्णि के निकट"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "कूर्च के ऊपर दोनों ओर"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मध्यमा अङ्गुलि की सीध में, तल-मध्य में"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "note की सारणी में तलहृदय का स्थान तल-मध्य, मध्यमा-अङ्गुलि-सीध दिया है; मांस-समूह सु. शा. ६/७ (अंश) में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q35",
-      "prompt_hi": "इन्द्रबस्ति मर्म का स्थान है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "जङ्घा (प्रकोष्ठ) के मध्य, पार्ष्णि की ओर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "ऊरु के ठीक मध्य भाग में, जहाँ सिरा-मर्म उर्वी स्थित बताया गया है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "वङ्क्षण के नीचे"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "कक्षा के भीतर"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "note की सारणी में इन्द्रबस्ति का स्थान जङ्घा-मध्य, पार्ष्णि-अभिमुख दिया है; मांस-समूह सु. शा. ६/७ (अंश) में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q36",
-      "prompt_hi": "विटप मर्म कहाँ स्थित है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "उर्वी के ऊपर ऊरुमूल में"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कक्षा और वक्ष के बीच"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "वङ्क्षण और वृषण के बीच"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "गुल्फ-सन्धि के नीचे"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "note की सारणी में विटप स्नायु-मर्म वङ्क्षण-वृषण-मध्य में है; वैकल्यकर नामावली सु. शा. ६/९–१४ में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q37",
-      "prompt_hi": "शङ्ख मर्म की रचना किस वर्ग में है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सन्धि-मर्म"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अस्थि-मर्म"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सिरा-मर्म"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मांस-मर्म"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "कटीकतरुण नितम्बांसफलकशङ्खास्त्वस्थिमर्माण — सु. शा. ६/७ (अंश); शङ्ख सद्यःप्राणहर भी है (सु. शा. ६/९–१४)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q38",
-      "prompt_hi": "कौन-सा मर्म एक साथ सन्धि-मर्म और सद्यःप्राणहर है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "शङ्ख"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शृङ्गाटक"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "अधिपति"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मातृका"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "सन्धि-समूह में अधिपति आया है (सु. शा. ६/७ अंश); सद्यः-समूह में शृङ्गाटकान्यधिपतिः … घ्नन्ति सद्योहतानि कहा है (सु. शा. ६/९–१४)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q39",
-      "prompt_hi": "सीमन्त मर्मों की संख्या और प्रमाण-समूह है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "५; स्वपाणितल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "४; अर्धाङ्गुल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "८; स्वपाणितल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "२; एक अङ्गुल"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "note की सारणी में सीमन्त सन्धि-मर्म 5, स्वपाणितल-प्रमाण दिए हैं; चार-पाँच सिर-मूर्ध्नि गिनती सु. शा. ६/२८–२९ में है।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.marma-sharira.set-1.q40",
-      "prompt_hi": "शङ्ख-आघात के आधुनिक प्रसंग में “talk-and-die” चोट किससे जुड़ती है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "शङ्ख-स्थल की सन्धि-गुहा के भीतर स्थित अस्थि-रंध्र से"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "pterion क्षेत्र की middle meningeal धमनी"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मातृका सिराओं का अवरोध"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "कूर्च की स्नायु-चोट"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "note के आधुनिक प्रसंग में शङ्ख ↔ pterion, middle meningeal artery (extradural haematoma) दिया है; शास्त्रीय शङ्ख अस्थि-सद्यः है (सु. शा. ६/७ अंश; सु. शा. ६/९–१४)।",
-      "refs": [
-        "note.rs.18-marma-sharira-saptottara-shata"
-      ],
-      "points": 1
+     "question_id": "rs.marma-sharira.set-1.w01",
+     "kind": "laq",
+     "prompt_hi": "मर्म की परिभाषा दीजिए और सुश्रुत के अनुसार मर्मों का रचना, क्षेत्र एवं परिणाम — तीनों आधारों पर वर्गीकरण संख्याओं सहित लिखिए। प्रत्येक वर्गीकरण का योग १०७ कैसे आता है, दिखाइए।",
+     "answer_points": "सन्निपात-परिभाषा · वाग्भट लक्षण · रचना ११-४१-२७-८-२० · वाग्भट धमनी ९ · क्षेत्र ४४+१२+१४+३७ · परिणाम १९-३३-३-४४-८ · प्रत्येक योग १०७ · स्रोत",
+     "explanation_hi": "(१) परिभाषा — मांस, सिरा, स्नायु, अस्थि और सन्धि के सन्निपात जहाँ प्राण स्वभावतः विशेष रूप से रहते हैं (सु. शा. ६/१५); वाग्भट का लक्षण विषम स्पन्दन और पीड़ा है (अ. हृ. शा. ४/३७)। (२) रचना — मांस ११, सिरा ४१, स्नायु २७, अस्थि ८, सन्धि २०; योग १०७ (सु. शा. ६/४, ७)। वाग्भट छठा भेद धमनी मर्म ९ जोड़ते हैं और सिरा ३७, स्नायु २३ मानते हैं (अ. हृ. शा. ४/४२)। (३) क्षेत्र — प्रत्येक शाखा ११ (चारों = ४४), उदर-उरः १२, पृष्ठ १४, ऊर्ध्वजत्रु ३७; योग १०७ (सु. शा. ६/५)। (४) परिणाम — सद्यःप्राणहर १९, कालान्तरप्राणहर ३३, विशल्यघ्न ३, वैकल्यकर ४४, रुजाकर ८; योग १०७ (सु. शा. ६/८)। (५) भूत — सद्यः आग्नेय, कालान्तर सौम्य-आग्नेय, विशल्यघ्न वायव्य, वैकल्यकर सौम्य, रुजाकर अग्नि-वायु (सु. शा. ६/१६)।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
     }
-  ],
-  "written": [
+   ]
+  },
+  {
+   "heading": "Short answer (short notes)",
+   "questions": [
     {
-      "heading": "Long answer — practice only",
-      "questions": [
-        {
-          "question_id": "rs.marma-sharira.set-1.w01",
-          "kind": "laq",
-          "prompt_hi": "Define मर्म. Classify the १०७ मर्म according to रचना, स्थान, परिणाम and प्रमाण with examples.",
-          "explanation_hi": "**मर्म** वे स्थान हैं जहाँ मांस, सिरा, स्नायु, अस्थि और सन्धि का सन्निपात होता है और जहाँ प्राण विशेष रूप से स्थित रहते हैं, इसलिए वहाँ आघात से मृत्यु या विकलता होती है (सु. शा. ६/१५); संख्या **१०७** है। **रचना से** — मांस ११, सिरा ४१, स्नायु २७, अस्थि ८, सन्धि २०। **स्थान से** — प्रत्येक शाखा में ११ (कुल ४४), उदर-उरः में १२, पृष्ठ में १४, ऊर्ध्वजत्रु में ३७। **परिणाम से** — सद्यःप्राणहर १९, कालान्तरप्राणहर ३३, विशल्यघ्न ३, वैकल्यकर ४४, रुजाकर ८। **प्रमाण से** — स्वपाणितल २९, एक अङ्गुल १६, दो अङ्गुल ४, तीन अङ्गुल ४ और शेष ५४ आधे अङ्गुल। प्रत्येक वर्ग का योग १०७ होता है, और यही जाँच उत्तर में दिखानी चाहिए।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w02",
-          "kind": "laq",
-          "prompt_hi": "Describe the सद्यःप्राणहर मर्म with their location, विद्ध लक्षण and modern correlation.",
-          "explanation_hi": "**सद्यःप्राणहर** १९ हैं — शृङ्गाटक ४, अधिपति १, शङ्ख २, मातृका ८, गुद, हृदय, बस्ति और नाभि। ये **आग्नेय** प्रधान हैं और इनमें विद्ध व्यक्ति **सात रात के भीतर** मर जाता है (सु. शा. ६/१६, २३)। स्थान और विद्ध-लक्षण — शृङ्गाटक शिर के भीतर जहाँ नेत्र, कर्ण, नासा और जिह्वा की वाहिकाएँ मिलती हैं; अधिपति मूर्धा के शिखर पर; शङ्ख कनपटी पर; मातृका ग्रीवा की सिराएँ; हृदय, बस्ति और नाभि अपने-अपने स्थान पर। आधुनिक सहसंबंध (केवल दिशा-निर्देश के रूप में) — शृङ्गाटक कैवर्नस साइनस/सर्कल ऑफ़ विलिस क्षेत्र, अधिपति शीर्ष-स्थान या ऊर्ध्व सैजिटल साइनस, शङ्ख टेरियन और मध्य मेनिन्जियल धमनी — जहाँ चोट से एक्स्ट्राड्यूरल रक्तस्राव होता है। यह तुलना है, एकरूपता नहीं।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w03",
-          "kind": "laq",
-          "prompt_hi": "Write on the पाञ्चभौतिक basis of मर्म परिणाम and the importance of मर्म in शल्य कर्म.",
-          "explanation_hi": "परिणाम-विभाजन पाञ्चभौतिक आधार पर टिका है (सु. शा. ६/१६)। **सद्यःप्राणहर आग्नेय** हैं, इसीलिए तीव्रता और शीघ्रता; **कालान्तरप्राणहर सौम्य-आग्नेय** हैं, इसीलिए मृत्यु पक्ष या मास में; **विशल्यघ्न वायव्य** हैं, क्योंकि शल्य के रहते प्राण टिके रहते हैं और उसके निकलते ही वायु का आघात प्राण ले जाता है; **वैकल्यकर सौम्य** हैं, इसीलिए विकलता; और **रुजाकर अग्नि-वायु** हैं, इसीलिए पीड़ा। शल्यकर्म में इसका अर्थ यह है कि मर्म-स्थान को प्रमाण सहित जानकर शस्त्र-कर्म से बचना चाहिए — सुश्रुत कहते हैं कि पार्श्व का आघात भी मर्म पर पड़कर प्राण ले जाता है, इसलिए मर्म-सदन का परिवर्जन आवश्यक है (सु. शा. ६/३०); मर्म शल्य-विषय के आधे भाग को घेरते हैं।"
-        }
-      ]
+     "question_id": "rs.marma-sharira.set-1.w02",
+     "kind": "saq",
+     "prompt_hi": "सद्यःप्राणहर मर्म (सु. शा. ६/९)",
+     "answer_points": "सूची · १९ · आग्नेय भूत · शृङ्गाटक-अधिपति का स्थान",
+     "explanation_hi": "शृङ्गाटक, अधिपति, दोनों शङ्ख, कण्ठसिरा, गुद, हृदय, बस्ति और नाभि — ये तुरन्त प्राण लेने वाले मर्म हैं, संख्या १९, प्रधान भूत आग्नेय। इनमें शृङ्गाटक सिर के आधार पर चार सिराओं का मिलन है और अधिपति शिर के भीतर प्राण का स्थान (सु. शा. ६/९, १६)।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
     },
     {
-      "heading": "Short answer (short notes)",
-      "questions": [
-        {
-          "question_id": "rs.marma-sharira.set-1.w04",
-          "kind": "saq",
-          "prompt_hi": "विशल्यघ्न मर्म",
-          "explanation_hi": "**विशल्यघ्न** तीन हैं — **उत्क्षेप २** और **स्थपनी १**। इनका अर्थ यह है कि शल्य (विद्ध वस्तु) जब तक स्थान में रहता है, रोगी जीवित रहता है, और उसके निकलते ही प्राण चले जाते हैं; इसीलिए इन मर्मों में फँसे शल्य को निकालने का निर्णय विशेष विचार से लिया जाता है। रुजाकर और वैकल्यकर से इन्हें अलग रखना चाहिए।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w05",
-          "kind": "saq",
-          "prompt_hi": "शृङ्गाटक मर्म",
-          "explanation_hi": "**शृङ्गाटक** चार हैं और **सिरा मर्म** में गिने जाते हैं; परिणाम से ये **सद्यःप्राणहर** हैं और प्रमाण से स्वपाणितल के बराबर। स्थान शिर के भीतर वह क्षेत्र है जहाँ नेत्र, कर्ण, नासा और जिह्वा की वाहिकाएँ मिलती हैं, इसीलिए इसे चतुष्पथ जैसा कहा गया है। आधुनिक सहसंबंध में यह कैवर्नस साइनस तथा सर्कल ऑफ़ विलिस क्षेत्र से तुलनीय है, जहाँ की चोट शीघ्र घातक होती है।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w06",
-          "kind": "saq",
-          "prompt_hi": "मर्म का प्रमाण भेद",
-          "explanation_hi": "प्रमाण से पाँच भेद — **स्वपाणितल** (अपनी अञ्जलि के बराबर) २९, **एक अङ्गुल** १६, **दो अङ्गुल** ४, **तीन अङ्गुल** ४ और **आधा अङ्गुल** ५४। स्वपाणितल वाले मर्म हृदय, बस्ति, कूर्च, गुद, नाभि, शृङ्गाटक, सीमन्त और गले के बारह हैं; दो अङ्गुल वाले मणिबन्ध और गुल्फ; तीन अङ्गुल वाले जानु और कूर्पर; और शेष सब आधे अङ्गुल के। शेष की संख्या घटाकर निकालें — १०७ में से २९ + १६ + ४ + ४ घटाने पर ५४ रहते हैं।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w07",
-          "kind": "saq",
-          "prompt_hi": "वाग्भट का धमनी मर्म",
-          "explanation_hi": "वाग्भट रचना के पाँच समूहों में **छठा धमनी मर्म** जोड़ते हैं, जिसकी संख्या **९** है — गुद, अपस्तम्भ २, विधुर २ और शृङ्गाटक ४ (अ. हृ. शा. ४/३८–४४)। साथ ही उनके अन्य समूह भी सुश्रुत से भिन्न हैं — मांस १० (गुद छोड़कर), सिरा ३७, स्नायु २३, अस्थि ८ और सन्धि २०। इसीलिए उत्तर में संख्या के साथ आचार्य का नाम लिखना आवश्यक है।"
-        }
-      ]
+     "question_id": "rs.marma-sharira.set-1.w03",
+     "kind": "saq",
+     "prompt_hi": "विशल्यघ्न एवं वैकल्यकर मर्म",
+     "answer_points": "विशल्यघ्न ३ · वायव्य · वैकल्यकर ४४ · सौम्य · फल का अन्तर",
+     "explanation_hi": "विशल्यघ्न तीन हैं — वे जिनमें शल्य निकलते ही मृत्यु का भय है, प्रधान भूत वायव्य। वैकल्यकर ४४ हैं — जिनके आघात से अङ्ग विकल हो जाता है, प्रधान भूत सौम्य। दोनों की भिन्नता फल में है: एक प्राण लेता है, दूसरा विकलाङ्ग करता है (सु. शा. ६/८, १६)।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
     },
     {
-      "heading": "Viva",
-      "questions": [
-        {
-          "question_id": "rs.marma-sharira.set-1.w08",
-          "kind": "viva",
-          "prompt_hi": "How many मर्म are there in one lower limb? Name them.",
-          "explanation_hi": "एक अधःशाखा (सक्थि) में **११ मर्म** हैं — क्षिप्र, तलहृदय, कूर्च, कूर्चशिर, गुल्फ, इन्द्रबस्ति, जानु, आणि, उर्वी, लोहिताक्ष और विटप (सु. शा. ६/५)। सुश्रुत कहते हैं कि इसी से शेष तीन शाखाएँ भी व्याख्यात हो जाती हैं, इसीलिए चारों शाखाओं में ४४ मर्म गिने जाते हैं। बाहु में गुल्फ और जानु के स्थान पर मणिबन्ध और कूर्पर तथा विटप के स्थान पर कक्षधर आता है।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w09",
-          "kind": "viva",
-          "prompt_hi": "Which मर्म are विशल्यघ्न and why?",
-          "explanation_hi": "**विशल्यघ्न** तीन हैं — **उत्क्षेप २** और **स्थपनी १**। नाम का अर्थ ही कारण बताता है: जब तक शल्य उस स्थान में रहता है तब तक रोगी जीवित रहता है, और शल्य निकालते ही प्राण निकल जाते हैं। इसीलिए इन मर्मों में शल्य-निष्कासन का निर्णय विशेष सावधानी से लिया जाता है और इन्हें वैकल्यकर से अलग रखा जाता है।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w10",
-          "kind": "viva",
-          "prompt_hi": "Which मर्म is both सन्धि मर्म and सद्यःप्राणहर?",
-          "explanation_hi": "**अधिपति** — यह सन्धि मर्म भी है और सद्यःप्राणहर भी। सिर के सन्धि मर्मों में सीमन्त ५ और अधिपति १ गिने जाते हैं, और सद्यःप्राणहर १९ की सूची में भी अधिपति आता है। शङ्ख इसका उदाहरण नहीं है, क्योंकि शङ्ख **अस्थि** मर्म है।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w11",
-          "kind": "viva",
-          "prompt_hi": "Time to death in सद्यःप्राणहर?",
-          "explanation_hi": "सद्यःप्राणहर में विद्ध रोगी **सात रात के भीतर** मर जाता है (सु. शा. ६/२३)। कालान्तरप्राणहर में मृत्यु **पक्ष या मास** में होती है। एक अपवाद भी ध्यान रखना चाहिए — क्षिप्र मर्म कालान्तरप्राणहर में गिना जाता है, पर विद्धमात्र से ही मार देता है।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w12",
-          "kind": "viva",
-          "prompt_hi": "Size of हृदय मर्म?",
-          "explanation_hi": "**हृदय** मर्म का प्रमाण **स्वपाणितल** अर्थात अपनी अञ्जलि के बराबर है, और वह सिरा मर्म तथा सद्यःप्राणहर है। इसी स्वपाणितल समूह में बस्ति, कूर्च ४, गुद, नाभि, शृङ्गाटक ४, सीमन्त ५ और गले के बारह मर्म आते हैं।"
-        },
-        {
-          "question_id": "rs.marma-sharira.set-1.w13",
-          "kind": "viva",
-          "prompt_hi": "What happens on injury to विटप?",
-          "explanation_hi": "**विटप** दो हैं, स्नायु मर्म हैं और परिणाम से **वैकल्यकर** — अर्थात आघात से विकलता होती है, मृत्यु नहीं। स्थान वृषण और शुक्र-वाहिनी का क्षेत्र है; आधुनिक सहसंबंध में यह वंक्षण नाल और शुक्रवाहक से तुलनीय है, जहाँ की चोट से बाँझपन या विकलता होती है।"
-        }
-      ]
+     "question_id": "rs.marma-sharira.set-1.w04",
+     "kind": "saq",
+     "prompt_hi": "ऊर्ध्वजत्रु के ३७ मर्म",
+     "answer_points": "३७ · जत्रु के ऊपर · मातृका ८ सबसे बड़ा · सूची के प्रमुख नाम · स्रोत",
+     "explanation_hi": "जत्रु के ऊपर के क्षेत्र में ३७ मर्म हैं (सु. शा. ६/५) — इसमें सीमन्त ५, फण २, मातृका ८, शृङ्गाटक ४, कृकाटिका, अधिपति, नीला-मन्या, मन्या, कण्ठसिरा, विधुर, कूर्च, कूर्चशिर, क्लोम, अपाङ्ग, नासा, शङ्ख, आवर्त, उत्क्षेप, शङ्खक, आपाङ्ग आदि आते हैं; क्षेत्र के अनुसार यह सबसे बड़ा समूह है।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
+    },
+    {
+     "question_id": "rs.marma-sharira.set-1.w05",
+     "kind": "saq",
+     "prompt_hi": "चरक का त्रिमर्म और दश प्राणायतन",
+     "answer_points": "त्रिमर्म · दश प्राणायतन की सूची · पहले छह मर्म · सुश्रुत से भिन्न दृष्टि",
+     "explanation_hi": "चरक हृदय, बस्ति और शिर को त्रिमर्म कहते हैं। दश प्राणायतन — मूर्धा, कण्ठ, हृदय, नाभि, गुद, बस्ति, ओज, शुक्र, शोणित और मांस; इनमें पहले छह मर्म-संज्ञक हैं (च. शा. ७/९)। सुश्रुत की १०७ की सूची से यह भिन्न दृष्टि है — चरक संख्या नहीं, प्राण-स्थान का महत्त्व गिनाते हैं।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
+    },
+    {
+     "question_id": "rs.marma-sharira.set-1.w06",
+     "kind": "saq",
+     "prompt_hi": "वाग्भट का धमनी मर्म",
+     "answer_points": "छठा भेद · नौ धमनी मर्म · गुद-अपस्तम्भ-विधुर-शृङ्गाटक · सिरा ३७ स्नायु २३",
+     "explanation_hi": "सुश्रुत के पाँच रचना-भेदों के अतिरिक्त वाग्भट छठा भेद धमनी मर्म देते हैं — गुद, अपस्तम्भ, विधुर और शृङ्गाटक, कुल नौ (अ. हृ. शा. ४/४२)। इसी कारण वाग्भट में सिरा ३७ और स्नायु २३ हो जाते हैं, फिर भी योग १०७ रहता है।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "heading": "Viva",
+   "questions": [
+    {
+     "question_id": "rs.marma-sharira.set-1.w07",
+     "kind": "viva",
+     "prompt_hi": "मर्म की संख्या कितनी है और किन तीन ग्रन्थों में मिलती है?",
+     "answer_points": "१०७ · तीन ग्रन्थ · स्रोत",
+     "explanation_hi": "१०७ — सुश्रुत (सु. शा. ६/३), चरक (च. शा. ७/१४) और अष्टाङ्गहृदय (अ. हृ. शा. ४/१)।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
+    },
+    {
+     "question_id": "rs.marma-sharira.set-1.w08",
+     "kind": "viva",
+     "prompt_hi": "विशल्यघ्न का शब्दार्थ क्या है?",
+     "answer_points": "विशल्ये घ्नन्ति · ३ · वायव्य",
+     "explanation_hi": "विशल्ये घ्नन्ति — जिनमें शल्य निकलते ही मृत्यु हो जाती है; तीन मर्म, प्रधान भूत वायव्य (सु. शा. ६/८, १६)।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
+    },
+    {
+     "question_id": "rs.marma-sharira.set-1.w09",
+     "kind": "viva",
+     "prompt_hi": "एक शाखा में कितने मर्म हैं और चारों शाखाओं का योग?",
+     "answer_points": "११ · ४४ · जानु-कूर्पर · विटप-कक्षधर",
+     "explanation_hi": "एक शाखा में ११, चारों में ४४; सक्थि और बाहु में केवल जानु-कूर्पर तथा विटप-कक्षधर का नाम बदलता है (सु. शा. ६/५)।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
+    },
+    {
+     "question_id": "rs.marma-sharira.set-1.w10",
+     "kind": "viva",
+     "prompt_hi": "मर्म-विद्ध रोगी के लिए सुश्रुत का नियम क्या है?",
+     "answer_points": "प्रत्याख्याय · सावधानी · स्रोत",
+     "explanation_hi": "मर्म-विद्ध और स्रोतोविद्ध दोनों को प्रत्याख्याय उपचार का नियम है (सु. शा. ६/४२; ९/१२) — अर्थात् गम्भीर मानकर सावधानी और पूर्वसूचना के साथ चिकित्सा।",
+     "refs": [
+      "note.rs.18-marma-sharira-saptottara-shata"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "rs.marma-sharira.set-1.q01",
+   "prompt_hi": "सुश्रुत के अनुसार मर्म की परिभाषा क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मांस, सिरा, स्नायु, अस्थि और सन्धि के सन्निपात, जहाँ प्राण विशेष रूप से रहते हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल अस्थि और सन्धि का मिलन, जहाँ प्राण विशेष रूप से रहते हैं और जिसकी रक्षा सबसे जरूरी है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल सिराओं का जाल"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "त्वचा के नीचे की कला"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "मर्माणि मांससिरास्नाय्वस्थिसन्धिसन्निपाताः, तेषु स्वभावत एव विशेषेण प्राणास्तिष्ठन्ति (सु. शा. ६/१५) — पाँच संरचनाओं का सन्निपात और वहाँ प्राण की विशेष स्थिति।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q02",
+   "prompt_hi": "वाग्भट मर्म की पहचान किस लक्षण-युग्म से करते हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल पीड़ा, जो दबाने पर बढ़ती है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "विषम स्पन्दन और दबाने पर पीड़ा"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल सूजन"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल अस्थि की उपस्थिति"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "विषमं स्पन्दनं यत्र पीडिते रुक् च, मर्म तत् (अ. हृ. शा. ४/३७) — असामान्य स्पन्दन और दबाने पर पीड़ा, यही वाग्भट की लक्षण-परिभाषा है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q03",
+   "prompt_hi": "मर्मों की कुल संख्या कितनी है और किन ग्रन्थों में मिलती है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१०७ — केवल सुश्रुत में, शेष ग्रन्थों में नहीं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "९८ — सुश्रुत और वाग्भट में"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "१०७ — सुश्रुत, चरक और अष्टाङ्गहृदय तीनों में"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "१०८ — चरक और सुश्रुत में"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "सप्तोत्तरं मर्मशतम् (सु. शा. ६/३); च. शा. ७/१४ और अ. हृ. शा. ४/१ में भी १०७ ही मिलते हैं — संख्या तीनों में समान है, वर्गीकरण बदलता है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q04",
+   "prompt_hi": "रचना के अनुसार सुश्रुत का मर्म-विभाजन कौन-सा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मांस ११, सिरा ३७, स्नायु २३, अस्थि ८, सन्धि २०"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मांस १०, सिरा ४१, स्नायु २७, अस्थि ८, सन्धि २१"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मांस ११, सिरा ४१, स्नायु २३, अस्थि १२, सन्धि २०"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मांस ११, सिरा ४१, स्नायु २७, अस्थि ८, सन्धि २०"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "एकादश मांसमर्माणि, एकचत्वारिंशत् सिरामर्माणि, सप्तविंशतिः स्नायुमर्माणि, अष्टावस्थिमर्माणि, विंशतिः सन्धिमर्माणि (सु. शा. ६/४) — योग १०७।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q05",
+   "prompt_hi": "वाग्भट का छठा रचना-भेद कौन-सा है और उसमें कितने मर्म हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "धमनी मर्म — ९"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "धमनी मर्म — ४"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्नायु मर्म — ९"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सिरा मर्म — ९"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "गुदापस्तम्भविधुरशृङ्गाटानि नवादिशेत्, मर्माणि धमनीस्थानि (अ. हृ. शा. ४/४२) — वाग्भट धमनी मर्म को नौ मानते हैं; सुश्रुत में यह छठा भेद नहीं है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q06",
+   "prompt_hi": "वाग्भट के अनुसार सिरा-आश्रित मर्म कितने हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "४१"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "३७"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "२७"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "२०"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सप्तत्रिंशत् सिराश्रयाः (अ. हृ. शा. ४/४२) — वाग्भट में सिरा मर्म ३७, जबकि सुश्रुत में ४१; यही तुलना का प्रश्न है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q07",
+   "prompt_hi": "हृदय किस रचना का मर्म है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मांस मर्म"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सन्धि मर्म"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सिरा मर्म"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अस्थि मर्म"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "सुश्रुत की सिरा-मर्म सूची में हृदय आता है (सु. शा. ६/७); मांस-मर्म तलहृदय, इन्द्रबस्ति, गुद और स्तनरोहित हैं — इस भ्रम से बचें।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q08",
+   "prompt_hi": "मांस-मर्मों की सूची कौन-सी है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "जानु, कूर्पर, गुल्फ और मणिबन्ध"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कटीकतरुण, नितम्ब, अंसफलक और शङ्ख"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "आणि, विटप, कक्षधर और कूर्च — ये स्नायु-मर्म हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तलहृदय, इन्द्रबस्ति, गुद और स्तनरोहित"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "तत्र तलहृदयेन्द्रबस्तिगुदस्तनरोहितानि मांसमर्माणि (सु. शा. ६/७); जानु-कूर्पर आदि सन्धि मर्म हैं और कटीकतरुण-नितम्ब अस्थि मर्म।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q09",
+   "prompt_hi": "अस्थि-मर्म कितने और कौन-से हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आठ — कटीकतरुण २, नितम्ब २, अंसफलक २, शङ्ख २"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "आठ — जानु २, कूर्पर २, गुल्फ २, मणिबन्ध २"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "बारह — शङ्ख २, नितम्ब २, अंस २, कटीकतरुण २ और अन्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "चार — शङ्ख २, नितम्ब २"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "कटीकतरुण, नितम्ब, अंसफलक और शङ्ख अस्थिमर्माणि (सु. शा. ६/७) — चार जोड़े, कुल आठ; जानु-कूर्पर आदि सन्धि मर्म हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q10",
+   "prompt_hi": "सन्धि-मर्मों में निम्न में से कौन सम्मिलित है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "शङ्ख"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कृकाटिका"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्तनरोहित"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कटीकतरुण"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "जानु, कूर्पर, सीमन्त, अधिपति, गुल्फ, मणिबन्ध, कुकुन्दर, आवर्त और कृकाटिका सन्धिमर्माणि (सु. शा. ६/७); शङ्ख अस्थि-मर्म और स्तनरोहित मांस-मर्म है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q11",
+   "prompt_hi": "क्षेत्र के अनुसार एक शाखा में कितने मर्म हैं और उनमें सक्थि व बाहु का अन्तर क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "ग्यारह-ग्यारह, सभी नाम समान"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "नौ-नौ, दोनों में समान"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "ग्यारह-ग्यारह, केवल एक नाम बदलता है — जानु-कूर्पर और विटप-कक्षधर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तेरह-तेरह, जानु और कूर्पर अतिरिक्त हैं, शेष नाम समान रहते हैं और गिनती भी"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "तेषामेकादशैकस्मिन् सक्थ्नि … एतेनेतरसक्थि बाहू च व्याख्यातौ (सु. शा. ६/५) — सक्थि में जानु और विटप, बाहु में कूर्पर और कक्षधर आते हैं; शेष नौ नाम समान हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q12",
+   "prompt_hi": "उदर-उरः, पृष्ठ और ऊर्ध्वजत्रु में मर्मों की संख्या क्रमशः क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१४, १२, ३७"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१२, १४, ३४"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "१२, १६, ३७"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "१२, १४, ३७"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "उदरोरसोर्द्वादश, चतुर्दश पृष्ठे, ग्रीवां प्रत्यूर्ध्वं सप्तत्रिंशत् (सु. शा. ६/५) — १२ + १४ + ३७, और ४४ शाखा-मर्म मिलाकर १०७।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q13",
+   "prompt_hi": "ऊर्ध्वजत्रु के ३७ मर्मों में सबसे बड़ा समूह कौन-सा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मातृका — ८"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "धमनी — ४"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सीमन्त — ५"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "शृङ्गाटक — ४"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "ऊर्ध्वजत्रु की सूची में मातृका ८ सबसे बड़ा समूह है, उसके बाद सीमन्त ५, धमनी ४ और शृङ्गाटक ४ (सु. शा. ६/५)।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q14",
+   "prompt_hi": "परिणाम के अनुसार मर्मों का विभाजन कौन-सा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१९ सद्यःप्राणहर, ३३ कालान्तरप्राणहर, ३ विशल्यघ्न, ४४ वैकल्यकर, १० रुजाकर"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१९ सद्यःप्राणहर, ३३ कालान्तरप्राणहर, ३ विशल्यघ्न, ४४ वैकल्यकर, ८ रुजाकर"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "२१ सद्यःप्राणहर, ३१ कालान्तरप्राणहर, ३ विशल्यघ्न, ४४ वैकल्यकर, ८ रुजाकर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "१९ सद्यःप्राणहर, ३३ कालान्तरप्राणहर, ४ विशल्यघ्न, ४३ वैकल्यकर, ८ रुजाकर"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सद्यःप्राणहराण्येकोनविंशतिः, कालान्तरप्राणहराणि त्रयस्त्रिंशत्, त्रीणि विशल्यघ्नानि, चतुश्चत्वारिंशद्वैकल्यकराणि, अष्टौ रुजाकराणि (सु. शा. ६/८) — योग १०७।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q15",
+   "prompt_hi": "वैकल्यकर मर्म कितने हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "३३"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१९"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "४४"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "८"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "चतुश्चत्वारिंशद्वैकल्यकराणि (सु. शा. ६/८) — ४४; ३३ कालान्तरप्राणहर, १९ सद्यःप्राणहर और ८ रुजाकर हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q16",
+   "prompt_hi": "शल्य निकालने के बाद रोगी की मृत्यु हो गई। सुश्रुत के परिणाम-वर्गीकरण से यह कौन-सा मर्म था?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "विशल्यघ्न — शल्य निकलते ही प्राण लेता है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कालान्तरप्राणहर — कुछ समय बाद मारता है, तुरंत नहीं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "वैकल्यकर — विकलाङ्ग करता है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रुजाकर — केवल पीड़ा देता है"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "विशल्यघ्न शल्य निकलने पर प्राण लेता है (सु. शा. ६/८); कालान्तरप्राणहर अन्तराल के बाद मारता है, वैकल्यकर विकलाङ्ग करता है और रुजाकर केवल पीड़ा देता है — इसीलिए नाम ही फल बता देता है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q17",
+   "prompt_hi": "सद्यःप्राणहर मर्मों का प्रधान भूत कौन-सा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आग्नेय"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वायव्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सौम्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सौम्य-आग्नेय"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सु. शा. ६/१६ में सद्यःप्राणहर आग्नेय, कालान्तरप्राणहर सौम्य-आग्नेय, विशल्यघ्न वायव्य, वैकल्यकर सौम्य और रुजाकर अग्नि-वायु कहे गए हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q18",
+   "prompt_hi": "विशल्यघ्न और वैकल्यकर मर्मों के प्रधान भूत क्रमशः क्या हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सौम्य और वायव्य"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वायव्य और सौम्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "आग्नेय और सौम्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "वायव्य और आग्नेय"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सु. शा. ६/१६ का भूत-क्रम: विशल्यघ्न वायव्य, वैकल्यकर सौम्य — यह युग्म परीक्षा में सीधे पूछा जाता है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q19",
+   "prompt_hi": "रुजाकर मर्मों का भूत क्या बताया गया है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल पृथ्वी"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल जल"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "अग्नि और वायु"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "आकाश और पृथ्वी"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "रुजाकर मर्म अग्नि-वायु स्वभाव के कहे गए हैं (सु. शा. ६/१६), और उनका फल केवल पीड़ा है — यही उन्हें वैकल्यकर से अलग करता है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q20",
+   "prompt_hi": "सुश्रुत की सद्यःप्राणहर सूची में निम्न में से कौन आता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "कटीकतरुण"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "क्षिप्र"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कूर्च"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "शृङ्गाटक"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "शृङ्गाटकान्यधिपतिः शङ्खौ कण्ठसिरा गुदम्, हृदयं बस्तिनाभी च घ्नन्ति सद्योहतानि (सु. शा. ६/९) — शृङ्गाटक सद्यःप्राणहर है; कटीकतरुण अस्थि-मर्म, क्षिप्र-कूर्च स्नायु-मर्म हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q21",
+   "prompt_hi": "सद्यःप्राणहर मर्मों में हृदय, बस्ति और नाभि के साथ कौन-से मर्म गिनाए गए हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "शृङ्गाटक, अधिपति, दोनों शङ्ख, कण्ठसिरा और गुद"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "जानु, कूर्पर, गुल्फ और मणिबन्ध, जो शाखा के मर्म हैं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "तलहृदय, इन्द्रबस्ति और स्तनरोहित"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कूर्च, कूर्चशिर और विटप"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सु. शा. ६/९ के अनुसार शृङ्गाटक, अधिपति, शङ्खौ, कण्ठसिरा, गुद, हृदय, बस्ति और नाभि — ये तुरन्त मारने वाले हैं; जानु-कूर्पर आदि सन्धि मर्म हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q22",
+   "prompt_hi": "विशल्यघ्न और कालान्तरप्राणहर — इन दोनों में मूल अन्तर क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "विशल्यघ्न शल्य निकलने पर मारता है; कालान्तर कुछ समय बाद"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "विशल्यघ्न तुरंत मारता है; कालान्तर में शल्य रहने पर ही मृत्यु होती है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दोनों तुरंत मारते हैं, केवल नाम भिन्न है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों में कोई अन्तर नहीं, दोनों वैकल्य करते हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "विशल्यघ्न शल्य निकलने पर प्राण लेता है और कालान्तरप्राणहर अन्तराल के बाद (सु. शा. ६/८); सद्यःप्राणहर तुरंत मारता है — तीनों का समय भिन्न है, इसीलिए उपचार का निर्णय भी भिन्न होता है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q23",
+   "prompt_hi": "चरक का त्रिमर्म कौन-सा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "हृदय, नाभि और गुद"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "शिर, कण्ठ और हृदय"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "हृदय, बस्ति और शिर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "बस्ति, गुद और नाभि"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "चरक हृदय, बस्ति और शिर को त्रिमर्म के रूप में विशेष महत्त्व देते हैं, और दश प्राणायतन में पहले छह को मर्म-संज्ञक कहते हैं (च. शा. ७/९)।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q24",
+   "prompt_hi": "चरक के दश प्राणायतन में पहले छह कौन-से हैं जिन्हें मर्म कहा गया है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "ओज, शुक्र, शोणित, मांस, मूर्धा और कण्ठ"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "हृदय, फुप्फुस, यकृत्, प्लीहा, वृक्क और बस्ति"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मूर्धा, कण्ठ, हृदय, नाभि, ओज और शुक्र"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मूर्धा, कण्ठ, हृदय, नाभि, गुद और बस्ति"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "दश प्राणायतन — मूर्धा, कण्ठ, हृदय, नाभि, गुद, बस्ति, ओज, शुक्र, शोणित और मांस; तेषु षट् पूर्वाणि मर्मसङ्ख्यातानि (च. शा. ७/९)।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q25",
+   "prompt_hi": "वाग्भट के धमनी मर्मों में कौन-से मर्म गिनाए गए हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "गुद, अपस्तम्भ, विधुर और शृङ्गाटक"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "क्षिप्र, कूर्च, आणि और अंस"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "जानु, कूर्पर, गुल्फ और मणिबन्ध"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तलहृदय, इन्द्रबस्ति, गुद और स्तनरोहित"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "गुदापस्तम्भविधुरशृङ्गाटानि नवादिशेत्, मर्माणि धमनीस्थानि (अ. हृ. शा. ४/४२) — ये नौ धमनी मर्म हैं; शेष विकल्प स्नायु, सन्धि और मांस मर्मों की सूचियाँ हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q26",
+   "prompt_hi": "अपाङ्ग मर्म सुश्रुत में किस रचना का है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "स्नायु मर्म"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सिरा मर्म"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सन्धि मर्म"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अस्थि मर्म"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सुश्रुत की सिरा-मर्म सूची में अपाङ्ग आता है (सु. शा. ६/७), जबकि वाग्भट की स्नायु-मर्म सूची में अपाङ्ग गिना गया है (अ. हृ. शा. ४/४१) — यही वर्गीकरण का अन्तर है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q27",
+   "prompt_hi": "प्रमाण के अनुसार मर्मों का विभाजन कौन-सा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पाणितल २९, १ अङ्गुल १६, २ अङ्गुल ४, ३ अङ्गुल ४, ½ अङ्गुल ४४"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पाणितल ३९, १ अङ्गुल १६, २ अङ्गुल ४, ३ अङ्गुल ४, ½ अङ्गुल ४४"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "पाणितल २९, १ अङ्गुल १६, २ अङ्गुल ४, ३ अङ्गुल ४, ½ अङ्गुल ५४"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "पाणितल २९, १ अङ्गुल २६, २ अङ्गुल ४, ३ अङ्गुल ४, ½ अङ्गुल ४४"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "प्रमाण-भेद में पाणितल २९, एक अङ्गुल १६, दो अङ्गुल ४, तीन अङ्गुल ४ और आधे अङ्गुल ५४ हैं; योग १०७ (सु. शा. ६)।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q28",
+   "prompt_hi": "सबसे बड़ा प्रमाण-समूह कौन-सा है और कितने मर्म उसमें हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पाणितल — २९, जो सबसे बड़ा समूह है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "एक अङ्गुल — १६"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दो अङ्गुल — ४"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "आधा अङ्गुल — ५४"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "आधे अङ्गुल प्रमाण के ५४ मर्म हैं, जो सबसे बड़ा समूह है; पाणितल २९ और एक अङ्गुल १६ (सु. शा. ६) — यही बताता है कि अधिकांश मर्म सूक्ष्म हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q29",
+   "prompt_hi": "एक छात्र लिखता है — 'सद्यःप्राणहर ३३ हैं और वैकल्यकर १९ हैं।' सही संशोधन क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सद्यःप्राणहर १९ और वैकल्यकर ४४ हैं; ३३ कालान्तरप्राणहर हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कथन सही है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सद्यःप्राणहर १९ और कालान्तरप्राणहर ४४ हैं, वैकल्यकर ३३ रह जाते हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सद्यःप्राणहर ३ और विशल्यघ्न १९ हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सु. शा. ६/८ का क्रम — सद्यः १९, कालान्तर ३३, विशल्यघ्न ३, वैकल्यकर ४४, रुजाकर ८; इन संख्याओं को आपस में बदल देना सबसे आम भूल है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q30",
+   "prompt_hi": "मर्म-विद्ध रोगी के विषय में सुश्रुत का सामान्य नियम क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सदा शीघ्र शस्त्र-कर्म करना, क्योंकि मर्म गम्भीर होता है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मर्म-विद्ध को प्रत्याख्याय (गम्भीर मानकर) उपचार करना"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल स्वेदन करना"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल रक्तमोक्षण करना"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सुश्रुत स्रोतोविद्ध और मर्म-विद्ध दोनों के लिए प्रत्याख्याय उपचार का नियम देते हैं (सु. शा. ६/४२; ९/१२) — मर्म-विद्ध की चिकित्सा सावधानी और पूर्वसूचना के साथ होती है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q31",
+   "prompt_hi": "'ऊर्ध्वजत्रु' का अर्थ क्या है और उसका मर्म-संख्या से क्या संबंध है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "जत्रु के नीचे का क्षेत्र, जिसमें १२ मर्म हैं और सब शाखा में"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल ग्रीवा, जिसमें १४ मर्म हैं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "जत्रु (हँसुली) के ऊपर का क्षेत्र, जिसमें ३७ मर्म हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल शिर, जिसमें ११ मर्म हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "ग्रीवां प्रत्यूर्ध्वं सप्तत्रिंशत् (सु. शा. ६/५) — जत्रु के ऊपर के क्षेत्र में ३७ मर्म हैं, जो कुल का सबसे बड़ा क्षेत्रीय समूह है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q32",
+   "prompt_hi": "आधुनिक सहसंबंध में 'शृङ्गाटक' के निकट कौन-सी संरचनाएँ आती हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल जङ्घा की पेशियाँ और उनकी नसें, जो पिण्डिका में हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल यकृत् और प्लीहा"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल वृक्क"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कपाल-आधार, vertebral धमनियाँ और medulla"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "शृङ्गाटक सिर के आधार पर चार सिराओं का मिलन है और सद्यःप्राणहर है (सु. शा. ६/९); आधुनिक रूप से वहाँ vertebral धमनियाँ और medulla जैसी प्राण-संरचनाएँ हैं — यह सहसंबंध है, एकरूपता नहीं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q33",
+   "prompt_hi": "आधुनिक शल्य-चिकित्सा में 'लोहिताक्ष' और 'नीला-मन्या' किस क्षेत्र की चेतावनी हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "लोहिताक्ष वक्ष-जघन की बड़ी वाहिकाएँ, नीला-मन्या ग्रीवा की carotid म्यान"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "लोहिताक्ष हाथ, नीला-मन्या पैर — दोनों अङ्गों की सतह पर, जहाँ शस्त्र सरलता से पहुँचता है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दोनों शिर के भीतर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों उदर की आँतें"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "लोहिताक्ष और नीला-मन्या अवेध्य सिराओं की सूची में भी हैं (सु. शा. ७/२२) और मर्म-सूची में भी; आधुनिक रूप से ये femoral और carotid क्षेत्र के खतरनाक स्थल हैं।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q34",
+   "prompt_hi": "रचना-वर्गीकरण की योग-जाँच क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "११ + ३७ + २७ + ८ + २० = १०७"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "११ + ४१ + २७ + ८ + २० = १०७"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "११ + ४१ + २३ + ८ + २० = १०७"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "११ + ४१ + २७ + ८ + २४ = १११"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सुश्रुत का योग ११ + ४१ + २७ + ८ + २० = १०७ है (सु. शा. ६/४); ३७ और २३ वाग्भट के सिरा और स्नायु मर्म हैं, इसलिए उन्हें सुश्रुत के योग में न मिलाएँ।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.marma-sharira.set-1.q35",
+   "prompt_hi": "क्षिप्र मर्म किस रचना का मर्म है और कहाँ स्थित है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सिरा मर्म — जङ्घा के मध्य में, जहाँ सिरा फैलती है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सन्धि मर्म — मणिबन्ध में"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्नायु मर्म — अङ्गूष्ठ और अङ्गुली के बीच"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मांस मर्म — तलहस्त में"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "क्षिप्र कूर्च, कूर्चशिर, अणि, विटप, कक्षधर आदि के साथ स्नायु-मर्म सूची में आता है (सु. शा. ६/७); मणिबन्ध सन्धि मर्म और तलहृदय मांस मर्म है।",
+   "refs": [
+    "note.rs.18-marma-sharira-saptottara-shata"
+   ],
+   "points": 1
+  }
+ ]
 }

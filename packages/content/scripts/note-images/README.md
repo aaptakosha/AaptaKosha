@@ -83,6 +83,39 @@ python3 packages/content/scripts/note-images/fetch_asset.py rs11        # fetch 
 python3 packages/content/scripts/note-images/fetch_asset.py --check     # report only
 ```
 
+### Derived assets
+
+Sometimes the figure needs an image the licensor does not publish: a tooth cut to
+transparency, a crop of one band of a larger plate. Those files live in the same folder as
+the pristine download, and are recorded in `SOURCES.json` under a **separate `derived`
+key**, not inside `assets`. `fetch_asset.py` reads only `assets`, so a derived file there
+would make it try to download something that has no URL.
+
+```json
+{
+  "chapter": "rs17",
+  "assets": [ { "file": "skin.png", "url": "https://...", ... } ],
+  "derived": [
+    {
+      "file": "skin-epidermis-crop.png",
+      "derived_from": "skin.png",
+      "changes": "cropped to x 700-880, y 170-320 (the epidermal band); no other change",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      "retrieved": "2026-12-25",
+      "bytes": 41233
+    }
+  ]
+}
+```
+
+Three fields are required and nothing else is optional: `file`, `derived_from` (the
+`assets` entry it came from), and `changes` (the exact crop, cut or recolour, in numbers).
+`credits.py` reads `derived` as well, so a derived file is credited like any other. The
+pristine download stays in the tree beside the derived file: a later author who needs a
+different crop must be able to make it without going back to the licensor.
+
 ## 3. The credit string
 
 Use this exact sentence, in `attribution` and anywhere the figure is credited in prose:
@@ -106,20 +139,44 @@ A spec is a JSON file in `packages/content/scripts/note-images/compose/`, one pe
 ```json
 {
   "name": "rs-11-vrikka-plate",
-  "canvas": [900, 700],
+  "canvas": [1800, 1400],
   "title": "वृक्क — रचना",
   "sub": "सु. शा. ४/३१ · च. शा. ७/१०",
   "bases": [{"file": "../../../assets/figures/rs11/kidney/rein_03.png",
-             "x": 170, "y": 230, "w": 560, "h": 320}],
+             "x": 340, "y": 460, "w": 1120, "h": 640}],
   "labels": [
-    {"t": "मज्जा", "x": 790, "y": 380, "anchor": "start", "colour": "saffron", "to": [655, 360]},
-    {"t": "अवभासिनी", "m": "१/१८", "mi": true, "x": 470, "y": 196, "anchor": "start",
-     "colour": "teal", "to": [566, 329]}
+    {"t": "मज्जा", "x": 1580, "y": 760, "anchor": "start", "colour": "saffron", "to": [1310, 720]},
+    {"t": "अवभासिनी", "m": "१/१८", "mi": true, "x": 940, "y": 392, "anchor": "start",
+     "colour": "teal", "to": [1132, 658]}
   ]
 }
 ```
 
-- `canvas` is `[width, height]`. 900 x 700 is the house size.
+- `canvas` is `[width, height]`. **Width is always 1800**, because the figures are
+  collected into one PDF and the constant width, with one type scale, is what makes them
+  read as one book. **Height is 1400**, or **2460** for a figure that is genuinely two
+  parts stacked (kidney above nephron, say), where placing them side by side would shrink
+  both by a third. A tall figure gets its own page in the PDF and reads as a plate, not a
+  strip; do not "fix" a 1800 x 2460 figure down to 1800 x 1400. `compose.py` refuses any
+  other width or height. A spec written on the old 900 x 700 house canvas migrates by
+  doubling every coordinate and every size; the aspect ratio is identical, so that is a
+  rescale and not a re-layout. A spec authored at another aspect (800-wide charts, say)
+  has its art placement and margins redone on 1800 x 1400.
+- **Type scale.** One scale for the whole corpus, and `compose.py` fails on a label size
+  outside it:
+
+  | token | px | use |
+  |---|---|---|
+  | title | 68 | the plate title, bold |
+  | sub | 42 | the verse reference under the title |
+  | label | 38 | every word on the art, bold |
+  | measure | 28 | the number beside a label |
+  | small | 26 | factor badge, brand mark, footnote |
+
+  Header grid, all of it measured from the canvas edge: margin 80 on all four sides,
+  title baseline y=116, sub baseline y=184, rule at y=220 spanning x=80..1720, art area
+  y=250..1320, brand mark baseline y=1368 right-aligned to x=1720. Do not pass `size` on a
+  label unless it is 38 or 26; the default is 38.
 - `bases` are placed left to right, bottom layer first. `file` is relative to the spec.
   Several bases may sit on one canvas when the figure needs more than one asset.
 - `labels`: `t` is the word, `m` an optional measure, `mi: true` puts the measure inline
@@ -206,8 +263,9 @@ It is a brace and a panel:
 - a **brace** (a short vertical rule with a tick at each end) on the block, spanning
   exactly the bands that need separating;
 - two **dashed connectors** from the brace ends to the panel;
-- a **panel** holding the same art, cropped to the braced region and scaled up, so the
-  bands are far enough apart to carry a label each;
+- a **panel** holding the braced region: either the same art cropped and scaled up (when
+  the source resolves the bands) or a drawn band panel at the same proportions (when it
+  does not, see below), so the bands are far enough apart to carry a label each;
 - a **factor** in the panel corner, e.g. `×२`.
 
 The device does three jobs at once: it carries the proportion (the brace is a sliver of
@@ -231,8 +289,69 @@ once with PIL and recorded in `SOURCES.json` like any other:
 to panel edge. Labels inside the panel need no `to`: they sit on their own band, which is
 the whole point of magnifying it. Labels on the block keep their leaders.
 
-Two rules that keep it honest. The panel shows the same art, not a redrawn schematic;
-and the panel's labels must sit at the depths measured in the crop, not spread evenly.
+### The resolution limit
+
+A magnified panel may not be softer than the block it magnifies. The crop must be large
+enough that the upscale stays near x1, and the hard limit is **x1.25**: `compose.py`
+refuses an inset whose panel is more than a quarter wider than the crop file's pixels.
+Three plates have already gone out at x2, x2.1 and x3 and all three read as soft, which
+undoes the device: a blurry magnified panel is worse than no panel, because the reader is
+shown detail the source cannot resolve. When the limit is broken, in order:
+
+1. crop a larger region (the error message names the minimum width), or
+2. shrink the panel, or
+3. when the source cannot resolve the bands at all, drop the crop and draw the panel
+   (next section).
+
+The panel's aspect must equal the crop's aspect, and `compose.py` fails loudly on a
+mismatch rather than letting `preserveAspectRatio="none"` stretch the art silently. The
+error names both ratios and both fixes.
+
+### When the source cannot resolve the bands: a schematic panel
+
+The honest form for a subject whose art does not show the layers the caption claims (the
+skin plate's four epidermal strata are one undifferentiated band in the source) is a
+drawn panel at true proportions, with the caption saying so, not a photographic panel
+that fails to show them. The device is the same brace, the same connectors, the same
+panel; only the contents change.
+
+```json
+"insets": [{
+  "x": 1180, "y": 220, "w": 620, "h": 620,
+  "bracket": [790, 429, 790, 512],
+  "conn": [[[790, 429], [1180, 300]], [[790, 512], [1180, 760]]],
+  "schematic": true,
+  "bands": [
+    {"t": "अवभासिनी", "m": "१/१८", "frac": 1.00, "fill": "#fbe6cd"},
+    {"t": "लोहिता", "m": "१/१६", "frac": 1.125, "fill": "#f6d3bd"},
+    {"t": "श्वेता", "m": "१/१२", "frac": 1.50, "fill": "#efdcc6"},
+    {"t": "ताम्रा", "m": "१/८", "frac": 2.25, "fill": "#e6c2a0"}
+  ]
+}]
+```
+
+`frac` is the classical proportion, not a pixel height: the panel divides its height by the
+sum of the fractions, so the band heights are the claim being made. A label sits inside
+its band at 38 px when the band is tall enough for it, at 26 px when it is not, and the
+compose fails rather than overlapping when even that will not fit. There is no `file` and
+no `factor` on a schematic panel: it is not a magnification of anything, it is the
+proportion drawn.
+
+**Verify a proportional panel by measuring it, not by looking.** A colour ramp flattens
+small differences at a glance; a panel that measures 1.00 / 1.11 / 1.50 / 2.22 against a
+classical 1.00 / 1.12 / 1.50 / 2.25 is correct and still looks wrong to the eye. Read the
+band heights off the composed PNG (a pixel column down the panel) or off the spec's own
+arithmetic, and only then judge the design.
+
+**The caption carries the difference, in the same words everywhere.** Every plate with a
+schematic panel uses this sentence, so the corpus reads as one convention and not as two
+coincidences:
+
+> चित्र में खण्ड वास्तविक ऊतक है; पैनल योजनाबद्ध है — स्तरों का अनुपात स्रोत के माप से,
+> आकृति से नहीं।
+
+A photographic panel instead says nothing about being schematic, and keeps the credit in
+the caption as section 3 requires.
 
 ## 8. Shapes, when the figure needs a primitive the inset does not cover
 
@@ -258,11 +377,22 @@ is needed for any of them.
 
 Specs written before `shapes` existed keep composing unchanged; the array is optional.
 
+**A bar chart of editorial heights is a quantitative claim the figure does not have.**
+Bars say "this is bigger than that, by this much" and borrow the authority of a
+measurement. If the source gives an order or a narrowing and no numbers (the six
+क्रियाकाल stages, a treatment window that closes), the honest form is a narrowing band, a
+wedge or a sequence of even steps, not descending bars of invented height. Use a bar
+chart only when the value is measured or stated in the text, and say where it comes from
+in the caption.
+
 ## 9. Before you commit
 
 - [ ] `fetch_asset.py --check` says every declared file is present
 - [ ] `SOURCES.json` has the exact credit string, the licence URL and honest `changes`
 - [ ] `credits.py` has been run and its two outputs are in the commit
+- [ ] the canvas is 1800 x 1400 and no label carries a size outside the type scale
+- [ ] any inset passes the x1.25 upscale limit and its crop has the panel's aspect, or it
+      is a schematic panel with a `bands` array
 - [ ] the PNG was opened at full size and every item in section 6 checked
 - [ ] the figure is embedded in the note and its caption carries the credit and the corpus's review caveat
 - [ ] nothing is pushed until the user says so
@@ -292,3 +422,49 @@ generated output is a pure function of the per-chapter `SOURCES.json` files, so 
 is always correct and a hand merge is always a chance to lose an asset.
 
 The same applies to any future generated file listed at the top of its own header.
+
+## 12. The PDF step, and page renders that tell the truth
+
+Every figure ends up in one book, so the print path is part of the pipeline and not an
+afterthought.
+
+**Chrome adds a header and a footer to a printed page unless you stop it.** By default
+`page.pdf()` prints the date and document title at the top and the source URL and
+`6/11` at the bottom. On a figure page that is a local file path and a timestamp in the
+margin of a printed book. Pass both templates as empty strings:
+
+```js
+await page.pdf({
+  path: out,
+  printBackground: true,          // or the paper colour and every soft fill drops out
+  displayHeaderFooter: true,      // required for the templates below to apply at all
+  headerTemplate: '<span></span>', // '' is treated as "use the default"
+  footerTemplate: '<span></span>',
+  margin: { top: '0', right: '0', bottom: '0', left: '0' },
+})
+```
+
+`printBackground: true` matters as much as the templates: without it the `PAPER`
+rectangle, every callout fill and every band panel print white.
+
+**A page render must come from the same path as the PDF.** If the render that gets
+checked is a screenshot of a hand-written HTML page and the PDF is produced by a
+different call, a clean render proves nothing about the file that ships. Same HTML, same
+print options, same margins: then looking at a render is evidence, and a defect in the
+margins shows up in review instead of in print.
+
+**A figure and its caption must not be split across a page break.** The print CSS lets a
+figure element break at the foot of a page, so a plate lands on one page and its caption
+on the next, which reads as a plate with no source and a caption with no image. The
+renderer wraps both in `figure.note-figure`, so the pipeline carries:
+
+```css
+figure.note-figure { break-inside: avoid; }
+```
+
+The height cap that makes this bite belongs in print scope, not in the base rule: a
+print-only `max-height` on the same `img`, with `object-fit: contain`, is what stops a
+plate taller than the page from breaking anyway. In the base rule the same declaration
+costs every plate in a short window on screen and buys nothing, because the break we are
+avoiding only happens when paginating. This applies to every subject in the book, rs, ks,
+padarth and pv alike, because they share the renderer.

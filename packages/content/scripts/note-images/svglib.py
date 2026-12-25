@@ -10,10 +10,6 @@ from PIL import ImageFont
 
 FONT = "'Noto Sans Devanagari','Nirmala UI','Kohinoor Devanagari','Mangal','DejaVu Sans',sans-serif"
 FONT_FILE = Path.home() / ".fonts/NotoSansDevanagari.ttf"
-# Static builds ship no variable axis; a Bold file beside it is used when present.
-BOLD_FILE = Path.home() / ".fonts/NotoSansDevanagari-Bold.ttf"
-LATIN_FILE = Path.home() / ".fonts/DejaVuSans.ttf"
-LATIN_BOLD_FILE = Path.home() / ".fonts/DejaVuSans-Bold.ttf"
 
 # name: (main, soft, text)
 P = {
@@ -23,8 +19,6 @@ P = {
     "red": ("#b2452f", "#fbe9e4", "#8e3423"),
     "blue": ("#2f62b2", "#e7eefa", "#234b8a"),
     "teal": ("#1f8a86", "#e2f4f3", "#146663"),
-    "brown": ("#8a5a2b", "#f6ecdf", "#6b4420"),
-    "slate": ("#5b6b7a", "#eef1f4", "#414d59"),
 }
 INK, MUTED, LINE, PAPER = "#2b2a24", "#6f6a5c", "#e9e1cf", "#fffdf8"
 # Dosha colours used across all note images
@@ -34,20 +28,30 @@ _fonts = {}
 WARN = []
 
 
-def text_width(s, size, bold=False, latin=None):
-    if latin is None:
-        latin = bool(s) and not _is_dev(s[0])
-    key = (size, bold, latin)
+def text_width(s, size, bold=False):
+    """Width of the rendered text, measured with the face that will actually draw it.
+
+    Every label on a figure is bold, and a leader starts at the label's text edge, so
+    measuring bold text with the regular face puts the line inside its own word. The
+    order is: the Bold file, then a variable-font instance, then a synthetic widen, so
+    a box without the Bold file still errs on the wide side rather than the narrow one.
+    """
+    key = (size, bold)
     if key not in _fonts:
-        if latin:
-            path = LATIN_BOLD_FILE if (bold and LATIN_BOLD_FILE.exists()) else LATIN_FILE
-        else:
-            path = BOLD_FILE if (bold and BOLD_FILE.exists()) else FONT_FILE
+        bold_path = Path(str(FONT_FILE).replace(".ttf", "-Bold.ttf"))
+        path = bold_path if (bold and bold_path.exists()) else FONT_FILE
         f = ImageFont.truetype(str(path), size)
-        try:
-            f.set_variation_by_name("Bold" if bold else "Regular")
-        except (OSError, ValueError):
-            pass  # static font without a variable axis
+        if bold:
+            try:
+                f.set_variation_by_name("Bold")
+            except Exception:
+                if not bold_path.exists():
+                    WARN.append(f"no Bold face at {bold_path}; bold text measured with the regular face")
+        else:
+            try:
+                f.set_variation_by_name("Regular")
+            except Exception:
+                pass
         _fonts[key] = f
     return _fonts[key].getlength(s)
 
@@ -57,11 +61,10 @@ def _is_dev(ch):
 
 
 def _split_runs(s):
-    """Split into maximal single-script runs: resvg picks one font per <text> from its first character,
-    so any run that mixes Devanagari with Latin renders the other script as empty boxes."""
+    """Split before every Devanagari run that follows non-Devanagari text."""
     segs, cur = [], ""
     for i, ch in enumerate(s):
-        if cur and _is_dev(ch) != _is_dev(s[i - 1]):
+        if cur and _is_dev(ch) and not _is_dev(s[i - 1]) and s[i - 1] not in "\u200c\u200d":
             segs.append(cur)
             cur = ""
         cur += ch
@@ -74,12 +77,31 @@ def _needs_split(s):
     return len(_split_runs(s)) > 1
 
 
+HOUSE_TYPE = (68, 42, 38, 28, 26)   # title, sub, label, text, small
+
+
+def _snap(size):
+    """Nearest house type size, so a scaled figure lands on the shared scale exactly."""
+    return min(HOUSE_TYPE, key=lambda t: abs(t - size))
+
+
 class Svg:
-    def __init__(self, w, h, title, desc=""):
+    def __init__(self, w, h, title, desc="", design=None):
         self.w, self.h = w, h
         self.title, self.desc = title, desc
         self.parts = []
         self.defs = []
+        # design=(dw, dh): keep the drawing code in its own space and scale it uniformly
+        # into this canvas, snapping every font size to HOUSE_TYPE in device units.
+        self.k = 1.0
+        self.ox = self.oy = 0.0
+        self.dw, self.dh = w, h
+        if design:
+            dw, dh = design
+            self.dw, self.dh = dw, dh
+            self.k = min(w / dw, h / dh)
+            self.ox = (w - dw * self.k) / 2
+            self.oy = (h - dh * self.k) / 2
 
     def add(self, s):
         self.parts.append(s)
@@ -97,6 +119,8 @@ class Svg:
         self.add(f'<circle cx="{cx:g}" cy="{cy:g}" r="{r:g}" fill="{fill}" stroke="{stroke}" stroke-width="{sw:g}" {extra}/>')
 
     def text(self, x, y, s, size=24, fill=INK, bold=False, anchor="start", maxw=None, extra=""):
+        if self.k != 1.0:
+            size = _snap(size * self.k) / self.k
         w = text_width(s, size, bold)
         if maxw and w > maxw:
             WARN.append(f"{self.title[:30]}: '{s}' {w:.0f}px > {maxw}px")
@@ -107,20 +131,16 @@ class Svg:
     def _text_el(x, y, s, size, fill, bold, anchor, extra, for_raster):
         weight = ' font-weight="700"' if bold else ""
         if not for_raster or not _needs_split(s):
-            family = ""
-            if for_raster and s:
-                family = ' font-family="%s" font-style="normal"' % ("Noto Sans Devanagari" if _is_dev(s[0]) else "DejaVu Sans")
-            return f'<text x="{x:g}" y="{y:g}" font-size="{size}" fill="{fill}"{weight}{family} text-anchor="{anchor}" {extra}>{escape(s)}</text>'
-        # resvg picks one face per <text> from its first character and does no per-glyph fallback,
-        # so the PNG gets one <text> per script run, each naming the face that has its glyphs.
+            return f'<text x="{x:g}" y="{y:g}" font-size="{size}" fill="{fill}"{weight} text-anchor="{anchor}" {extra}>{escape(s)}</text>'
+        # resvg picks one script per <text> from its first character, so a Latin-first label
+        # mangles later Devanagari. For the PNG, emit one <text> per script run at measured x.
         segs = _split_runs(s)
         widths = [text_width(g, size, bold) for g in segs]
         total = sum(widths)
         x0 = x - (total / 2 if anchor == "middle" else total if anchor == "end" else 0)
         out = []
         for g, w in zip(segs, widths):
-            family = "Noto Sans Devanagari" if _is_dev(g[0]) else "DejaVu Sans"
-            out.append(f'<text x="{x0:.1f}" y="{y:g}" font-size="{size}" fill="{fill}"{weight} font-family="{family}" font-style="normal" xml:space="preserve" {extra}>{escape(g)}</text>')
+            out.append(f'<text x="{x0:.1f}" y="{y:g}" font-size="{size}" fill="{fill}"{weight} xml:space="preserve" {extra}>{escape(g)}</text>')
             x0 += w
         return "".join(out)
 
@@ -134,18 +154,21 @@ class Svg:
 
     def header(self, title, sub=None, color="saffron"):
         c = P[color]
-        self.text(40, 58, title, 34, c[2], bold=True, maxw=self.w - 80)
+        self.text(40, 58, title, 34, c[2], bold=True, maxw=self.dw - 80)
         if sub:
-            self.text(40, 92, sub, 21, MUTED, maxw=self.w - 80)
-        self.line(40, 110 if sub else 76, self.w - 40, 110 if sub else 76, c[0], 3)
+            self.text(40, 92, sub, 21, MUTED, maxw=self.dw - 80)
+        self.line(40, 110 if sub else 76, self.dw - 40, 110 if sub else 76, c[0], 3)
 
     def render(self, for_raster=False):
         defs = f"<defs>{''.join(self.defs)}</defs>" if self.defs else ""
+        body = "".join(p if isinstance(p, str) else self._text_el(*p[1:], for_raster) for p in self.parts)
+        if self.k != 1.0:
+            body = f'<g transform="translate({self.ox:g},{self.oy:g}) scale({self.k:g})">{body}</g>'
         return (
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}" '
             f'font-family="{FONT}" role="img" aria-labelledby="t d">'
             f'<title id="t">{escape(self.title)}</title><desc id="d">{escape(self.desc)}</desc>{defs}'
             f'<rect width="{self.w}" height="{self.h}" rx="18" fill="{PAPER}" stroke="{LINE}" stroke-width="2"/>'
-            + "".join(p if isinstance(p, str) else self._text_el(*p[1:], for_raster) for p in self.parts)
-            + f'<text x="{self.w-24}" y="{self.h-16}" font-size="15" fill="#b5ad98" text-anchor="end">AaptaKosha</text></svg>\n'
+            + body
+            + f'<text x="{self.w-24}" y="{self.h-16}" font-size="{26 if self.k != 1.0 else 15}" fill="#b5ad98" text-anchor="end">AaptaKosha</text></svg>\n'
         )

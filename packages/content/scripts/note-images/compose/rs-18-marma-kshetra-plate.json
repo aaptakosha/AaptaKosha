@@ -1,0 +1,208 @@
+{
+ "name": "rs-18-marma-kshetra-plate",
+ "canvas": [
+  1800,
+  1400
+ ],
+ "title": "मर्म — चार क्षेत्र",
+ "sub": "सु. शा. ६/५ · क्षेत्र-वार संख्या",
+ "masks": [
+  {
+   "id": "body",
+   "file": "../../../assets/figures/rs18/body/body-mask.png",
+   "x": 450,
+   "y": 300,
+   "w": 900,
+   "h": 909
+  }
+ ],
+ "bases": [
+  {
+   "file": "../../../assets/figures/rs18/body/silhouette.svg",
+   "x": 450,
+   "y": 300,
+   "w": 900,
+   "h": 909
+  }
+ ],
+ "shapes": [
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 301,
+   "w": 456,
+   "h": 219,
+   "fill": "#d2e6e1",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 520,
+   "w": 456,
+   "h": 278,
+   "fill": "#d5deea",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 906,
+   "y": 301,
+   "w": 444,
+   "h": 219,
+   "fill": "#d2e6e1",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 906,
+   "y": 520,
+   "w": 444,
+   "h": 278,
+   "fill": "#f4e5cf",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 520,
+   "w": 120,
+   "h": 278,
+   "fill": "#e5daea",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 706,
+   "y": 520,
+   "w": 200,
+   "h": 278,
+   "fill": "#e5daea",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 450,
+   "y": 798,
+   "w": 456,
+   "h": 412,
+   "fill": "#e5daea",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 1020,
+   "y": 520,
+   "w": 86,
+   "h": 278,
+   "fill": "#e5daea",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 1238,
+   "y": 520,
+   "w": 86,
+   "h": 278,
+   "fill": "#e5daea",
+   "clip": "body",
+   "under": true
+  },
+  {
+   "kind": "rect",
+   "x": 906,
+   "y": 798,
+   "w": 444,
+   "h": 412,
+   "fill": "#e5daea",
+   "clip": "body",
+   "under": true
+  }
+ ],
+ "labels": [
+  {
+   "t": "३७",
+   "x": 648,
+   "y": 510,
+   "anchor": "start",
+   "colour": "teal"
+  },
+  {
+   "t": "१२",
+   "x": 640,
+   "y": 730,
+   "anchor": "start",
+   "colour": "blue"
+  },
+  {
+   "t": "४४",
+   "x": 612,
+   "y": 900,
+   "anchor": "start",
+   "colour": "purple"
+  },
+  {
+   "t": "१४",
+   "x": 1152,
+   "y": 700,
+   "anchor": "start",
+   "colour": "saffron"
+  },
+  {
+   "t": "ऊर्ध्वजत्रु",
+   "x": 400,
+   "y": 404,
+   "anchor": "end",
+   "colour": "teal",
+   "to": [
+    500,
+    404
+   ],
+   "dot": false
+  },
+  {
+   "t": "उदर-उरः",
+   "x": 400,
+   "y": 734,
+   "anchor": "end",
+   "colour": "blue",
+   "to": [
+    556,
+    734
+   ],
+   "dot": false
+  },
+  {
+   "t": "शाखा",
+   "x": 400,
+   "y": 960,
+   "anchor": "end",
+   "colour": "purple",
+   "to": [
+    500,
+    960
+   ],
+   "dot": false
+  },
+  {
+   "t": "पृष्ठ",
+   "x": 1400,
+   "y": 734,
+   "anchor": "start",
+   "colour": "saffron",
+   "to": [
+    1244,
+    734
+   ],
+   "dot": false
+  }
+ ]
+}

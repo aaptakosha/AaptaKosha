@@ -1,949 +1,861 @@
 {
-  "schema_version": 1,
-  "content_id": "rs.sira-sharira.set-1",
-  "kind": "assessment",
-  "title_hi": "रचना शारीर — सिरा शारीर परीक्षा सेट 1 (Paper II इकाई 3; AaptaKosha editorial; draft)",
-  "subject_id": "AyUG-RS",
-  "mode": "chapter_revision",
-  "status": "draft",
-  "curriculum_refs": [
-    "AyUG-RS"
-  ],
-  "questions": [
+ "schema_version": 1,
+ "content_id": "rs.sira-sharira.set-1",
+ "kind": "assessment",
+ "title_hi": "रचना शारीर — सिरा शारीर परीक्षा सेट 1 (Paper II इकाई 3; AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-RS",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "curriculum_refs": [
+  "AyUG-RS"
+ ],
+ "written": [
+  {
+   "heading": "Long answer — practice only",
+   "questions": [
     {
-      "question_id": "rs.sira-sharira.set-1.q01",
-      "prompt_hi": "सुश्रुत के अनुसार सिराओं की कुल संख्या कितनी है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "२००"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "७००"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "९००"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "५००"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "सप्त सिराशतानि भवन्ति — सु. शा. ७/३, च. शा. ७/१४।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q02",
-      "prompt_hi": "वाग्भट के अनुसार मूल सिराएँ कहाँ स्थित हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "नाभि में (दस)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "यकृत् में (दस)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मूर्धा में (दस)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "हृदय में (दस)"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "दश मूल-सिरा हृत्-स्थाः — अ. हृ. शा. ३/१८।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q03",
-      "prompt_hi": "सुश्रुत के चक्रनाभि-अर उपमा में नाभि और सिराओं का संबंध क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "नाभि पहिये की धुरी (चक्रनाभि) है और सिराएँ अरों की भाँति चारों ओर फैली हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "नाभि अर है और सिराएँ धुरी हैं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दोनों का संबंध केवल संख्या से है, उपमा नहीं है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सिराएँ नाभि से ऊपर ही फैलती हैं, नीचे नहीं"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "नाभिस्थाः प्राणिनां प्राणाः … सिराभिरावृता नाभिश्चक्रनाभिरिवारकैः — सु. शा. ७/४–५।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q04",
-      "prompt_hi": "सिराओं के कर्म में आकुञ्चन-प्रसारण का उल्लेख किस अर्थ में है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल रक्त रोकने के रूप में"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल त्वचा को रंग देने के रूप में"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "शरीर का अनुगृहण (संचालन में सहायता) के रूप में"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल मज्जा बनाने के रूप में"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "आकुञ्चनप्रसारणादिभिर्विशेषैरनुगृह्यते — सिराएँ शरीर को सींचती और संचालन में सहायता करती हैं (सु. शा. ७/३ अंश)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q05",
-      "prompt_hi": "चरक की संख्या-सूची (च. शा. ७/१४ अंश) का सही क्रम कौन सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "स्नायु 900 · सिरा 700 · धमनी 200 · पेशी 400 · मर्म 107 · सन्धि 200"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "स्नायु 700 · सिरा 900 · धमनी 400 · पेशी 200 · मर्म 200 · सन्धि 107"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सिरा 900 · स्नायु 700 · पेशी 200 · धमनी 400 · सन्धि 107 · मर्म 200"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "धमनी 700 · सिरा 200 · स्नायु 400 · पेशी 900 · मर्म 107 · सन्धि 200"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "नव स्नायुशतानि, सप्त सिराशतानि, द्वे धमनीशते, चत्वारि पेशीशतानि, सप्तोत्तरं मर्मशतं, द्वे सन्धिशते — च. शा. ७/१४।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q06",
-      "prompt_hi": "मूल सिराओं की कुल संख्या कितनी है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१०"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "२२"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "४०"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "१७५"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "तासां मूलसिराश्चत्वारिंशत् — सु. शा. ७/६ (अंश)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q07",
-      "prompt_hi": "प्रत्येक दोष की मूल सिराएँ कितनी हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सात-सात"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "चालीस-चालीस"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "एक सौ पचहत्तर"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "दस-दस"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "वातवाहिन्यो दश पित्तवाहिन्यो दश कफवाहिन्यो दश दशरक्तवाहिन्यः — सु. शा. ७/६ (अंश)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q08",
-      "prompt_hi": "यदि प्रत्येक दोष की शाखाएँ 175 हैं, तो चार दोषों की कुल शाखा-संख्या क्या होगी?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "४००"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१७५"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "७००"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "९००"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "175 × 4 = 700 — मूल 40 से बँटकर कुल सप्तशत (सु. शा. ७/६ प्रसंग)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q09",
-      "prompt_hi": "वातवह सिराओं का वर्ण और स्वभाव क्या बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अरुण; वायु से भरी हुई"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "नील और उष्ण"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "गौर, शीत और स्थिर"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "रोहिणी, न अति उष्ण न शीतल"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "तत्रारुणा वातवहाः पूर्यन्ते वायुना सिराः — सु. शा. ७/१८।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q10",
-      "prompt_hi": "पित्तवह सिराओं का वर्ण क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अरुण और वायु-पूर्ण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "नील और उष्ण"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "गौर, शीत और स्थिर"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "रोहिणी (लाल)"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "पित्तादुष्णाश्च नीलाश्च — सु. शा. ७/१८।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q11",
-      "prompt_hi": "कफवह सिराओं का वर्ण और स्पर्श क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "नील और उष्ण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अरुण और वायु-पूर्ण"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "रोहिणी पर न अति उष्ण न शीतल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "गौर, शीत और स्थिर"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "शीता गौर्यः स्थिराः कफात् — सु. शा. ७/१८।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q12",
-      "prompt_hi": "रक्तवह (असृग्वहा) सिराओं का वर्ण क्या कहा गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अरुण और वायु-पूर्ण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "रोहिणी — न अति उष्ण, न अति शीतल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "नील और उष्ण"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "गौर, शीत और स्थिर — कफवह सिराओं का वर्णन"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "असृग्वहास्तु रोहिण्यः सिरा नात्युष्ण शीतलाः — सु. शा. ७/१८।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q13",
-      "prompt_hi": "सिराओं को सर्ववहा क्यों कहा गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "प्रत्येक सिरा केवल एक दोष वहन करती है, इसलिए"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "सिराएँ केवल रक्त वहन करती हैं, इसलिए"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सिराओं का मूल नाभि है, इसलिए"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "कोई सिरा केवल वात, पित्त या श्लेष्मा मात्र नहीं वहन करती"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "न हि वातं सिराः काश्चिन्न पित्तं केवलं तथा। श्लेष्माणं वा वहन्त्येता अतः सर्ववहाः स्मृताः — सु. शा. ७/१६–१७।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q14",
-      "prompt_hi": "सर्ववहा कहलाने का दूसरा कारण (सु. शा. ७/१७) क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "सिराएँ हमेशा पश्चिम दिशा में चलती हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "प्रकुपित-मिश्रित दोषों का उन्मार्ग-गमन निश्चित होता है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दोष सिराओं में कभी प्रवेश नहीं करते"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सिराएँ केवल मृदु पाक से बनती हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "प्रदुष्टानां हि दोषाणां मूर्च्छितानां प्रधावताम्। ध्रुवमुन्मार्गगमनम् — सु. शा. ७/१६–१७।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q15",
-      "prompt_hi": "रक्तवहा सिराओं का मूल-स्थान (तालिका) कहाँ बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "हृदय और दश धमनी"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "आमाशय और वाम पार्श्व"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "यकृत्-प्लीहा"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "तालुमूल और क्लोम"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "रक्तवहा मूल दस, शाखा 175; मूल-स्थान यकृत्-प्लीहा — सु. शा. ७ की तालिका-प्रसंग।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q16",
-      "prompt_hi": "शाखाओं में कुल सिराएँ कितनी बताई गई हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "४००"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१३६"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१६४"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "१००"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "सिराशतानि चत्वारि विद्याच्छाखासु — सु. शा. ७/२०–२१।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q17",
-      "prompt_hi": "कोष्ठ में सिराओं की संख्या कितनी बताई गई है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "४००"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१६४"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१३६"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "९८"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "षट्त्रिंशच्च शतं कोष्ठे — सु. शा. ७/२०–२१।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q18",
-      "prompt_hi": "यदि शाखा 400 और कोष्ठ 136 हैं तथा कुल 700 है, तो ऊर्ध्वजत्रु सिराएँ कितनी होंगी?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१६४"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१३६"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "५०"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "९८"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "700 − 400 − 136 = 164 — चतुःषष्टं च मूर्धनि (सु. शा. ७/२०–२१) का हिसाब।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q19",
-      "prompt_hi": "जत्रु के ऊपर अवेध्य सिराएँ कितनी हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "१६"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "३२"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "५०"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "९८"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "पञ्चाशज्जत्रुणश्चोर्ध्वमव्यध्याः परिकीर्तिताः — सु. शा. ७/२०–२१।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q20",
-      "prompt_hi": "ग्रीवा-क्षेत्र की 16 अवेध्य सिराओं का वितरण कौन सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "नीला-मन्या 8 + मातृका 4 + कृकाटिका 2 + विधुर 2"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "मातृका 16 अकेली, अन्य कोई नहीं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "कृकाटिका 8 + विधुर 8"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मर्मसंज्ञा 12 (नीला-मन्या 4, मातृका 8) + कृकाटिका 2 + विधुर 2"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "तालिका-प्रसंग: ग्रीवा 56 सिराएँ, 16 अवेध्य — मर्मसंज्ञा 12 + कृकाटिका 2 + विधुर 2।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q21",
-      "prompt_hi": "वक्ष-क्षेत्र में अवेध्य सिराएँ कितनी और किन नामों से हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "८ — केवल स्तनमूल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१४ — हृदय 2, स्तनमूल 4, स्तनरोहित-अपलाप-अपस्तम्भ 8"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "१६ — केवल मातृका"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "५० — ऊर्ध्वजत्रु समस्त"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "वक्ष तालिका-प्रसंग: हृदय 2 + स्तनमूल 4 + स्तनरोहित-अपलाप-अपस्तम्भ 8 = 14।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q22",
-      "prompt_hi": "एक शाखा में अवेध्य सिराएँ कितनी हैं और कौन सी मुख्य नाम से जानी जाती है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "४ — जालन्धरा 1 और अभ्यन्तर 3"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "१६ — सभी जालन्धरा"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "२ — उर्वी और लोहिताक्ष, एक शाखा में कुल इतनी ही"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "८ — विटप और कटीकतरुण"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "एक शाखा: 100 सिराएँ, 4 अवेध्य (×4 = 16) — जालन्धरा 1, अभ्यन्तर 3; उर्वी 2, लोहिताक्ष 1 (सु. शा. ७/२२ प्रसंग)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q23",
-      "prompt_hi": "अवेध्य सिरा के वेध का शास्त्रीय परिणाम क्या बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल हल्की रुजा होती है, अन्य परिणाम नहीं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "वैकल्य (अंग-विकलता) या मृत्यु हो सकती है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सिरा तुरन्त नई बन जाती है, कोई हानि नहीं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल वर्ण बदलता है"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "सिराव्यध को शल्य का आधा कहा गया है और अवेध्य वेध से वैकल्य या मृत्यु का नियम है — सु. शा. ७/१९, ८ प्रसंग।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q24",
-      "prompt_hi": "वातवह सिराओं का (प्राकृत) कर्म क्या बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "भ्राजिष्णुता, अन्नरुचि और अग्निदीप्ति — पित्तवह सिराओं का कर्म"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अंगों में स्नेह, सन्धि-स्थैर्य और बल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "धातु-पूरण, वर्ण और स्पर्शज्ञान"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "क्रियाओं का अप्रतिघात और बुद्धि-कर्म में अमोह"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "वातवहा कर्म — सु. शा. ७/८ (तालिका-प्रसंग)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q25",
-      "prompt_hi": "कफवह सिराओं का (प्राकृत) कर्म क्या बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "क्रियाओं का अप्रतिघात, बुद्धि में अमोह"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "भ्राजिष्णुता, अन्नरुचि, अग्निदीप्ति"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "अंगों में स्नेह, सन्धियों में स्थैर्य और बल"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "धातु-पूरण, वर्ण और स्पर्शज्ञान"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "कफवहा कर्म — सु. शा. ७/१२ (तालिका-प्रसंग)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q26",
-      "prompt_hi": "आधुनिक पाठ-सामग्री में सबसे सामान्य शिरावेध (venepuncture) स्थल कौन सी शिरा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "Great saphenous शिरा (पाद पर)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "Internal jugular शिरा (ग्रीवा में) — गभीर शिरावेध के लिए चुनी जाती है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "Femoral शिरा (वंक्षण में)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "Median cubital शिरा (कुहनी के मोड़ पर)"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "Median cubital is the commonest venepuncture site; cephalic and basilic are the superficial limb veins (आधुनिक पाठ-सामग्री)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q27",
-      "prompt_hi": "रक्तवह सिराओं के यकृत्-प्लीहा मूल से आधुनिक hepatic portal system का संबंध किस रूप में रखना चाहिए?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "Portal शिरा आन्त्र और प्लीहा का रक्त यकृत् को ले जाती है — teaching correlation"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "Portal शिरा यकृत् से रक्त प्लीहा को पीछे ले जाती है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दोनों में कोई तुलना ही संभव नहीं है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "Portal शिरा केवल फुप्फुस में खुलती है"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "Hepatic portal vein drains gut and spleen to the liver; रक्तवह सिरा rooted in यकृत्-प्लीहा से यह teaching correlation है।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q28",
-      "prompt_hi": "नाभि को सिराओं का मूल कहने का आधुनिक भ्रूण-संबंध किस रूप में दिया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "Umbilical धमनी गर्भ को ऑक्सीजन देती है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "Umbilical शिरा गर्भ को अपरा से ऑक्सीजनयुक्त रक्त लाती है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "नाभि-शिरा का भ्रूण से कोई संबंध नहीं है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "गर्भ में सिराएँ हृदय में ही खुलती हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "Fetal umbilical vein carries oxygenated blood from placenta to fetus — सुश्रुत के नाभि-मूल कथन का आधुनिक सहसंबंध।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.sira-sharira.set-1.q29",
-      "prompt_hi": "वाग्भट के अनुसार मूल सिराओं की शाखा-वृद्धि की उपमा क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "पत्ते की रेखाओं के प्रतान (पत्र-रेखा-प्रतान) की भाँति"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "चक्रनाभि के अरों की भाँति"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केदार की कुल्याओं की भाँति"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मृणाल-बिस के छिद्रों की भाँति"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "स्थूल-मूलाः सु-सूक्ष्माग्राः पत्त्र-रेखा-प्रतान-वत् — अ. हृ. शा. ३/१८–२० (अंश)।",
-      "refs": [
-        "note.rs.12-sira-sharira-sapta-shata-avedhya"
-      ],
-      "points": 1
+     "question_id": "rs.sira-sharira.set-1.w01",
+     "kind": "laq",
+     "prompt_hi": "सिरा शारीर का वर्णन कीजिए — परिभाषा, संख्या, मूल, दोष-वार भेद, वर्ण तथा अवेध्य सिराएँ।",
+     "answer_points": "परिभाषा व ७०० · मूल: नाभि (सुश्रुत) / १० मूल सिरा हृदय (वाग्भट) · ४० मूल सिरा व १७५ शाखाएँ · चार वर्ण · सर्ववहा · अवेध्य ९८ = १६+३२+५० · सिरावेध से संबंध",
+     "explanation_hi": "उत्तर का ढाँचा: (१) परिभाषा और संख्या — सिरा बहने वाली वाहिकाएँ, ७००, जो शरीर को बाग की नालियों की भाँति सींचती हैं (सु. शा. ७/३)। (२) मूल — सुश्रुत नाभि (७/३–५), वाग्भट हृदय में दस मूल सिराएँ (अ. हृ. शा. ३/१८)। (३) भेद — ४० मूल सिरा, वात-पित्त-कफ-रक्त के लिए दस-दस, प्रत्येक की १७५ शाखाएँ (७/६)। (४) वर्ण — अरुण, नील-उष्ण, गौर-शीत-स्थिर, रोहिणी (७/१८), और सर्ववहा होने का कारण (७/१६–१७)। (५) अवेध्य — १६ + ३२ + ५० = ९८ (७/२१), क्षेत्र-वार नाम और सिरावेध में उनका महत्त्व।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
     }
-  ],
-  "written": [
+   ]
+  },
+  {
+   "heading": "Short answer (short notes)",
+   "questions": [
     {
-      "heading": "Long answer — practice only",
-      "questions": [
-        {
-          "question_id": "rs.sira-sharira.set-1.w01",
-          "kind": "laq",
-          "prompt_hi": "Describe सिरा शारीर: number, मूल, types according to दोष with वर्ण and functions, and अवेध्य सिरा.",
-          "explanation_hi": "**संख्या** — सिराएँ **७००** हैं (सु. शा. ७/३; च. शा. ७/१४), और वे बाग की जल-नालियों की भाँति शरीर को सींचती तथा आकुञ्चन-प्रसारण आदि में सहायता करती हैं; वितरण — शाखा ४००, कोष्ठ १३६ और ऊर्ध्वजत्रु १६४। **मूल** — सुश्रुत नाभि को मूल बताते हैं, जहाँ से वे ऊपर, नीचे और तिर्यक् फैलती हैं, चक्रनाभि से अरों की तरह; वाग्भट हृदय में **दस मूल सिराएँ** बताते हैं (अ. हृ. शा. ३/१८)। **दोष-वार भेद** — ४० मूल सिराएँ, वात, पित्त, कफ और रक्त के लिए दस-दस, प्रत्येक की १७५ शाखाएँ। वर्ण और स्पर्श (सु. शा. ७/१८) — **वातवहा अरुण** और वायु से भरी; **पित्तवहा नीला और उष्ण**; **कफवहा गौर, शीत और स्थिर**; **रक्तवहा रोहिणी** अर्थात लाल, न अति उष्ण न अति शीत। कर्म — वातवहा क्रियाओं का अप्रतिघात और बुद्धि में अमोह, पित्तवहा भ्राजिष्णुता, अन्नरुचि और अग्निदीप्ति, कफवहा अङ्गों में स्नेह, सन्धि-स्थैर्य और बल, रक्तवहा धातु-पूरण, वर्ण और स्पर्शज्ञान। **अवेध्य सिरा ९८** — शाखा १६, कोष्ठ ३२ और जत्रु के ऊपर ५० (सु. शा. ७/२१); लगभग हर अवेध्य सिरा किसी मर्म के नीचे है, इसीलिए यह सूची सुरक्षा-सूची है।"
-        }
-      ]
+     "question_id": "rs.sira-sharira.set-1.w02",
+     "kind": "saq",
+     "prompt_hi": "सर्ववहा सिरा (सु. शा. ७/१६–१७)",
+     "answer_points": "एक दोष-मात्र का अभाव · उन्मार्ग-गमन · नाम प्राधान्य से · स्रोत",
+     "explanation_hi": "सुश्रुत कहते हैं कि कोई सिरा केवल वात, केवल पित्त या केवल श्लेष्मा नहीं वहती, इसलिए सब सर्ववहा कही गईं; और प्रकुपित तथा मिश्रित दोष उन्मार्ग से चलते हैं, इसलिए भी यह नाम है (सु. शा. ७/१६–१७)। इसका व्यावहारिक अर्थ यह है कि वातवहा आदि नाम प्राधान्य के हैं, अनन्यता के नहीं।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
     },
     {
-      "heading": "Short answer (short notes)",
-      "questions": [
-        {
-          "question_id": "rs.sira-sharira.set-1.w02",
-          "kind": "saq",
-          "prompt_hi": "सिराओं का वर्ण",
-          "explanation_hi": "वर्ण सु. शा. ७/१८ में — **वातवहा अरुण** (ताम्रवर्ण) और वायु से भरी; **पित्तवहा नीला** तथा उष्ण; **कफवहा गौर** (श्वेत), शीत और स्थिर; **रक्तवहा रोहिणी** अर्थात लाल, जो न अत्युष्ण न अतिशीत होती है। यह वर्ण-भेद प्रधानता का है, क्योंकि सुश्रुत स्वयं कहते हैं कि कोई सिरा केवल एक दोष नहीं वहन करती।"
-        },
-        {
-          "question_id": "rs.sira-sharira.set-1.w03",
-          "kind": "saq",
-          "prompt_hi": "सर्ववहा सिरा",
-          "explanation_hi": "**सर्ववहा** का अर्थ है सब दोषों को वहन करने वाली। सुश्रुत कहते हैं — न हि वातं सिराः काश्चिन्न पित्तं केवलं तथा, श्लेष्माणं वा वहन्त्येताः, अतः सर्ववहाः स्मृताः (सु. शा. ७/१६–१७)। कारण यह दिया गया है कि प्रदुष्ट दोष मूर्च्छित होकर प्रधावन करते हैं और उन्मार्गगमन करते हैं, इसीलिए सब सिराएँ सब दोष वहन करती हैं। इसका अर्थ यह है कि दोष-वार नामकरण प्रधानता से है, अलगाव से नहीं।"
-        }
-      ]
+     "question_id": "rs.sira-sharira.set-1.w03",
+     "kind": "saq",
+     "prompt_hi": "अवेध्य सिरा",
+     "answer_points": "परिभाषा · १६+३२+५०=९८ · क्षेत्र-वार नाम · मर्म से संबंध · वैकल्प/मृत्यु का भय",
+     "explanation_hi": "अवेध्य सिराएँ वे हैं जिन पर शस्त्र नहीं चलाया जाता। सुश्रुत के अनुसार शाखाओं में १६, कोष्ठ में ३२ और जत्रु के ऊपर ५०, कुल ९८ (सु. शा. ७/२१)। इनके नाम जालन्धरा, उर्वी, लोहिताक्ष, विटप, हृदय, स्तनमूल, नीला-मन्या, मातृका, स्थपनी, अधिपति आदि हैं, और ये लगभग सभी मर्म-क्षेत्र में पड़ती हैं। अवेध्य सिरा पर शस्त्र से वैकल्प या मृत्यु का भय है (सु. शा. ७/१९)।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
     },
     {
-      "heading": "Viva",
-      "questions": [
-        {
-          "question_id": "rs.sira-sharira.set-1.w04",
-          "kind": "viva",
-          "prompt_hi": "What is the मूल of सिरा per सुश्रुत and per वाग्भट?",
-          "explanation_hi": "**मूल** — सुश्रुत के अनुसार सिराओं का मूल **नाभि** है, जहाँ से वे चक्रनाभि से अरों की तरह ऊर्ध्व, अधः और तिर्यक् फैलती हैं (सु. शा. ७/३); नाभिस्थाः प्राणिनां प्राणाः कहकर नाभि को प्राण का आश्रय भी कहा गया है। **वाग्भट** के अनुसार **हृदय में दस मूल सिराएँ** हैं, जो रसात्मक ओज पूरे शरीर में वहन करती हैं (अ. हृ. शा. ३/१८)। दोनों उत्तर अपने-अपने आचार्य के नाम के साथ लिखें, क्योंकि यह भेद परीक्षा में पूछा जाता है।"
-        },
-        {
-          "question_id": "rs.sira-sharira.set-1.w05",
-          "kind": "viva",
-          "prompt_hi": "How many सिरा carry each दोष?",
-          "explanation_hi": "प्रत्येक दोष की **दस मूल सिराएँ**, कुल ४० — वातवाहिनी १०, पित्तवाहिनी १०, कफवाहिनी १० और रक्तवाहिनी १०; प्रत्येक की शाखाएँ **१७५** होकर कुल ७०० होती हैं। वातवहा वात-स्थान में, पित्तवहा पित्त-स्थान में, कफवहा कफ-स्थान में और रक्तवहा यकृत्-प्लीहा में मूलित मानी जाती हैं।"
-        },
-        {
-          "question_id": "rs.sira-sharira.set-1.w06",
-          "kind": "viva",
-          "prompt_hi": "Colour of कफवहा सिरा?",
-          "explanation_hi": "**कफवहा सिरा गौर** अर्थात श्वेत वर्ण की, शीत और स्थिर स्पर्श वाली होती है; उसका कर्म अङ्गों में स्नेह, सन्धियों की स्थैर्य और बल है (सु. शा. ७/१८)। रक्तवहा रोहिणी (लाल), पित्तवहा नीली-उष्ण और वातवहा अरुण होती हैं।"
-        },
-        {
-          "question_id": "rs.sira-sharira.set-1.w07",
-          "kind": "viva",
-          "prompt_hi": "Total अवेध्य सिरा?",
-          "explanation_hi": "कुल **९८** अवेध्य सिराएँ — शाखाओं में १६ (प्रत्येक शाखा में ४), कोष्ठ में ३२ और जत्रु के ऊपर ५० (सु. शा. ७/२१)। इनमें जालन्धरा, उर्वी, लोहिताक्ष, विटप, कटीकतरुण, पार्श्वसन्धि, बृहती, हृदय, स्तनमूल, नीला-मन्या, मातृका, कृकाटिका, विधुर, अपाङ्ग, शङ्ख, उत्क्षेप, सीमन्त और अधिपति जैसे मर्म-संज्ञक स्थान आते हैं।"
-        },
-        {
-          "question_id": "rs.sira-sharira.set-1.w08",
-          "kind": "viva",
-          "prompt_hi": "Name the commonest venepuncture vein.",
-          "explanation_hi": "सामान्यतः **मध्य क्यूबिटल शिरा** (कोहनी के अग्र भाग में) — यही सबसे अधिक प्रयुक्त वेनीपंक्चर स्थल है। अन्य — सेफ़ेलिक और बेसिलिक शिराएँ, तथा पैर में महती और लघु सेफ़ेनस। शास्त्रीय सुरक्षा-सूची से तुलना करें — वंक्षण में लोहिताक्ष और विटप, ग्रीवा में नीला-मन्या और मातृका, तथा कनपटी पर शङ्ख अवेध्य हैं, और आधुनिक खतरनाक क्षेत्र भी लगभग वही हैं।"
-        }
-      ]
+     "question_id": "rs.sira-sharira.set-1.w04",
+     "kind": "saq",
+     "prompt_hi": "सिराओं का वर्ण-भेद (सु. शा. ७/१८)",
+     "answer_points": "चार वर्ण क्रम से · वायु से पूर्ण · रोहिणी = रक्तवहा · सर्ववहा से असंगति नहीं",
+     "explanation_hi": "वातवहा सिराएँ अरुण होती हैं और वायु से भरी रहती हैं; पित्तवहा उष्ण और नीली; कफवहा शीत, गौर और स्थिर; रक्तवहा रोहिणी (लाल) और न अति उष्ण न अति शीतल (सु. शा. ७/१८)। यह वर्ण-भेद दोष-प्राधान्य का चिह्न है, क्योंकि सभी सिराएँ सर्ववहा हैं (७/१६–१७)।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "heading": "Viva",
+   "questions": [
+    {
+     "question_id": "rs.sira-sharira.set-1.w05",
+     "kind": "viva",
+     "prompt_hi": "सिराओं की संख्या और मूल किस-किस आचार्य ने कहाँ बताया?",
+     "answer_points": "७०० · नाभि (सुश्रुत) · हृदय १० (वाग्भट) · स्रोत",
+     "explanation_hi": "संख्या ७०० (सु. शा. ७/३; च. शा. ७/१४); मूल सुश्रुत में नाभि, वाग्भट में हृदय की दस मूल सिराएँ (अ. हृ. शा. ३/१८)।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
+    },
+    {
+     "question_id": "rs.sira-sharira.set-1.w06",
+     "kind": "viva",
+     "prompt_hi": "४० मूल सिरा कैसे ७०० बनती हैं?",
+     "answer_points": "४० मूल · प्रति दोष १७५ · 175×4=700 · स्रोत",
+     "explanation_hi": "चार दोषों की दस-दस मूल सिराएँ (४०) हैं; प्रत्येक दोष की शाखाएँ १७५ हो जाती हैं और 175 × 4 = ७०० (सु. शा. ७/६)।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
+    },
+    {
+     "question_id": "rs.sira-sharira.set-1.w07",
+     "kind": "viva",
+     "prompt_hi": "अवेध्य सिराओं का क्षेत्र-वार विभाजन क्या है?",
+     "answer_points": "१६ · ३२ · ५० · ९८",
+     "explanation_hi": "शाखाओं में १६, कोष्ठ में ३२, जत्रु के ऊपर ५० — कुल ९८ (सु. शा. ७/२१)।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
+    },
+    {
+     "question_id": "rs.sira-sharira.set-1.w08",
+     "kind": "viva",
+     "prompt_hi": "सिरावेध में अवेध्य-सूची का क्या महत्त्व है?",
+     "answer_points": "सिरावेध का महत्त्व · वैकल्प/मृत्यु का भय · मर्म-संबंध",
+     "explanation_hi": "सिरावेध सुश्रुत का प्रमुख उपचार है (सु. शा. ८); अवेध्य सिरा पर शस्त्र लगाने से वैकल्प या मृत्यु का भय कहा गया है (सु. शा. ७/१९), इसलिए यह सूची चिकित्सकीय सुरक्षा-सूची है और लगभग सभी अवेध्य सिराएँ मर्म-क्षेत्र में पड़ती हैं।",
+     "refs": [
+      "note.rs.12-sira-sharira-sapta-shata-avedhya"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "rs.sira-sharira.set-1.q01",
+   "prompt_hi": "सिराओं की कुल संख्या और उनका मूल सुश्रुत के अनुसार कहाँ है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "७००, मूल नाभि में"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "७००, मूल हृदय में"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "४००, मूल यकृत् में"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "९८, मूल नाभि में"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सप्त सिराशतानि भवन्ति … तासां नाभिर्मूलम् (सु. शा. ७/३) — सात सौ सिराएँ और मूल नाभि; ९८ तो अवेध्य सिराओं की संख्या है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q02",
+   "prompt_hi": "सुश्रुत 'तासां नाभिर्मूलम्' कहते हैं और वाग्भट 'दश मूल-सिरा हृत्-स्थाः'। दोनों कथनों को साथ पढ़ने का सही ढंग क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दोनों कथन परस्पर विरोधी हैं, इसलिए सिरावेध में किसी एक आचार्य का मत चुनकर चलना चाहिए"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "दोनों अपने-अपने स्तर पर सही हैं — वाग्भट का मूल हृदय, सुश्रुत का नाभि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "वाग्भट सुश्रुत का ही संक्षेप हैं, इसलिए मूल सिराएँ दस ही मानी जाएँगी"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों में सिराओं की कुल संख्या भी भिन्न है, इसलिए तुलना संभव नहीं"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. शा. ३/१८ — दश मूल-सिरा हृत्-स्थास् ताः सर्वं सर्वतो वपुः; उन्हीं से सप्त-शतानि भिद्यन्ते (३/१९–२०)। सुश्रुत में मूल नाभि है और मूल सिराएँ ४० (सु. शा. ७/३–६)। दोनों कथन भिन्न स्तर के हैं, विरोधी नहीं — इसलिए किसी एक को चुनना नहीं पड़ता।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q03",
+   "prompt_hi": "सुश्रुत के ४० मूल सिराओं में रक्तवाहिनी भी दस गिनी गई हैं। इस विभाजन से क्या स्पष्ट होता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रक्त भी वाहक माना गया, इसलिए उसकी अलग दस मूल सिराएँ हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "रक्त की सिराएँ वात-पित्त-कफ की सिराओं का ही योग हैं, अलग नहीं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "रक्तवाहिनी सिराएँ यकृत्-प्लीहा से नहीं आतीं, इसलिए अलग गिनी गईं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रक्त की गिनती में कफवाहिनी सिराएँ भी सम्मिलित कर ली गई हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सु. शा. ७/६ — वातवाहिन्यो दश, पित्तवाहिन्यो दश, कफवाहिन्यो दश, दश रक्तवाहिन्यः; और रक्तवाहिन्यश्च यकृत्प्लीह्नोः। रक्त को तीन दोषों के साथ चौथा वाहक माना गया, इसीलिए उसकी भी दस मूल सिराएँ गिनी गईं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q04",
+   "prompt_hi": "वात-स्थान में स्थित वातवाहिनी सिराओं की संख्या सुश्रुत के अनुसार कितनी है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१७५ — वातस्थान में, और हर दोष के स्थान में उतनी ही"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "४० — चारों दोषों की मूल सिराएँ मिलाकर"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "७०० — सभी सिराएँ मिलाकर, क्योंकि सब सर्ववहा हैं और हर स्थान में जाती हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "२५ — एक शाखा में वातवाहिनी सिराएँ"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "तासां तु वातवाहिनीनां वातस्थानगतानां पञ्चसप्ततिशतं भवति (सु. शा. ७/६) — वातस्थान में १७५; उतनी ही पित्त और कफ के स्थान में, और 175 × 4 = ७००।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q05",
+   "prompt_hi": "वातवह सिराओं का वर्ण और उनकी अवस्था क्या बताई गई है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अरुण, वायु से पूर्ण"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "नील, उष्ण"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "गौर, शीत और स्थिर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रोहिणी, न अति उष्ण न अति शीत"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "तत्रारुणा वातवहाः पूर्यन्ते वायुना सिराः (सु. शा. ७/१८) — अरुण वर्ण और वायु से भरी; नील-उष्ण पित्त का, गौर-शीत-स्थिर कफ का और रोहिणी रक्त का वर्ण है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q06",
+   "prompt_hi": "सिरावेध से पहले शिरा उष्ण और नीली दिखती है। सुश्रुत के वर्ण-भेद से यह किस दोष की प्रधानता बताती है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पित्त — उष्णता और नील वर्ण उसी के"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वात — अरुण वर्ण और वायु से पूर्णता"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कफ — शीतता, गौर वर्ण और स्थिरता"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रक्त — रोहिणी वर्ण, न अति उष्ण न अति शीत"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "पित्तादुष्णाश्च नीलाश्च (सु. शा. ७/१८) — उष्णता और नील वर्ण पित्तवहा का चिह्न; अरुण वात का, गौर-शीत-स्थिर कफ का और रोहिणी रक्त का।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q07",
+   "prompt_hi": "कफवह सिराओं के लिए कौन-सा युग्म ठीक है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "उष्ण, नील"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अरुण, चल"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "शीत, गौर, स्थिर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रोहिणी, स्निग्ध"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "शीता गौर्यः स्थिराः कफात् (सु. शा. ७/१८) — कफ से सिराएँ शीत, श्वेत और स्थिर होती हैं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q08",
+   "prompt_hi": "सुश्रुत के वर्ण-भेद में इनमें कौन-सा युग्म मेल नहीं खाता?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "वातवहा — अरुण, वायु से पूर्ण"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पित्तवहा — उष्ण और नील"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कफवहा — शीत, गौर, स्थिर"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रक्तवहा — रोहिणी, अति उष्ण"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "सु. शा. ७/१८ — असृग्वहास्तु रोहिण्यः सिरा नात्युष्णशीतलाः। रक्तवहा न अति उष्ण होती है, इसलिए 'अति उष्ण' वाला युग्म गलत है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q09",
+   "prompt_hi": "सुश्रुत ने सभी सिराओं को 'सर्ववहा' क्यों कहा है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "कोई सिरा केवल एक दोष नहीं वहती, और प्रकुपित दोष उन्मार्ग से चलते हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "क्योंकि सभी सिराएँ रक्त ही वहती हैं और उनका मूल एक ही स्थान पर है, इसलिए नाम सर्ववहा पड़ा"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "क्योंकि सभी सिराएँ नाभि में मिलती हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "क्योंकि सभी सिराएँ अवेध्य हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "न हि वातं सिराः काश्चिन्न पित्तं केवलं तथा … अतः सर्ववहाः स्मृताः; प्रदुष्टानां दोषाणां … ध्रुवमुन्मार्गगमनम् (सु. शा. ७/१६–१७) — एक दोष-मात्र का अभाव और उन्मार्ग-गमन, दोनों कारण हैं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q10",
+   "prompt_hi": "'वातवहा सिरा' नाम का सही अर्थ क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "जो केवल वात वहती है, क्योंकि वातवहा नाम अनन्यता का सूचक है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "जिसमें वात की प्रधानता है, पर वह केवल वात ही नहीं वहती"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "जो वात को रोकती है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "जो वातस्थान में नहीं जाती"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सुश्रुत स्वयं कहते हैं कि कोई सिरा केवल वात, पित्त या श्लेष्मा नहीं वहती (सु. शा. ७/१६); अतः दोष-नाम प्राधान्य से है, अनन्यता से नहीं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q11",
+   "prompt_hi": "शाखा ४००, कोष्ठ १३६, ऊर्ध्वजत्रु १६४ — अवेध्य सिराओं का अनुपात देखते हुए सिरावेध की दृष्टि से सबसे संवेदनशील क्षेत्र कौन है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "ऊर्ध्वजत्रु — १६४ में ५० अवेध्य, यानी तीनों में सबसे ऊँचा अनुपात"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कोष्ठ — १३६ में ३२ अवेध्य, इसलिए सबसे अधिक"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "शाखा — ४०० में १६ अवेध्य, संख्या अधिक होने से"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तीनों क्षेत्रों में अवेध्य सिराओं का अनुपात लगभग समान है, इसलिए कोई क्षेत्र विशेष संवेदनशील नहीं"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "सु. शा. ७/२०–२१ — शाखा ४००, कोष्ठ १३६, ऊर्ध्वजत्रु १६४; अवेध्य १६ + ३२ + ५० = ९८। ऊर्ध्वजत्रु में ५०/१६४ ≈ ३०%, कोष्ठ में ३२/१३६ ≈ २४%, शाखा में १६/४०० = ४% — अनुपात समान नहीं, ऊर्ध्वजत्रु सबसे ऊँचा।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q12",
+   "prompt_hi": "अवेध्य सिराओं की कुल संख्या और क्षेत्र-वार विभाजन क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१०२ — शाखा १६, कोष्ठ ३२, जत्रु के ऊपर ५४"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "९८ — शाखा ३२, कोष्ठ १६, जत्रु के ऊपर ५०"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "८४ — शाखा १६, कोष्ठ ३२, जत्रु के ऊपर ३६"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "९८ — शाखा १६, कोष्ठ ३२, जत्रु के ऊपर ५०"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "शाखासु षोडश सिराः कोष्ठे द्वात्रिंशदेव तु, पञ्चाशज्जत्रुणश्चोर्ध्वम् अवेध्याः परिकीर्तिताः (सु. शा. ७/२१) — १६ + ३२ + ५० = ९८।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q13",
+   "prompt_hi": "एक शाखा में कुल सिराएँ और उनमें अवेध्य सिराएँ कितनी हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१०० सिराएँ, ४ अवेध्य"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१०० सिराएँ, १६ अवेध्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "१७५ सिराएँ, ४ अवेध्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "४० सिराएँ, १६ अवेध्य"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "चारों शाखाओं में ४०० सिराएँ हैं, अर्थात एक शाखा में १००; अवेध्य १६ चारों शाखाओं में हैं, अर्थात एक शाखा में ४ (सु. शा. ७/२०–२१)।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q14",
+   "prompt_hi": "'जालन्धरा' का सम्बन्ध किससे है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "कोष्ठ की एक सिरा से"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "शाखा की उस सिरा से जिस पर शस्त्र नहीं चलाना"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मूर्धा की उस अधिपति सिरा से जिसे सुश्रुत ने सूची में सबसे अन्त में गिनाया"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "नाभि की मूल सिरा से"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "जालन्धरा शाखा की अवेध्य सिरा है (सु. शा. ७/२२; अ. हृ. शा. ३/२१) — अवेध्य सूची में यह पहला नाम है जो परीक्षा में पूछा जाता है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q15",
+   "prompt_hi": "सिराओं के लिए सुश्रुत का 'बाग की जल-नाली' दृष्टान्त किस बात को स्पष्ट करता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सिराएँ केवल रक्त ढोती हैं और उनका कोई अन्य कार्य नहीं, इसीलिए नाली की उपमा"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सिराएँ शरीर में सबसे मोटी संरचना हैं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सिराएँ शरीर को सींचती हैं और आकुञ्चन-प्रसारण में सहायक हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सिराएँ केवल नाभि तक सीमित हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "आराम इव जलहारिणीभिः केदार इव च कुल्याभिः उपस्निह्यतेऽनुगृह्यते च आकुञ्चनप्रसारणादिभिः (सु. शा. ७/३) — सींचना और क्रिया में सहायता, दोनों।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q16",
+   "prompt_hi": "चरक ने सिराओं की संख्या कितनी बताई है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दो सौ"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "नौ सौ"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "एक सौ सात"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सात सौ"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "नव स्नायुशतानि, सप्त सिराशतानि, द्वे धमनीशते … (च. शा. ७/१४) — सात सौ सिरा; दो सौ धमनी और नौ सौ स्नायु उसी वाक्य की अन्य संख्याएँ हैं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q17",
+   "prompt_hi": "वाग्भट सिराओं के विभाजन के लिए कौन-सी उपमा देते हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पत्ते की रेखाओं का प्रतान"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पहिये की धुरी और अर, क्योंकि सिराएँ नाभि से चारों ओर फैलती हैं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "बाग की नाली"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "खेत की मेड़"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "स्थूल-मूलाः सु-सूक्ष्माग्राः पत्त्र-रेखा-प्रतान-वत् (अ. हृ. शा. ३/१९) — मोटे मूल और सूक्ष्म अग्र, पत्ते की रेखाओं जैसा प्रतान; धुरी-अर की उपमा सुश्रुत की है (सु. शा. ७/५)।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q18",
+   "prompt_hi": "सिरावेध का महत्त्व किस कारण से अवेध्य-सूची को 'सुरक्षा-सूची' बनाता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सिरावेध में शरीर की सभी सिराएँ एक साथ खोली जाती हैं, इसलिए सूची आवश्यक है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अवेध्य सिरा पर शस्त्र लगाने से वैकल्य या मृत्यु हो सकती है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सिरावेध केवल शिर पर होता है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अवेध्य सिराएँ शरीर में नहीं होतीं"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सिरावेध सुश्रुत का प्रमुख उपचार है (सु. शा. ८), और अवेध्य सिरा पर शस्त्र लगाने से वैकल्प या मृत्यु का भय कहा गया है (सु. शा. ७/१९); इसीलिए ९८ की सूची चिकित्सकीय सुरक्षा-सूची है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q19",
+   "prompt_hi": "आधुनिक रूप से सबसे सामान्य venepuncture स्थल कौन है, जो सिरावेध के निकटतम है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Femoral vein"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Internal jugular vein"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Median cubital vein"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Great saphenous vein at the ankle"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "Median cubital vein सबसे सामान्य venepuncture स्थल है; femoral और internal jugular स्थल अवेध्य क्षेत्रों (लोहिताक्ष, नीला-मन्या) के निकट पड़ते हैं — यह सहसंबंध है, एकरूपता नहीं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q20",
+   "prompt_hi": "यकृत् और प्लीहा में मूल होने वाली सिराओं का आधुनिक समरूप कौन-सी वाहिका है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Superior vena cava"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Pulmonary artery"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Great saphenous vein"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Hepatic portal vein"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "रक्तवहा सिराओं का मूल यकृत्-प्लीहा कहा गया है (सु. शा. ७/१४ के प्रसंग में); आधुनिक रूप से portal vein आँत और प्लीहा का रक्त यकृत् तक पहुँचाती है — सहसंबंध, शास्त्रीय वाक्य का समीकरण नहीं।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q21",
+   "prompt_hi": "भ्रूण में नाभि को सिराओं का मूल कहने का आधुनिक आधार क्या हो सकता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Umbilical vein placenta से भ्रूण तक रक्त लाती है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Umbilical artery केवल वयस्क में रहती है, भ्रूण में उसका कोई रूप नहीं होता"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "नाभि में कोई वाहिका नहीं होती"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Portal vein नाभि से निकलती है"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "Umbilical vein placenta से ऑक्सीजनयुक्त रक्त भ्रूण तक लाती है, जो सुश्रुत के नाभि-मूल कथन (सु. शा. ७/३) की आधुनिक प्रतिध्वनि है — इसे सहसंबंध कहकर रखें।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q22",
+   "prompt_hi": "'सिरा' शब्द का व्युत्पत्ति-अर्थ क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "√शी (सोना) से — स्थिर"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "√सृ (गति) से — बहने वाली"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "√सी (बाँधना) से — बँधी हुई"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "√स्वन् (ध्वनि) से — ध्वनि करने वाली"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "सिरा √सृ (गति, बहना) से है — बहने वाली वाहिका; यही कारण है कि सुश्रुत उन्हें सींचने वाली नालियों की उपमा देते हैं (सु. शा. ७/३)।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q23",
+   "prompt_hi": "एक छात्र लिखता है — 'मूल सिराएँ ४० हैं और प्रत्येक की ४० शाखाएँ, कुल १६००।' सही संशोधन क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मूल ४० और शाखाएँ ४०, कुल १६०० सही है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मूल १० हैं और शाखाएँ ७०, कुल ७००"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मूल ४० हैं, पर प्रत्येक दोष की शाखाएँ १७५, कुल ७००"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मूल सिराएँ ४० और प्रत्येक की १७५ शाखाएँ, इसलिए कुल १६०० नहीं, ७००० होगा"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "सुश्रुत की गणना में मूल सिराएँ ४० हैं और प्रत्येक दोष की शाखाएँ १७५; 175 × 4 = ७०० (सु. शा. ७/६) — ४० × १७५ करना गणना की सामान्य भूल है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q24",
+   "prompt_hi": "कोष्ठ में कुल सिराएँ और अवेध्य सिराएँ क्रमशः कितनी हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१३६ और १६"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१६४ और ३२"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "४०० और १६"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "१३६ और ३२"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "षट्त्रिंशच्च शतं कोष्ठे … कोष्ठे द्वात्रिंशदेव तु (सु. शा. ७/२०–२१) — कोष्ठ में १३६ सिराएँ, जिनमें ३२ अवेध्य; १६४ ऊर्ध्वजत्रु की संख्या है।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.sira-sharira.set-1.q25",
+   "prompt_hi": "ऊर्ध्वजत्रु क्षेत्र में सिराओं की संख्या और अवेध्य सिराएँ क्रमशः कितनी हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "१६४ और ५०"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "१३६ और ३२"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "१६४ और ३२"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "४०० और १६"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "चतुःषष्टं च मूर्धनि … पञ्चाशज्जत्रुणश्चोर्ध्वम् (सु. शा. ७/२०–२१) — सिर-ग्रीवा क्षेत्र में १६४ सिराएँ, जिनमें ५० अवेध्य।",
+   "refs": [
+    "note.rs.12-sira-sharira-sapta-shata-avedhya"
+   ],
+   "points": 1
+  }
+ ]
 }

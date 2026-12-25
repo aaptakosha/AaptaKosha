@@ -1,793 +1,861 @@
 {
-  "schema_version": 1,
-  "content_id": "rs.indriya-sharira.set-1",
-  "kind": "assessment",
-  "title_hi": "रचना शारीर — इन्द्रिय शारीर परीक्षा सेट 1 (Paper II इकाई 7; AaptaKosha editorial; draft)",
-  "subject_id": "AyUG-RS",
-  "mode": "chapter_revision",
-  "status": "draft",
-  "curriculum_refs": [
-    "AyUG-RS"
-  ],
-  "questions": [
+ "schema_version": 1,
+ "content_id": "rs.indriya-sharira.set-1",
+ "kind": "assessment",
+ "title_hi": "रचना शारीर — इन्द्रिय शारीर परीक्षा सेट 1 (Paper II इकाई 7; AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-RS",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "curriculum_refs": [
+  "AyUG-RS"
+ ],
+ "written": [
+  {
+   "heading": "Long answer — practice only",
+   "questions": [
     {
-      "question_id": "rs.indriya-sharira.set-1.q01",
-      "prompt_hi": "पञ्चपञ्चक में “पाँच” किस-किस समूह के लिए आता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "इन्द्रिय, द्रव्य, अधिष्ठान, अर्थ, बुद्धि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "इन्द्रिय, द्रव्य, अधिष्ठान और अर्थ — केवल चार समूह"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दोष, धातु, मल, स्रोतस् और आशय — अन्य पाँच समूह"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "इन्द्रिय, अधिष्ठान, अर्थ, बुद्धि और मन — मन सहित पाँच"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "पञ्चेन्द्रियाणि, पञ्चेन्द्रियद्रव्याणि, पञ्चेन्द्रियाधिष्ठानानि, पञ्चेन्द्रियार्थाः, पञ्चेन्द्रियबुद्धयः — च. सू. ८/८–१२।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q02",
-      "prompt_hi": "इन्द्रियबुद्धियाँ किनके सन्निकर्ष से उत्पन्न कही गई हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल इन्द्रिय और उसके अधिष्ठान-अंग के संयोग से"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "इन्द्रिय, इन्द्रियार्थ, सत्त्व और आत्मा के"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल मन और आत्मा के, बिना अर्थ के"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "पाँच भूतों के परस्पर संघर्ष से"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "ताः पुनरिन्द्रियेन्द्रियार्थसत्त्वात्मसन्निकर्षजाः — च. सू. ८/१२; वे क्षणिका, निश्चयात्मिकाश्च कही गई हैं।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q03",
-      "prompt_hi": "इन्द्रियबुद्धि का स्वरूप कौन-सा युग्म है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "क्षणिक और निश्चयात्मक"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "नित्य और संशयात्मक"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "दीर्घकालिक और अनुमानमात्र"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अनिश्चित और केवल स्मृति-रूप"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "क्षणिका, निश्चयात्मिकाश्च — च. सू. ८/१२।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q04",
-      "prompt_hi": "घ्राण इन्द्रिय में विशेषतः कौन-सा भूत होता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "वायु"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पृथ्वी"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "आकाश"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "जल"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "घ्राणे क्षितिः … विशेषेणोपपद्यते — च. सू. ८/१४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q05",
-      "prompt_hi": "“यद्यदात्मकमिन्द्रियं विशेषात्तत्तदात्मकमेवार्थमनुगृह्णाति” — इस नियम का आशय है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "जिस भूत से इन्द्रिय विशेष बनी है, उसी स्वभाव का अर्थ ग्रहण करती है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जो इन्द्रिय जिस अर्थ को चाहे, वही भूत उसमें स्वयं प्रधान हो जाता है, उसी क्रम से"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सभी इन्द्रियाँ सभी अर्थों को समान रूप से ग्रहण करती हैं"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "भूत-प्रधानता से अर्थ-ग्रहण का कोई संबंध नहीं है"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "तत्र यद्यदात्मकमिन्द्रियं विशेषात्तत्तदात्मकमेवार्थमनुगृह्णाति — च. सू. ८/१४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q06",
-      "prompt_hi": "इन्द्रियाँ पाँच भूतों के समुदाय से बनी होकर भी एक भूत को विशेष क्यों कहा गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "क्योंकि अन्य चार भूत इन्द्रियों में होते ही नहीं हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "क्योंकि इन्द्रियाँ अनुमान से जानी नहीं जा सकतीं"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "क्योंकि अधिष्ठान ही इन्द्रिय का एकमात्र द्रव्य है"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "एक भूत विशेषतः होता है, शेष समुदाय में रहते हैं"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "पञ्चमहाभूतविकारसमुदायात्मकानामपि सतामिन्द्रियाणां तेजश्चक्षुषि … विशेषेणोपपद्यते — च. सू. ८/१४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q07",
-      "prompt_hi": "रसनेन्द्रिय का प्रधान द्रव्य कौन-सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "तेज"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "पृथ्वी"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "वायु"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "आपो रसने … विशेषेणोपपद्यते — च. सू. ८/१४ (अंश); रस अर्थ से इसका संबंध note की सारणी में है।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q08",
-      "prompt_hi": "स्पर्शनेन्द्रिय का प्रधान द्रव्य कौन-सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "आकाश"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "तेज"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "पृथ्वी"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "वायु"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "स्पर्शनेऽनिलो विशेषेणोपपद्यते — च. सू. ८/१४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q09",
-      "prompt_hi": "पायु और उपस्थ किस वर्ग में गिने गए हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "बुद्धीन्द्रिय"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कर्मेन्द्रिय"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "इन्द्रियद्रव्य"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "इन्द्रियाधिष्ठान"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "पञ्च कर्मेन्द्रियाणि; तद्यथा- हस्तौ, पादौ, पायुः, उपस्थः, जिह्वा चेति — च. शा. ७/७।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q10",
-      "prompt_hi": "चरक शारीर में बुद्धीन्द्रिय किस नाम से सूचीबद्ध हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "चक्षु, श्रोत्र, घ्राण, रसन, त्वक्"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "हस्त, पाद, पायु, उपस्थ, जिह्वा"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्पर्शन, रसन, घ्राण, दर्शन, श्रोत्र"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "शब्द, स्पर्श, रूप, रस, गन्ध"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "पञ्च बुद्धीन्द्रियाणि; तद्यथा- स्पर्शनं, रसनं, घ्राणं, दर्शनं, श्रोत्रमिति — च. शा. ७/७।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q11",
-      "prompt_hi": "चरक के अनुसार चेतना का एकमात्र अधिष्ठान कौन है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मस्तिष्क"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "हृदय"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "नाभि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मूर्धा"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "हृदयं चेतनाधिष्ठानमेकम् — च. शा. ७/८।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q12",
-      "prompt_hi": "मन को “सत्त्व” के साथ कौन-सा दूसरा नाम भी बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "चेतस्"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अहंकार"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "बुद्धि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "चित्त-वृत्ति"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "अतीन्द्रियं पुनर्मनः सत्त्वसञ्ज्ञकं, ‘चेतः’ इत्याहुरेके — च. सू. ८/४।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q13",
-      "prompt_hi": "इन्द्रियों की चेष्टा का कारण किसे कहा गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल आत्मा को"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल अधिष्ठान को"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मन"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल इन्द्रियार्थ को"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "तदर्थात्मसम्पदायत्तचेष्टं चेष्टाप्रत्ययभूतमिन्द्रियाणाम् — च. सू. ८/४।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q14",
-      "prompt_hi": "इन्द्रियाँ अर्थ-ग्रहण में कब समर्थ होती हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मन को आगे रखकर"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल अधिष्ठान स्वस्थ हो तो"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "केवल बुद्धि निश्चय करे तो"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "केवल आत्मा अकेले चाहे तो"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "मनःपुरःसराणीन्द्रियाण्यर्थग्रहणसमर्थानि भवन्ति — च. सू. ८/७।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q15",
-      "prompt_hi": "सुश्रुत शारीर ४/३ में “प्राण” कहे गए समूह में कौन-सा युग्म सम्मिलित है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "मांस-सिरा-स्नायु के साथ अस्थि और सन्धि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "आकाश-वायु-तेज के साथ जल और पृथ्वी"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "सत्त्व-रज-तम के साथ पञ्चेन्द्रिय और भूतात्मा"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "हस्त-पाद-पायु के साथ उपस्थ और जिह्वा"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "अग्निः सोमो वायुः सत्त्वं रजस्तमः पञ्चेन्द्रियाणि भूतात्मेति प्राणाः — सु. शा. ४/३।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q16",
-      "prompt_hi": "वाग्भट के अनुसार आकाश से देह में क्या-क्या उत्पन्न बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "स्पर्श, त्वचा और उच्छ्वास"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "दृष्टि, रूप और पाचन"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "जिह्वा, रस और क्लेद"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "छिद्र, श्रोत्र, शब्द और विविक्तता"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "तत्र खात् खानि देहे ऽस्मिन् श्रोत्रं शब्दो विविक्त-ता — अ. हृ. शा. ३/३ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q17",
-      "prompt_hi": "वाग्भट के अनुसार वायु से क्या-क्या उत्पन्न बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "छिद्र, श्रोत्र और शब्द"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "घ्राण, गन्ध और अस्थि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्पर्श, त्वक् और उच्छ्वास"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "जिह्वा, रस और क्लेद"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "वातात् स्पर्श-त्वग्-उच्छ्वासा — अ. हृ. शा. ३/३–४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q18",
-      "prompt_hi": "वाग्भट के अनुसार अग्नि से क्या-क्या उत्पन्न बताया गया है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "दृक्, रूप और पक्ति"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "घ्राण, गन्ध और अस्थि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्पर्श, त्वक् और उच्छ्वास"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "छिद्र, श्रोत्र और विविक्तता"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "वह्नेर् दृग्-रूप-पक्तयः — अ. हृ. शा. ३/३–४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q19",
-      "prompt_hi": "वाग्भट के अनुसार जल और पृथ्वी से उत्पन्न समूहों का सही मेल है —",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "जल से घ्राण-गन्ध-अस्थि; पृथ्वी से जिह्वा-रस-क्लेद"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जल से स्पर्श-त्वक्-उच्छ्वास; पृथ्वी से दृक्-रूप-पक्ति"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "जल से छिद्र-श्रोत्र-शब्द; पृथ्वी से विविक्तता-खानि"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "जल से जिह्वा-रस-क्लेद; पृथ्वी से घ्राण-गन्ध-अस्थि"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "आप्या जिह्वा-रस-क्लेदा घ्राण-गन्धास्थि पार्थिवम् — अ. हृ. शा. ३/४ (अंश)।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q20",
-      "prompt_hi": "आधुनिक प्रसंग में नेत्र की तीन आवरण-परतें किस क्रम में हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल तन्तुमय और तंत्रिका-परत"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "श्लैष्मिक, सीरमी और त्वचीय परत"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "तन्तुमय, संवहनी और तंत्रिका-परत"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अस्थि, मांस और स्नायु परत"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "note के आधुनिक प्रसंग में eye की three coats — fibrous (sclera, cornea), vascular (choroid, ciliary body, iris), nervous (retina) बताई गई हैं।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q21",
-      "prompt_hi": "आधुनिक प्रसंग में जिह्वा के अग्रिम दो-तिहाई भाग का स्वाद किससे जाता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "रसना-तंत्रिका (IX) से"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "रसना-तंत्रिका (IX) से, जो पश्च तिहाई से अग्र भाग तक जाती है"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "त्रिधारा तंत्रिका (V) से"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मुख-तंत्रिका की कॉर्डा टिम्पैनि शाखा (VII) से"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "note में anterior ⅔ via chorda tympani (CN VII) और posterior ⅓ via CN IX दिया है; मोटर आपूर्ति CN XII है।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q22",
-      "prompt_hi": "स्पर्श, कंपन-दाब, खिंचाव और दाब-भेद के लिए त्वचा में बताए गए ग्राही-युग्म कौन से हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "कोर्टी-अंग, वेस्टीबुल और अर्धवृत्ताकार नाल"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "माइस्नर, पैसिनियन, रफ़िनी और मर्केल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "रॉड, कोन और मैकुला"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "स्वाद-कलिकाएँ और घ्राण-अभितैल"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "note में Meissner (touch), Pacinian (vibration/pressure), Ruffini (stretch), Merkel (pressure) दिए हैं; शास्त्रीय स्पर्शन-प्रसंग च. सू. ८/१४ में है।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q23",
-      "prompt_hi": "आधुनिक प्रसंग में वाणी और जिह्वा-चेष्टा से जुड़ा क्षेत्र-युग्म कौन-सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "I घ्राण-पथ; अनकस"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "VIII श्रवण-पथ; 41–42"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "XII मोटर आपूर्ति; Broca 44–45"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "II दृक्-पथ; क्षेत्र 17"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "note में motor supply CN XII (जिह्वा as कर्मेन्द्रिय of speech) और Broca area 44, 45 दिए हैं; कर्मेन्द्रिय-सूची च. शा. ७/७ में है।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "rs.indriya-sharira.set-1.q24",
-      "prompt_hi": "आधुनिक प्रसंग में आंतरिक कर्ण में श्रवण और संतुलन के भाग कौन से हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "केवल कॉक्लिया — दोनों कार्य"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केवल अर्धवृत्ताकार नालें — दोनों कार्य"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "टिम्पैनिक झिल्ली और यूस्टेकियन नली — दोनों कार्य"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "कॉक्लिया — श्रवण; वेस्टीबुल और अर्धवृत्ताकार नालें — संतुलन"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "note में internal ear — cochlea for hearing, vestibule and semicircular canals for balance दिया है; श्रोत्र-प्रसंग च. सू. ८/१४ में है।",
-      "refs": [
-        "note.rs.16-indriya-sharira-pancha-panchaka"
-      ],
-      "points": 1
+     "question_id": "rs.indriya-sharira.set-1.w01",
+     "kind": "laq",
+     "prompt_hi": "इन्द्रिय शारीर का वर्णन कीजिए — पञ्चपञ्चक, इन्द्रियों का भूत-विभाजन, ज्ञानेन्द्रिय-कर्मेन्द्रिय तथा मन का स्थान।",
+     "answer_points": "पञ्चपञ्चक की पाँच पंक्तियाँ · बुद्धि का स्वरूप · भूत-युग्म पाँच · प्रधान भूत का नियम · ज्ञानेन्द्रिय-कर्मेन्द्रिय · चेतनाधिष्ठान हृदय · मन अतीन्द्रिय · स्रोत",
+     "explanation_hi": "(१) पञ्चपञ्चक — पाँच इन्द्रिय, पाँच द्रव्य, पाँच अधिष्ठान, पाँच अर्थ और पाँच बुद्धि (च. सू. ८/८–१२), साथ में बुद्धि का क्षणिक और निश्चयात्मक होना तथा चार सन्निकर्षों से उत्पत्ति। (२) भूत-विभाजन — प्रत्येक इन्द्रिय पाँचों भूतों से बनी है पर एक प्रधान है: चक्षु-तेज, श्रोत्र-आकाश, घ्राण-पृथ्वी, रसन-जल, स्पर्शन-वायु; और जिस भूत से इन्द्रिय प्रधान है वह उसी स्वभाव का अर्थ ग्रहण करती है (च. सू. ८/१४)। (३) ज्ञानेन्द्रिय पाँच और कर्मेन्द्रिय पाँच (हस्त, पाद, पायु, उपस्थ, जिह्वा), चेतनाधिष्ठान हृदय एक (च. शा. ७/७–८)। (४) मन अतीन्द्रिय है और इन्द्रियों का नियंता (च. सू. ८/४)।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
     }
-  ],
-  "written": [
+   ]
+  },
+  {
+   "heading": "Short answer (short notes)",
+   "questions": [
     {
-      "heading": "Long answer — practice only",
-      "questions": [
-        {
-          "question_id": "rs.indriya-sharira.set-1.w01",
-          "kind": "laq",
-          "prompt_hi": "Describe इन्द्रिय शारीर with पञ्चपञ्चक and correlate with the anatomy of the special sense organs.",
-          "explanation_hi": "**पञ्चपञ्चक** (च. सू. ८/३–१२) — पाँच **इन्द्रिय** (चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन), पाँच **इन्द्रियद्रव्य** (ख, वायु, ज्योति, आप, भू), पाँच **अधिष्ठान** (अक्षिणी, कर्ण, नासिके, जिह्वा, त्वक्), पाँच **अर्थ** (शब्द, स्पर्श, रूप, रस, गन्ध) और पाँच **बुद्धि** (चक्षुर्बुद्धि आदि, जो इन्द्रिय-अर्थ-सत्त्व-आत्मा के सन्निकर्ष से उत्पन्न, क्षणिक और निश्चयात्मक होती हैं)। प्रधान भूत (च. सू. ८/१४) — चक्षु में **तेज**, श्रोत्र में **आकाश**, घ्राण में **पृथ्वी**, रसन में **जल** और स्पर्शन में **वायु**; इसीलिए यद्यदात्मक इन्द्रिय है, वह उसी आत्मक अर्थ को ग्रहण करती है। **आधुनिक सहसंबंध** — नेत्र की तीन पर्तें (तंतुमय श्वेतपटल-कॉर्निया, वाहिका रक्तपटल-सिलियरी-आइरिस, तंत्रिका रेटिना) और दृष्टि-तंत्रिका (CN II) से दृश्य वल्कल तक; कान के बाहरी, मध्य (कर्णपटह, तीन अस्थिकाएँ) और आंतरिक भाग (कर्णावर्त तथा संतुलन-अंग) और CN VIII; नासा में घ्राण-उपकला और CN I; जिह्वा में रस-कलिकाएँ, अग्र दो-तिहाई में CN VII, पश्च तिहाई में CN IX, और ग्रसनी-भाग में CN X। ये सब तुलना हैं, एकरूपता नहीं।"
-        }
-      ]
+     "question_id": "rs.indriya-sharira.set-1.w02",
+     "kind": "saq",
+     "prompt_hi": "पञ्चपञ्चक (च. सू. ८)",
+     "answer_points": "पाँच पंक्तियाँ नाम सहित · सदस्य · बुद्धि की उत्पत्ति व स्वरूप",
+     "explanation_hi": "पञ्चपञ्चक में पाँच पंक्तियाँ हैं — पाँच इन्द्रिय (चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन), पाँच इन्द्रियद्रव्य (ख, वायु, ज्योति, आप, भू), पाँच अधिष्ठान (अक्षि, कर्ण, नासिका, जिह्वा, त्वक्), पाँच अर्थ (शब्द, स्पर्श, रूप, रस, गन्ध) और पाँच बुद्धि (चक्षुर्बुद्धि आदि)। बुद्धि इन्द्रिय, अर्थ, सत्त्व और आत्मा के सन्निकर्ष से उत्पन्न होती है, क्षणिक और निश्चयात्मिका होती है (च. सू. ८/८–१२)।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
     },
     {
-      "heading": "Short answer (short notes)",
-      "questions": [
-        {
-          "question_id": "rs.indriya-sharira.set-1.w02",
-          "kind": "saq",
-          "prompt_hi": "मन का इन्द्रियों से सम्बन्ध",
-          "explanation_hi": "मन **अतीन्द्रिय** है — अतीन्द्रियं पुनर्मनः सत्त्वसञ्ज्ञकं, जिसे कोई 'चेतः' कहते हैं; उसकी चेष्टा अर्थ और आत्मा की सम्पदा पर आधृत है और वह इन्द्रियों की चेष्टा का प्रत्ययभूत है (च. सू. ८/४)। सम्बन्ध यह है — **मनःपुरःसराणीन्द्रियाण्यर्थग्रहणसमर्थानि भवन्ति** (च. सू. ८/७), अर्थात इन्द्रियाँ मन को आगे रखकर ही अर्थ ग्रहण करने में समर्थ होती हैं। इसीलिए बुद्धि इन्द्रिय, अर्थ, सत्त्व और आत्मा के सन्निकर्ष से बनती है, और चरक शारीर में हृदय चेतना का एकमात्र अधिष्ठान कहा गया है — अर्थात इन्द्रिय-मन-आत्मा की श्रृंखला हृदय पर आकर ठहरती है।"
-        }
-      ]
+     "question_id": "rs.indriya-sharira.set-1.w03",
+     "kind": "saq",
+     "prompt_hi": "इन्द्रियों का भूत-विभाजन",
+     "answer_points": "पाँच भूतों का समुदाय · अनुमानगम्य · पाँच युग्म · प्रधान भूत का नियम",
+     "explanation_hi": "सब इन्द्रियाँ पाँच महाभूतों के समुदाय से बनी हैं और अनुमान से जानी जाती हैं, फिर भी प्रत्येक में एक भूत प्रधान है — चक्षु में तेज, श्रोत्र में आकाश, घ्राण में पृथ्वी, रसन में जल और स्पर्शन में वायु। नियम यह है कि जिस भूत से इन्द्रिय विशेष रूप से बनी है, वह उसी स्वभाव के अर्थ को ग्रहण करती है (च. सू. ८/१४)।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
     },
     {
-      "heading": "Viva",
-      "questions": [
-        {
-          "question_id": "rs.indriya-sharira.set-1.w03",
-          "kind": "viva",
-          "prompt_hi": "Which भूत predominates in घ्राणेन्द्रिय?",
-          "explanation_hi": "**पृथ्वी** — घ्राणेन्द्रिय में पृथ्वी भूत विशेष रूप से उपपद्य होता है और उसका अर्थ गन्ध है (च. सू. ८/१४)। साथ याद रखें — चक्षु में तेज, श्रोत्र में आकाश, रसन में जल और स्पर्शन में वायु; घ्राण को वायु से जोड़ना सामान्य भूल है।"
-        },
-        {
-          "question_id": "rs.indriya-sharira.set-1.w04",
-          "kind": "viva",
-          "prompt_hi": "Name the कर्मेन्द्रिय.",
-          "explanation_hi": "**पाँच कर्मेन्द्रिय** — हस्त, पाद, पायु, उपस्थ और **जिह्वा** (च. शा. ७/७)। ध्यान रखें कि चरक की सूची में वाक् के स्थान पर जिह्वा आती है, इसलिए जिह्वा दोनों सूचियों में है — रसन का अधिष्ठान भी और कर्मेन्द्रिय भी।"
-        },
-        {
-          "question_id": "rs.indriya-sharira.set-1.w05",
-          "kind": "viva",
-          "prompt_hi": "Seat of चेतना per चरक?",
-          "explanation_hi": "**हृदय** — हृदयं चेतनाधिष्ठानमेकम् (च. शा. ७/८)। अर्थात चरक के अनुसार चेतना का एकमात्र अधिष्ठान हृदय है, और इन्द्रिय-मन-आत्मा की श्रृंखला वहीं आकर पूरी होती है; आधुनिक शरीरविज्ञान में बोध वल्कल में होता है, इसलिए दोनों मॉडल अलग रखकर पढ़ाए जाते हैं।"
-        },
-        {
-          "question_id": "rs.indriya-sharira.set-1.w06",
-          "kind": "viva",
-          "prompt_hi": "Which cranial nerves carry taste?",
-          "explanation_hi": "**रस-ग्रहण की तंत्रिकाएँ** — जिह्वा के अग्र दो-तिहाई से **कॉर्डा टिम्पैनी (CN VII)**, पश्च एक-तिहाई से **ग्लोसोफ़ैरिंजियल (CN IX)** और एपिग्लॉटिक क्षेत्र से **वेगस (CN X)**। जिह्वा की गति **हायपोग्लॉसल (CN XII)** से होती है, जो चरक के कर्मेन्द्रिय-वर्णन (वाक् के रूप में जिह्वा) से तुलनीय है।"
-        },
-        {
-          "question_id": "rs.indriya-sharira.set-1.w07",
-          "kind": "viva",
-          "prompt_hi": "What are the three coats of the eyeball?",
-          "explanation_hi": "**नेत्र की तीन पर्तें** — **तंतुमय** (श्वेतपटल और कॉर्निया), **वाहिका** (रक्तपटल, सिलियरी देह और आइरिस) और **तंत्रिका** (रेटिना, जिसमें रॉड, कोन, मैकुला और दृष्टि-बिंब हैं)। इसके अतिरिक्त लेंस, जलीय और काचाभ द्रव होते हैं, और दृष्टि-तंत्रिका (CN II) से संकेत दृश्य वल्कल तक पहुँचता है।"
-        }
-      ]
+     "question_id": "rs.indriya-sharira.set-1.w04",
+     "kind": "saq",
+     "prompt_hi": "ज्ञानेन्द्रिय, कर्मेन्द्रिय और चेतनाधिष्ठान",
+     "answer_points": "पाँच बुद्धीन्द्रिय · पाँच कर्मेन्द्रिय · हृदय एक चेतनाधिष्ठान · जिह्वा का दोहरा स्थान",
+     "explanation_hi": "चरक शारीर में पाँच बुद्धीन्द्रिय (स्पर्शन, रसन, घ्राण, दर्शन, श्रोत्र), पाँच कर्मेन्द्रिय (हस्त, पाद, पायु, उपस्थ, जिह्वा) और हृदय को एकमात्र चेतनाधिष्ठान बताया गया है (च. शा. ७/७–८)। जिह्वा दोनों सूचियों में आती है — रसन के रूप में ज्ञानेन्द्रिय और वाक् के रूप में कर्मेन्द्रिय।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "heading": "Viva",
+   "questions": [
+    {
+     "question_id": "rs.indriya-sharira.set-1.w05",
+     "kind": "viva",
+     "prompt_hi": "पञ्चपञ्चक क्या है?",
+     "answer_points": "पाँच पंक्तियाँ · पाँच-पाँच · स्रोत",
+     "explanation_hi": "इन्द्रिय, इन्द्रियद्रव्य, इन्द्रियाधिष्ठान, इन्द्रियार्थ और इन्द्रियबुद्धि — पाँच-पाँच का समूह (च. सू. ८/८–१२)।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
+    },
+    {
+     "question_id": "rs.indriya-sharira.set-1.w06",
+     "kind": "viva",
+     "prompt_hi": "चक्षु और श्रोत्र किन भूतों से प्रधान हैं?",
+     "answer_points": "तेज · आकाश · शेष तीन",
+     "explanation_hi": "चक्षु तेज से और श्रोत्र आकाश से (च. सू. ८/१४); घ्राण पृथ्वी, रसन जल और स्पर्शन वायु से प्रधान है।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
+    },
+    {
+     "question_id": "rs.indriya-sharira.set-1.w07",
+     "kind": "viva",
+     "prompt_hi": "मन इन्द्रिय है या नहीं?",
+     "answer_points": "अतीन्द्रिय · नियंता · बुद्धि में भूमिका",
+     "explanation_hi": "चरक में मन अतीन्द्रिय है (च. सू. ८/४) — वह इन्द्रिय नहीं, इन्द्रियों का नियंता है; इन्द्रियबुद्धि उसके सन्निकर्ष से निश्चयात्मिका बनती है (८/१२)।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
+    },
+    {
+     "question_id": "rs.indriya-sharira.set-1.w08",
+     "kind": "viva",
+     "prompt_hi": "ज्ञानेन्द्रिय और कर्मेन्द्रिय की सूची सुनाइए।",
+     "answer_points": "पाँच + पाँच · जिह्वा का दोहरा स्थान",
+     "explanation_hi": "ज्ञानेन्द्रिय — स्पर्शन, रसन, घ्राण, दर्शन, श्रोत्र; कर्मेन्द्रिय — हस्त, पाद, पायु, उपस्थ, जिह्वा (च. शा. ७/७)।",
+     "refs": [
+      "note.rs.16-indriya-sharira-pancha-panchaka"
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "rs.indriya-sharira.set-1.q01",
+   "prompt_hi": "चरक का पञ्चपञ्चक किन पाँच पंक्तियों से बनता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "इन्द्रिय, इन्द्रियद्रव्य, अधिष्ठान, अर्थ, बुद्धि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "इन्द्रिय, मन, बुद्धि, आत्मा और शरीर — ये पाँच अध्यात्म द्रव्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दोष, धातु, मल, अग्नि, ओज"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "ज्ञानेन्द्रिय, कर्मेन्द्रिय, मन, हृदय, प्राण"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "पञ्चेन्द्रियाणि, पञ्चेन्द्रियद्रव्याणि, पञ्चेन्द्रियाधिष्ठानानि, पञ्चेन्द्रियार्थाः, पञ्चेन्द्रियबुद्धयः — यही पञ्चपञ्चक है (च. सू. ८/८–१२)।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q02",
+   "prompt_hi": "चरक का नियम है — जिस भूत से इन्द्रिय प्रधान है, वह उसी स्वभाव का अर्थ ग्रहण करती है। इस नियम से श्रोत्र का अर्थ क्या होगा?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "शब्द, क्योंकि श्रोत्र में आकाश प्रधान है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "रूप, क्योंकि श्रोत्र भी तेज से बनी है और रूप ग्रहण करती है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्पर्श, क्योंकि शब्द स्पर्श के बिना नहीं आता"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "गन्ध, क्योंकि आकाश सर्वव्यापी है और सब अर्थ ग्रहण करता है"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "यद्यदात्मकमिन्द्रियं विशेषात्तत्तदात्मकमेवार्थमनुगृह्णाति (च. सू. ८/१४) और खं श्रोत्रे — श्रोत्र आकाश-प्रधान है, इसलिए उसका अर्थ शब्द है; चक्षु तेज-प्रधान होने से रूप ग्रहण करती है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q03",
+   "prompt_hi": "श्रोत्र इन्द्रिय का प्रधान भूत कौन है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "वायु"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "तेज"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "आकाश"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "जल"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "खं श्रोत्रे (च. सू. ८/१४) — श्रोत्र में आकाश प्रधान है, और उसका अर्थ शब्द है; वायु स्पर्शन का और जल रसन का प्रधान भूत है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q04",
+   "prompt_hi": "इन्द्रिय और उसके प्रधान भूत का कौन-सा युग्म चरक के वर्णन से मेल नहीं खाता?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "चक्षु — तेज"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "श्रोत्र — आकाश"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "घ्राण — पृथ्वी"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रसन — वायु"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "तेजश्चक्षुषि, खं श्रोत्रे, घ्राणे क्षितिः, आपो रसने, स्पर्शनेऽनिलः (च. सू. ८/१४) — रसन का भूत जल है, वायु नहीं; वायु स्पर्शन का प्रधान भूत है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q05",
+   "prompt_hi": "पाँच इन्द्रियद्रव्य कौन-से हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "ख, वायु, ज्योति, आप, भू"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "रस, रक्त, मांस, मेद, अस्थि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "त्वक्, जिह्वा, नासिका, अक्षि, कर्ण"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "शब्द, स्पर्श, रूप, रस, गन्ध"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "पञ्चेन्द्रियद्रव्याणि — खं वायुर्ज्योतिरापो भूरिति (च. सू. ८/९) — यानी पाँच महाभूत; त्वक् आदि अधिष्ठान हैं और शब्दादि अर्थ।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q06",
+   "prompt_hi": "पाँच इन्द्रियाधिष्ठान कौन-से हैं?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "हस्त, पाद, पायु, उपस्थ, जिह्वा"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अक्षि, कर्ण, नासिका, जिह्वा, त्वक्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मन, बुद्धि, चित्त, अहंकार, आत्मा"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "पञ्चेन्द्रियाधिष्ठानानि — अक्षिणी कर्णौ नासिके जिह्वा त्वक् च (च. सू. ८/१०); हस्त-पाद-पायु-उपस्थ-जिह्वा कर्मेन्द्रिय हैं (च. शा. ७/७)।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q07",
+   "prompt_hi": "जिह्वा कर्मेन्द्रियों में क्यों गिनी गई है, जबकि रसन ज्ञानेन्द्रिय है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "क्योंकि वाणी उसका कर्म है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "क्योंकि वह स्पर्श और रस दोनों ग्रहण करती है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "क्योंकि वह प्राण का आश्रय मानी गई है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "क्योंकि वह अन्न ग्रहण और निगलती है"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "पञ्च कर्मेन्द्रियाणि — हस्तौ पादौ पायुः उपस्थः जिह्वा च (च. शा. ७/७); जिह्वा का कर्म वाणी है, इसीलिए वह कर्मेन्द्रिय है, और रसन के रूप में वही बुद्धीन्द्रिय भी है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q08",
+   "prompt_hi": "जिह्वा को चरक ने किस वर्ग में गिना है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल ज्ञानेन्द्रिय में, क्योंकि रसन के रूप में वह रस ग्रहण करती है और उसका कोई कर्म नहीं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल कर्मेन्द्रिय में"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "किसी में नहीं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों में — रसन के रूप में ज्ञानेन्द्रिय और वाक् के रूप में कर्मेन्द्रिय"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "रसनं बुद्धीन्द्रियों में और जिह्वा कर्मेन्द्रियों में गिनी गई है (च. शा. ७/७), इसलिए जिह्वा दोनों सूचियों में आती है — यही इस इकाई का पसंदीदा प्रश्न है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q09",
+   "prompt_hi": "चरक हृदय को एकमात्र चेतनाधिष्ठान मानते हैं। इसका सीधा परिणाम क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मूर्धा को स्वतंत्र चेतना-केंद्र नहीं माना गया"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "चेतना शरीर के हर अङ्ग में बराबर फैली हुई है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "चेतना का कोई अधिष्ठान नहीं बताया गया"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "चेतना पाँचों ज्ञानेन्द्रियों में स्थित मानी गई है"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "हृदयं चेतनाधिष्ठानमेकम् (च. शा. ७/८) — चेतना का एक ही अधिष्ठान है, इसलिए मूर्धा को स्वतंत्र चेतना-केंद्र नहीं बनाया गया; यह चरक का वर्णन है, आधुनिक तंत्रिका-विज्ञान का नहीं।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q10",
+   "prompt_hi": "मन का शास्त्रीय स्वरूप क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "छठी ज्ञानेन्द्रिय, जो पाँचों से परे है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अतीन्द्रिय — इन्द्रियों से परे"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कर्मेन्द्रिय"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "चेतनाधिष्ठान"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "चरक मन को अतीन्द्रिय कहते हैं (च. सू. ८/४); वह इन्द्रिय नहीं, इन्द्रियों का नियंता है, और इन्द्रियबुद्धि उसके संपर्क से निश्चयात्मिका होती है (८/१२)।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q11",
+   "prompt_hi": "इन्द्रियबुद्धि की उत्पत्ति किस सन्निकर्ष से बताई गई है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल इन्द्रिय और अर्थ के संपर्क से, मन की आवश्यकता नहीं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल मन और बुद्धि के संपर्क से"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "इन्द्रिय, इन्द्रियार्थ, सत्त्व और आत्मा के संपर्क से"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल आत्मा और हृदय के संपर्क से"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "ताः पुनरिन्द्रियेन्द्रियार्थसत्त्वात्मसन्निकर्षजाः (च. सू. ८/१२) — चारों के संपर्क से बुद्धि उत्पन्न होती है, और वह क्षणिक तथा निश्चयात्मिका होती है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q12",
+   "prompt_hi": "'यद्यदात्मकमिन्द्रियं विशेषात्तत्तदात्मकमेवार्थमनुगृह्णाति' का अर्थ क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "इन्द्रिय सब अर्थ एक साथ ग्रहण करती है और भूत का कोई संबंध नहीं रहता, यही सिद्धांत है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "इन्द्रिय केवल मन से ज्ञान पाती है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "इन्द्रिय पाँचों भूतों से बनी ही नहीं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "जिस भूत से इन्द्रिय प्रधान है, वह उसी स्वभाव का अर्थ ग्रहण करती है"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "च. सू. ८/१४ का यह वाक्य पूरी इकाई का तर्क है — चक्षु तेज से प्रधान होने के कारण रूप ग्रहण करती है, गन्ध नहीं; इसीलिए इन्द्रिय-द्रव्य-अर्थ का युग्म बनता है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q13",
+   "prompt_hi": "इन्द्रियाँ ज्ञेय कैसे होती हैं, चरक के अनुसार?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अनुमान से"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "प्रत्यक्ष से"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "आगम से"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उपमान से"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "तत्रानुमानगम्यानां पञ्चमहाभूतविकारसमुदायात्मकानामपि सतामिन्द्रियाणाम् (च. सू. ८/१४) — इन्द्रियाँ अनुमान से जानी जाती हैं, प्रत्यक्ष से नहीं।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q14",
+   "prompt_hi": "प्रत्येक इन्द्रिय किन भूतों से बनी होती है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल अपने प्रधान भूत से, शेष भूत उसमें नहीं हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पाँचों महाभूतों से, पर एक प्रधान रूप से"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल दो भूतों से"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल सूक्ष्म भूत से"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "पञ्चमहाभूतविकारसमुदायात्मकानामपि सतामिन्द्रियाणां … विशेषेणोपपद्यते (च. सू. ८/१४) — सब इन्द्रियाँ पाँचों भूतों के समुदाय से बनी हैं, किन्तु एक भूत विशेष रूप से प्रधान रहता है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q15",
+   "prompt_hi": "बुद्धीन्द्रिय और ज्ञानेन्द्रिय का संबंध क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "बुद्धीन्द्रिय कर्म करती हैं और ज्ञानेन्द्रिय ज्ञान देती हैं, इसलिए दोनों वर्ग भिन्न हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "बुद्धीन्द्रिय केवल मन है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "चरक शारीर में एक ही वर्ग के दो नाम हैं — स्पर्शन, रसन, घ्राण, दर्शन, श्रोत्र"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोनों अलग-अलग पाँच-पाँच इन्द्रियाँ हैं"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "पञ्च बुद्धीन्द्रियाणि — स्पर्शनं, रसनं, घ्राणं, दर्शनं, श्रोत्रम् (च. शा. ७/७); यही सूची ज्ञानेन्द्रिय कहलाती है, और कर्मेन्द्रिय उससे भिन्न पाँच हैं।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q16",
+   "prompt_hi": "एक रोगी की आँख स्वस्थ है, मन भी ठीक है, फिर भी वह रूप नहीं पहचानता। पञ्चपञ्चक की दृष्टि से कौन-सा पक्ष सबसे पहले जाँचना चाहिए?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल अधिष्ठान की संरचना, क्योंकि आँख स्वस्थ है और मन ठीक है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल कर्मेन्द्रिय की शक्ति"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल शरीर का प्रमाण"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "इन्द्रिय, अर्थ, मन और आत्मा का सन्निकर्ष बना है या नहीं"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "बुद्धि इन्द्रिय-अर्थ-सत्त्व-आत्मा के सन्निकर्ष से बनती है (च. सू. ८/१२), इसलिए अधिष्ठान ठीक होने पर भी सन्निकर्ष या मन का सहयोग जाँचना चाहिए — यह शास्त्रीय तर्क है, निदान नहीं।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q17",
+   "prompt_hi": "आधुनिक सहसंबंध में चक्षु के 'तेज' होने का सबसे निकट आधार क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "प्रकाश-ग्राही दृष्टिपटल (retina) और दृष्टि-पथ"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल नेत्रगोलक की पेशियाँ, जो आँख को चारों ओर घुमाती हैं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल कॉर्निया की पारदर्शिता"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवल अश्रु-ग्रंथि"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "चक्षु = तेज का सहसंबंध प्रकाश-ग्राही retina और visual pathway से जोड़ा जाता है (आधुनिक सहसंबंध, एकरूपता नहीं); शेष विकल्प सहायक संरचनाएँ हैं, मुख्य आधार नहीं।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q18",
+   "prompt_hi": "रसन इन्द्रिय के आधुनिक सहसंबंध में जिह्वा के अग्र दो-तिहाई का स्वाद-वाहक तंत्रिका कौन है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "Glossopharyngeal"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "Chorda tympani"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "Vagus"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "Hypoglossal"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "जिह्वा के अग्र दो-तिहाई का स्वाद chorda tympani (facial का शाखा) और पिछले एक-तिहाई का glossopharyngeal से जाता है — यह रसन के शारीरिक पक्ष का आधुनिक सहसंबंध है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q19",
+   "prompt_hi": "चरक के अनुसार इन्द्रियों का नियंत्रण कौन करता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "बुद्धि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "आत्मा सीधे"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मन"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "हृदय"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "मन अतीन्द्रिय है और इन्द्रियाँ उसी के नेतृत्व में अर्थ ग्रहण करती हैं (च. सू. ८/४, ७); बुद्धि मन के संपर्क से बनी निश्चयात्मक ज्ञान-वृत्ति है (८/१२)।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q20",
+   "prompt_hi": "अधिष्ठान और इन्द्रिय में सही भेद क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दोनों एक ही हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अधिष्ठान क्षमता है, इन्द्रिय स्थान"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "इन्द्रिय केवल कर्मेन्द्रियों के लिए प्रयुक्त होता है"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अधिष्ठान शरीर में स्थान है, इन्द्रिय ग्रहण-क्षमता है"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "अक्षिणी, कर्णौ, नासिके, जिह्वा, त्वक् अधिष्ठान हैं (च. सू. ८/१०) जबकि चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन इन्द्रिय हैं (८/८) — स्थान और क्षमता अलग रखें।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q21",
+   "prompt_hi": "पञ्चपञ्चक में 'अर्थ' का अर्थ क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "इन्द्रिय का विषय — शब्द, स्पर्श, रूप, रस, गन्ध"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "धन या प्रयोजन, जिसके लिए कोई कर्म किया जाता है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "इन्द्रिय का स्थान"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "इन्द्रिय की उत्पत्ति"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "पञ्चेन्द्रियार्थाः — शब्दस्पर्शरूपरसगन्धाः (च. सू. ८/११) — यहाँ अर्थ का अर्थ इन्द्रिय-विषय है, न कि धन या प्रयोजन।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q22",
+   "prompt_hi": "इन्द्रियबुद्धि क्षणिक और निश्चयात्मिका कही गई है। इससे कौन-सा निष्कर्ष निकलता है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "हर सन्निकर्ष पर नया निश्चय बनता है, ज्ञान स्थायी नहीं रहता"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "ज्ञान एक बार बनकर स्थायी रहता है, इसीलिए स्मृति और धारणा होती है"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "बुद्धि केवल स्मृति है, निश्चय नहीं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "बुद्धि केवल संशय और विकल्प करती है"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "ताः पुनरिन्द्रियेन्द्रियार्थसत्त्वात्मसन्निकर्षजाः, क्षणिका, निश्चयात्मिकाश्च (च. सू. ८/१२) — बुद्धि प्रत्येक सन्निकर्ष पर नई बनती है और क्षणभङ्गुर है, इसलिए स्मृति उससे भिन्न धारणा है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q23",
+   "prompt_hi": "अष्टाङ्गहृदय में इन्द्रियों का भूत-संबंध किस रूप में दिया गया है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "जल से चक्षु, तेज से रसन और पृथ्वी से श्रोत्र — वाग्भट का यह क्रम"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पृथ्वी से श्रोत्र, आकाश से घ्राण"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "ख से श्रोत्र-शब्द, वात से स्पर्श-त्वक्, वह्नि से दृक्-रूप"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "वायु से चक्षु, जल से श्रोत्र"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "तत्र खात् खानि देहेऽस्मिन् श्रोत्रं शब्दो विविक्तता, वातात् स्पर्शत्वगुच्छ्वासा वह्नेर्दृग्रूपपक्तयः (अ. हृ. शा. ३/३–४) — वाग्भट भी वही भूत-युग्म देते हैं जो चरक देते हैं।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q24",
+   "prompt_hi": "'इन्द्रिय शारीर' में रचना शारीर की दृष्टि से मुख्य अध्ययन-क्षेत्र क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवल मन की वृत्तियाँ और उनका विश्लेषण, क्योंकि मन अतीन्द्रिय है"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवल दोष-विज्ञान"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवल औषध-चिकित्सा"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "इन्द्रियों के अङ्ग (नेत्र, कर्ण आदि) और उनके पीछे के मार्ग"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "पञ्चपञ्चक अवधारणात्मक ढाँचा देता है, और रचना शारीर में उसका शारीरिक पक्ष — नेत्र, कर्ण, नासिका, जिह्वा, त्वक् तथा उनके तंत्रिका-पथ — अध्ययन का विषय है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "rs.indriya-sharira.set-1.q25",
+   "prompt_hi": "एक छात्र लिखता है — 'इन्द्रियाँ प्रत्यक्ष से जानी जाती हैं।' सही संशोधन क्या है?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "इन्द्रियाँ अनुमान से जानी जाती हैं, क्योंकि वे सूक्ष्म और भूत-समुदायात्मक हैं"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कथन सही है, क्योंकि इन्द्रियाँ प्रत्यक्ष दिखती हैं और उनका अनुमान आवश्यक नहीं"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "इन्द्रियाँ आगम से जानी जाती हैं"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "इन्द्रियाँ किसी प्रमाण से नहीं जानी जाती"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "तत्रानुमानगम्यानां … इन्द्रियाणाम् (च. सू. ८/१४) — इन्द्रियाँ अनुमानगम्य हैं; यह वाक्य आगे के भूत-विभाजन का आधार भी है।",
+   "refs": [
+    "note.rs.16-indriya-sharira-pancha-panchaka"
+   ],
+   "points": 1
+  }
+ ]
 }

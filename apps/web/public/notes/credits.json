@@ -2,199 +2,75 @@
  "generated": true,
  "assets": [
   {
-   "chapter": "ks17",
-   "title": "Artery, cut open, with blood in the lumen",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/blood/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "scaled; source carries no lettering, so none was removed; Devanagari and Latin labels, leader lines added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/Artere_coupe_sang.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Erythrocyte",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/red-blood-cells/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-rbc.png); no lettering in source; label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/hematie_01.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Neutrophil granulocyte",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-neutrophil.png); label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/neutrophile_01.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Eosinophil granulocyte",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-eosinophil.png); label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/eosinophile_01.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Basophil granulocyte",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-basophil.png); label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/basophile_01.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Lymphocyte",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-lymphocyte.png); label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/lymphocyte_01.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Monocyte",
-   "page": "https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-monocyte.png); label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/monocyte_01.png"
-  },
-  {
-   "chapter": "ks17",
-   "title": "Platelet",
-   "page": "https://smart.servier.com/smart_image/smart-platelet-view/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "fitted to a square transparent canvas at build (cell-platelet.png); label added",
-   "figures": [
-    "ks-17-blood-plate · ch17 §4"
-   ],
-   "file": "packages/content/assets/figures/ks17/blood/plaquette_06.png"
-  },
-  {
-   "chapter": "ks19",
-   "title": "Heart, coronal section: the conduction system (sinoatrial node to Purkinje fibres)",
-   "page": "https://smart.servier.com/smart_image/heart-conduction/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and impulse arrows added",
-   "figures": [
-    "ks-19-conduction-plate · ch19 §4"
-   ],
-   "file": "packages/content/assets/figures/ks19/heart/coeur_13.png"
-  },
-  {
-   "chapter": "ks23",
-   "title": "Kidney (coronal section, both sides)",
+   "chapter": "rs11",
+   "title": "Kidney",
    "page": "https://smart.servier.com/smart_image/kidney-overview/",
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added",
-   "figures": [
-    "ks-23-nephron-plate · ch23 §6"
+   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
+   "file": "packages/content/assets/figures/rs11/kidney/rein_03.png",
+   "derived": false,
+   "plates": [
+    "rs-11-vrikka-plate"
    ],
-   "file": "packages/content/assets/figures/ks23/kidney/rein_03.png"
+   "note": "note.rs.11-koshtha-ashaya-sharira-koshthanga"
   },
   {
-   "chapter": "ks23",
-   "title": "Kidney (coronal section, left kidney, cropped for the block)",
-   "page": "https://smart.servier.com/smart_image/kidney-overview/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added",
-   "figures": [
-    "ks-23-nephron-plate · ch23 §6"
-   ],
-   "file": "packages/content/assets/figures/ks23/kidney/rein_03-left-kidney.png"
-  },
-  {
-   "chapter": "ks23",
-   "title": "Nephron",
-   "page": "https://smart.servier.com/smart_image/smart-nephron-ov/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added",
-   "figures": [
-    "ks-23-nephron-plate · ch23 §6"
-   ],
-   "file": "packages/content/assets/figures/ks23/kidney/nephron_03.png"
-  },
-  {
-   "chapter": "ks23",
-   "title": "Urinary tract (male), frontal view: kidneys, ureters, bladder, urethra",
-   "page": "https://smart.servier.com/smart_image/urinary-tract-overview/",
-   "licence": "CC BY 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-   "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added",
-   "figures": [
-    "ks-23-urinary-tract-plate · ch23 §8"
-   ],
-   "file": "packages/content/assets/figures/ks23/urinary/App_urinaire_homme.png"
-  },
-  {
-   "chapter": "ks24",
-   "title": "Ear, coronal section: pinna, external canal, tympanic membrane, ossicles, cochlea, auditory nerve",
-   "page": "https://smart.servier.com/smart_image/ear/",
+   "chapter": "rs17",
+   "title": "Skin",
+   "page": "https://smart.servier.com/smart_image/skin/",
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
    "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
-   "figures": [
-    "ks-24-ear-structures-plate · ch24 §5.1"
+   "file": "packages/content/assets/figures/rs17/skin/skin.png",
+   "derived": false,
+   "plates": [
+    "rs-17-twacha-plate"
    ],
-   "file": "packages/content/assets/figures/ks24/ear/Oreille.png"
+   "note": "note.rs.17-twacha-sharira-sapta-twak"
   },
   {
-   "chapter": "ks24",
-   "title": "Eye, sagittal section: cornea, iris, lens, vitreous, retina, sclera, optic nerve",
-   "page": "https://smart.servier.com/smart_image/eye-structure-with-cataract/",
+   "chapter": "rs17",
+   "title": "skin-epidermis-crop.png (derived from skin.png)",
+   "page": null,
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
-   "changes": "scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added",
-   "figures": [
-    "ks-24-eye-structures-plate · ch24 §4.1"
+   "changes": "cropped from peau.png at x 700-880, y 170-320 (the epidermal band); no other change",
+   "file": "packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png",
+   "derived": true,
+   "plates": [],
+   "note": ""
+  },
+  {
+   "chapter": "rs18",
+   "title": "Silhouette humain asexue anterieur posterieur (genderless human, anterior and posterior views)",
+   "page": "https://commons.wikimedia.org/wiki/File:Silhouette_humain_asexue_anterieur_posterieur.svg",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Silhouette humain asexue anterieur posterieur by cdang (Christophe Dang Ngoc Chan), via Wikimedia Commons, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en). Derived from Silhouette femme homme anterieur posterieur.svg and Human Body.jpg.",
+   "changes": "none to the drawing; a viewBox was added at compose time because the file carries width and height in points only; Devanagari labels and leader lines added",
+   "file": "packages/content/assets/figures/rs18/body/silhouette.svg",
+   "derived": false,
+   "plates": [
+    "rs-18-marma-kshetra-plate"
    ],
-   "file": "packages/content/assets/figures/ks24/eye/oeil_01.png"
+   "note": "note.rs.18-marma-sharira-saptottara-shata"
+  },
+  {
+   "chapter": "rs18",
+   "title": "body-mask.png (derived from silhouette.svg)",
+   "page": null,
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attribution": "Silhouette humain asexue anterieur posterieur by cdang (Christophe Dang Ngoc Chan), via Wikimedia Commons, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en). Derived from Silhouette femme homme anterieur posterieur.svg and Human Body.jpg.",
+   "changes": "the silhouette's filled interior rasterised at 900x909 as an alpha mask (opaque inside the contour, transparent outside), for clipping zone tints to the body",
+   "file": "packages/content/assets/figures/rs18/body/body-mask.png",
+   "derived": true,
+   "plates": [],
+   "note": ""
   }
  ]
 }

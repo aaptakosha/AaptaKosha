@@ -6,25 +6,23 @@ source, the licence, and what we changed. Figures drawn from scratch are not lis
 carry no third-party rights.
 
 
-## CC BY 4.0 (15 assets)
+## CC BY 4.0 (3 assets)
 
 Images provided by Servier Medical Art (https://smart.servier.com/), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 
-| Chapter | Figure | Source | Changes |
-|---|---|---|---|
-| ks17 | ks-17-blood-plate · ch17 §4 | [Artery, cut open, with blood in the lumen](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/blood/) | scaled; source carries no lettering, so none was removed; Devanagari and Latin labels, leader lines added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Erythrocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/red-blood-cells/) | fitted to a square transparent canvas at build (cell-rbc.png); no lettering in source; label added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Neutrophil granulocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-neutrophil.png); label added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Eosinophil granulocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-eosinophil.png); label added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Basophil granulocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-basophil.png); label added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Lymphocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-lymphocyte.png); label added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Monocyte](https://smart.servier.com/category/anatomy-and-the-human-body/cardiovascular-system/white-blood-cells/) | fitted to a square transparent canvas at build (cell-monocyte.png); label added |
-| ks17 | ks-17-blood-plate · ch17 §4 | [Platelet](https://smart.servier.com/smart_image/smart-platelet-view/) | fitted to a square transparent canvas at build (cell-platelet.png); label added |
-| ks19 | ks-19-conduction-plate · ch19 §4 | [Heart, coronal section: the conduction system (sinoatrial node to Purkinje fibres)](https://smart.servier.com/smart_image/heart-conduction/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and impulse arrows added |
-| ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, both sides)](https://smart.servier.com/smart_image/kidney-overview/) | cropped at build to a derived left-kidney file; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
-| ks23 | ks-23-nephron-plate · ch23 §6 | [Kidney (coronal section, left kidney, cropped for the block)](https://smart.servier.com/smart_image/kidney-overview/) | cropped from rein_03.png at 0,0 300x410 and scaled up for the block; source carries no lettering; Devanagari labels, leader lines and arrows added |
-| ks23 | ks-23-nephron-plate · ch23 §6 | [Nephron](https://smart.servier.com/smart_image/smart-nephron-ov/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and arrows added |
-| ks23 | ks-23-urinary-tract-plate · ch23 §8 | [Urinary tract (male), frontal view: kidneys, ureters, bladder, urethra](https://smart.servier.com/smart_image/urinary-tract-overview/) | scaled; source carries no lettering, so none was removed; Devanagari labels, leader lines and flow arrows added |
-| ks24 | ks-24-ear-structures-plate · ch24 §5.1 | [Ear, coronal section: pinna, external canal, tympanic membrane, ossicles, cochlea, auditory nerve](https://smart.servier.com/smart_image/ear/) | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
-| ks24 | ks-24-eye-structures-plate · ch24 §4.1 | [Eye, sagittal section: cornea, iris, lens, vitreous, retina, sclera, optic nerve](https://smart.servier.com/smart_image/eye-structure-with-cataract/) | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
+| Chapter | Plate | Note | Source | Used for | Changes |
+|---|---|---|---|---|---|
+| rs11 | rs-11-vrikka-plate | note.rs.11-koshtha-ashaya-sharira-koshthanga | [Kidney](https://smart.servier.com/smart_image/kidney-overview/) | packages/content/assets/figures/rs11/kidney/rein_03.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
+| rs17 | rs-17-twacha-plate | note.rs.17-twacha-sharira-sapta-twak | [Skin](https://smart.servier.com/smart_image/skin/) | packages/content/assets/figures/rs17/skin/skin.png | scaled; source carries no lettering, so none was removed; Devanagari labels and leader lines added |
+| rs17 | no plate yet | — | skin-epidermis-crop.png (derived from skin.png) | packages/content/assets/figures/rs17/skin/skin-epidermis-crop.png | cropped from peau.png at x 700-880, y 170-320 (the epidermal band); no other change |
+
+## CC0 1.0 (2 assets)
+
+Silhouette humain asexue anterieur posterieur by cdang (Christophe Dang Ngoc Chan), via Wikimedia Commons, dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/deed.en). Derived from Silhouette femme homme anterieur posterieur.svg and Human Body.jpg.
+
+
+| Chapter | Plate | Note | Source | Used for | Changes |
+|---|---|---|---|---|---|
+| rs18 | rs-18-marma-kshetra-plate | note.rs.18-marma-sharira-saptottara-shata | [Silhouette humain asexue anterieur posterieur (genderless human, anterior and posterior views)](https://commons.wikimedia.org/wiki/File:Silhouette_humain_asexue_anterieur_posterieur.svg) | packages/content/assets/figures/rs18/body/silhouette.svg | none to the drawing; a viewBox was added at compose time because the file carries width and height in points only; Devanagari labels and leader lines added |
+| rs18 | no plate yet | — | body-mask.png (derived from silhouette.svg) | packages/content/assets/figures/rs18/body/body-mask.png | the silhouette's filled interior rasterised at 900x909 as an alpha mask (opaque inside the contour, transparent outside), for clipping zone tints to the body |

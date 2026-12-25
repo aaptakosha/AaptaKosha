@@ -11,6 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
 ASSETS = ROOT / "packages/content/assets/figures"
+SPECS = ROOT / "packages/content/scripts/note-images/compose"
+NOTES = ROOT / "packages/content/data/notes"
 OUT_MD = ROOT / "docs/CREDITS.generated.md"
 OUT_JSON = ROOT / "apps/web/public/notes/credits.json"
 
@@ -23,24 +25,49 @@ carry no third-party rights.
 """
 
 
+def plate_index():
+    """Which figure uses which asset file, and which note embeds that figure.
+
+    A reader who has a caption but not the credits page needs to get from the figure back
+    to its source, so every licensed or derived asset is listed by chapter and by the plate
+    that carries it, not only by its file path.
+    """
+    by_asset = {}
+    for spec_path in sorted(SPECS.glob("*.json")):
+        spec = json.loads(spec_path.read_text(encoding="utf-8"))
+        for base in spec.get("bases", []):
+            key = str((spec_path.parent / base["file"]).resolve())
+            by_asset.setdefault(key, set()).add(spec["name"])
+    note_of = {}
+    for note in sorted(NOTES.glob("note.*.json")):
+        body = note.read_text(encoding="utf-8")
+        for names in by_asset.values():
+            for name in names:
+                if f"/notes/img/{name}.svg" in body:
+                    note_of[name] = note.stem
+    return by_asset, note_of
+
+
 def main():
+    by_asset, note_of = plate_index()
     rows = []
     for src in sorted(ASSETS.glob("*/*/SOURCES.json")):
         doc = json.loads(src.read_text(encoding="utf-8"))
-        for a in doc.get("assets", []):
+        for a in doc.get("assets", []) + doc.get("derived", []):
             rows.append({
                 "chapter": doc.get("chapter", src.parents[1].name),
-                "title": a["title"],
-                "page": a["page"],
+                "title": a.get("title") or f"{a['file']} (derived from {a['derived_from']})",
+                "page": a.get("page"),
                 "licence": a["licence"],
                 "licence_url": a["licence_url"],
                 "attribution": a["attribution"],
                 "changes": a["changes"],
-                "figures": a.get("figures", []),
                 "file": str((src.parent / a["file"]).relative_to(ROOT)),
+                "derived": "derived_from" in a,
+                "plates": sorted(by_asset.get(str((src.parent / a["file"]).resolve()), [])),
             })
-
-    rows.sort(key=lambda r: (r["chapter"], r["figures"][0] if r["figures"] else "~"))
+        for r in rows:
+            r["note"] = ", ".join(note_of.get(n, "") for n in r["plates"]).strip(", ")
 
     lines = [HEADER]
     by_licence = {}
@@ -49,10 +76,11 @@ def main():
     for lic, items in sorted(by_licence.items()):
         lines.append(f"\n## {lic} ({len(items)} asset{'s' if len(items) != 1 else ''})\n")
         lines.append(items[0]["attribution"] + "\n")
-        lines.append("\n| Chapter | Figure | Source | Changes |\n|---|---|---|---|")
+        lines.append("\n| Chapter | Plate | Note | Source | Used for | Changes |\n|---|---|---|---|---|---|")
         for r in items:
-            fig = ", ".join(r["figures"]) if r["figures"] else "—"
-            lines.append(f"| {r['chapter']} | {fig} | [{r['title']}]({r['page']}) | {r['changes']} |")
+            src_cell = f"[{r['title']}]({r['page']})" if r["page"] else r["title"]
+            plate = ", ".join(r["plates"]) or "no plate yet"
+            lines.append(f"| {r['chapter']} | {plate} | {r['note'] or '—'} | {src_cell} | {r['file']} | {r['changes']} |")
     OUT_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
     OUT_JSON.write_text(json.dumps({"generated": True, "assets": rows}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(rows)} asset(s) -> {OUT_MD.relative_to(ROOT)}, {OUT_JSON.relative_to(ROOT)}")
