@@ -57,7 +57,7 @@ const pages = [
   ["/samhita/sarangadhara.madhyama.06", "पदच्छेद · अन्वय"],
   ["/samhita/ashtanga.hridaya.sutra.05", "नारिकेलोदकं"],
   // टीकाएँ and पदच्छेद/अन्वय/शब्दार्थ load on demand from the chapter's static layer JSON (perf, Dec 2026)
-  ["/samhita-layers/ashtanga.hridaya.sutra.07", "क्लिनिकल संकेत"],
+  ["/samhita-layers/ashtanga.hridaya.sutra.07", "टीका (सर्वाङ्गसुन्दरा — अरुणदत्त)"],
   ["/samhita-layers/charaka.sutra.01", "\"v\""],
   // long chapters are split into parts; later parts are their own static pages
   ["/samhita/charaka.sutra.01/2", "part-nav"],
@@ -91,13 +91,13 @@ const pages = [
   ["/samhita/bhavaprakasha.nighantu.03", "गुडूची"],
   ["/samhita", "भावप्रकाश"],
   ["/samhita/ashtanga.hridaya.sutra.06", "पदच्छेद · अन्वय"],
-  ["/samhita/ashtanga.hridaya.sutra.06", "एकयोनींल्लघून्"],
+  ["/samhita/ashtanga.hridaya.sutra.06", "एकयोनींल्लघूनविद्यादपूपानुत्तरोत्तरम्"],
   ["/samhita/ashtanga.hridaya.sutra.08", "प्रयुञ्जीताहारं"],
   // AH Sutrasthana 13–15 (Dec 2026) and tiers in Su 4
   ["/samhita/ashtanga.hridaya.sutra.13", "वातस्योपक्रमः स्नेहः स्वेदः संशोधनं मृदु"],
   ["/samhita/ashtanga.hridaya.sutra.13", "पदच्छेद · अन्वय"],
-  ["/samhita/ashtanga.hridaya.sutra.14", "उपक्रम्यस्य हि द्वित्वाद्द्विधैवोपक्रमो मतः"],
-  ["/samhita/ashtanga.hridaya.sutra.15", "त्रयस्त्रिंशदिति प्रोक्ता"],
+  ["/samhita/ashtanga.hridaya.sutra.14", "उपक्रम्यस्य हि द्वित्वाद् द्विधैवोपक्रमो मतः"],
+  ["/samhita/ashtanga.hridaya.sutra.15", "त्रयस्त्रिंशद् इति प्रोक्ता"],
   ["/samhita/ashtanga.hridaya.sutra.04", "★ महत्त्वपूर्ण श्लोक"],
   ["/study/note.dg.bp-01-bhavaprakasha-nighantu-parichaya", "भा. प्र. नि., हरीतक्यादि वर्ग ३४"],
   ["/practice/dg.bhavaprakasha-nighantu.set-1", "भावप्रकाश"],
@@ -116,7 +116,7 @@ const pages = [
   ["/study/note.rs.18-marma-sharira-saptottara-shata", "सु. शा. ६/८"],
   ["/practice/rs.rachana-sharir.set-4", "मर्म"],
   // Ashtanga Hridaya Sutrasthana 9–12 in the samhita reader (Dec 2026)
-  ["/samhita/ashtanga.hridaya.sutra.09", "द्रव्यमेव रसादीनां"],
+  ["/samhita/ashtanga.hridaya.sutra.09", "द्रव्यम् एव रसादीनां"],
   ["/samhita/ashtanga.hridaya.sutra.12", "पाचकं नाम"],
   ["/samhita/ashtanga.hridaya.sutra.12", "पदच्छेद · अन्वय"],
   ["/curriculum", "Third (Final) Professional BAMS"],
