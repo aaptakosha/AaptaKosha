@@ -1099,8 +1099,9 @@ def rs10_pramana_measures():
     # the house grid (title 116, sub 184, rule 220, margins 80). The body keeps its own
     # coordinates inside one translate, so a figure migrates by moving the group, not by
     # re-typing every number.
-    s = Svg(900, 700, "चार माप — उत्सेध, विस्तार, आयाम, परिणाह",
-            "Labelled outline: vertical height उत्सेध, arm span विस्तार, full length आयाम, head circumference परिणाह.")
+    s = Svg(1800, 1400, "चार माप — उत्सेध, विस्तार, आयाम, परिणाह",
+            "Labelled outline: vertical height उत्सेध, arm span विस्तार, full length आयाम, head circumference परिणाह.",
+            design=(900, 700))
     s.header("चार माप — एक ही देह पर", "च. वि. ८/११७: उत्सेधविस्तारायामैर्यथाक्रमम्; परिणाह गोल अङ्गों का")
     s.add('<g transform="translate(50,40)">')
     c = P["teal"]; b = P["blue"]; p_ = P["purple"]; g = P["green"]
@@ -1125,7 +1126,7 @@ def rs10_pramana_measures():
     s.circle(400, 168, 52, stroke=c[0], sw=3, extra='stroke-dasharray="6 6"')
     s.text(468, 152, "परिणाह", 20, c[2], bold=True)
     # footer rules
-    s.rect(40, 516, 720, 66, fill=g[1], stroke=g[0], sw=2, rx=12)
+    s.line(40, 512, 760, 512, g[0], 3)
     s.text(58, 544, "चरक: आयाम = विस्तार (लम्बाई = फैलाव)", 19, g[2], bold=True, maxw=690)
     s.text(58, 570, "उदर १० विस्तार / १२ आयाम  |  उरः २४ विशाल / १२ उत्सेध  |  शिरः १६ उत्सेध / ३२ परिणाह", 17, INK, maxw=690)
     s.add("</g>")
