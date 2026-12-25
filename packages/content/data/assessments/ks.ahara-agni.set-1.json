@@ -71,36 +71,6 @@
       "points": 1
     },
     {
-      "question_id": "ks.ahara-agni.set-1.q03",
-      "prompt_hi": "मधुर — रस क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "उचित मात्रा, उचित समय पर पाचन — स्वास्थ्य"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कभी ठीक, कभी अपाचन; आध्मान, शूल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "आमाशय (ऊपरी)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मधुर"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "मधुर का रस: मधुर (note section 5).",
-      "refs": [
-        "note.kriya-sharir.06-ahara-agni"
-      ],
-      "points": 1
-    },
-    {
       "question_id": "ks.ahara-agni.set-1.q04",
       "prompt_hi": "समाग्नि — लक्षण क्या है?",
       "options": [
@@ -110,51 +80,21 @@
         },
         {
           "option_id": "b",
-          "text_hi": "सम दोष"
+          "text_hi": "सम दोष — तीनों दोषों की सम अवस्था, जिससे अग्नि सम रहती है"
         },
         {
           "option_id": "c",
-          "text_hi": "मधुर"
+          "text_hi": "मधुर रस की प्रधानता"
         },
         {
           "option_id": "d",
-          "text_hi": "अम्ल"
+          "text_hi": "अम्ल रस की प्रधानता"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
       "explanation_hi": "समाग्नि का लक्षण: उचित मात्रा, उचित समय पर पाचन — स्वास्थ्य (note section 7).",
-      "refs": [
-        "note.kriya-sharir.06-ahara-agni"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.ahara-agni.set-1.q05",
-      "prompt_hi": "कटु — रस क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "वात (मल शोषण, पिण्डीभाव)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "कभी ठीक, कभी अपाचन; आध्मान, शूल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "कटु"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अम्ल"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "कटु का रस: कटु (note section 5).",
       "refs": [
         "note.kriya-sharir.06-ahara-agni"
       ],
@@ -204,7 +144,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "आमाशय (ऊपरी)"
+          "text_hi": "आमाशय, ऊपरी भाग"
         },
         {
           "option_id": "d",
@@ -256,7 +196,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वात (मल शोषण, पिण्डीभाव)"
+          "text_hi": "वात, मल-शोषण और पिण्डीभाव"
         },
         {
           "option_id": "b",
@@ -320,7 +260,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "अच्छ पित्त"
+          "text_hi": "अच्छ पित्त (स्वच्छ, द्रव पित्त)"
         },
         {
           "option_id": "c",
@@ -388,7 +328,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "वात"
+          "text_hi": "वात, जो पक्वाशय में बनता है"
         }
       ],
       "correct_option_ids": [
@@ -414,7 +354,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "आमाशय (ऊपरी)"
+          "text_hi": "आमाशय, ऊपरी भाग"
         },
         {
           "option_id": "d",
@@ -436,15 +376,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सम दोष"
+          "text_hi": "सम दोष (सम अग्नि)"
         },
         {
           "option_id": "b",
-          "text_hi": "पक्वाशय"
+          "text_hi": "पक्वाशय (अन्तिम आशय)"
         },
         {
           "option_id": "c",
-          "text_hi": "फेनयुक्त कफ"
+          "text_hi": "फेनयुक्त कफ (मधुर अवस्था का उत्पाद)"
         },
         {
           "option_id": "d",
@@ -478,7 +418,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "समाग्नि — सम दोष"
+          "text_hi": "समाग्नि — सम दोष, यथोचित पाचन"
         }
       ],
       "correct_option_ids": [
