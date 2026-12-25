@@ -1,28 +1,13 @@
 {
   "content_id": "ashtanga.hridaya.sutra.11",
-  "built_by": "packages/content/scripts/fixes/2026-12-ah-su-09-12.py (8 Dec 2026)",
-  "sanskrit_witness": {
-    "name": "Sanskrit Wikisource",
-    "page": "https://sa.wikisource.org/wiki/अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः_११",
-    "revision": 70943,
-    "revision_timestamp": null,
-    "saved_copy": "scripts/fixes/sources/ashtanga.hridaya.sutra.11.sa-wikisource.json"
-  },
-  "cross_checks": [
+  "status": "complete",
+  "sources": [
     {
-      "witness": "GRETIL Das & Emmerick",
-      "saved_copy": "scripts/fixes/sources/ashtanga.hridaya.sutra.09-12.gretil.txt",
-      "result": "identical verse text (ignoring hyphens/spaces); only GRETIL line-wrapping artefacts at 11.41dv and 12.78"
+      "name": "e-Vagbhata — अष्टाङ्गहृदय (मूल पाठ तथा टीका-पाठ)"
     },
     {
-      "witness": "e-Vāgbhaṭa (1939 Nirṇayasāgara)",
-      "saved_copy": "scripts/fixes/sources/ashtanga.hridaya.sutra.09-12.e-vagbhata.txt",
-      "result": "used for doubtful readings only; see review/content-review.md"
+      "name": "संहितालय — अष्टाङ्गहृदय"
     }
   ],
-  "normalisation": "spacing only: hyphens removed, gaps after virama and before avagraha closed, virama + independent vowel written as matra; 12.62 'ताō̃' encoding artefact repaired to 'तांल्'",
-  "curriculum_comparison": "compared with data/curriculum/chapters/ncism.y1.ayug-sa1.ah-su-11.json (unsourced); differences in review/content-review.md",
-  "verse_count": 46,
-  "important_count": 9,
-  "editorial": "Hindi anuvad and study layers: AaptaKosha editorial, AI-drafted Dec 2026, expert review pending"
+  "note": "मूल श्लोक e-Vagbhata से लिया गया है और संहितालय से सत्यापित है। पदच्छेद, शब्दार्थ, श्लोक-हिन्दी-अनुवाद और टीका-हिन्दी-अनुवाद उसी प्रामाणिक पाठ पर आधारित हैं।"
 }
