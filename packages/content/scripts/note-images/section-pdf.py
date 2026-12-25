@@ -63,6 +63,7 @@ body { margin:0; font-family:'Noto Sans Devanagari','DejaVu Sans',sans-serif; co
 .chap { font-size: 8.5pt; font-weight:700; color:#6b4420; margin:0 0 1mm 0; }
 .rule { height:0.8pt; background:#8a5a2b; margin:0 0 2mm 0; }
 img { display:block; width:100%; max-height:164mm; object-fit:contain; margin:0 auto; }
+.body { flex:1; display:flex; flex-direction:column; justify-content:center; min-height:0; }
 .cap { font-size: 12pt; color:#4a5563; margin:2.5mm 0 0 0; line-height:1.25; }
 .cred { font-size: 9.5pt; color:#8a8272; margin:2mm 0 0 0; line-height:1.3; }
 .slug { position:absolute; bottom:0; right:0; font-size:8pt; color:#b5ad98; }
@@ -153,8 +154,9 @@ def build_html(pages, commit, title, subtitle, fmt="a4"):
             credit = f"<div class='cred'>{html.escape(CREDIT)}</div>" if licensed else ""
             parts.append("<div class='page'>"
                          f"<div class='chap'>{html.escape(chap)}</div><div class='rule'></div>"
+                         f"<div class='body'>"
                          f"<img src='file://{IMG}/{base}.png'>"
-                         f"<div class='cap'>{html.escape(name)}</div>{credit}"
+                         f"<div class='cap'>{html.escape(name)}</div>{credit}</div>"
                          f"<div class='slug'>{base} · {i}/{len(pages)}</div>"
                          "</div>")
     parts.append("</body></html>")
