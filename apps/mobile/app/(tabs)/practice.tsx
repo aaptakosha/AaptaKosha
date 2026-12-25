@@ -123,7 +123,8 @@ export default function PracticeTab() {
 const st = StyleSheet.create({
   tiles: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
   tabs: { flexDirection: "row", gap: 3, backgroundColor: colors.paperDeep, borderRadius: 13, padding: 3 },
-  tab: { flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 8, borderRadius: 10, borderWidth: 1, borderColor: "transparent" },
+  // 14 + a 16dp line = 44dp, Android's minimum touch target; the container grows to 52.
+  tab: { flex: 1, alignItems: "center", justifyContent: "center", paddingVertical: 14, borderRadius: 10, borderWidth: 1, borderColor: "transparent" },
   tabOn: { backgroundColor: colors.card, borderColor: colors.line },
   tabText: { fontSize: 12.5, fontWeight: "600", letterSpacing: 0.2, color: colors.muted },
   tabTextOn: { color: colors.forest, fontWeight: "700" },

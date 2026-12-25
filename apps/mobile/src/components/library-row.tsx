@@ -63,9 +63,11 @@ export function ComingRow({ code, main, sub, mark }: { code: string; main: strin
   return (
     <View style={s.rowSoon} accessible accessibilityLabel={[main, sub, mark].filter(Boolean).join(". ")}>
       <Text style={s.codeSoon}>{code}</Text>
-      <Text style={s.titleSoon}>{main}</Text>
-      {sub ? <Text style={s.subSoon}>{sub}</Text> : null}
-      <Text style={s.mark}>{mark}</Text>
+      <View style={s.soonBody}>
+        <Text style={s.titleSoon}>{main}</Text>
+        {sub ? <Text style={s.subSoon}>{sub}</Text> : null}
+      </View>
+      <Text style={s.mark} numberOfLines={1}>{mark}</Text>
     </View>
   );
 }
@@ -86,9 +88,12 @@ const s = StyleSheet.create({
   rule: { position: "absolute", left: 16, right: 0, bottom: 0, height: 1, backgroundColor: colors.line },
   fill: { position: "absolute", left: 0, bottom: -1, height: 2, borderRadius: 2 },
   chev: { position: "absolute", right: 0, top: "50%", marginTop: -13, fontSize: 19, color: "#c0b294" },
-  rowSoon: { flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", gap: 8, paddingTop: 9, paddingBottom: 10, paddingLeft: 16, borderBottomWidth: 1, borderBottomColor: colors.line },
-  codeSoon: { minWidth: 34, fontSize: 11, fontWeight: "700", letterSpacing: 0.3, color: colors.turmericText, opacity: 0.45 },
-  titleSoon: { flexShrink: 1, fontSize: 15, fontWeight: "600", color: "#6f6a5c" },
-  subSoon: { flexShrink: 1, fontSize: 14, color: "#8a8474" },
-  mark: { marginLeft: "auto", fontSize: 11.5, fontWeight: "700", color: colors.turmericText },
+  // The code, both names and the mark keep one left edge and one right edge: a long name wraps inside
+  // the middle column, and the mark holds its own column so it never drops to a line of its own.
+  rowSoon: { flexDirection: "row", alignItems: "center", gap: 8, paddingTop: 9, paddingBottom: 10, paddingLeft: 16, borderBottomWidth: 1, borderBottomColor: colors.line },
+  codeSoon: { minWidth: 40, flexShrink: 0, fontSize: 11, fontWeight: "700", letterSpacing: 0.3, color: colors.turmericText, opacity: 0.45 },
+  soonBody: { flex: 1, flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: 8 },
+  titleSoon: { fontSize: 15, fontWeight: "600", color: "#6f6a5c" },
+  subSoon: { fontSize: 14, color: "#8a8474" },
+  mark: { flexShrink: 0, fontSize: 11.5, fontWeight: "700", color: colors.turmericText },
 });
