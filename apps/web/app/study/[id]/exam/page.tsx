@@ -8,7 +8,7 @@ import { Markdown } from "@/components/markdown";
 import { Quiz } from "@/components/quiz";
 import { WrittenQuestions } from "@/components/written-questions";
 import { content, titleOf } from "@/lib/content";
-import { pageMeta } from "@/lib/seo";
+import { describe, noteHeading, noteSummary, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -20,7 +20,15 @@ type Params = { params: Promise<{ id: string }> };
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { id } = await params;
-  return pageMeta(`/study/${id}/exam`, `Exam practice · ${titleOf(content.entry(id)) || id}`);
+  const title = titleOf(content.entry(id)) || id;
+  const doc = content.has(id) && content.entry(id)?.kind === "study_note" ? await content.get(id, "study_note") : undefined;
+  // Exam pages used to fall back to the site-wide description; build one from the note itself.
+  const summary = doc ? noteSummary(doc.body_md) : "";
+  return pageMeta(
+    `/study/${id}/exam`,
+    `Exam practice · ${title}`,
+    describe(summary || `${noteHeading(doc?.body_md ?? "") ?? title}:`, "SAQ, LAQ, viva and MCQ practice with answers on AaptaKosha."),
+  );
 }
 
 /**

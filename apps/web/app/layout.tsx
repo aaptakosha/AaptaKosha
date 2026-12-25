@@ -40,6 +40,10 @@ export const metadata: Metadata = {
 };
 
 const sameAs = socialLinks.map((s) => s.href);
+// alternateName carries the spellings people actually type and say: the Devanagari name, and the
+// two-word form. Google ties a query to an entity through these, and the single-word brand token
+// alone is still being auto-corrected to a similar-sounding brand.
+const alternateName = ["आप्तकोश", "Aapta Kosha", "AaptaKosha BAMS"];
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -47,15 +51,24 @@ const jsonLd = {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
+      alternateName,
       url: SITE_URL,
-      logo: `${SITE_URL}/icon.svg`,
+      description: SITE_DESCRIPTION,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_URL}/icon-512.png`,
+        width: 512,
+        height: 512,
+      },
       sameAs,
     },
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       name: SITE_NAME,
+      alternateName,
       url: SITE_URL,
+      description: SITE_DESCRIPTION,
       inLanguage: ["en", "hi"],
       publisher: { "@id": `${SITE_URL}/#organization` },
       sameAs,
