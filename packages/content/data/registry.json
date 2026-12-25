@@ -9541,6 +9541,61 @@
       "path": "daily/daily-shloka.set.json",
       "title_en": "Daily shloka rotation",
       "order": 179
+    },
+    {
+      "content_id": "sn.ai.part-b.ayurveda-itihas.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ai.part-b.ayurveda-itihas.set-1.json",
+      "title_hi": "संस्कृतम् पत्रम् II, भागः B — आयुर्वेद इतिहास अभ्यास सेट 1 (AaptaKosha editorial)",
+      "question_count": 50,
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 564
+    },
+    {
+      "content_id": "sn.ai.part-a.01-nirukti-paryaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ai.part-a.01-nirukti-paryaya.set-1.json",
+      "title": "संस्कृतम् पत्रम् II, भागः A, विषयः 1 — निरुक्ति तथा पर्यायपदानि अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 565,
+      "question_count": 40
+    },
+    {
+      "content_id": "sn.ai.part-a.02-paribhasha.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ai.part-a.02-paribhasha.set-1.json",
+      "title": "संस्कृतम् पत्रम् II, भागः A, विषयः 2 — परिभाषापदानि अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 566,
+      "question_count": 40
+    },
+    {
+      "content_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ai.part-a.03-ashtanga-hridaya.set-1.json",
+      "title": "संस्कृतम् पत्रम् II, भागः A, विषयः 3 — अन्वयलेखनम् अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 567,
+      "question_count": 40
+    },
+    {
+      "content_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1",
+      "kind": "assessment",
+      "path": "assessments/sn.ai.part-a.04-ayurveda-subhashita.set-1.json",
+      "title": "संस्कृतम् पत्रम् II, भागः A, विषयः 4 — महत्त्वपूर्ण आयुर्वेद सुभाषित अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+      "subject_ids": [
+        "AyUG-SN-AI"
+      ],
+      "order": 568,
+      "question_count": 40
     }
   ]
 }
