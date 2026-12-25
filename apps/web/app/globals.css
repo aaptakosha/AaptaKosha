@@ -383,7 +383,9 @@ th { background: var(--neem-soft); }
 .md-mark { background: #fdeeb0; color: inherit; padding: 0 2px; border-radius: 3px; }
 /* study-note infographics: ![caption](/notes/img/name.svg) */
 .note-figure { margin: 18px 0; text-align: center; }
-.note-figure img { display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto; border-radius: 10px; }
+/* The canvas carries the size: a 420-wide plate renders 420 and a 800-wide diagram renders 800,
+   and each shrinks to the column on a phone. Never upscaled, never stretched to a fixed cap. */
+.note-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; }
 .note-figure figcaption { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
 /* study-note callouts: > [!SHLOKA|KEY|MEMORY|MISTAKE|EXAM|CLINICAL] title */
 .callout { --c: var(--neem); --c-soft: var(--neem-soft); --c-text: var(--neem); border-left: 4px solid var(--c); background: var(--c-soft); border-radius: 10px; margin: 14px 0; padding: 8px 14px; }
