@@ -492,7 +492,7 @@
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q17",
-      "prompt_hi": "Variables related — Association क्या है?",
+      "prompt_hi": "In the cause-condition-trigger reading, when two things move together in counted cases, are they related (associated)?",
       "options": [
         {
           "option_id": "a",
@@ -500,21 +500,21 @@
         },
         {
           "option_id": "b",
-          "text_hi": "Exists in cause"
+          "text_hi": "No — the two are unrelated unless a trigger is also present"
         },
         {
           "option_id": "c",
-          "text_hi": "Cautious"
+          "text_hi": "No — counted association is only a correlation of numbers, not a relation"
         },
         {
           "option_id": "d",
-          "text_hi": "Continuity"
+          "text_hi": "Yes, and the association proves causation in that case"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "Variables related का Association: Yes (note section 48).",
+      "explanation_hi": "The note's section 10 separates cause, condition, trigger, risk factor and correlation, and states that 'correlation reports two things moving together in counted cases, and association in counted cases is not causation in this case until the link is examined'. The two things are therefore related, but only by association: the option claiming the association proves causation is the classic error, and the two denials contradict the note's own sentence.",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
