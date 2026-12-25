@@ -88,6 +88,17 @@ def main(path):
     if removed:
         doc["questions"] = [q for q in doc["questions"] if q["question_id"] not in {r[0] for r in removed}]
 
+    # Duplicate-option guard: two options that say the same thing is a give-away in
+    # its own right, and stripping a shared parenthetical can collapse two options.
+    for q in doc.get("questions", []):
+        seen = {}
+        for o in q["options"]:
+            norm = " ".join(o["text_hi"].split()).casefold()
+            if norm in seen:
+                sys.exit("guard tripped: duplicate option texts in %s (%s, %s)"
+                         % (q["question_id"], seen[norm], o["option_id"]))
+            seen[norm] = o["option_id"]
+
     after = snapshot(doc)
     if len(after["q"]) != len(before["q"]) - len(removed):
         sys.exit("guard tripped: question count does not match removals")
