@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Apply give-away fixes to MCQ distractor text (audit tool, Dec 2026).
+
+Reads a patch JSON of the shape
+  {"set": "ks.manas.set-1.json",
+   "edits": {"<question_id>": {"<option_id>": "<new text_hi>", ...}, ...}}
+
+Guards, checked before anything is written:
+  * the set file exists and parses;
+  * every question id and option id exists;
+  * no edited option is a correct option (the key's text is never touched);
+  * the option count, the prompt, the key set and any explanation are unchanged;
+  * no new text is empty.
+
+Then rewrites the file and prints mcq-audit before/after for that set.
+"""
+import json
+import os
+import sys
+import importlib.util
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.join(HERE, "..", "data", "assessments")
+spec = importlib.util.spec_from_file_location("audit", os.path.join(HERE, "mcq-audit.py"))
+audit = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(audit)
+
+
+def snapshot(doc):
+    return {
+        "n": len(doc.get("questions", [])),
+        "q": [(q["question_id"], q["prompt_hi"], tuple(q["correct_option_ids"]),
+               len(q["options"]), q.get("explanation_hi")) for q in doc.get("questions", [])],
+    }
+
+
+def main(path):
+    patch = json.load(open(path, encoding="utf-8"))
+    target = os.path.join(ROOT, patch["set"])
+    doc = json.load(open(target, encoding="utf-8"))
+    before = snapshot(doc)
+    a0 = audit.analyse(doc)
+
+    by = {q["question_id"]: q for q in doc["questions"]}
+    touched = []
+    for qid, opts in patch["edits"].items():
+        if qid not in by:
+            sys.exit("missing question %s" % qid)
+        q = by[qid]
+        for oid, text in opts.items():
+            hit = [o for o in q["options"] if o["option_id"] == oid]
+            if not hit:
+                sys.exit("missing option %s in %s" % (oid, qid))
+            if oid in q["correct_option_ids"]:
+                sys.exit("refusing to edit the key of %s" % qid)
+            if not text.strip():
+                sys.exit("empty replacement for %s in %s" % (oid, qid))
+            hit[0]["text_hi"] = text.strip()
+            touched.append((qid, oid))
+
+    after = snapshot(doc)
+    if before != after:
+        sys.exit("guard tripped: structure changed while editing")
+    json.dump(doc, open(target, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+    a1 = audit.analyse(doc)
+    def line(tag, a):
+        return "%s n=%d longest=%d gloss=%d cue=%d" % (
+            tag, a["n"], len(a["longest"]), len(a["gloss"]), len(a["cue"]))
+    print(patch["set"])
+    print("  " + line("before", a0))
+    print("  " + line("after ", a1))
+    print("  options edited: %d" % len(touched))
+    for name in ("longest", "gloss", "cue"):
+        left = [q for q in a1[name]]
+        if left:
+            print("  still %s: %s" % (name, ", ".join(left)))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
