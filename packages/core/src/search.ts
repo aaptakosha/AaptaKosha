@@ -72,5 +72,24 @@ export function rankSearch(docs: readonly SearchDoc[], query: string): SearchDoc
     scored.push({ d, score });
   }
   scored.sort((a, b) => a.score - b.score);
-  return scored.map((s) => s.d);
+  if (scored.length) return scored.map((s) => s.d);
+
+  /**
+   * Run-together fallback: a reader types "vatadosha" for "Vata Dosha". Only reached when the ordinary
+   * pass found nothing, so a query that already works keeps its results and its order untouched; the
+   * comparison drops the spaces from the haystack and from the query and nothing else.
+   */
+  const flat = q.replace(/ /g, "");
+  const joined: { d: SearchDoc; score: number }[] = [];
+  for (const d of docs) {
+    if (!d.hay.replace(/ /g, "").includes(flat)) continue;
+    const title = d.hayTitle.replace(/ /g, "");
+    let score = SEARCH_TYPE_RANK[d.type];
+    if (title === flat) score -= 20;
+    else if (title.startsWith(flat)) score -= 12;
+    else if (title.includes(flat)) score -= 8;
+    joined.push({ d, score });
+  }
+  joined.sort((a, b) => a.score - b.score);
+  return joined.map((s) => s.d);
 }
