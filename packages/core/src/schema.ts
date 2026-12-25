@@ -248,6 +248,8 @@ export type CurriculumNode = {
   marks?: number;
   lecture_hours?: number;
   non_lecture_hours?: number;
+  /** Question types the official blueprint (NCISM Table 6F/6G) sets for this topic. */
+  question_types?: ("MCQ" | "SAQ" | "LAQ")[];
   status: string;
   source_locator?: string;
   content_ids?: string[];
@@ -265,6 +267,7 @@ export const CurriculumNode: z.ZodType<CurriculumNode> = z.lazy(() =>
     marks: z.number().optional(),
     lecture_hours: z.number().optional(),
     non_lecture_hours: z.number().optional(),
+    question_types: z.array(z.enum(["MCQ", "SAQ", "LAQ"])).optional(),
     status: Str,
     source_locator: Str.optional(),
     content_ids: z.array(ContentId).optional(),
@@ -288,6 +291,22 @@ export const Curriculum = z.strictObject({
       subject_id: Str,
       name_en: Str,
       name_hi: Str.optional(),
+      /** Official teaching-hour split for the subject (NCISM User Manual II, teaching-hours table). */
+      teaching_hours: z
+        .strictObject({ lecture: z.number(), non_lecture: z.number(), total: z.number() })
+        .optional(),
+      /** Official examination heads for the subject (NCISM User Manual II, 6A marks distribution). */
+      assessment: z
+        .strictObject({
+          theory_marks: z.number(),
+          practical_marks: z.number().optional(),
+          viva_marks: z.number().optional(),
+          elective_marks: z.number().optional(),
+          elective_set: Str.optional(),
+          internal_marks: z.number().optional(),
+          total_marks: z.number(),
+        })
+        .optional(),
       nodes: z.array(CurriculumNode),
     }),
   ),
