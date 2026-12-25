@@ -77,12 +77,31 @@ def _needs_split(s):
     return len(_split_runs(s)) > 1
 
 
+HOUSE_TYPE = (68, 42, 38, 28, 26)   # title, sub, label, text, small
+
+
+def _snap(size):
+    """Nearest house type size, so a scaled figure lands on the shared scale exactly."""
+    return min(HOUSE_TYPE, key=lambda t: abs(t - size))
+
+
 class Svg:
-    def __init__(self, w, h, title, desc=""):
+    def __init__(self, w, h, title, desc="", design=None):
         self.w, self.h = w, h
         self.title, self.desc = title, desc
         self.parts = []
         self.defs = []
+        # design=(dw, dh): keep the drawing code in its own space and scale it uniformly
+        # into this canvas, snapping every font size to HOUSE_TYPE in device units.
+        self.k = 1.0
+        self.ox = self.oy = 0.0
+        self.dw, self.dh = w, h
+        if design:
+            dw, dh = design
+            self.dw, self.dh = dw, dh
+            self.k = min(w / dw, h / dh)
+            self.ox = (w - dw * self.k) / 2
+            self.oy = (h - dh * self.k) / 2
 
     def add(self, s):
         self.parts.append(s)
@@ -100,6 +119,8 @@ class Svg:
         self.add(f'<circle cx="{cx:g}" cy="{cy:g}" r="{r:g}" fill="{fill}" stroke="{stroke}" stroke-width="{sw:g}" {extra}/>')
 
     def text(self, x, y, s, size=24, fill=INK, bold=False, anchor="start", maxw=None, extra=""):
+        if self.k != 1.0:
+            size = _snap(size * self.k) / self.k
         w = text_width(s, size, bold)
         if maxw and w > maxw:
             WARN.append(f"{self.title[:30]}: '{s}' {w:.0f}px > {maxw}px")
@@ -133,18 +154,21 @@ class Svg:
 
     def header(self, title, sub=None, color="saffron"):
         c = P[color]
-        self.text(40, 58, title, 34, c[2], bold=True, maxw=self.w - 80)
+        self.text(40, 58, title, 34, c[2], bold=True, maxw=self.dw - 80)
         if sub:
-            self.text(40, 92, sub, 21, MUTED, maxw=self.w - 80)
-        self.line(40, 110 if sub else 76, self.w - 40, 110 if sub else 76, c[0], 3)
+            self.text(40, 92, sub, 21, MUTED, maxw=self.dw - 80)
+        self.line(40, 110 if sub else 76, self.dw - 40, 110 if sub else 76, c[0], 3)
 
     def render(self, for_raster=False):
         defs = f"<defs>{''.join(self.defs)}</defs>" if self.defs else ""
+        body = "".join(p if isinstance(p, str) else self._text_el(*p[1:], for_raster) for p in self.parts)
+        if self.k != 1.0:
+            body = f'<g transform="translate({self.ox:g},{self.oy:g}) scale({self.k:g})">{body}</g>'
         return (
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}" '
             f'font-family="{FONT}" role="img" aria-labelledby="t d">'
             f'<title id="t">{escape(self.title)}</title><desc id="d">{escape(self.desc)}</desc>{defs}'
             f'<rect width="{self.w}" height="{self.h}" rx="18" fill="{PAPER}" stroke="{LINE}" stroke-width="2"/>'
-            + "".join(p if isinstance(p, str) else self._text_el(*p[1:], for_raster) for p in self.parts)
-            + f'<text x="{self.w-24}" y="{self.h-16}" font-size="15" fill="#b5ad98" text-anchor="end">AaptaKosha</text></svg>\n'
+            + body
+            + f'<text x="{self.w-24}" y="{self.h-16}" font-size="{26 if self.k != 1.0 else 15}" fill="#b5ad98" text-anchor="end">AaptaKosha</text></svg>\n'
         )

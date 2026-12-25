@@ -865,20 +865,25 @@ def rs08_kesha_danta_nakha():
     return s
 
 
+DEV = {0: "०", 1: "१", 2: "२", 3: "३", 4: "४", 5: "५", 6: "६", 7: "७", 8: "८", 9: "९"}
+
+
 def rs10_pramana_anjali():
-    """Draft schematic (faculty check): anguli totals and anjali ladder (note.rs.10)."""
-    s = Svg(900, 700, "प्रमाण — अङ्गुलि और अञ्जलि schematic (draft)",
-            "Chips for Charaka 84, Sushruta 120 and Vagbhata 3.5 hasta; descending anjali ladder from 10 to 1.")
+    """Anguli totals and the anjali ladder (note.rs.10)."""
+    s = Svg(1800, 1400, "प्रमाण — अङ्गुलि, अञ्जलि",
+            "Charaka 84, Sushruta 120 and Vagbhata 3.5 hasta, with the descending anjali ladder from 10 to 1.",
+            design=(900, 700))
     s.header("प्रमाण — अङ्गुलि, अञ्जलि", "स्वाङ्गुलि / स्वाञ्जलि अनुपात")
     s.add('<g transform="translate(50.0,20.0) scale(1)">')
-    chips = [("चरक", "८४", "अङ्गुलि-पर्व", P["teal"]), ("सुश्रुत", "१२०", "अङ्गुल", P["saffron"]), ("वाग्भट", "३½", "हस्त", P["purple"])]
+    chips = [("चरक", "८४", "अङ्गुलि-पर्व", P["teal"]), ("सुश्रुत", "१२०", "अङ्गुल", P["saffron"]), ("वाग्भट", "३ १/२", "हस्त", P["purple"])]
     for i, (who, num, unit, c) in enumerate(chips):
         x = 40 + i * 248
-        s.rect(x, 140, 224, 112, fill=c[1], stroke=c[0], sw=2, rx=14)
+        # a rule under each name, not a card: the three totals sit on the page as text
         s.text(x + 112, 178, who, 21, c[2], bold=True, anchor="middle")
         s.text(x + 112, 218, num, 38, INK, bold=True, anchor="middle")
         s.text(x + 112, 242, unit, 17, MUTED, anchor="middle")
-    s.text(40, 306, "अञ्जलि-सीढ़ी: जल 10 से मज्जा 1 तक, फिर 1/2", 23, P["blue"][2], bold=True)
+        s.line(x + 30, 258, x + 194, 258, c[0], 3)
+    s.text(40, 306, "अञ्जलि-सीढ़ी: जल १० से मज्जा १ तक, फिर १/२", 23, P["blue"][2], bold=True)
     vals = [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
     labels = ["जल", "रस", "रक्त", "पुरीष", "श्लेष्मा", "पित्त", "मूत्र", "वसा", "मेद", "मज्जा"]
     base = 500
@@ -887,10 +892,10 @@ def rs10_pramana_anjali():
         h = v * 15
         c = P["blue"] if i < 5 else P["teal"]
         s.rect(x, base - h, 52, h, fill=c[1], stroke=c[0], sw=2, rx=8)
-        s.text(x + 26, base - h - 10, str(v), 20, c[2], bold=True, anchor="middle")
+        s.text(x + 26, base - h - 10, DEV[int(v)] if False else "".join(DEV[int(d)] for d in str(v)), 20, c[2], bold=True, anchor="middle")
         s.text(x + 26, base + 28, lab, 16, INK, anchor="middle", maxw=64)
     s.line(40, base, 760, base, LINE, 3)
-    s.text(400, 575, "मस्तिष्क, शुक्र, श्लैष्मिक ओज = 1/2 अञ्जलि", 20, MUTED, anchor="middle")
+    s.text(400, 575, "मस्तिष्क, शुक्र, श्लैष्मिक ओज = १/२ अञ्जलि", 20, MUTED, anchor="middle")
     s.add("</g>")
     return s
 
