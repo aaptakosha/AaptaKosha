@@ -1,0 +1,1413 @@
+{
+  "schema_version": 1,
+  "content_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1",
+  "kind": "assessment",
+  "title_hi": "संस्कृतम् पत्रम् II, भागः A, विषयः 4 — महत्त्वपूर्ण आयुर्वेद सुभाषित अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SN-AI",
+  "chapter_ref": "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "provenance_note": "40 MCQs written by AaptaKosha against the topic-4 note: its NCISM instruction, its two tiers (20 verified / 28 pending), its chapter map, and the verses it carries with source, पदार्थ and भावार्थ. Verse text in that note was read from the printed page images, not the OCR text layer. AIAPGET level: application, negative framing and pair-discrimination (युक्ति against अयुक्ति, विष against विषय, सुकृत against घात, the two tiers against each other). Bilingual on one item: Sanskrit in prompt_hi/options[].text_hi, English in prompt_en/options[].text_en in the same order. Explanation in Hindi with the citation.",
+  "questions": [
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q01",
+      "prompt_hi": "NCISM निर्देशानुसारं परीक्षायां किं न पृष्टव्यम्?",
+      "prompt_en": "Under the NCISM instruction, what is NOT to be asked in the examination?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भावार्थः",
+          "text_en": "भावार्थ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पदच्छेदः",
+          "text_en": "पदच्छेद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विग्रहवाक्यम्",
+          "text_en": "विग्रह-वाक्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोकपूर्णम्",
+          "text_en": "the whole श्लोक"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Topic 4 §1 का NCISM निर्देश — 'श्लोकपूर्णं न प्रष्टव्यम्'; पूछी जाती हैं पाँच क्रियाएँ: पदच्छेद, विग्रह-वाक्य, अन्वय, वाक्यार्थ, भावार्थ। इसीलिए (d) उत्तर है, जबकि शेष तीनों स्पष्टतः पूछे जाते हैं — यह नियम पूरे पेपर का है, केवल इस अध्याय का नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q02",
+      "prompt_hi": "अस्य अध्यायस्य प्रविष्टि-संख्या का, तेषु कति सत्यापिताः?",
+      "prompt_en": "How many entries does this chapter carry, and how many are verified?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "४८ प्रविष्टयः, २८ सत्यापिताः",
+          "text_en": "48 entries, 28 verified"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "५० प्रविष्टयः, २० सत्यापिताः",
+          "text_en": "50 entries, 20 verified"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "४८ प्रविष्टयः, २० सत्यापिताः",
+          "text_en": "48 entries, 20 verified"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "४१ प्रविष्टयः, २० सत्यापिताः",
+          "text_en": "41 entries, 20 verified"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Topic 4 §2 की तालिका: कुल ४८ प्रविष्टियाँ, २० ✓ सत्यापित और २८ † pending। ४१ वह संख्या है जो अन्वयलेखनम् (Topic 3) के ब्लॉक C में निर्दिष्ट श्लोकों की है — दोनों संख्याएँ अलग अध्यायों की हैं, इसलिए (d) सबसे आसान भूल है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q03",
+      "prompt_hi": "† इति चिह्नं किम् सूचयति?",
+      "prompt_en": "What does the † mark mean?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "संस्करण-मिलानं बाकी, घटकाः pending इति अङ्किताः",
+          "text_en": "edition-matching is pending and the components are marked pending"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "श्लोकः अनावश्यकः",
+          "text_en": "the verse is not required"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "श्लोकः अन्यस्मात् अध्यायात्",
+          "text_en": "the verse belongs to another chapter"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोकः दोषयुक्तः",
+          "text_en": "the verse is faulty"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Topic 4 §1–§2: † = edition-pending — जो घटक पुस्तक में नहीं मिले वे 'pending' अंकित हैं, गढ़े नहीं गए; जहाँ अर्थ-दिप्पणी से अंश पुनर्निर्मित हुआ वह उसी प्रवेश में लिखा है। 'दोषयुक्त' (d) समझ लेना सबसे बड़ी भूल है, क्योंकि † का अर्थ अपूर्णता नहीं, अभी-असत्यापित होना है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q04",
+      "prompt_hi": "विंशतितमाध्यायस्य प्रथमा संख्या किमर्थं रिक्ता?",
+      "prompt_en": "Why is the first number of chapter 20 left blank?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "श्लोकः नष्टः",
+          "text_en": "the verse is lost"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "NCISM-सूचौ च पुस्तके च द्वयोः अपि अपठनीया",
+          "text_en": "it is unreadable in both the NCISM list and the book"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अध्यायः अनावश्यकः",
+          "text_en": "the chapter is optional"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्लोकः अन्यत्र स्थानान्तरितः",
+          "text_en": "the verse was moved elsewhere"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Topic 4 §22 (२०/१): NCISM की सूची और चौखम्बा reproduction दोनों में विंशति अध्याय की पहली संख्या अपठनीय है, इसलिए न संख्या गढ़ी गई न श्लोक — प्रवेश जानबूझकर रिक्त † है। यही इस अध्याय की पद्धति है: जो पढ़ा नहीं जा सका, वह अनुमान से नहीं भरा गया।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q05",
+      "prompt_hi": "अस्य अध्यायस्य मूलपाठः कस्मात् ग्रन्थात्, केन माध्यमेन?",
+      "prompt_en": "Which book is the source text, and through what medium?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चरकसंहिता, मुद्रित संस्करणेन",
+          "text_en": "the चरकसंहिता, from a printed edition"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "NCISM-PDF एव",
+          "text_en": "the NCISM PDF itself"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "घाणेकर, Vaidyakiya Subhashita Sahityam (KSS 184, 1968), archive.org-OCR-माध्यमेन",
+          "text_en": "घाणेकर's Vaidyakiya Subhashita Sahityam (KSS 184, 1968), via archive.org's OCR"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अष्टाङ्गहृदयम्, हस्तलिखितेन",
+          "text_en": "the अष्टाङ्गहृदय, from a manuscript"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Topic 4 §26: मूलपाठ भास्कर गोविन्द घाणेकर, Vaidyakiya Subhashita Sahityam, Chaukhamba KSS 184 (1968) — पूर्ण-पाठ archive.org के OCR से; अंक-क्रम, अध्याय-क्रम और हिन्दी अर्थ वहीं से। OCR की पाठ-परत अक्षर छोड़ती है, इसलिए श्लोक पृष्ठ-चित्र से पढ़ा गया — यही §26 में स्पष्ट लिखा है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q06",
+      "prompt_hi": "श्लोक-पाठः कस्मात् पढ़ितः — पाठ-फ़ाइलतः उत पृष्ठ-चित्रतः?",
+      "prompt_en": "Was the verse text read from the text file or from the page images?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पृष्ठ-चित्रतः — पाठ-परत अक्षराणि त्यजति",
+          "text_en": "from the page images — the text layer drops characters"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्मृतितः",
+          "text_en": "from memory"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उभयतः समानम्",
+          "text_en": "equally from both"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पाठ-फ़ाइलतः, यतः सा शीघ्रतरा",
+          "text_en": "from the text file, being faster"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Topic 4 §26: पुस्तक की पाठ-परत अक्षर छोड़ती है (उदा. 'सुभाषित' → 'सुभा षत'), इसलिए हर श्लोक पृष्ठ-चित्र से पढ़ा गया और पाठ-फ़ाइल केवल खोजने के लिए प्रयोग हुई। स्मृति से पूर्ति (b) तो इस अध्याय में सर्वथा वर्जित है — यही वह नियम है जिस पर पूरा अध्याय खड़ा है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q07",
+      "prompt_hi": "अधिकतम-प्रविष्टीनां अध्यायौ कौ?",
+      "prompt_en": "Which chapters carry the most entries?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१ तथा २, प्रत्येकं ४",
+          "text_en": "1 and 2, four each"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१३ (भोजनविधि) तथा २० (विषय), प्रत्येकं ४",
+          "text_en": "13 (भोजनविधि) and 20 (विषय), four each"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१४ तथा १९, प्रत्येकं ४",
+          "text_en": "14 and 19, four each"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१० तथा १२, प्रत्येकं ४",
+          "text_en": "10 and 12, four each"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Topic 4 §2 की तालिका: १३ (भोजनविधिविधिविज्ञानीयम्) और २० (विषयविज्ञानीयम्) — दोनों में ४-४ प्रविष्टियाँ, जो सबसे अधिक हैं; बाकी अध्यायों में १ से ३। अध्याय २० में तीन ✓ और एक † है, जबकि १३ में एक ✓ और तीन † — इसीलिए संख्या देखकर अध्याय नहीं चुनना चाहिए।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q08",
+      "prompt_hi": "केषाम् अध्यायानां सर्वाः प्रविष्टयः † सन्ति (एकः अपि ✓ नास्ति)?",
+      "prompt_en": "Which chapters have no verified entry at all?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१८, १९, २०",
+          "text_en": "18, 19, 20"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१३, १४, १५",
+          "text_en": "13, 14, 15"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "२, १०, ११",
+          "text_en": "2, 10, 11"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१, ७, ८, १२, १६",
+          "text_en": "1, 7, 8, 12, 16"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Topic 4 §2 की तालिका: अध्याय १ (वैद्यकशास्त्र), ७ (प्राणायाम), ८ (स्नान), १२ (विविधाशीतपीत) और १६ (भोज्यद्रव्यस्वादुता) — इनमें एक भी ✓ नहीं, सब †। इसके विपरीत २, १० और ११ पूर्णतः ✓ हैं — दोनों सिरे याद रखने से पूरी तालिका संभल जाती है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q09",
+      "prompt_hi": "अस्य अध्यायस्य पाठे कः प्रश्नः न स्थाप्यते, कुत्र च?",
+      "prompt_en": "Where do the practice questions of this chapter live, if not in the body?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवलं शिक्षकस्य पुस्तिकायाम्",
+          "text_en": "only in the teacher's book"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "परीक्षा-खण्डे (exam_md) — पाठे प्रश्नः न",
+          "text_en": "in the exam file (exam_md) — the body carries no questions"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "न कुत्रापि",
+          "text_en": "nowhere"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पाठे एव, प्रत्येकस्य श्लोकस्य अन्ते",
+          "text_en": "in the body, after each verse"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Topic 4 §1 व §23: अध्याय का पाठ केवल पाँच क्रियाएँ और उनका प्रारूप बताता है; प्रत्येक श्लोक का अभ्यास-प्रश्न परीक्षा-खंड में है, पाठ में नहीं। यह नियम पूरे पेपर का है — नोट में प्रश्न नहीं रहते, इसीलिए 'पाठ में प्रत्येक श्लोक के बाद' (d) गलत है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q10",
+      "prompt_hi": "घाणेकर १३/१ — श्लोकः कां सिद्धान्तं ददाति?",
+      "prompt_en": "What principle does घाणेकर १३/१ state?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "द्रव्यस्य फलं द्रव्ये न, युक्तौ — युक्त्या विषम् अपि रसायनम्",
+          "text_en": "the fruit of a substance lies in युक्ति, not in the substance — by युक्ति even poison becomes a रसायन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रसायनं केवलं देवानाम्",
+          "text_en": "रसायन is only for the gods"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विषं सर्वथा वर्जनीयम्",
+          "text_en": "poison must always be avoided"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अन्नं केवलं शरीराय, न मनसे",
+          "text_en": "food serves the body alone, not the mind"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "१३/१ (चरक): अन्न प्राणभृतों के प्राण है, पर अयुक्ति से हन्ता; विष प्राणहर है, पर युक्तियुक्त होकर रसायन। अर्थात् द्रव्य का फल युक्ति (मात्रा, काल, विधि) पर है — और यही सूत्र १७/१ में मद्य पर दोहराया गया है। 'विष सर्वथा वर्जनीय' (c) इसी सिद्धान्त का उल्लंघन है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q11",
+      "prompt_hi": "घाणेकर १७/१ — मद्यं कदा अमृतसमं भवति?",
+      "prompt_en": "According to १७/१, when is मद्य like अमृत?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अल्पमात्रेण एव",
+          "text_en": "in small quantity only"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जीर्णानन्तरम् एव",
+          "text_en": "only after digestion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सर्वदा",
+          "text_en": "always"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "युक्तियुक्तं सत्",
+          "text_en": "when taken with युक्ति"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "१७/१ (चरक): मद्य स्वभाव से अन्न के समान है; अयुक्तियुक्तं रोगाय, युक्तियुक्तं यथाऽमृतम् — अर्थात् युक्ति से ही अमृत जैसा। 'अल्प मात्रा' (a) युक्ति का एक अंग है, पूरा सिद्धान्त नहीं — यही विकल्प आकर्षक है, क्योंकि मात्रा भी युक्ति में आती है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q12",
+      "prompt_hi": "घाणेकर १४/२ — कानि सुदीर्घकालेऽपि विक्रियां न यान्ति?",
+      "prompt_en": "Per १४/२, which things do not change even over a long time?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "औषधं, मन्त्रः, तीर्थम्",
+          "text_en": "medicine, mantra, pilgrimage"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धनं, गृहं, वाहनम्",
+          "text_en": "wealth, house, vehicle"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सजीर्णम् अन्नम्, सुविचक्षणः सुतः, सुशासिता स्त्री, सुसेवितः नृपतिः, सुचिन्त्य उक्तम्, सुविचार्य कृतम्",
+          "text_en": "well-digested food, a wise son, a well-governed wife, a well-served king, well-considered speech, a well-weighed deed"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवलं सजीर्णम् अन्नम्",
+          "text_en": "only well-digested food"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१४/२ (हितोपदेश): सूची में छह पद हैं — सजीर्ण अन्न, सुविचक्षण पुत्र, सुशासित स्त्री, सुसेवित राजा, सुचिन्त्य कहा गया वचन और सुविचार्य किया कार्य; ये दीर्घकाल में भी विकृत नहीं होते। 'सु-' उपसर्ग की पुनरावृत्ति ही सूची की कुंजी है — केवल अन्न बताना (d) छह में से एक लेना है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q13",
+      "prompt_hi": "घाणेकर १४/४ — 'विद्याघातः' कः?",
+      "prompt_en": "In १४/४, what is 'विद्याघात'?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कुचेलता",
+          "text_en": "कुचेलता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अनभ्यासः",
+          "text_en": "अनभ्यास — absence of practice"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्रपञ्चता",
+          "text_en": "प्रपञ्चता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जीर्णं भोजनम्",
+          "text_en": "जीर्ण भोजन"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "१४/४ (वृद्धसुश्रुत): विद्याघातः हि अनभ्यासः — विद्या का घात अभ्यास का अभाव है; स्त्रियों का घात कुचेलता, रोगों का घात जीर्ण भोजन, शत्रुओं का घात प्रपञ्चता। चार 'घात' चार वर्गों के हैं — इसीलिए कुचेलता (a) स्त्रियों का घात है, विद्या का नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q14",
+      "prompt_hi": "घाणेकर १५/७ — दानं कुत्र सफलं भवति?",
+      "prompt_en": "Per १५/७, where does दान become fruitful?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मन्दिरे दीयमानम्",
+          "text_en": "when given at a temple"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवलं विदुषे",
+          "text_en": "only to the learned"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धनिकाय दीयमानम्",
+          "text_en": "when given to the rich"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दरिद्रे दीयमानम्",
+          "text_en": "when given to the दरिद्र"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "१५/७ (हितोपदेश): जैसे मरुभूमि में वर्षा, वैसे क्षुधार्त को भोजन; और दरिद्र को दिया गया दान ही सफल — दान की सार्थकता पात्र की आवश्यकता से है। विद्वान को देना (b) श्रेष्ठ हो सकता है, पर श्लोक 'दरिद्र' कहता है — पाठ से उत्तर लेना चाहिए, सामान्य नीति से नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q15",
+      "prompt_hi": "घाणेकर १९/२ — मनुष्यः पशुभ्यः केन भिद्यते?",
+      "prompt_en": "Per १९/२, how is man distinguished from animals?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आहारेण",
+          "text_en": "by food"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मैथुनेन",
+          "text_en": "by mating"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ज्ञानेन",
+          "text_en": "by ज्ञान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "निद्रया",
+          "text_en": "by sleep"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१९/२: आहार, निद्रा, भय और मैथुन पशुओं व मनुष्यों में समान हैं; ज्ञान ही अधिक विशेष है, और ज्ञान से हीन मनुष्य पशुओं के समान — यही मनुष्य-पशु भेद की कसौटी है। चारों समान विकल्प (a, d, b) श्लोक में 'सामान्य' कहे गए हैं, इसीलिए वे जाल हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q16",
+      "prompt_hi": "घाणेकर २०/३ — विषयाः कथं विषादपि विषम्?",
+      "prompt_en": "In २०/३, how are the विषय worse than poison?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ते हि विषाद् अपि अधिकाः विषाः; विषय-अनुरागी सदा दुःखी",
+          "text_en": "they are said to be poison beyond poison, and the one attached to them is always miserable"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ते न किञ्चित् कुर्वन्ति",
+          "text_en": "they do nothing at all"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ते केवलं मनः हनन्ति",
+          "text_en": "they kill only the mind"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ते शरीरं हनन्ति",
+          "text_en": "they kill the body"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "२०/३ (शंकराचार्य): 'विषाद्विषं हि विषयाः समस्ता' — सब विषय विष से भी विष हैं, और विषयानुरागी सदा दुःखी रहता है; धन्य आस्तिक-परोपकारी है और पूजनीय शिवतत्त्वनिष्ठ। शरीर-हनन तो २०/४ का विषय है — दोनों श्लोकों को मिलाना ही सबसे आम भूल है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q17",
+      "prompt_hi": "घाणेकर २०/४ — विषं विषयाः च कथं भिद्यन्ते?",
+      "prompt_en": "How do विष and विषय differ, per २०/४?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "विषं स्मरणादपि हन्ति",
+          "text_en": "poison kills even by remembrance"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उभौ शरीरं हतः",
+          "text_en": "both kill the body"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विषयाः केवलं बुद्धिं हरन्ति",
+          "text_en": "विषय only cloud the intellect"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उपयुक्तं विषं शरीरं हन्ति; विषयाः स्मरणादपि हनन्ति",
+          "text_en": "taken poison kills the body; विषय kill even by remembrance"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "२०/४ (चन्द्रगोमी): विष और विषयों में अत्यंत दूर का अंतर है — उपयुक्त विष केवल शरीर का हनन करता है, किंतु विषय स्मरण मात्र से भी हनन करते हैं। यही भेद २०/३ से आगे जाता है: वहाँ विषय 'विष से भी विष' कहे गए, यहाँ 'स्मरण से भी' — दोनों को एक समझना भूल है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q18",
+      "prompt_hi": "घाणेकर २०/१२ — कामः केन शाम्यति?",
+      "prompt_en": "Per २०/१२, how is काम pacified?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "न भोगेन — हविषा अग्निः इव भूयः एव वर्धते",
+          "text_en": "not by enjoyment — like fire fed with आहुति it only grows"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "औषधेन",
+          "text_en": "by medicine"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "भोगेन",
+          "text_en": "by enjoyment"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उपवासेन",
+          "text_en": "by fasting"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "२०/१२ (मनु): 'न जातु कामः कामानामुपभोगेन शाम्यति' — काम कभी भोग से शांत नहीं होता; जैसे आहुति से अग्नि और बढ़ती है, वैसे ही भोग से काम बढ़ता है। भोग से शांति (c) वही भ्रम है जिसे श्लोक सीधे नकारता है — इसीलिए यह श्लोक संयम-विवेचन का आधार है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q19",
+      "prompt_hi": "घाणेकर १२/६ — घृतस्य महिमा कस्मिन् काव्ये?",
+      "prompt_en": "The verse on घृत at १२/६ comes from which work?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नैषधीयचरितम्",
+          "text_en": "नैषधीयचरित"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शिशुपालवधः",
+          "text_en": "शिशुपालवध"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "किरातार्जुनीयम्",
+          "text_en": "किरातार्जुनीय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रघुवंशः",
+          "text_en": "रघुवंश"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "१२/६: स्रोत शिशुपालवध; पुस्तक में यह अंक (९) पर पठित है जबकि NCISM-क्रम से (६) है, और द्वितीय पाद अपठनीय होने से प्रवेश † है। रघुवंश आदि (d, c, a) भी महाकाव्य हैं, पर स्रोत-पंक्ति में शिशुपालवध ही लिखा है — स्रोत-टिप्पणी पढ़ना ज़रूरी है, अनुमान नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q20",
+      "prompt_hi": "घाणेकर १२/१ — दूध की श्रेष्ठता किससे सिद्ध होती है?",
+      "prompt_en": "Per १२/१, on what does the excellence of milk rest?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मूल्येन",
+          "text_en": "its price"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मात्रया",
+          "text_en": "its quantity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्नेह-भागेन",
+          "text_en": "its स्नेह (fat) content"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "श्वेत-वर्णेन",
+          "text_en": "its white colour"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१२/१ (शार्ङ्गधरपद्धति): तपाने, जमाने व मथने पर स्नेह (मक्खन) निकलने वाले सहज-मधुर पवित्र दूध के साथ तुलना में कौन ठहर सकता है — अर्थात् दूध की श्रेष्ठता उसके स्नेह-भाग से सिद्ध होती है। वर्ण और मूल्य (d, a) बाहरी लक्षण हैं, शास्त्रीय आधार नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q21",
+      "prompt_hi": "घाणेकर ९/१२ — शुद्धेः कति स्तराः, के च?",
+      "prompt_en": "Per ९/१२, how many levels of शुद्धि and which?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पञ्च — पञ्चमहाभूतानि",
+          "text_en": "five — the five elements"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "त्रयः — कायः, वाक्, मनः",
+          "text_en": "three — body, speech, mind"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "द्वौ — बाह्यः, आभ्यन्तरः",
+          "text_en": "two — outer and inner"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चत्वारः — कायः, वाक्, मनः, बुद्धिः",
+          "text_en": "four — body, speech, mind, intellect"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "९/१२ (मनु): शुद्धि के चार स्तर — काय, वाक्, मन और बुद्धि; इसीलिए आयुर्वेद का शौच केवल बाह्य स्नान नहीं। तीन (b) सबसे आकर्षक गलत विकल्प है, क्योंकि 'काय-वाक्-मन' का त्रिक प्रसिद्ध है — बुद्धि चौथा स्तर जोड़ती है, और यही श्लोक का बिंदु है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q22",
+      "prompt_hi": "घाणेकर ९/१३ — 'मनःशुद्धिः' किं विज्ञेया?",
+      "prompt_en": "Per ९/१३, what is मनःशुद्धि known as?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तीर्थयात्रा",
+          "text_en": "pilgrimage"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धर्मेण अध्यात्मविद्या",
+          "text_en": "अध्यात्मविद्या through धर्म"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "जलेन स्नानम्",
+          "text_en": "bathing in water"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उपवासः",
+          "text_en": "fasting"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "९/१३ (विशिष्टसंहिता): 'मनःशुद्धिश्च विज्ञेया धर्मेणाध्यात्मविद्या' — मन की शुद्धि धर्म के द्वारा अध्यात्मविद्या है; पूर्वार्ध अपठनीय होने से प्रवेश † है। जल-स्नान (c) काय-शुद्धि है, मनःशुद्धि नहीं — यही ९/१२ के चार स्तरों से इस श्लोक का सम्बन्ध है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q23",
+      "prompt_hi": "घाणेकर १८/२ — प्रज्ञा की परिभाषा?",
+      "prompt_en": "The definition of प्रज्ञा at १८/२ is:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नवनवोन्मेषशालिनी प्रतिमा",
+          "text_en": "a प्रतिभा that has ever-new unfolding"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्मरणशक्तिः",
+          "text_en": "memory"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धारणाशक्तिः",
+          "text_en": "retention"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वाक्पटुता",
+          "text_en": "eloquence"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "१८/२ (रुद्रटवाद्य): 'प्रज्ञा नवनवोन्मेषशालिनी प्रतिमा मता' — प्रज्ञा वह प्रतिभा है जो नव-नव उन्मेष से युक्त हो, अर्थात् नित्य नव विचारों का उदय। स्मृति और धृति (b, c) भिन्न शक्तियाँ हैं (Topic 1 §4.2–4.3) — तीनों 'बुद्धि-वर्ग' में हैं, इसलिए यह भेद ज़रूरी है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q24",
+      "prompt_hi": "घाणेकर १९/४ — जायापत्योः विभागः किमर्थं न जायते?",
+      "prompt_en": "Per १९/४, why is there no division between husband and wife?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवलं धनार्थम्",
+          "text_en": "only for property"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवलं सन्तानार्थम्",
+          "text_en": "only for offspring"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उभौ एका एव इकाई मान्यौ",
+          "text_en": "the two are held to be one unit"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धर्मः एवं वदति, प्रमाणं नास्ति",
+          "text_en": "custom says so, without authority"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१९/४ (आपस्तम्ब धर्मसूत्र): 'जायापत्योर्न विभागो जायते' — जाया और पति का विभाग नहीं होता, दोनों एक ही इकाई माने गए हैं; लघु सूत्र-वाक्य का पूरा अर्थ यही है। यह वैवाहिक ब्रह्मचर्य-अध्याय का आधार है, इसीलिए इसे 'केवल सन्तान' या 'केवल धन' तक सीमित करना (b, a) अर्थ छोटा कर देना है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q25",
+      "prompt_hi": "घाणेकर १६/५ — विपत्ति के बाद सुख कैसा प्रतीत होता है?",
+      "prompt_en": "Per १६/५, how does pleasure feel after a calamity?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अधिकम् अपि अल्पं भवति",
+          "text_en": "even much seems little"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पूर्ववत् एव तिष्ठति",
+          "text_en": "it stays exactly as before"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सर्वथा नष्टं भवति",
+          "text_en": "it is destroyed altogether"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अल्पम् अपि अधिकं प्रतीतं भवति",
+          "text_en": "even a little seems more"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "१६/५ (दृढनाथशतक): 'व्यसनान्तरं सौख्यं स्वल्पमप्यधिकं भवेत्' — विपत्ति के बाद अल्प सुख भी अधिक प्रतीत होता है; कषाय रस के आस्वाद की उपमा वहीं से आती है। द्वितीय पाद आंशिक होने से प्रवेश † है — अर्थ स्पष्ट, पर पाठ की अंतिम पुष्टि बाकी।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q26",
+      "prompt_hi": "घाणेकर १६/६ — रुचि कुतः जायते?",
+      "prompt_en": "Per १६/६, where does taste come from?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मूल्येन",
+          "text_en": "from price"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ऋतुना",
+          "text_en": "from the season"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अभ्यासात् — कटुद्रव्यम् अपि प्रियं भवति",
+          "text_en": "from practice — even a pungent substance becomes dear"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जन्मना एव",
+          "text_en": "from birth alone"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१६/६ (योगवासिष्ठ): अभ्यास से कटु द्रव्य भी प्रिय हो जाता है — एक को मधुर रुचता है, दूसरे को नीम; अर्थात् रुचि पदार्थ में नहीं, अभ्यास में है। जन्म (d) मान लेना सबसे आसान भूल है, क्योंकि रुचि स्वभाव जैसी लगती है — श्लोक उसे अभ्यास से जोड़ता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q27",
+      "prompt_hi": "घाणेकर १३/८ — कस्य श्लोक-प्रकारस्य उदाहरणम्?",
+      "prompt_en": "१३/८ is an example of which kind of verse?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पहेली-श्लोकः, यस्य उत्तरं पुस्तक-अर्थात् गृह्यते",
+          "text_en": "a riddle-verse, whose answer is taken from the book's meaning"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "निदान-श्लोकः",
+          "text_en": "a diagnostic verse"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रसायन-श्लोकः",
+          "text_en": "a rejuvenation verse"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मङ्गलाचरणम्",
+          "text_en": "a benediction"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "१३/८: यह पहेली-श्लोक है — अंशतः पुनर्निर्मित, उत्तर पुस्तक-अर्थ से (छाछ दुर्लभ/श्रेष्ठ, जयन्त शक्रपुत्र, विष्णुपद दुर्लभ)। मूलपाठ † है, इसलिए शब्द-रूप गढ़ा नहीं गया — इसी प्रकार के प्रवेश में 'पहेली' शब्द ही उसकी पहचान है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q28",
+      "prompt_hi": "घाणेकर १३/९ — 'अति सर्वत्र वर्जयेत्' कथं प्रकटीभवति?",
+      "prompt_en": "How does १३/९ express 'avoid excess everywhere'?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "उपमया",
+          "text_en": "by a simile"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चतुर्भिः 'न अति'-पदैः — स्नेह, सौहित्य, प्रगे, सायम्",
+          "text_en": "by four 'न अति' phrases — oil, repletion, early hour, evening"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "एकेन एव पदेन",
+          "text_en": "by a single word"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्रश्नेन",
+          "text_en": "by a question"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "१३/९ (मनु): चारों पाद 'न अति' से चलते हैं — न अति-स्नेह, न अति-सौहित्य, न अति-प्रगे, न अति-सायम्; अर्थात् मात्रा और काल दोनों में मध्य मार्ग। एक ही पद से कहना (c) इस श्लोक की रचना को नकार देता है, क्योंकि पूरा बल पुनरावृत्ति पर है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q29",
+      "prompt_hi": "घाणेकर १५/१० — क्षुधा किं कथ्यते?",
+      "prompt_en": "Per १५/१०, what is hunger said to be?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "औषधम्",
+          "text_en": "a medicine"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पाप्मा मतिः",
+          "text_en": "पापबुद्धि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "देहस्य बलम्",
+          "text_en": "the body's strength"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रोगः",
+          "text_en": "a disease"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "१५/१० (ऐतरेय ब्राह्मण): 'अशनाया वै पाप्मा मतिः' — क्षुधा ही पापबुद्धि है, अर्थात् भूख में बुद्धि विकृत हो उठती है; लघु वाक्य होने से अर्थ स्पष्ट है, शब्द-रूप की पुष्टि † बाकी। बल (c) या औषध (a) कहना श्लोक के विपरीत है — यहाँ क्षुधा को हानिकर बताया गया है, पोषक नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q30",
+      "prompt_hi": "घाणेकर १७/४ — मद-त्रयं किम्?",
+      "prompt_en": "What is the threefold मद in १७/४?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रमादः, मदिरा, लक्ष्मीः",
+          "text_en": "प्रमाद, मदिरा and लक्ष्मी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सत्त्वम्, रजस्, तमः",
+          "text_en": "सत्त्व, रजस्, तमस्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धनम्, यशः, रूपम्",
+          "text_en": "wealth, fame, beauty"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वातः, पित्तम्, कफः",
+          "text_en": "वात, पित्त, कफ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "१७/४: तीन मद — देखते ही उन्माद करती है एक (प्रमाद), पीते ही दूसरी (मदिरा-मद), और संचय से तीसरी (लक्ष्मी-मद)। त्रिदोष (d) और त्रिगुण (b) भी 'तीन' की सूचियाँ हैं, इसलिए वे विकल्प आकर्षक हैं — पर श्लोक मदों की गणना करता है, दोष या गुणों की नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q31",
+      "prompt_hi": "घाणेकर २/१ — मुख्याः संहिताः काः, कति च?",
+      "prompt_en": "Which are the principal संहिता, and how many?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवलं चरकः",
+          "text_en": "चरक alone"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक, सुश्रुत, वाग्भट, माधव — चतस्रः",
+          "text_en": "four, adding माधव"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चरक, सुश्रुत, वाग्भट — तिस्रः",
+          "text_en": "चरक, सुश्रुत and वाग्भट — three"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरक, सुश्रुत — द्वे",
+          "text_en": "चरक and सुश्रुत — two"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "२/१ (हारीत): 'चरकः सुश्रुतश्चैव वाग्भटश्च तथाऽपरे' — तीन मुख्य संहिताएँ, और वे युगे-युगे रहती हैं; 'युगे युगे' का अर्थ यह भी है कि युग बदलने पर भी ये तीन प्रधान माने गए। माधव (b) लघुत्रयी का है, मुख्य संहिता का नहीं — यही भेद यहाँ काम आता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q32",
+      "prompt_hi": "घाणेकर २/७ — अष्टाङ्गसंग्रहं जाननेन किं सिद्ध्यति?",
+      "prompt_en": "Per २/७, what is gained by knowing the अष्टाङ्गसंग्रह?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवलं रसशास्त्रम्",
+          "text_en": "only रसशास्त्र"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवलं शल्यचिकित्सा सिद्ध्यति",
+          "text_en": "only surgery is mastered"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "किमपि न सिद्ध्यति",
+          "text_en": "nothing at all"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों तंत्रों का पृथक् परिश्रम व्यर्थ हो जाता है — वही पर्याप्त सार है",
+          "text_en": "the separate labour on the two तंत्र becomes pointless — it is itself the sufficient essence"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "२/७: अष्टाङ्गसंग्रह जानने पर दोनों तंत्रों (चरक-सुश्रुत) का पृथक् परिश्रम व्यर्थ है, और न जानने पर भी उनमें वही श्रम व्यर्थ — अर्थात् संग्रह ही पर्याप्त सार है। 'कुछ नहीं सिद्ध होता' (c) तो श्लोक का उल्टा है; यही श्लोक आगे अष्टाङ्गसंग्रह की पर्याप्तता का प्रमाण बनता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q33",
+      "prompt_hi": "घाणेकर ४/३ — दानों में कः श्रेष्ठः?",
+      "prompt_en": "Per ४/३, which gift is the best?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सुवर्णदानम्",
+          "text_en": "gold"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वस्त्रदानम्",
+          "text_en": "clothing"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अभयदानम्",
+          "text_en": "the gift of fearlessness"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अन्नदानम्",
+          "text_en": "food"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "४/३ (काशीखण्ड): अनेक दान हैं और प्रत्येक अपना फल देता है, किंतु अभयदान के समान कोई नहीं — इसीलिए 'दानों में सर्वोच्च'। अन्नदान (d) लोक-प्रसिद्ध है, पर श्लोक अभयदान को सर्वश्रेष्ठ कहता है — और यही वैद्य के काम (आरोग्य = अभय) से जुड़ता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q34",
+      "prompt_hi": "घाणेकर ५/३ — स्वस्थस्य लक्षणानि?",
+      "prompt_en": "The marks of a स्वस्थ person, per ५/३:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "समदोषः, समाग्निः, समधातुमलक्रियः, प्रसन्नात्मेन्द्रियमनाः",
+          "text_en": "balanced दोष, balanced अग्नि, balanced धातु-मल-क्रिया, and a pleased आत्मन्, senses and mind"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बलवान्, स्थूलः च",
+          "text_en": "strong and stout"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवलं प्रसन्नमनाः",
+          "text_en": "a pleased mind alone"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवलं समदोषः",
+          "text_en": "balanced दोष alone"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "५/३ (सुश्रुत): स्वास्थ्य = दोष-साम्य + अग्नि-साम्य + धातु-मल-क्रिया का साम्य + प्रसन्न आत्मा-इन्द्रिय-मन; चारों अंग साथ चाहिए। केवल दोष-साम्य (d) लेना सबसे आम भूल है, क्योंकि 'समदोष' सबसे पहले आता है — पर श्लोक मानसिक प्रसन्नता भी जोड़ता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q35",
+      "prompt_hi": "घाणेकर ६/४ — 'शनैः शनैः' का क्या तात्पर्य?",
+      "prompt_en": "What does 'शनैः शनैः' in ६/४ enjoin?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "व्यायामः केवलं युवभिः",
+          "text_en": "exercise only by the young"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "व्यायामः अभ्यासश्च क्रमेण, अकस्मात् अति न",
+          "text_en": "exercise and practice gradually, not all at once"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "व्यायामः सर्वथा वर्ज्यः",
+          "text_en": "exercise is to be avoided"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "व्यायामः केवलं प्रातः",
+          "text_en": "exercise only in the morning"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "६/४ (चाणक्यनीति): शनैः-शनैः करने से ही लाभ होता है, अकस्मात् अति से हानि — यही व्यायाम-विधि का नियम है। 'वर्ज्य' (c) कहना श्लोक के विपरीत है, क्योंकि वह व्यायाम को मना नहीं करता, उसकी गति तय करता है — यही अन्तर परीक्षा में पूछा जाता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q36",
+      "prompt_hi": "घाणेकर ६/१ — व्यायाम की परिभाषा किस स्रोत से?",
+      "prompt_en": "The definition of व्यायाम at ६/१ comes from which source?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सुश्रुत",
+          "text_en": "सुश्रुत"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वाग्भट",
+          "text_en": "वाग्भट"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चरक",
+          "text_en": "चरक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धन्वन्तरि",
+          "text_en": "धन्वन्तरि"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "६/१: स्रोत धन्वन्तरि; प्रथम पाद अपठनीय होने से प्रवेश † है और केवल परिभाषा-अंश पढ़ा गया। चरक-सुश्रुत-वाग्भट (c, a, b) तो मुख्य संहिताएँ हैं (२/१), इसलिए वे विकल्प स्वाभाविक लगते हैं — पर स्रोत-पंक्ति में धन्वन्तरि ही लिखा है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q37",
+      "prompt_hi": "घाणेकर ७/१७ — 'युक्त-अयुक्त' का प्रसंग किस स्रोत से?",
+      "prompt_en": "The युक्त / अयुक्त theme at ७/१७ comes from which source?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मनु",
+          "text_en": "मनु"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक",
+          "text_en": "चरक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शिशुपालवध",
+          "text_en": "शिशुपालवध"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हठयोगप्रदीपिका",
+          "text_en": "हठयोगप्रदीपिका"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "७/१७: स्रोत हठयोगप्रदीपिका — युक्त-अयुक्त का प्रसंग प्राणायाम-अध्याय में आता है। यह वही 'युक्ति' शब्द है जो १३/१ और १७/१ में द्रव्य के फल का आधार है — तीन अध्यायों में एक ही सूत्र, पर तीन अलग स्रोत।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q38",
+      "prompt_hi": "घाणेकर ८/१३ — स्नान के निषेध किस स्रोत से, कति?",
+      "prompt_en": "The prohibitions on bathing at ८/१३ — which source, how many?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सुश्रुत; चत्वारः",
+          "text_en": "सुश्रुत; four"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मनु; पञ्च निषेधाः",
+          "text_en": "मनु; five prohibitions"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वाग्भट; षट्",
+          "text_en": "वाग्भट; six"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरक; त्रयः",
+          "text_en": "चरक; three"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "८/१३: स्रोत मनु और स्नान के पाँच निषेध — यह प्रवेश † है, क्योंकि पूर्ण पाठ छपे संस्करण से मिलाना बाकी। संख्या और स्रोत दोनों एक ही पंक्ति में दिए हैं, इसलिए 'कति' और 'किस स्रोत' साथ पूछना ही ठीक है — अलग-अलग याद रखने पर यही जोड़ी गड़बड़ाती है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q39",
+      "prompt_hi": "घाणेकर १०/१ — जल के विषय में मुख्य बात?",
+      "prompt_en": "The main teaching of १०/१ on water is:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "जलं सर्वथा वर्ज्यम्",
+          "text_en": "water is to be avoided"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जल केवलं पिपासायै",
+          "text_en": "water is only for thirst"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "जल के बिना न अन्न-पाचन न जीवन — जल ही प्राण",
+          "text_en": "without water there is neither digestion nor life — water is प्राण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जलं केवलं स्नानाय",
+          "text_en": "water is only for bathing"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१०/१ (अष्टाङ्गसंग्रह): जल जीवन और पाचन दोनों का आधार है — इसीलिए 'जल ही प्राण' और जल-शुद्धि पूरे आहार-विज्ञान का आधार बनती है। 'केवल पिपासा' (b) जल को छोटा कर देता है; जल-वर्जन (a) तो श्लोक के सर्वथा विरुद्ध है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.04-ayurveda-subhashita.set-1.q40",
+      "prompt_hi": "घाणेकर ११/१ — अन्न की निरुक्ति किस स्रोत से?",
+      "prompt_en": "The derivation of अन्न at ११/१ comes from which source?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तैत्तिरीयोपनिषद्",
+          "text_en": "तैत्तिरीयोपनिषद्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक",
+          "text_en": "चरक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अष्टाङ्गसंग्रह",
+          "text_en": "अष्टाङ्गसंग्रह"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मनु",
+          "text_en": "मनु"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "११/१: स्रोत तैत्तिरीयोपनिषद् — 'अन्नात् भूतानि जायन्ते… अन्नेन वर्धन्ते… अन्नं तत् उच्यते'; अर्थात् अन्न से भूत उत्पन्न और वर्धित होते हैं। अष्टाङ्गसंग्रह (c) पिछले अध्याय (१०/१) का स्रोत है — दोनों अध्याय साथ पढ़े जाते हैं, इसीलिए यह युग्म भ्रम पैदा करता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.04-ayurveda-subhashita"
+      ],
+      "points": 1
+    }
+  ]
+}

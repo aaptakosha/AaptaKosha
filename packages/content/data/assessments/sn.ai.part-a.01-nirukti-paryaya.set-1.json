@@ -1,0 +1,1413 @@
+{
+  "schema_version": 1,
+  "content_id": "sn.ai.part-a.01-nirukti-paryaya.set-1",
+  "kind": "assessment",
+  "title_hi": "संस्कृतम् पत्रम् II, भागः A, विषयः 1 — निरुक्ति तथा पर्यायपदानि अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SN-AI",
+  "chapter_ref": "note.sanskrit.paper-2.part-a.01-nirukti-paryaya",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "provenance_note": "40 MCQs written by AaptaKosha against the topic-1 note's own derivations, synonym rules and group lists (section numbers in refs). AIAPGET level: application, negative framing and pair-discrimination, four plausible options with one unambiguously best, distractors from the neighbouring category. Bilingual on one item: Sanskrit in prompt_hi/options[].text_hi, English in prompt_en/options[].text_en in the same order, Sanskrit technical terms kept in the English line where translation would lose the distinction. Explanation in Hindi with the Sanskrit citation.",
+  "questions": [
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q01",
+      "prompt_hi": "शरीरम् इति शब्दस्य व्युत्पत्तिः (शृ हिंसायाम् + ईरन्) शरीरस्य कां विशेषतां सूचयति?",
+      "prompt_en": "The derivation of शरीरम् (शृ 'to injure/wear away' + ईरन्) points to which property of the body?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आकारं स्थिरतां च",
+          "text_en": "its shape and stability"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "नित्यं क्षयम्",
+          "text_en": "its continual wearing away"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धातूनां धारणम्",
+          "text_en": "its holding of the धातु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वर्णस्य परिवर्तनम्",
+          "text_en": "change of colour"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "शीर्यते इति शरीरम् — 'जो निरन्तर घिसा जाता है, वही शरीर' (Topic 1 §2.2)। धारण (c) अस्थि की व्युत्पत्ति का काम है (अस्यते धार्यते इति अस्थि, §3.5) — शरीर और अस्थि दोनों 'शरीर' के प्रसंग में आते हैं, इसलिए यही विकल्प भ्रम पैदा करता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q02",
+      "prompt_hi": "'मन्यते जानाति अनेन इति मनः' — अत्र मनसः करणत्वं केन स्पष्टम्?",
+      "prompt_en": "'मन्यते जानाति अनेन इति मनः' — what in this derivation establishes that मनस् is an instrument?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "'अनेन' इति तृतीया-प्रयोगः",
+          "text_en": "the instrumental 'अनेन'"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "असुन्-प्रत्ययः",
+          "text_en": "the असुन् affix"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धातोः अर्थः",
+          "text_en": "the sense of the root"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पुंल्लिङ्गम्",
+          "text_en": "the masculine gender"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§2.3: 'अनेन' (इसके द्वारा) तृतीया ही बताती है कि मनस् जानने का साधन है, व्यक्ति नहीं। प्रत्यय (b) केवल शब्द बनाता है; भाव यहीं तृतीया से आता है — इसीलिए यह प्रश्न व्युत्पत्ति के भीतर के भेद पर टिका है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q03",
+      "prompt_hi": "'वाति गच्छति इति वातः' — एषा व्युत्पत्तिः कस्य दोषस्य?",
+      "prompt_en": "'वाति गच्छति इति वातः' is the derivation of which दोष?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कफस्य",
+          "text_en": "कफ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रक्तस्य",
+          "text_en": "रक्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पित्तस्य",
+          "text_en": "पित्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वातस्य",
+          "text_en": "वात"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§2.6: वा (गतौ) + क्त → वातः, और व्युत्पत्ति ही परिभाषा है — वात गति का दोष है। रक्त की व्युत्पत्ति रञ्ज् (रागे) से है, दोष नहीं (§3.2) — 'गति' और 'रञ्जन' दो अलग क्रियाएँ हैं, इसलिए (b) गलत।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q04",
+      "prompt_hi": "'रज्यते इति रक्तम्' — अस्यां व्युत्पत्तौ कां शारीरिकीं क्रियां निहिता?",
+      "prompt_en": "In 'रज्यते इति रक्तम्', which physiological process is built into the word?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रसस्य पाकः",
+          "text_en": "the digestion of रस"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रक्तस्य स्तम्भनम्",
+          "text_en": "the clotting of रक्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रसस्य रञ्जनम्",
+          "text_en": "the colouring of रस"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रक्तस्य स्रवणम्",
+          "text_en": "the flow of रक्त"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§3.2: रञ्ज् (रागे) + क्त — 'जो रंगा गया', अर्थात् रस जो रंग ले चुका है; व्युत्पत्ति ही शरीर-क्रिया बताती है। पाक (a) अग्नि का काम है और स्रवण/स्तम्भन रक्त के गुण-कर्म हैं, पर शब्द में वही अर्थ नहीं है — इसलिए यह विकल्प व्युत्पत्ति से नहीं, सामान्य ज्ञान से आता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q05",
+      "prompt_hi": "मेदः इति शब्दः कस्मात् धातोः, केन प्रत्ययेन?",
+      "prompt_en": "मेदः is derived from which root, with which affix?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मा (माने) + क्तिन्",
+          "text_en": "मा (māne) + क्तिन्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मृज् (शौचे) + क्त",
+          "text_en": "मृज् (śauche) + क्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मन् (ज्ञाने) + असुन्",
+          "text_en": "मन् (jñāne) + असुन्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मिद् (स्नेहने) + असुन्",
+          "text_en": "मिद् (snehane) + असुन्"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§3.4: मिद् (स्नेहने) + असुन् → मेद्यते स्निह्यते इति मेदः — 'जो स्निग्ध है'; गुण-सूची में भी मेद स्नेह का धातु है। मन् + असुन् मनस् का है (§2.3) — प्रत्यय एक, धातु अलग, इसलिए यह युग्म सबसे अधिक गड़बड़ाता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q06",
+      "prompt_hi": "अस्थि-शब्दस्य व्युत्पत्तिः (अस् क्षेपणे + थि) कां क्रियां सूचयति?",
+      "prompt_en": "The derivation of अस्थि (अस् 'to throw/ uphold' + थि) expresses which function?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पूरणम्",
+          "text_en": "filling"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धारणम्",
+          "text_en": "support"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आच्छादनम्",
+          "text_en": "covering"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पेषणम्",
+          "text_en": "grinding"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§3.5: अस्यते धार्यते इति अस्थि — 'जो धारण किया जाता है/धारण करता है'; व्युत्पत्ति ही कार्य देती है। शेष तीनों क्रियाएँ अन्य धातुओं की हैं और शरीर-धातुओं के अन्य प्रसंगों में आती हैं, पर अस्थि के शब्द में नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q07",
+      "prompt_hi": "शुक्रम् — शुच् (दीप्तौ) + रक्। अस्यां व्युत्पत्तौ किं निहितम्?",
+      "prompt_en": "शुक्रम् (शुच् 'to shine/purify' + रक्) — what does the derivation carry?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धातोः गतिः",
+          "text_en": "the tissue's movement"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धातोः मानम्",
+          "text_en": "the tissue's measurement"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धातोः शास्त्रीयम् मूल्याङ्कनम् (दीप्तिः, शुद्धिः)",
+          "text_en": "the classical valuation of the tissue — brightness, purity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धातोः स्थितेः वर्णनम्",
+          "text_en": "a description of the tissue's position"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§3.7: व्युत्पत्ति शरीर-वर्णन नहीं, शास्त्रीय मूल्यांकन देती है — 'दीप्त/शुद्ध' वाला। स्थिति (d) मज्जा की व्युत्पत्ति का काम है (§3.6: मज्ज् मज्जने — भीतर बंद), इसलिए दोनों धातुओं की व्युत्पत्तियाँ अलग-अलग प्रकार की हैं और यही भेद प्रश्न का केंद्र है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q08",
+      "prompt_hi": "'इन्द्रस्य इदम् इन्द्रियम्' — अस्यां व्युत्पत्तौ इन्द्रियाणां किं स्थानम्?",
+      "prompt_en": "'इन्द्रस्य इदम् इन्द्रियम्' — what position do the senses get in this derivation?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रभोः करणानि",
+          "text_en": "instruments of a lord (आत्मन्)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मनसः अंशाः",
+          "text_en": "parts of मनस्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ज्ञानस्य स्वतन्त्राः स्रोताः",
+          "text_en": "independent sources of knowledge"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पञ्चभूतानां विकाराः",
+          "text_en": "modifications of the five elements"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§3.8: इन्द्र = आत्मन् उसके ईश्वर-अंश में; इन्द्रियाँ उसके करण हैं, स्वतन्त्र ज्ञान-स्रोत नहीं। पञ्चभूत-विकार (d) सांख्य/आयुर्वेद का सामान्य सिद्धान्त है, पर इस व्युत्पत्ति से नहीं आता — इसलिए 'सही सिद्धान्त' और 'इस शब्द का अर्थ' को अलग रखना पड़ता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q09",
+      "prompt_hi": "कस्य शब्दस्य व्युत्पत्तौ 'प्र' उपसर्गः अर्थस्य निर्णायकः, केवलम् आकर्षकः न?",
+      "prompt_en": "In which word's derivation does the prefix 'प्र' decide the meaning, rather than merely decorate it?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रकृति",
+          "text_en": "प्रकृति"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "प्रज्ञा",
+          "text_en": "प्रज्ञा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्रसरः",
+          "text_en": "प्रसर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्रकोपः",
+          "text_en": "प्रकोप"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.6: प्र + ज्ञा (अवबोधने) + अङ् — प्रकर्षेण जानाति इति प्रज्ञा, अर्थात् विवेकपूर्ण ज्ञान; 'प्र' के बिना केवल ज्ञान रह जाता। प्रकोप, प्रसर और प्रकृति भी प्र-उपसर्ग लेते हैं, पर वहाँ वह तीव्रता/गति बताता है, 'विवेक' नहीं — इसीलिए उत्तर केवल प्रज्ञा है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q10",
+      "prompt_hi": "'रुजति हिनस्ति इति रोगः' — अस्यां व्युत्पत्तौ रोगः केन परिभाषितः?",
+      "prompt_en": "In 'रुजति हिनस्ति इति रोगः', a disease is defined by what?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तेन यत् करोति तेन",
+          "text_en": "what it does"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तस्य स्थानेन",
+          "text_en": "its site"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "तस्य कालेन",
+          "text_en": "its timing"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "तस्य स्वरूपेण",
+          "text_en": "its essential nature"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.11: रुज् (हिंसायाम्) + घञ् — रोग 'जो हिंसा करता है' उससे परिभाषित है, स्वरूप से नहीं; व्युत्पत्ति जानबूझकर हिंसक है। स्थान और काल रोग के वर्णन के अङ्ग हैं, पर शब्द की परिभाषा नहीं — इसलिए (b), (c) 'सही जानकारी, गलत उत्तर' हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q11",
+      "prompt_hi": "धी, धृति, स्मृति — एतासां त्रयीणां मध्ये का धियं विचलनात् रक्षति?",
+      "prompt_en": "Of धी, धृति and स्मृति, which one keeps धी from being carried away?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्मृतिः",
+          "text_en": "स्मृति"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धीः",
+          "text_en": "धी"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "धृतिः",
+          "text_en": "धृति"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मतिः",
+          "text_en": "मति"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.2: धृ (धारणे) + क्तिन् → धारणं धृतिः; व्युत्पत्ति ही परिभाषा है — धृति वह है जो धी को बह जाने से रोकती है। धी स्वयं विचारती है (§4.1) और स्मृति स्मरण करती है (§4.3) — तीनों प्रज्ञापराध-क्रम में साथ आती हैं, इसलिए कार्य बदलते ही उत्तर बदलता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q12",
+      "prompt_hi": "मतिः तथा मनः — उभयोः व्युत्पत्तिः एकस्माद् एव धातोः। सः धातुः कः?",
+      "prompt_en": "मति and मनस् share one root. Which one?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मृज् (शौचे)",
+          "text_en": "मृज् (śauche)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मा (माने)",
+          "text_en": "मा (māne)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मिद् (स्नेहने)",
+          "text_en": "मिद् (snehane)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मन् (ज्ञाने)",
+          "text_en": "मन् (jñāne)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.5 और §2.3: दोनों मन् (ज्ञाने) से हैं — मन्यते जानाति अनेन इति मनः (असुन्), मन्यते इति मतिः (क्तिन्)। इसीलिए उत्तरों में ये दोनों सबसे अधिक मिलाए जाते हैं; मिद् मेद का धातु है (§3.4), मृज् शौच का।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q13",
+      "prompt_hi": "आत्मन्-शब्दस्य द्वौ व्युत्पत्ती पठ्येते — अन् (प्राणने) तथा अत (सातत्यगमने)। उत्तरे किं कर्तव्यम्?",
+      "prompt_en": "Two derivations are given for आत्मन् — अन् (to breathe) and अत (to move without break). In an answer one should:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "उभे अपि दातव्ये, यतः ते आत्मनः द्वौ शास्त्रीयौ वर्णौ स्तः",
+          "text_en": "give both, because they are the two classical descriptions of it"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "व्युत्पत्तिं न लिखेत्, केवलं पर्यायान्",
+          "text_en": "skip the derivation and give synonyms only"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्रथमां स्वीकृत्य द्वितीयां त्यजेत्",
+          "text_en": "take the first and drop the second"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवलं धातुं लिखेत्, अर्थं न",
+          "text_en": "write only the root, not the sense"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.10: अन् = जीवन, अत = सर्वत्र व्याप्ति — दोनों व्युत्पत्तियाँ आत्मा के दो शास्त्रीय वर्णन हैं, इसलिए उत्तर में दोनों देने चाहिए, एक चुनकर दूसरी छोड़नी नहीं। यह अपवाद इसीलिए पूछा जाता है कि बाकी शब्दों में एक ही व्युत्पत्ति दी जाती है — नियम को अपवाद से अलग पहचानना ही प्रश्न है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q14",
+      "prompt_hi": "'निश्चीयते अनेन इति निदानम्' — अनेन शब्देन निदानस्य कौ अर्थौ सिध्यतः?",
+      "prompt_en": "'निश्चीयते अनेन इति निदानम्' — which two senses of निदान does the derivation support?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "औषधम्, मात्रा च",
+          "text_en": "the drug, and the dose"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रोगः, रोगी च",
+          "text_en": "the disease, and the patient"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कारणम्, निर्णयः च",
+          "text_en": "the cause, and the determination"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्थानम्, कालः च",
+          "text_en": "the site, and the time"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.12: नि + दा (दाने) + ल्युट् — 'जिससे निश्चय किया जाता है'; इसीलिए निदान शब्द में कारण और निर्णय दोनों अर्थ हैं, और पाठ्यक्रम को दोनों चाहिए (निदान-अध्याय और निदान-क्रिया)। रोग और रोगी अलग शब्द हैं (§4.11, §4.13) — सूची में पास होने से भ्रम होता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q15",
+      "prompt_hi": "'रोगः अस्य अस्ति इति रोगी' — अत्र कः प्रत्ययः स्वामित्वं बोधयति?",
+      "prompt_en": "In 'रोगः अस्य अस्ति इति रोगी', which affix expresses possession?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ल्युट्",
+          "text_en": "ल्युट्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "क्तिन्",
+          "text_en": "क्तिन्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "घञ्",
+          "text_en": "घञ्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "इन्",
+          "text_en": "इन्"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.13: रोग + इन् (अस्त्यर्थे) → रोगी, 'जिसके रोग है'। घञ् रोग-शब्द का है (§4.11) और ल्युट् निदान का (§4.12) — तीन शब्द एक ही प्रसंग में, तीन अलग प्रत्यय; इसीलिए प्रत्यय पूछा जाता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q16",
+      "prompt_hi": "'श्रूयते अनेन इति श्रोत्रम्' तथा 'चष्टे अनेन इति चक्षुः' — उभयोः व्युत्पत्त्योः साम्यं किम्?",
+      "prompt_en": "'श्रूयते अनेन इति श्रोत्रम्' and 'चष्टे अनेन इति चक्षुः' — what do the two derivations share?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "उभे अपि आधारत्वं सूचयतः",
+          "text_en": "both express location"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उभे अपि करणत्वं (तृतीया) सूचयतः",
+          "text_en": "both express instrumentality through the instrumental"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उभे अपि सम्बन्धं सूचयतः",
+          "text_en": "both express relation"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उभे अपि कर्तृत्वं सूचयतः",
+          "text_en": "both express agency"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§3.9 और §3.10: दोनों में 'अनेन' तृतीया है — इन्द्रिय 'जिसके द्वारा' जाना जाता है, वह करण है, कर्ता नहीं; यही §3.8 की 'इन्द्रियम् = प्रभोः करणम्' व्युत्पत्ति से भी मिलता है। 'कर्तृत्व' (d) तो सबसे बड़ा भ्रम है, क्योंकि बोलचाल में 'आँख देखती है' कहते हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q17",
+      "prompt_hi": "रसः तथा रसना — उभौ एकस्माद् धातोः। सः धातुः कः, अर्थश्च कः?",
+      "prompt_en": "रस and रसना come from the same root. Which root, and with what sense?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रञ्ज् (रागे) — रञ्जनम्",
+          "text_en": "रञ्ज् (rāge) — colouring"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रुज् (हिंसायाम्) — हिंसा",
+          "text_en": "रुज् (hiṃsāyām) — affliction"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रस् (आस्वादने) — आस्वादः",
+          "text_en": "रस् (āsvādane) — tasting"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रस् (शब्दे) — शब्दः",
+          "text_en": "रस् (śabde) — sound"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§3.1 और §3.11: रस् (आस्वादने) — रसति आस्वाद्यते इति रसः (अच्) और रसयति आस्वादयति इति रसना (युच्); इसीलिए 'स्वाद' और 'जिह्वा' एक ही शब्द-कुल के हैं। रञ्ज् रक्त का धातु है (§3.2) और रुज् रोग का (§4.11) — दोनों व्युत्पत्तियाँ इसी अध्याय में हैं, इसलिए धातु बदलते ही अर्थ बदल जाता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q18",
+      "prompt_hi": "घ्राणम् — घ्रा (गन्धोपादाने) + ल्युट्। अस्यां व्युत्पत्तौ किं कार्यं निहितम्?",
+      "prompt_en": "घ्राणम् (घ्रा 'to take up smell' + ल्युट्) — which function is built into the derivation?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गन्धस्य ग्रहणम्",
+          "text_en": "the taking up of smell"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "गन्धस्य परिवर्तनम्",
+          "text_en": "the transformation of smell"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गन्धस्य त्यागः",
+          "text_en": "the expulsion of smell"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गन्धस्य उत्पादनम्",
+          "text_en": "the production of smell"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§3.12: घ्रायते अनेन इति घ्राणम् — 'जिसके द्वारा गन्ध ग्रहण किया जाता है'; धातु ही 'उपादान' (ग्रहण) कहता है। उत्पादन/त्याग (d, c) कर्म-क्रियाएँ हैं, इन्द्रिय का कार्य नहीं — इन्द्रिय-शब्द सब 'जिसके द्वारा' पर बने हैं (§3.8–3.12)।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q19",
+      "prompt_hi": "आयुः-शब्दस्य अर्थः केवलं 'जीवनम्' न; शास्त्रे किं विशेषम्?",
+      "prompt_en": "आयुः in the शास्त्र is not 'life' in the abstract. What is the technical point?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आयुः कर्म-फलम्",
+          "text_en": "आयुः is the fruit of कर्म"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आयुः त्रिभिः उपस्तम्भैः धार्यते — आहारः, स्वप्नः, ब्रह्मचर्यं च",
+          "text_en": "आयुः is upheld by three उपस्तम्भ — आहार, स्वप्न and ब्रह्मचर्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आयुः केवलं शरीरम् अस्ति",
+          "text_en": "आयुः is simply the body"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आयुः मनसः पर्यायः",
+          "text_en": "आयुः is a synonym of मनस्"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§2.1: आयु वह अवधि है जो तीन उपस्तम्भों से धारित होती है — आहार, स्वप्न, ब्रह्मचर्य (च. सू. ११), इसीलिए शरीर और आयु को पाठ्यक्रम एक साथ रखता है। शरीर आयु नहीं है (c) — वह अपनी व्युत्पत्ति से क्षयशील है (§2.2), और यही अन्तर 'शरीर' प्रश्न से इस प्रश्न को अलग करता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q20",
+      "prompt_hi": "पित्तम् इति शब्दस्य पर्याय-सूची विषये कतमं कथनं सम्यक्?",
+      "prompt_en": "Which statement about the synonym list of पित्तम् is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पर्यायाः केवलं तर्क-शास्त्रात् ग्राह्याः",
+          "text_en": "synonyms must be taken from तर्क only"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पञ्च पर्यायाः दातव्याः, यथा अग्निः, अनलः, पावकः, रक्तः, पित्तम्",
+          "text_en": "give five synonyms — अग्नि, अनल, पावक, रक्त, पित्तम्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पित्तम् इति शब्दः अपरिवर्तनीयः, पर्यायाः न सन्ति एव",
+          "text_en": "the word is fixed and has no equivalents at all"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पर्यायाः कार्यात्मकाः — अग्निः (पाचकाग्नौ), रक्तम् (यत्र पित्तं रक्ते स्थितम् उच्यते); दीर्घा सूची न दातव्या",
+          "text_en": "the equivalents are functional — अग्नि where the digestive fire is meant, रक्त where the texts place पित्त in the blood; no long list should be invented"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§2.7: पित्तम् वह प्रविष्टि है जहाँ स्थापित पर्याय-सूची नहीं है; काम चलाने वाले अर्थ अग्नि (पाचकाग्नि) और रक्त (जहाँ पित्त रक्त में कहा गया) हैं — और 'सूची नहीं है' कहना ही सही उत्तर है (§7)। पाँच पर्याय गढ़ना (b) ठीक वही भूल है जिससे नोट बचाता है; (c) अति है, क्योंकि दो कार्यात्मक अर्थ तो हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q21",
+      "prompt_hi": "मज्जा, अस्थि, शुक्र — एतेषां व्युत्पत्तयः किम् किम् सूचयन्ति?",
+      "prompt_en": "The derivations of मज्जा, अस्थि and शुक्र point, respectively, to:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मूल्याङ्कनम्, स्थितिम्, कार्यम्",
+          "text_en": "valuation, position, function"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्थितिम्, मूल्याङ्कनम्, कार्यम्",
+          "text_en": "position, valuation, function"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्थितिम्, कार्यम्, मूल्याङ्कनम्",
+          "text_en": "position, function, valuation"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कार्यम्, स्थितिम्, मूल्याङ्कनम्",
+          "text_en": "function, position, valuation"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§3.6 मज्ज् (मज्जने) — भीतर बंद होना, अर्थात् स्थिति; §3.5 अस् (क्षेपणे) + थि — धारण, अर्थात् कार्य; §3.7 शुच् (दीप्तौ) + रक् — दीप्ति/शुद्धि, अर्थात् शास्त्रीय मूल्यांकन। तीन धातु-व्युत्पत्तियाँ, तीन प्रकार के अर्थ — यही अन्तर परीक्षा में पूछा जाता है, धातु रटने से नहीं आता।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q22",
+      "prompt_hi": "बुद्धिः इति शब्दस्य व्युत्पत्तिः का, सांख्ये तस्याः एव नाम किम्?",
+      "prompt_en": "The derivation of बुद्धि, and its name in सांख्य, are:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मन् + क्तिन्; प्रज्ञा",
+          "text_en": "मन् + क्तिन्; प्रज्ञा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बुध् + घञ्; चित्तम्",
+          "text_en": "बुध् + घञ्; चित्तम्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "बुध + अच्; मनस्",
+          "text_en": "बुध + अच्; मनस्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बुध (बोधने) + क्तिन्; महत्",
+          "text_en": "बुध (bodhane) + क्तिन्; महत्"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.4: बुध्यते अनेन इति बुद्धिः (क्तिन्), और सांख्य में वही महत् कहलाती है — पाठ्यक्रम दोनों नाम चलाता है। मन् + क्तिन् मति का है (§4.5), इसलिए (a) निकटतम भ्रम है; मनस् अलग शब्द है, बुद्धि का पर्याय नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q23",
+      "prompt_hi": "'स्विद्यते इति स्वेदः' — अस्यां व्युत्पत्तौ व्युत्पत्तिः एव किं ददाति?",
+      "prompt_en": "'स्विद्यते इति स्वेदः' — what does the derivation itself supply?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्थानम् — त्वक्",
+          "text_en": "the site — the skin"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कार्यम् — स्रवणम्",
+          "text_en": "the function — what is given off"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मानम् — मात्रा",
+          "text_en": "the quantity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कालम् — ऋतुः",
+          "text_en": "the season"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.9: स्विद् (आर्द्रीभावे/स्रवणे) → स्वेद, 'जो आर्द्रता के रूप में निकलता है'; व्युत्पत्ति ही कार्य देती है। स्थान और मात्रा स्वेद के वर्णन के अङ्ग हैं, शब्द के अर्थ नहीं — इसलिए 'सही बात, गलत उत्तर' वाले विकल्प हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q24",
+      "prompt_hi": "निम्नलिखितेषु कस्य शब्दस्य व्युत्पत्तिः 'प्रचुरा' न, अपितु प्रयोगेण निश्चिता इति नोट् वदति?",
+      "prompt_en": "For which of these does the note say the derivation is not productive and the word is fixed by use?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मांस",
+          "text_en": "मांस"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मेद",
+          "text_en": "मेद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शुक्र",
+          "text_en": "शुक्र"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मज्जा",
+          "text_en": "मज्जा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§7: मांस (और मूत्र, पुरीष) वे शब्द हैं जहाँ धातु+प्रत्यय से साफ़ व्युत्पत्ति नहीं निकलती — नोट उन्हें 'प्रयोग से निश्चित' कहता है। मेद (मिद् + असुन्, §3.4), शुक्र (शुच् + रक्, §3.7) और मज्जा (मज्ज्, §3.6) की व्युत्पत्तियाँ दी गई हैं — इसलिए तीनों गलत विकल्प 'व्युत्पत्ति है' वाले हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q25",
+      "prompt_hi": "'अग्निः अङ्गति ऊर्ध्वं गच्छति इति' — अस्यां व्युत्पत्तौ शरीराग्नेः का विशेषता निहिता?",
+      "prompt_en": "'अग्निः अङ्गति ऊर्ध्वं गच्छति' — which property of the bodily fire is built into the derivation?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ज्वाला",
+          "text_en": "flame"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ऊर्ध्वगा परिणामकारी गतिः",
+          "text_en": "upward, transforming motion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उष्णता मात्रम्",
+          "text_en": "heat alone"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वर्णः",
+          "text_en": "colour"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§2.4: अगि (गतौ) — 'जो ऊर्ध्व गति करता है'; व्युत्पत्ति ज्वाला नहीं, गति और परिणाम बताती है, और यही आयुर्वेदिक अर्थ है। उष्णता (c) अग्नि का गुण है, पर शब्द में नहीं — इसलिए 'सही गुण, गलत आधार' वाला विकल्प है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q26",
+      "prompt_hi": "मनस् तथा मति — एकः एव धातुः, भिन्नौ प्रत्ययौ। क्रमेण कौ?",
+      "prompt_en": "मनस् and मति share a root but take different affixes. Which pair, in order?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "क्तिन्, असुन्",
+          "text_en": "क्तिन्, असुन्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "घञ्, ल्युट्",
+          "text_en": "घञ्, ल्युट्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "असुन्, क्तिन्",
+          "text_en": "असुन्, क्तिन्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अच्, युच्",
+          "text_en": "अच्, युच्"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§2.3 और §4.5: मन्यते जानाति अनेन इति मनः (असुन्), मन्यते इति मतिः (क्तिन्) — धातु एक, प्रत्यय बदलते ही शब्द और अर्थ बदल जाता है। अच्/युच् रस और रसना के हैं (§3.1, §3.11), घञ्/ल्युट् रोग और निदान के (§4.11–4.12) — इसलिए प्रत्यय-युग्म यहाँ निर्णायक है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q27",
+      "prompt_hi": "'प्रकर्षेण जानाति इति प्रज्ञा' — केन अंशेन प्रज्ञा केवलज्ञानात् भिद्यते?",
+      "prompt_en": "'प्रकर्षेण जानाति इति प्रज्ञा' — what distinguishes प्रज्ञा from mere knowledge?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्र-उपसर्गेण — विवेकपूर्णं ज्ञानम्",
+          "text_en": "the prefix प्र — discerning knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अङ्-प्रत्ययेन",
+          "text_en": "the अङ् affix"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्त्रीलिङ्गेन",
+          "text_en": "the feminine gender"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धातुना एव",
+          "text_en": "the root alone"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.6: प्र + ज्ञा + अङ् — 'प्रकर्षेण' (विशेष रूप से, विवेक से) जानना; पूरा काम उपसर्ग का है, प्रत्यय का नहीं। प्रत्यय (b) शब्द बनाता है, अर्थ-भेद नहीं करता — इसीलिए यह विकल्प तर्कसंगत लगता है पर उत्तर नहीं है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q28",
+      "prompt_hi": "रसः इति शब्दस्य 'स्वाद' अर्थे पर्यायाः के, तथा 'धातु' अर्थे किम्?",
+      "prompt_en": "For रस in the sense 'taste', which synonyms; and what about the tissue sense?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रसः, वीर्यम्, विपाकः; उभयत्र सूची अस्ति",
+          "text_en": "रस, वीर्य, विपाक; a set exists for both"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रसः, रक्तम्, मांसम्; धातु-अर्थे सूची नास्ति",
+          "text_en": "रस, रक्त, मांस; no set for the tissue sense"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्वादः, रागः, रञ्जनम्; धातु-अर्थे अपि सूची अस्ति",
+          "text_en": "स्वाद, राग, रञ्जन; a set exists for the tissue sense too"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्वादः, आस्वादः, रसनाविषयः; धातु-अर्थे पर्याय-सूची नास्ति",
+          "text_en": "स्वाद, आस्वाद, रसनाविषय; for the tissue sense there is no synonym set"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§3.1: स्वाद अर्थ में स्वादः, आस्वादः, रसनाविषयः — यही स्थापित सूची है; धातु अर्थ में शब्द अकेला है और उत्तर में यही कहना चाहिए। राग/रञ्जन रक्त के धातु से आते हैं (§3.2) और वीर्य-विपाक रस के साथ नहीं, औषध-गुणों के प्रसंग में (§3, Group B सूची) — इसलिए (c) और (a) सूची में मिलावट करते हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q29",
+      "prompt_hi": "आयुः, शरीर, मनः — त्रीणि अपि कस्याः गणस्य? तथा तस्मिन् एव गणे कः अपरः?",
+      "prompt_en": "आयुः, शरीर and मनस् belong to which group, and which other word is in that same group?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गण C; धीः",
+          "text_en": "Group C; धी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "गण B; रसः",
+          "text_en": "Group B; रस"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गण A; अग्निः",
+          "text_en": "Group A; अग्नि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गण A; बुद्धिः",
+          "text_en": "Group A; बुद्धि"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§1 की सूची: गण A (८) — आयुः, शरीर, मनः, अग्निः, जलम्, वातः, पित्तम्, कफः। रस गण B का और धी गण C का है; बुद्धि भी गण C में है, A में नहीं — इसलिए (d) सबसे आकर्षक गलत विकल्प है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q30",
+      "prompt_hi": "पित्तम्, मज्जा, मेद, रस (धातु-अर्थे) — एतेषु कः सामान्यः नियमः?",
+      "prompt_en": "पित्तम्, मज्जा, मेद and रस (as tissue) share which feature in this chapter?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सर्वेषां दीर्घा पर्याय-सूची अस्ति",
+          "text_en": "all four have long synonym lists"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सर्वेषां व्युत्पत्तिः नास्ति",
+          "text_en": "none of them has a derivation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सर्वे गण C मध्ये सन्ति",
+          "text_en": "all four are in Group C"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सर्वेषां कृते स्थापिता पर्याय-सूची नास्ति; तत् कारणेन सह वक्तव्यम्",
+          "text_en": "none has an established synonym set, and the answer should say so with the reason"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§7: इन चारों के लिए स्थापित पर्याय-सूची नहीं है — पित्तम् के अर्थ कार्यात्मक हैं (अग्नि/रक्त, §2.7), मज्जा-मेद-रस (धातु) के पर्याय नहीं बनते; उत्तर में यही कहना चाहिए, सूची गढ़नी नहीं। व्युत्पत्तियाँ तो हैं (मेद §3.4, मज्जा §3.6) — इसलिए (b) गलत है, और (c) गण-विभाजन से कट जाता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q31",
+      "prompt_hi": "मांस, मूत्र, पुरीष — एतेषां विषये नोट् किं वदति, तत् कस्मात्?",
+      "prompt_en": "What does the note say about मांस, मूत्र and पुरीष, and why?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तेषां व्युत्पत्तिः प्रयोगेण निश्चिता, अतः 'प्रयोग-सिद्ध' इति वक्तव्यम्",
+          "text_en": "their derivation is fixed by use, so the answer should say 'established by usage'"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तेषां व्युत्पत्तिः प्रचुरा, अतः धातुः एव उत्तरम्",
+          "text_en": "their derivations are productive, so the root is the answer"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ते गण A मध्ये सन्ति",
+          "text_en": "they belong to Group A"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "तेषां पर्यायाः एव उत्तरम्, व्युत्पत्तिः न",
+          "text_en": "only their synonyms count, not the derivation"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§7: मांस, मूत्र और पुरीष वे शब्द हैं जहाँ धातु+प्रत्यय की साफ़ व्युत्पत्ति नहीं बनती — नोट उन्हें 'प्रयोग से निश्चित' कहता है, और उत्तर में यही कहना चाहिए। व्युत्पत्ति गढ़ना (b) वही भूल है जिससे नोट मना करता है; ये तीनों गण B/C में हैं, A में नहीं — इसलिए (c) भी गलत।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q32",
+      "prompt_hi": "धीः — ध्यै (चिन्तायाम्)। प्रज्ञापराध-क्रमे सा किं करोति?",
+      "prompt_en": "धी (ध्यै, 'to contemplate') — what is its role in the प्रज्ञापराध sequence?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वस्तु धारयति",
+          "text_en": "it holds the thing"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वस्तु यथावत् पश्यति",
+          "text_en": "it sees a thing as it is"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वस्तु स्मरति",
+          "text_en": "it remembers the thing"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वस्तु जानाति केवलम्",
+          "text_en": "it merely knows the thing"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.1: ध्यायति इति धीः — विचार करने वाली बुद्धि; प्रज्ञापराध के तीन में यह पहली है और इसका काम है वस्तु को यथावत् देखना। धारण धृति का काम है (§4.2) और स्मरण स्मृति का (§4.3) — तीनों एक ही क्रम में हैं, इसलिए कार्य बदलते ही उत्तर बदलता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q33",
+      "prompt_hi": "स्मृतिः — स्मृ (स्मरणे) + क्तिन्। अस्यां व्युत्पत्तौ किं विशेषम्?",
+      "prompt_en": "स्मृति (स्मृ + क्तिन्) — what is notable in the derivation?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कर्मणि क्तिन् — 'स्मर्यमाणः' इति",
+          "text_en": "क्तिन् in the object sense — 'what is remembered'"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "प्रत्ययः नास्ति, शब्दः प्रयोग-सिद्धः",
+          "text_en": "there is no affix; the word is fixed by use"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कर्तरि क्तिन् — 'स्मर्ता' इति",
+          "text_en": "क्तिन् in the agent sense — 'the one who remembers'"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भावार्थे क्तिन् — 'स्मरणम्' इति क्रियायाः नाम",
+          "text_en": "क्तिन् in the भाव sense — the act of remembering is the word's meaning"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.3: स्मरणं स्मृतिः — क्तिन् यहाँ भाव (क्रिया के नाम) में है, इसलिए स्मृति 'स्मरण करने की क्रिया' है, 'स्मरण करने वाला' नहीं। यही भेद धृति में भी है (धारणं धृतिः, §4.2) — भाव-क्तिन् को कर्तृ-क्तिन् समझना सबसे सामान्य भूल है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q34",
+      "prompt_hi": "'इन्द्रस्य इदम् इन्द्रियम्' — अत्र 'इन्द्र' शब्देन कः गृह्यते?",
+      "prompt_en": "In 'इन्द्रस्य इदम् इन्द्रियम्', what does 'इन्द्र' stand for?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मनः",
+          "text_en": "मनस्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आत्मा स्वस्य ईश्वरांशे",
+          "text_en": "the आत्मन् in its aspect of lordship"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्राणः",
+          "text_en": "प्राण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "देवराजः इन्द्रः",
+          "text_en": "Indra, king of the gods"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§3.8: इन्द्र = आत्मन् उसके ईश्वर-अंश में — इसीलिए इन्द्रियाँ 'प्रभु के करण' हैं, स्वतन्त्र ज्ञान-स्रोत नहीं। देवराज इन्द्र (d) सामान्य पाठ है, पर नोट का अर्थ आत्मा है; मनस् (a) स्वयं एक इन्द्रिय-सदृश करण है — इसलिए यह विकल्प भी भ्रम पैदा करता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q35",
+      "prompt_hi": "वातः, रक्तम्, मेदः, शरीरम् — एतेषु कौ द्वौ एकम् एव प्रत्ययं (क्त) स्वीकुर्वाते?",
+      "prompt_en": "Which two of वात, रक्त, मेद and शरीर take the same affix (क्त)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शरीरम्, वातः",
+          "text_en": "शरीर and वात"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मेदः, शरीरम्",
+          "text_en": "मेद and शरीर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वातः, रक्तम्",
+          "text_en": "वात and रक्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रक्तम्, मेदः",
+          "text_en": "रक्त and मेद"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§2.6 (वा + क्त) और §3.2 (रञ्ज् + क्त) — दोनों क्त लेते हैं, जबकि मेद असुन् (§3.4) और शरीर ईरन् (§2.2) लेते हैं। यही समानता 'शरीरम् + क्त' वाले जाल का आधार है — एक प्रत्यय दो शब्दों में देखकर तीसरे पर लगा देना।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q36",
+      "prompt_hi": "गण B (द्वादश) मध्ये निम्नलिखितेषु कः नास्ति?",
+      "prompt_en": "Which of these is NOT in Group B (the twelve)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धीः",
+          "text_en": "धी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "घ्राणम्",
+          "text_en": "घ्राण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शुक्र",
+          "text_en": "शुक्र"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मज्जा",
+          "text_en": "मज्जा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§1: गण B — रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र, इन्द्रिय, श्रोत्र, चक्षुस्, रसना, घ्राण। धी गण C का है (ज्ञान-वर्ग), इसलिए वही उत्तर है; शेष तीनों गण B में हैं — सूची याद न हो तो 'धातु/इन्द्रिय' और 'ज्ञान-शक्ति' के अन्तर से भी उत्तर निकलता है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q37",
+      "prompt_hi": "असुन्-प्रत्ययः काभ्यां शब्दाभ्यां साध्यते?",
+      "prompt_en": "Which two words are formed with the असुन् affix?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मनः, मेदः",
+          "text_en": "मनस् and मेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मेदः, मज्जा",
+          "text_en": "मेद and मज्जा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शुक्रम्, मेदः",
+          "text_en": "शुक्र and मेद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मनः, मतिः",
+          "text_en": "मनस् and मति"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§2.3 (मन् + असुन् → मनः) और §3.4 (मिद् + असुन् → मेदः)। मति क्तिन् लेती है (§4.5), शुक्र रक् (§3.7), मज्जा की व्युत्पत्ति प्रत्यय-रहित रूप से दी गई है (§3.6) — इसलिए (d), (b), (c) तीनों में एक-एक शब्द का प्रत्यय गलत है।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q38",
+      "prompt_hi": "चक्षुस् तथा रसना — प्रत्ययौ क्रमेण कौ?",
+      "prompt_en": "The affixes of चक्षुस् and रसना are, in order:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "उस्, अच्",
+          "text_en": "उस्, अच्"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "युच्, उस्",
+          "text_en": "युच्, उस्"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उस्, युच्",
+          "text_en": "उस्, युच्"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अच्, उस्",
+          "text_en": "अच्, उस्"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§3.10 (चक्ष् + उस् → चक्षुः) और §3.11 (रस् + युच् → रसना)। अच् रस का प्रत्यय है (§3.1) — रस और रसना एक ही धातु से हैं, पर प्रत्यय अलग, इसीलिए (d) और (a) दोनों भ्रामक हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q39",
+      "prompt_hi": "आयुः-उपस्तम्भाः कति, के च?",
+      "prompt_en": "How many उपस्तम्भ uphold आयुः, and which?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चत्वारः — आहारः, निद्रा, भयम्, मैथुनम्",
+          "text_en": "four — आहार, निद्रा, भय, मैथुन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "त्रयः — वातः, पित्तम्, कफः",
+          "text_en": "three — वात, पित्त, कफ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "द्वौ — आहारः, ब्रह्मचर्यम्",
+          "text_en": "two — आहार, ब्रह्मचर्य"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "त्रयः — आहारः, स्वप्नः, ब्रह्मचर्यम्",
+          "text_en": "three — आहार, स्वप्न, ब्रह्मचर्य"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§2.1: आयु तीन उपस्तम्भों से धारित होती है — आहार, स्वप्न, ब्रह्मचर्य (च. सू. ११)। चार की सूची (a) आहार-निद्रा-भय-मैथुन है, जो पशु-मनुष्य में समान है (सुभाषित १९/२) — दोनों सूचियाँ 'आहार' से शुरू होती हैं, इसलिए मिला देना आसान है; (b) तो दोष हैं, उपस्तम्भ नहीं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.ai.part-a.01-nirukti-paryaya.set-1.q40",
+      "prompt_hi": "गण C (ज्ञान-मल-चिकित्सा-वर्गः) मध्ये निम्नलिखितेषु कः नास्ति?",
+      "prompt_en": "Which of these is NOT in Group C (knowing, waste and the clinic)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्वेदः",
+          "text_en": "स्वेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अस्थि",
+          "text_en": "अस्थि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "निदानम्",
+          "text_en": "निदान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धीः",
+          "text_en": "धी"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§1: गण C — धी, धृति, स्मृति, बुद्धि, मति, प्रज्ञा, मूत्र, पुरीष, स्वेद, आत्मा, रोग, निदान, रोगी, भेषजचिकित्सा। अस्थि गण B का धातु है (§3.5), इसलिए वही उत्तर है; धी, स्वेद और निदान तीनों गण C में हैं — सूची के तीनों खण्ड एक ही प्रश्न में आ जाते हैं।",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.01-nirukti-paryaya"
+      ],
+      "points": 1
+    }
+  ]
+}
