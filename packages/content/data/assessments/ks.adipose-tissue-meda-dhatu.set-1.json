@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q01",
-      "prompt_hi": "Leptin acts mainly on the",
+      "prompt_hi": "भूरी वसा ऊष्मा किस प्रोटीन से बनाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Pancreatic β-cells (insulin release)"
+          "text_hi": "लिपोप्रोटीन लाइपेज़"
         },
         {
           "option_id": "b",
-          "text_hi": "Adrenal medulla"
+          "text_hi": "UCP-1 (थर्मोजेनिन)"
         },
         {
           "option_id": "c",
-          "text_hi": "Hypothalamus (arcuate nucleus)"
+          "text_hi": "लेप्टिन"
         },
         {
           "option_id": "d",
-          "text_hi": "Thyroid"
+          "text_hi": "एडिपोनेक्टिन"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "Signals satiety; obese people usually have leptin resistance.",
+      "explanation_hi": "भूरी वसा के माइटोकॉन्ड्रिया में UCP-1 ऑक्सीडेटिव फॉस्फोरिलीकरण को अयुग्मित करके ऊर्जा को ATP के बदले ऊष्मा में बदल देता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -42,29 +42,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q02",
-      "prompt_hi": "चरक के अनुसार अतिस्थूल में केवल कौन-सा धातु बढ़ता है?",
+      "prompt_hi": "श्वेत वसा कोशिका की आकृति कैसी होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थि"
+          "text_hi": "एककुटीय, एक बड़ी बूँद, केन्द्रक किनारे पर सरका हुआ"
         },
         {
           "option_id": "b",
-          "text_hi": "मेद"
+          "text_hi": "तारकाकार, केन्द्रक मध्य में"
         },
         {
           "option_id": "c",
-          "text_hi": "मज्जा"
+          "text_hi": "बहुकुटीय, अनेक छोटी बूँदें और केन्द्रक कोशिका के मध्य में स्थित"
         },
         {
           "option_id": "d",
-          "text_hi": "शुक्र"
+          "text_hi": "कोई बूँद नहीं, केवल माइटोकॉन्ड्रिया"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "मेद एवोपचीयते न तथेतरे धातवः — च. सू. २१/४।",
+      "explanation_hi": "श्वेत वसा एककुटीय होती है — एक बड़ी वसा-बूँद और केन्द्रक किनारे पर, जिससे कोशिका मुद्रिका जैसी दिखती है; भूरी वसा बहुकुटीय होती है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q03",
-      "prompt_hi": "स्थौल्य के हेतुओं में चरक ने 'बीजस्वभाव' कहा है — इसकी आधुनिक तुलना",
+      "prompt_hi": "भूरी वसा मुख्यतः कहाँ पाई जाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Hypothyroidism"
+          "text_hi": "वयस्कों के उदर और श्रोणि की उपत्वक् वसा में"
         },
         {
           "option_id": "b",
-          "text_hi": "Excess exercise"
+          "text_hi": "यकृत् में"
         },
         {
           "option_id": "c",
-          "text_hi": "Vitamin deficiency"
+          "text_hi": "अस्थि-मज्जा में"
         },
         {
           "option_id": "d",
-          "text_hi": "Genetic predisposition"
+          "text_hi": "नवजात के गर्दन, कंधों के बीच और वृक्कों के आसपास"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "बीजस्वभावाच्चोपजायते — च. सू. २१/४।",
+      "explanation_hi": "भूरी वसा नवजात में गर्दन के चारों ओर, कंधों के बीच और वृक्कों के पास प्रमुख होती है, और वयस्कों में छोटे स्थानों में रह जाती है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -102,29 +102,21 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q04",
-      "prompt_hi": "Main site of brown adipose tissue in the newborn",
+      "prompt_hi": "इन्सुलिन वसा का भंडारण किस एंजाइम से बढ़ाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Interscapular region"
+          "text_hi": "हार्मोन-संवेदी लाइपेज़ और एडिपोज़ ट्राइग्लिसराइड लाइपेज़"
         },
         {
           "option_id": "b",
-          "text_hi": "Bone marrow"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "Breast"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "Gluteal region"
+          "text_hi": "एरोमेटेज़"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "Interscapular region — Non-shivering thermogenesis via UCP-1",
+      "explanation_hi": "इन्सुलिन केशिका-भित्ति के लिपोप्रोटीन लाइपेज़ को सक्रिय करके वसा-अम्लों का अवशोषण और पुनः एस्टरीकरण बढ़ाता है, जबकि HSL को रोकता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -132,29 +124,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q05",
-      "prompt_hi": "चरक के अनुसार मेदोवह स्रोतस् का मूल",
+      "prompt_hi": "उपवास और व्यायाम में वसा की मुक्ति किस एंजाइम से होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मेद और लोमकूप"
+          "text_hi": "सिट्रेट सिंथेज़"
         },
         {
           "option_id": "b",
-          "text_hi": "स्नायु और त्वक्"
+          "text_hi": "लिपोप्रोटीन लाइपेज़"
         },
         {
           "option_id": "c",
-          "text_hi": "वृक्क और वपावहन"
+          "text_hi": "हार्मोन-संवेदी लाइपेज़"
         },
         {
           "option_id": "d",
-          "text_hi": "हृदय और दश धमनी"
+          "text_hi": "फॉस्फोफ्रुक्टोकाइनेज़"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "वृक्क और वपावहन — मेदोवहानां स्रोतसां वृक्कौ मूलं वपावहनं च — च. वि. ५/७",
+      "explanation_hi": "हार्मोन-संवेदी लाइपेज़ एडिपोज़ ट्राइग्लिसराइड लाइपेज़ के साथ ट्राइग्लिसराइड को मुक्त वसा-अम्लों और ग्लिसरॉल में तोड़ता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -162,29 +154,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q06",
-      "prompt_hi": "अतिस्थूल का दोष नहीं है",
+      "prompt_hi": "मुक्त वसा-अम्ल रक्त में किससे बँधकर चलते हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आयु-ह्रास"
+          "text_hi": "ट्रांसफेरिन"
         },
         {
           "option_id": "b",
-          "text_hi": "अल्प क्षुधा"
+          "text_hi": "हीमोग्लोबिन"
         },
         {
           "option_id": "c",
-          "text_hi": "स्वेदाबाध"
+          "text_hi": "प्री-एल्बुमिन"
         },
         {
           "option_id": "d",
-          "text_hi": "कृच्छ्र-व्यवायता"
+          "text_hi": "एल्बुमिन"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
-      "explanation_hi": "अल्प क्षुधा — क्षुदतिमात्रं — अति क्षुधा होती है — च. सू. २१/४",
+      "explanation_hi": "मुक्त वसा-अम्ल एल्बुमिन पर बँधकर मांसपेशी, हृदय और यकृत् तक पहुँचते हैं और वहाँ बीटा-ऑक्सीकरण से जलते हैं।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -192,29 +184,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q07",
-      "prompt_hi": "मेदोधात्वग्नि — Where it is used क्या है?",
+      "prompt_hi": "एक ग्राम वसा से लगभग कितनी ऊर्जा मिलती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "९ kcal"
         },
         {
           "option_id": "b",
-          "text_hi": "च. शा. ७/१५"
+          "text_hi": "७ kcal"
         },
         {
           "option_id": "c",
-          "text_hi": "धातुकर्म (textbook)"
+          "text_hi": "१२ kcal"
         },
         {
           "option_id": "d",
-          "text_hi": "च. चि. १५/१५ (concept)"
+          "text_hi": "४ kcal"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "मेदोधात्वग्नि का Where it is used: च. चि. १५/१५ (concept) (note section 3).",
+      "explanation_hi": "वसा से लगभग ९ kcal प्रति ग्राम ऊर्जा मिलती है, जबकि कार्बोहाइड्रेट और प्रोटीन से लगभग ४ kcal; इसीलिए वसा सबसे सघन भंडार है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -222,29 +214,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q08",
-      "prompt_hi": "White adipose tissue (WAT) — Mitochondria क्या है?",
+      "prompt_hi": "लगभग ७५ प्रतिशत से अधिक लेप्टिन अधिकता में भी लेप्टिन प्रतिरोध होने का अर्थ क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "few"
+          "text_hi": "लेप्टिन बिलकुल नहीं बनता, जिससे भूख का नियंत्रण खो जाता है"
         },
         {
           "option_id": "b",
-          "text_hi": "energy store, insulation, cushioning, endocrine"
+          "text_hi": "लेप्टिन पर्याप्त है किन्तु संकेत सुना नहीं जाता"
         },
         {
           "option_id": "c",
-          "text_hi": "unilocular — one large fat droplet, nucleus pushed to the rim (\"signet ring\")"
+          "text_hi": "लेप्टिन का स्तर शून्य रहता है"
         },
         {
           "option_id": "d",
-          "text_hi": "subcutaneous, visceral (omentum, mesentery, perirenal), bone marrow"
+          "text_hi": "लेप्टिन केवल वृक्क से बनता है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "White adipose tissue (WAT) का Mitochondria: few (note section 4).",
+      "explanation_hi": "अधिकांश स्थूल लोगों में लेप्टिन अधिक होता है किन्तु प्रतिरोध के कारण संकेत प्रभावी नहीं होता; जन्मजात लेप्टिन-कमी दुर्लभ है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -252,29 +244,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q09",
-      "prompt_hi": "वपावहन — Where it is used क्या है?",
+      "prompt_hi": "लेप्टिन अधःश्चेतक में किन भूख-संकेतों को घटाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. शा. ७/१५"
+          "text_hi": "GLP-1 और PYY"
         },
         {
           "option_id": "b",
-          "text_hi": "धातुकर्म (textbook)"
+          "text_hi": "CCK और इन्सुलिन"
         },
         {
           "option_id": "c",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "POMC और α-MSH"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "NPY और AgRP"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "वपावहन का Where it is used: च. वि. ५/७ (note section 3).",
+      "explanation_hi": "लेप्टिन आर्कुएट न्यूक्लियस में NPY और AgRP भूख-संकेत घटाता है तथा POMC और α-MSH तृप्ति-संकेत बढ़ाता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -282,29 +274,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q10",
-      "prompt_hi": "White adipose tissue (WAT) — Control क्या है?",
+      "prompt_hi": "मोटापे में एडिपोनेक्टिन का स्तर और उसका कार्य क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "few"
+          "text_hi": "अधिक — इन्सुलिन संवेदनशीलता घटाता है"
         },
         {
           "option_id": "b",
-          "text_hi": "insulin, catecholamines"
+          "text_hi": "अधिक — वसा-ऑक्सीकरण घटाता है"
         },
         {
           "option_id": "c",
-          "text_hi": "unilocular — one large fat droplet, nucleus pushed to the rim (\"signet ring\")"
+          "text_hi": "कम — इन्सुलिन संवेदनशीलता घट जाती है"
         },
         {
           "option_id": "d",
-          "text_hi": "energy store, insulation, cushioning, endocrine"
+          "text_hi": "स्तर नहीं बदलता, क्योंकि यह केवल यकृत् से बनता है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "White adipose tissue (WAT) का Control: insulin, catecholamines (note section 4).",
+      "explanation_hi": "एडिपोनेक्टिन इन्सुलिन संवेदनशीलता और वसा-ऑक्सीकरण बढ़ाता है और मोटापे में कम रहता है, जिससे प्रतिरोध बढ़ता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -312,29 +304,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q11",
-      "prompt_hi": "मेदोवह स्रोतस् — Where it is used क्या है?",
+      "prompt_hi": "वसा-ऊतक में एरोमेटेज़ का क्या कार्य है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. शा. ७/१५"
+          "text_hi": "एंड्रोजन को एस्ट्रोजन में बदलना"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "ग्लूकोज़ को ग्लाइकोजन बनाना"
         },
         {
           "option_id": "c",
-          "text_hi": "धातुकर्म (textbook)"
+          "text_hi": "ट्राइग्लिसराइड तोड़ना"
         },
         {
           "option_id": "d",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "प्रोटीन को वसा में बदलना"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "मेदोवह स्रोतस् का Where it is used: च. वि. ५/७ (note section 3).",
+      "explanation_hi": "एरोमेटेज़ वसा में एंड्रोजन को एस्ट्रोजन में बदलता है; रजोनिवृत्ति के बाद यही एस्ट्रोजन का मुख्य स्रोत बनता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -342,29 +334,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q12",
-      "prompt_hi": "White adipose tissue (WAT) — Cell क्या है?",
+      "prompt_hi": "भोजन से पहले भूख बढ़ाने वाला हार्मोन कौन है और कहाँ से बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "unilocular — one large fat droplet, nucleus pushed to the rim (\"signet ring\")"
+          "text_hi": "PYY, आँत से"
         },
         {
           "option_id": "b",
-          "text_hi": "few"
+          "text_hi": "घ्रेलिन, आमाशय से"
         },
         {
           "option_id": "c",
-          "text_hi": "energy store, insulation, cushioning, endocrine"
+          "text_hi": "लेप्टिन, वसा से"
         },
         {
           "option_id": "d",
-          "text_hi": "multilocular — many small droplets"
+          "text_hi": "GLP-1, अग्न्याशय से"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "White adipose tissue (WAT) का Cell: unilocular — one large fat droplet, nucleus pushed to the rim (\"signet ring\") (note section 4).",
+      "explanation_hi": "घ्रेलिन आमाशय से बनकर भोजन से पहले बढ़ता है और भूख बनाता है, जबकि PYY, GLP-1 और CCK तृप्ति के संकेत हैं।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -372,29 +364,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q13",
-      "prompt_hi": "स्नेहन — Where it is used क्या है?",
+      "prompt_hi": "अधःश्चेतक का कौन-सा क्षेत्र तृप्ति-केंद्र माना जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. चि. १५/१५ (concept)"
+          "text_hi": "पार्श्विक क्षेत्र"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "अधःश्चेतक का पृष्ठ भाग"
         },
         {
           "option_id": "c",
-          "text_hi": "धातुकर्म (textbook)"
+          "text_hi": "वेंट्रोमीडियल क्षेत्र"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "पूर्ववर्ती पिट्यूटरी"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "स्नेहन का Where it is used: धातुकर्म (textbook) (note section 3).",
+      "explanation_hi": "वेंट्रोमीडियल न्यूक्लियस तृप्ति-केंद्र और पार्श्विक क्षेत्र भोजन-केंद्र माना जाता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -402,29 +394,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q14",
-      "prompt_hi": "White adipose tissue (WAT) — Where क्या है?",
+      "prompt_hi": "भारतीय मानक के अनुसार मोटापे का BMI कहाँ से आरम्भ माना जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "insulin, catecholamines"
+          "text_hi": "२३"
         },
         {
           "option_id": "b",
-          "text_hi": "subcutaneous, visceral (omentum, mesentery, perirenal), bone marrow"
+          "text_hi": "३५"
         },
         {
           "option_id": "c",
-          "text_hi": "fat tissue"
+          "text_hi": "३०"
         },
         {
           "option_id": "d",
-          "text_hi": "prominent in newborns (interscapular, around neck and kidneys); small depots in adults"
+          "text_hi": "२५"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
-      "explanation_hi": "White adipose tissue (WAT) का Where: subcutaneous, visceral (omentum, mesentery, perirenal), bone marrow (note section 4).",
+      "explanation_hi": "एशियाई-भारतीय सहमति में २३–२४.९ अधिक भार और २५ से मोटापा माना जाता है; WHO का ३० का मानक यहाँ लागू नहीं होता।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -432,29 +424,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q15",
-      "prompt_hi": "वसा — Where it is used क्या है?",
+      "prompt_hi": "भारतीय वयस्कों में उदरीय मोटापे की कमर-सीमा क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "पुरुष १०० सेमी, स्त्री ९० सेमी"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "पुरुष ९० सेमी, स्त्री ८० सेमी"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "पुरुष ८० सेमी, स्त्री ७० सेमी"
         },
         {
           "option_id": "d",
-          "text_hi": "च. शा. ७/१५"
+          "text_hi": "पुरुष १०२ सेमी, स्त्री ८८ सेमी"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "वसा का Where it is used: च. शा. ७/१५ (note section 3).",
+      "explanation_hi": "भारतीय वयस्कों में कमर पुरुषों में ९० सेमी और स्त्रियों में ८० सेमी या अधिक होने पर उदरीय मोटापा माना जाता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -462,29 +454,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q16",
-      "prompt_hi": "White adipose tissue (WAT) — Role क्या है?",
+      "prompt_hi": "कमर-कूल्हा अनुपात (WHR) से केंद्रीय मोटापा कहाँ से माना जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "energy store, insulation, cushioning, endocrine"
+          "text_hi": "पुरुष >०.९, स्त्री >०.८५"
         },
         {
           "option_id": "b",
-          "text_hi": "non-shivering thermogenesis — heat instead of ATP"
+          "text_hi": "पुरुष >०.८, स्त्री >०.७"
         },
         {
           "option_id": "c",
-          "text_hi": "subcutaneous, visceral (omentum, mesentery, perirenal), bone marrow"
+          "text_hi": "पुरुष >१.२, स्त्री >१.१"
         },
         {
           "option_id": "d",
-          "text_hi": "insulin, catecholamines"
+          "text_hi": "पुरुष >०.७, स्त्री >०.६५"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "White adipose tissue (WAT) का Role: energy store, insulation, cushioning, endocrine (note section 4).",
+      "explanation_hi": "पुरुषों में ०.९ और स्त्रियों में ०.८५ से अधिक WHR केंद्रीय मोटापे का संकेत माना जाता है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -492,29 +484,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q17",
-      "prompt_hi": "स्थौल्य / अतिस्थूल — Where it is used क्या है?",
+      "prompt_hi": "आन्तरिक वसा के बारे में कौन-सा कथन सही है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "यह उपत्वक् वसा से अधिक चयापचय-हानिकारक है"
         },
         {
           "option_id": "b",
-          "text_hi": "च. शा. ७/१५"
+          "text_hi": "यह उपत्वक् वसा से कम हानिकारक है"
         },
         {
           "option_id": "c",
-          "text_hi": "च. सू. २१/४, ९"
+          "text_hi": "यह ऊष्मा बनाती है"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "यह केवल शिशुओं में होती है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "स्थौल्य / अतिस्थूल का Where it is used: च. सू. २१/४, ९ (note section 3).",
+      "explanation_hi": "आन्तरिक (visceral) वसा सूजन और इन्सुलिन-प्रतिरोध से अधिक जुड़ी है और उपत्वक् ग्लूटियो-फेमोरल वसा की तुलना में अधिक हानिकारक है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -522,29 +514,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q18",
-      "prompt_hi": "Brown adipose tissue (BAT) — Mitochondria क्या है?",
+      "prompt_hi": "चरक के अनुसार मेद का कर्म क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "few"
+          "text_hi": "धारण और पोषण"
         },
         {
           "option_id": "b",
-          "text_hi": "many, with UCP-1 (thermogenin)"
+          "text_hi": "स्नेह, स्वेद, दृढ़त्व और अस्थि-पुष्टि"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "पूरण और लेपन"
         },
         {
           "option_id": "d",
-          "text_hi": "sympathetic (β₃) stimulation, cold, thyroid hormone"
+          "text_hi": "शोषण और क्लेदन"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Brown adipose tissue (BAT) का Mitochondria: many, with UCP-1 (thermogenin) (note section 4).",
+      "explanation_hi": "सु. सू. १५ में मेद से स्नेह, स्वेद, दृढ़त्व और अस्थियों की पुष्टि होना कहा गया है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -552,29 +544,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q19",
-      "prompt_hi": "स्वेद — Where it is used क्या है?",
+      "prompt_hi": "मेदोवह स्रोतसों का मूल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "हृदय और धमनियाँ"
         },
         {
           "option_id": "b",
-          "text_hi": "च. शा. ७/१५"
+          "text_hi": "स्नायु और त्वक्"
         },
         {
           "option_id": "c",
-          "text_hi": "धातुकर्म (textbook)"
+          "text_hi": "वृक्कौ और वपावहन"
         },
         {
           "option_id": "d",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "यकृत् और प्लीहा"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "स्वेद का Where it is used: च. चि. १५/१८ (note section 3).",
+      "explanation_hi": "च. वि. ५/७ में मेदोवह स्रोतसों का मूल दोनों वृक्क और वपावहन (ओमेन्टम) कहे गए हैं।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -582,29 +574,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q20",
-      "prompt_hi": "Brown adipose tissue (BAT) — Control क्या है?",
+      "prompt_hi": "मेद और वसा का अञ्जलि प्रमाण क्रमशः कितना है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "sympathetic (β₃) stimulation, cold, thyroid hormone"
+          "text_hi": "चार और तीन"
         },
         {
           "option_id": "b",
-          "text_hi": "insulin, catecholamines"
+          "text_hi": "तीन और दो"
         },
         {
           "option_id": "c",
-          "text_hi": "many, with UCP-1 (thermogenin)"
+          "text_hi": "एक और दो"
         },
         {
           "option_id": "d",
-          "text_hi": "multilocular — many small droplets"
+          "text_hi": "दो और तीन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "Brown adipose tissue (BAT) का Control: sympathetic (β₃) stimulation, cold, thyroid hormone (note section 4).",
+      "explanation_hi": "च. शा. ७/१५ में मेद दो अञ्जलि और वसा तीन अञ्जलि है; वसा मांस की उपधातु है और मेद धातु।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -612,29 +604,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q21",
-      "prompt_hi": "मेद / मेदस् — Where it is used क्या है?",
+      "prompt_hi": "अतिस्थूल के आठ दोषों में कौन सम्मिलित नहीं है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "जवोपरोध"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "आयुषो ह्रास"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १४/१०"
+          "text_hi": "दौर्गन्ध्य"
         },
         {
           "option_id": "d",
-          "text_hi": "च. चि. १५/१५ (concept)"
+          "text_hi": "सिरापूर्णत्व"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "मेद / मेदस् का Where it is used: सु. सू. १४/१० (note section 3).",
+      "explanation_hi": "आठ दोष हैं — आयु-ह्रास, जव-उपरोध, कृच्छ्र-व्यवायता, दौर्बल्य, दौर्गन्ध्य, स्वेद-आबाध, क्षुधा-अतिमात्र और पिपासा-अतियोग; सिरापूर्णत्व रक्त-वृद्धि का लक्षण है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -642,29 +634,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q22",
-      "prompt_hi": "Brown adipose tissue (BAT) — Cell क्या है?",
+      "prompt_hi": "स्थूल व्यक्ति में दुर्बलता क्यों होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "sympathetic (β₃) stimulation, cold, thyroid hormone"
+          "text_hi": "क्योंकि वायु कम हो जाती है"
         },
         {
           "option_id": "b",
-          "text_hi": "multilocular — many small droplets"
+          "text_hi": "क्योंकि केवल मेद बढ़ता है और अन्य धातु नहीं"
         },
         {
           "option_id": "c",
-          "text_hi": "non-shivering thermogenesis — heat instead of ATP"
+          "text_hi": "क्योंकि ओज बढ़ जाता है"
         },
         {
           "option_id": "d",
-          "text_hi": "many, with UCP-1 (thermogenin)"
+          "text_hi": "क्योंकि मांस बहुत बढ़ जाता है"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Brown adipose tissue (BAT) का Cell: multilocular — many small droplets (note section 4).",
+      "explanation_hi": "च. सू. २१/४ कहता है कि अति मेद वाले में मेद ही बढ़ता है, अन्य धातु उस तरह नहीं बढ़ते, इसलिए भार होते हुए भी बल नहीं मिलता।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -672,29 +664,29 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q23",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 3: Key Sanskrit terms)",
+      "prompt_hi": "स्थौल्य में भूख अधिक क्यों होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्वेद — sweat — मल of मेद"
+          "text_hi": "क्योंकि मेद से मार्ग ढकने पर कोष्ठ का वायु अग्नि बढ़ाता है"
         },
         {
           "option_id": "b",
-          "text_hi": "स्थौल्य / अतिस्थूल — obesity / the obese person"
+          "text_hi": "क्योंकि ओज क्षीण हो जाता है"
         },
         {
           "option_id": "c",
-          "text_hi": "वसा — muscle fat (उपधातु of मांस); ३ अञ्जलि"
+          "text_hi": "क्योंकि अग्नि मंद हो जाती है"
         },
         {
           "option_id": "d",
-          "text_hi": "मेद / मेदस् — sweat — मल of मेद"
+          "text_hi": "क्योंकि कफ बढ़ जाता है"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "मेद / मेदस् का Meaning: fat tissue है, sweat — मल of मेद नहीं (note section 3).",
+      "explanation_hi": "च. सू. २१/५–६ के अनुसार मेद से मार्ग ढक जाने पर वायु कोष्ठ में अग्नि को प्रदीप्त करती है और आहार शीघ्र पचता है, इसलिए भूख बढ़ती है।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -702,29 +694,59 @@
     },
     {
       "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 4: Part A — Modern physiology (NCISM unit content))",
+      "prompt_hi": "अतिस्थूल का लक्षण क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Mitochondria — insulin, catecholamines"
+          "text_hi": "रोम का अधिक होना"
         },
         {
           "option_id": "b",
-          "text_hi": "Control — insulin, catecholamines"
+          "text_hi": "स्थिर, कठोर नितम्ब और उदर"
         },
         {
           "option_id": "c",
-          "text_hi": "Cell — unilocular — one large fat droplet, nucleus pushed to the rim (\"signet ring\")"
+          "text_hi": "चल स्फिक्, उदर और स्तन तथा उपचय उत्साह के अनुरूप न होना"
         },
         {
           "option_id": "d",
-          "text_hi": "Where — subcutaneous, visceral (omentum, mesentery, perirenal), bone marrow"
+          "text_hi": "केवल उदर का बढ़ना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "Mitochondria का White adipose tissue (WAT): few है, insulin, catecholamines नहीं (note section 4).",
+      "explanation_hi": "च. सू. २१/९ में मेद-मांस की अति वृद्धि से नितम्ब, उदर और स्तन हिलते हुए तथा उपचय उत्साह के अनुरूप न होना अतिस्थूल का लक्षण कहा गया है।",
+      "refs": [
+        "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.adipose-tissue-meda-dhatu.set-1.q25",
+      "prompt_hi": "मेद-क्षय में क्या नहीं मिलता?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सन्धियों में शून्यता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मेदुर मांस से घृणा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रूक्षता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्लीहा की वृद्धि"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "मेद-क्षय में प्लीहा-वृद्धि, सन्धि-शून्यता, रौक्ष्य और मेदयुक्त मांस की प्रार्थना होती है — घृणा नहीं।",
       "refs": [
         "note.kriya-sharir.21-adipose-tissue-meda-dhatu"
       ],
@@ -738,12 +760,16 @@
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "Describe the types of adipose tissue. Explain lipogenesis, lipolysis and the endocrine role of adipose tissue."
+          "prompt_hi": "Describe the types of adipose tissue, then explain lipogenesis and lipolysis with the hormone and enzyme driving each, and give the endocrine functions of adipose tissue with one clinical consequence of each.",
+          "answer_points": "White: unilocular, few mitochondria, stores triglyceride, insulates and cushions. Brown: multilocular, many mitochondria with UCP-1, non-shivering thermogenesis; beige cells appear in white depots on cold or exercise. Storage: insulin raises lipoprotein lipase; fatty acids re-esterified with glycerol-3-phosphate; lipogenesis from glucose. Release: hormone-sensitive lipase with ATGL under adrenaline, glucagon, cortisol, GH and thyroid hormone; insulin inhibits; FFA travel on albumin; 9 kcal/g. Endocrine: leptin (satiety, high with resistance in obesity), adiponectin (insulin sensitivity, low in obesity), resistin/TNF-α/IL-6 (resistance and inflammation), aromatase (oestrogen after menopause).",
+          "explanation_hi": "श्वेत वसा एककुटीय और भंडारक है, भूरी वसा बहुकुटीय और UCP-1 से ऊष्मा बनाने वाली। इन्सुलिन LPL बढ़ाकर भंडारण और लिपोजेनेसिस चलाता है, जबकि HSL और ATGL उपवास-तनाव में वसा-अम्ल और ग्लिसरॉल छोड़ते हैं; इन्सुलिन HSL को रोकता है। वसा अन्तःस्रावी भी है — लेप्टिन तृप्ति, एडिपोनेक्टिन इन्सुलिन-संवेदनशीलता, रेज़िस्टिन और साइटोकाइन प्रतिरोध, एरोमेटेज़ एस्ट्रोजन।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "Describe मेद धातु. Write the causes, symptoms (अष्ट दोष) and pathogenesis of अतिस्थौल्य according to चरक and correlate with obesity."
+          "prompt_hi": "Describe मेद धातु — formation with citation, कर्म, उपधातु, मल, the मूल of मेदोवह स्रोतस्, the अञ्जलि measure, then the causes, the अष्ट दोष and the pathogenesis of अतिस्थूल from च. सू. २१. Keep मेद and वसा apart.",
+          "answer_points": "Formation: मांस → मेद by मेदोधात्वग्नि, then अस्थि (सु. सू. १४/१०; च. चि. १५/१६). कर्म: स्नेह, स्वेद, दृढ़त्व, अस्थि-पुष्टि (सु. सू. १५). उपधातु स्नायु; मल स्वेद. मूल: वृक्कौ and वपावहन (च. वि. ५/७). Measure: मेद २ अञ्जलि, वसा ३ (च. शा. ७/१५). Causes (च. सू. २१/४): अति-आहार, गुरु-मधुर-शीत-स्निग्ध, अव्यायाम, अव्यवाय, दिवास्वप्न, नित्य सुख, अचिन्तन, बीज-स्वभाव. अष्ट दोष: आयु-ह्रास, जव-उपरोध, कृच्छ्र-व्यवायता, दौर्बल्य, दौर्गन्ध्य, स्वेद-आबाध, क्षुधा-अतिमात्र, पिपासा-अतियोग. Pathogenesis (२१/४–६): only मेद grows, मार्ग covered by मेद, कोष्ठ वायु fans अग्नि, hunger and thirst rise, cycle repeats. Lakshana (२१/९): चल स्फिक्-उदर-स्तन, अयथोपचय.",
+          "explanation_hi": "मेद मांस से मेदोधात्वग्नि द्वारा बनकर अस्थि को जन्म देता है; कर्म स्नेह, स्वेद, दृढ़त्व और अस्थि-पुष्टि है, उपधातु स्नायु और मल स्वेद, मूल वृक्कौ तथा वपावहन, प्रमाण दो अञ्जलि जबकि वसा तीन। कारण अति-आहार, गुरु-मधुर-स्निग्ध भोजन, अव्यायाम, दिवास्वप्न और बीज-स्वभाव हैं; आठ दोष आयु-ह्रास से पिपासा तक गिनाए जाते हैं; रोग-प्रक्रिया में केवल मेद बढ़ता है, मार्ग ढकता है और कोष्ठ की वायु अग्नि बढ़ाकर भूख बढ़ाती है।"
         }
       ]
     },
@@ -753,32 +779,44 @@
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w03",
           "kind": "saq",
-          "prompt_hi": "Brown adipose tissue"
+          "prompt_hi": "Write short notes on brown adipose tissue — cell form, mitochondria, protein, control, sites, and its physiological purpose.",
+          "answer_points": "Multilocular cells with many small droplets and abundant mitochondria carrying UCP-1 (thermogenin), which uncouples oxidative phosphorylation so energy becomes heat. Controlled by sympathetic β3 stimulation, cold and thyroid hormone. Sites: newborn neck, interscapular region and around the kidneys, small depots in adults. Purpose: non-shivering thermogenesis in the newborn, who cannot shiver.",
+          "explanation_hi": "भूरी वसा बहुकुटीय होती है और उसके माइटोकॉन्ड्रिया में UCP-1 होता है, जो ऑक्सीडेटिव फॉस्फोरिलीकरण अयुग्मित करके ऊष्मा बनाता है; नियंत्रण सहानुभूति β3, शीत और थाइरॉइड से होता है। स्थान नवजात की गर्दन, कंधों के बीच और वृक्कों के आसपास हैं, और उद्देश्य कंपन-रहित ऊष्मोत्पादन है।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "Regulation of food intake"
+          "prompt_hi": "Write short notes on the regulation of food intake — the hypothalamic centres, the adipocyte signal, the gut signals, and what goes wrong in obesity.",
+          "answer_points": "Lateral hypothalamus is the feeding centre, ventromedial the satiety centre. Leptin from adipocytes acts on the arcuate nucleus, lowering NPY and AgRP and raising POMC and α-MSH. Ghrelin from the stomach rises before meals; PYY, GLP-1 and CCK from the gut signal satiety. In obesity leptin is high with leptin resistance, so the satiety signal is present but not heard.",
+          "explanation_hi": "पार्श्विक अधःश्चेतक भोजन-केंद्र और वेंट्रोमीडियल तृप्ति-केंद्र है; लेप्टिन आर्कुएट न्यूक्लियस में NPY-AgRP घटाकर और POMC-αMSH बढ़ाकर तृप्ति देता है। घ्रेलिन भोजन से पहले बढ़ता है और PYY, GLP-1, CCK तृप्ति के संकेत हैं। मोटापे में लेप्टिन अधिक पर प्रतिरोध के कारण संकेत प्रभावी नहीं होता।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "BMI and its Indian cut-offs"
+          "prompt_hi": "Write short notes on BMI — its formula, the WHO ranges, the Asian-Indian cut-offs and why they differ, and the waist measures used alongside it.",
+          "answer_points": "BMI = kg/m². WHO: 18.5–24.9 normal, ≥25 overweight, ≥30 obese. Asian-Indian: 18.0–22.9 normal, 23–24.9 overweight, ≥25 obese, because the same BMI carries more visceral fat in this phenotype (thin-fat). Waist ≥90 cm men, ≥80 cm women; WHR >0.9 men, >0.85 women.",
+          "explanation_hi": "BMI = भार (किग्रा) ÷ ऊँचाई (मीटर)²। WHO में २५ से अधिक भार और ३० से मोटापा, किन्तु एशियाई-भारतीय मानक में २३–२४.९ अधिक भार और २५ से मोटापा, क्योंकि इसी BMI पर आन्तरिक वसा अधिक होती है। कमर पुरुष ९० सेमी और स्त्री ८० सेमी, WHR पुरुष ०.९ और स्त्री ०.८५ से अधिक।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w06",
           "kind": "saq",
-          "prompt_hi": "मेदोवह स्रोतस्"
+          "prompt_hi": "मेदोवह स्रोतस् — give the मूल with citation, explain why those structures are named, and give the modern teaching parallel.",
+          "answer_points": "मूल = वृक्कौ and वपावहन — च. वि. ५/७. Both are fat-bearing: perirenal fat and the omentum. Modern parallel: these are the visceral depots that behave as metabolically active fat, and visceral fat is the harmful depot — a teaching match, not identity. Note also that मेद is the मूल of स्वेदवह स्रोतस् at च. वि. ५/८, which explains the excess sweating of the obese.",
+          "explanation_hi": "मेदोवह स्रोतसों का मूल वृक्कौ और वपावहन है (च. वि. ५/७), क्योंकि दोनों वसा-धारक हैं — परिवृक्क वसा और ओमेन्टम। आधुनिक शिक्षा में यही आन्तरिक वसा के स्थान हैं, जो चयापचय-सक्रिय और अधिक हानिकारक माने जाते हैं; यह शैक्षणिक तुलना है। मेद स्वेदवह स्रोतस् का भी मूल है (च. वि. ५/८), इसीलिए स्थूल व्यक्ति अधिक स्वेद करता है।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w07",
           "kind": "saq",
-          "prompt_hi": "अष्टौ निन्दित पुरुष"
+          "prompt_hi": "अष्टौ निन्दित पुरुष — list the eight with the citation, and say why the list matters to a physician.",
+          "answer_points": "च. सू. २१/३: अतिदीर्घ, अतिह्रस्व, अतिलोम, अलोम, अतिकृष्ण, अतिगौर, अतिस्थूल, अतिकृश. It matters because two of the eight — अतिस्थूल and अतिकृश — are the two ends of the same nutritional disorder, and the chapter then takes up अतिस्थूल in detail. It also frames body form as clinically relevant without moralising about appearance.",
+          "explanation_hi": "च. सू. २१/३ में आठ निन्दित पुरुष हैं — अति दीर्घ, अति ह्रस्व, अति लोमा, अलोमा, अति कृष्ण, अति गौर, अति स्थूल और अति कृश। इनमें अतिस्थूल और अतिकृश एक ही पोषण-विकार के दो छोर हैं, और आगे अतिस्थूल का विस्तार से वर्णन आता है।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w08",
           "kind": "saq",
-          "prompt_hi": "मेद क्षय लक्षण"
+          "prompt_hi": "मेद क्षय लक्षण — give the four signs with citation, and explain the one that seems paradoxical.",
+          "answer_points": "सु. सू. १५: प्लीहाभिवृद्धि, सन्धिशून्यता, रौक्ष्य, मेदुरमांसप्रार्थना. The craving for fatty flesh seems paradoxical in a wasting state but is the body asking for what it lacks, which is why appetite in a wasting patient is not evidence against मेद-क्षय.",
+          "explanation_hi": "सु. सू. १५ में मेद-क्षय के चार लक्षण हैं — प्लीहा-वृद्धि, सन्धियों में शून्यता, रौक्ष्य और मेदयुक्त मांस की प्रार्थना। क्षय में मेदुर मांस की इच्छा विरोधाभासी लगती है, किन्तु शरीर अपनी कमी ही माँगता है, इसलिए क्षयी रोगी की भूख रोग का खंडन नहीं है।"
         }
       ]
     },
@@ -788,32 +826,44 @@
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w09",
           "kind": "viva",
-          "prompt_hi": "What is UCP-1?"
+          "prompt_hi": "What is UCP-1, where is it found, and what does it accomplish physiologically?",
+          "answer_points": "Uncoupling protein 1, or thermogenin, in the inner mitochondrial membrane of brown adipocytes. It lets protons leak back without passing through ATP synthase, so the energy of oxidation becomes heat instead of ATP — non-shivering thermogenesis, which matters most in the newborn.",
+          "explanation_hi": "UCP-1 यानी थर्मोजेनिन भूरी वसा कोशिकाओं की माइटोकॉन्ड्रिया की आन्तरिक झिल्ली में होता है और प्रोटॉन को ATP सिंथेज़ से बाहर निकालकर ऊर्जा को ऊष्मा में बदल देता है — यही कंपन-रहित ऊष्मोत्पादन है।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w10",
           "kind": "viva",
-          "prompt_hi": "Which hormone inhibits hormone-sensitive lipase?"
+          "prompt_hi": "Which hormone inhibits hormone-sensitive lipase, and what follows clinically when that hormone is deficient?",
+          "answer_points": "Insulin inhibits hormone-sensitive lipase. When insulin is deficient — uncontrolled type 1 diabetes — lipolysis runs unchecked, free fatty acids flood the liver and ketone bodies accumulate, giving diabetic ketoacidosis.",
+          "explanation_hi": "इन्सुलिन हार्मोन-संवेदी लाइपेज़ को रोकता है; इन्सुलिन की कमी में लाइपोलिसिस बेरोक चलता है, वसा-अम्ल यकृत् में जाते हैं और कीटोन बॉडीज़ बनकर केटोएसिडोसिस होता है।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w11",
           "kind": "viva",
-          "prompt_hi": "Is leptin high or low in obesity?"
+          "prompt_hi": "Is leptin high or low in obesity, and what is the name for the paradox?",
+          "answer_points": "High, with leptin resistance — the adipocyte makes plenty of leptin in proportion to fat mass, but the hypothalamus responds poorly. Congenital leptin deficiency is a rare exception, not the rule.",
+          "explanation_hi": "मोटापे में लेप्टिन अधिक होता है किन्तु लेप्टिन-प्रतिरोध होता है — वसा के अनुपात में लेप्टिन पर्याप्त बनता है, पर अधःश्चेतक उत्तर कम देता है; जन्मजात लेप्टिन-कमी दुर्लभ अपवाद है।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w12",
           "kind": "viva",
-          "prompt_hi": "मूल of मेदोवह स्रोतस्?"
+          "prompt_hi": "What is the मूल of मेदोवह स्रोतस्, and what is the मूल of स्वेदवह स्रोतस्?",
+          "answer_points": "मेदोवह: वृक्कौ and वपावहन — च. वि. ५/७. स्वेदवह: मेद itself — च. वि. ५/८. That second line is why मेद and स्वेद are linked in both कर्म and मल.",
+          "explanation_hi": "मेदोवह का मूल वृक्कौ और वपावहन है (च. वि. ५/७), और स्वेदवह का मूल मेद ही है (च. वि. ५/८); इसी से मेद और स्वेद कर्म तथा मल दोनों में जुड़े रहते हैं।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w13",
           "kind": "viva",
-          "prompt_hi": "मल of मेद धातु?"
+          "prompt_hi": "What is the मल of मेद धातु, and what is its उपधातु? Do not confuse them with वसा.",
+          "answer_points": "मल = स्वेद. उपधातु = स्नायु. वसा is the उपधातु of मांस at three अञ्जलि, not of मेद; मेद itself is measured at two अञ्जलि.",
+          "explanation_hi": "मेद का मल स्वेद और उपधातु स्नायु है; वसा मांस की उपधातु है और उसका प्रमाण तीन अञ्जलि है, जबकि मेद का दो अञ्जलि — दोनों भिन्न हैं।"
         },
         {
           "question_id": "ks.adipose-tissue-meda-dhatu.set-1.w14",
           "kind": "viva",
-          "prompt_hi": "Name the eight defects of the अतिस्थूल."
+          "prompt_hi": "Name the eight defects of the अतिस्थूल with the citation, and give the modern reading of two of them.",
+          "answer_points": "च. सू. २१/४: आयुषो ह्रास, जवोपरोध, कृच्छ्रव्यवायता, दौर्बल्य, दौर्गन्ध्य, स्वेदाबाध, क्षुदतिमात्र, पिपासातियोग. Modern reading: आयु-ह्रास beside cardiovascular and metabolic mortality; दौर्बल्य beside sarcopenic obesity, explained by the same verse's line that only मेद grows.",
+          "explanation_hi": "च. सू. २१/४ के आठ दोष हैं — आयु-ह्रास, जव-उपरोध, कृच्छ्र-व्यवायता, दौर्बल्य, दौर्गन्ध्य, स्वेद-आबाध, क्षुधा-अतिमात्र और पिपासा-अतियोग। आयु-ह्रास हृदय-चयापचय मृत्यु से और दौर्बल्य सार्कोपेनिक मोटापे से जोड़ा जाता है, जिसका कारण वही श्लोक बताता है कि केवल मेद बढ़ता है।"
         }
       ]
     }

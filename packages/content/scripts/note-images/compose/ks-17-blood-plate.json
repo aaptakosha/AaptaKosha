@@ -1,0 +1,176 @@
+{
+ "name": "ks-17-blood-plate",
+ "canvas": [
+  900,
+  900
+ ],
+ "title": "रक्त — धमनी में कोशिकाएँ और उनका रूप",
+ "sub": "क्रियाशरीर १७ · भित्ति, लुमेन की कोशिकाएँ और सात आवर्धित रूप",
+ "bases": [
+  {
+   "file": "../../../assets/figures/ks17/blood/Artere_coupe_sang.png",
+   "x": 250,
+   "y": 130,
+   "w": 430,
+   "h": 540
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-rbc.png",
+   "x": 43,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-neutrophil.png",
+   "x": 160,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-eosinophil.png",
+   "x": 277,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-basophil.png",
+   "x": 394,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-lymphocyte.png",
+   "x": 511,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-monocyte.png",
+   "x": 628,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  },
+  {
+   "file": "../../../assets/figures/ks17/blood/cell-platelet.png",
+   "x": 745,
+   "y": 720,
+   "w": 110,
+   "h": 110
+  }
+ ],
+ "labels": [
+  {
+   "t": "धमनी भित्ति",
+   "x": 235,
+   "y": 300,
+   "anchor": "end",
+   "colour": "saffron",
+   "to": [
+    392,
+    322
+   ]
+  },
+  {
+   "t": "RBC",
+   "x": 700,
+   "y": 430,
+   "anchor": "start",
+   "colour": "purple",
+   "to": [
+    508,
+    444
+   ]
+  },
+  {
+   "t": "WBC",
+   "x": 700,
+   "y": 500,
+   "anchor": "start",
+   "colour": "teal",
+   "to": [
+    586,
+    513
+   ]
+  },
+  {
+   "t": "श्वेत कोशिकाएँ",
+   "x": 449,
+   "y": 700,
+   "anchor": "middle",
+   "colour": "teal"
+  },
+  {
+   "t": "RBC",
+   "x": 98,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "purple"
+  },
+  {
+   "t": "neutrophil",
+   "x": 215,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "eosinophil",
+   "x": 332,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "basophil",
+   "x": 449,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "lymphocyte",
+   "x": 566,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "monocyte",
+   "x": 683,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "platelet",
+   "x": 800,
+   "y": 862,
+   "anchor": "middle",
+   "colour": "saffron",
+   "size": 16
+  }
+ ],
+ "shapes": [
+  {
+   "kind": "line",
+   "x1": 160,
+   "y1": 706,
+   "x2": 738,
+   "y2": 706,
+   "stroke": "teal",
+   "sw": 1.4,
+   "dash": "6 5"
+  }
+ ]
+}

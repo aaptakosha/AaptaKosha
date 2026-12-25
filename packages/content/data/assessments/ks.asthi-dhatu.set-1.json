@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "ks.asthi-dhatu.set-1",
   "kind": "assessment",
-  "title_hi": "क्रिया शारीर — Asthi Dhatu (अस्थि धातु) परीक्षा सेट 1 (Paper II इकाई 6; AaptaKosha editorial; draft)",
+  "title_hi": "क्रिया शारीर — अस्थि धातु परीक्षा सेट 1 (Paper II इकाई 6; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-KS",
   "mode": "chapter_revision",
   "status": "draft",
@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.asthi-dhatu.set-1.q01",
-      "prompt_hi": "सप्त-धातु क्रम (रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र) में अस्थि का स्थान कौन-सा है?",
+      "prompt_hi": "सप्त-धातु क्रम में अस्थि का स्थान कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चौथा धातु"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "छठा धातु"
-        },
-        {
-          "option_id": "c",
           "text_hi": "पाँचवाँ"
         },
         {
+          "option_id": "b",
+          "text_hi": "सातवाँ धातु, शुक्र से पहले"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छठा धातु, मज्जा के बाद"
+        },
+        {
           "option_id": "d",
-          "text_hi": "तीसरा धातु"
+          "text_hi": "चौथा धातु, क्योंकि मेद के बाद आती है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "अस्थि पाँचवाँ धातु है — मेद के बाद और मज्जा से पहले (note section 1, section 9)।",
+      "explanation_hi": "च. चि. १५/१६ के क्रम (रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र) में अस्थि पाँचवाँ धातु है — मेद के बाद और मज्जा से पहले।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -42,79 +42,19 @@
     },
     {
       "question_id": "ks.asthi-dhatu.set-1.q02",
-      "prompt_hi": "'मांसान्मेदस्ततोऽस्थि च' — च. चि. १५/१६ के क्रम में अस्थि किस धातु से बनती है?",
+      "prompt_hi": "अ. हृ. सू. ११/४ के अनुसार अस्थि का श्रेष्ठ कर्म क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मज्जा"
+          "text_hi": "लेप — शरीर पर लेपन करना"
         },
         {
           "option_id": "b",
-          "text_hi": "मेद"
+          "text_hi": "प्रीणन — तृप्ति पहुँचाना"
         },
         {
           "option_id": "c",
-          "text_hi": "शुक्र"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मांस"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "मेद से अस्थि बनती है; इसी क्रम में अस्थि का स्थान समझा जाता है (note section 3)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q03",
-      "prompt_hi": "च. चि. १५/१६ के निर्माण-क्रम में अस्थि से अगला धातु कौन-सा बनता है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "शुक्र"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "रक्त"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "मेद"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "मज्जा"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "'अस्थ्नो मज्जा' — अस्थि से मज्जा बनती है, फिर मज्जा से शुक्र (note section 3)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q04",
-      "prompt_hi": "अ. हृ. सू. ११/४ के श्रेष्ठ-कर्म क्रम 'प्रीणनं जीवनं लेपः स्नेहो धारणपूरणे…' में पाँचवाँ कर्म कौन-सा है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "पूरण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "जीवन"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "स्नेह"
+          "text_hi": "पूरण — धातुओं को भरना"
         },
         {
           "option_id": "d",
@@ -124,7 +64,67 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "क्रम रस से शुक्र तक चलता है; पाँचवाँ कर्म धारण अस्थि का श्रेष्ठ कर्म है (note section 1)।",
+      "explanation_hi": "अ. हृ. सू. ११/४ में 'धारणपूरणे' कहा गया है; क्रम से पाँचवें स्थान पर धारण अस्थि का और पूरण मज्जा का कर्म है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q03",
+      "prompt_hi": "अस्थि का उपधातु क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केश, लोम और नख"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दन्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मज्जा, क्योंकि वह अस्थि के भीतर रहती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मेद, क्योंकि अस्थि उसी से बनती है"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अस्थि का उपधातु दन्त है और मल केश, लोम तथा नख हैं; मज्जा अगला धातु है, उपधातु नहीं।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q04",
+      "prompt_hi": "अस्थि के मल कौन-से गिने गए हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दन्त और अस्थि-मज्जा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्वेद और मूत्र"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केश, लोम और नख"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मेद और मज्जा, क्योंकि दोनों अस्थि से जुड़े हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "केश, लोम और नख अस्थि के मल हैं; दन्त उपधातु है, इसलिए उन्हें एक ही वर्ग में नहीं रखना चाहिए।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -132,29 +132,29 @@
     },
     {
       "question_id": "ks.asthi-dhatu.set-1.q05",
-      "prompt_hi": "अस्थि का उपधातु कौन-सा है?",
+      "prompt_hi": "अस्थि किस धातु से बनती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "केश (बाल)"
+          "text_hi": "रक्त"
         },
         {
           "option_id": "b",
-          "text_hi": "दन्त"
+          "text_hi": "मांस"
         },
         {
           "option_id": "c",
-          "text_hi": "लोम (रोम)"
+          "text_hi": "मज्जा, क्योंकि अस्थि और मज्जा एक ही आशय में रहते हैं"
         },
         {
           "option_id": "d",
-          "text_hi": "नख (नाखून)"
+          "text_hi": "मेद"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
-      "explanation_hi": "दन्त अस्थि का उपधातु है; केश, लोम और नख मल हैं (note section 4)।",
+      "explanation_hi": "च. चि. १५/१६ के अनुसार मांस से मेद और मेद से अस्थि बनती है; मज्जा अस्थि से बनती है, उससे पहले नहीं।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -162,29 +162,29 @@
     },
     {
       "question_id": "ks.asthi-dhatu.set-1.q06",
-      "prompt_hi": "निम्नलिखित में कौन-सा अस्थि का मल नहीं है?",
+      "prompt_hi": "अस्थि से कौन-सा धातु बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "नख (नाखून)"
+          "text_hi": "मज्जा"
         },
         {
           "option_id": "b",
-          "text_hi": "केश (बाल)"
+          "text_hi": "शुक्र"
         },
         {
           "option_id": "c",
-          "text_hi": "दन्त"
+          "text_hi": "मेद"
         },
         {
           "option_id": "d",
-          "text_hi": "लोम (रोम)"
+          "text_hi": "रस, क्योंकि क्रम चक्र की तरह चलता है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "दन्त मल नहीं, उपधातु है; अस्थि के मल केश, लोम और नख हैं (note section 4)।",
+      "explanation_hi": "अस्थि से मज्जा और मज्जा से शुक्र बनता है (च. चि. १५/१६); अस्थि का पोष्य धातु मज्जा है।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.asthi-dhatu.set-1.q07",
-      "prompt_hi": "रूक्ष-लघु कारकों के निरन्तर सेवन से वात बढ़ा है। अस्थि-वात अपवाद के अनुसार अस्थि पर इसका संभावित प्रभाव होगा?",
+      "prompt_hi": "अ. हृ. सू. ११/२६ के अनुसार वायु का आश्रय क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थि-वृद्धि होगी और अस्थि-घनत्व बढ़ेगा"
+          "text_hi": "शेष धातु और मल"
         },
         {
           "option_id": "b",
-          "text_hi": "अस्थि शुष्क होकर क्षय की ओर जाएगी"
+          "text_hi": "आमाशय, क्योंकि वहाँ वायु का संचार होता है"
         },
         {
           "option_id": "c",
-          "text_hi": "वात-शमन होगा"
+          "text_hi": "अस्थि"
         },
         {
           "option_id": "d",
-          "text_hi": "अस्थि और मज्जा दोनों में वृद्धि होगी"
+          "text_hi": "रक्त और स्वेद"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "रूक्ष-लघु-खर कारक वात बढ़ाते हैं और अस्थि को शुष्क करके पतला करते हैं; अस्थि-क्षय वात के साथ चलता है (note section 5)।",
+      "explanation_hi": "अ. हृ. सू. ११/२६ में वायु अस्थि में, पित्त स्वेद और रक्त में तथा श्लेष्मा शेष धातु-मलों में स्थित कहा गया है।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -222,217 +222,7 @@
     },
     {
       "question_id": "ks.asthi-dhatu.set-1.q08",
-      "prompt_hi": "स्निग्ध-गुरु तर्पण उपायों के नियमित सेवन का वात पर क्या प्रभाव होगा?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "वात-वृद्धि"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पित्त-वृद्धि"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "वात-शमन"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "कफ-क्षय"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "अस्थि-वृद्धि प्रायः तर्पण से होती है; वही तर्पण उपाय वात को भी शान्त करते हैं (note section 5)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q09",
-      "prompt_hi": "अ. हृ. सू. ११/११ के अनुसार अस्थि-वृद्धि में कौन-से लक्षण गिने गए हैं?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "नेत्राङ्ग-गौरव"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अस्थि-तोद व शदन"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "अध्यस्थि व अधिदन्त"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "श्वास व स्फिक्-लम्बन"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "अस्थि अध्यस्थि और अधिदन्त उत्पन्न करती है; श्वास-लम्बन मेद-वृद्धि और नेत्राङ्ग-गौरव मज्जा-वृद्धि के लक्षण हैं (note section 6)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q10",
-      "prompt_hi": "अस्थि-क्षय की पहचान किसमें है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अस्थि-तोद और दन्त-केश-नख का शदन"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अध्यस्थि और अधिदन्त की उत्पत्ति होगी"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "नेत्राङ्ग-गौरव"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "स्नेह-बल की वृद्धि"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "अस्थि-क्षीण होने पर अस्थि-तोद और दन्त, केश, नख आदि का शदन होता है — अ. हृ. सू. ११/१९ (note section 7)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q11",
-      "prompt_hi": "'शदनं' शब्द का अर्थ क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "वृद्धि होना (बढ़ना)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पतन (गिरना)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "पूरण (भरना)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "लेप (आच्छादन)"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "शदनम् = गिरना/पतन — दन्त, केश, नख आदि का शदन अस्थि-क्षय में बताया गया है (note section 7)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q12",
-      "prompt_hi": "अस्थि-क्षय में निम्नलिखित में से कौन-सा लक्षण सामान्यतः नहीं मिलेगा?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अस्थियों में अस्थि-तोद (चुभन-पीड़ा)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "केश-पतन"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "नख-पतन"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अध्यस्थि-अधिदन्त"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "अध्यस्थि-अधिदन्त अस्थि-वृद्धि के लक्षण हैं; क्षय में अस्थि-तोद और केश-नख-दन्त का पतन होता है (note sections 6–7)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q13",
-      "prompt_hi": "अ. हृ. सू. ११/२७ 'यदेकस्य तदन्यस्य वर्धनक्षपणौषधम्' में सामान्य नियम किसके लिए लागू नहीं बताया गया?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "स्वेद-रक्त"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शेष धातु-मल"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "रस-मांस"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अस्थि-मारुत"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "'अस्थिमारुतयोर्नैवम्' — एक की औषध दूसरे की भी, यह नियम अस्थि और वायु पर ऐसा नहीं है (note section 5)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q14",
-      "prompt_hi": "अस्थि के श्रेष्ठ कर्म 'धारण' का अर्थ है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अस्थि के भीतर भराव करना (अस्थि को भरना)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शरीर को सहारा देना"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "लेप करना"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "गर्भ का उत्पादन करना (गर्भोत्पाद)"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "धारण अर्थात् शरीर को सहारा देना; अस्थि को भरना पूरण (मज्जा का कर्म) है (note section 4)।",
-      "refs": [
-        "note.kriya-sharir.27-asthi-dhatu"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.asthi-dhatu.set-1.q15",
-      "prompt_hi": "अ. हृ. सू. ११/२६ का क्रम है — वायु अस्थि में स्थित, पित्त …, श्लेष्मा शेष में। पित्त का आश्रय कौन-सा है?",
+      "prompt_hi": "अ. हृ. सू. ११/२६ के अनुसार पित्त का आश्रय क्या है?",
       "options": [
         {
           "option_id": "a",
@@ -440,21 +230,231 @@
         },
         {
           "option_id": "b",
-          "text_hi": "मज्जा"
-        },
-        {
-          "option_id": "c",
           "text_hi": "स्वेद और रक्त"
         },
         {
+          "option_id": "c",
+          "text_hi": "हृदय, क्योंकि पित्त वहीं से शरीर को गर्म करता है"
+        },
+        {
           "option_id": "d",
-          "text_hi": "शेष सभी धातु और मल"
+          "text_hi": "शेष धातु और मल"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "उसी श्लोक में पित्त स्वेदरक्तयोः में स्थित है; अस्थि वायु का और शेष धातु-मल कफ का आश्रय है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q09",
+      "prompt_hi": "अस्थि-वात सम्बन्ध में वृद्धि और क्षय का नियम कैसा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "एक ही दिशा में, पर केवल वृद्धि में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों साथ-साथ बढ़ते और घटते हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कोई सम्बन्ध नहीं, क्योंकि अस्थि धातु है और वायु दोष"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "उलटा — अस्थि की वृद्धि वात के क्षय के साथ चलती है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/२७ का अपवाद यही है — अस्थिमारुतयोः नैवम्; सामान्य नियम आश्रय-आश्रयी के साथ चलने का है, पर अस्थि और वायु में उलटा।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q10",
+      "prompt_hi": "अस्थि और वायु में नियम उलटने का कारण क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अग्नि की तीक्ष्णता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तर्पण — अस्थि की वृद्धि प्रायः तर्पण से होती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रूक्ष और लघु उपाय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अस्थि का कठोर होना, जिससे वायु वहाँ नहीं ठहर पाता"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/२७ कहता है — प्रायो वृद्धिर्हि तर्पणात्; तर्पण स्निग्ध-गुरु है, जो कफ जैसा होकर वात का शमन करता है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q11",
+      "prompt_hi": "अस्थि-वृद्धि का लक्षण कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अध्यस्थि और अधिदन्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अग्निमान्द्य और गौरव"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सौषिर्य और भ्रम"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अस्थितोद और शदन"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/११ में अस्थि अध्यस्थि और अधिदन्त उत्पन्न करती है; अस्थितोद और शदन क्षय के लक्षण हैं।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q12",
+      "prompt_hi": "अ. हृ. सू. ११/१९ के अनुसार अस्थि-क्षय का लक्षण कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नेत्र और अंगों का गौरव"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अल्प चेष्टा में श्वास"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अस्थितोद और दन्त-केश-नख का शदन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अध्यस्थि और अधिदन्त — अस्थि पर अस्थि की वृद्धि और संख्या से अधिक दाँत"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "'पित्तं तु स्वेदरक्तयोः' — पित्त स्वेद और रक्त में है; श्लेष्मा शेष धातु-मलों में (note section 5)।",
+      "explanation_hi": "११/१९ में अस्थ्न्यस्थितोदः और दन्तकेशनखादिषु शदनं अस्थि-क्षय के लक्षण हैं; शेष विकल्प वृद्धि या अन्य धातु के हैं।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q13",
+      "prompt_hi": "अ. हृ. सू. ११/१९ में 'सौषिर्य' किस धातु के क्षय का लक्षण है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मज्जा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रस, क्योंकि सौषिर्य शोष का परिणाम है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अस्थि"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "श्लोक का दूसरा आधा 'अस्थ्नां मज्जनि सौषिर्यं' कहता है — अस्थियों की मज्जा में रिक्तता मज्जा-क्षय का लक्षण है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q14",
+      "prompt_hi": "अ. हृ. सू. ११/१९ में भ्रम और तिमिर-दर्शन किसके क्षय के लक्षण हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वात"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मज्जा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कफ, क्योंकि भ्रम शिर में कफ से होता है"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "भ्रम और तिमिर-दर्शन उसी श्लोक में मज्जा-क्षय के साथ दिए गए हैं, सौषिर्य के साथ; यही श्लोक दो धातुओं को एक साथ गिनाता है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q15",
+      "prompt_hi": "अस्थि और मज्जा — दोनों के क्षय का लक्षण एक ही श्लोक में कहाँ दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अ. हृ. सू. ११/११"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अ. हृ. सू. ११/२६"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अ. हृ. सू. ११/२७, जहाँ अस्थिमारुतयोः का उल्लेख है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अ. हृ. सू. ११/१९"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "११/१९ में पहले अस्थि के और बाद में मज्जा के क्षय-लक्षण हैं; ११/११ वृद्धि का श्लोक है और ११/२६–२७ आश्रय के।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -462,29 +462,299 @@
     },
     {
       "question_id": "ks.asthi-dhatu.set-1.q16",
-      "prompt_hi": "आयुर्वेदिक अस्थि-धारण की आधुनिक अस्थि/कंकाल-तन्त्र से तुलना के विषय में सही कथन कौन-सा है?",
+      "prompt_hi": "मेद, अस्थि और मज्जा — तीनों की वृद्धि का श्लोक कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आयुर्वेदिक धारण का आधुनिक कंकाल-तन्त्र से पूर्ण तादात्म्य सिद्ध होता है"
+          "text_hi": "अ. हृ. सू. ११/११"
         },
         {
           "option_id": "b",
-          "text_hi": "तुलना अध्ययन-सहायक मात्र है, तादात्म्य सिद्ध नहीं होता"
+          "text_hi": "अ. हृ. सू. ११/१९"
         },
         {
           "option_id": "c",
-          "text_hi": "दोनों के कार्य-क्षेत्र पूर्णतः समान हैं"
+          "text_hi": "च. चि. १५/१६, जो पूरा धातु-क्रम गिनाता है"
         },
         {
           "option_id": "d",
-          "text_hi": "तुलना का कोई आधार नहीं है"
+          "text_hi": "अ. हृ. सू. ११/४"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/११ में मेद (श्वास, स्फिक्-स्तन-उदर-लम्बन), अस्थि (अध्यस्थि, अधिदन्त) और मज्जा (नेत्राङ्गगौरव) तीनों की वृद्धि एक साथ दी गई है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q17",
+      "prompt_hi": "'धारण' का अर्थ अस्थि के सन्दर्भ में क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शरीर को सहारा देना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मल का निष्क्रमण कराना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "इन्द्रियों को तृप्त करना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "धातुओं को भरना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "धारण का अर्थ है शरीर को धारण करना, सहारा देना; पूरण (भरना) मज्जा का कर्म है और तर्पण इन्द्रियों के सन्दर्भ में तर्पक कफ का।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q18",
+      "prompt_hi": "अस्थि-वृद्धि में 'अधिदन्त' का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दाँतों का कमजोर होना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दाँतों में कीड़ा लगना, जो अस्थि-क्षय का लक्षण है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दाँतों का गिरना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सामान्य संख्या से अधिक दाँत"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "अधिदन्त का अर्थ है संख्या से अधिक दाँत — वृद्धि का लक्षण; दाँतों का गिरना शदन है, जो क्षय में आता है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q19",
+      "prompt_hi": "अस्थि-क्षय में 'शदन' किनमें होता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल अस्थियों में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दन्त, केश और नख आदि में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सन्धियों में, क्योंकि वे श्लथ हो जाती हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नेत्र और अंगों में"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "कार्य-क्षेत्र मिलता है, पर तुलना मात्र अध्ययन-सहायक है — तादात्म्य सिद्ध नहीं होता (note section 8)।",
+      "explanation_hi": "११/१९ कहता है — शदनं दन्तकेशनखादिषु; अर्थात अस्थि के मल (केश, लोम, नख) और उपधातु दन्त का गिरना-टूटना।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q20",
+      "prompt_hi": "अस्थि की वृद्धि किस प्रकार के उपायों से होती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "तिक्त, कटु और कषाय"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रूक्ष, लघु और खर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्निग्ध और गुरु — तर्पण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "व्यायाम और उपवास, क्योंकि वे अस्थि को कठोर करते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/२७ के अनुसार अस्थि की वृद्धि प्रायः तर्पण से होती है, अर्थात स्निग्ध-गुरु उपायों से; रूक्ष-लघु-खर अस्थि को शुष्क करते हैं।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q21",
+      "prompt_hi": "रूक्ष, लघु और खर उपाय अस्थि और वात पर क्या करते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थि बढ़ाते और वात घटाते हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों पर कोई प्रभाव नहीं, क्योंकि वे केवल रस पर काम करते हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अस्थि घटाते और वात बढ़ाते हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों को बढ़ाते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "यही अपवाद का दूसरा पक्ष है — रूक्ष-लघु-खर अस्थि को शुष्क करके घटाते हैं और वात को बढ़ाते हैं, इसलिए अस्थि-क्षय वात-वृद्धि के साथ चलता है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q22",
+      "prompt_hi": "अस्थि-क्षय के साथ प्रायः किस दोष की वृद्धि चलती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कफ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पित्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रस, क्योंकि वह सब धातुओं का आधार है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वात"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "अपवाद के कारण अस्थि-क्षय वात-वृद्धि के साथ चलता है; यही बात इसे शेष धातुओं से अलग करती है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q23",
+      "prompt_hi": "अस्थि का 'आश्रय' होना और वात के साथ 'बढ़ना' — इन दोनों में क्या अन्तर है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आश्रय केवल वृद्धि में लागू होता है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आश्रय स्थान का सम्बन्ध है; वृद्धि-क्षय की दिशा अलग नियम से चलती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "बढ़ना केवल क्षय में देखा जाता है, वृद्धि में नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कोई अन्तर नहीं, दोनों एक ही बात हैं — अस्थि वायु का आश्रय है और इसीलिए दोनों सदा साथ बढ़ते और घटते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "११/२६ अस्थि को वायु का आश्रय बताता है, पर ११/२७ कहता है कि वृद्धि-क्षय की दिशा उलटी है; स्थान का सम्बन्ध और वृद्धि की दिशा दो अलग प्रश्न हैं।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q24",
+      "prompt_hi": "अ. हृ. सू. ११/२७ में 'अस्थिमारुतयोर्नैवं' का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थि और वायु के लिए ऐसा नहीं है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अस्थि और वायु दोनों अव्यक्त हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अस्थि और वायु का कोई सम्बन्ध नहीं, इसलिए दोनों अलग-अलग देखे जाते हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अस्थि और वायु सदा साथ बढ़ते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "नैवम् का अर्थ है 'ऐसा नहीं' — अर्थात जो नियम शेष आश्रय-आश्रयी में चलता है, अस्थि और वायु में वैसा नहीं चलता, क्योंकि अस्थि की वृद्धि तर्पण से होती है।",
+      "refs": [
+        "note.kriya-sharir.27-asthi-dhatu"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.asthi-dhatu.set-1.q25",
+      "prompt_hi": "अस्थि-क्षय और मज्जा-क्षय के लक्षण अलग रखने का सही आधार क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कर्म — अस्थि का धारण, मज्जा का पूरण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्थान — अस्थि ऊपर, मज्जा नीचे"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "काल — अस्थि-क्षय वृद्धावस्था में, मज्जा-क्षय बाल्यावस्था में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोष — अस्थि-क्षय वात से, मज्जा-क्षय कफ से"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "अ. हृ. सू. ११/४ में अस्थि का कर्म धारण और मज्जा का पूरण है; इसलिए अस्थि-क्षय में धारण टूटता है (तोद, शदन) और मज्जा-क्षय में पूरण (सौषिर्य, भ्रम, तिमिर-दर्शन)।",
       "refs": [
         "note.kriya-sharir.27-asthi-dhatu"
       ],
@@ -498,22 +768,103 @@
         {
           "question_id": "ks.asthi-dhatu.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "अस्थि का सप्त-धातु क्रम में स्थान और श्रेष्ठ कर्म बताइए।"
+          "prompt_hi": "अस्थि का सप्त-धातु क्रम में स्थान और श्रेष्ठ कर्म बताइए।",
+          "answer_points": "Position: पाँचवाँ धातु, after मेद and before मज्जा, from च. चि. १५/१६ (रसाद्रक्तं … अस्थ्नो मज्जा). श्रेष्ठ कर्म धारण, from अ. हृ. सू. ११/४ where the seven karmas are given in chain order and the fifth is धारण (धारणपूरणे). धारण = holding the body up, giving it support. Contrast पूरण, which is the sixth and belongs to मज्जा. Upadhatu दन्त and mala केश, लोम, नख.",
+          "explanation_hi": "अस्थि सप्त धातुओं में पाँचवाँ है — मेद के बाद और मज्जा से पहले (च. चि. १५/१६)। इसका श्रेष्ठ कर्म धारण है (अ. हृ. सू. ११/४), अर्थात शरीर को सहारा देना। पूरण मज्जा का कर्म है, इसलिए दोनों को मिलाना नहीं चाहिए। उपधातु दन्त और मल केश, लोम, नख हैं।"
         },
         {
           "question_id": "ks.asthi-dhatu.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "अस्थि के उपधातु और मल गिनाइए।"
+          "prompt_hi": "अस्थि के उपधातु और मल गिनाइए।",
+          "answer_points": "उपधातु: दन्त only. मल: केश, लोम, नख. Why the split matters: the mala are what formation throws aside, so their state reports on अस्थि (शदन in क्षय); दन्त is supporting tissue, not waste, and its sign is grouped with the mala signs but its classification is separate. A question listing all four together is testing the split, not the sign.",
+          "explanation_hi": "अस्थि का उपधातु दन्त है और मल केश, लोम तथा नख हैं। मल वह है जो निर्माण के समय अलग हो जाता है, इसलिए केश-नख की दशा से अस्थि का अनुमान होता है; दन्त सहायक ऊतक है, मल नहीं। क्षय में दोनों के लक्षण साथ आते हैं, पर वर्ग अलग है।"
         },
         {
           "question_id": "ks.asthi-dhatu.set-1.w03",
           "kind": "laq",
-          "prompt_hi": "अस्थि-वृद्धि और अस्थि-क्षय के लक्षण बताइए।"
+          "prompt_hi": "अस्थि-वृद्धि और अस्थि-क्षय के लक्षण बताइए।",
+          "answer_points": "वृद्धि at अ. हृ. सू. ११/११: अस्थ्यध्यस्थि (bone over bone) and अधिदन्त (teeth beyond the count); the same verse also carries मेद and मज्जा वृद्धि, so quote only the अस्थि words. क्षय at ११/१९: अस्थितोद (pricking bone pain) and शदन of दन्त, केश, नख. The second half of ११/१९ is मज्जा क्षय — सौषिर्य, भ्रम, तिमिर-दर्शन — and should be labelled as such.",
+          "explanation_hi": "वृद्धि (अ. हृ. सू. ११/११) — अध्यस्थि और अधिदन्त; उसी श्लोक में मेद और मज्जा की वृद्धि भी है, इसलिए केवल अस्थि के शब्द लेने चाहिए। क्षय (११/१९) — अस्थितोद तथा दन्त, केश, नख का शदन। उसी श्लोक का दूसरा आधा मज्जा-क्षय का है — सौषिर्य, भ्रम और तिमिर-दर्शन।"
         },
         {
           "question_id": "ks.asthi-dhatu.set-1.w04",
           "kind": "laq",
-          "prompt_hi": "वायु के आश्रय के रूप में अस्थि और अस्थि-वात अपवाद समझाइए।"
+          "prompt_hi": "वायु के आश्रय के रूप में अस्थि और अस्थि-वात अपवाद समझाइए।",
+          "answer_points": "आश्रय: अ. हृ. सू. ११/२६ seats वायु in अस्थि, पित्त in स्वेद and रक्त, कफ in the remaining धातु and मल, and states the seats and residents are mutually related. General rule: they rise and fall together. Exception at ११/२७: अस्थिमारुतयोर्नैवं, with the reason प्रायो वृद्धिर्हि तर्पणात् — अस्थि grows from तर्पण, which is स्निग्ध and गुरु, कफ-like, and therefore शमन of वात; रूक्ष-लघु-खर deplete अस्थि and raise वात. Consequence: अस्थि-क्षय travels with वात-वृद्धि.",
+          "explanation_hi": "अ. हृ. सू. ११/२६ में वायु अस्थि में, पित्त स्वेद-रक्त में और कफ शेष धातु-मलों में स्थित है; सामान्य नियम आश्रय और आश्रयी के साथ बढ़ने-घटने का है। अपवाद ११/२७ में है — अस्थिमारुतयोर्नैवं, क्योंकि अस्थि की वृद्धि प्रायः तर्पण से होती है; तर्पण स्निग्ध-गुरु है, इसलिए वात का शमन करता है, और रूक्ष-लघु-खर अस्थि घटाकर वात बढ़ाते हैं। इसीलिए अस्थि-क्षय वात-वृद्धि के साथ चलता है।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w05",
+          "kind": "laq",
+          "prompt_hi": "अ. हृ. सू. ११/१९ के दोनों आधों को अलग करके लिखिए और बताइए कि यह भेद क्यों परीक्षा में महत्वपूर्ण है।",
+          "answer_points": "First half: अस्थ्नि अस्थितोदः and शदनं दन्तकेशनखादिषु — अस्थि क्षय. Second half: अस्थ्नां मज्जनि सौषिर्यं भ्रमस्तिमिरदर्शनम् — मज्जा क्षय. The pivot is मज्जनि, 'in the marrow'. It matters because the two धातु have different कर्म (धारण and पूरण), so the signs differ: the frame stops holding versus the cavity stops filling. A question offering सौषिर्य as a sign of अस्थि क्षय alone, or शदन as a मज्जा sign, is testing this split.",
+          "explanation_hi": "पहला आधा — अस्थ्नि अस्थितोदः तथा दन्त-केश-नख का शदन, यह अस्थि-क्षय है। दूसरा आधा — अस्थ्नां मज्जनि सौषिर्यं, भ्रम और तिमिर-दर्शन, यह मज्जा-क्षय है; आधार 'मज्जनि' शब्द है। यह भेद इसलिए महत्वपूर्ण है कि दोनों धातुओं के कर्म अलग हैं — धारण और पूरण — इसलिए लक्षण भी अलग: ढाँचा सहारा देना छोड़ता है या गुहा भरना छोड़ती है।"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w01",
+          "kind": "saq",
+          "prompt_hi": "अस्थि का उपधातु",
+          "answer_points": "दन्त, and only दन्त. केश, लोम, नख are the mala, not the upadhatu.",
+          "explanation_hi": "दन्त — केवल दन्त। केश, लोम और नख मल हैं, उपधातु नहीं।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w02",
+          "kind": "saq",
+          "prompt_hi": "अस्थि के मल",
+          "answer_points": "केश, लोम, नख — the visible off-scrapings of अस्थि formation; their शदन is a क्षय sign at ११/१९.",
+          "explanation_hi": "केश, लोम और नख — अस्थि-निर्माण के समय अलग होने वाले भाग; क्षय में इनका शदन होता है (अ. हृ. सू. ११/१९)।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "अस्थि-वृद्धि के लक्षण",
+          "answer_points": "अध्यस्थि and अधिदन्त at अ. हृ. सू. ११/११; quote only the अस्थि words since the verse also gives मेद and मज्जा.",
+          "explanation_hi": "अध्यस्थि और अधिदन्त (अ. हृ. सू. ११/११); श्लोक में मेद और मज्जा की वृद्धि भी है, इसलिए केवल अस्थि के शब्द लें।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "अस्थि-क्षय के लक्षण",
+          "answer_points": "अस्थितोद and शदन of दन्त, केश, नख at अ. हृ. सू. ११/१९; सौषिर्य, भ्रम and तिमिर-दर्शन belong to मज्जा, not अस्थि.",
+          "explanation_hi": "अस्थितोद तथा दन्त, केश, नख का शदन (अ. हृ. सू. ११/१९); सौषिर्य, भ्रम और तिमिर-दर्शन मज्जा-क्षय के हैं, अस्थि के नहीं।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "अस्थि-वात अपवाद का कारण",
+          "answer_points": "तर्पण — प्रायो वृद्धिर्हि तर्पणात् at अ. हृ. सू. ११/२७; तर्पण is स्निग्ध-गुरु, कफ-like, hence शमन of वात.",
+          "explanation_hi": "तर्पण — 'प्रायो वृद्धिर्हि तर्पणात्' (अ. हृ. सू. ११/२७); तर्पण स्निग्ध-गुरु है, कफ जैसा, इसलिए वात का शमन करता है।"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w01",
+          "kind": "viva",
+          "prompt_hi": "अस्थि का श्रेष्ठ कर्म क्या है?",
+          "answer_points": "धारण, at अ. हृ. सू. ११/४ — holding and supporting the body. पूरण is मज्जा's.",
+          "explanation_hi": "धारण (अ. हृ. सू. ११/४) — शरीर को धारण करना, सहारा देना; पूरण मज्जा का कर्म है।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w02",
+          "kind": "viva",
+          "prompt_hi": "वायु का आश्रय कौन-सा धातु है?",
+          "answer_points": "अस्थि, at अ. हृ. सू. ११/२६.",
+          "explanation_hi": "अस्थि (अ. हृ. सू. ११/२६)।"
+        },
+        {
+          "question_id": "ks.asthi-dhatu.set-1.w03",
+          "kind": "viva",
+          "prompt_hi": "अस्थि-वृद्धि में कौन-से दो लक्षण गिनाए गए हैं?",
+          "answer_points": "अध्यस्थि and अधिदन्त, at अ. हृ. सू. ११/११.",
+          "explanation_hi": "अध्यस्थि और अधिदन्त (अ. हृ. सू. ११/११)।"
         }
       ]
     }

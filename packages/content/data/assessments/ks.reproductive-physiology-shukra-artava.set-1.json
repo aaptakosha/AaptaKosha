@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q01",
-      "prompt_hi": "Leydig cells secrete testosterone under the control of",
+      "prompt_hi": "वृषण में टेस्टोस्टेरोन किन कोशिकाओं में और किस हार्मोन के अधीन बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "LH"
+          "text_hi": "शुक्राणुजन, इनहिबिन के अधीन"
         },
         {
           "option_id": "b",
-          "text_hi": "FSH"
+          "text_hi": "लेडिग कोशिका, LH के अधीन"
         },
         {
           "option_id": "c",
-          "text_hi": "Prolactin"
+          "text_hi": "ग्रेनुलोसा कोशिका, LH के अधीन"
         },
         {
           "option_id": "d",
-          "text_hi": "Inhibin"
+          "text_hi": "सर्टोली कोशिका, FSH के अधीन"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "FSH acts on Sertoli cells.",
+      "explanation_hi": "लेडिग कोशिकाएँ नलिकाओं के बीच होती हैं और LH के अधीन टेस्टोस्टेरोन बनाती हैं; सर्टोली कोशिकाएँ FSH के अधीन शुक्राणु-पोषण और इनहिबिन का कार्य करती हैं।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -42,29 +42,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q02",
-      "prompt_hi": "सुश्रुत के अनुसार आर्तव का स्वभाव",
+      "prompt_hi": "शुक्राणु-निर्माण में लगभग कितना समय लगता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सौम्य"
+          "text_hi": "लगभग ७४ दिन"
         },
         {
           "option_id": "b",
-          "text_hi": "वायव्य"
+          "text_hi": "लगभग २४ दिन"
         },
         {
           "option_id": "c",
-          "text_hi": "आग्नेय"
+          "text_hi": "लगभग ४० दिन"
         },
         {
           "option_id": "d",
-          "text_hi": "पार्थिव"
+          "text_hi": "लगभग १२० दिन"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "आर्तवं शोणितं त्वाग्नेयम् — सु. सू. १४/७।",
+      "explanation_hi": "शुक्राणुजन से परिपक्व शुक्राणु तक की यात्रा लगभग ७४ दिन लेती है, जिसमें एपिडिडिमिस में परिपक्वता भी सम्मिलित है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q03",
-      "prompt_hi": "सुश्रुत के अनुसार शुद्ध आर्तव की पहचान",
+      "prompt_hi": "वृषण का ताप शरीर के ताप से लगभग कितना कम रहता है और क्यों आवश्यक है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्फटिक के समान स्वच्छ"
+          "text_hi": "बराबर, इनहिबिन के लिए"
         },
         {
           "option_id": "b",
-          "text_hi": "शशासृक् या लाक्षारस के समान, वस्त्र को न रंगे"
+          "text_hi": "लगभग ५ °C कम, टेस्टोस्टेरोन और LH के लिए"
         },
         {
           "option_id": "c",
-          "text_hi": "पीला और दुर्गन्धयुक्त"
+          "text_hi": "लगभग २ °C अधिक, LH के लिए"
         },
         {
           "option_id": "d",
-          "text_hi": "गाढ़ा, ग्रन्थियुक्त और वस्त्र पर स्थायी दाग छोड़ने वाला"
+          "text_hi": "लगभग २ °C कम, शुक्राणु-निर्माण के लिए"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
-      "explanation_hi": "शशासृक्प्रतिमं … यद्वासो न विरञ्जयेत् — सु. शा. २/१७।",
+      "explanation_hi": "पैम्पिनिफॉर्म जाल, क्रेमास्टर और डार्टोस वृषण को लगभग २ °C ठंडा रखते हैं; क्रिप्टोर्किडिज़्म और ऊष्मा दोनों शुक्राणु-निर्माण बिगाड़ते हैं।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -102,29 +102,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q04",
-      "prompt_hi": "Hormone surge that triggers ovulation",
+      "prompt_hi": "सर्टोली कोशिकाएँ किस हार्मोन का स्राव करके FSH को नियंत्रित करती हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Prolactin"
+          "text_hi": "एस्ट्रोजन"
         },
         {
           "option_id": "b",
-          "text_hi": "FSH"
+          "text_hi": "टेस्टोस्टेरोन"
         },
         {
           "option_id": "c",
-          "text_hi": "Progesterone"
+          "text_hi": "इनहिबिन"
         },
         {
           "option_id": "d",
-          "text_hi": "LH"
+          "text_hi": "प्रोजेस्टेरोन"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "LH — LH surge from oestrogen positive feedback",
+      "explanation_hi": "सर्टोली कोशिकाएँ इनहिबिन छोड़ती हैं, जो पीयूष से FSH के स्राव को चुनकर रोकता है; टेस्टोस्टेरोन लेडिग से बनकर LH को नियंत्रित करता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -132,29 +132,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q05",
-      "prompt_hi": "सुश्रुत के अनुसार ऋतुकाल की अवधि",
+      "prompt_hi": "वीर्य का सबसे बड़ा भाग कौन-सा अंग देता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "१२ रात्रि"
+          "text_hi": "काउपर ग्रंथि, लगभग ४० प्रतिशत"
         },
         {
           "option_id": "b",
-          "text_hi": "७ रात्रि"
+          "text_hi": "वृषण, लगभग ५० प्रतिशत"
         },
         {
           "option_id": "c",
-          "text_hi": "३ रात्रि"
+          "text_hi": "प्रोस्टेट ग्रंथि, लगभग ६० प्रतिशत भाग"
         },
         {
           "option_id": "d",
-          "text_hi": "१६ रात्रि"
+          "text_hi": "सेमिनल वेसिकल, लगभग ६० प्रतिशत"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "१२ रात्रि — ऋतुस्तु द्वादशरात्रं भवति — सु. शा. ३/६",
+      "explanation_hi": "सेमिनल वेसिकल लगभग ६० प्रतिशत भाग देते हैं जिसमें फ्रुक्टोज़ होता है, और प्रोस्टेट २०–३० प्रतिशत जिसमें सिट्रेट, ज़िंक और PSA होता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -162,29 +162,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q06",
-      "prompt_hi": "सुश्रुत के अनुसार रज [आर्तव] का क्षय किस आयु में",
+      "prompt_hi": "स्तंभन में नाइट्रिक ऑक्साइड किस द्वितीयक संदेशक को बढ़ाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "४० वर्ष"
+          "text_hi": "इनोसिटॉल ट्राइफॉस्फेट"
         },
         {
           "option_id": "b",
-          "text_hi": "६० वर्ष"
+          "text_hi": "cGMP"
         },
         {
           "option_id": "c",
-          "text_hi": "५० वर्ष"
+          "text_hi": "कैल्शियम"
         },
         {
           "option_id": "d",
-          "text_hi": "७० वर्ष"
+          "text_hi": "cAMP"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "५० वर्ष — तद्वर्षाद्द्वादशादूर्ध्वं याति पञ्चाशतः क्षयम् — सु. सू. १४/६",
+      "explanation_hi": "नाइट्रिक ऑक्साइड गुआनिलेट साइक्लेज़ बढ़ाकर cGMP बढ़ाता है और वाहिकाएँ फैलाता है; सिल्डेनाफिल PDE-5 रोककर cGMP बनाए रखता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q07",
-      "prompt_hi": "शुक्र — Where it is used क्या है?",
+      "prompt_hi": "स्तंभन का तंत्रिका-नियंत्रण किससे होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १४/६ (concept)"
+          "text_hi": "परानुकंपी S2–S4"
         },
         {
           "option_id": "b",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "सहानुभूति L1–L2, जो उत्सर्जन चलाती है"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "केवल पुडेंडल तंत्रिका"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. शा. ३/६"
+          "text_hi": "केवल वेगस"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "शुक्र का Where it is used: च. शा. २/४ (note section 3).",
+      "explanation_hi": "स्तंभन परानुकंपी श्रोणि-आंत्रिका तंतुओं (S2–S4) से होता है, जबकि स्खलन-पूर्व उत्सर्जन (emission) सहानुभूति L1–L2 से।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -222,29 +222,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q08",
-      "prompt_hi": "Proliferative — Days (28-day cycle) क्या है?",
+      "prompt_hi": "जन्म के समय अंडाशय में लगभग कितनी प्राथमिक अंडकोशिकाएँ रहती हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "menstrual blood; female reproductive factor (ovum in some readings)"
+          "text_hi": "लगभग ५ करोड़"
         },
         {
           "option_id": "b",
-          "text_hi": "oestrogen"
+          "text_hi": "लगभग ४०० से ५००"
         },
         {
           "option_id": "c",
-          "text_hi": "regrows from the basal layer; glands straight"
+          "text_hi": "लगभग १० से २० लाख"
         },
         {
           "option_id": "d",
-          "text_hi": "6–14"
+          "text_hi": "लगभग ३ से ४ लाख"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "Proliferative का Days (28-day cycle): 6–14 (note section 4).",
+      "explanation_hi": "जन्म के समय लगभग १०–२० लाख प्राथमिक अंडकोशिकाएँ प्रोफेज़ I में रुकी रहती हैं; यौवन तक ३–४ लाख बचती हैं और जीवन में केवल ४००–५०० अंडोत्सर्ग होते हैं।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -252,29 +252,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q09",
-      "prompt_hi": "रजोनिवृत्ति — Where it is used क्या है?",
+      "prompt_hi": "अंडोत्सर्ग के बाद बना पीतपिंड मुख्यतः कौन-सा हार्मोन बनाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १४/६ (concept)"
+          "text_hi": "FSH, जो पुटिका-वृद्धि चलाता है"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "LH, जो सर्ज देता है"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १४/६"
+          "text_hi": "प्रोजेस्टेरॉन"
         },
         {
           "option_id": "d",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "hCG, जो पीतपिंड बचाता है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "रजोनिवृत्ति का Where it is used: सु. सू. १४/६ (concept) (note section 3).",
+      "explanation_hi": "पीतपिंड प्रोजेस्टेरॉन के साथ एस्ट्रोजन और इनहिबिन बनाता है; hCG न मिलने पर वह लुप्त हो जाता है और ऋतुस्राव होता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -282,29 +282,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q10",
-      "prompt_hi": "Menstrual — Days (28-day cycle) क्या है?",
+      "prompt_hi": "२८ दिन के चक्र में अंडोत्सर्ग लगभग किस दिन होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "15–28"
+          "text_hi": "दिन ७"
         },
         {
           "option_id": "b",
-          "text_hi": "functional layer shed (spiral artery constriction, prostaglandins)"
+          "text_hi": "दिन १४"
         },
         {
           "option_id": "c",
-          "text_hi": "1–5"
+          "text_hi": "दिन २१"
         },
         {
           "option_id": "d",
-          "text_hi": "fall of progesterone and oestrogen"
+          "text_hi": "दिन १०"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "Menstrual का Days (28-day cycle): 1–5 (note section 4).",
+      "explanation_hi": "LH सर्ज के लगभग १०–१२ घंटे बाद, २८ दिन के चक्र में लगभग १४वें दिन अंडोत्सर्ग होता है; ल्यूटियल अवस्था इसके बाद लगभग स्थिर १४ दिन रहती है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -312,29 +312,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q11",
-      "prompt_hi": "स्तन्य — Where it is used क्या है?",
+      "prompt_hi": "चक्र की कौन-सी अवस्था स्त्रियों में सबसे अधिक बदलती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १४/६"
+          "text_hi": "फॉलिकुलर अवस्था"
         },
         {
           "option_id": "b",
-          "text_hi": "च. चि. १५/१७"
+          "text_hi": "सेक्रेटरी अवस्था"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. शा. ३/६"
+          "text_hi": "ऋतुस्राव अवस्था"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "ल्यूटियल अवस्था"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "स्तन्य का Where it is used: च. चि. १५/१७ (note section 3).",
+      "explanation_hi": "फॉलिकुलर अवस्था की लंबाई स्त्री-दर-स्त्री बदलती है, जबकि ल्यूटियल अवस्था लगभग १४ दिन स्थिर रहती है; इसीलिए चक्र की कुल लंबाई बदलती है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -342,29 +342,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q12",
-      "prompt_hi": "Secretory — Days (28-day cycle) क्या है?",
+      "prompt_hi": "ऋतुस्राव में एंडोमेट्रियम का कार्यात्मक स्तर क्यों निकलता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "male reproductive essence / semen"
+          "text_hi": "FSH के बढ़ने से"
         },
         {
           "option_id": "b",
-          "text_hi": "1–5"
+          "text_hi": "ऑक्सीटोसिन के बढ़ने से"
         },
         {
           "option_id": "c",
-          "text_hi": "progesterone"
+          "text_hi": "प्रोलैक्टिन के गिरने से"
         },
         {
           "option_id": "d",
-          "text_hi": "15–28"
+          "text_hi": "प्रोजेस्टेरॉन और एस्ट्रोजन के गिरने से"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Secretory का Days (28-day cycle): 15–28 (note section 4).",
+      "explanation_hi": "पीतपिंड के लुप्त होने पर प्रोजेस्टेरॉन और एस्ट्रोजन गिरते हैं, सर्पिल धमनियाँ संकुचित होती हैं और प्रोस्टाग्लैंडिन से कार्यात्मक स्तर निकलता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -372,29 +372,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q13",
-      "prompt_hi": "ऋतुकाल — Where it is used क्या है?",
+      "prompt_hi": "सामान्य ऋतुस्राव में रक्त की मात्रा लगभग कितनी होती है और कहाँ से अधिक मेनोरेजिया कहलाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. शा. ३/६"
+          "text_hi": "१०–२० mL, ४० mL से अधिक"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. सू. १४/६ (concept)"
+          "text_hi": "६०–७० mL, १०० mL से अधिक"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १४/६"
+          "text_hi": "३०–४० mL, ८० mL से अधिक"
         },
         {
           "option_id": "d",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "१०० mL, १५० mL से अधिक"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "ऋतुकाल का Where it is used: सु. शा. ३/६ (note section 3).",
+      "explanation_hi": "सामान्य रक्तस्राव लगभग ३०–४० mL है और ८० mL से अधिक होना मेनोरेजिया कहलाता है; सामान्य चक्र २१–३५ दिन और प्रवाह २–७ दिन है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -402,29 +402,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q14",
-      "prompt_hi": "Proliferative — Hormone क्या है?",
+      "prompt_hi": "अंडोत्सर्ग का कौन-सा चिह्न घटना के बाद दिखता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "regrows from the basal layer; glands straight"
+          "text_hi": "गर्भाशय-ग्रीवा श्लेष्मा में स्पिनबार्काइट"
         },
         {
           "option_id": "b",
-          "text_hi": "6–14"
+          "text_hi": "मध्य-चक्र वेदना"
         },
         {
           "option_id": "c",
-          "text_hi": "oestrogen"
+          "text_hi": "मूत्र LH किट का धनात्मक होना"
         },
         {
           "option_id": "d",
-          "text_hi": "progesterone"
+          "text_hi": "आधारीय तापमान में ०.३–०.५ °C वृद्धि"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "Proliferative का Hormone: oestrogen (note section 4).",
+      "explanation_hi": "प्रोजेस्टेरॉन के तापजनक प्रभाव से आधारीय तापमान अंडोत्सर्ग के बाद बढ़ता है; स्पिनबार्काइट श्लेष्मा और LH किट घटना से पहले संकेत देते हैं।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -432,29 +432,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q15",
-      "prompt_hi": "आर्तववह स्रोतस् — Where it is used क्या है?",
+      "prompt_hi": "निषेचन सामान्यतः कहाँ होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १४/६ (concept)"
+          "text_hi": "डिम्बवाहिनी के एम्पुला में"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. शा. ९/१२"
+          "text_hi": "गर्भाशय-ग्रीवा में"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "गर्भाशय की भित्ति में"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. १४/६"
+          "text_hi": "अंडाशय में"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "आर्तववह स्रोतस् का Where it is used: सु. शा. ९/१२ (note section 3).",
+      "explanation_hi": "निषेचन डिम्बवाहिनी के एम्पुला में होता है, सामान्यतः अंडोत्सर्ग के १२–२४ घंटे के भीतर, क्योंकि अंडकोशिका उतनी ही अवधि जीवित रहती है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -462,29 +462,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q16",
-      "prompt_hi": "Menstrual — Hormone क्या है?",
+      "prompt_hi": "गर्भधारण योग्य खिड़की कब समाप्त होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "अंडोत्सर्ग से एक सप्ताह पहले"
         },
         {
           "option_id": "b",
-          "text_hi": "oestrogen"
+          "text_hi": "अंडोत्सर्ग के दिन"
         },
         {
           "option_id": "c",
-          "text_hi": "functional layer shed (spiral artery constriction, prostaglandins)"
+          "text_hi": "ऋतुस्राव के पहले दिन"
         },
         {
           "option_id": "d",
-          "text_hi": "fall of progesterone and oestrogen"
+          "text_hi": "अंडोत्सर्ग के तीन दिन बाद"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "Menstrual का Hormone: fall of progesterone and oestrogen (note section 4).",
+      "explanation_hi": "शुक्राणु अच्छे श्लेष्मा में ३–५ दिन जीवित रहते हैं किन्तु अंडकोशिका केवल १२–२४ घंटे, इसलिए लगभग छह दिन की खिड़की अंडोत्सर्ग के दिन समाप्त होती है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -492,29 +492,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q17",
-      "prompt_hi": "आर्तव / रज — Where it is used क्या है?",
+      "prompt_hi": "hCG का मुख्य कार्य क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १४/६"
+          "text_hi": "FSH को बढ़ाना"
         },
         {
           "option_id": "b",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "एंडोमेट्रियम को निकालना"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. शा. ९/१२"
+          "text_hi": "पीतपिंड को बनाए रखना"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "प्रोजेस्टेरॉन को रोकना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "आर्तव / रज का Where it is used: सु. सू. १४/६ (note section 3).",
+      "explanation_hi": "hCG पीतपिंड को बचाए रखता है जब तक अपरा लगभग ८–१० सप्ताह में प्रोजेस्टेरॉन बनाना नहीं ले लेता।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -522,29 +522,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q18",
-      "prompt_hi": "Secretory — Hormone क्या है?",
+      "prompt_hi": "दूध बनाने और दूध निकलने के हार्मोन क्रमशः कौन हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "15–28"
+          "text_hi": "ऑक्सीटोसिन और प्रोलैक्टिन"
         },
         {
           "option_id": "b",
-          "text_hi": "oestrogen"
+          "text_hi": "hPL और रिलैक्सिन"
         },
         {
           "option_id": "c",
-          "text_hi": "progesterone"
+          "text_hi": "एस्ट्रोजन और प्रोजेस्टेरॉन"
         },
         {
           "option_id": "d",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "प्रोलैक्टिन और ऑक्सीटोसिन"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "Secretory का Hormone: progesterone (note section 4).",
+      "explanation_hi": "प्रोलैक्टिन दूध बनाता है और ऑक्सीटोसिन स्तन-चूषण प्रतिवर्त से दूध निकालता है; गर्भावस्था में उच्च एस्ट्रोजन-प्रोजेस्टेरॉन प्रोलैक्टिन के कार्य को रोकते हैं।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -552,29 +552,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q19",
-      "prompt_hi": "बीज — Where it is used क्या है?",
+      "prompt_hi": "चरक के अनुसार शुक्रवह स्रोतसों का मूल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. शा. ९/१२"
+          "text_hi": "वृषण और शेफ"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "वृक्क और वपावहन"
         },
         {
           "option_id": "c",
-          "text_hi": "च. वि. ५/७; सु. शा. ९/१२"
+          "text_hi": "गर्भाशय और धमनियाँ"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. शा. ३/६"
+          "text_hi": "स्तन और वृषण"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "बीज का Where it is used: सु. सू. १५ (note section 3).",
+      "explanation_hi": "च. वि. ५/७ में शुक्रवह का मूल वृषण और शेफ है, जबकि सुश्रुत स्तन और वृषण बताते हैं — दोनों आचार्यों के नाम के साथ लिखें।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -582,29 +582,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q20",
-      "prompt_hi": "Proliferative — Endometrium क्या है?",
+      "prompt_hi": "शुक्र का प्रमाण और उसका स्वभाव क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "6–14"
+          "text_hi": "दो अञ्जलि, आग्नेय"
         },
         {
           "option_id": "b",
-          "text_hi": "glands coiled, glycogen-rich, oedematous stroma — ready for implantation"
+          "text_hi": "अर्ध अञ्जलि, सौम्य"
         },
         {
           "option_id": "c",
-          "text_hi": "oestrogen"
+          "text_hi": "तीन अञ्जलि, आग्नेय"
         },
         {
           "option_id": "d",
-          "text_hi": "regrows from the basal layer; glands straight"
+          "text_hi": "एक अञ्जलि, सौम्य"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "Proliferative का Endometrium: regrows from the basal layer; glands straight (note section 4).",
+      "explanation_hi": "च. शा. ७/१५ में शुक्र अर्ध अञ्जलि है और सुश्रुत के अनुसार शुक्र सौम्य तथा आर्तव आग्नेय है; दोनों से बना गर्भ आग्नि-सोमीय होता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -612,29 +612,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q21",
-      "prompt_hi": "शुक्रवह स्रोतस् — Where it is used क्या है?",
+      "prompt_hi": "सुश्रुत के अनुसार शुद्ध शुक्र के लक्षण कौन-से हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. वि. ५/७; सु. शा. ९/१२"
+          "text_hi": "अति पतला, निर्गन्ध, फेनिल"
         },
         {
           "option_id": "b",
-          "text_hi": "च. शा. २/४"
+          "text_hi": "पीला, अम्ल गन्ध, लसीला"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १४/६ (concept)"
+          "text_hi": "कुछ काला, विवर्ण, वस्त्र पर दाग छोड़ने वाला"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. शा. ३/६"
+          "text_hi": "स्फटिकाभ, स्निग्ध, मधुर, मधुगन्धि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "शुक्रवह स्रोतस् का Where it is used: च. वि. ५/७; सु. शा. ९/१२ (note section 3).",
+      "explanation_hi": "सु. शा. २/११–१२ में स्फटिक जैसा स्वच्छ, द्रव, स्निग्ध, मधुर और मधु-गन्ध वाला शुक्र शुद्ध माना गया है; कुछ आचार्य तेल-मधु जैसे वाले को भी शुद्ध कहते हैं।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -642,29 +642,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q22",
-      "prompt_hi": "Menstrual — Endometrium क्या है?",
+      "prompt_hi": "आर्तव किससे उत्पन्न होता है, कब आरम्भ होता है और कब क्षय होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "fall of progesterone and oestrogen"
+          "text_hi": "मांस से, १४ वर्ष के बाद, ६० वर्ष में"
         },
         {
           "option_id": "b",
-          "text_hi": "regrows from the basal layer; glands straight"
+          "text_hi": "रस से, १२ वर्ष के बाद, ५० वर्ष में"
         },
         {
           "option_id": "c",
-          "text_hi": "functional layer shed (spiral artery constriction, prostaglandins)"
+          "text_hi": "रक्त से, १० वर्ष के बाद, ४० वर्ष में"
         },
         {
           "option_id": "d",
-          "text_hi": "6–14"
+          "text_hi": "मेद से, १६ वर्ष के बाद, ५५ वर्ष में"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "Menstrual का Endometrium: functional layer shed (spiral artery constriction, prostaglandins) (note section 4).",
+      "explanation_hi": "सु. सू. १४/६ में आर्तव रस से उत्पन्न होकर बारह वर्ष के बाद आरम्भ होता है और पचास वर्ष में क्षय को प्राप्त होता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -672,29 +672,29 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q23",
-      "prompt_hi": "शुक्र — Meaning क्या है?",
+      "prompt_hi": "ऋतुकाल कितने रात्रि का माना गया है और वह कब से गिना जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "channels of आर्तव; मूल गर्भाशय and आर्तववाहिनी धमनी"
+          "text_hi": "सोलह रात्रि, यौवन से"
         },
         {
           "option_id": "b",
-          "text_hi": "male reproductive essence / semen"
+          "text_hi": "चौदह रात्रि, अंडोत्सर्ग से"
         },
         {
           "option_id": "c",
-          "text_hi": "cessation of menstruation (menopause)"
+          "text_hi": "बारह रात्रि, आर्तव दिखने के बाद"
         },
         {
           "option_id": "d",
-          "text_hi": "seed — शुक्र (पुरुष) and आर्तव/शोणित (स्त्री)"
+          "text_hi": "दस रात्रि, ऋतुस्राव के पहले दिन से"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "शुक्र का Meaning: male reproductive essence / semen (note section 3).",
+      "explanation_hi": "सु. शा. ३/६ में दृष्टार्तव ऋतु बारह रात्रि का है और कुछ आचार्य अदृष्टार्तव ऋतु को भी मानते हैं, जिसे अंडोत्सर्ग बिना दृश्य रक्तस्राव के समझा जाता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -702,29 +702,59 @@
     },
     {
       "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 3: Key Sanskrit terms)",
+      "prompt_hi": "शुद्ध आर्तव का लक्षण क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आर्तववह स्रोतस् — channels of आर्तव; मूल गर्भाशय and आर्तववाहिनी धमनी"
+          "text_hi": "शश-रक्त या लाक्षा-रस जैसा, वस्त्र पर दाग न छोड़े"
         },
         {
           "option_id": "b",
-          "text_hi": "रजोनिवृत्ति — cessation of menstruation (menopause)"
+          "text_hi": "केवल काला, दुर्गन्धित और थक्कों वाला"
         },
         {
           "option_id": "c",
-          "text_hi": "आर्तव / रज — menstrual blood; female reproductive factor (ovum in some readings)"
+          "text_hi": "लाल और थक्कों से भरा"
         },
         {
           "option_id": "d",
-          "text_hi": "शुक्र — channels of आर्तव; मूल गर्भाशय and आर्तववाहिनी धमनी"
+          "text_hi": "अति पतला और फेनिल"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "शुक्र का Meaning: male reproductive essence / semen है, channels of आर्तव; मूल गर्भाशय and आर्तववाहिनी धमनी नहीं (note section 3).",
+      "explanation_hi": "सु. शा. २/१७ में खरगोश के रक्त या लाक्षा-रस जैसा तथा वस्त्र पर दाग न छोड़ने वाला आर्तव शुद्ध कहा गया है।",
+      "refs": [
+        "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.reproductive-physiology-shukra-artava.set-1.q25",
+      "prompt_hi": "आर्तववह स्रोतसों का मूल क्या है और वहाँ चोट से क्या होता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वृक्क और वपावहन; मेद-वृद्धि और शोथ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "यकृत् और प्लीहा; पाण्डु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गर्भाशय और आर्तववाहिनी धमनियाँ; वन्ध्यत्व"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वृषण और शेफ; नपुंसकता"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ९/१२ में मूल गर्भाशय और आर्तववाहिनी धमनियाँ हैं; वहाँ वेधन से वन्ध्यत्व, मैथुन-असहिष्णुता और आर्तव-नाश होता है।",
       "refs": [
         "note.kriya-sharir.22-reproductive-physiology-shukra-artava"
       ],
@@ -738,12 +768,16 @@
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "Describe the ovarian and uterine cycles with their hormonal regulation. Add a note on आर्तव and ऋतुकाल."
+          "prompt_hi": "Describe the ovarian and uterine cycles with their hormonal regulation, naming the phase that varies, the phase that is fixed, the event at mid-cycle and the endometrial change in each phase.",
+          "answer_points": "Follicular: FSH recruits, theca androgen under LH, granulosa aromatase under FSH; oestrogen rises, positive feedback gives the LH surge; ovulation about day 14, 10–12 h after the LH peak. Luteal: corpus luteum makes progesterone with oestrogen and inhibin for a fairly fixed 14 days; without hCG it regresses. Uterine: menstrual 1–5 (hormone fall, spiral artery constriction, prostaglandins), proliferative 6–14 (oestrogen, straight glands), secretory 15–28 (progesterone, coiled glycogen-rich glands). Cycle 21–35 days, flow 2–7 days, loss 30–40 mL.",
+          "explanation_hi": "फॉलिकुलर अवस्था में FSH पुटिका चुनता है, थेका LH से एंड्रोजन बनाती है और ग्रेनुलोसा FSH से उसे एस्ट्रोजन में बदलती है; एस्ट्रोजन सकारात्मक फीडबैक से LH सर्ज लाता है और लगभग १४वें दिन अंडोत्सर्ग होता है। ल्यूटियल अवस्था में पीतपिंड प्रोजेस्टेरॉन बनाता है और लगभग १४ दिन स्थिर रहती है। गर्भाशय में ऋतुस्राव (१–५), प्रोलिफरेटिव (६–१४, एस्ट्रोजन) और सेक्रेटरी (१५–२८, प्रोजेस्टेरॉन) अवस्थाएँ होती हैं।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "Describe spermatogenesis and the functions of testosterone. Describe शुक्र धातु with its कर्म and शुद्ध लक्षण."
+          "prompt_hi": "Describe spermatogenesis and the functions of testosterone, then describe शुक्र धातु — its कर्म, शुद्ध लक्षण, मूल and प्रमाण — with citations.",
+          "answer_points": "Spermatogonium → primary spermatocyte (meiosis I) → secondary (meiosis II) → spermatid → spermatozoon, about 74 days; Sertoli cells (FSH, blood-testis barrier, ABP, inhibin) and Leydig cells (LH, testosterone); testis 2 °C below core. Testosterone: fetal differentiation, genital growth, voice, hair, muscle, bone with epiphyseal closure via oestrogen, libido, spermatogenesis with FSH, erythropoiesis; DHT by 5α-reductase, oestrogen by aromatase. शुक्र: अन्तिम धातु, सौम्य, अर्ध अञ्जलि; कर्म धैर्य, च्यवन, प्रीति, देहबल, हर्ष, बीज (सु. सू. १५); शुद्ध लक्षण स्फटिकाभ-स्निग्ध-मधुर-मधुगन्धि (सु. शा. २/११–१२); मूल वृषण-शेफ (च. वि. ५/७) and स्तन-वृषण (सु. शा. ९/१२).",
+          "explanation_hi": "शुक्राणुजन से शुक्राणु तक लगभग ७४ दिन लगते हैं; सर्टोली FSH के अधीन और लेडिग LH के अधीन कार्य करती हैं। टेस्टोस्टेरोन भ्रूणीय विभेदन, यौवन-लक्षण, मांस-अस्थि, कामेच्छा, शुक्राणु-निर्माण और रक्त-निर्माण चलाता है; DHT 5α-रीडक्टेज़ से और एस्ट्रोजन एरोमेटेज़ से बनता है। शुक्र अन्तिम धातु, सौम्य और अर्ध अञ्जलि है; उसके कर्म धैर्य, च्यवन, प्रीति, देहबल, हर्ष और बीज हैं, शुद्ध लक्षण स्फटिकाभ-स्निग्ध-मधुर-मधुगन्धि, और मूल चरक में वृषण-शेफ तथा सुश्रुत में स्तन-वृषण।"
         }
       ]
     },
@@ -753,37 +787,51 @@
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w03",
           "kind": "saq",
-          "prompt_hi": "Sertoli cells"
+          "prompt_hi": "Write short notes on Sertoli cells — their location, four functions, and the hormone feedback they carry.",
+          "answer_points": "Inside the seminiferous tubules, resting on the basement membrane, answering to FSH. Functions: form the blood-testis barrier, nourish developing sperm, secrete androgen-binding protein, secrete inhibin (which feeds back selectively on FSH). Also phagocytose residual cytoplasm during spermiogenesis.",
+          "explanation_hi": "सर्टोली कोशिकाएँ शुक्र-नलिकाओं के भीतर आधार-झिल्ली पर होती हैं और FSH के अधीन कार्य करती हैं; वे रक्त-वृषण अवरोध बनाती, शुक्राणुओं का पोषण करती, एंड्रोजन-बाइंडिंग प्रोटीन और इनहिबिन छोड़ती हैं, और इनहिबिन से FSH पर चुनकर फीडबैक देती हैं।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "Tests of ovulation"
+          "prompt_hi": "Write short notes on the tests of ovulation, marking which tests predict the event and which confirm it.",
+          "answer_points": "Predict: cervical mucus clear, stretchy, spinnbarkeit and ferning (oestrogen), urinary LH kit (24–36 h ahead), mid-cycle pain. Confirm: basal temperature rise 0.3–0.5 °C (progesterone, after the event), mid-luteal serum progesterone, follicular ultrasound showing collapse of the dominant follicle.",
+          "explanation_hi": "अंडोत्सर्ग का पूर्वानुमान — स्पष्ट-तन्य श्लेष्मा तथा स्पिनबार्काइट, मूत्र LH किट (२४–३६ घंटे पहले) और मध्य-चक्र वेदना; पुष्टि — आधारीय तापमान में ०.३–०.५ °C वृद्धि, मध्य-ल्यूटियल सीरम प्रोजेस्टेरॉन और पुटिका का अल्ट्रासाउंड।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "Composition of semen"
+          "prompt_hi": "Write short notes on the composition of semen — the fractions with their percentages and markers, and the normal volume and pH.",
+          "answer_points": "Volume 2–5 mL, pH 7.2–8.0. Seminal vesicles about 60 per cent with fructose, prostaglandins and fibrinogen; prostate 20–30 per cent with citrate, acid phosphatase, PSA and zinc; testis and epididymis a small fraction with the sperm. Fructose is the marker of vesicular contribution and is used to interpret a low-volume or absent-fructose sample.",
+          "explanation_hi": "वीर्य २–५ mL और pH ७.२–८.० होता है; सेमिनल वेसिकल लगभग ६० प्रतिशत भाग फ्रुक्टोज़, प्रोस्टाग्लैंडिन और फाइब्रिनोजन देते हैं, प्रोस्टेट २०–३० प्रतिशत सिट्रेट, अम्ल फॉस्फेटेज़, PSA और ज़िंक देता है, और वृषण-एपिडिडिमिस थोड़ा भाग।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w06",
           "kind": "saq",
-          "prompt_hi": "Hormones of pregnancy"
+          "prompt_hi": "Write short notes on the hormones of pregnancy — hCG, progesterone, oestriol, hPL and relaxin — with the source and one function of each.",
+          "answer_points": "hCG from the trophoblast rescues the corpus luteum; progesterone from corpus luteum then placenta maintains the endometrium and quiets the uterus; oestriol from the fetoplacental unit reflects fetal wellbeing; hPL is diabetogenic and lipolytic; relaxin loosens the pelvic ligaments. Placental takeover of progesterone is at about 8–10 weeks.",
+          "explanation_hi": "hCG ट्रोफोब्लास्ट से बनकर पीतपिंड बचाता है; प्रोजेस्टेरॉन पहले पीतपिंड और फिर अपरा से एंडोमेट्रियम बनाए रखता है; एस्ट्रियोल भ्रूण-अपरा इकाई से बनता है; hPL मधुमेहजनक और वसा-विमोचक है; रिलैक्सिन श्रोणि-स्नायु शिथिल करता है। अपरा लगभग ८–१० सप्ताह में प्रोजेस्टेरॉन बनाना ले लेता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w07",
           "kind": "saq",
-          "prompt_hi": "शुद्ध शुक्र लक्षण"
+          "prompt_hi": "शुद्ध शुक्र लक्षण — give the verse, the four described qualities, the variant reading, and the citation.",
+          "answer_points": "सु. शा. २/११–१२: स्फटिकाभं द्रवं स्निग्धं मधुरं मधुगन्धि च — crystal-like, fluid, unctuous, sweet, honey-scented; some teachers add तैलक्षौद्रनिभ, like oil and honey. The verse gives sensory qualities, not a laboratory measure, so it is taught as a classical description beside, not instead of, semen analysis.",
+          "explanation_hi": "सु. शा. २/११–१२ में शुद्ध शुक्र स्फटिक जैसा स्वच्छ, द्रव, स्निग्ध, मधुर और मधु-गन्ध वाला कहा गया है; कुछ आचार्य तेल-मधु जैसे वाले को भी शुद्ध मानते हैं। यह इन्द्रिय-लक्षण है, प्रयोगशाला-माप नहीं, इसलिए इसे सेमेन-विश्लेषण के साथ पढ़ाया जाता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w08",
           "kind": "saq",
-          "prompt_hi": "शुद्ध आर्तव लक्षण"
+          "prompt_hi": "शुद्ध आर्तव लक्षण — give the verse, the colour comparisons, the cloth test, and what the cloth test means clinically.",
+          "answer_points": "सु. शा. २/१७: आर्तव like शशासृक (hare's blood) or लाक्षारस (lac juice), and यद्वासो न विरञ्जयेत् — which does not stain cloth. Clinically that is a description of a normal, non-clotted, non-offensive, moderate flow; a staining, offensive or clotted flow is what the classical text counts as vitiated.",
+          "explanation_hi": "सु. शा. २/१७ में शुद्ध आर्तव खरगोश के रक्त या लाक्षा-रस जैसा और वस्त्र पर दाग न छोड़ने वाला कहा गया है; यह सामान्य, अथक्क, निर्गन्ध और मध्यम प्रवाह का वर्णन है, और दुर्गन्धयुक्त या थक्केदार प्रवाह दूषित माना जाता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w09",
           "kind": "saq",
-          "prompt_hi": "शुक्रवह and आर्तववह स्रोतस्"
+          "prompt_hi": "शुक्रवह and आर्तववह स्रोतस् — give both मूल with author and citation, and say why the two schools differ.",
+          "answer_points": "शुक्रवह: चरक gives वृषण and शेफ (च. वि. ५/७); सुश्रुत gives स्तन and वृषण (सु. शा. ९/१२). आर्तववह: गर्भाशय and आर्तववाहिनी धमनियाँ (सु. शा. ९/१२), with injury giving sterility, intolerance of intercourse and loss of आर्तव. The schools differ because each names the structures its own clinical observation reached; write both rather than choosing.",
+          "explanation_hi": "शुक्रवह का मूल चरक में वृषण और शेफ है (च. वि. ५/७) और सुश्रुत में स्तन तथा वृषण (सु. शा. ९/१२); आर्तववह का मूल गर्भाशय और आर्तववाहिनी धमनियाँ हैं, जहाँ चोट से वन्ध्यत्व, मैथुन-असहिष्णुता और आर्तव-नाश होता है। दोनों आचार्य अपने-अपने निरीक्षण के अनुसार संरचनाएँ गिनाते हैं, इसलिए दोनों लिखें।"
         }
       ]
     },
@@ -793,32 +841,44 @@
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w10",
           "kind": "viva",
-          "prompt_hi": "Duration of spermatogenesis?"
+          "prompt_hi": "How long does spermatogenesis take, and which structures does that duration include?",
+          "answer_points": "About 74 days, from spermatogonium to released spermatozoon, including maturation and motility acquisition in the epididymis. That is why a drug or heat insult shows in the semen analysis weeks later, not immediately.",
+          "explanation_hi": "लगभग ७४ दिन — शुक्राणुजन से स्खलित शुक्राणु तक, जिसमें एपिडिडिमिस में परिपक्वता और गतिशीलता प्राप्ति सम्मिलित है; इसीलिए कोई औषधि या ऊष्मा का प्रभाव सेमेन-विश्लेषण में कई सप्ताह बाद दिखता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w11",
           "kind": "viva",
-          "prompt_hi": "Which hormone triggers ovulation?"
+          "prompt_hi": "Which hormone triggers ovulation, what precedes it, and how long after the peak does ovulation occur?",
+          "answer_points": "The LH surge, produced by positive feedback from rising oestrogen on the preovulatory follicle. Ovulation follows about 10–12 hours after the LH peak, about 34–36 hours after the surge begins.",
+          "explanation_hi": "LH सर्ज — जो पूर्व-अंडोत्सर्गी पुटिका से बढ़ते एस्ट्रोजन के सकारात्मक फीडबैक से बनता है; अंडोत्सर्ग LH शिखर के लगभग १०–१२ घंटे बाद होता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w12",
           "kind": "viva",
-          "prompt_hi": "Which hormone dominates the secretory phase?"
+          "prompt_hi": "Which hormone dominates the secretory phase, where does it come from, and what does it do to the endometrium?",
+          "answer_points": "Progesterone, from the corpus luteum. It coils the glands, loads them with glycogen, makes the stroma oedematous and raises basal temperature — the endometrium becomes receptive to implantation.",
+          "explanation_hi": "प्रोजेस्टेरॉन, पीतपिंड से; यह ग्रंथियों को कुंडलित करता, ग्लाइकोजन भरता, स्ट्रोमा में शोथ लाता और आधारीय ताप बढ़ाता है, जिससे एंडोमेट्रियम आरोपण के योग्य होता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w13",
           "kind": "viva",
-          "prompt_hi": "At what age does आर्तव begin and end according to सुश्रुत?"
+          "prompt_hi": "At what age does आर्तव begin and end according to सुश्रुत, and what is the citation?",
+          "answer_points": "Begins after the twelfth year and ceases at fifty — सु. सू. १४/६. Taught beside menarche at 12–13 and menopause at 45–55, as a teaching parallel only.",
+          "explanation_hi": "सु. सू. १४/६ के अनुसार आर्तव बारह वर्ष के बाद आरम्भ होकर पचास वर्ष में क्षय होता है; आधुनिक शिक्षा में यह १२–१३ वर्ष के मेनार्की और ४५–५५ वर्ष के रजोनिवृत्ति के समानान्तर है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w14",
           "kind": "viva",
-          "prompt_hi": "Duration of ऋतुकाल?"
+          "prompt_hi": "What is the duration of ऋतुकाल, from when is it counted, and what is the अदृष्टार्तव teaching?",
+          "answer_points": "Twelve nights after आर्तव has been seen — सु. शा. ३/६. Some teachers hold that ऋतु exists even without seen आर्तव (अदृष्टार्तव), which is read in teaching as ovulation without visible bleeding.",
+          "explanation_hi": "आर्तव दिखने के बाद बारह रात्रि (सु. शा. ३/६); कुछ आचार्य अदृष्टार्तव ऋतु भी मानते हैं, जिसे बिना दृश्य रक्तस्राव के अंडोत्सर्ग के रूप में पढ़ा जाता है।"
         },
         {
           "question_id": "ks.reproductive-physiology-shukra-artava.set-1.w15",
           "kind": "viva",
-          "prompt_hi": "मूल of शुक्रवह स्रोतस् according to चरक and सुश्रुत?"
+          "prompt_hi": "What is the मूल of शुक्रवह स्रोतस् according to चरक and according to सुश्रुत, and why must both be written?",
+          "answer_points": "चरक: वृषण and शेफ — च. वि. ५/७. सुश्रुत: स्तन and वृषण — सु. शा. ९/१२. Both must be written with the author's name because an answer that gives one root silently discards the other school's observation.",
+          "explanation_hi": "चरक में वृषण और शेफ (च. वि. ५/७) तथा सुश्रुत में स्तन और वृषण (सु. शा. ९/१२); दोनों आचार्यों के नाम के साथ लिखना चाहिए, क्योंकि एक ही मूल लिखने से दूसरे आचार्य का निरीक्षण छूट जाता है।"
         }
       ]
     }

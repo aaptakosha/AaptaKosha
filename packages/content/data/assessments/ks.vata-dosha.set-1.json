@@ -12,15 +12,15 @@
   "questions": [
     {
       "question_id": "ks.vata-dosha.set-1.q01",
-      "prompt_hi": "The root of the word वात is",
+      "prompt_hi": "वात शब्द किस धातु से बना है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "तप सन्तापे"
+          "text_hi": "वा गतिगन्धनयोः"
         },
         {
           "option_id": "b",
-          "text_hi": "वा गतिगन्धनयोः"
+          "text_hi": "तप सन्तापे"
         },
         {
           "option_id": "c",
@@ -28,13 +28,13 @@
         },
         {
           "option_id": "d",
-          "text_hi": "पच पाके"
+          "text_hi": "गम् गत्यर्थे, जो केवल गति का अर्थ देता है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "(सु. सू. २१/५).",
+      "explanation_hi": "सु. सू. २१/५ में वात 'वा गतिगन्धनयोः' धातु से बनता है, अर्थात् गति करना और ज्ञान कराना; तप से पित्त और श्लिष से कफ बनता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -42,7 +42,7 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q02",
-      "prompt_hi": "The prime site of वात (अ. हृ. सू. १२/१) is",
+      "prompt_hi": "वात का प्रधान स्थान कौन है?",
       "options": [
         {
           "option_id": "a",
@@ -50,21 +50,21 @@
         },
         {
           "option_id": "b",
-          "text_hi": "नाभि"
+          "text_hi": "पक्वाशय (पक्वाधान)"
         },
         {
           "option_id": "c",
-          "text_hi": "उरस्"
+          "text_hi": "मूर्धा"
         },
         {
           "option_id": "d",
-          "text_hi": "पक्वाशय"
+          "text_hi": "सम्पूर्ण शरीर, क्योंकि वात सर्वव्यापी है"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "पक्वाशय",
+      "explanation_hi": "अ. हृ. सू. १२/१ में पक्वाशय, कटि, सक्थि, श्रोत्र, अस्थि और स्पर्शनेन्द्रिय स्थान हैं, किन्तु विशेष रूप से पक्वाधान प्रधान है; हृदय व्यान का स्थान है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q03",
-      "prompt_hi": "Which is NOT a गुण of वात in अ. हृ. सू. १/११?",
+      "prompt_hi": "अष्टाङ्गहृदय के अनुसार वात के कितने गुण हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्निग्ध"
+          "text_hi": "पाँच"
         },
         {
           "option_id": "b",
-          "text_hi": "रूक्ष"
+          "text_hi": "सात"
         },
         {
           "option_id": "c",
-          "text_hi": "सूक्ष्म"
+          "text_hi": "छह"
         },
         {
           "option_id": "d",
-          "text_hi": "चल"
+          "text_hi": "आठ, क्योंकि द्रव और स्निग्ध भी गिने जाते हैं"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "(that is a कफ गुण).",
+      "explanation_hi": "अ. हृ. सू. १/११ में छह गुण हैं — रूक्ष, लघु, शीत, खर, सूक्ष्म और चल; चरक (च. सू. १/५९) विशद जोड़कर सात बताते हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -102,29 +102,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q04",
-      "prompt_hi": "The extra गुण of वात in च. सू. १/५९ is",
+      "prompt_hi": "चरक ने अष्टाङ्गहृदय के छह गुणों में कौन-सा गुण जोड़ा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "गुरु"
+          "text_hi": "स्निग्ध"
         },
         {
           "option_id": "b",
-          "text_hi": "मन्द"
+          "text_hi": "गुरु"
         },
         {
           "option_id": "c",
-          "text_hi": "विशद"
+          "text_hi": "द्रव"
         },
         {
           "option_id": "d",
-          "text_hi": "तीक्ष्ण"
+          "text_hi": "विशद"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "विशद",
+      "explanation_hi": "च. सू. १/५९ में रूक्ष, शीत, लघु, सूक्ष्म, चल, विशद और खर — सात गुण हैं; विशद का अर्थ है स्वच्छ, निःश्लेष्म।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -132,7 +132,37 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q05",
-      "prompt_hi": "The seat of प्राण वायु is",
+      "prompt_hi": "वात का कौन-सा गुण कम्प और अस्थिरता का कारण बनता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शीत"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रूक्ष"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "खर, जो त्वचा को फाड़ता है"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "चल गुण ही समस्त गति करता है और अधिक होने पर कम्प, भ्रम तथा अस्थिरता देता है; रूक्ष से मलावरोध और शीत से कम्प-उष्णकामत्व भी होते हैं।",
+      "refs": [
+        "note.kriya-sharir.25-vata-dosha"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.vata-dosha.set-1.q06",
+      "prompt_hi": "अष्टाङ्गहृदय में प्राण वायु का स्थान कहाँ बताया गया है?",
       "options": [
         {
           "option_id": "a",
@@ -144,47 +174,17 @@
         },
         {
           "option_id": "c",
-          "text_hi": "हृदय"
+          "text_hi": "कण्ठ"
         },
         {
           "option_id": "d",
-          "text_hi": "नाभि"
+          "text_hi": "हृदय, क्योंकि वह चित्त को धारण करता है"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "(अ. हृ. सू. १२/४).",
-      "refs": [
-        "note.kriya-sharir.25-vata-dosha"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.vata-dosha.set-1.q06",
-      "prompt_hi": "Speech, effort, strength and memory are functions of",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "प्राण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "व्यान"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "समान"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "उदान"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "(अ. हृ. सू. १२/६).",
+      "explanation_hi": "अ. हृ. सू. १२/४ में प्राण मूर्धग (सिर में स्थित) है और उरस् तथा कण्ठ में विचरता है; उरस् उदान का स्थान है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q07",
-      "prompt_hi": "\"कृत्स्नदेहचारी महाजवः\" describes",
+      "prompt_hi": "उदान वायु का मुख्य कर्म क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "व्यान"
+          "text_hi": "शुक्र, मूत्र और गर्भ का निष्क्रमण"
         },
         {
           "option_id": "b",
-          "text_hi": "अपान"
+          "text_hi": "अन्न का पचना, सार-किट्ट का विवेचन और मल का बाहर निकलना"
         },
         {
           "option_id": "c",
-          "text_hi": "प्राण"
+          "text_hi": "वाक्प्रवृत्ति, प्रयत्न, ऊर्जा, बल, वर्ण और स्मृति"
         },
         {
           "option_id": "d",
-          "text_hi": "समान"
+          "text_hi": "धातुओं की गति और इन्द्रियों की पटुता"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "(अ. हृ. सू. १२/६).",
+      "explanation_hi": "अ. हृ. सू. १२/६ में उदान वाणी, प्रयत्न, ऊर्जा, बल, वर्ण और स्मृति का कार्य करता है; पाचन समान का और निष्क्रमण अपान का कर्म है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -222,29 +222,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q08",
-      "prompt_hi": "The वात that lies near अग्नि and takes in, digests, separates and releases food",
+      "prompt_hi": "व्यान वायु का स्थान और विशेषता क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "उदान"
+          "text_hi": "अपान प्रदेश में स्थित और केवल मल निकालने वाला"
         },
         {
           "option_id": "b",
-          "text_hi": "अपान"
+          "text_hi": "कोष्ठ में अग्नि के समीप स्थित और धीमा"
         },
         {
           "option_id": "c",
-          "text_hi": "समान"
+          "text_hi": "मूर्धा में स्थित, उरस् और कण्ठ में विचरने वाला और बुद्धि धारण करने वाला"
         },
         {
           "option_id": "d",
-          "text_hi": "व्यान"
+          "text_hi": "हृदय में स्थित, सम्पूर्ण देह में विचरने वाला और महाजव"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "(अ. हृ. सू. १२/८).",
+      "explanation_hi": "अ. हृ. सू. १२/६–७ में व्यान हृदय में स्थित, कृत्स्नदेहचारी और महाजव है; गति, अपक्षेपण, उत्क्षेप और निमेष-उन्मेष प्रायः सब क्रियाएँ उसी पर आश्रित हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -252,29 +252,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q09",
-      "prompt_hi": "Expulsion of the fetus is the function of",
+      "prompt_hi": "समान वायु अन्न के साथ क्या करता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "व्यान"
+          "text_hi": "ग्रहण, पचन, विवेचन और मुञ्चन — चारों"
         },
         {
           "option_id": "b",
-          "text_hi": "अपान"
+          "text_hi": "केवल ग्रहण और पचन"
         },
         {
           "option_id": "c",
-          "text_hi": "समान"
+          "text_hi": "केवल विवेचन, पचन नहीं"
         },
         {
           "option_id": "d",
-          "text_hi": "उदान"
+          "text_hi": "केवल मुञ्चन, क्योंकि पचन अग्नि का कर्म है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "(अ. हृ. सू. १२/९).",
+      "explanation_hi": "अ. हृ. सू. १२/८ में समान अग्नि के समीप कोष्ठ में विचरता है और अन्न को ग्रहण करता, पचाता, सार-किट्ट में विवेचन करता और छोड़ता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -282,29 +282,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q10",
-      "prompt_hi": "A sign of वात वृद्धि (अ. हृ. सू. ११/६) is",
+      "prompt_hi": "अपान वायु किन पदार्थों का निष्क्रमण करता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अङ्गसाद"
+          "text_hi": "केवल मल और मूत्र"
         },
         {
           "option_id": "b",
-          "text_hi": "अल्प भाषित"
+          "text_hi": "शुक्र, आर्तव, शकृत्, मूत्र और गर्भ"
         },
         {
           "option_id": "c",
-          "text_hi": "संज्ञामोह"
+          "text_hi": "केवल शुक्र और आर्तव"
         },
         {
           "option_id": "d",
-          "text_hi": "उष्णकामत्व"
+          "text_hi": "केवल गर्भ, क्योंकि प्रसव अपान का ही कर्म है"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "(the others are क्षय signs, ११/१५).",
+      "explanation_hi": "अ. हृ. सू. १२/९ में अपान श्रोणि, वस्ति, मेढ्र और ऊरु में विचरता है और शुक्र, आर्तव, शकृत्, मूत्र तथा गर्भ का निष्क्रमण करता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -312,29 +312,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q11",
-      "prompt_hi": "वा गतिगन्धनयोः — Where it is used क्या है?",
+      "prompt_hi": "वात की दिशा के अनुसार कौन-सा क्रम सही है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "निरुक्ति, सु. सू. २१/५"
+          "text_hi": "प्राण नीचे, उदान मध्य, व्यान ऊपर, समान भीतर, अपान बाहर"
         },
         {
           "option_id": "b",
-          "text_hi": "कर्म, च. सू. १२/८"
+          "text_hi": "प्राण ऊपर, उदान भीतर, व्यान मध्य, समान बाहर, अपान नीचे"
         },
         {
           "option_id": "c",
-          "text_hi": "गुण, अ. हृ. सू. १/११"
+          "text_hi": "प्राण भीतर, उदान ऊपर, व्यान बाहर, समान मध्य, अपान नीचे"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. २१/५; अ. हृ. सू. १/११; च. सू. १/५९"
+          "text_hi": "प्राण मध्य, उदान बाहर, व्यान भीतर, समान नीचे, अपान ऊपर"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "वा गतिगन्धनयोः का Where it is used: निरुक्ति, सु. सू. २१/५ (note section 3).",
+      "explanation_hi": "दिशा ही भेद की पहचान है — प्राण भीतर (श्वास-अन्न), उदान ऊपर (वाक्-निःश्वास), व्यान बाहर (सर्वदेह), समान मध्य (पाचन) और अपान नीचे (निष्क्रमण)।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -342,29 +342,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q12",
-      "prompt_hi": "लघु — Meaning क्या है?",
+      "prompt_hi": "चरक ने वायु के लिए कौन-सा विशेषण दिया है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "dry"
+          "text_hi": "दोषसंशोषण, जिसका अर्थ केवल दोषों को सुखाना है"
         },
         {
           "option_id": "b",
-          "text_hi": "cold"
+          "text_hi": "सर्वदेहचारी"
         },
         {
           "option_id": "c",
-          "text_hi": "light"
+          "text_hi": "महाजव"
         },
         {
           "option_id": "d",
-          "text_hi": "rough"
+          "text_hi": "तन्त्रयन्त्रधर"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "लघु का Meaning: light (note section 7).",
+      "explanation_hi": "च. सू. १२/८ में वायु तन्त्रयन्त्रधर है — शरीर-रूपी तन्त्र और यन्त्र को धारण करने वाला; सर्वदेहचारी और महाजव व्यान के विशेषण हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -372,29 +372,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q13",
-      "prompt_hi": "अपान — Moves in क्या है?",
+      "prompt_hi": "अष्टाङ्गहृदय के अनुसार प्राकृत वात किन कर्मों से शरीर पर अनुग्रह करता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "उरस्, कण्ठ (throat)"
+          "text_hi": "उत्साह, उच्छ्वास-निःश्वास, चेष्टा, वेग-प्रवर्तन, धातुगति और इन्द्रिय-पाटव"
         },
         {
           "option_id": "b",
-          "text_hi": "श्रोणि, वस्ति, मेढ्र, ऊरु"
+          "text_hi": "केवल श्वास और गति"
         },
         {
           "option_id": "c",
-          "text_hi": "whole body, महाजव (very fast)"
+          "text_hi": "केवल पाचन और मल-निष्क्रमण"
         },
         {
           "option_id": "d",
-          "text_hi": "नासा, नाभि, गल"
+          "text_hi": "केवल बुद्धि, स्मृति और इन्द्रिय-नियन्त्रण, क्योंकि वात मन का नियन्ता तथा सर्वेन्द्रियों का उद्योजक माना गया है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "अपान का Moves in: श्रोणि, वस्ति, मेढ्र, ऊरु (note section 9).",
+      "explanation_hi": "अ. हृ. सू. ११/१ में उत्साह, उच्छ्वास, निःश्वास, चेष्टा, वेग-प्रवर्तन, धातुओं की सम्यक् गति और इन्द्रियों की पटुता — ये प्राकृत कर्म हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -402,29 +402,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q14",
-      "prompt_hi": "कम्प — tremor — क्षय (decrease) क्या है?",
+      "prompt_hi": "वात-वृद्धि का लक्षण कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अङ्गसाद — weak, heavy limbs"
+          "text_hi": "अङ्गसाद और संज्ञामोह"
         },
         {
           "option_id": "b",
-          "text_hi": "अल्प ईहित — little activity"
+          "text_hi": "कम्प, आनाह और शकृद्ग्रह"
         },
         {
           "option_id": "c",
-          "text_hi": "root वा, \"to move, to make known\""
+          "text_hi": "अल्प भाषण और अल्प चेष्टा"
         },
         {
           "option_id": "d",
-          "text_hi": "संज्ञामोह — dull awareness"
+          "text_hi": "कफ-वृद्धि के रोग"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "कम्प — tremor का क्षय (decrease): संज्ञामोह — dull awareness (note section 10).",
+      "explanation_hi": "अ. हृ. सू. ११/५–६ में वृद्ध वात कार्श्य, कार्ष्ण्य, उष्णकामत्व, कम्प, आनाह, शकृद्ग्रह, बल-निद्रा-इन्द्रिय भ्रंश, प्रलाप, भ्रम और दीनता करता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -432,29 +432,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q15",
-      "prompt_hi": "वात / वायु / अनिल / मारुत — Where it is used क्या है?",
+      "prompt_hi": "वात-क्षय का लक्षण कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. २१/५; अ. हृ. सू. १/११; च. सू. १/५९"
+          "text_hi": "कम्प और भ्रम"
         },
         {
           "option_id": "b",
-          "text_hi": "गुण, च. सू. १/५९"
+          "text_hi": "आनाह और शकृद्ग्रह"
         },
         {
           "option_id": "c",
-          "text_hi": "निरुक्ति, सु. सू. २१/५"
+          "text_hi": "अङ्गसाद, अल्प भाषित और संज्ञामोह"
         },
         {
           "option_id": "d",
-          "text_hi": "कर्म, च. सू. १२/८"
+          "text_hi": "कार्ष्ण्य, उष्णकामत्व और कम्प, जो सब वृद्धि के लक्षण हैं"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "वात / वायु / अनिल / मारुत का Where it is used: सु. सू. २१/५; अ. हृ. सू. १/११; च. सू. १/५९ (note section 3).",
+      "explanation_hi": "अ. हृ. सू. ११/१५ में वात के क्षीण होने पर अङ्गसाद, अल्प भाषित-ईहित, संज्ञामोह और कफ-वृद्धि के रोग होते हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -462,29 +462,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q16",
-      "prompt_hi": "रूक्ष — Meaning क्या है?",
+      "prompt_hi": "वात-वृद्धि में 'उष्णकामत्व' किस गुण से निकलता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "cold"
+          "text_hi": "रूक्ष"
         },
         {
           "option_id": "b",
-          "text_hi": "rough"
+          "text_hi": "सूक्ष्म, जो शरीर के भीतर गहरे प्रवेश करता है"
         },
         {
           "option_id": "c",
-          "text_hi": "dry"
+          "text_hi": "चल"
         },
         {
           "option_id": "d",
-          "text_hi": "subtle"
+          "text_hi": "शीत"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "रूक्ष का Meaning: dry (note section 7).",
+      "explanation_hi": "शीत गुण के अधिक होने से शरीर को ऊष्मा की इच्छा होती है; रूक्ष से कार्श्य-मलावरोध और चल से कम्प-भ्रम निकलते हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -492,29 +492,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q17",
-      "prompt_hi": "व्यान — Moves in क्या है?",
+      "prompt_hi": "वात के गुणों में 'खर' का अर्थ क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कोष्ठ"
+          "text_hi": "रूखा"
         },
         {
           "option_id": "b",
-          "text_hi": "whole body, महाजव (very fast)"
+          "text_hi": "भारी"
         },
         {
           "option_id": "c",
-          "text_hi": "गति, अपक्षेपण, उत्क्षेप, निमेष–उन्मेष — almost all actions"
+          "text_hi": "स्निग्ध"
         },
         {
           "option_id": "d",
-          "text_hi": "नासा, नाभि, गल"
+          "text_hi": "चलायमान, जिससे कम्प होता है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "व्यान का Moves in: whole body, महाजव (very fast) (note section 9).",
+      "explanation_hi": "खर का अर्थ रूखा है; अधिक होने पर त्वचा फटती है और स्वर रूखा होता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -522,29 +522,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q18",
-      "prompt_hi": "आनाह, शकृद्ग्रह — bloating, constipation — क्षय (decrease) क्या है?",
+      "prompt_hi": "वात का सामान्य क्षेत्र शरीर के किस भाग में माना गया है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the principle of movement (synonyms)"
+          "text_hi": "नाभि के ऊपर"
         },
         {
           "option_id": "b",
-          "text_hi": "अल्प ईहित — little activity"
+          "text_hi": "नाभि के नीचे"
         },
         {
           "option_id": "c",
-          "text_hi": "संज्ञामोह — dull awareness"
+          "text_hi": "हृदय के आसपास"
         },
         {
           "option_id": "d",
-          "text_hi": "signs of कफ वृद्धि (heaviness, sleepiness, nausea)"
+          "text_hi": "सम्पूर्ण शरीर में समान रूप से"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "आनाह, शकृद्ग्रह — bloating, constipation का क्षय (decrease): signs of कफ वृद्धि (heaviness, sleepiness, nausea) (note section 10).",
+      "explanation_hi": "अ. हृ. सू. १/७ के क्षेत्र-विभाजन में वात का क्षेत्र नाभि के नीचे है, पित्त का नाभि और हृदय के बीच तथा कफ का ऊपर।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -552,29 +552,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q19",
-      "prompt_hi": "अपान — Where it is used क्या है?",
+      "prompt_hi": "वात की प्रधान चिकित्सा बस्ति क्यों मानी जाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अ. हृ. सू. १२/९"
+          "text_hi": "क्योंकि बस्ति शीत और स्निग्ध है, और वह वात को शीतल करके उसकी वृद्धि को शमन करती है"
         },
         {
           "option_id": "b",
-          "text_hi": "कर्म, च. सू. १२/८"
+          "text_hi": "क्योंकि बस्ति से केवल मल निकलता है"
         },
         {
           "option_id": "c",
-          "text_hi": "गुण, अ. हृ. सू. १/११"
+          "text_hi": "क्योंकि बस्ति पक्वाशय में दी जाती है, जो वात का प्रधान स्थान है"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. २१/५; अ. हृ. सू. १/११; च. सू. १/५९"
+          "text_hi": "क्योंकि बस्ति से केवल जल-संतुलन ठीक होता है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "अपान का Where it is used: अ. हृ. सू. १२/९ (note section 3).",
+      "explanation_hi": "वात का प्रधान स्थान पक्वाशय है और बस्ति उसी पक्वाशय में दिया जाता है, इसलिए दोष का स्थान ही उसकी चिकित्सा का द्वार बन जाता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -582,29 +582,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q20",
-      "prompt_hi": "सूक्ष्म — Meaning क्या है?",
+      "prompt_hi": "प्राण वायु के कर्म में क्या सम्मिलित नहीं है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "clear, non-slimy"
+          "text_hi": "ष्ठीवन और क्षवथु"
         },
         {
           "option_id": "b",
-          "text_hi": "dry"
+          "text_hi": "उद्गार, निःश्वास और वाक्-प्रवृत्ति, जो उदान के कर्म हैं"
         },
         {
           "option_id": "c",
-          "text_hi": "subtle"
+          "text_hi": "अन्नप्रवेश"
         },
         {
           "option_id": "d",
-          "text_hi": "light"
+          "text_hi": "अन्न का पचना और सार-किट्ट का विवेचन"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "सूक्ष्म का Meaning: subtle (note section 7).",
+      "explanation_hi": "प्राण के कर्म ष्ठीवन, क्षवथु, उद्गार, निःश्वास और अन्नप्रवेश हैं; अन्न का पचन और विवेचन समान का कर्म है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -612,29 +612,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q21",
-      "prompt_hi": "प्राण — Moves in क्या है?",
+      "prompt_hi": "'प्राणादिभेदात्पञ्चात्मा वायुः' का अर्थ क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "whole body, महाजव (very fast)"
+          "text_hi": "वायु एक है, प्राण आदि भेदों से पाँच प्रकार का कहा जाता है"
         },
         {
           "option_id": "b",
-          "text_hi": "उरस्, कण्ठ (throat)"
+          "text_hi": "वायु पाँच महाभूतों से बना है"
         },
         {
           "option_id": "c",
-          "text_hi": "श्रोणि, वस्ति, मेढ्र, ऊरु"
+          "text_hi": "वायु के पाँच गुण हैं"
         },
         {
           "option_id": "d",
-          "text_hi": "नासा, नाभि, गल"
+          "text_hi": "वायु के पाँच स्थान और पाँच कर्म हैं, किन्तु द्रव्य एक ही है और भेद केवल स्थान-कर्म का"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "प्राण का Moves in: उरस्, कण्ठ (throat) (note section 9).",
+      "explanation_hi": "अ. हृ. सू. १२/४ के अनुसार वायु एक ही है, किन्तु प्राण आदि भेदों से उसे पाँच प्रकार का कहा जाता है — भेद स्थान और कर्म का है, द्रव्य का नहीं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -642,29 +642,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q22",
-      "prompt_hi": "कार्ष्ण्य — darkness of skin — क्षय (decrease) क्या है?",
+      "prompt_hi": "कम्प, भ्रम और प्रलाप किस गुण की अधिकता से समझाए जाते हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अङ्गसाद — weak, heavy limbs"
+          "text_hi": "रूक्ष"
         },
         {
           "option_id": "b",
-          "text_hi": "signs of कफ वृद्धि (heaviness, sleepiness, nausea)"
+          "text_hi": "चल"
         },
         {
           "option_id": "c",
-          "text_hi": "root वा, \"to move, to make known\""
+          "text_hi": "लघु"
         },
         {
           "option_id": "d",
-          "text_hi": "अल्प भाषित — little speech"
+          "text_hi": "विशद, क्योंकि वह स्रोतसों को रिक्त करता है"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "कार्ष्ण्य — darkness of skin का क्षय (decrease): अल्प भाषित — little speech (note section 10).",
+      "explanation_hi": "चल गुण की अधिकता से कम्प, भ्रम और प्रलाप होते हैं; रूक्ष से कार्श्य, लघु से अनिद्रा और शीत से उष्णकामत्व निकलता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -672,29 +672,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q23",
-      "prompt_hi": "उदान — Where it is used क्या है?",
+      "prompt_hi": "वात-वृद्धि और क्षय में अन्तर का सही कथन कौन-सा है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अ. हृ. सू. १२/५"
+          "text_hi": "वृद्धि और क्षय के लक्षण एक ही हैं, केवल तीव्रता बदलती है"
         },
         {
           "option_id": "b",
-          "text_hi": "निरुक्ति, सु. सू. २१/५"
+          "text_hi": "वृद्धि में केवल शुष्कता बढ़ती है और क्षय में केवल कम्प आता है, शेष सब लक्षण दोनों में एक जैसे रहते हैं"
         },
         {
           "option_id": "c",
-          "text_hi": "गुण, अ. हृ. सू. १/११"
+          "text_hi": "वृद्धि में गति बढ़ती है, क्षय में गति घटती है और विपरीत दोष बढ़ता है"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. सू. २१/५; अ. हृ. सू. १/११; च. सू. १/५९"
+          "text_hi": "वृद्धि में कफ के लक्षण मिलते हैं, क्षय में वात के"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "उदान का Where it is used: अ. हृ. सू. १२/५ (note section 3).",
+      "explanation_hi": "वृद्धि में गुण बढ़ने से कार्श्य, कम्प, शकृद्ग्रह और निद्राभ्रंश होते हैं; क्षय में गति घटने से अङ्गसाद और संज्ञामोह होते हैं तथा कफ बढ़ता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -702,29 +702,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 3: Key Sanskrit terms)",
+      "prompt_hi": "सुश्रुत संहिता में वात, पित्त और कफ के शब्द किन धातुओं से बने हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वा गतिगन्धनयोः — root वा, \"to move, to make known\""
+          "text_hi": "वा, श्लिष और तप, तीनों एक ही क्रम में"
         },
         {
           "option_id": "b",
-          "text_hi": "प्राण — the life-breath type of वात"
+          "text_hi": "वा, गम् और दृश्"
         },
         {
           "option_id": "c",
-          "text_hi": "खर — root वा, \"to move, to make known\""
+          "text_hi": "तप, दह और श्लिष"
         },
         {
           "option_id": "d",
-          "text_hi": "कोष्ठ — the digestive tract (hollow viscera)"
+          "text_hi": "वा, तप और श्लिष"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "खर का Meaning: rough है, root वा, \"to move, to make known\" नहीं (note section 3).",
+      "explanation_hi": "सु. सू. २१/५ में क्रमशः 'वा गतिगन्धनयोः', 'तप सन्तापे' और 'श्लिष आलिङ्गने' से वात, पित्त और श्लेष्मा बनते हैं।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -732,59 +732,29 @@
     },
     {
       "question_id": "ks.vata-dosha.set-1.q25",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 7: गुण (qualities) of वात)",
+      "prompt_hi": "वात के गुणों में 'सूक्ष्म' का व्यावहारिक अर्थ क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चल — mobile"
+          "text_hi": "सूक्ष्मतम स्रोतसों में प्रवेश करने वाला"
         },
         {
           "option_id": "b",
-          "text_hi": "लघु — mobile"
+          "text_hi": "स्थूल और दृश्य"
         },
         {
           "option_id": "c",
-          "text_hi": "सूक्ष्म — subtle"
+          "text_hi": "भारी और स्थिर"
         },
         {
           "option_id": "d",
-          "text_hi": "रूक्ष — dry"
+          "text_hi": "स्निग्ध और मृदु, जिससे स्रोतसों का अवरोध ठीक होता है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "लघु का Meaning: light है, mobile नहीं (note section 7).",
-      "refs": [
-        "note.kriya-sharir.25-vata-dosha"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.vata-dosha.set-1.q26",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 9: Five types of वात (वात भेद))",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "प्राण — मूर्धा (head)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अपान — अपान (anal region)"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "समान — अग्निसमीप (beside अग्नि)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "व्यान — मूर्धा (head)"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "व्यान का स्थान (seat): हृदय है, मूर्धा (head) नहीं (note section 9).",
+      "explanation_hi": "सूक्ष्म गुण वात को सूक्ष्मतम स्रोतसों में प्रवेश कराता है, इसीलिए वृद्ध वात शीघ्र सर्वत्र फैलता है और दूर के अङ्गों को भी आक्रान्त करता है।",
       "refs": [
         "note.kriya-sharir.25-vata-dosha"
       ],
@@ -798,12 +768,23 @@
         {
           "question_id": "ks.vata-dosha.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "व्युत्पत्ति and निरुक्ति"
+          "prompt_hi": "व्युत्पत्ति and निरुक्ति",
+          "answer_points": "वात from the root वा गतिगन्धनयोः at सु. सू. २१/५ — गति is movement of every kind and गन्धन is making known, the carrying of sensation. The same सूत्र gives तप for पित्त and श्लिष for कफ. By महाभूत, वात is वायु and आकाश dominant, hence रूक्ष, लघु, शीत, सूक्ष्म and चल. The phrase 'that which moves is वात' is a gloss, not a verse.",
+          "explanation_hi": "वात 'वा गतिगन्धनयोः' धातु से बनता है (सु. सू. २१/५) — गति का अर्थ सब प्रकार की गति और गन्धन का अर्थ ज्ञान कराना, अर्थात् विषय को मन तक पहुँचाना। उसी सूत्र से तप से पित्त और श्लिष से कफ बनता है। महाभूत की दृष्टि से वात वायु और आकाश प्रधान है, इसीलिए रूक्ष, लघु, शीत, सूक्ष्म और चल है। 'जो चलता है वह वात है' यह व्याख्या है, सूत्र नहीं।"
         },
         {
           "question_id": "ks.vata-dosha.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "स्थान (sites) of वात"
+          "prompt_hi": "स्थान (sites) of वात",
+          "answer_points": "Six seats at अ. हृ. सू. १२/१ — पक्वाशय, कटि, सक्थि, श्रोत्र, अस्थि and स्पर्शनेन्द्रिय, with पक्वाशय (पक्वाधान) as the prime seat. General territory is below the navel (अ. हृ. सू. १/७). Clinical point: बस्ति is given into the पक्वाशय, so the chief seat of the दोष is the chief door of its treatment.",
+          "explanation_hi": "अ. हृ. सू. १२/१ में छह स्थान हैं — पक्वाशय, कटि, सक्थि, श्रोत्र, अस्थि और स्पर्शनेन्द्रिय; इनमें भी पक्वाशय (पक्वाधान) विशेष रूप से प्रधान है। सामान्य क्षेत्र नाभि के नीचे है (अ. हृ. सू. १/७)। चिकित्सा की दृष्टि से महत्वपूर्ण यह है कि बस्ति पक्वाशय में दिया जाता है, इसलिए दोष का प्रधान स्थान ही उसकी चिकित्सा का द्वार बनता है।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w03",
+          "kind": "laq",
+          "prompt_hi": "वृद्धि and क्षय लक्षण of वात",
+          "answer_points": "वृद्धि at अ. हृ. सू. ११/५–६. The verse opens with the normal work of the मल — अवष्टम्भ of पुरीष, क्लेदवाहन of मूत्र, क्लेदविधृति of स्वेद — and the वृद्धि list begins at वृद्धस्तु कुरुतेऽनिलः: कार्श्य (wasting), कार्ष्ण्य (darkening), उष्णकामत्व (craving warmth), कम्प (tremor), आनाह (distension), शकृद्ग्रह (constipation), बल-निद्रा-इन्द्रिय-भ्रंश, प्रलाप, भ्रम, दीनता. क्षय at ११/१५: अङ्गसाद, अल्प भाषित-ईहित, संज्ञामोह, and the rise of the कफ-वृद्धि diseases. Say where the वृद्धि list starts, because a question can ask for the boundary.",
+          "explanation_hi": "वृद्धि (अ. हृ. सू. ११/५–६) — श्लोक का पहला भाग मलों के प्राकृत कर्म का है, वृद्धि की सूची 'वृद्धस्तु कुरुतेऽनिलः' से आरम्भ होती है: कार्श्य, कार्ष्ण्य, उष्णकामत्व, कम्प, आनाह, शकृद्ग्रह, बल-निद्रा-इन्द्रिय-भ्रंश, प्रलाप, भ्रम और दीनता। क्षय (११/१५) — अङ्गसाद, अल्प भाषित-ईहित, संज्ञामोह तथा कफ-वृद्धि में कहे रोगों की उत्पत्ति।"
         }
       ]
     },
@@ -811,19 +792,79 @@
       "heading": "Short answer (short notes)",
       "questions": [
         {
-          "question_id": "ks.vata-dosha.set-1.w03",
-          "kind": "saq",
-          "prompt_hi": "गुण (qualities) of वात"
-        },
-        {
           "question_id": "ks.vata-dosha.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "प्राकृत कर्म (normal functions) of वात"
+          "prompt_hi": "गुण (qualities) of वात",
+          "answer_points": "Six in अष्टाङ्गहृदय (अ. हृ. सू. १/११) — रूक्ष, लघु, शीत, खर, सूक्ष्म, चल; seven in चरक (च. सू. १/५९) with विशद. Each गुण has a normal work and an effect in excess: रूक्ष gives dryness and constipation, लघु gives lightness and insomnia, शीत gives cold and craving warmth, खर gives cracked skin, सूक्ष्म gives quick spread through the channels, चल gives all movement and, in excess, tremor.",
+          "explanation_hi": "अष्टाङ्गहृदय (अ. हृ. सू. १/११) में छह गुण — रूक्ष, लघु, शीत, खर, सूक्ष्म और चल; चरक (च. सू. १/५९) में विशद जोड़कर सात। हर गुण का सामान्य कार्य और अधिकता का प्रभाव है — रूक्ष से शुष्कता और मलावरोध, लघु से हल्कापन और अनिद्रा, शीत से शीतलता और उष्णता की इच्छा, खर से फटी त्वचा, सूक्ष्म से स्रोतसों में शीघ्र प्रवेश और चल से समस्त गति तथा अधिकता में कम्प।"
         },
         {
           "question_id": "ks.vata-dosha.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "Five types of वात (वात भेद)"
+          "prompt_hi": "प्राकृत कर्म (normal functions) of वात",
+          "answer_points": "अ. हृ. सू. ११/१ — उत्साह, उच्छ्वास, निःश्वास, चेष्टा, वेग-प्रवर्तन, धातुओं की सम्यक् गति and इन्द्रिय-पाटव. चरक (च. सू. १२/८) gives the long list with तन्त्रयन्त्रधर as its opening phrase: it holds the body-machine, leads मनस् and the senses, carries the objects to them, shapes the धातु, joins the body, drives speech and अग्नि, dries the दोष, expels the मल and shapes the गर्भ.",
+          "explanation_hi": "अ. हृ. सू. ११/१ में उत्साह, उच्छ्वास, निःश्वास, चेष्टा, वेग-प्रवर्तन, धातुओं की सम्यक् गति और इन्द्रियों की पटुता — ये प्राकृत कर्म हैं। चरक (च. सू. १२/८) की लम्बी सूची का आरम्भ 'तन्त्रयन्त्रधर' से होता है — वह शरीर-यन्त्र को धारण करता, मन और इन्द्रियों को चलाता, उनके विषय पहुँचाता, धातुओं की रचना करता, शरीर जोड़ता, वाणी और अग्नि को प्रवर्तित करता, दोष सुखाता, मल बाहर निकालता और गर्भ की आकृति बनाता है।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Five types of वात (वात भेद)",
+          "answer_points": "One वायु, five names by seat and work — प्राणादिभेदात्पञ्चात्मा वायुः (अ. हृ. सू. १२/४). प्राण मूर्धा, moving in उरस् and कण्ठ, holds बुद्धि, हृदय, इन्द्रिय and चित्त and does ष्ठीवन, क्षवथु, उद्गार, निःश्वास and अन्नप्रवेश. उदान उरस्, moving to नासा, नाभि and गल, gives speech, effort, energy, strength, complexion and memory. व्यान हृदय, all over the body, almost every action. समान beside the अग्नि in the कोष्ठ, takes in, digests, separates and releases food. अपान in the pelvic region, expels शुक्र, आर्तव, शकृत्, मूत्र and गर्भ.",
+          "explanation_hi": "एक ही वायु स्थान और कर्म से पाँच नाम पाती है — प्राणादिभेदात्पञ्चात्मा वायुः (अ. हृ. सू. १२/४)। प्राण मूर्धा में, उरस्-कण्ठ में विचरता है, बुद्धि-हृदय-इन्द्रिय-चित्त धारण करता है और ष्ठीवन, क्षवथु, उद्गार, निःश्वास तथा अन्नप्रवेश कराता है। उदान उरस् में, नासा-नाभि-गल में विचरता है और वाणी, प्रयत्न, ऊर्जा, बल, वर्ण तथा स्मृति देता है। व्यान हृदय में स्थित होकर पूरे शरीर में जाता है और प्रायः सब क्रियाएँ उसी पर आश्रित हैं। समान अग्नि के समीप कोष्ठ में रहकर अन्न ग्रहण, पचन, विवेचन और मुञ्चन करता है। अपान श्रोणि-वस्ति में रहकर शुक्र, आर्तव, शकृत्, मूत्र और गर्भ निकालता है।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w07",
+          "kind": "saq",
+          "prompt_hi": "मलों के प्राकृत कर्म में वात का योग",
+          "answer_points": "अ. हृ. सू. ११/५ का पहला आधा: पुरीष का अवष्टम्भ (the support that holds the body), मूत्र का क्लेदवाहन (carrying its fluid), स्वेद का क्लेदविधृति (holding the sweat's oil). These are the normal मल functions वात performs, and they are quoted before the वृद्धि signs in the same verse.",
+          "explanation_hi": "अ. हृ. सू. ११/५ का पहला आधा — पुरीष का अवष्टम्भ (शरीर को सहारा), मूत्र का क्लेदवाहन और स्वेद का क्लेदविधृति; ये वात के द्वारा मलों के प्राकृत कर्म हैं और उसी श्लोक में वृद्धि के लक्षणों से पहले आते हैं।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w08",
+          "kind": "saq",
+          "prompt_hi": "वात का पञ्चभौतिक आधार",
+          "answer_points": "वात is built from वायु and आकाश — movement needs space to move in, which is why वात's गुण (रूक्ष, लघु, शीत, खर, सूक्ष्म, चल) read as the qualities of air and space rather than of earth or water.",
+          "explanation_hi": "वात वायु और आकाश से बनता है — गति के लिए अवकाश चाहिए, इसीलिए उसके गुण (रूक्ष, लघु, शीत, खर, सूक्ष्म, चल) वायु और आकाश के गुणों जैसे पढ़े जाते हैं।"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "ks.vata-dosha.set-1.w09",
+          "kind": "viva",
+          "prompt_hi": "वात का प्रधान स्थान कौन है?",
+          "answer_points": "पक्वाशय, with कटि, सक्थि, श्रोत्र, अस्थि and स्पर्शनेन्द्रिय as the rest — अ. हृ. सू. १२/१.",
+          "explanation_hi": "पक्वाशय (अ. हृ. सू. १२/१); शेष स्थान कटि, सक्थि, श्रोत्र, अस्थि और स्पर्शनेन्द्रिय हैं।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w10",
+          "kind": "viva",
+          "prompt_hi": "अष्टाङ्गहृदय और चरक में वात के कितने गुण हैं?",
+          "answer_points": "Six in अष्टाङ्गहृदय (अ. हृ. सू. १/११) and seven in चरक (च. सू. १/५९), the seventh being विशद.",
+          "explanation_hi": "अष्टाङ्गहृदय में छह (अ. हृ. सू. १/११) और चरक में सात (च. सू. १/५९); सातवाँ गुण विशद है।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w11",
+          "kind": "viva",
+          "prompt_hi": "अपान वायु कहाँ रहता है?",
+          "answer_points": "In the अपान region — श्रोणि, वस्ति, मेढ्र and ऊरु — and it expels शुक्र, आर्तव, शकृत्, मूत्र and गर्भ (अ. हृ. सू. १२/९).",
+          "explanation_hi": "अपान प्रदेश में — श्रोणि, वस्ति, मेढ्र और ऊरु; वह शुक्र, आर्तव, शकृत्, मूत्र और गर्भ का निष्क्रमण करता है (अ. हृ. सू. १२/९)।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w12",
+          "kind": "viva",
+          "prompt_hi": "व्यान वायु का काम क्या है?",
+          "answer_points": "It sits in the हृदय and spreads through the whole body — movement, circulation and almost every action is its work.",
+          "explanation_hi": "व्यान हृदय में रहकर सारे शरीर में फैलता है — गति, संवहन और लगभग हर क्रिया उसी का काम है।"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w13",
+          "kind": "viva",
+          "prompt_hi": "वात-क्षय का प्रमुख लक्षण क्या है?",
+          "answer_points": "अङ्गसाद — weak, heavy limbs — with अल्प भाषित-ईहित and संज्ञामोह at अ. हृ. सू. ११/१५.",
+          "explanation_hi": "अङ्गसाद — अंगों की शिथिलता; उसके साथ अल्प भाषित-ईहित और संज्ञामोह (अ. हृ. सू. ११/१५)।"
         }
       ]
     }

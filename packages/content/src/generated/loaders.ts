@@ -211,6 +211,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "ks.haemopoietic-system-rakta-dhatu.set-1": () => import("../../data/assessments/ks.haemopoietic-system-rakta-dhatu.set-1.json"),
   "ks.immunity-vyadhikshamatva-bala-ojas.set-1": () => import("../../data/assessments/ks.immunity-vyadhikshamatva-bala-ojas.set-1.json"),
   "ks.indriya-vigyan.set-1": () => import("../../data/assessments/ks.indriya-vigyan.set-1.json"),
+  "ks.kapha-dosha.set-1": () => import("../../data/assessments/ks.kapha-dosha.set-1.json"),
   "ks.majja-dhatu.set-1": () => import("../../data/assessments/ks.majja-dhatu.set-1.json"),
   "ks.mala.set-1": () => import("../../data/assessments/ks.mala.set-1.json"),
   "ks.manas.set-1": () => import("../../data/assessments/ks.manas.set-1.json"),

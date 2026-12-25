@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q01",
-      "prompt_hi": "The first heart sound is due to closure of the",
+      "prompt_hi": "विराम अवस्था में वयस्क का हृदय-निर्गम लगभग कितना होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Aortic and pulmonary valves"
+          "text_hi": "लगभग २ लीटर प्रति मिनट"
         },
         {
           "option_id": "b",
-          "text_hi": "Foramen ovale"
+          "text_hi": "लगभग १५ लीटर प्रति मिनट"
         },
         {
           "option_id": "c",
-          "text_hi": "Ductus arteriosus"
+          "text_hi": "लगभग ५ लीटर प्रति मिनट"
         },
         {
           "option_id": "d",
-          "text_hi": "Mitral and tricuspid valves"
+          "text_hi": "लगभग १० लीटर प्रति मिनट"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "S1 marks the start of ventricular systole.",
+      "explanation_hi": "हृदय-निर्गम = आघात-आयतन × हृदय-गति ≈ ७० mL × ७२ प्रति मिनट ≈ ५ लीटर प्रति मिनट।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -42,29 +42,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q02",
-      "prompt_hi": "सुश्रुत के अनुसार रस हृदय से कितनी धमनियों में प्रवेश करता है?",
+      "prompt_hi": "आघात-आयतन (stroke volume) का सामान्य मान कितना है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "२४ (१० ऊर्ध्वग, १० अधोग, ४ तिर्यग्)"
+          "text_hi": "लगभग १२० mL"
         },
         {
           "option_id": "b",
-          "text_hi": "१० महामूल"
+          "text_hi": "लगभग ७० mL"
         },
         {
           "option_id": "c",
-          "text_hi": "७००"
+          "text_hi": "लगभग ५० mL"
         },
         {
           "option_id": "d",
-          "text_hi": "२००"
+          "text_hi": "लगभग ३० mL"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "हृदयाच्चतुर्विंशतिधमनीरनुप्रविश्य — सु. सू. १४/३।",
+      "explanation_hi": "EDV लगभग १२० mL और ESV लगभग ५० mL है, इसलिए SV ≈ ७० mL और निक्षेपण अंश ५५–७० प्रतिशत।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q03",
-      "prompt_hi": "Normal PR interval in the ECG",
+      "prompt_hi": "हृदय का स्वाभाविक गति-नियंत्रक (pacemaker) कौन है और उसकी दर क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "0.06–0.10 s"
+          "text_hi": "SA नोड, ७०–८० प्रति मिनट"
         },
         {
           "option_id": "b",
-          "text_hi": "0.35–0.44 s"
+          "text_hi": "AV नोड, ४०–६० प्रति मिनट"
         },
         {
           "option_id": "c",
-          "text_hi": "0.12–0.20 s"
+          "text_hi": "पुरकिंजे तंतु, १५–४० प्रति मिनट"
         },
         {
           "option_id": "d",
-          "text_hi": "0.20–0.30 s"
+          "text_hi": "हिस बंडल, ९०–१०० प्रति मिनट"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "0.12–0.20 s — SA → AV → His conduction time",
+      "explanation_hi": "SA नोड दायें अलिन्द में ऊपरी महाशिरा के निकट स्थित है और ७०–८० प्रति मिनट की स्वाभाविक दर रखता है; AV नोड ४०–६० और पुरकिंजे १५–४०।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -102,29 +102,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q04",
-      "prompt_hi": "चरक के अनुसार रसवह स्रोतस् का मूल",
+      "prompt_hi": "AV नोड का विलम्ब लगभग कितना होता है और उसका उद्देश्य क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "यकृत् और प्लीहा"
+          "text_hi": "०.५ सेकंड, ECG बने"
         },
         {
           "option_id": "b",
-          "text_hi": "हृदय और दश धमनी"
+          "text_hi": "१ सेकंड, हृदय विश्राम पाए"
         },
         {
           "option_id": "c",
-          "text_hi": "आमाशय"
+          "text_hi": "०.०१ सेकंड, जिससे निलय जल्दी भर सकें"
         },
         {
           "option_id": "d",
-          "text_hi": "वृक्क और वपावहन"
+          "text_hi": "०.१ सेकंड, अलिन्द पहले खाली हों"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
-      "explanation_hi": "हृदय और दश धमनी — रसवहानां स्रोतसां हृदयं मूलं दश च धमन्यः — च. वि. ५/७",
+      "explanation_hi": "लगभग ०.१ सेकंड का AV विलम्ब सुनिश्चित करता है कि अलिन्द पहले खाली हों और फिर निलय संकुचित हों; ECG में यही PR अन्तराल बनता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -132,29 +132,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q05",
-      "prompt_hi": "'ध्मानाद्धमन्यः' — 'सरणात्' से कौन?",
+      "prompt_hi": "हृदय-पेशी का टिटेनस क्यों नहीं हो सकता?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्रोतस्"
+          "text_hi": "क्योंकि वह चिकनी पेशी है और उसमें सार्कोमियर तथा ट्रोपोनिन नहीं होते"
         },
         {
           "option_id": "b",
-          "text_hi": "स्नायु"
+          "text_hi": "क्योंकि अनुत्क्रमण काल संकुचन के लगभग बराबर लम्बा है"
         },
         {
           "option_id": "c",
-          "text_hi": "धमनी"
+          "text_hi": "क्योंकि उसमें सार्कोमियर नहीं होते"
         },
         {
           "option_id": "d",
-          "text_hi": "सिरा"
+          "text_hi": "क्योंकि उसमें कैल्शियम नहीं आता"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "सिरा — ध्मानाद्धमन्यः स्रवणात् स्रोतांसि सरणात्सिराः — च. सू. ३०/१२",
+      "explanation_hi": "निलय का अनुत्क्रमण काल लगभग ०.२५–०.३० सेकंड, संकुचन के लगभग बराबर होता है; इसलिए नया आवेग संकुचन के दौरान पेशी को फिर उत्तेजित नहीं कर सकता।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -162,29 +162,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q06",
-      "prompt_hi": "धमनी — Where it is used क्या है?",
+      "prompt_hi": "निलयी क्रिया-विभव का पठार (plateau) किससे बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. सू. ३०/१२"
+          "text_hi": "पोटैशियम निकास से"
         },
         {
           "option_id": "b",
-          "text_hi": "vessel that pulsates (ध्मान)"
+          "text_hi": "क्लोराइड प्रवेश से"
         },
         {
           "option_id": "c",
-          "text_hi": "च. सू. ३०/३, ८"
+          "text_hi": "मन्द कैल्शियम प्रवेश से"
         },
         {
           "option_id": "d",
-          "text_hi": "च. चि. १५/३६"
+          "text_hi": "तेज़ सोडियम प्रवेश से, जो चरण ० बनाता है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "धमनी का Where it is used: च. सू. ३०/१२ (note section 3).",
+      "explanation_hi": "चरण २ का पठार मन्द कैल्शियम प्रवेश से बनता है और वही अनुत्क्रमण काल को लम्बा करता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q07",
-      "prompt_hi": "Isovolumetric relaxation — Valves क्या है?",
+      "prompt_hi": "हृदय-चक्र में S1 ध्वनि किससे उत्पन्न होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "heart; seat of पर ओज and चेतना"
+          "text_hi": "अलिन्द संकुचन से"
         },
         {
           "option_id": "b",
-          "text_hi": "semilunar open"
+          "text_hi": "महाधमनी और फुफ्फुसीय वाल्व के बंद होने से, जो दूसरी ध्वनि है"
         },
         {
           "option_id": "c",
-          "text_hi": "all closed"
+          "text_hi": "निलय भराव से"
         },
         {
           "option_id": "d",
-          "text_hi": "AV open"
+          "text_hi": "AV वाल्व अर्थात् मिट्रल और ट्राइकस्पिड के बंद होने से"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
-      "explanation_hi": "Isovolumetric relaxation का Valves: all closed (note section 4).",
+      "explanation_hi": "S1 AV वाल्वों के बंद होने से और S2 अर्धचन्द्र (महाधमनी-फुफ्फुसीय) वाल्वों के बंद होने से बनती है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -222,29 +222,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q08",
-      "prompt_hi": "T wave — Normal क्या है?",
+      "prompt_hi": "वयस्क में निलय संकुचन और अनुशिथिलन की अवधि क्रमशः कितनी है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "isoelectric"
+          "text_hi": "०.३ और ०.५ सेकंड"
         },
         {
           "option_id": "b",
-          "text_hi": "upright in lead II"
+          "text_hi": "०.४ और ०.४ सेकंड"
         },
         {
           "option_id": "c",
-          "text_hi": "0.06–0.10 s (< 0.12)"
+          "text_hi": "०.१ और ०.७ सेकंड"
         },
         {
           "option_id": "d",
-          "text_hi": "< 0.12 s"
+          "text_hi": "०.५ और ०.३ सेकंड"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "T wave का Normal: upright in lead II (note section 4).",
+      "explanation_hi": "लगभग ०.८ सेकंड के चक्र में संकुचन ०.३ सेकंड और अनुशिथिलन ०.५ सेकंड रहता है; तेज़ गति पर अनुशिथिलन सबसे अधिक छोटा होता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -252,29 +252,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q09",
-      "prompt_hi": "महामूल — Where it is used क्या है?",
+      "prompt_hi": "बाएँ निलय को कोरोनरी रक्त-प्रवाह मुख्यतः कब मिलता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. चि. १५/३६"
+          "text_hi": "अलिन्द संकुचन में"
         },
         {
           "option_id": "b",
-          "text_hi": "great root — हृदय as root of the ten धमनी"
+          "text_hi": "निलय अनुशिथिलन में"
         },
         {
           "option_id": "c",
-          "text_hi": "tops up the ventricles (~20–25% of filling at rest); S4 if audible"
+          "text_hi": "निलय संकुचन में"
         },
         {
           "option_id": "d",
-          "text_hi": "च. सू. ३०/३, ८"
+          "text_hi": "समआयतनिक संकुचन में"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "महामूल का Where it is used: च. सू. ३०/३, ८ (note section 3).",
+      "explanation_hi": "संकुचन में अन्तःपेशीय दबाव कोरोनरी वाहिकाओं को दबा देता है, इसलिए बाएँ निलय का अधिकतर प्रवाह अनुशिथिलन में होता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -282,29 +282,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q10",
-      "prompt_hi": "Atrial systole (≈ 0.1 s) — Valves क्या है?",
+      "prompt_hi": "निक्षेपण अंश (ejection fraction) का सामान्य परास क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "AV open, semilunar shut"
+          "text_hi": "५५–७० प्रतिशत"
         },
         {
           "option_id": "b",
-          "text_hi": "semilunar open"
+          "text_hi": "४०–५० प्रतिशत"
         },
         {
           "option_id": "c",
-          "text_hi": "heart; seat of पर ओज and चेतना"
+          "text_hi": "२५–३५ प्रतिशत"
         },
         {
           "option_id": "d",
-          "text_hi": "AV open"
+          "text_hi": "८०–९० प्रतिशत"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "Atrial systole (≈ 0.1 s) का Valves: AV open, semilunar shut (note section 4).",
+      "explanation_hi": "निक्षेपण अंश = SV/EDV ≈ ७०/१२०, अर्थात् लगभग ५५–७० प्रतिशत।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -312,29 +312,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q11",
-      "prompt_hi": "QRS complex — Normal क्या है?",
+      "prompt_hi": "ECG में PR अन्तराल का सामान्य मान क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "upright in lead II"
+          "text_hi": "०.०६–०.१० सेकंड"
         },
         {
           "option_id": "b",
-          "text_hi": "0.12–0.20 s"
+          "text_hi": "०.३५–०.४४ सेकंड, जो QT अन्तराल है"
         },
         {
           "option_id": "c",
-          "text_hi": "0.06–0.10 s (< 0.12)"
+          "text_hi": "०.१२–०.२० सेकंड"
         },
         {
           "option_id": "d",
-          "text_hi": "isoelectric"
+          "text_hi": "०.०४–०.०८ सेकंड"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "QRS complex का Normal: 0.06–0.10 s (< 0.12) (note section 4).",
+      "explanation_hi": "PR अन्तराल ०.१२–०.२० सेकंड होता है और SA से AV तथा हिस तक के चालन को दर्शाता है; QRS ०.०६–०.१० और QT ०.३५–०.४४ सेकंड।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -342,29 +342,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q12",
-      "prompt_hi": "व्यान वायु — Where it is used क्या है?",
+      "prompt_hi": "ECG में अलिन्द का पुनःध्रुवीकरण कहाँ रहता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "tops up the ventricles (~20–25% of filling at rest); S4 if audible"
+          "text_hi": "T तरंग में"
         },
         {
           "option_id": "b",
-          "text_hi": "च. चि. १५/३६"
+          "text_hi": "P तरंग में"
         },
         {
           "option_id": "c",
-          "text_hi": "च. सू. ३०/३–७"
+          "text_hi": "ST खण्ड में, जो पूर्ण विध्रुवण की अवस्था है"
         },
         {
           "option_id": "d",
-          "text_hi": "च. सू. ३०/३, ८"
+          "text_hi": "QRS सम्मिश्र में छिपा हुआ"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
-      "explanation_hi": "व्यान वायु का Where it is used: च. चि. १५/३६ (note section 3).",
+      "explanation_hi": "अलिन्द का पुनःध्रुवीकरण निलय-विध्रुवण के साथ ही होता है, इसलिए वह QRS में छिपा रहता है और अलग तरंग नहीं बनाता।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -372,29 +372,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q13",
-      "prompt_hi": "Isovolumetric contraction — Valves क्या है?",
+      "prompt_hi": "ECG कागज़ पर हृदय-गति की गणना किस सूत्र से होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "AV open, semilunar shut"
+          "text_hi": "१५० ÷ छोटे वर्ग"
         },
         {
           "option_id": "b",
-          "text_hi": "great root — हृदय as root of the ten धमनी"
+          "text_hi": "३०० ÷ छोटे वर्ग"
         },
         {
           "option_id": "c",
-          "text_hi": "heart; seat of पर ओज and चेतना"
+          "text_hi": "१०० ÷ बड़े वर्ग"
         },
         {
           "option_id": "d",
-          "text_hi": "all closed"
+          "text_hi": "१५०० ÷ दो R तरंगों के बीच छोटे वर्ग"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Isovolumetric contraction का Valves: all closed (note section 4).",
+      "explanation_hi": "२५ mm/सेकंड की गति पर १५०० को दो R तरंगों के बीच के छोटे वर्गों से भाग दिया जाता है; बड़े वर्गों से ३०० ÷ वर्ग।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -402,29 +402,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q14",
-      "prompt_hi": "PR interval — Normal क्या है?",
+      "prompt_hi": "मध्य धमनी-दाब (mean arterial pressure) लगभग कितना होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "0.12–0.20 s"
+          "text_hi": "९३ mmHg"
         },
         {
           "option_id": "b",
-          "text_hi": "< 0.12 s"
+          "text_hi": "७० mmHg"
         },
         {
           "option_id": "c",
-          "text_hi": "SA → AV → His conduction"
+          "text_hi": "१२० mmHg"
         },
         {
           "option_id": "d",
-          "text_hi": "upright in lead II"
+          "text_hi": "८० mmHg"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "PR interval का Normal: 0.12–0.20 s (note section 4).",
+      "explanation_hi": "MAP = अनुशिथिलन दाब + ⅓ स्पंद-दाब ≈ ८० + १३ ≈ ९३ mmHg; रक्तचाप लगभग १२०/८० पर स्पंद-दाब ४० होता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -432,29 +432,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q15",
-      "prompt_hi": "रसवह स्रोतस् — Where it is used क्या है?",
+      "prompt_hi": "रक्तचाप का तात्कालिक (सेकंडों में) नियंत्रण किससे होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. सू. ३०/३–७"
+          "text_hi": "एल्डोस्टेरोन द्वारा सोडियम अवधारण से"
         },
         {
           "option_id": "b",
-          "text_hi": "channels carrying रस; मूल हृदय and ten धमनी"
+          "text_hi": "वृक्क और रेनिन-एंजियोटेन्सिन तंत्र से"
         },
         {
           "option_id": "c",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "दबाव-ग्राही प्रतिवर्त से"
         },
         {
           "option_id": "d",
-          "text_hi": "च. सू. ३०/३, ८"
+          "text_hi": "केशिका द्रव-स्थानान्तरण से"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "रसवह स्रोतस् का Where it is used: च. वि. ५/७ (note section 3).",
+      "explanation_hi": "कारोटिड साइनस (नवम तंत्रिका) और महाधमनी चाप (दशम तंत्रिका) से सूचना मेडुला के वाहिका-गति केंद्र तक जाती है; वृक्क-RAAS दीर्घकालिक नियंत्रण करता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -462,29 +462,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q16",
-      "prompt_hi": "Ejection — rapid then reduced — Valves क्या है?",
+      "prompt_hi": "परिधीय प्रतिरोध मुख्यतः किन वाहिकाओं से तय होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "AV open, semilunar shut"
+          "text_hi": "वृहत् शिराएँ"
         },
         {
           "option_id": "b",
-          "text_hi": "semilunar open"
+          "text_hi": "धमनीकाएँ (arterioles)"
         },
         {
           "option_id": "c",
-          "text_hi": "heart; seat of पर ओज and चेतना"
+          "text_hi": "महाधमनी"
         },
         {
           "option_id": "d",
-          "text_hi": "AV open"
+          "text_hi": "केशिकाएँ"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Ejection — rapid then reduced का Valves: semilunar open (note section 4).",
+      "explanation_hi": "धमनीकाओं की पेशीय भित्ति प्रतिरोध का मुख्य स्थल है; प्वाज़े नियम से प्रतिरोध त्रिज्या की चौथी घात के व्युत्क्रमानुपाती होता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -492,29 +492,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q17",
-      "prompt_hi": "QT interval — Normal क्या है?",
+      "prompt_hi": "दीर्घकालिक रक्तचाप नियंत्रण का मुख्य अंग कौन है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "0.06–0.10 s (< 0.12)"
+          "text_hi": "यकृत्"
         },
         {
           "option_id": "b",
-          "text_hi": "< 0.12 s"
+          "text_hi": "फुफ्फुस"
         },
         {
           "option_id": "c",
-          "text_hi": "total ventricular electrical systole"
+          "text_hi": "वृक्क"
         },
         {
           "option_id": "d",
-          "text_hi": "≈ 0.35–0.44 s (rate-dependent; use QTc)"
+          "text_hi": "प्लीहा"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "QT interval का Normal: ≈ 0.35–0.44 s (rate-dependent; use QTc) (note section 4).",
+      "explanation_hi": "वृक्क का द्रव-आयतन तंत्र दबाव-नात्रियूरेसिस तथा रेनिन-एंजियोटेन्सिन-एल्डोस्टेरोन के माध्यम से रक्तचाप का दीर्घकालिक स्तर तय करता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -522,29 +522,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q18",
-      "prompt_hi": "हृदय — Where it is used क्या है?",
+      "prompt_hi": "शिराओं को धारिता वाहिकाएँ क्यों कहा जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. सू. ३०/३–७"
+          "text_hi": "क्योंकि उनमें वाल्व नहीं होते"
         },
         {
           "option_id": "b",
-          "text_hi": "च. सू. ३०/१२"
+          "text_hi": "क्योंकि वे सबसे पतली होती हैं"
         },
         {
           "option_id": "c",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "क्योंकि उनमें दबाव सबसे अधिक होता है और भित्ति सबसे मोटी होती है"
         },
         {
           "option_id": "d",
-          "text_hi": "tops up the ventricles (~20–25% of filling at rest); S4 if audible"
+          "text_hi": "क्योंकि शरीर का लगभग ६४ प्रतिशत रक्त उनमें रहता है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "हृदय का Where it is used: च. सू. ३०/३–७ (note section 3).",
+      "explanation_hi": "कुल रक्त-आयतन का लगभग ८४ प्रतिशत दैहिक परिसंचरण में है और उसका लगभग ६४ प्रतिशत शिराओं में, इसलिए वे धारिता वाहिकाएँ हैं।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -552,29 +552,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q19",
-      "prompt_hi": "Filling — rapid, diastasis — Valves क्या है?",
+      "prompt_hi": "केशिकाओं में रक्त की गति सबसे धीमी क्यों होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "heart; seat of पर ओज and चेतना"
+          "text_hi": "क्योंकि उनकी भित्ति सबसे मोटी होती है और वहाँ दबाव शून्य रहता है"
         },
         {
           "option_id": "b",
-          "text_hi": "most filling is passive; S3 in rapid filling (normal in children)"
+          "text_hi": "क्योंकि उनका कुल अनुप्रस्थ क्षेत्र सबसे बड़ा होता है"
         },
         {
           "option_id": "c",
-          "text_hi": "AV open"
+          "text_hi": "क्योंकि वहाँ दबाव शून्य होता है"
         },
         {
           "option_id": "d",
-          "text_hi": "all closed"
+          "text_hi": "क्योंकि वहाँ वाल्व होते हैं"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "Filling — rapid, diastasis का Valves: AV open (note section 4).",
+      "explanation_hi": "केशिकाओं का कुल अनुप्रस्थ क्षेत्र सबसे बड़ा होता है, इसलिए वेग सबसे कम होता है — और यही धीमापन विनिमय के लिए समय देता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -582,29 +582,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q20",
-      "prompt_hi": "P wave — Normal क्या है?",
+      "prompt_hi": "केशिका-स्तरीय द्रव-विनिमय में प्लाज़्मा का कोलॉइड परासरण दाब लगभग कितना और मुख्यतः किससे बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "0.12–0.20 s"
+          "text_hi": "लगभग २८ mmHg, एल्बुमिन से"
         },
         {
           "option_id": "b",
-          "text_hi": "< 0.12 s"
+          "text_hi": "लगभग ५० mmHg, फाइब्रिनोजन से"
         },
         {
           "option_id": "c",
-          "text_hi": "upright in lead II"
+          "text_hi": "लगभग १०० mmHg, लसीका से"
         },
         {
           "option_id": "d",
-          "text_hi": "isoelectric"
+          "text_hi": "लगभग ८ mmHg, ग्लोब्युलिन से"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "P wave का Normal: < 0.12 s (note section 4).",
+      "explanation_hi": "प्लाज़्मा का कोलॉइड परासरण दाब लगभग २८ mmHg है और मुख्यतः एल्बुमिन से बनता है; उसकी कमी या शिरा-दाब की वृद्धि से शोथ होता है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -612,29 +612,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q21",
-      "prompt_hi": "सिरा — Where it is used क्या है?",
+      "prompt_hi": "चरक के अनुसार हृदय को किन दो पर्यायों से कहा जाता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "tops up the ventricles (~20–25% of filling at rest); S4 if audible"
+          "text_hi": "मूल और अग्नि"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/७"
+          "text_hi": "महत् और अर्थ"
         },
         {
           "option_id": "c",
-          "text_hi": "च. सू. ३०/३–७"
+          "text_hi": "स्थान और ओज"
         },
         {
           "option_id": "d",
-          "text_hi": "च. सू. ३०/१२"
+          "text_hi": "धमनी और सिरा"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
-      "explanation_hi": "सिरा का Where it is used: च. सू. ३०/१२ (note section 3).",
+      "explanation_hi": "च. सू. ३०/७–८ में हृदय पर ओज तथा चेतना का स्थान कहा गया है और चिकित्सक उसे महत् तथा अर्थ कहते हैं।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -642,29 +642,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q22",
-      "prompt_hi": "Isovolumetric relaxation — Key event क्या है?",
+      "prompt_hi": "रसवह स्रोतसों का मूल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "pressure falls; S2 (aortic + pulmonary valves close)"
+          "text_hi": "यकृत् और प्लीहा"
         },
         {
           "option_id": "b",
-          "text_hi": "च. सू. ३०/३–७"
+          "text_hi": "अस्थि-मज्जा और रक्त"
         },
         {
           "option_id": "c",
-          "text_hi": "all closed"
+          "text_hi": "वृक्क और मूत्रवाह"
         },
         {
           "option_id": "d",
-          "text_hi": "tops up the ventricles (~20–25% of filling at rest); S4 if audible"
+          "text_hi": "हृदय और दश धमनियाँ"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
-      "explanation_hi": "Isovolumetric relaxation का Key event: pressure falls; S2 (aortic + pulmonary valves close) (note section 4).",
+      "explanation_hi": "च. वि. ५/७ में रसवह स्रोतसों का मूल हृदय तथा दश धमनियाँ कहे गए हैं; यकृत्-प्लीहा रक्तवह स्रोतसों का मूल है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -672,29 +672,29 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q23",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 3: Key Sanskrit terms)",
+      "prompt_hi": "सुश्रुत के अनुसार रस हृदय से कितनी धमनियों में प्रवेश करता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "स्रोतस् — channel that oozes/transports (स्रवण)"
+          "text_hi": "चौबीस"
         },
         {
           "option_id": "b",
-          "text_hi": "धमनी — vessel that pulsates (ध्मान)"
+          "text_hi": "अठारह"
         },
         {
           "option_id": "c",
-          "text_hi": "रसवह स्रोतस् — channel that oozes/transports (स्रवण)"
+          "text_hi": "बारह"
         },
         {
           "option_id": "d",
-          "text_hi": "विक्षेप — throwing/propelling (of रस by व्यान)"
+          "text_hi": "दस"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "रसवह स्रोतस् का Meaning: channels carrying रस; मूल हृदय and ten धमनी है, channel that oozes/transports (स्रवण) नहीं (note section 3).",
+      "explanation_hi": "सु. सू. १४/३ में चौबीस धमनियाँ हैं — दस ऊर्ध्वगामी, दस अधोगामी और चार तिर्यग्गामी; यह चरक की दश धमनियों से भिन्न गणना है।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -702,29 +702,59 @@
     },
     {
       "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 4: Part A — Modern physiology (NCISM unit content))",
+      "prompt_hi": "रस-विक्षेप किस वायु के कार्य से होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Atrial systole (≈ 0.1 s) — AV open, semilunar shut"
+          "text_hi": "प्राण वायु"
         },
         {
           "option_id": "b",
-          "text_hi": "Filling — rapid, diastasis — AV open, semilunar shut"
+          "text_hi": "समान वायु"
         },
         {
           "option_id": "c",
-          "text_hi": "Ejection — rapid then reduced — semilunar open"
+          "text_hi": "व्यान वायु"
         },
         {
           "option_id": "d",
-          "text_hi": "Isovolumetric relaxation — all closed"
+          "text_hi": "उदान वायु"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "Filling — rapid, diastasis का Valves: AV open है, AV open, semilunar shut नहीं (note section 4).",
+      "explanation_hi": "च. चि. १५/३६ में व्यान वायु विक्षेपोचित कर्म से रस धातु को एक साथ, सब ओर, निरन्तर फैलाती है।",
+      "refs": [
+        "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.q25",
+      "prompt_hi": "चरक के अनुसार धमनी, सिरा और स्रोतस् के नाम किस आधार पर हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मूल अंग के आधार पर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रचना और स्थान के आधार पर, जैसे भित्ति की मोटाई से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रंग के आधार पर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ध्मान, सरण और स्रवण — कार्य के आधार पर"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "च. सू. ३०/१२ — ध्मानात् धमन्यः, सरणात् सिराः, स्रवणात् स्रोतांसि; अर्थात् स्पन्दन, प्रवाह और स्रवण के कार्य से नाम बनते हैं।",
       "refs": [
         "note.kriya-sharir.19-cardiovascular-physiology-hridaya-rasa-samvahana"
       ],
@@ -738,17 +768,23 @@
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "Describe the cardiac cycle with pressure and volume changes and heart sounds."
+          "prompt_hi": "Describe the cardiac cycle at a heart rate of 75 per minute, phase by phase, giving valve state, the sound produced, the volume moved and the duration of systole and diastole. Add why tachycardia is poorly tolerated.",
+          "answer_points": "Five phases with valve state and sound: atrial systole 0.1 s (S4 if audible), isovolumetric contraction (S1, AV closure), ejection (SV 70 mL), isovolumetric relaxation (S2, semilunar closure), filling with diastasis (S3 in rapid filling). EDV 120, ESV 50, SV 70 mL, EF 55–70 per cent. Systole 0.3 s, diastole 0.5 s; at fast rates diastole shortens most, so filling and coronary flow both fall.",
+          "explanation_hi": "चक्र ०.८ सेकंड का है — अलिन्द संकुचन ०.१ सेकंड, समआयतनिक संकुचन (S1), निष्कासन (SV ७० mL), समआयतनिक शिथिलन (S2), भराव और डायस्टेसिस (S3)। संकुचन ०.३ और अनुशिथिलन ०.५ सेकंड; तेज़ गति पर अनुशिथिलन सबसे अधिक छोटा होता है, इसलिए भराव और कोरोनरी प्रवाह दोनों घटते हैं।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "Define blood pressure. Describe its short-term and long-term regulation."
+          "prompt_hi": "Define blood pressure and give the equation that produces it. Describe short-term and long-term regulation, naming the receptor, the nerve and the centre for the reflex, and the hormones of the long-term arm.",
+          "answer_points": "BP = CO × total peripheral resistance; normal ≈120/80, pulse pressure 40, MAP ≈93 = diastolic + ⅓ pulse. Arterioles are the resistance vessels; Poiseuille, resistance ∝ 1/r⁴. Short term: baroreceptor reflex — carotid sinus (IX) and aortic arch (X) to the vasomotor centre in the medulla. Long term: renal body-fluid mechanism with pressure natriuresis plus RAAS; angiotensin II vasoconstricts, aldosterone retains Na⁺ and water, ADH assists, ANP opposes.",
+          "explanation_hi": "रक्तचाप = हृदय-निर्गम × कुल परिधीय प्रतिरोध; लगभग १२०/८०, MAP ≈ ९३ mmHg। धमनीकाएँ प्रतिरोध की वाहिकाएँ हैं। तात्कालिक नियंत्रण दबाव-ग्राही प्रतिवर्त से — कारोटिड साइनस नवम तंत्रिका और महाधमनी चाप दशम तंत्रिका से मेडुला के वाहिका-गति केंद्र तक। दीर्घकालिक नियंत्रण वृक्क के द्रव-आयतन तंत्र तथा रेनिन-एंजियोटेन्सिन-एल्डोस्टेरोन से; ANP विपरीत दिशा में कार्य करता है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w03",
           "kind": "laq",
-          "prompt_hi": "Describe हृदय according to आयुर्वेद — its synonyms, functions, relation with ओज and रस संवहन."
+          "prompt_hi": "Describe हृदय according to आयुर्वेद — its synonyms, what rests in it, the ten महामूल and the consequence of injury — with citations, and state where the modern pump analogy stops.",
+          "answer_points": "Synonyms महत् and अर्थ, च. सू. ३०/७–८; seat of पर ओज and of चैतन्यसङ्ग्रह. षडङ्ग शरीर, विज्ञान, इन्द्रियाँ, अर्थपञ्चक, सगुण आत्मा, चेतः and चिन्त्य all rest in it. Ten महामूल carry ओज and pulsate throughout (च. सू. ३०/८). Injury causes fainting, rupture causes death (च. सू. ३०/६). The pump analogy covers the ten dhamanis and the spread of रस; it does not cover चेतना, and the note says so.",
+          "explanation_hi": "हृदय को महत् और अर्थ कहा जाता है और वह पर ओज तथा चेतना का स्थान है (च. सू. ३०/७–८); षडङ्ग शरीर, इन्द्रियाँ, मन आदि सब उसी पर आश्रित हैं, और दश महामूल ओजोवह होकर शरीर में स्पन्दित होते हैं। आघात से मूर्च्छा और विदारण से मृत्यु होती है (च. सू. ३०/६)। पम्प की उपमा केवल रस-संवहन तक है, चेतना तक नहीं।"
         }
       ]
     },
@@ -758,32 +794,44 @@
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "Conducting system of the heart"
+          "prompt_hi": "Write short notes on the conducting system of the heart, giving the intrinsic rate of each pacemaker, the conduction velocity of the Purkinje fibres, and the purpose of the AV nodal delay.",
+          "answer_points": "SA node 70–80/min, AV node 40–60/min, Purkinje 15–40/min. Pathway: SA → atrial muscle and internodal pathways → AV node → bundle of His → right and left bundle branches → Purkinje fibres at 1.5–4 m/s. The 0.1 s AV delay lets the atria empty before ventricular contraction and appears as the PR interval.",
+          "explanation_hi": "SA नोड ७०–८०, AV नोड ४०–६० और पुरकिंजे १५–४० प्रति मिनट; मार्ग SA नोड से अलिन्द, AV नोड, हिस बंडल, शाखाओं और पुरकिंजे तंतुओं (१.५–४ m/s) तक है। AV नोड का ०.१ सेकंड विलम्ब अलिन्दों को पहले खाली होने देता है और ECG में PR अन्तराल बनता है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "Frank-Starling law"
+          "prompt_hi": "State the Frank-Starling law, give its physiological basis, and name two clinical situations where it explains the patient's picture.",
+          "answer_points": "Within limits, greater end-diastolic stretch gives a stronger contraction, so the heart pumps what it receives — the basis is optimal actin-myosin overlap and calcium sensitivity with increasing sarcomere length. Clinical: a failing ventricle dilates and then cannot move the extra volume (Starling curve flattened); a rapidly infused fluid load raises output in a normal heart but floods a failing one, giving pulmonary oedema.",
+          "explanation_hi": "सीमा तक अन्तःकरण-अनुशिथिलन का अधिक तनाव अधिक प्रबल संकुचन देता है — हृदय जितना मिलता है उतना पम्प करता है। आधार सार्कोमियर लम्बाई के साथ ऐक्टिन-मायोसिन अतिव्यापन और कैल्शियम संवेदनशीलता है। असफल निलय में वक्र चपटा हो जाता है, इसलिए द्रव-भार फुफ्फुसीय शोथ देता है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w06",
           "kind": "saq",
-          "prompt_hi": "Baroreceptor reflex"
+          "prompt_hi": "Write a short note on the baroreceptor reflex — receptor, afferent nerve, centre, efferent limbs, and the reason it cannot hold long-term pressure.",
+          "answer_points": "Receptors: stretch-sensitive baroreceptors in the carotid sinus and aortic arch. Afferents: glossopharyngeal (IX) from the carotid sinus, vagus (X) from the aortic arch. Centre: vasomotor centre in the medulla. Efferents: vagal outflow up and sympathetic outflow down when pressure rises. It adapts within days, so it cannot set the long-term level — the kidney does.",
+          "explanation_hi": "ग्राही कारोटिड साइनस और महाधमनी चाप में तनाव-संवेदी होते हैं; अभिवाही नवम और दशम तंत्रिका से मेडुला के वाहिका-गति केंद्र तक जाते हैं, और दबाव बढ़ने पर वेगस बढ़ता तथा सहानुभूति घटती है। यह प्रतिवर्त कुछ दिनों में अनुकूलित हो जाता है, इसलिए दीर्घकालिक स्तर वृक्क तय करता है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w07",
           "kind": "saq",
-          "prompt_hi": "दश महामूल धमनी"
+          "prompt_hi": "दश महामूल धमनी — explain the term, its root, what it carries, and how it differs from सुश्रुत's count of vessels. Give citations.",
+          "answer_points": "चरक's दश महामूल arise from हृदय as महामूल and carry ओज, pulsating throughout the body — च. सू. ३०/३, ३०/८. रसवह स्रोतस्'s मूल is हृदय with दश धमनियाँ — च. वि. ५/७. सुश्रुत instead counts २४ धमनियाँ carrying रस — १० up, १० down, ४ transverse (सु. सू. १४/३). Two schools, two counts; do not merge them.",
+          "explanation_hi": "चरक के दश महामूल हृदय से निकलकर ओज ले जाते हैं और शरीर में स्पन्दित होते हैं (च. सू. ३०/३, ८); रसवह स्रोतसों का मूल हृदय तथा दश धमनियाँ हैं (च. वि. ५/७)। सुश्रुत रस के लिए चौबीस धमनियाँ गिनते हैं — दस ऊपर, दस नीचे, चार तिरछी (सु. सू. १४/३); दोनों गणनाएँ अलग-अलग हैं और मिलाई नहीं जानी चाहिए।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w08",
           "kind": "saq",
-          "prompt_hi": "रसवह स्रोतस्"
+          "prompt_hi": "रसवह स्रोतस् — give the root with its citation, the route रस takes, and the classical picture of its क्षय.",
+          "answer_points": "मूल हृदय + दश धमनियाँ, च. वि. ५/७; सुश्रुत's रस enters २४ धमनियाँ from हृदय and nourishes, grows, holds and sustains the body daily (सु. सू. १४/३). Movement is by व्यान through विक्षेप, at once, everywhere, without break (च. चि. १५/३६), compared to sound, flame and water (सु. सू. १४/१६). क्षय picture from च. सू. १७/६४: restlessness, intolerance of loud sound, cardiac throb and ache, tiring on slight exertion; सुश्रुत adds tremor, emptiness and thirst.",
+          "explanation_hi": "रसवह स्रोतसों का मूल हृदय और दश धमनियाँ हैं (च. वि. ५/७); रस हृदय से चौबीस धमनियों में जाकर शरीर को प्रतिदिन तृप्त, पुष्ट और धारण करता है (सु. सू. १४/३)। गति व्यान के विक्षेप से एक साथ, सब ओर, निरन्तर होती है (च. चि. १५/३६), जिसकी उपमा शब्द, ज्वाला और जल-प्रवाह है (सु. सू. १४/१६)। क्षय में बेचैनी, शब्द-असहन, हृदय-ताम्यति और अल्प परिश्रम में थकान होती है (च. सू. १७/६४)।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w09",
           "kind": "saq",
-          "prompt_hi": "व्यान वायु and रस विक्षेप"
+          "prompt_hi": "व्यान वायु and रस विक्षेप — quote the operative line, give the meaning of विक्षेप, and state what the analogy of सु. सू. १४/१६ adds.",
+          "answer_points": "Operative line: व्यानेन रसधातुर्हि विक्षेपोचितकर्मणा, युगपत् सर्वतोऽजस्रं देहे विक्षिप्यते सदा — च. चि. १५/३६. विक्षेप is throwing and propelling; the four adverbs युगपत्, सर्वतः, अजस्रम्, सदा say at once, everywhere, without break, always. सु. सू. १४/१६ compares the movement to शब्द, अर्चि and जल सन्तान — sound, flame and water — which textbooks read as spread in all directions, upward and downward. Label it a teaching analogy.",
+          "explanation_hi": "च. चि. १५/३६ की कार्य-पंक्ति यह है कि विक्षेपोचित कर्म वाली व्यान वायु रस धातु को युगपत्, सर्वतः, अजस्रम् और सदा शरीर में फैलाती है; विक्षेप का अर्थ है फेंकना और आगे बढ़ाना। सु. सू. १४/१६ रस की गति की उपमा शब्द, ज्वाला और जल-प्रवाह से देता है, जिसे पाठ्यपुस्तकें सब दिशाओं में प्रसार के रूप में पढ़ती हैं — यह शैक्षणिक उपमा है।"
         }
       ]
     },
@@ -793,37 +841,51 @@
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w10",
           "kind": "viva",
-          "prompt_hi": "Normal PR interval?"
+          "prompt_hi": "What is the normal PR interval, what does it represent, and what does a prolonged PR interval suggest?",
+          "answer_points": "0.12 to 0.20 second; it represents conduction from SA node through the AV node and bundle of His. Prolongation beyond 0.20 s means first-degree AV block — delayed AV conduction, not a ventricular problem.",
+          "explanation_hi": "PR अन्तराल ०.१२–०.२० सेकंड है और SA नोड से AV नोड तथा हिस बंडल तक के चालन को दर्शाता है; ०.२० सेकंड से अधिक होना प्रथम श्रेणी AV ब्लॉक है, अर्थात् AV चालन में विलम्ब।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w11",
           "kind": "viva",
-          "prompt_hi": "What causes the first heart sound?"
+          "prompt_hi": "What causes the first heart sound, and where in the cycle does it fall?",
+          "answer_points": "S1 is produced by closure of the AV valves — mitral and tricuspid — at the start of isovolumetric contraction. S2, by contrast, is semilunar closure at the start of isovolumetric relaxation.",
+          "explanation_hi": "S1 ध्वनि AV वाल्वों (मिट्रल और ट्राइकस्पिड) के बंद होने से समआयतनिक संकुचन के आरम्भ में बनती है; S2 अर्धचन्द्र वाल्वों के बंद होने से समआयतनिक शिथिलन के आरम्भ में बनती है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w12",
           "kind": "viva",
-          "prompt_hi": "Why can cardiac muscle not be tetanised?"
+          "prompt_hi": "Why can cardiac muscle not be tetanised, and what does that protect?",
+          "answer_points": "Its refractory period, about 0.25 to 0.30 s in the ventricle, is almost as long as systole, so a second stimulus cannot excite the muscle during its own contraction. That protects ventricular filling and coronary perfusion.",
+          "explanation_hi": "निलय का अनुत्क्रमण काल लगभग ०.२५–०.३० सेकंड, संकुचन के लगभग बराबर लम्बा है, इसलिए संकुचन के दौरान दूसरा आवेग उत्तेजित नहीं कर सकता; इससे निलय का भराव और कोरोनरी प्रवाह सुरक्षित रहते हैं।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w13",
           "kind": "viva",
-          "prompt_hi": "What is the pacemaker of the heart?"
+          "prompt_hi": "What is the pacemaker of the heart, where does it lie, and what happens if it fails?",
+          "answer_points": "The SA node, in the right atrium near the opening of the superior vena cava, 70 to 80 per minute. If it fails, the AV node takes over at 40 to 60 per minute, and if that fails too, the Purkinje system at 15 to 40 — slower escape rhythms.",
+          "explanation_hi": "हृदय का गति-नियंत्रक SA नोड है, जो दायें अलिन्द में ऊपरी महाशिरा के निकट ७०–८० प्रति मिनट की दर देता है; उसके असफल होने पर AV नोड ४०–६० और फिर पुरकिंजे तंत्र १५–४० प्रति मिनट की एस्केप दर देता है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w14",
           "kind": "viva",
-          "prompt_hi": "मूल of रसवह स्रोतस्?"
+          "prompt_hi": "What is the मूल of रसवह स्रोतस्, and how does that differ from the मूल of रक्तवह स्रोतस्?",
+          "answer_points": "रसवह: हृदय and the दश धमनियाँ — च. वि. ५/७. रक्तवह: यकृत् and प्लीहा — च. वि. ५/७ as well, a different स्रोतस् in the same chapter. Keep the two roots apart.",
+          "explanation_hi": "रसवह स्रोतसों का मूल हृदय और दश धमनियाँ हैं, जबकि रक्तवह स्रोतसों का मूल यकृत् और प्लीहा है — दोनों च. वि. ५/७ में हैं किन्तु भिन्न स्रोतसों के हैं।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w15",
           "kind": "viva",
-          "prompt_hi": "Into how many धमनी does रस enter from हृदय according to सुश्रुत?"
+          "prompt_hi": "Into how many धमनी does रस enter from हृदय according to सुश्रुत, and how are they distributed?",
+          "answer_points": "Twenty-four: ten upward, ten downward and four transverse — सु. सू. १४/३. This is सुश्रुत's count for रस and is not चरक's दश महामूल.",
+          "explanation_hi": "सुश्रुत के अनुसार रस हृदय से चौबीस धमनियों में प्रवेश करता है — दस ऊर्ध्वगामी, दस अधोगामी और चार तिर्यग्गामी (सु. सू. १४/३); यह चरक की दश महामूल गणना से भिन्न है।"
         },
         {
           "question_id": "ks.cardiovascular-physiology-hridaya-rasa-samvahana.set-1.w16",
           "kind": "viva",
-          "prompt_hi": "धमनी, सिरा, स्रोतस् — derive each name."
+          "prompt_hi": "धमनी, सिरा, स्रोतस् — derive each name from its root and state the function each name encodes.",
+          "answer_points": "ध्मानात् धमन्यः — from pulsation; सरणात् सिराः — from flowing movement; स्रवणात् स्रोतांसि — from oozing flow. च. सू. ३०/१२. The names encode function, not wall structure.",
+          "explanation_hi": "ध्मान से धमनी, सरण से सिरा और स्रवण से स्रोतस् — च. सू. ३०/१२; अर्थात् नाम स्पन्दन, प्रवाह और स्रवण के कार्य से बनते हैं, भित्ति की रचना से नहीं।"
         }
       ]
     }

@@ -12,29 +12,29 @@
   "questions": [
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q01",
-      "prompt_hi": "Most of the filtered sodium and water is reabsorbed in the",
+      "prompt_hi": "वयस्क में GFR लगभग कितना होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Collecting duct"
+          "text_hi": "२५ mL प्रति मिनट"
         },
         {
           "option_id": "b",
-          "text_hi": "Distal convoluted tubule"
+          "text_hi": "७५ mL प्रति मिनट"
         },
         {
           "option_id": "c",
-          "text_hi": "Thin descending limb of the loop only"
+          "text_hi": "१२५ mL प्रति मिनट"
         },
         {
           "option_id": "d",
-          "text_hi": "Proximal convoluted tubule"
+          "text_hi": "२५० mL प्रति मिनट"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
-      "explanation_hi": "About 65% in the PCT.",
+      "explanation_hi": "GFR लगभग १२५ mL प्रति मिनट अर्थात् प्रतिदिन लगभग १८० लीटर छनता है, जिसमें से लगभग ९९ प्रतिशत पुनःशोषित हो जाता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -42,29 +42,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q02",
-      "prompt_hi": "चरक के अनुसार मूत्रवह स्रोतस् का मूल",
+      "prompt_hi": "शुद्ध छानन-दाब (net filtration pressure) लगभग कितना होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बस्ति और वङ्क्षण"
+          "text_hi": "लगभग २ mmHg"
         },
         {
           "option_id": "b",
-          "text_hi": "बस्ति और मेढ्र"
+          "text_hi": "लगभग १० mmHg"
         },
         {
           "option_id": "c",
-          "text_hi": "पक्वाशय और स्थूलगुद"
+          "text_hi": "लगभग ३२ mmHg"
         },
         {
           "option_id": "d",
-          "text_hi": "मेद और लोमकूप"
+          "text_hi": "लगभग ६० mmHg"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "मूत्रवहानां स्रोतसां बस्तिर्मूलं वङ्क्षणौ च — च. वि. ५/८।",
+      "explanation_hi": "ग्लोमेरुलर दाब लगभग ६० mmHg बाहर तथा बोमैन कैप्सूल का १८ mmHg और ऑन्कोटिक ३२ mmHg विरुद्ध होते हैं, इसलिए शुद्ध दाब लगभग १० mmHg रहता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -72,29 +72,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q03",
-      "prompt_hi": "Normal glomerular filtration rate",
+      "prompt_hi": "ग्लूकोज़ का वृक्कीय देहली-मान (renal threshold) कितना है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "≈ 650 mL/min"
+          "text_hi": "८० से १०० mg/dL"
         },
         {
           "option_id": "b",
-          "text_hi": "≈ 1200 mL/min"
+          "text_hi": "१२० से १५० mg/dL"
         },
         {
           "option_id": "c",
-          "text_hi": "≈ 125 mL/min"
+          "text_hi": "१८० से २०० mg/dL"
         },
         {
           "option_id": "d",
-          "text_hi": "≈ 25 mL/min"
+          "text_hi": "३०० से ३५० mg/dL"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "≈ 125 mL/min — ≈ 180 L/day",
+      "explanation_hi": "प्लाज़्मा में ग्लूकोज़ १८०–२०० mg/dL से अधिक होने पर वह मूत्र में दिखने लगता है, और उसका Tm लगभग ३७५ mg प्रति मिनट है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -102,29 +102,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q04",
-      "prompt_hi": "सुश्रुत के अनुसार मूत्रवह नाडियाँ बस्ति को कैसे भरती हैं?",
+      "prompt_hi": "समीपस्थ कुंडलित नलिका छनित सोडियम का लगभग कितना भाग पुनःशोषित करती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "घृतमिव अग्नौ"
+          "text_hi": "लगभग २५ प्रतिशत"
         },
         {
           "option_id": "b",
-          "text_hi": "सरितः सागरं यथा"
+          "text_hi": "लगभग ४५ प्रतिशत"
         },
         {
           "option_id": "c",
-          "text_hi": "मधुकर इव"
+          "text_hi": "लगभग ६५ प्रतिशत"
         },
         {
           "option_id": "d",
-          "text_hi": "वनदावो वनं यथा"
+          "text_hi": "लगभग ९० प्रतिशत"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
-      "explanation_hi": "सरितः सागरं यथा — तर्पयन्ति सदा मूत्रं सरितः सागरं यथा — सु. नि. ३/२१",
+      "explanation_hi": "समीपस्थ नलिका लगभग ६५ प्रतिशत सोडियम, जल, पोटैशियम और क्लोराइड तथा समस्त ग्लूकोज़ और अमीनो अम्ल पुनःशोषित करती है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -132,29 +132,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q05",
-      "prompt_hi": "चरक के अनुसार स्वेदवह स्रोतस् का मूल",
+      "prompt_hi": "हेनले-पाश का मोटा आरोही भाग क्या पम्प करता है और किसके लिए अभेद्य है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पक्वाशय और स्थूलगुद"
+          "text_hi": "Na⁺-K⁺-2Cl⁻ पम्प; जल के लिए अभेद्य"
         },
         {
           "option_id": "b",
-          "text_hi": "वृक्क और वपावहन"
+          "text_hi": "केवल जल; सोडियम के लिए अभेद्य"
         },
         {
           "option_id": "c",
-          "text_hi": "बस्ति और वङ्क्षण"
+          "text_hi": "केवल ग्लूकोज़; यूरिया के लिए अभेद्य"
         },
         {
           "option_id": "d",
-          "text_hi": "मेद और लोमकूप"
+          "text_hi": "कैल्शियम; पोटैशियम के लिए अभेद्य"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "मेद और लोमकूप — स्वेदवहानां स्रोतसां मेदो मूलं लोमकूपाश्च — च. वि. ५/८",
+      "explanation_hi": "मोटा आरोही भाग Na⁺-K⁺-2Cl⁻ सहपरिवहन से सोडियम निकालता है और जल के लिए अभेद्य रहता है, जिससे मज्जा में उच्च परासरणता बनती है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -162,29 +162,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q06",
-      "prompt_hi": "बस्ति — Where it is used क्या है?",
+      "prompt_hi": "संग्राही नलिका पर ADH क्या करता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. नि. ३/२०"
+          "text_hi": "एक्वापोरिन-2 लगाकर जल पुनःशोषण बढ़ाता है"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/८; सु. नि. ३/२१"
+          "text_hi": "सोडियम पुनःशोषण बढ़ाकर रक्त-आयतन भरता है"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. नि. ३/२१"
+          "text_hi": "पोटैशियम पुनःशोषण बढ़ाता है"
         },
         {
           "option_id": "d",
-          "text_hi": "urinary bladder; a प्राणायतन"
+          "text_hi": "ग्लूकोज़ पुनःशोषण बढ़ाता है"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "बस्ति का Where it is used: सु. नि. ३/२० (note section 3).",
+      "explanation_hi": "ADH संग्राही नलिका की झिल्ली में एक्वापोरिन-2 जल-वाहिकाएँ लगाकर जल पुनःशोषण बढ़ाता है और मूत्र सांद्र करता है; एल्डोस्टेरॉन सोडियम का कार्य करता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -192,29 +192,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q07",
-      "prompt_hi": "DCT — Main work क्या है?",
+      "prompt_hi": "इनुलिन क्लीयरेंस किसका माप है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "waste product that also supports the body in normal measure"
+          "text_hi": "वृक्क प्लाज़्मा प्रवाह"
         },
         {
           "option_id": "b",
-          "text_hi": "aldosterone → Na⁺ reabsorption, K⁺ and H⁺ secretion; ADH → aquaporin-2 → water reabsorption"
+          "text_hi": "GFR"
         },
         {
           "option_id": "c",
-          "text_hi": "Na⁺-Cl⁻ reabsorption (thiazide target), Ca²⁺ reabsorption (PTH)"
+          "text_hi": "अधिकतम नलिका स्राव"
         },
         {
           "option_id": "d",
-          "text_hi": "removal of excess moisture — कर्म of मूत्र"
+          "text_hi": "मूत्र की सांद्रता"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "DCT का Main work: Na⁺-Cl⁻ reabsorption (thiazide target), Ca²⁺ reabsorption (PTH) (note section 4).",
+      "explanation_hi": "इनुलिन स्वतंत्र रूप से छनता है और न पुनःशोषित होता है न स्रावित, इसलिए उसका क्लीयरेंस ठीक GFR के बराबर होता है; PAH क्लीयरेंस प्रभावी वृक्क प्लाज़्मा प्रवाह का माप है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -222,29 +222,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q08",
-      "prompt_hi": "मूत्र — क्षय (सु. सू. १५) क्या है?",
+      "prompt_hi": "मूत्र का सामान्य विशिष्ट गुरुत्व कितना होता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. नि. ३/२०"
+          "text_hi": "१.००० से १.००२"
         },
         {
           "option_id": "b",
-          "text_hi": "बस्तितोद, अल्पमूत्रता"
+          "text_hi": "१.००३ से १.०३०"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. नि. ३/२१"
+          "text_hi": "१.०४० से १.०६०"
         },
         {
           "option_id": "d",
-          "text_hi": "स्तब्ध रोमकूप, त्वक्शोष, स्पर्शवैगुण्य, स्वेदनाश"
+          "text_hi": "१.०६५ से १.०८०"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "मूत्र का क्षय (सु. सू. १५): बस्तितोद, अल्पमूत्रता (note section 5).",
+      "explanation_hi": "सामान्य मूत्र का विशिष्ट गुरुत्व १.००३–१.०३० और pH लगभग ६ (परास ४.५–८) होता है; रंग यूरोक्रोम से पीला रहता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -252,29 +252,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q09",
-      "prompt_hi": "स्वेदवह स्रोतस् — Where it is used क्या है?",
+      "prompt_hi": "ओलिग्यूरिया की परिभाषा क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "दिन में ४०० mL से कम मूत्र"
         },
         {
           "option_id": "b",
-          "text_hi": "sweat channels; मूल मेद and लोमकूप"
+          "text_hi": "दिन में १०० mL से कम मूत्र"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. नि. ३/२१"
+          "text_hi": "दिन में ३ लीटर से अधिक मूत्र"
         },
         {
           "option_id": "d",
-          "text_hi": "च. वि. ५/८"
+          "text_hi": "रात में बार-बार मूत्र"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "स्वेदवह स्रोतस् का Where it is used: च. वि. ५/८ (note section 3).",
+      "explanation_hi": "ओलिग्यूरिया ४०० mL प्रतिदिन से कम है, एन्यूरिया १०० mL से कम और पॉलीयूरिया ३ लीटर से अधिक; सामान्य मात्रा १–१.५ लीटर है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -282,29 +282,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q10",
-      "prompt_hi": "Collecting duct — Main work क्या है?",
+      "prompt_hi": "मूत्र-त्याग का मुख्य प्रतिवर्त किस स्तर से चलता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "aldosterone → Na⁺ reabsorption, K⁺ and H⁺ secretion; ADH → aquaporin-2 → water reabsorption"
+          "text_hi": "वक्षीय T6–T10"
         },
         {
           "option_id": "b",
-          "text_hi": "removal of excess moisture — कर्म of मूत्र"
+          "text_hi": "कटि L1–L2"
         },
         {
           "option_id": "c",
-          "text_hi": "urine-carrying channels; मूल बस्ति and वङ्क्षण (चरक)"
+          "text_hi": "त्रिकीय S2–S4"
         },
         {
           "option_id": "d",
-          "text_hi": "urine"
+          "text_hi": "कपाल तंत्रिका X"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
-      "explanation_hi": "Collecting duct का Main work: aldosterone → Na⁺ reabsorption, K⁺ and H⁺ secretion; ADH → aquaporin-2 → water reabsorption (note section 4).",
+      "explanation_hi": "मूत्र-त्याग त्रिकीय S2–S4 का प्रतिवर्त है; परानुकंपी श्रोणि-तंतु डिट्रूसर सिकोड़ते हैं और पुडेंडल तंत्रिका बाहरी ऐच्छिक स्फिंक्टर शिथिल करती है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -312,29 +312,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q11",
-      "prompt_hi": "स्वेद — क्षय (सु. सू. १५) क्या है?",
+      "prompt_hi": "त्रिकीय क्षति से कैसा मूत्राशय बनता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बस्तितोद, अल्पमूत्रता"
+          "text_hi": "स्वचालित प्रतिवर्त मूत्राशय"
         },
         {
           "option_id": "b",
-          "text_hi": "हृदय-पार्श्व पीडा, सशब्द वायु का ऊर्ध्वगमन, कुक्षि में संचरण"
+          "text_hi": "अकुंचनशील अतिप्रवाही मूत्राशय"
         },
         {
           "option_id": "c",
-          "text_hi": "स्तब्ध रोमकूप, त्वक्शोष, स्पर्शवैगुण्य, स्वेदनाश"
+          "text_hi": "पूर्णतः सामान्य मूत्राशय"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. नि. ३/२१"
+          "text_hi": "केवल रात्रि में सिकुड़ने वाला मूत्राशय"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "स्वेद का क्षय (सु. सू. १५): स्तब्ध रोमकूप, त्वक्शोष, स्पर्शवैगुण्य, स्वेदनाश (note section 5).",
+      "explanation_hi": "त्रिकीय या अभिवाही क्षति से संवेदन और प्रतिवर्त दोनों टूटते हैं, इसलिए मूत्राशय भरकर अतिप्रवाही (atonic overflow) हो जाता है; त्रिक से ऊपर की क्षति में स्वचालित प्रतिवर्त मूत्राशय बनता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -342,29 +342,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q12",
-      "prompt_hi": "किट्ट — Where it is used क्या है?",
+      "prompt_hi": "पहली बार मूत्र-त्याग की इच्छा लगभग कितनी मात्रा पर होती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "लगभग ५० mL"
         },
         {
           "option_id": "b",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "लगभग १५० mL"
         },
         {
           "option_id": "c",
-          "text_hi": "waste fraction of digestion"
+          "text_hi": "लगभग ५०० mL"
         },
         {
           "option_id": "d",
-          "text_hi": "सु. नि. ३/२०"
+          "text_hi": "लगभग ८०० mL"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "किट्ट का Where it is used: च. चि. १५/१८ (note section 3).",
+      "explanation_hi": "पहली इच्छा लगभग १५० mL पर और स्पष्ट पूर्णता ३००–४०० mL पर होती है, क्योंकि डिट्रूसर की प्लास्टिसिटी से भरने पर दाब बहुत नहीं बढ़ता।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -372,29 +372,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q13",
-      "prompt_hi": "पुरीष — क्षय (सु. सू. १५) क्या है?",
+      "prompt_hi": "सुश्रुत के अनुसार पुरीष का कर्म क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बस्तितोद, अल्पमूत्रता"
+          "text_hi": "उपस्तम्भ और वाय्वग्निधारण"
         },
         {
           "option_id": "b",
-          "text_hi": "स्तब्ध रोमकूप, त्वक्शोष, स्पर्शवैगुण्य, स्वेदनाश"
+          "text_hi": "बस्तिपूरण और विक्लेदन"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "क्लेद और त्वक्सौकुमार्य"
         },
         {
           "option_id": "d",
-          "text_hi": "हृदय-पार्श्व पीडा, सशब्द वायु का ऊर्ध्वगमन, कुक्षि में संचरण"
+          "text_hi": "धारण और पोषण"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "पुरीष का क्षय (सु. सू. १५): हृदय-पार्श्व पीडा, सशब्द वायु का ऊर्ध्वगमन, कुक्षि में संचरण (note section 5).",
+      "explanation_hi": "सु. सू. १५ में पुरीष उपस्तम्भ तथा वायु और अग्नि का धारक है, मूत्र बस्ति भरकर अतिरिक्त क्लेद निकालता है और स्वेद त्वचा की नमी-कोमलता बनाए रखता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -402,29 +402,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q14",
-      "prompt_hi": "स्वेद — Where it is used क्या है?",
+      "prompt_hi": "स्वेद किस धातु का मल है और उसका स्रोतस् मूल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "रस का मल, मूल हृदय"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/८; सु. नि. ३/२१"
+          "text_hi": "मेद का मल, मूल मेद और लोमकूप"
         },
         {
           "option_id": "c",
-          "text_hi": "sweat — मल of मेद"
+          "text_hi": "मांस का मल, मूल स्नायु"
         },
         {
           "option_id": "d",
-          "text_hi": "च. वि. ५/८"
+          "text_hi": "मज्जा का मल, मूल अस्थि"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "स्वेद का Where it is used: च. चि. १५/१८ (note section 3).",
+      "explanation_hi": "स्वेद मेद का मल है (च. चि. १५/१८) और स्वेदवह स्रोतसों का मूल मेद तथा लोमकूप है (च. वि. ५/८), इसीलिए स्थूल व्यक्ति अधिक स्वेद करता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -432,29 +432,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q15",
-      "prompt_hi": "मूत्र — वृद्धि (सु. सू. १५) क्या है?",
+      "prompt_hi": "चरक के अनुसार मूत्रवह स्रोतसों का मूल क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "waste product that also supports the body in normal measure"
+          "text_hi": "बस्ति और वंक्षण"
         },
         {
           "option_id": "b",
-          "text_hi": "urine"
+          "text_hi": "यकृत् और प्लीहा"
         },
         {
           "option_id": "c",
-          "text_hi": "मूत्रवृद्धि, मुहुर्मुहुः प्रवृत्ति, बस्तितोद, आध्मान"
+          "text_hi": "वृक्क और हृदय"
         },
         {
           "option_id": "d",
-          "text_hi": "urinary bladder; a प्राणायतन"
+          "text_hi": "पक्वाशय और गुद"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "मूत्र का वृद्धि (सु. सू. १५): मूत्रवृद्धि, मुहुर्मुहुः प्रवृत्ति, बस्तितोद, आध्मान (note section 5).",
+      "explanation_hi": "च. वि. ५/८ में मूत्रवह का मूल बस्ति और वंक्षण है, जबकि सुश्रुत बस्ति और शेफ बताते हैं; पक्वाशय और गुद पुरीषवह के मूल हैं।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -462,29 +462,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q16",
-      "prompt_hi": "मूत्र — Where it is used क्या है?",
+      "prompt_hi": "चरक के अनुसार पुरीष और मूत्र का अञ्जलि प्रमाण क्रमशः कितना है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "सात और चार"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. नि. ३/२१"
+          "text_hi": "चार और सात"
         },
         {
           "option_id": "c",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "दो और तीन"
         },
         {
           "option_id": "d",
-          "text_hi": "च. वि. ५/८"
+          "text_hi": "पाँच और पाँच"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "मूत्र का Where it is used: सु. नि. ३/२१ (note section 3).",
+      "explanation_hi": "च. शा. ७/१५ में पुरीष सात अञ्जलि और मूत्र चार अञ्जलि है; स्वेद दश अञ्जलि उदक के भीतर गिना जाता है जो लोमकूपों से ऊष्मा के साथ निकलता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -492,29 +492,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q17",
-      "prompt_hi": "स्वेद — वृद्धि (सु. सू. १५) क्या है?",
+      "prompt_hi": "मूत्र-क्षय का लक्षण क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "urinary bladder; a प्राणायतन"
+          "text_hi": "बस्ति में तोद के साथ अल्प मूत्र"
         },
         {
           "option_id": "b",
-          "text_hi": "मूत्रवृद्धि, मुहुर्मुहुः प्रवृत्ति, बस्तितोद, आध्मान"
+          "text_hi": "बस्ति में तोद के साथ अत्यधिक मूत्र"
         },
         {
           "option_id": "c",
-          "text_hi": "आटोप, कुक्षिशूल"
+          "text_hi": "त्वचा की दुर्गन्ध और कंडू"
         },
         {
           "option_id": "d",
-          "text_hi": "त्वचा का दौर्गन्ध्य, कण्डू"
+          "text_hi": "पेट का फूलना और शूल"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "स्वेद का वृद्धि (सु. सू. १५): त्वचा का दौर्गन्ध्य, कण्डू (note section 5).",
+      "explanation_hi": "सु. सू. १५ में मूत्र-क्षय में बस्ति-तोद के साथ अल्प मूत्र और वृद्धि में अधिक मूत्र, बार-बार प्रवाह तथा बस्ति-तोद और फूलना बताया गया है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -522,29 +522,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q18",
-      "prompt_hi": "विक्लेदन / क्लेदवाहन — Where it is used क्या है?",
+      "prompt_hi": "स्वेद-क्षय के लक्षण क्या हैं?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "दुर्गन्धयुक्त त्वचा और कंडू"
         },
         {
           "option_id": "b",
-          "text_hi": "च. वि. ५/८"
+          "text_hi": "कठोर लोमकूप, रूक्ष त्वचा और स्वेद का अभाव"
         },
         {
           "option_id": "c",
-          "text_hi": "च. वि. ५/८; सु. नि. ३/२१"
+          "text_hi": "बस्ति का फूलना"
         },
         {
           "option_id": "d",
-          "text_hi": "removal of excess moisture — कर्म of मूत्र"
+          "text_hi": "पेट में वायु का ऊपर चढ़ना"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "विक्लेदन / क्लेदवाहन का Where it is used: सु. सू. १५ (note section 3).",
+      "explanation_hi": "स्वेद-क्षय में लोमकूप कठोर, त्वचा रूक्ष, स्पर्श-विकार और स्वेद का अभाव होता है, जबकि स्वेद-वृद्धि में त्वचा की दुर्गन्ध और कंडू मिलती है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -552,29 +552,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q19",
-      "prompt_hi": "पुरीष — वृद्धि (सु. सू. १५) क्या है?",
+      "prompt_hi": "पुरीष-क्षय में क्या मिलता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "waste product that also supports the body in normal measure"
+          "text_hi": "हृदय और पार्श्व में पीड़ा तथा ऊपर चढ़ती वायु"
         },
         {
           "option_id": "b",
-          "text_hi": "urine"
+          "text_hi": "पेट का फूलना, शूल और मल का अवरोध"
         },
         {
           "option_id": "c",
-          "text_hi": "आटोप, कुक्षिशूल"
+          "text_hi": "अत्यधिक मल-प्रवृत्ति"
         },
         {
           "option_id": "d",
-          "text_hi": "मूत्रवृद्धि, मुहुर्मुहुः प्रवृत्ति, बस्तितोद, आध्मान"
+          "text_hi": "केवल कब्जियत"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
-      "explanation_hi": "पुरीष का वृद्धि (सु. सू. १५): आटोप, कुक्षिशूल (note section 5).",
+      "explanation_hi": "सु. सू. १५ में पुरीष-क्षय में हृदय-पार्श्व पीड़ा, ऊपर चढ़ती वायु और उदर में गति होती है, जबकि वृद्धि में पेट का फूलना और शूल मिलता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -582,29 +582,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q20",
-      "prompt_hi": "पुरीष — Where it is used क्या है?",
+      "prompt_hi": "जक्स्टाग्लोमेरुलर उपकरण में रेनिन कौन छोड़ता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. वि. ५/८; सु. नि. ३/२१"
+          "text_hi": "मैकुला डेंसा, जो NaCl का संवेदन करता है"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "जक्स्टाग्लोमेरुलर कोशिकाएँ"
         },
         {
           "option_id": "c",
-          "text_hi": "च. वि. ५/८"
+          "text_hi": "पॉडोसाइट"
         },
         {
           "option_id": "d",
-          "text_hi": "faeces; उपस्तम्भ (support)"
+          "text_hi": "मेसांजियल कोशिकाएँ"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "पुरीष का Where it is used: सु. सू. १५ (note section 3).",
+      "explanation_hi": "जक्स्टाग्लोमेरुलर कोशिकाएँ रेनिन छोड़ती हैं, जबकि मैकुला डेंसा दूरस्थ नलिका में NaCl का संवेदन करता है और ट्यूबुलोग्लोमेरुलर फीडबैक देता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -612,29 +612,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q21",
-      "prompt_hi": "मूत्रवह नाडी / स्रोतस् — Where it is used क्या है?",
+      "prompt_hi": "वृक्क का कौन-सा कार्य मूत्र-निर्माण से स्वतंत्र है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "च. वि. ५/८"
+          "text_hi": "एरिथ्रोपोएटिन का स्राव"
         },
         {
           "option_id": "b",
-          "text_hi": "सु. नि. ३/२०"
+          "text_hi": "यूरिया का उत्सर्जन"
         },
         {
           "option_id": "c",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "क्रिएटिनिन का उत्सर्जन"
         },
         {
           "option_id": "d",
-          "text_hi": "च. वि. ५/८; सु. नि. ३/२१"
+          "text_hi": "जल का संतुलन"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
-      "explanation_hi": "मूत्रवह नाडी / स्रोतस् का Where it is used: च. वि. ५/८; सु. नि. ३/२१ (note section 3).",
+      "explanation_hi": "वृक्क एरिथ्रोपोएटिन और रेनिन छोड़ता, १-α-हाइड्रॉक्सिलेज़ से विटामिन D सक्रिय करता, उपवास में ग्लूकोनियोजेनेसिस करता और अम्ल-क्षार संतुलन रखता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -642,29 +642,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q22",
-      "prompt_hi": "मल — Where it is used क्या है?",
+      "prompt_hi": "शुद्ध मूत्र में प्रोटीन की दैनिक मात्रा सामान्यतः कितनी मानी जाती है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सु. सू. १५"
+          "text_hi": "१५० mg से कम"
         },
         {
           "option_id": "b",
-          "text_hi": "च. चि. १५/१८"
+          "text_hi": "५०० mg से कम"
         },
         {
           "option_id": "c",
-          "text_hi": "waste product that also supports the body in normal measure"
+          "text_hi": "१ ग्राम से कम"
         },
         {
           "option_id": "d",
-          "text_hi": "च. वि. ५/८; सु. नि. ३/२१"
+          "text_hi": "२ ग्राम से कम"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "मल का Where it is used: सु. सू. १५ (note section 3).",
+      "explanation_hi": "सामान्य मूत्र में प्रोटीन १५० mg प्रतिदिन से कम होता है और ग्लूकोज़, रक्त तथा कीटोन सामान्यतः नहीं मिलते।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -672,29 +672,29 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q23",
-      "prompt_hi": "बस्ति — Meaning क्या है?",
+      "prompt_hi": "वृक्क का स्वनियंत्रण किस दाब-परास में GFR स्थिर रखता है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "urine-carrying channels; मूल बस्ति and वङ्क्षण (चरक)"
+          "text_hi": "MAP ६० से १०० mmHg"
         },
         {
           "option_id": "b",
-          "text_hi": "sweat channels; मूल मेद and लोमकूप"
+          "text_hi": "MAP ८० से १८० mmHg"
         },
         {
           "option_id": "c",
-          "text_hi": "urinary bladder; a प्राणायतन"
+          "text_hi": "MAP २०० से २५० mmHg"
         },
         {
           "option_id": "d",
-          "text_hi": "urine"
+          "text_hi": "MAP ३० से ५० mmHg"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
-      "explanation_hi": "बस्ति का Meaning: urinary bladder; a प्राणायतन (note section 3).",
+      "explanation_hi": "मायोजेनिक प्रतिक्रिया और मैकुला डेंसा के ट्यूबुलोग्लोमेरुलर फीडबैक से GFR लगभग ८०–१८० mmHg के मध्य दाब पर स्थिर रहता है।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -702,29 +702,59 @@
     },
     {
       "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q24",
-      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note section 3: Key Sanskrit terms)",
+      "prompt_hi": "दूरस्थ कुंडलित नलिका पर PTH का मुख्य प्रभाव क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "किट्ट — waste fraction of digestion"
+          "text_hi": "कैल्शियम का पुनःशोषण बढ़ाना"
         },
         {
           "option_id": "b",
-          "text_hi": "बस्ति — waste fraction of digestion"
+          "text_hi": "सोडियम का स्राव बढ़ाना"
         },
         {
           "option_id": "c",
-          "text_hi": "स्वेद — sweat — मल of मेद"
+          "text_hi": "ग्लूकोज़ का पुनःशोषण बढ़ाना"
         },
         {
           "option_id": "d",
-          "text_hi": "मूत्रवह नाडी / स्रोतस् — urine-carrying channels; मूल बस्ति and वङ्क्षण (चरक)"
+          "text_hi": "यूरिया का पुनःशोषण बढ़ाना"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
-      "explanation_hi": "बस्ति का Meaning: urinary bladder; a प्राणायतन है, waste fraction of digestion नहीं (note section 3).",
+      "explanation_hi": "दूरस्थ नलिका में Na⁺-Cl⁻ पुनःशोषण (थाइज़ाइड का लक्ष्य) और PTH के अधीन कैल्शियम पुनःशोषण होता है।",
+      "refs": [
+        "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.q25",
+      "prompt_hi": "हेनले-पाश और वासा रेक्टा मिलकर कितनी मज्जा-परासरणता बनाते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "लगभग ३०० mOsm/L तक"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "लगभग ६०० mOsm/L तक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "लगभग १२०० mOsm/L तक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "लगभग ३००० mOsm/L तक"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "विपरीत-धारा गुणक, वासा रेक्टा का विपरीत-धारा विनिमयक और यूरिया का पुनर्चक्रण मिलकर लगभग १२०० mOsm/L तक की मज्जा-प्रवणता बनाते हैं।",
       "refs": [
         "note.kriya-sharir.23-physiology-of-excretion-mutra-sveda-purisha"
       ],
@@ -738,12 +768,23 @@
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w01",
           "kind": "laq",
-          "prompt_hi": "Describe the mechanism of urine formation. Add a note on renal clearance."
+          "prompt_hi": "Describe glomerular filtration — the three pressures, net filtration pressure, the filtration barrier and the autoregulation of GFR. Add why an NSAID can drop GFR in a volume-depleted patient.",
+          "answer_points": "Three forces: glomerular capillary 60 mmHg outward; Bowman's capsule 18 and oncotic 32 opposing; net ≈10 mmHg. Barrier: fenestrated endothelium, negatively charged basement membrane, podocyte slit diaphragms; size and charge hold albumin back. GFR 125 mL/min ≈180 L/day. Autoregulation between MAP 80 and 180 by myogenic response and tubuloglomerular feedback. NSAID removes the prostaglandin brake that protects afferent flow in volume depletion, so GFR falls.",
+          "explanation_hi": "छानने के तीन बल — ग्लोमेरुलर ६० mmHg बाहर, कैप्सूल १८ और ऑन्कोटिक ३२ विरुद्ध, शुद्ध लगभग १० mmHg। अवरोध में फ़ेनेस्ट्रेटेड एंडोथीलियम, ऋणात्मक आधार-झिल्ली और पॉडोसाइट दरारें हैं जो आकार और आवेश से एल्बुमिन रोकती हैं। स्वनियंत्रण MAP ८०–१८० के बीच मायोजेनिक प्रतिक्रिया और ट्यूबुलोग्लोमेरुलर फीडबैक से चलता है; आयतन-न्यून रोगी में NSAID प्रोस्टाग्लैंडिन का सुरक्षा-अवरोध हटा देता है, इसलिए GFR गिर जाता है।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w02",
           "kind": "laq",
-          "prompt_hi": "Describe the formation of मूत्र according to सुश्रुत and the कर्म, वृद्धि-क्षय of मूत्र, स्वेद and पुरीष; correlate with renal and skin excretion."
+          "prompt_hi": "Describe urine formation from filtration to voiding, naming the work of each nephron segment and the hormone acting on the collecting duct. Add the normal urine values and the definitions of oliguria, anuria and polyuria.",
+          "answer_points": "Proximal tubule 65 per cent of Na⁺ and water, all glucose and amino acids; thick ascending limb Na⁺-K⁺-2Cl⁻ and water-impermeable; distal Na⁺-Cl⁻ and Ca²⁺ under PTH; collecting duct aldosterone (Na⁺) and ADH (aquaporin-2). Glucose threshold 180–200 mg/dL, Tm 375 mg/min; medullary gradient to 1200 mOsm/L. Urine 1–1.5 L, SG 1.003–1.030, pH ≈6, protein <150 mg/day. Oliguria <400 mL, anuria <100 mL, polyuria >3 L.",
+          "explanation_hi": "समीपस्थ नलिका ६५ प्रतिशत सोडियम-जल तथा समस्त ग्लूकोज़ लेती है, मोटा आरोही Na⁺-K⁺-2Cl⁻ पम्प करता और जल के लिए अभेद्य रहता है, दूरस्थ नलिका Na⁺-Cl⁻ और PTH से कैल्शियम, और संग्राही नलिका पर एल्डोस्टेरॉन तथा ADH कार्य करते हैं। मूत्र १–१.५ लीटर, SG १.००३–१.०३०, pH ≈६; ओलिग्यूरिया ४०० mL से कम, एन्यूरिया १०० mL से कम, पॉलीयूरिया ३ लीटर से अधिक।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w03",
+          "kind": "laq",
+          "prompt_hi": "Describe micturition — filling, the reflex arc, the higher control and the two lesion patterns — and then describe मूत्र, स्वेद and पुरीष with their कर्म, स्रोतस् मूल and अञ्जलि प्रमाण.",
+          "answer_points": "Filling by detrusor plasticity; first desire ≈150 mL, fullness 300–400 mL; stretch → pelvic nerve → S2–S4; parasympathetic contracts detrusor and opens internal sphincter, pudendal relaxes external sphincter, sympathetic L1–L2 favours storage; pontine centre coordinates, cortex controls. Supra-sacral lesion → reflex bladder; sacral lesion → atonic overflow. Classical: पुरीष उपस्तम्भ and वाय्वग्निधारण, मूत्र बस्तिपूरण-विक्लेदन, स्वेद क्लेद-त्वक्सौकुमार्य (सु. सू. १५); मूल पक्वाशय-गुद, बस्ति-वंक्षण/शेफ, मेद-लोमकूप; अञ्जलि ७ and ४.",
+          "explanation_hi": "भराव डिट्रूसर की प्लास्टिसिटी से होता है; पहली इच्छा ≈१५० mL और पूर्णता ३००–४०० mL पर; संकेत श्रोणि तंत्रिका से S2–S4 तक जाते हैं, परानुकंपी डिट्रूसर सिकोड़ती और पुडेंडल बाहरी स्फिंक्टर शिथिल करती है। त्रिक से ऊपर की क्षति स्वचालित प्रतिवर्त मूत्राशय और त्रिकीय क्षति अतिप्रवाही मूत्राशय देती है। आयुर्वेद में पुरीष उपस्तम्भ, मूत्र बस्तिपूरण-विक्लेदन और स्वेद क्लेद-त्वक्सौकुमार्य का कार्य करते हैं; मूल पक्वाशय-गुद, बस्ति-वंक्षण या शेफ तथा मेद-लोमकूप हैं।"
         }
       ]
     },
@@ -751,39 +792,67 @@
       "heading": "Short answer (short notes)",
       "questions": [
         {
-          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w03",
-          "kind": "saq",
-          "prompt_hi": "Juxtaglomerular apparatus"
-        },
-        {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w04",
           "kind": "saq",
-          "prompt_hi": "GFR and its regulation"
+          "prompt_hi": "Renal clearance — definition, the two markers and what each measures.",
+          "answer_points": "Clearance = (urine concentration × urine flow) ÷ plasma concentration. Inulin is freely filtered and neither reabsorbed nor secreted, so its clearance equals GFR. PAH is almost completely secreted, so its clearance equals effective renal plasma flow. Creatinine clearance approximates GFR in practice.",
+          "explanation_hi": "क्लीयरेंस = (मूत्र सांद्रता × मूत्र प्रवाह) ÷ प्लाज़्मा सांद्रता; इनुलिन का क्लीयरेंस GFR के बराबर और PAH का क्लीयरेंस प्रभावी वृक्क प्लाज़्मा प्रवाह के बराबर होता है; क्रिएटिनिन क्लीयरेंस व्यवहार में GFR का अनुमान देता है।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w05",
           "kind": "saq",
-          "prompt_hi": "Countercurrent mechanism"
+          "prompt_hi": "Countercurrent mechanism — the multiplier, the exchanger and urea recycling.",
+          "answer_points": "The thick ascending limb pumps Na⁺-K⁺-2Cl⁻ and is water-impermeable, so the interstitium becomes hyperosmolar; the descending limb is water-permeable, so tubular fluid concentrates. The vasa recta act as a countercurrent exchanger, preserving the gradient, and urea recycling from the collecting duct adds to it, building up to about 1200 mOsm/L.",
+          "explanation_hi": "मोटा आरोही भाग Na⁺-K⁺-2Cl⁻ पम्प करके जल के लिए अभेद्य रहता है, इसलिए अन्तराली द्रव अतिपरासारी होता है; अवरोही भाग जल के लिए पारगम्य है, इसलिए नलिका-द्रव सांद्र होता है। वासा रेक्टा विपरीत-धारा विनिमयक का कार्य करके प्रवणता बनाए रखते हैं और यूरिया पुनर्चक्रण उसमें जुड़ता है।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w06",
           "kind": "saq",
-          "prompt_hi": "Micturition reflex"
+          "prompt_hi": "Juxtaglomerular apparatus — its three parts and what each does.",
+          "answer_points": "Macula densa (senses NaCl in the distal tubule and gives tubuloglomerular feedback), juxtaglomerular cells (secrete renin), and extraglomerular mesangium (structural support and signal passage).",
+          "explanation_hi": "मैकुला डेंसा दूरस्थ नलिका में NaCl का संवेदन करके ट्यूबुलोग्लोमेरुलर फीडबैक देता है, जक्स्टाग्लोमेरुलर कोशिकाएँ रेनिन छोड़ती हैं, और बाह्य मेसांजियम संरचनात्मक सहारा देता है।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w07",
           "kind": "saq",
-          "prompt_hi": "Functions of sweat"
+          "prompt_hi": "Non-excretory functions of the kidney — name four with one clinical consequence each.",
+          "answer_points": "Erythropoietin (anaemia of chronic kidney disease), renin (hypertension), 1-α-hydroxylation of vitamin D (renal osteodystrophy), and acid-base balance with gluconeogenesis (metabolic acidosis in uraemia).",
+          "explanation_hi": "एरिथ्रोपोएटिन (दीर्घकालिक वृक्क रोग में रक्ताल्पता), रेनिन (उच्च रक्तचाप), विटामिन D का १-α-हाइड्रॉक्सिलीकरण (वृक्कीय अस्थि-विकार) और अम्ल-क्षार संतुलन (यूरीमिया में अम्लता)।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w08",
           "kind": "saq",
-          "prompt_hi": "मूत्रवह स्रोतस्"
+          "prompt_hi": "Normal urine — volume, colour, specific gravity, pH and what should be absent.",
+          "answer_points": "1–1.5 L a day; pale yellow from urochrome; SG 1.003–1.030; pH about 6 (4.5–8); protein below 150 mg/day; glucose, blood and ketones absent.",
+          "explanation_hi": "मूत्र १–१.५ लीटर प्रतिदिन, यूरोक्रोम से पीला, विशिष्ट गुरुत्व १.००३–१.०३०, pH लगभग ६, प्रोटीन १५० mg से कम; ग्लूकोज़, रक्त और कीटोन सामान्यतः अनुपस्थित।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w09",
           "kind": "saq",
-          "prompt_hi": "स्वेदवह स्रोतस्"
+          "prompt_hi": "Other excretory routes — skin, lungs, liver and gut, with one line each.",
+          "answer_points": "Skin: 2–4 million eccrine glands under sympathetic cholinergic control, hypotonic sweat, insensible loss 600–800 mL/day. Lungs: CO₂, water vapour, volatiles. Liver: bilirubin and drugs into bile. Gut: undigested residue, bacteria, water and bile pigments in faeces.",
+          "explanation_hi": "त्वचा — २०–४० लाख एक्राइन ग्रंथियाँ, सहानुभूति कोलीनर्जिक नियंत्रण, अल्पपरासारी पसीना, अगोचर हानि ६००–८०० mL; फुफ्फुस — CO₂ और जलवाष्प; यकृत् — पित्त में बिलिरुबिन और औषधियाँ; आँत — अपचित अवशेष, जीवाणु और पित्त-वर्णक।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w10",
+          "kind": "saq",
+          "prompt_hi": "तीन मलों का कर्म, मूल और प्रमाण — सु. सू. १५, च. वि. ५/८ and च. शा. ७/१५ के अनुसार।",
+          "answer_points": "पुरीष: उपस्तम्भ and वाय्वग्निधारण; मूल पक्वाशय-गुद; ७ अञ्जलि. मूत्र: बस्तिपूरण and विक्लेदन; मूल बस्ति-वंक्षण (चरक) or बस्ति-शेफ (सुश्रुत); ४ अञ्जलि. स्वेद: क्लेद and त्वक्सौकुमार्य; मूल मेद-लोमकूप; counted in the दश अञ्जलि उदक.",
+          "explanation_hi": "पुरीष उपस्तम्भ और वाय्वग्निधारण करता है, उसका मूल पक्वाशय-गुद और प्रमाण सात अञ्जलि है; मूत्र बस्ति भरता और विक्लेदन करता है, मूल बस्ति-वंक्षण या बस्ति-शेफ और प्रमाण चार अञ्जलि; स्वेद क्लेद और त्वक्सौकुमार्य देता है, मूल मेद-लोमकूप और वह दश अञ्जलि उदक में गिना जाता है।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w11",
+          "kind": "saq",
+          "prompt_hi": "वृद्धि और क्षय of the three मल with the सु. सू. १५ lines.",
+          "answer_points": "पुरीष वृद्धि: distension and abdominal pain; क्षय: pain in heart and flanks, noisy upward वायु, movement in abdomen. मूत्र वृद्धि: increased flow, bladder pricking and distension; क्षय: pricking with scanty urine. स्वेद वृद्धि: foul skin smell and itching; क्षय: stiff hair pores, dry skin, disordered touch, loss of sweat.",
+          "explanation_hi": "पुरीष-वृद्धि में पेट का फूलना और शूल तथा क्षय में हृदय-पार्श्व पीड़ा और ऊपर चढ़ती वायु; मूत्र-वृद्धि में अधिक प्रवाह और बस्ति-तोद तथा क्षय में अल्प मूत्र; स्वेद-वृद्धि में दुर्गन्ध और कंडू तथा क्षय में कठोर लोमकूप, रूक्ष त्वचा और स्वेदाभाव।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w12",
+          "kind": "saq",
+          "prompt_hi": "मूत्रवह स्रोतस् — मूल with both authors, and the classical image of बस्ति filling.",
+          "answer_points": "चरक: बस्ति and वंक्षण (च. वि. ५/८). सुश्रुत: बस्ति and शेफ (सु. शा. ९/१२), with मूत्र as the fluid part of अन्न-किट्ट carried by सूक्ष्म नाडियाँ, filling बस्ति as rivers fill the sea (सु. नि. ३/२१). Modern parallel: nephrons making urine continuously, ureteric peristalsis filling the bladder.",
+          "explanation_hi": "चरक में मूल बस्ति और वंक्षण है और सुश्रुत में बस्ति तथा शेफ; सुश्रुत का चित्र यह है कि मूत्र अन्न-किट्ट का द्रव भाग है जो सूक्ष्म नाडियों से बस्ति को नदियों के समुद्र भरने की भाँति भरता है।"
         }
       ]
     },
@@ -791,34 +860,46 @@
       "heading": "Viva",
       "questions": [
         {
-          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w10",
-          "kind": "viva",
-          "prompt_hi": "What is the renal threshold for glucose?"
-        },
-        {
-          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w11",
-          "kind": "viva",
-          "prompt_hi": "Which substance's clearance measures GFR?"
-        },
-        {
-          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w12",
-          "kind": "viva",
-          "prompt_hi": "Spinal segments of the micturition reflex?"
-        },
-        {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w13",
           "kind": "viva",
-          "prompt_hi": "मूल of स्वेदवह स्रोतस्?"
+          "prompt_hi": "What is the net filtration pressure and how is it calculated?",
+          "answer_points": "About 10 mmHg: glomerular capillary hydrostatic pressure 60 outward, minus Bowman's capsule pressure 18 and glomerular oncotic pressure 32.",
+          "explanation_hi": "लगभग १० mmHg — ग्लोमेरुलर दाब ६० में से कैप्सूल का १८ और ऑन्कोटिक ३२ घटाने पर।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w14",
           "kind": "viva",
-          "prompt_hi": "Simile for मूत्र filling the बस्ति?"
+          "prompt_hi": "Which marker measures GFR and which measures renal plasma flow?",
+          "answer_points": "Inulin for GFR; PAH for effective renal plasma flow. Creatinine clearance approximates GFR clinically.",
+          "explanation_hi": "GFR के लिए इनुलिन और वृक्क प्लाज़्मा प्रवाह के लिए PAH; क्रिएटिनिन क्लीयरेंस व्यवहार में GFR का अनुमान देता है।"
         },
         {
           "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w15",
           "kind": "viva",
-          "prompt_hi": "How many अञ्जलि of मूत्र according to चरक?"
+          "prompt_hi": "Which hormone acts on the collecting duct, and through what channel protein?",
+          "answer_points": "ADH, through aquaporin-2 water channels inserted into the apical membrane.",
+          "explanation_hi": "ADH, जो शीर्ष झिल्ली में एक्वापोरिन-2 जल-वाहिकाएँ लगाकर जल पुनःशोषण बढ़ाता है।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w16",
+          "kind": "viva",
+          "prompt_hi": "What are the values for oliguria, anuria and polyuria?",
+          "answer_points": "Oliguria below 400 mL a day, anuria below 100 mL a day, polyuria above 3 L a day.",
+          "explanation_hi": "ओलिग्यूरिया ४०० mL प्रतिदिन से कम, एन्यूरिया १०० mL से कम और पॉलीयूरिया ३ लीटर से अधिक।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w17",
+          "kind": "viva",
+          "prompt_hi": "Where does the micturition reflex sit, and which nerve gives voluntary control?",
+          "answer_points": "Sacral cord S2–S4, coordinated by the pontine micturition centre; the pudendal nerve controls the external voluntary sphincter.",
+          "explanation_hi": "त्रिकीय सुषुम्ना S2–S4, जिसे पोंटाइन केंद्र समन्वयित करता है; पुडेंडल तंत्रिका बाहरी ऐच्छिक स्फिंक्टर नियंत्रित करती है।"
+        },
+        {
+          "question_id": "ks.physiology-of-excretion-mutra-sveda-purisha.set-1.w18",
+          "kind": "viva",
+          "prompt_hi": "मूल of स्वेदवह स्रोतस्, and मल of which धातु is स्वेद?",
+          "answer_points": "मूल is मेद and लोमकूप (च. वि. ५/८); स्वेद is the मल of मेद (च. चि. १५/१८).",
+          "explanation_hi": "मूल मेद और लोमकूप है (च. वि. ५/८) और स्वेद मेद का मल है (च. चि. १५/१८)।"
         }
       ]
     }
