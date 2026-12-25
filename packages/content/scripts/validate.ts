@@ -20,6 +20,9 @@ import { fileURLToPath } from "node:url";
 import {
   CALLOUT_KINDS,
   IMAGE_LINE_RE,
+  noteExam,
+  noteExamMcqs,
+  noteExamSource,
   Registry,
   SCHEMAS_BY_KIND,
   imageSources,
@@ -49,6 +52,15 @@ function walk(dir: string): string[] {
 }
 
 const read = (rel: string) => JSON.parse(readFileSync(join(dataDir, rel), "utf8")) as unknown;
+
+// No MCQs without explanation: a question whose explanation is missing, empty or a placeholder
+// is an error, in an assessment set and in a note's own inline MCQ block alike.
+const PLACEHOLDER_RE = /^(?:tbd|todo|n\/?a|none|pending|explanation (?:pending|missing)|-+|—+|\.\.\.)?$/i;
+const noExplanation = (q: { explanation_hi?: string }) => {
+  const t = (q.explanation_hi ?? "").trim();
+  return t.length === 0 || PLACEHOLDER_RE.test(t);
+};
+
 
 const regParsed = Registry.safeParse(read("registry.json"));
 if (!regParsed.success) {
@@ -234,7 +246,7 @@ for (const [cid, doc] of loaded) {
       for (const c of q.correct_option_ids) if (!q.options.some((o) => o.option_id === c)) err(`${q.question_id}: correct option ${c} is not an option`);
       for (const r of q.refs ?? []) if (!verseOwner.has(r) && !unitIds.has(r) && !ids.has(r)) err(`${q.question_id}: unresolved ref ${r}`);
       // Every MCQ explains its keyed answer (Dec 2026: all 709 filled; new sets must ship with explanations).
-      if (!q.explanation_hi?.trim()) err(`${q.question_id}: no explanation — every MCQ needs explanation_hi justifying the keyed answer`);
+      if (noExplanation(q)) err(`${q.question_id}: no explanation — every MCQ needs explanation_hi justifying the keyed answer`);
     }
     // Written practice migrated from the notes (Dec 2026). A set may now be written-only, so the
     // rule is "at least one question of either kind", and the answer fields are warnings while the
@@ -380,6 +392,9 @@ for (const e of registry.entries) {
   for (const m of text.matchAll(/\[!([A-Za-z]+)\]/g)) {
     const kind = (m[1] ?? "").toLowerCase();
     if (!CALLOUT_SET.has(kind)) err(`${e.content_id}: [!${m[1]}] is not a callout kind (accepted: ${[...CALLOUT_SET].join(", ")})`);
+  }
+  for (const q of noteExamMcqs(e.content_id, noteExam(noteExamSource(doc as { body_md?: string; exam_md?: string })))) {
+    if (noExplanation(q)) err(`${q.question_id}: no explanation — a note's inline MCQ needs explanation_hi justifying the keyed answer`);
   }
 }
 

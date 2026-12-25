@@ -1,0 +1,51 @@
+{
+  "content_id": "padartha-vijnanam.15.image-licences",
+  "kind": "image_licences",
+  "note_content_id": "padartha-vijnanam.15",
+  "note": "Licence and credit per image used in Padartha Vijnanam chapter 15. Two photographs from Wikimedia Commons, not the original-drawing note-image builder, composed into one two-cell figure for the गवय example in 4. The component images keep their own licence and credit entries below.",
+  "images": [
+    {
+      "file_svg": "pv-15-go-gavaya.svg",
+      "file_png": "pv-15-go-gavaya.png",
+      "dev": "गो / गवय",
+      "en": "the cow and the gaur, the likeness उपमान rests on, as a two-cell row",
+      "licence": "mixed, per image below",
+      "licence_url": null,
+      "author": "see component entries",
+      "source_page": "see component entries",
+      "changes": "each photograph shown whole and letterboxed in a 202x150 cell, composed as a two-cell row; drawn 420px wide on an 800px canvas so the figure renders 420px wide, centred",
+      "credit_line": "गो और गवय — the likeness उपमान turns on. Left, गो the cow; right, a gaur (Bos gaurus). The Āyurveda and Pali dictionaries gloss गवय as the gayal (Bos frontalis), the semi-domesticated gaur, and also as the gaur itself, so the identification is not settled. Photos: Fred Cherrygarden CC BY-SA 4.0 (गो), tontantravel CC BY-SA 2.0 (गवय), via Wikimedia Commons",
+      "embedded": true,
+      "identification_note": "गवय: the word in the तर्कसंग्रह verse. Wisdomlib's Āyurveda entry (Caraka, सूत्रस्थान 27, māṃsavarga) glosses it as the gayal cow, and the same entry gives \"gaur (Bos gaurus) or gayal (Bos frontalis)\"; the Pali Text Society dictionary gives \"a species of ox, the gayal\" and compares it with gavala, buffalo. The sources therefore name two animals for one word, and the gayal is treated as the semi-domesticated form of the gaur, so the photograph is captioned as the gaur it is and the gloss is given, not asserted. Sources: https://www.wisdomlib.org/definition/gavaya ; https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=gavaya",
+      "png_sha256": "bf94eeef8f4a6bd2d1a5900d030befc3bfa85b14d1a7c07f25991c3d295ccc1c",
+      "png_bytes": 403921,
+      "svg_bytes": 85176
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "गो",
+      "en": "cow, Bos indicus",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Fred Cherrygarden",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cattle_in_Gurgaon.jpg",
+      "changes": "shown whole in the left cell",
+      "credit_line": null,
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "गवय",
+      "en": "gaur, Bos gaurus",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "tontantravel",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gaur_bull,_Bos_gaurus_in_Kaeng_Krachan_national_park_(25076451099).jpg",
+      "changes": "shown whole in the right cell",
+      "credit_line": null,
+      "embedded": true
+    }
+  ]
+}
