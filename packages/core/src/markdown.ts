@@ -7,8 +7,7 @@
  * `[!TYPE] optional title` (TYPE one of CALLOUT_KINDS, case-insensitive);
  * any other blockquote stays a plain quote. A line holding only
  * `![caption](/notes/img/<name>.svg)` is an image block (`src`, `alt` = caption);
- * the files live in apps/web/public/notes/img/ (each SVG has a PNG twin for mobile;
- * raster `.png`/`.jpg` images are their own twin). A heading may end with
+ * the files live in apps/web/public/notes/img/ (each SVG has a PNG twin for mobile). A heading may end with
  * ` · Must know` or ` · Good to know`; that tag is lifted into `label` (shown as a badge). `groupSections`
  * folds a note into collapsible `## ` sections (see docs/NOTE_FORMAT.md). Text is never altered — only
  * split into blocks and spans (markers are removed).
@@ -41,11 +40,8 @@ export type TableBlock = { type: "table"; header: Span[][]; rows: Span[][][] };
 /** What a quote or callout `body` holds: its text lines as paragraphs, and tables. */
 export type QuoteBodyBlock = { type: "paragraph"; spans: Span[] } | TableBlock;
 
-/** `![caption](/notes/img/name.svg)` alone on a line. Group 1 = caption, group 2 = src.
- *  Raster note images (`name.png`, `name.jpg`) are accepted too, for plates that must keep
- *  their own pixels (a book's illustrations); vector infographics stay SVG. */
-export const IMAGE_LINE_RE =
-  /^\s*!\[([^\]\n]*)\]\((\/notes\/img\/[A-Za-z0-9][A-Za-z0-9._-]*\.(?:svg|png|jpe?g))\)\s*$/;
+/** `![caption](/notes/img/name.svg)` alone on a line. Group 1 = caption, group 2 = src. */
+export const IMAGE_LINE_RE = /^\s*!\[([^\]\n]*)\]\((\/notes\/img\/[A-Za-z0-9][A-Za-z0-9._-]*\.svg)\)\s*$/;
 
 /** Every image src referenced by a note (for validation). */
 export function imageSources(md: string): string[] {

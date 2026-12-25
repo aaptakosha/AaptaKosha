@@ -447,9 +447,6 @@ th { background: var(--neem-soft); }
 .option-mark { margin-left: auto; padding-left: 8px; font-weight: 700; white-space: nowrap; font-size: 0.85em; }
 .option-mark.ok { color: var(--ok); } .option-mark.bad { color: var(--bad); }
 .option-mark-text { font-weight: 600; margin-left: 4px; }
-.question-prompt-en { font-size: 0.95rem; font-weight: 400; color: var(--muted); margin-top: -6px; }
-.option-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.option-text-en { font-size: 0.86em; opacity: 0.72; line-height: 1.35; }
 .paper-legend { margin: 6px 0 0; }
 .paper-review-meta { margin-top: 10px; }
 .paper-review-meta .refs { margin: 4px 0 0; padding-left: 18px; }
