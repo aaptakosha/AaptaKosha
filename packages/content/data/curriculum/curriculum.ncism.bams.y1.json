@@ -31,6 +31,11 @@
               "code": "1",
               "name": "संस्कृतवर्णानाम् परिचयः",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/01-varnamala-uccharana.md",
               "content_ids": [
@@ -44,6 +49,11 @@
               "code": "2",
               "name": "संज्ञा-प्रकरणम्",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/02-samjna-avyaya.md",
               "content_ids": [
@@ -57,6 +67,11 @@
               "code": "3",
               "name": "उपसर्गाः",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/08-upasarga-pratyaya.md",
               "content_ids": [
@@ -70,6 +85,11 @@
               "code": "4",
               "name": "अव्ययम्",
               "term": 1,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/02-samjna-avyaya.md",
               "content_ids": [
@@ -83,6 +103,11 @@
               "code": "5",
               "name": "कारक-प्रकरणम् तथा वाच्यप्रयोगः",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/05-karaka-vibhakti.md",
               "content_ids": [
@@ -96,6 +121,11 @@
               "code": "6",
               "name": "सन्धि",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/06-sandhi.md",
               "content_ids": [
@@ -109,6 +139,11 @@
               "code": "7",
               "name": "समास-प्रकरणम्",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/07-samasa.md",
               "content_ids": [
@@ -122,6 +157,11 @@
               "code": "8",
               "name": "शब्दरूपाणि",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/03-shabdarupa-sarvanama.md",
               "content_ids": [
@@ -135,6 +175,11 @@
               "code": "9",
               "name": "धातुरूपाणि",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/04-dhaturupa.md",
               "content_ids": [
@@ -301,6 +346,11 @@
               "term": 1,
               "lecture_hours": 5.0,
               "non_lecture_hours": 6.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 1",
               "content_ids": [
@@ -314,6 +364,11 @@
               "code": "2",
               "name": "Padartha and Darshana Nirupana",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 2",
               "content_ids": [
@@ -327,6 +382,11 @@
               "code": "3",
               "name": "Dravya vijnaneeyam",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 3",
               "content_ids": [
@@ -340,6 +400,11 @@
               "code": "4",
               "name": "Guna vijnaneeyam",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 4",
               "content_ids": [
@@ -353,6 +418,11 @@
               "code": "5",
               "name": "Karma vijnaneeyam",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 5",
               "content_ids": [
@@ -366,6 +436,11 @@
               "code": "6",
               "name": "Samanya vijnaneeyam",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 6",
               "content_ids": [
@@ -379,6 +454,11 @@
               "code": "7",
               "name": "Vishesha vijnaneeyam",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 7",
               "content_ids": [
@@ -392,6 +472,11 @@
               "code": "8",
               "name": "Samavaya vijnaneeyam",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 8",
               "content_ids": [
@@ -405,6 +490,11 @@
               "code": "9",
               "name": "Abhava vijnaneeyam",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 9",
               "content_ids": [
@@ -431,6 +521,11 @@
               "marks": 26.0,
               "lecture_hours": 6.0,
               "non_lecture_hours": 12.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 1",
               "content_ids": [
@@ -446,6 +541,11 @@
               "term": 1,
               "marks": 6.0,
               "non_lecture_hours": 10.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 2",
               "content_ids": [
@@ -462,6 +562,11 @@
               "marks": 42.0,
               "lecture_hours": 8.0,
               "non_lecture_hours": 14.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 3",
               "content_ids": [
@@ -477,6 +582,11 @@
               "term": 2,
               "marks": 10.0,
               "lecture_hours": 15.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 4",
               "content_ids": [
@@ -493,6 +603,11 @@
               "marks": 32.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 2.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 5",
               "content_ids": [
@@ -508,6 +623,11 @@
               "term": 3,
               "marks": 2.0,
               "non_lecture_hours": 4.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 6",
               "content_ids": [
@@ -524,6 +644,11 @@
               "marks": 11.0,
               "lecture_hours": 13.0,
               "non_lecture_hours": 10.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper II topic 7",
               "content_ids": [
@@ -557,7 +682,7 @@
               "lecture_hours": 15.0,
               "non_lecture_hours": 9.0,
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 1",
+              "source_locator": "6 F row 1 is the section header for the A.H. Sutrasthan block (50 marks); 6 G never draws a question from it, so no per-type flags are recorded.",
               "content_ids": [
                 "note.intro.charaka-samhita",
                 "sa1.intro-charaka-samhita.set-1",
@@ -586,6 +711,11 @@
               "marks": 50.0,
               "lecture_hours": 8.0,
               "non_lecture_hours": 3.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Table 2, Ashtanga Hridaya Sutrasthana 1",
               "content_ids": [
@@ -600,6 +730,11 @@
               "code": "AH.Su.2",
               "name": "AH Su.2 Dinacharya Adhyaya",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 3",
               "content_ids": [
@@ -614,6 +749,11 @@
               "code": "AH.Su.3",
               "name": "AH Su.3 Rutucarya Adhyaya",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 4",
               "content_ids": [
@@ -628,6 +768,11 @@
               "code": "AH.Su.4",
               "name": "AH Su.4 Roganutpadaniya Adhyaya",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 5",
               "content_ids": [
@@ -642,6 +787,11 @@
               "code": "AH.Su.5",
               "name": "AH Su.5 Dravadravya Vijnaniya Adhyaya",
               "term": 1,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "published",
               "source_locator": "Paper I topic 6",
               "content_ids": [
@@ -655,6 +805,11 @@
               "code": "AH.Su.6",
               "name": "AH Su.6 Annaswaroopa Vijnaneeya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "published",
               "source_locator": "Paper I topic 7",
               "content_ids": [
@@ -668,6 +823,11 @@
               "code": "AH.Su.7",
               "name": "AH Su.7 Annaraksha Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "published",
               "source_locator": "Paper I topic 8",
               "content_ids": [
@@ -681,6 +841,11 @@
               "code": "AH.Su.8",
               "name": "AH Su.8 Matrashitiya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 9",
               "content_ids": [
@@ -694,6 +859,11 @@
               "code": "AH.Su.9",
               "name": "AH Su.9 Dravyaadi Vijnaniya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 10",
               "content_ids": [
@@ -707,6 +877,11 @@
               "code": "AH.Su.10",
               "name": "AH Su.10 Rasabhediya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 11",
               "content_ids": [
@@ -720,6 +895,11 @@
               "code": "AH.Su.11",
               "name": "AH Su.11 Doshadi Vijnaniya Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 12",
               "content_ids": [
@@ -733,6 +913,11 @@
               "code": "AH.Su.12",
               "name": "AH Su.12 Doshabhediya Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 13",
               "content_ids": [
@@ -746,6 +931,11 @@
               "code": "AH.Su.13",
               "name": "AH Su.13 Doshopakramaniya Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 14",
               "content_ids": [
@@ -759,6 +949,11 @@
               "code": "AH.Su.14",
               "name": "AH Su.14 Dvividhopakramaniya Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "published",
               "source_locator": "Paper I topic 15",
               "content_ids": [
@@ -772,6 +967,11 @@
               "code": "AH.Su.15",
               "name": "AH Su.15 Shodhanadigana Sangraha Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": false,
+                "laq": false
+              },
               "status": "published",
               "source_locator": "Paper I topic 16",
               "content_ids": [
@@ -785,6 +985,11 @@
               "code": "Ch.Su.1",
               "name": "Ch Su.1 Deerghanjiviteeya Adhyaya",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 17",
               "content_ids": [
@@ -798,6 +1003,11 @@
               "code": "Ch.Su.2",
               "name": "Ch Su.2 Apamarga Tanduliya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 18",
               "content_ids": [
@@ -811,6 +1021,11 @@
               "code": "Ch.Su.3",
               "name": "Ch Su.3 Aragvadhiya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 19",
               "content_ids": [
@@ -824,6 +1039,11 @@
               "code": "Ch.Su.4",
               "name": "Ch Su.4 Shadvirechana-shatashritiya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 20",
               "content_ids": [
@@ -837,6 +1057,11 @@
               "code": "Ch.Su.5",
               "name": "Ch Su.5 Matrashiteeya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 21",
               "content_ids": [
@@ -850,6 +1075,11 @@
               "code": "Ch.Su.6",
               "name": "Ch Su.6 Tasyashiteeya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 22",
               "content_ids": [
@@ -863,6 +1093,11 @@
               "code": "Ch.Su.7",
               "name": "Ch Su.7 Naveganadharaniya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 23",
               "content_ids": [
@@ -876,6 +1111,11 @@
               "code": "Ch.Su.8",
               "name": "Ch Su.8 Indriyopakramaniya Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 24",
               "content_ids": [
@@ -889,6 +1129,11 @@
               "code": "Ch.Su.9",
               "name": "Ch Su.9 Khuddakachatushpada Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 25",
               "content_ids": [
@@ -902,6 +1147,11 @@
               "code": "Ch.Su.10",
               "name": "Ch Su.10 Mahachatushpada Adhyaya",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 26",
               "content_ids": [
@@ -915,6 +1165,11 @@
               "code": "Ch.Su.11",
               "name": "Ch Su.11 Tisraishaniya Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 27",
               "content_ids": [
@@ -928,6 +1183,11 @@
               "code": "Ch.Su.12",
               "name": "Ch Su.12 Vatakalakaliya Adhyaya",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I topic 28",
               "content_ids": [
@@ -961,6 +1221,11 @@
               "marks": 6.0,
               "lecture_hours": 4.0,
               "non_lecture_hours": 2.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 1",
               "content_ids": [
@@ -977,6 +1242,11 @@
               "marks": 4.0,
               "lecture_hours": 3.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 2",
               "content_ids": [
@@ -993,6 +1263,11 @@
               "marks": 15.0,
               "lecture_hours": 17.0,
               "non_lecture_hours": 5.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 3",
               "content_ids": [
@@ -1009,6 +1284,11 @@
               "marks": 4.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 4",
               "content_ids": [
@@ -1025,6 +1305,11 @@
               "marks": 4.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 3.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 5",
               "content_ids": [
@@ -1041,6 +1326,11 @@
               "marks": 3.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 6",
               "content_ids": [
@@ -1057,6 +1347,11 @@
               "marks": 3.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 7",
               "content_ids": [
@@ -1073,6 +1368,11 @@
               "marks": 4.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 8",
               "content_ids": [
@@ -1099,6 +1399,11 @@
               "marks": 2.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 1",
               "content_ids": [
@@ -1115,6 +1420,11 @@
               "marks": 4.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 2",
               "content_ids": [
@@ -1131,6 +1441,11 @@
               "marks": 4.0,
               "lecture_hours": 3.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 3",
               "content_ids": [
@@ -1147,6 +1462,11 @@
               "marks": 2.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 4",
               "content_ids": [
@@ -1163,6 +1483,11 @@
               "marks": 7.0,
               "lecture_hours": 8.0,
               "non_lecture_hours": 3.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 5",
               "content_ids": [
@@ -1179,6 +1504,11 @@
               "marks": 4.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 2.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 6",
               "content_ids": [
@@ -1195,6 +1525,11 @@
               "marks": 3.0,
               "lecture_hours": 3.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 7",
               "content_ids": [
@@ -1211,6 +1546,11 @@
               "marks": 3.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 2.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 8",
               "content_ids": [
@@ -1227,6 +1567,11 @@
               "marks": 15.0,
               "lecture_hours": 13.0,
               "non_lecture_hours": 4.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 9",
               "content_ids": [
@@ -1260,6 +1605,11 @@
               "marks": 8.0,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 1",
               "content_refs": [
@@ -1285,6 +1635,11 @@
               "term": 1,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 2",
               "content_refs": [
@@ -1310,6 +1665,11 @@
               "term": 1,
               "lecture_hours": 3.0,
               "non_lecture_hours": 0.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 3",
               "content_refs": [
@@ -1331,6 +1691,11 @@
               "term": 1,
               "lecture_hours": 6.0,
               "non_lecture_hours": 2.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 4",
               "content_refs": [
@@ -1360,6 +1725,11 @@
               "term": 1,
               "lecture_hours": 5.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 5",
               "content_refs": [
@@ -1381,6 +1751,11 @@
               "term": 2,
               "lecture_hours": 4.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 6",
               "content_refs": [
@@ -1402,6 +1777,11 @@
               "term": 2,
               "lecture_hours": 1.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 7",
               "content_refs": [
@@ -1423,6 +1803,11 @@
               "term": 2,
               "lecture_hours": 1.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 8",
               "content_refs": [
@@ -1445,6 +1830,11 @@
               "marks": 7.0,
               "lecture_hours": 7.0,
               "non_lecture_hours": 3.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 9",
               "content_refs": [
@@ -1467,6 +1857,11 @@
               "marks": 3.0,
               "lecture_hours": 3.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, Paper I topic 10",
               "content_refs": [
@@ -1496,6 +1891,11 @@
               "code": "1",
               "name": "Dhatu",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 1",
               "content_refs": [
@@ -1515,6 +1915,11 @@
               "code": "2",
               "name": "Rasa Dhatu",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 2",
               "content_refs": [
@@ -1534,6 +1939,11 @@
               "code": "3",
               "name": "Rakta Dhatu",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 3",
               "content_refs": [
@@ -1553,6 +1963,11 @@
               "code": "4",
               "name": "Mamsa Dhatu",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 4",
               "content_refs": [
@@ -1572,6 +1987,11 @@
               "code": "5",
               "name": "Meda Dhatu",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 5",
               "content_refs": [
@@ -1591,6 +2011,11 @@
               "code": "6",
               "name": "Asthi Dhatu",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 6",
               "content_refs": [
@@ -1610,6 +2035,11 @@
               "code": "7",
               "name": "Majja Dhatu",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 7",
               "content_refs": [
@@ -1629,6 +2059,11 @@
               "code": "8",
               "name": "Shukra Dhatu",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 8",
               "content_refs": [
@@ -1652,6 +2087,11 @@
               "code": "9",
               "name": "Concept of Ashraya-Ashrayi bhava",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 9",
               "content_refs": [
@@ -1671,6 +2111,11 @@
               "code": "10",
               "name": "Ojas",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 10",
               "content_refs": [
@@ -1698,6 +2143,11 @@
               "code": "11",
               "name": "Upadhatu: Stanya, Artava, Tvak",
               "term": 2,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 11",
               "content_refs": [
@@ -1717,6 +2167,11 @@
               "code": "12",
               "name": "Mala: Purisha, Mutra, Sveda, Dhatumala",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 12",
               "content_refs": [
@@ -1744,6 +2199,11 @@
               "code": "13",
               "name": "Indriya Vidnyan",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 13",
               "content_refs": [
@@ -1767,6 +2227,11 @@
               "code": "14",
               "name": "Manas",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 14",
               "content_refs": [
@@ -1786,6 +2251,11 @@
               "code": "15",
               "name": "Atma",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 15",
               "content_refs": [
@@ -1805,6 +2275,11 @@
               "code": "16",
               "name": "Nidra & Swapna",
               "term": 3,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper II topic 16",
               "content_refs": [

@@ -56,8 +56,14 @@
               "status": "structure_ready",
               "source_locator": "AyUG-DG 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
               "content_ids": [
-                "note.dg.01-dravyaguna-paribhasha-sapta-padartha"
-              ]
+                "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+                "dg.fundamentals.set-1"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-2",
@@ -76,7 +82,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.dg.02-dravya-panchabhautika-vargikarana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-3",
@@ -95,7 +106,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.dg.05-guna-gurvadi-paradi"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-dg1-4",
@@ -114,9 +130,13 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
               "content_ids": [
                 "note.dg.03-rasa-utpatti-shad-rasa",
-                "note.dg.04-rasa-upalabdhi-gunakarma",
-                "dg.fundamentals.set-1"
-              ]
+                "note.dg.04-rasa-upalabdhi-gunakarma"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-dg1-5",
@@ -134,8 +154,14 @@
               "status": "structure_ready",
               "source_locator": "AyUG-DG 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
-                "note.dg.07-vipaka"
-              ]
+                "note.dg.07-vipaka",
+                "dg.fundamentals.set-2"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-6",
@@ -154,7 +180,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.dg.06-virya-dvividha-ashtavidha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-7",
@@ -172,7 +203,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.dg.08-prabhava-rasadi-sambandha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-8",
@@ -190,7 +226,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.dg.08-prabhava-rasadi-sambandha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-9",
@@ -208,9 +249,13 @@
               "status": "structure_ready",
               "source_locator": "AyUG-DG 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
-                "note.dg.09-karma-dipanadi",
-                "dg.fundamentals.set-2"
-              ]
+                "note.dg.09-karma-dipanadi"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-dg1-10",
@@ -228,7 +273,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.dg.10-dashemani-mishraka-gana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-11",
@@ -249,7 +299,12 @@
                 "note.dg.13-general-pharmacology-principles-pk-pd",
                 "note.dg.14-systemic-pharmacology-drug-groups",
                 "dg.fundamentals.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-dg1-12",
@@ -268,7 +323,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
               "content_ids": [
                 "note.dg.10-dashemani-mishraka-gana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-13",
@@ -288,7 +348,12 @@
                 "note.dg.11-nighantu-namakarana",
                 "note.dg.bp-01-bhavaprakasha-nighantu-parichaya",
                 "bhavaprakasha.nighantu.01"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-14",
@@ -306,7 +371,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.dg.12-dravya-sangrahana-apamishrana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-15",
@@ -324,7 +394,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
               "content_ids": [
                 "note.dg.12-dravya-sangrahana-apamishrana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-16",
@@ -343,7 +418,12 @@
               "content_ids": [
                 "note.dg.15-gacp-seed-bank-conservation-ret-plants",
                 "dravya.starter"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-17",
@@ -361,7 +441,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
               "content_ids": [
                 "note.dg.12-dravya-sangrahana-apamishrana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-18",
@@ -379,7 +464,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 18 (Paper I); Table 2 point 18",
               "content_ids": [
                 "note.dg.16-aqueous-alcoholic-extracts-techniques"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-19",
@@ -397,7 +487,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 19 (Paper I); Table 2 point 19",
               "content_ids": [
                 "note.dg.17-adverse-drug-reaction-pharmacovigilance"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-20",
@@ -415,7 +510,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
               "content_ids": [
                 "note.dg.18-nmpb-ccras-api-gctm-pcimh"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-21",
@@ -434,7 +534,12 @@
               "content_ids": [
                 "note.dg.19-vrikshayurveda-ethnomedicine",
                 "dravya.starter"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-dg1-22",
@@ -452,7 +557,12 @@
               "source_locator": "AyUG-DG 2021-22, Table 6F point 22 (Paper I); Table 2 point 22",
               "content_ids": [
                 "note.dg.20-network-pharmacology-bioinformatics"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             }
           ]
         },
@@ -569,8 +679,14 @@
               "status": "structure_ready",
               "source_locator": "AyUG-RB 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
               "content_ids": [
-                "note.rb.13-itihasa-rasashala"
-              ]
+                "note.rb.13-itihasa-rasashala",
+                "rb.rasashastra.set-3"
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-2",
@@ -592,8 +708,13 @@
                 "note.rb.11-rasa-paribhasha-parada",
                 "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha",
                 "note.rb.17-rasa-varga-paribhasha",
-                "rb.rasashastra.set-3"
-              ]
+                "rb.bhaishajya-kalpana.set-1"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-3",
@@ -613,7 +734,12 @@
               "content_ids": [
                 "note.rb.01-mana-paribhasha",
                 "note.rb.14-adharbhuta-siddhanta"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-4",
@@ -633,7 +759,12 @@
               "content_ids": [
                 "note.rb.11-rasa-paribhasha-parada",
                 "note.rb.15-yantra-upakarana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-5",
@@ -653,7 +784,12 @@
               "content_ids": [
                 "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha",
                 "note.rb.16-puta-musha-koshthi"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-6",
@@ -676,9 +812,13 @@
                 "note.rb.03-kalka-kalpana",
                 "note.rb.04-kwatha-kalpana",
                 "note.rb.05-hima-phanta-mantha",
-                "note.rb.06-churna-kalpana",
-                "rb.bhaishajya-kalpana.set-1"
-              ]
+                "note.rb.06-churna-kalpana"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb1-7",
@@ -702,7 +842,12 @@
                 "note.rb.09-sneha-kalpana",
                 "note.rb.10-sandhana-kalpana",
                 "rb.bhaishajya-kalpana.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb1-8",
@@ -727,7 +872,12 @@
                 "note.rb.19-uparasa-sadharana-rasa",
                 "note.rb.20-dhatu-swarna-rajata-tamra-loha-naga-vanga-yashada",
                 "note.rb.21-sudha-varga-ratna-pishti"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb1-9",
@@ -746,7 +896,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
                 "note.rb.22-rasa-dravya-desirable-sasyaka-kasisa-gauripashana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-10",
@@ -764,7 +919,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.rb.23-rasa-dravya-nice-to-know-ratna-uparatna"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-11",
@@ -784,7 +944,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.rb.24-kalpana-sharkara-gudapaka-lavana-kshara-ayaskriti-lepa"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb1-12",
@@ -803,9 +968,13 @@
               "status": "structure_ready",
               "source_locator": "AyUG-RB 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
               "content_ids": [
-                "note.rb.25-chaturvidha-rasayana-kharaliya-parpati-kupipakva-pottali",
-                "rb.rasashastra.set-3"
-              ]
+                "note.rb.25-chaturvidha-rasayana-kharaliya-parpati-kupipakva-pottali"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb1-13",
@@ -823,7 +992,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
               "content_ids": [
                 "note.rb.26-dosage-forms-cosmetics"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb1-14",
@@ -841,9 +1015,13 @@
               "status": "structure_ready",
               "source_locator": "AyUG-RB 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
-                "note.rb.27-drugs-cosmetics-act-schedule-t-gmp",
-                "rb.aushadhi-prayoga.set-4"
-              ]
+                "note.rb.27-drugs-cosmetics-act-schedule-t-gmp"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             }
           ]
         },
@@ -875,7 +1053,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 15 (Paper II); Table 2 point 15",
               "content_ids": [
                 "note.rb.28-aushadhi-prayoga-vigyana-prashasta-bheshaja"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb2-2",
@@ -895,7 +1078,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 16 (Paper II); Table 2 point 16",
               "content_ids": [
                 "note.rb.29-single-drug-guduchi-amalaki-bhallataka-gandhaka-gairika"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb2-3",
@@ -918,7 +1106,12 @@
                 "note.rb.20-dhatu-swarna-rajata-tamra-loha-naga-vanga-yashada",
                 "note.rb.21-sudha-varga-ratna-pishti",
                 "note.rb.30-bhasma-shuddha-pishti-prayoga"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb2-4",
@@ -938,7 +1131,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 18 (Paper II); Table 2 point 18",
               "content_ids": [
                 "note.rb.31-aushadhi-kalpa-rasa-yoga"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb2-5",
@@ -958,7 +1156,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 19 (Paper II); Table 2 point 19",
               "content_ids": [
                 "note.rb.32-aushadhi-kalpa-herbal-compound-formulations"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb2-6",
@@ -976,8 +1179,14 @@
               "status": "structure_ready",
               "source_locator": "AyUG-RB 2021-22, Table 6F point 20 (Paper II); Table 2 point 20",
               "content_ids": [
-                "note.rb.26-dosage-forms-cosmetics"
-              ]
+                "note.rb.26-dosage-forms-cosmetics",
+                "rb.aushadhi-prayoga.set-4"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb2-7",
@@ -996,7 +1205,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 21 (Paper II); Table 2 point 21",
               "content_ids": [
                 "note.rb.33-nutraceuticals-ayurveda"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb2-8",
@@ -1015,9 +1229,13 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 22 (Paper II); Table 2 point 22",
               "content_ids": [
                 "note.rb.06-churna-kalpana",
-                "note.rb.34-anupana-prayoga",
-                "rb.aushadhi-prayoga.set-4"
-              ]
+                "note.rb.34-anupana-prayoga"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb2-9",
@@ -1037,7 +1255,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 23 (Paper II); Table 2 point 23",
               "content_ids": [
                 "note.rb.35-aushadhi-prayoga-marga"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rb2-10",
@@ -1055,7 +1278,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 24 (Paper II); Table 2 point 24",
               "content_ids": [
                 "note.rb.36-rational-prescription-dispensing-pharmacovigilance"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb2-11",
@@ -1073,7 +1301,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 25 (Paper II); Table 2 point 25",
               "content_ids": [
                 "note.rb.37-traditional-local-health-practices-tkdl"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rb2-12",
@@ -1092,7 +1325,12 @@
               "source_locator": "AyUG-RB 2021-22, Table 6F point 26 (Paper II); Table 2 point 26",
               "content_ids": [
                 "note.rb.36-rational-prescription-dispensing-pharmacovigilance"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             }
           ]
         }
@@ -1145,7 +1383,12 @@
                 "madhava.nidana.01",
                 "madhava.nidana.02",
                 "madhava.nidana.01-02.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-2",
@@ -1164,7 +1407,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.roga-nidan.02-pareeksha-rogi-pareeksha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-3",
@@ -1182,7 +1430,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.roga-nidan.02-pareeksha-rogi-pareeksha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-4",
@@ -1201,7 +1454,12 @@
               "content_ids": [
                 "note.roga-nidan.03-sapeksha-nidana-upashaya",
                 "madhava.nidana.01"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-5",
@@ -1220,7 +1478,12 @@
               "content_ids": [
                 "note.roga-nidan.03-sapeksha-nidana-upashaya",
                 "madhava.nidana.01"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-6",
@@ -1239,7 +1502,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.roga-nidan.04-dosha-vikriti"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-7",
@@ -1259,7 +1527,12 @@
               "content_ids": [
                 "note.roga-nidan.05-doshagati-rogamarga",
                 "madhava.nidana.09"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-8",
@@ -1279,7 +1552,12 @@
               "content_ids": [
                 "note.roga-nidan.06-srotodushti",
                 "madhava.nidana.10"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-9",
@@ -1300,7 +1578,12 @@
                 "note.roga-nidan.07-ama-concept-assessment",
                 "madhava.nidana.06",
                 "madhava.nidana.06-08.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-10",
@@ -1319,7 +1602,12 @@
               "content_ids": [
                 "note.roga-nidan.07-ama-concept-assessment",
                 "madhava.nidana.06"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-11",
@@ -1338,7 +1626,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.roga-nidan.08-sthana-samshraya-poorvaroopa"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-12",
@@ -1357,7 +1650,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
               "content_ids": [
                 "note.roga-nidan.09-dushya-dushti"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-13",
@@ -1376,7 +1674,12 @@
               "content_ids": [
                 "note.roga-nidan.10-samprapti",
                 "madhava.nidana.01"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-14",
@@ -1395,7 +1698,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.roga-nidan.11-rupa"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-15",
@@ -1413,7 +1721,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
               "content_ids": [
                 "note.roga-nidan.12-vyadhi-namakarana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-16",
@@ -1432,7 +1745,12 @@
               "source_locator": "AyUG-RN 2021-22, Table 6F point 16 (Paper I); Table 2 point 16",
               "content_ids": [
                 "note.roga-nidan.12-vyadhi-namakarana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-17",
@@ -1451,7 +1769,12 @@
               "content_ids": [
                 "note.roga-nidan.15-ashtanindita-endocrine",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-18",
@@ -1470,7 +1793,12 @@
               "content_ids": [
                 "note.roga-nidan.16-janapadodhwamsa",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-19",
@@ -1489,7 +1817,12 @@
               "content_ids": [
                 "note.roga-nidan.13-nidanarthakara-vyadhisankara",
                 "madhava.nidana.01"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-20",
@@ -1509,7 +1842,12 @@
               "content_ids": [
                 "note.roga-nidan.17-vyadhikshamatva",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-21",
@@ -1528,7 +1866,12 @@
               "content_ids": [
                 "note.roga-nidan.18-rogi-bala-pareeksha",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-22",
@@ -1548,7 +1891,12 @@
               "content_ids": [
                 "note.roga-nidan.19-dhatu-paka",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn1-23",
@@ -1568,7 +1916,12 @@
               "content_ids": [
                 "note.roga-nidan.20-infection-nutritional-disorders",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-24",
@@ -1587,7 +1940,12 @@
               "content_ids": [
                 "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
                 "madhava.nidana.02"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-25",
@@ -1605,7 +1963,12 @@
               "content_ids": [
                 "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
                 "madhava.nidana.02"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-26",
@@ -1624,7 +1987,12 @@
               "content_ids": [
                 "note.roga-nidan.21-vyadhi-bala-pareeksha",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-27",
@@ -1643,7 +2011,12 @@
               "content_ids": [
                 "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
                 "madhava.nidana.02"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-rn1-28",
@@ -1661,7 +2034,12 @@
               "content_ids": [
                 "note.roga-nidan.22-digital-health-ai",
                 "roga-nidan.paper1.units-17-28.revision"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             }
           ]
         },
@@ -1700,7 +2078,12 @@
                 "madhava.nidana.16",
                 "madhava.nidana.13-17.revision",
                 "note.roga-nidan.24-agnimandya-ajeerna-anaha-adhmana-atopa"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-rn2-2",
@@ -2836,7 +3219,12 @@
                 "note.at.05-visha-vega",
                 "note.at.04-sthavara-visha-dasha-adhishthana",
                 "at.agada-tantra.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at-2",
@@ -2855,9 +3243,13 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.at.11-chaturvimshati-upakrama",
-                "note.at.12-visha-chikitsa-siddhanta",
-                "at.agada-tantra.set-2"
-              ]
+                "note.at.12-visha-chikitsa-siddhanta"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at-3",
@@ -2875,7 +3267,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.at.10-viruddha-ahara"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-4",
@@ -2896,7 +3293,12 @@
               "content_ids": [
                 "note.at.08-dushi-visha",
                 "note.at.09-gara-visha-kritrima"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-5",
@@ -2913,8 +3315,14 @@
               "status": "structure_ready",
               "source_locator": "AyUG-AT 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
-                "note.at.13-visha-upadrava-drug-occupational-toxicity"
-              ]
+                "note.at.13-visha-upadrava-drug-occupational-toxicity",
+                "at.agada-tantra.set-3"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-16",
@@ -2933,7 +3341,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.at.25-environmental-toxicology-vishakta-vayu-jala-bhumi"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-7",
@@ -2951,7 +3364,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.at.15-visha-dermatological-manifestations"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-8",
@@ -2969,7 +3387,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.at.16-agada-yoga-therapeutic-utility"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-19",
@@ -2988,9 +3411,13 @@
               "status": "structure_ready",
               "source_locator": "AyUG-AT 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
-                "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant",
-                "at.agada-tantra.set-3"
-              ]
+                "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-9",
@@ -3009,7 +3436,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.at.32-sthavara-visha-metallic-arsenic-mercury-lead-copper"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-10",
@@ -3028,8 +3460,14 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.at.06-jangama-visha-adhishthana-lakshana",
-                "note.at.07-sarpa-visha-darvikara-mandali-rajimanta"
-              ]
+                "note.at.07-sarpa-visha-darvikara-mandali-rajimanta",
+                "at.agada-tantra.set-2"
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-21",
@@ -3068,7 +3506,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
               "content_ids": [
                 "note.at.17-madya-madatyaya-substance-abuse-ndps"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-12",
@@ -3086,7 +3529,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.at.18-agada-tantra-cancer-perspectives"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-13",
@@ -3105,7 +3553,12 @@
               "content_ids": [
                 "note.at.19-vidhi-vaidyaka-intro-bns-bnss-bsa",
                 "at.agada-tantra.set-4"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-22",
@@ -3141,7 +3594,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
               "content_ids": [
                 "note.at.21-legal-procedures-courts-inquest-evidence"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-23",
@@ -3180,7 +3638,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 19 (Paper I); Table 2 point 19",
               "content_ids": [
                 "note.at.24-thanatology-death-autopsy-exhumation-thota"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-6",
@@ -3199,7 +3662,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
               "content_ids": [
                 "note.at.14-asphyxial-deaths"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-at1-24",
@@ -3255,7 +3723,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 23 (Paper I); Table 2 point 23",
               "content_ids": [
                 "note.at.30-sexual-offences-rape-pocso"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-17",
@@ -3274,7 +3747,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 24 (Paper I); Table 2 point 24",
               "content_ids": [
                 "note.at.27-forensic-psychiatry-forensic-science-laboratory"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-at1-26",
@@ -3310,7 +3788,12 @@
               "source_locator": "AyUG-AT 2021-22, Table 6F point 26 (Paper I); Table 2 point 26",
               "content_ids": [
                 "note.at.28-laws-acts-rules-regulations"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             }
           ]
         }
@@ -3364,7 +3847,12 @@
               "content_ids": [
                 "note.sa2.su13-sneha-adhyaya",
                 "sa2.charaka-sutra.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-2",
@@ -3383,7 +3871,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.sa2.su14-sveda-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-3",
@@ -3402,7 +3895,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.sa2.su15-upakalpaniya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-4",
@@ -3421,7 +3919,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
               "content_ids": [
                 "note.sa2.su16-chikitsaprabhritiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-5",
@@ -3440,7 +3943,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
                 "note.sa2.su17-kiyantahshirasiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-6",
@@ -3459,7 +3967,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.sa2.su18-trishothiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-7",
@@ -3477,7 +3990,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.sa2.su19-ashtodariya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-8",
@@ -3495,7 +4013,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.sa2.su20-maharoga-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-9",
@@ -3514,7 +4037,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
                 "note.sa2.su21-ashtauninditiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-10",
@@ -3534,7 +4062,12 @@
               "content_ids": [
                 "note.sa2.su22-langhanabrimhaniya-adhyaya",
                 "sa2.charaka-sutra.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-11",
@@ -3553,7 +4086,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.sa2.su23-santarpaniya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-12",
@@ -3572,7 +4110,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
               "content_ids": [
                 "note.sa2.su24-vidhishonitiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-13",
@@ -3591,7 +4134,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
               "content_ids": [
                 "note.sa2.su25-yajjahpurushiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-14",
@@ -3610,7 +4158,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.sa2.su26-atreyabhadrakapyiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-15",
@@ -3628,7 +4181,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
               "content_ids": [
                 "note.sa2.su27-annapanavidhi-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-16",
@@ -3647,7 +4205,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 16 (Paper I); Table 2 point 16",
               "content_ids": [
                 "note.sa2.su28-vividhashitapitiya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-17",
@@ -3665,7 +4228,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
               "content_ids": [
                 "note.sa2.su29-dashapranayataniya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-18",
@@ -3684,7 +4252,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 18 (Paper I); Table 2 point 18",
               "content_ids": [
                 "note.sa2.su30-arthedashamahamuliya-adhyaya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-19",
@@ -3705,7 +4278,12 @@
               "content_ids": [
                 "note.sa2.ni01-jvara-nidana",
                 "sa2.charaka-nidana.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-20",
@@ -3724,7 +4302,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
               "content_ids": [
                 "note.sa2.ni02-raktapitta-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-21",
@@ -3742,7 +4325,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 21 (Paper I); Table 2 point 21",
               "content_ids": [
                 "note.sa2.ni03-gulma-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-22",
@@ -3761,7 +4349,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 22 (Paper I); Table 2 point 22",
               "content_ids": [
                 "note.sa2.ni04-prameha-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-23",
@@ -3780,7 +4373,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 23 (Paper I); Table 2 point 23",
               "content_ids": [
                 "note.sa2.ni05-kushtha-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-24",
@@ -3799,7 +4397,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 24 (Paper I); Table 2 point 24",
               "content_ids": [
                 "note.sa2.ni06-shosha-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-25",
@@ -3818,7 +4421,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 25 (Paper I); Table 2 point 25",
               "content_ids": [
                 "note.sa2.ni07-unmada-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-26",
@@ -3837,7 +4445,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 26 (Paper I); Table 2 point 26",
               "content_ids": [
                 "note.sa2.ni08-apasmara-nidana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-27",
@@ -3858,7 +4471,12 @@
               "content_ids": [
                 "note.sa2.vi01-rasa-vimana",
                 "sa2.charaka-vimana.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-28",
@@ -3877,7 +4495,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 28 (Paper I); Table 2 point 28",
               "content_ids": [
                 "note.sa2.vi02-trividha-kukshiya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-29",
@@ -3896,7 +4519,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 29 (Paper I); Table 2 point 29",
               "content_ids": [
                 "note.sa2.vi03-janapadodhvamsaniya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-30",
@@ -3915,7 +4543,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 30 (Paper I); Table 2 point 30",
               "content_ids": [
                 "note.sa2.vi04-trividha-roga-vishesha-vijnaniya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-31",
@@ -3934,7 +4567,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 31 (Paper I); Table 2 point 31",
               "content_ids": [
                 "note.sa2.vi05-sroto-vimana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-32",
@@ -3953,7 +4591,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 32 (Paper I); Table 2 point 32",
               "content_ids": [
                 "note.sa2.vi06-roganika-vimana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-33",
@@ -3972,7 +4615,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 33 (Paper I); Table 2 point 33",
               "content_ids": [
                 "note.sa2.vi07-vyadhita-rupiya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-34",
@@ -3991,7 +4639,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 34 (Paper I); Table 2 point 34",
               "content_ids": [
                 "note.sa2.vi08-rogabhishagjitiya"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-35",
@@ -4011,7 +4664,12 @@
               "content_ids": [
                 "note.sa2.sha01-katidhapurushiya-purusha-chaturvimshati-tattva",
                 "sa2.sharirasthana.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-36",
@@ -4029,7 +4687,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 36 (Paper I); Table 2 point 36",
               "content_ids": [
                 "note.sa2.sha02-atulyagotriya-shukra-garbha-vikriti"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-37",
@@ -4047,7 +4710,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 37 (Paper I); Table 2 point 37",
               "content_ids": [
                 "note.sa2.sha03-khuddika-garbhavakranti-shad-garbhakara-bhava"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-38",
@@ -4066,7 +4734,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 38 (Paper I); Table 2 point 38",
               "content_ids": [
                 "note.sa2.sha04-mahati-garbhavakranti-masanumasika-vriddhi-sattva"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sa2-39",
@@ -4084,7 +4757,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 39 (Paper I); Table 2 point 39",
               "content_ids": [
                 "note.sa2.sha05-purushavichaya-loka-purusha-samya-moksha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-40",
@@ -4102,7 +4780,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 40 (Paper I); Table 2 point 40",
               "content_ids": [
                 "note.sa2.sha06-shariravichaya-sharira-dhatu-samya-garbha-poshana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-41",
@@ -4120,7 +4803,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 41 (Paper I); Table 2 point 41",
               "content_ids": [
                 "note.sa2.sha07-sharirasankhya-tvak-asthi-pranayatana-anjali-pramana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-42",
@@ -4138,7 +4826,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 42 (Paper I); Table 2 point 42",
               "content_ids": [
                 "note.sa2.sha08-jatisutriya-garbhadhana-garbhini-paricharya-jatakarma"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-43",
@@ -4158,7 +4851,12 @@
               "content_ids": [
                 "note.sa2.in01-varnasvariya-prakriti-vikriti-varna-svara",
                 "sa2.indriyasthana.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-44",
@@ -4175,7 +4873,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 44 (Paper I); Table 2 point 44",
               "content_ids": [
                 "note.sa2.in02-pushpitaka-arishta-gandha-rasa"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-45",
@@ -4192,7 +4895,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 45 (Paper I); Table 2 point 45",
               "content_ids": [
                 "note.sa2.in03-parimarshaniya-sparsha-arishta"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-46",
@@ -4209,7 +4917,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 46 (Paper I); Table 2 point 46",
               "content_ids": [
                 "note.sa2.in04-indriyanika-indriya-arishta"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-47",
@@ -4227,7 +4940,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 47 (Paper I); Table 2 point 47",
               "content_ids": [
                 "note.sa2.in05-purvarupiya-asadhya-purvarupa-svapna"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-48",
@@ -4244,7 +4962,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 48 (Paper I); Table 2 point 48",
               "content_ids": [
                 "note.sa2.in06-katamanishaririya-asadhya-rogi-lakshana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-49",
@@ -4262,7 +4985,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 49 (Paper I); Table 2 point 49",
               "content_ids": [
                 "note.sa2.in07-pannarupiya-chaya-prabha-arishta"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-50",
@@ -4279,7 +5007,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 50 (Paper I); Table 2 point 50",
               "content_ids": [
                 "note.sa2.in08-avakshirasiya-pratichhaya-mukha-chesta-arishta"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-51",
@@ -4296,7 +5029,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 51 (Paper I); Table 2 point 51",
               "content_ids": [
                 "note.sa2.in09-yasyashyavanimittiya-roga-arishta"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-52",
@@ -4314,7 +5052,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 52 (Paper I); Table 2 point 52",
               "content_ids": [
                 "note.sa2.in10-sadyomaraniya-sadyo-marana-lakshana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-53",
@@ -4332,7 +5075,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 53 (Paper I); Table 2 point 53",
               "content_ids": [
                 "note.sa2.in11-anujyotiya-kala-maryada-arishta-paribhasha"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sa2-54",
@@ -4350,7 +5098,12 @@
               "source_locator": "AyUG-SA2 2021-22, Table 6F point 54 (Paper I); Table 2 point 54",
               "content_ids": [
                 "note.sa2.in12-gomayachurniya-duta-shakuna-arogya-lakshana"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             }
           ]
         }
@@ -4404,7 +5157,12 @@
               "content_ids": [
                 "note.sw.01-swastha-swasthya",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw1-topic-02",
@@ -4425,7 +5183,12 @@
               "content_ids": [
                 "note.sw.02-dinacharya",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw1-topic-03",
@@ -4444,7 +5207,12 @@
               "content_ids": [
                 "note.sw.03-ratricharya-nidra-brahmacharya",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw1-topic-04",
@@ -4464,7 +5232,12 @@
               "content_ids": [
                 "note.sw.04-ritucharya",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw1-topic-05",
@@ -4484,7 +5257,12 @@
               "content_ids": [
                 "note.sw.05-roganutpadaniya-vega",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw1-topic-06",
@@ -4503,7 +5281,12 @@
               "content_ids": [
                 "note.sw.06-sadvritta",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw1-topic-07",
@@ -4524,7 +5307,12 @@
               "content_ids": [
                 "note.sw.07-ahara-poshana",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw1-topic-08",
@@ -4544,7 +5332,12 @@
               "content_ids": [
                 "note.sw.08-rasayana-for-swastha",
                 "sw.swasthavritta.set-1"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw1-topic-09",
@@ -4565,7 +5358,12 @@
               "content_ids": [
                 "note.sw.09-yoga-ashtanga-asana-pranayama-shatkarma",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw1-topic-10",
@@ -4584,7 +5382,12 @@
               "content_ids": [
                 "note.sw.10-naturopathy-prakritika-chikitsa",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             }
           ]
         },
@@ -4618,7 +5421,12 @@
               "content_ids": [
                 "note.sw.11-janapadodhvamsa-epidemiology",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw2-topic-12",
@@ -4639,7 +5447,12 @@
               "content_ids": [
                 "note.sw.12-environmental-health",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw2-topic-13",
@@ -4658,7 +5471,12 @@
               "content_ids": [
                 "note.sw.13-disaster-management",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-14",
@@ -4678,7 +5496,12 @@
               "content_ids": [
                 "note.sw.14-occupational-health",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-15",
@@ -4697,7 +5520,12 @@
               "content_ids": [
                 "note.sw.15-school-health-services",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-16",
@@ -4716,7 +5544,12 @@
               "content_ids": [
                 "note.sw.16-disinfection",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-17",
@@ -4737,7 +5570,12 @@
               "content_ids": [
                 "note.sw.17-primary-health-care",
                 "sw.swasthavritta.set-2"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw2-topic-18",
@@ -4756,7 +5594,12 @@
               "content_ids": [
                 "note.sw.18-mch-immunisation",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-19",
@@ -4775,7 +5618,12 @@
               "content_ids": [
                 "note.sw.19-family-welfare-programme",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-20",
@@ -4794,7 +5642,12 @@
               "content_ids": [
                 "note.sw.20-preventive-geriatrics",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-21",
@@ -4814,7 +5667,12 @@
               "content_ids": [
                 "note.sw.21-who-international-health-agencies",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-22",
@@ -4833,7 +5691,12 @@
               "content_ids": [
                 "note.sw.22-vital-statistics",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-23",
@@ -4852,7 +5715,12 @@
               "content_ids": [
                 "note.sw.23-health-administration",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             },
             {
               "node_id": "y2-sw2-topic-24",
@@ -4872,7 +5740,12 @@
               "content_ids": [
                 "note.sw.24-national-health-programmes",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": true
+              }
             },
             {
               "node_id": "y2-sw2-topic-25",
@@ -4891,7 +5764,12 @@
               "content_ids": [
                 "note.sw.25-national-health-policy",
                 "sw.swasthavritta.set-3"
-              ]
+              ],
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              }
             }
           ]
         }
