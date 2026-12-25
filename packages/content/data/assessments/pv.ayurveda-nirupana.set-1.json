@@ -34,7 +34,7 @@
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Sharira का Broad meaning: Body (note section 4).",
+      "explanation_hi": "Sharira in its broad meaning is the body — the living organism that is the subject of Ayurveda's study. 'Mind/psychological' is manas, shabda is sound as an object and 'Self' is atma, so those are different categories. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -64,7 +64,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Chakshu का Principal object: Rupa (note section 5).",
+      "explanation_hi": "The principal object of chakshu is rupa — form and colour are what the eye receives. Rasa belongs to rasana, shabda to shrotra and gandha to ghrana, so they belong to other faculties. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -304,7 +304,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Tvak का Principal object: Sparsha (note section 5).",
+      "explanation_hi": "The principal object of tvak is sparsha — touch is what the skin receives. Rasa belongs to the tongue, shabda to the ear, and 'sense faculties' names the indriyas themselves, so those are wrong. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -514,7 +514,7 @@
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Atma का Broad meaning: Self (note section 4).",
+      "explanation_hi": "Atma in its broad meaning is the self — the conscious principle distinct from body and mind. Shabda is sound, 'sense faculties' are the indriyas and 'Conscious principle' restates the self's nature rather than the broad meaning asked for, so the self is the answer. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -544,7 +544,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Shrotra का Principal object: Shabda (note section 5).",
+      "explanation_hi": "The principal object of shrotra is shabda — sound is what the ear receives. Sparsha belongs to tvak, rasa to rasana, and 'Body' is sharira, so those three are wrong. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -874,7 +874,7 @@
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Correct answer: B — Siddhanta.",
+      "explanation_hi": "The principle concerned with an established doctrinal position is siddhanta — a settled conclusion that has been demonstrated and accepted. Pramana is the means of knowledge, upamana a means by similarity and sannikarsha the contact in perception, so they are not settled doctrine. (note section 6)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -904,7 +904,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Correct answer: D — Pratyaksha.",
+      "explanation_hi": "The commonly taught four types of siddhanta are sarvatantra, pratitantra, adhikarana and abhyupagama, so pratyaksha is not one of them — it is a pramana. Sarvatantra, pratitantra and adhikarana all belong to the fourfold scheme, which is why they are not the answer. (note section 6)",
       "refs": [
         "note.padartha-vijnanam.01-ayurveda-nirupana"
       ],
@@ -919,13 +919,15 @@
           "question_id": "pv.ayurveda-nirupana.set-1.w01",
           "kind": "laq",
           "prompt_hi": "Describe Important synonyms and conceptual expressions for Ayu.",
-          "explanation_hi": "The synonyms are not decoration: च. सू. ३०/२२ says of them एकोऽर्थः, they carry one meaning. चेतनानुवृत्ति is the continuation of consciousness, जीवित the living state, धारि what sustains, नित्यग what proceeds without a break, अनुबन्ध what binds on. Each presses on a different face of the same fact, that life is a sustained process and not a moment. The examiner is testing whether the five are read as one definition or as five separate things; a list without एकोऽर्थः misses the verse."
+          "explanation_hi": "The synonyms are not decoration: च. सू. ३०/२२ says of them एकोऽर्थः, they carry one meaning. चेतनानुवृत्ति is the continuation of consciousness, जीवित the living state, धारि what sustains, नित्यग what proceeds without a break, अनुबन्ध what binds on. Each presses on a different face of the same fact, that life is a sustained process and not a moment. The examiner is testing whether the five are read as one definition or as five separate things; a list without एकोऽर्थः misses the verse.",
+          "answer_points": "The five synonyms (चेतनानुवृत्ति, जीवित, धारि, नित्यग, अनुबन्ध) carry one meaning, च. सू. ३०/२२ एकोऽर्थः; continuation of consciousness, the living state, what sustains, what proceeds without a break, what binds on; each names a different face of the same fact, that life is sustained process, not a thing"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w02",
           "kind": "laq",
           "prompt_hi": "Discuss Ayu and Ayurveda with reference to their definition, components, aims and practical significance.",
-          "explanation_hi": "A four-part question needs four parts marked out. आयु is the conjunction of शरीर, इन्द्रिय, सत्त्व and आत्मा (च. सू. १/४२); आयुर्वेद is the knowledge that states हित and अहित, सुख and दुःख, आयु and its मान (च. सू. १/४१). The aims are the pair स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम् (च. सू. ३०/२६). The practical part is where answers thin: because आयु is a conjunction, the science treats regimen, senses, mind and conduct as one subject, so a treatment that restores the body while leaving the mind unaddressed is incomplete on this definition."
+          "explanation_hi": "A four-part question needs four parts marked out. आयु is the conjunction of शरीर, इन्द्रिय, सत्त्व and आत्मा (च. सू. १/४२); आयुर्वेद is the knowledge that states हित and अहित, सुख and दुःख, आयु and its मान (च. सू. १/४१). The aims are the pair स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम् (च. सू. ३०/२६). The practical part is where answers thin: because आयु is a conjunction, the science treats regimen, senses, mind and conduct as one subject, so a treatment that restores the body while leaving the mind unaddressed is incomplete on this definition.",
+          "answer_points": "आयु = conjunction of शरीर, इन्द्रिय, सत्त्व, आत्मा (च. सू. १/४२); आयुर्वेद = knowledge of हित-अहित, सुख-दुःख, आयु and its मान (च. सू. १/४१); aims स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम् (च. सू. ३०/२६); significance rests on prevention plus treatment, which makes the pair practical and not merely definitional"
         }
       ]
     },
@@ -936,61 +938,71 @@
           "question_id": "pv.ayurveda-nirupana.set-1.w03",
           "kind": "saq",
           "prompt_hi": "Meaning of Ayu",
-          "explanation_hi": "आयु is life as the integrated living individual, defined at च. सू. १/४२ as the conjunction of शरीर, इन्द्रिय, सत्त्व and आत्मा that sustains living. The word is not a synonym for the body or for a span of years: the definition names a joining, which is why a body whose senses and mind have come apart is not आयु. Two lines, the definition and that distinction, are what a short note needs."
+          "explanation_hi": "आयु is life as the integrated living individual, defined at च. सू. १/४२ as the conjunction of शरीर, इन्द्रिय, सत्त्व and आत्मा that sustains living. The word is not a synonym for the body or for a span of years: the definition names a joining, which is why a body whose senses and mind have come apart is not आयु. Two lines, the definition and that distinction, are what a short note needs.",
+          "answer_points": "आयु is life as the integrated living individual, not the body and not a span of years; च. सू. १/४२ names a joining of शरीर, इन्द्रिय, सत्त्व and आत्मा; a body whose senses and mind have come apart is therefore not आयु"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w04",
           "kind": "saq",
           "prompt_hi": "Components of Ayu in detail",
-          "explanation_hi": "Four components, each with one line of function. शरीर is the embodied field in which life processes are expressed; इन्द्रिय are the five faculties, श्रोत्र, त्वक्, चक्षुस्, रसना and घ्राण, with their five objects शब्द, स्पर्श, रूप, रस and गन्ध (च. सू. ८/८, ८/११); सत्त्व is the mental dimension, मनस् attending and coordinating; आत्मा is the conscious principle. The line that earns the mark is that knowing arises from the contact of इन्द्रिय, इन्द्रियार्थ, सत्त्व and आत्मा (च. सू. ८/१२), so the four are one apparatus and not four separate topics."
+          "explanation_hi": "Four components, each with one line of function. शरीर is the embodied field in which life processes are expressed; इन्द्रिय are the five faculties, श्रोत्र, त्वक्, चक्षुस्, रसना and घ्राण, with their five objects शब्द, स्पर्श, रूप, रस and गन्ध (च. सू. ८/८, ८/११); सत्त्व is the mental dimension, मनस् attending and coordinating; आत्मा is the conscious principle. The line that earns the mark is that knowing arises from the contact of इन्द्रिय, इन्द्रियार्थ, सत्त्व and आत्मा (च. सू. ८/१२), so the four are one apparatus and not four separate topics.",
+          "answer_points": "शरीर = the field in which life processes are expressed; इन्द्रिय = the five faculties श्रोत्र, त्वक्, चक्षुस्, रसना, घ्राण with their objects शब्द, स्पर्श, रूप, रस, गन्ध (च. सू. ८/८, ८/११); सत्त्व = मनस् attending and coordinating; आत्मा = the conscious principle making the whole sentient; the four are co-equal, which is the point of च. सू. १/४२"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w05",
           "kind": "saq",
           "prompt_hi": "Important synonyms and conceptual expressions for Ayu",
-          "explanation_hi": "The synonyms are one definition in five words. चेतनानुवृत्ति, जीवित, धारि, नित्यग and अनुबन्ध, and च. सू. ३०/२२ says of them एकोऽर्थः, that they carry one meaning. Each presses on a different face of it: continuation of consciousness, the living state, what sustains, what proceeds without break, what binds on. A short note should give the five and then the idea they share, since a bare list is exactly what the verse is warning against."
+          "explanation_hi": "The synonyms are one definition in five words. चेतनानुवृत्ति, जीवित, धारि, नित्यग and अनुबन्ध, and च. सू. ३०/२२ says of them एकोऽर्थः, that they carry one meaning. Each presses on a different face of it: continuation of consciousness, the living state, what sustains, what proceeds without break, what binds on. A short note should give the five and then the idea they share, since a bare list is exactly what the verse is warning against.",
+          "answer_points": "The five synonyms are one definition in five words, च. सू. ३०/२२ एकोऽर्थः; चेतनानुवृत्ति = continuation of consciousness, जीवित = the living state, धारि = what sustains, नित्यग = what proceeds without break, अनुबन्ध = what binds on; a short note should say they are not decorative variants"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w06",
           "kind": "saq",
           "prompt_hi": "Ayurveda — definition and scope",
-          "explanation_hi": "Define the word and then the work. सु. सू. १/१५ gives the nirukti, आयुरस्मिन् विद्यते अनेन वा आयुर्विन्दन्ति इत्यायुर्वेदः, life is present in it and is known through it. च. सू. ३०/२३ gives the ground on which it knows आयु, स्वलक्षणतः, सुखासुखतः, हिताहिततः and प्रमाणाप्रमाणतः, by its own marks, by comfort and discomfort, by benefit and harm, by proof and disproof. The scope follows: the nature of life, the preservation of health and the management of disease, divided into the eight अङ्ग named at च. सू. ३०/२८. An answer that defines the word and stops has given the name, not the scope."
+          "explanation_hi": "Define the word and then the work. सु. सू. १/१५ gives the nirukti, आयुरस्मिन् विद्यते अनेन वा आयुर्विन्दन्ति इत्यायुर्वेदः, life is present in it and is known through it. च. सू. ३०/२३ gives the ground on which it knows आयु, स्वलक्षणतः, सुखासुखतः, हिताहिततः and प्रमाणाप्रमाणतः, by its own marks, by comfort and discomfort, by benefit and harm, by proof and disproof. The scope follows: the nature of life, the preservation of health and the management of disease, divided into the eight अङ्ग named at च. सू. ३०/२८. An answer that defines the word and stops has given the name, not the scope.",
+          "answer_points": "Nirukti first, सु. सू. १/१५ आयुरस्मिन् विद्यते अनेन वा आयुर्विन्दन्ति इत्यायुर्वेदः; then the ground of knowing, च. सू. ३०/२३ स्वलक्षणतः, सुखासुखतः, हिताहिततः, प्रमाणाप्रमाणतः; scope follows from those four ways of knowing आयु"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w07",
           "kind": "saq",
           "prompt_hi": "What does Ayurveda study?",
-          "explanation_hi": "Three things, and the third is the one usually left out. आयुर्वेद studies आयु itself, the nature of life; health, its preservation and promotion; and disease, its diagnosis and management. Beyond the three it takes in the determinants of health, prevention, diet and regimen, therapeutic measures, and the ethical and behavioural side of living. The question is asking whether the candidate sees a knowledge system rather than a list of medicines."
+          "explanation_hi": "Three things, and the third is the one usually left out. आयुर्वेद studies आयु itself, the nature of life; health, its preservation and promotion; and disease, its diagnosis and management. Beyond the three it takes in the determinants of health, prevention, diet and regimen, therapeutic measures, and the ethical and behavioural side of living. The question is asking whether the candidate sees a knowledge system rather than a list of medicines.",
+          "answer_points": "Three objects — आयु itself, health with its preservation and promotion, and disease with its diagnosis and management; the third is the one usually left out; beyond them the determinants of health, prevention, diet and regimen, therapeutics, and ethical and behavioural conduct"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w08",
           "kind": "saq",
           "prompt_hi": "Principal aims of Ayurveda",
-          "explanation_hi": "The two aims are one sentence at च. सू. ३०/२६: स्वस्थस्य स्वास्थ्यरक्षणम्, the protection of the healthy person's health, and आतुरस्य विकारप्रशमनम्, the pacification of the disorder in the diseased. Keep the order, since the verse puts preservation before treatment and that is the classical ground of स्वस्थवृत्त. Saying that the pair makes the science preventive before it is curative shows the verse has been read rather than recited."
+          "explanation_hi": "The two aims are one sentence at च. सू. ३०/२६: स्वस्थस्य स्वास्थ्यरक्षणम्, the protection of the healthy person's health, and आतुरस्य विकारप्रशमनम्, the pacification of the disorder in the diseased. Keep the order, since the verse puts preservation before treatment and that is the classical ground of स्वस्थवृत्त. Saying that the pair makes the science preventive before it is curative shows the verse has been read rather than recited.",
+          "answer_points": "च. सू. ३०/२६ gives the pair — स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम्; keep the order, since preservation comes before treatment and that is the classical ground of स्वस्थवृत्त; the first is an active regimen for the healthy, not a passive wish"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w09",
           "kind": "saq",
           "prompt_hi": "Explain the four components of Ayu.",
-          "explanation_hi": "शरीर is the body as the field where life processes are expressed; इन्द्रिय are the faculties that put the person in contact with the world; सत्त्व or मनस् is the mind that attends, coordinates and processes; आत्मा is the conscious principle that makes the whole sentient. The point of the four is that they are co-equal, and च. सू. १/४२ joins them in a single संयोग rather than ranking them. Reducing आयु to the body alone is the error the definition exists to prevent."
+          "explanation_hi": "शरीर is the body as the field where life processes are expressed; इन्द्रिय are the faculties that put the person in contact with the world; सत्त्व or मनस् is the mind that attends, coordinates and processes; आत्मा is the conscious principle that makes the whole sentient. The point of the four is that they are co-equal, and च. सू. १/४२ joins them in a single संयोग rather than ranking them. Reducing आयु to the body alone is the error the definition exists to prevent.",
+          "answer_points": "शरीर = body as the field of life processes; इन्द्रिय = faculties putting the person in contact with the world; सत्त्व/मनस् = mind that attends, coordinates and processes; आत्मा = conscious principle that makes the whole sentient; they are co-equal, as च. सू. १/४२ implies by joining them"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w10",
           "kind": "saq",
           "prompt_hi": "Define Ayurveda.",
-          "explanation_hi": "Give the nirukti first and then the subject. सु. सू. १/१५ derives the word, आयुरस्मिन् विद्यते अनेन वा आयुर्विन्दन्ति इत्यायुर्वेदः, life is in it and is known through it. The subject is stated at च. सू. १/४१ as what benefits and harms, comfort and distress, आयु itself and its measure. A one-line answer should carry both, because the nirukti alone explains the name while the sutra alone leaves the name unexplained."
+          "explanation_hi": "Give the nirukti first and then the subject. सु. सू. १/१५ derives the word, आयुरस्मिन् विद्यते अनेन वा आयुर्विन्दन्ति इत्यायुर्वेदः, life is in it and is known through it. The subject is stated at च. सू. १/४१ as what benefits and harms, comfort and distress, आयु itself and its measure. A one-line answer should carry both, because the nirukti alone explains the name while the sutra alone leaves the name unexplained.",
+          "answer_points": "Nirukti first, सु. सू. १/१५ आयुरस्मिन् विद्यते अनेन वा आयुर्विन्दन्ति इत्यायुर्वेदः; then the subject, च. सू. १/४१ — what benefits and harms, comfort and distress, आयु itself and its measure; a one-line answer should carry both, since the word and the subject are separate claims"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w11",
           "kind": "saq",
           "prompt_hi": "Explain the two fundamental aims of Ayurveda.",
-          "explanation_hi": "स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम्, च. सू. ३०/२६. The first is not a passive wish for good health but a regimen for the healthy, which is why स्वस्थवृत्त exists as a subject of its own; the second is the removal of the disorder rather than its suppression. State them as a pair, since Ayurveda is preventive and curative in one sentence, and the preventive half comes first."
+          "explanation_hi": "स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम्, च. सू. ३०/२६. The first is not a passive wish for good health but a regimen for the healthy, which is why स्वस्थवृत्त exists as a subject of its own; the second is the removal of the disorder rather than its suppression. State them as a pair, since Ayurveda is preventive and curative in one sentence, and the preventive half comes first.",
+          "answer_points": "स्वस्थस्य स्वास्थ्यरक्षणम् and आतुरस्य विकारप्रशमनम्, च. सू. ३०/२६; the first is a regimen for the healthy, which is why स्वस्थवृत्त exists as its own subject; the second is removal of the disorder, not its suppression; state them as a pair, since Ayurveda is preventive and curative at once"
         },
         {
           "question_id": "pv.ayurveda-nirupana.set-1.w12",
           "kind": "saq",
           "prompt_hi": "Define Siddhanta and enumerate its types.",
-          "explanation_hi": "च. वि. ८/३७ defines सिद्धान्त as the conclusion that examiners establish after examining a matter in many ways and proving it with reasons, so examination, proof and establishment are all inside the definition. The four types follow in the same sutra: सर्वतन्त्र, प्रतितन्त्र, अधिकरण and अभ्युपगम. Naming the four without the definition is the commonest short answer and it loses the marks the definition carries."
+          "explanation_hi": "च. वि. ८/३७ defines सिद्धान्त as the conclusion that examiners establish after examining a matter in many ways and proving it with reasons, so examination, proof and establishment are all inside the definition. The four types follow in the same sutra: सर्वतन्त्र, प्रतितन्त्र, अधिकरण and अभ्युपगम. Naming the four without the definition is the commonest short answer and it loses the marks the definition carries.",
+          "answer_points": "च. वि. ८/३७ defines सिद्धान्त as the settled conclusion reached after examining a matter in many ways and proving it with reasons, so examination, proof and establishment are all inside the definition; the four types in the same sutra are सर्वतन्त्र, प्रतितन्त्र, अधिकरण and अभ्युपगम; naming the four without the definition is incomplete"
         }
       ]
     }

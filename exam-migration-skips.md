@@ -141,3 +141,19 @@ Nothing has been rewritten on this basis. One row per pair.
 - Removed as not questions: 33
 - Skipped as unanswerable from the note: 15
 - Redundant pairs found: 65
+
+## MCQ explanations — skipped (could not ground in the item's own note)
+
+- `sa1.intro-sharangadhara-samhita.set-1.q18` (भैषज्य कल्पना — Where it is used): the note's section-3 table cell is the cross-reference code "AyUG-RB", a registry pointer, not a statement about भैषज्य कल्पना. Explaining the option would mean inventing what the code stands for. Left as is; needs a parent decision on whether the code should be expanded in the note.
+
+## MCQ explanations — skipped: the item needs a decision, not an explanation
+
+Five items were fixed on approval and removed from this list: pv.upamana q18 (key moved to the pramana definition), pv.upamana q20 (key moved to the therapeutic-caution option), pv.yukti q18 (option d replaced with the note's definition), pv.anumana q21 (prompt rewritten to ask for the साध्य, stray quotes stripped), pv.karya-karana q17 (prompt rewritten, options b–d replaced). Each now carries an explanation. The proposal they were approved from is `mcq-item-fix-proposals.md`.
+
+Still skipped, because each needs a decision about what the item was meant to test:
+
+- `ks.tridosha.set-1.q12` ("पित्त — गुण क्या है?", options चल / तीक्ष्ण / रूक्ष / सर-द्रव): the key is तीक्ष्ण, but the fourth option "सर / द्रव" is also a गुण of पित्त in अ. हृ. सू. १/११. Two options are correct as written, so no explanation can rule the fourth out. The item needs the option changed, not an explanation.
+- `ks.tridosha.set-1.q25` ("खर (rough) — पित्त क्या है?", options तीक्ष्ण / द्रव / उष्ण / लघु): खर is a वात गुण, and all four options are गुण of पित्त. The intended pairing is not stated anywhere in the note, so any pick would be my invention.
+- `pv.guna-vijnaneeyam.set-1.q22` ("Pair क्या है?"): the key is Guru–Laghu, but Manda–Tikshna, Sandra–Drava and Shita–Ushna are all genuine gurvadi pairs too, and the question does not say which guna's pair is meant. Four correct options; needs the prompt narrowed.
+- `sn.sandhi.set-1.q11` (पुनः + रमते): the key is 'पुना रमते' (विसर्ग-लोप), but 'पुनर्रमते' (विसर्ग → र्, हशि च) is also a valid sandhi outcome and is offered as a distractor. Two defensible answers as written.
+- `ks.mala.set-1.q09` (मूत्र का प्राकृत कर्म): the note's mala कर्म table did not load cleanly, and the three distractor options (क्लेद-विधृति, अवष्टम्भ, किट्ट का द्रव भाग) belong to other मल / कफ entries whose attribution I could not confirm. Needs the note's कर्म table read before it can be written.

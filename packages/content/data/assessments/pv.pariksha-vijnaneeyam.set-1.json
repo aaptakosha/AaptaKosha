@@ -34,7 +34,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Means of valid knowledge",
+      "explanation_hi": "Pramana means the means of valid knowledge — the instrument by which right knowledge arises. The object known is prameya, invalid knowledge is aprama and the knower is pramata, so those three name other members of the set. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -64,7 +64,7 @@
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "Object of knowledge",
+      "explanation_hi": "Prameya means the object of knowledge — what is known through a pramana. Pramana is the means, prama is valid knowledge itself and aprama is error, so they are the other terms of the group. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -94,7 +94,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "Pramata",
+      "explanation_hi": "The knower is pramata — the one in whom valid knowledge arises. Prameya is the object, pramana the means and aprama invalid knowledge, so none of them names the knower. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -124,7 +124,7 @@
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Upamana",
+      "explanation_hi": "The chaturvidha pariksha of Charaka is aptopadesha, pratyaksha, anumana and yukti, so upamana is not one of the four. Aptopadesha, pratyaksha and anumana all belong to that fourfold scheme, which is why they are not the answer. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -154,7 +154,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Yukti",
+      "explanation_hi": "Rational integration of multiple clinical factors is yukti — the planning intelligence that combines several known means into one judgement. Pratyaksha is perception, aprama is error and prameya is the object, so none of them integrates factors. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -184,7 +184,7 @@
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "Enumeration of Pramanas varies among philosophical schools.",
+      "explanation_hi": "The correct statement is that the enumeration of pramanas varies between darshanas — Nyaya counts four, others add or drop one — so the list is not fixed across schools. Claiming every darshana accepts the same list, that pramana and prameya are one, or that pariksha has no scheme are all wrong. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -214,7 +214,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "Pramata का Meaning: Knower (note section 15).",
+      "explanation_hi": "Pramata means the knower. 'Valid knowledge' is prama, 'Pratyaksha, Anumana' are means and 'Means of valid knowledge' is pramana, so they name other members of the set. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -334,7 +334,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "Aprama का Meaning: Invalid knowledge (note section 15).",
+      "explanation_hi": "Aprama means invalid knowledge — a wrong cognition such as mistaking a rope for a snake. 'Valid knowledge' is prama, 'object known' is prameya and 'incorrect conclusion' describes one form of error rather than the category, so they are wrong. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -394,7 +394,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Pratyaksha का Example: Observed sign (note section 25).",
+      "explanation_hi": "The example of pratyaksha is an observed sign — something directly seen, such as the patient's appearance at examination. Inferring something hidden is anumana, selecting treatment is yukti and the physician as examiner is the pramata, so those are not examples of perception. (note section 5)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -574,7 +574,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "Prameya का Meaning: Object known (note section 15).",
+      "explanation_hi": "Prameya means the object known. 'Means of valid knowledge' is pramana, 'invalid knowledge' is aprama and 'knower' is pramata, so those three are the other terms. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -694,7 +694,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "Prama का Meaning: Valid knowledge (note section 15).",
+      "explanation_hi": "Prama means valid knowledge — the correct cognition itself, as distinct from the means that produce it. The knower is pramata, 'correct conclusion' describes one instance and 'object known' is prameya, so they are wrong. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
@@ -799,43 +799,50 @@
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w01",
           "kind": "laq",
           "prompt_hi": "Describe Definition and significance.",
-          "explanation_hi": "परीक्षा is examination, the disciplined testing of a claim before it is allowed to guide action, and Charaka defines it by its motive: जिज्ञासा नाम परीक्षा, the wish to know rightly is examination itself (च. वि. ८/४६). Its significance follows from that, since examination begins before the senses engage and परीक्षा without जिज्ञासा decays into ritual inspection. The verse also promises भेषजपरीक्षा later in the text, which ties the chapter to the dravyaguna examination of drugs."
+          "explanation_hi": "परीक्षा is examination, the disciplined testing of a claim before it is allowed to guide action, and Charaka defines it by its motive: जिज्ञासा नाम परीक्षा, the wish to know rightly is examination itself (च. वि. ८/४६). Its significance follows from that, since examination begins before the senses engage and परीक्षा without जिज्ञासा decays into ritual inspection. The verse also promises भेषजपरीक्षा later in the text, which ties the chapter to the dravyaguna examination of drugs.",
+          "answer_points": "परीक्षा is the disciplined testing of a claim before it is allowed to guide action; Charaka defines it by its motive — जिज्ञासा नाम परीक्षा, the wish to know rightly; its significance is that प्रमा is judged by object match, so a confidently held conclusion still has to be tested"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w02",
           "kind": "laq",
           "prompt_hi": "Define Pariksha and explain its significance, necessity and utility in Ayurveda.",
-          "explanation_hi": "परीक्षा is the disciplined testing of a claim before it guides action, defined by Charaka through its motive, जिज्ञासा नाम परीक्षा (च. वि. ८/४६). Its necessity is that no conclusion is safe merely because it is confidently held, since प्रमा is defined by object match and never by the knower's confidence. Its utility is practical: the chain of प्रमाता, प्रमाण, प्रमेय and प्रमा gives diagnosis and treatment a method that can be checked and repaired, so a wrong link is corrected at its own place rather than by starting again. Without examination the aims of च. सू. ३०/२६ fail on both sides, protection of the healthy and calming of the disordered."
+          "explanation_hi": "परीक्षा is the disciplined testing of a claim before it guides action, defined by Charaka through its motive, जिज्ञासा नाम परीक्षा (च. वि. ८/४६). Its necessity is that no conclusion is safe merely because it is confidently held, since प्रमा is defined by object match and never by the knower's confidence. Its utility is practical: the chain of प्रमाता, प्रमाण, प्रमेय and प्रमा gives diagnosis and treatment a method that can be checked and repaired, so a wrong link is corrected at its own place rather than by starting again. Without examination the aims of च. सू. ३०/२६ fail on both sides, protection of the healthy and calming of the disordered.",
+          "answer_points": "Defined through जिज्ञासा नाम परीक्षा (च. वि. ८/४६); its necessity is that no conclusion is safe merely because it is held firmly, since प्रमा is object match and not certainty; its utility is a checkable chain of प्रमाता, प्रमाण, प्रमेय and प्रमा, where a failed link is repaired at its own place"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w03",
           "kind": "laq",
           "prompt_hi": "Define Prama, Aprama, Prameya, Pramata and Pramana and explain their interrelationship.",
-          "explanation_hi": "The chain has four terms. प्रमाता is the knower, carrying trained senses, disciplined inference and respect for instruction together. प्रमाण is the instrument operation, प्रमाकरणं प्रमाणम्, the senses, the inferential mark or authoritative words actually used. प्रमेय is the knowable object, stated as a bounded object before any instrument is chosen. प्रमा is valid cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः. अप्रमा is the failure of the same chain through wrong object match, defective instrument or corrupted operation. The relationship is a chain, since a conclusion is प्रमा only when all three preceding links hold, and each failed link has its own remedy."
+          "explanation_hi": "The chain has four terms. प्रमाता is the knower, carrying trained senses, disciplined inference and respect for instruction together. प्रमाण is the instrument operation, प्रमाकरणं प्रमाणम्, the senses, the inferential mark or authoritative words actually used. प्रमेय is the knowable object, stated as a bounded object before any instrument is chosen. प्रमा is valid cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः. अप्रमा is the failure of the same chain through wrong object match, defective instrument or corrupted operation. The relationship is a chain, since a conclusion is प्रमा only when all three preceding links hold, and each failed link has its own remedy.",
+          "answer_points": "प्रमाता is the knower, carrying trained senses, disciplined inference and respect for instruction together; प्रमाण is the instrument operation, प्रमाकरणं प्रमाणम्; प्रमेय is the bounded knowable object; प्रमा is cognition matching its object and अप्रमा the failure of the same chain; the relation is one chain, so a defect anywhere yields अप्रमा"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w04",
           "kind": "laq",
           "prompt_hi": "Discuss the enumeration of Pramanas according to different philosophical schools.",
-          "explanation_hi": "Nyaya counts four kinds of valid experience, प्रत्यक्ष, अनुमिति, उपमिति and शाब्द, and its four are operation families rather than subject chapters. Charaka keeps three for disease knowledge, आप्तोपदेश, प्रत्यक्ष and अनुमान (च. वि. ४/३), and four in the wider examination teaching with युक्ति named among them. The two lists answer different questions: threefold for the disease particular, fourfold for examination at large. उपमान and युक्ति are not denied by the threefold list, they are subsumed under the heads that carry the clinic directly."
+          "explanation_hi": "Nyaya counts four kinds of valid experience, प्रत्यक्ष, अनुमिति, उपमिति and शाब्द, and its four are operation families rather than subject chapters. Charaka keeps three for disease knowledge, आप्तोपदेश, प्रत्यक्ष and अनुमान (च. वि. ४/३), and four in the wider examination teaching with युक्ति named among them. The two lists answer different questions: threefold for the disease particular, fourfold for examination at large. उपमान and युक्ति are not denied by the threefold list, they are subsumed under the heads that carry the clinic directly.",
+          "answer_points": "Nyaya counts four — प्रत्यक्ष, अनुमिति, उपमिति and शाब्द, and these are operation families rather than subject chapters; Charaka keeps three for disease knowledge — आप्तोपदेश, प्रत्यक्ष and अनुमान; the difference is purpose, since the clinical list is chosen for what examination of a patient needs"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w05",
           "kind": "laq",
           "prompt_hi": "Explain Chaturvidha-Parikshavidhi with suitable Ayurvedic examples.",
-          "explanation_hi": "The fourfold परीक्षाविधि is आप्तोपदेश, प्रत्यक्ष, अनुमान and युक्ति. आप्तोपदेश is authoritative instruction, as the classical staging of a disease taken from the texts. प्रत्यक्ष is perception through sense-object contact, as the physician seeing the patient's swelling, colour or tongue. अनुमान is knowledge preceded by perception through a mark, as fire inferred from smoke or a dosha state inferred from its signs. युक्ति is examination by yoked factors, as a multi-factor clinical outcome reasoned from several observations held together. The examples must show the operation being used, since each head is an instrument rather than a topic."
+          "explanation_hi": "The fourfold परीक्षाविधि is आप्तोपदेश, प्रत्यक्ष, अनुमान and युक्ति. आप्तोपदेश is authoritative instruction, as the classical staging of a disease taken from the texts. प्रत्यक्ष is perception through sense-object contact, as the physician seeing the patient's swelling, colour or tongue. अनुमान is knowledge preceded by perception through a mark, as fire inferred from smoke or a dosha state inferred from its signs. युक्ति is examination by yoked factors, as a multi-factor clinical outcome reasoned from several observations held together. The examples must show the operation being used, since each head is an instrument rather than a topic.",
+          "answer_points": "Four heads — आप्तोपदेश, प्रत्यक्ष, अनुमान and युक्ति; आप्तोपदेश is authoritative instruction, as classical staging taken from the texts; प्रत्यक्ष is perception of the present patient; अनुमान is inference from a mark, as a dosha state from its signs; युक्ति is the yoking of factors, as a multi-factor outcome reasoned from several observations together"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w06",
           "kind": "laq",
           "prompt_hi": "Explain the application of Pariksha in Nidana and Chikitsa.",
-          "explanation_hi": "In निदान the पदार्थ is sharpened first, the disease particular with its cause, prodrome, form, complication and course, and then instruments are chosen to match, authoritative staging checked by प्रत्यक्ष and अनुमान in the living patient. In चिकित्सा the same chain governs the plan and its review, since a formulation is examined before it is given and its effect examined after. Diagnosis is प्रमा only when प्रमेय, प्रमाण and प्रमाता all hold, which is why a correct-looking diagnosis reached by a defective instrument is अप्रमा rather than good luck."
+          "explanation_hi": "In निदान the पदार्थ is sharpened first, the disease particular with its cause, prodrome, form, complication and course, and then instruments are chosen to match, authoritative staging checked by प्रत्यक्ष and अनुमान in the living patient. In चिकित्सा the same chain governs the plan and its review, since a formulation is examined before it is given and its effect examined after. Diagnosis is प्रमा only when प्रमेय, प्रमाण and प्रमाता all hold, which is why a correct-looking diagnosis reached by a defective instrument is अप्रमा rather than good luck.",
+          "answer_points": "In निदान the प्रमेय is sharpened first — the disease particular with cause, prodrome, form, complication and course — and instruments are then chosen to match, with authoritative staging checked against what perception and inference show; in चिकित्सा the same chain audits outcome, so a treatment that fails sends the examination back to the link that was weak"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w07",
           "kind": "laq",
           "prompt_hi": "Discuss the role of Pratyaksha, Anumana and Yukti in clinical decision-making.",
-          "explanation_hi": "प्रत्यक्ष supplies the present state, the signs and the response in front of the physician. अनुमान extends beyond the visible, reading a dosha state or a complication from its mark. युक्ति holds several factors together where no single observation settles the matter, which is where परीक्षा is strongest and where guesswork is most tempting. In the clinic they are used in that order and checked against each other, with आप्तोपदेश as the staging frame, and no one operation may borrow the strength of another."
+          "explanation_hi": "प्रत्यक्ष supplies the present state, the signs and the response in front of the physician. अनुमान extends beyond the visible, reading a dosha state or a complication from its mark. युक्ति holds several factors together where no single observation settles the matter, which is where परीक्षा is strongest and where guesswork is most tempting. In the clinic they are used in that order and checked against each other, with आप्तोपदेश as the staging frame, and no one operation may borrow the strength of another.",
+          "answer_points": "प्रत्यक्ष supplies the present state, the signs and the response in front of the physician; अनुमान extends beyond the visible, reading a dosha state or a complication from its mark; युक्ति holds several factors together and reasons the joint outcome, which is what clinical decisions usually require"
         }
       ]
     },
@@ -846,121 +853,141 @@
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w08",
           "kind": "saq",
           "prompt_hi": "Meaning of Pariksha",
-          "explanation_hi": "परीक्षा is examination, the disciplined testing of a claim before it guides action, defined by Charaka through जिज्ञासा, the wish to know rightly (च. वि. ८/४६)."
+          "explanation_hi": "परीक्षा is examination, the disciplined testing of a claim before it guides action, defined by Charaka through जिज्ञासा, the wish to know rightly (च. वि. ८/४६).",
+          "answer_points": "Examination, the disciplined testing of a claim before it guides action; defined by Charaka through जिज्ञासा, the wish to know rightly (च. वि. ८/४६)"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w09",
           "kind": "saq",
           "prompt_hi": "Definition and significance",
-          "explanation_hi": "Examination as disciplined testing before action, defined as जिज्ञासा नाम परीक्षा (च. वि. ८/४६). Its significance is that प्रमा is judged by object match, so a confidently held conclusion still needs examination before it is acted on."
+          "explanation_hi": "Examination as disciplined testing before action, defined as जिज्ञासा नाम परीक्षा (च. वि. ८/४६). Its significance is that प्रमा is judged by object match, so a confidently held conclusion still needs examination before it is acted on.",
+          "answer_points": "Disciplined testing before action, defined as जिज्ञासा नाम परीक्षा (च. वि. ८/४६); its significance is that प्रमा is judged by object match, so a confidently held conclusion still stands open to test"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w10",
           "kind": "saq",
           "prompt_hi": "Necessity of Pariksha",
-          "explanation_hi": "Because confidence is not evidence. प्रमा is defined as cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः, never by the knower's certainty, so without परीक्षा a wrong judgement passes for knowledge and the aims of च. सू. ३०/२६ fail on both sides."
+          "explanation_hi": "Because confidence is not evidence. प्रमा is defined as cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः, never by the knower's certainty, so without परीक्षा a wrong judgement passes for knowledge and the aims of च. सू. ३०/२६ fail on both sides.",
+          "answer_points": "Because confidence is not evidence; प्रमा is cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः, never the knower's certainty, so without परीक्षा a wrong judgement passes as knowledge"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w11",
           "kind": "saq",
           "prompt_hi": "Utility of Pariksha",
-          "explanation_hi": "It supplies a checkable chain, प्रमाता, प्रमाण, प्रमेय and प्रमा, so diagnosis and treatment can be tested and a failed link repaired at its own place. That is why examination is where युक्ति earns its place as method rather than as guesswork."
+          "explanation_hi": "It supplies a checkable chain, प्रमाता, प्रमाण, प्रमेय and प्रमा, so diagnosis and treatment can be tested and a failed link repaired at its own place. That is why examination is where युक्ति earns its place as method rather than as guesswork.",
+          "answer_points": "It supplies a checkable chain — प्रमाता, प्रमाण, प्रमेय and प्रमा — so diagnosis and treatment can be tested and a failed link repaired at its own place; that is why examination is where युक्ति becomes visible"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w12",
           "kind": "saq",
           "prompt_hi": "The five epistemological terms",
-          "explanation_hi": "प्रमाता the knower, प्रमाण the instrument operation, प्रमेय the knowable object, प्रमा valid cognition matching its object, and अप्रमा the failure of the same chain. Together they form the examination chain of the chapter."
+          "explanation_hi": "प्रमाता the knower, प्रमाण the instrument operation, प्रमेय the knowable object, प्रमा valid cognition matching its object, and अप्रमा the failure of the same chain. Together they form the examination chain of the chapter.",
+          "answer_points": "प्रमाता the knower; प्रमाण the instrument operation; प्रमेय the knowable object; प्रमा valid cognition matching its object; अप्रमा the failure of the same chain; together they form the examination chain"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w13",
           "kind": "saq",
           "prompt_hi": "Define Pariksha.",
-          "explanation_hi": "The disciplined testing of a claim before it is allowed to guide action, defined by Charaka as जिज्ञासा नाम परीक्षा, the wish to know rightly (च. वि. ८/४६)."
+          "explanation_hi": "The disciplined testing of a claim before it is allowed to guide action, defined by Charaka as जिज्ञासा नाम परीक्षा, the wish to know rightly (च. वि. ८/४६).",
+          "answer_points": "The disciplined testing of a claim before it is allowed to guide action; defined by Charaka as जिज्ञासा नाम परीक्षा, the wish to know rightly (च. वि. ८/४६)"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w14",
           "kind": "saq",
           "prompt_hi": "Explain the significance of Pariksha.",
-          "explanation_hi": "Its significance is that it converts knowledge into a checkable chain. प्रमा is defined by object match rather than by confidence, so examination is the discipline that keeps a confident error from guiding treatment, and it is the gate through which the later categories of reasoning must pass."
+          "explanation_hi": "Its significance is that it converts knowledge into a checkable chain. प्रमा is defined by object match rather than by confidence, so examination is the discipline that keeps a confident error from guiding treatment, and it is the gate through which the later categories of reasoning must pass.",
+          "answer_points": "It converts knowledge into a checkable chain; प्रमा is defined by object match rather than confidence, so examination is the discipline that keeps a confident error from passing as knowledge"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w15",
           "kind": "saq",
           "prompt_hi": "Define Prama.",
-          "explanation_hi": "Valid cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः, यथार्थ अनुभव. Silver judged in silver is the school example; fever judged as fever in the febrile patient is the clinical face."
+          "explanation_hi": "Valid cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः, यथार्थ अनुभव. Silver judged in silver is the school example; fever judged as fever in the febrile patient is the clinical face.",
+          "answer_points": "Valid cognition matching its object, तद्वति तत्प्रकारकोऽनुभवः, यथार्थ अनुभव; silver judged as silver is the school example, and fever judged as fever in the febrile patient is the clinical face"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w16",
           "kind": "saq",
           "prompt_hi": "Define Aprama.",
-          "explanation_hi": "Invalid cognition, the failure case of the same chain: wrong object match, defective instrument or corrupted operation, as shell judged silver in dim light. Each failed link has its own remedy, retraining, method repair or restatement."
+          "explanation_hi": "Invalid cognition, the failure case of the same chain: wrong object match, defective instrument or corrupted operation, as shell judged silver in dim light. Each failed link has its own remedy, retraining, method repair or restatement.",
+          "answer_points": "Invalid cognition, the failure case of the same chain — wrong object match, defective instrument or corrupted operation, as shell judged silver in dim light; each failed link has its own remedy"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w17",
           "kind": "saq",
           "prompt_hi": "Define Prameya.",
-          "explanation_hi": "The knowable object, stated as a bounded object before any instrument is chosen: the disease particular, the dosha state, the dravya profile or the prognosis. Sharpening the प्रमेय is the first therapeutic act of examination."
+          "explanation_hi": "The knowable object, stated as a bounded object before any instrument is chosen: the disease particular, the dosha state, the dravya profile or the prognosis. Sharpening the प्रमेय is the first therapeutic act of examination.",
+          "answer_points": "The knowable object, stated as a bounded object before any instrument is chosen — the disease particular, the dosha state, the dravya profile or the prognosis; sharpening the प्रमेय is the first act of examination"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w18",
           "kind": "saq",
           "prompt_hi": "Define Pramata.",
-          "explanation_hi": "The knower. The physician as प्रमाता carries trained senses, disciplined inference and respect for authoritative instruction together, since an untrained प्रमाता corrupts every प्रमाण he handles."
+          "explanation_hi": "The knower. The physician as प्रमाता carries trained senses, disciplined inference and respect for authoritative instruction together, since an untrained प्रमाता corrupts every प्रमाण he handles.",
+          "answer_points": "The knower; the physician as प्रमाता carries trained senses, disciplined inference and respect for authoritative instruction together, since an untrained प्रमाता corrupts every प्रमाण he handles"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w19",
           "kind": "saq",
           "prompt_hi": "Define Pramana.",
-          "explanation_hi": "The instrument of valid cognition, प्रमाकरणं प्रमाणम्: senses operating on objects, the inferential mark operating on a known sign, authoritative words operating on hearing. It is always an operation, never the result and never the knower."
+          "explanation_hi": "The instrument of valid cognition, प्रमाकरणं प्रमाणम्: senses operating on objects, the inferential mark operating on a known sign, authoritative words operating on hearing. It is always an operation, never the result and never the knower.",
+          "answer_points": "The instrument of valid cognition, प्रमाकरणं प्रमाणम् — senses operating on objects, the inferential mark operating on a known sign, authoritative words operating on hearing; it is always an operation, never the person"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w20",
           "kind": "saq",
           "prompt_hi": "Differentiate Prama and Aprama.",
-          "explanation_hi": "प्रमा matches its object and अप्रमा does not. The difference is not confidence, since a confident wrong judgement is अप्रमा, and not effort, since a defective instrument fails however carefully it is used. अप्रमा is diagnosed by tracing which link failed, and the remedy belongs to that link."
+          "explanation_hi": "प्रमा matches its object and अप्रमा does not. The difference is not confidence, since a confident wrong judgement is अप्रमा, and not effort, since a defective instrument fails however carefully it is used. अप्रमा is diagnosed by tracing which link failed, and the remedy belongs to that link.",
+          "answer_points": "प्रमा matches its object and अप्रमा does not; the difference is not confidence, since a confident wrong judgement is अप्रमा, and not effort, since a defective instrument fails however carefully it is used"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w21",
           "kind": "saq",
           "prompt_hi": "Explain the relationship among Pramata, Pramana, Prameya and Prama.",
-          "explanation_hi": "They are one chain. प्रमाता operates प्रमाण on प्रमेय, and प्रमा is the result when all three hold; a defect in any link produces अप्रमा. The order matters, since a bounded प्रमेय must be stated before an instrument is chosen, and an untrained प्रमाता spoils the operation whatever the object."
+          "explanation_hi": "They are one chain. प्रमाता operates प्रमाण on प्रमेय, and प्रमा is the result when all three hold; a defect in any link produces अप्रमा. The order matters, since a bounded प्रमेय must be stated before an instrument is chosen, and an untrained प्रमाता spoils the operation whatever the object.",
+          "answer_points": "They are one chain; प्रमाता operates प्रमाण on प्रमेय, and प्रमा is the result when all three hold, while a defect in any link produces अप्रमा; the order matters, since a bounded प्रमेय must be stated before the instrument is chosen"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w22",
           "kind": "saq",
           "prompt_hi": "Enumerate the Chaturvidha-Parikshavidhi.",
-          "explanation_hi": "आप्तोपदेश, प्रत्यक्ष, अनुमान and युक्ति: authoritative instruction, perception, inference and the yoking of factors in examination. Charaka's disease knowledge keeps three of these and the wider examination teaching keeps all four."
+          "explanation_hi": "आप्तोपदेश, प्रत्यक्ष, अनुमान and युक्ति: authoritative instruction, perception, inference and the yoking of factors in examination. Charaka's disease knowledge keeps three of these and the wider examination teaching keeps all four.",
+          "answer_points": "आप्तोपदेश, प्रत्यक्ष, अनुमान and युक्ति — authoritative instruction, perception, inference and the yoking of factors; Charaka's disease knowledge keeps three of these and the fourth, युक्ति, is what joins them in examination"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w23",
           "kind": "saq",
           "prompt_hi": "Explain Aptopadesha.",
-          "explanation_hi": "Authoritative instruction, the words of a reliable teacher or text, counted as शब्द in the Nyaya four and as the first head of Charaka's threefold रोगविशेषविज्ञान (च. वि. ४/३). Its operation is hearing rightly, and its result is only as good as the authority, which is why it is checked in the living patient by प्रत्यक्ष and अनुमान."
+          "explanation_hi": "Authoritative instruction, the words of a reliable teacher or text, counted as शब्द in the Nyaya four and as the first head of Charaka's threefold रोगविशेषविज्ञान (च. वि. ४/३). Its operation is hearing rightly, and its result is only as good as the authority, which is why it is checked in the living patient by प्रत्यक्ष and अनुमान.",
+          "answer_points": "Authoritative instruction, the words of a reliable teacher or text; counted as शाब्द in the Nyaya four and as the first head of Charaka's रोगविशेषविज्ञान (च. वि. ४/३); its operation is hearing, and its discipline is that the speaker is examined first"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w24",
           "kind": "saq",
           "prompt_hi": "Explain Pratyaksha.",
-          "explanation_hi": "Perception, cognition born of sense-object contact, the instrument the physician uses on the present patient. It is the first of the Nyaya four and one of Charaka's three, and its discipline is that trained senses are required, since an untrained प्रमाता corrupts the instrument."
+          "explanation_hi": "Perception, cognition born of sense-object contact, the instrument the physician uses on the present patient. It is the first of the Nyaya four and one of Charaka's three, and its discipline is that trained senses are required, since an untrained प्रमाता corrupts the instrument.",
+          "answer_points": "Perception, cognition born of sense-object contact, the instrument the physician uses on the present patient; it is first of the Nyaya four and one of Charaka's three, and its discipline is that contact and attention must both be sound"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w25",
           "kind": "saq",
           "prompt_hi": "Explain Anumana.",
-          "explanation_hi": "Inference, knowledge preceded by perception through a mark: fire known from smoke, a dosha state known from its signs. It extends examination beyond what is in front of the physician, and it is only as strong as the mark, so it cannot borrow the strength of perception."
+          "explanation_hi": "Inference, knowledge preceded by perception through a mark: fire known from smoke, a dosha state known from its signs. It extends examination beyond what is in front of the physician, and it is only as strong as the mark, so it cannot borrow the strength of perception.",
+          "answer_points": "Inference, knowledge preceded by perception through a mark — fire known from smoke, a dosha state known from its signs; it extends examination beyond what is in front of the physician, and it is only as good as the व्याप्ति it rests on"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w26",
           "kind": "saq",
           "prompt_hi": "Explain Yukti.",
-          "explanation_hi": "युक्ति is the yoking of factors in examination, the operation by which a multi-factor outcome is reasoned from several observations held together rather than from a single one. Charaka keeps it among the four examination heads, and परीक्षा is where it earns its place as method rather than as guesswork."
+          "explanation_hi": "युक्ति is the yoking of factors in examination, the operation by which a multi-factor outcome is reasoned from several observations held together rather than from a single one. Charaka keeps it among the four examination heads, and परीक्षा is where it earns its place as method rather than as guesswork.",
+          "answer_points": "युक्ति is the yoking of factors in examination, the operation by which a multi-factor outcome is reasoned from several observations held together rather than from a single one; Charaka keeps it as the fourth head because clinical outcomes rarely follow from one cause"
         },
         {
           "question_id": "pv.pariksha-vijnaneeyam.set-1.w27",
           "kind": "saq",
           "prompt_hi": "Discuss the practical importance of Pariksha in Nidana.",
-          "explanation_hi": "In निदान, examination sharpens the प्रमेय first, the disease particular with its cause, prodrome, form, complication and course, then chooses प्रमाण to match, checks the authoritative staging against प्रत्यक्ष and अनुमान in the patient, and holds the conclusion as प्रमा only when all three links stand. Its practical importance is that it makes differential diagnosis a method with named failure points rather than an impression."
+          "explanation_hi": "In निदान, examination sharpens the प्रमेय first, the disease particular with its cause, prodrome, form, complication and course, then chooses प्रमाण to match, checks the authoritative staging against प्रत्यक्ष and अनुमान in the patient, and holds the conclusion as प्रमा only when all three links stand. Its practical importance is that it makes differential diagnosis a method with named failure points rather than an impression.",
+          "answer_points": "Examination sharpens the प्रमेय first; the disease particular with cause, prodrome, form, complication and course, then chooses प्रमाण to match, checks the authoritative staging against perception and inference, and leaves a chain a second examiner can audit"
         }
       ]
     }

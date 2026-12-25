@@ -34,7 +34,7 @@
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Appropriate combination of multiple factors",
+      "explanation_hi": "The central feature of yukti is the appropriate combination of multiple factors — the planning intelligence that puts several known means together for a result. Single-factor observation, random guessing and memorisation each lack that combinatory reasoning, so they are wrong. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -64,7 +64,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Seed, soil, water and season",
+      "explanation_hi": "The classical example is seed, soil, water and season: no single factor yields the crop, and only their appropriate combination does — which is exactly yukti's shape. Smoke and fire illustrates inference, and sound-ear and colour-eye illustrate perception, so they are wrong. (note section 3)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -94,7 +94,7 @@
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "Multifactorial reasoning",
+      "explanation_hi": "Yukti is especially useful for multifactorial reasoning, where several causes and conditions must be weighed together. Direct perception, memorisation and avoiding inference all describe other means or their absence, so they are wrong. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -124,7 +124,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "As independent Pariksha and as part of Anumana",
+      "explanation_hi": "NCISM asks students to compare yukti as an independent pariksha and as a reasoning method used alongside the pramanas — not as a mere synonym of one of them. Treating it only with shabda, only with upamana, or only with abhava narrows what the source asks. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -154,7 +154,7 @@
       "correct_option_ids": [
         "b"
       ],
-      "explanation_hi": "Yukti integrates multiple relevant factors.",
+      "explanation_hi": "The correct statement is that yukti integrates multiple relevant factors into a plan; it is not random guessing, it does not ignore the pramanas, and it is not identical with any one of them. The other options each deny one of those points. (note section 4)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -184,7 +184,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Drug, dose, patient, disease and timing together",
+      "explanation_hi": "In treatment planning the relevant yukti reading is drug, dose, patient, disease and time taken together, since the plan is the combination and not any single element. Drug alone, disease label alone or one isolated symptom each drop the combination that defines yukti. (note section 5)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -214,7 +214,7 @@
       "correct_option_ids": [
         "a"
       ],
-      "explanation_hi": "Systems thinking",
+      "explanation_hi": "A modern analogy for yukti is systems thinking — understanding how several parts interact to produce an outcome. Pure sensory recording, random guessing and mechanical memorisation all lack that integrative character. (note section 5)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -244,7 +244,7 @@
       "correct_option_ids": [
         "c"
       ],
-      "explanation_hi": "Modern analogies can help understanding but do not prove identity.",
+      "explanation_hi": "The safest statement is that modern analogies can help understand yukti without making the two identical: systems thinking illuminates the pattern of combined factors, while yukti remains a classical pariksha with its own scope. Claiming identity, calling it a modern invention, or saying it replaces reasoning each overstates the analogy. (note section 5)",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -544,7 +544,7 @@
       "correct_option_ids": [
         "d"
       ],
-      "explanation_hi": "Yukti — guessing the future (note section 37).",
+      "explanation_hi": "Yukti is examination by right combination — many known factors rightly joined produce knowledge of the expected outcome (note section 1) — and the note says explicitly that yukti is not anumana renamed. 'Just common sense', 'an unsafe oversimplification' and 'independent of evidence' each deny that disciplined joining of factors, which is why the note's own definition is the only correct option here.",
       "refs": [
         "note.padartha-vijnanam.14-yukti-pariksha-pramana"
       ],
@@ -642,166 +642,192 @@
     }
   ],
   "written": [
-      {
-        "heading": "Short answer (short notes)",
-        "questions": [
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w08",
-            "kind": "saq",
-            "prompt_hi": "Meaning of Yukti",
-            "explanation_hi": "युक्ति is the बुद्धि that sees states born of many joined causes across the three times, या भावान् बहुकारणयोगजान् पश्यति सा युक्तिः (च. सू. ११/२५), the examination of how factors stand together and what outcome their joining yields."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w09",
-            "kind": "saq",
-            "prompt_hi": "Why Yukti is important",
-            "explanation_hi": "Because outcomes are produced by joined factors rather than by single ones. Without युक्ति the physician praises one remedy and blames one factor, while the same drug succeeds or fails by the dose, season, place and strength joined around it."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w10",
-            "kind": "saq",
-            "prompt_hi": "Classical idea of Yukti",
-            "explanation_hi": "Charaka's definition: बुद्धिः पश्यति या भावान् बहुकारणयोगजान्, युक्तिस्त्रिकाला सा ज्ञेया त्रिवर्गः साध्यते यया (च. सू. ११/२५). The seer is बुद्धि, the object is a state born of many causes, the span is the three times, and the aim is the threefold goal accomplished through the joining."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w11",
-            "kind": "saq",
-            "prompt_hi": "The agricultural example",
-            "explanation_hi": "जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः: crop arises when water, tillage, seed and season stand together, and none of the four yields it alone (च. सू. ११/२३)."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w12",
-            "kind": "saq",
-            "prompt_hi": "Yukti is not random guesswork",
-            "explanation_hi": "Because it is a work of बुद्धि on stated factors across stated times. It names its factors and their joining before it claims the outcome, so it can be examined and repeated, whereas guesswork names neither. A युक्ति judgement that ignores past, present or future is incomplete examination, and an outcome stated without its joining factors is speculation."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w13",
-            "kind": "saq",
-            "prompt_hi": "Define Yukti.",
-            "explanation_hi": "The बुद्धि that sees states born of many joined causes across the three times (च. सू. ११/२५), used as an examination of combination and expected outcome."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w14",
-            "kind": "saq",
-            "prompt_hi": "Explain the significance of Yukti in Ayurveda.",
-            "explanation_hi": "It is the examination that matches treatment to the particular joining of factors, so चतुष्पादसंपद्, physician, drug, attendant and patient, destroys disease only when युक्ति joins the four rightly. It also organises failure, since a wrong outcome is traced to faulty presentation, faulty received relation or faulty joining rather than to the drug alone."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w15",
-            "kind": "saq",
-            "prompt_hi": "Describe the classical multifactorial basis of Yukti.",
-            "explanation_hi": "The multifactorial basis is that every object of युक्ति is a भाव born of many causes joined, so single-cause statements belong to प्रत्यक्ष or अनुमान before युक्ति is called. The classical instances are crop arising from water, tillage, seed and season; fire from the churning factors; embryo from the six धातु joining; and cure from the four feet of treatment."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w16",
-            "kind": "saq",
-            "prompt_hi": "Explain the seed-soil-water-season example.",
-            "explanation_hi": "The seed-soil-water-season example teaches that no factor carries the outcome alone and that the order in time matters. Water out of season drowns the field, an untilled field wastes seed and season, and dead seed yields nothing however good the rest. Its clinical transfer is that drug, dose, patient strength, season, place and regimen join or fail together, so the physician examines the joining before blaming any single factor."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w17",
-            "kind": "saq",
-            "prompt_hi": "Differentiate Yukti and Pratyaksha.",
-            "explanation_hi": "प्रत्यक्ष presents the factors one by one, the pulse felt, the tongue seen, the history heard, and never performs the joining itself. युक्ति works on those presented members across the three times to judge the expected outcome. Perception supplies the parts; युक्ति judges the combination."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w18",
-            "kind": "saq",
-            "prompt_hi": "Differentiate Yukti and Anumana.",
-            "explanation_hi": "अनुमान travels from mark through व्याप्ति to goal, while युक्ति asks how many factors join rather than whether one mark pervades. अनुमान concludes a property from a sign; युक्ति concludes an outcome from a combination, and it differs by the question it asks rather than by being अनुमान renamed."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w19",
-            "kind": "saq",
-            "prompt_hi": "Explain Yukti as an independent Pariksha.",
-            "explanation_hi": "As an independent परीक्षा, युक्ति is consulted when the question is itself about combination and expected outcome, as in judging treatment response from drug, dose, season, place and strength together. Its answer is about the joined set, and it names the factors and their joining before it claims the result."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w20",
-            "kind": "saq",
-            "prompt_hi": "Explain Yukti as a part/aid of Anumana.",
-            "explanation_hi": "Inside अनुमान, युक्ति supplies the combined reasoning that lets mark and व्याप्ति reach the goal, since Charaka's अनुमान is तर्क expecting युक्ति. Its work there is one inferential step, as capacity is judged from function, and it does not itself conclude about the whole treatment plan."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w21",
-            "kind": "saq",
-            "prompt_hi": "Explain the role of Yukti in diagnosis.",
-            "explanation_hi": "In diagnosis, युक्ति joins findings that no single sign can carry, appetite change, bowel change, fatigue, habitus change and time course, with दोष and tissue assessment before a disease particular is named. Differential diagnosis is युक्ति choosing among rival joinings of the same presenting factors."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w22",
-            "kind": "saq",
-            "prompt_hi": "Explain the role of Yukti in Chikitsa.",
-            "explanation_hi": "In चिकित्सा it is the main work of the chapter: the plan joins disease, patient, strength, suitability, dose, season, place, regimen and contraindication, and the same drug succeeds or fails by that joining. A prescription that names the drug and ignores the joining has not been examined."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w23",
-            "kind": "saq",
-            "prompt_hi": "Explain the role of Yukti in dose selection.",
-            "explanation_hi": "Dose joins potency with patient strength and disease stage. A dose fault is traced inside the joining before the drug itself is condemned, so an under-dose in a strong patient and an over-dose in a weak one are read as joining errors rather than as failures of the drug."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w24",
-            "kind": "saq",
-            "prompt_hi": "Explain the role of Yukti in prognosis.",
-            "explanation_hi": "Prognosis joins sign clusters with counter signs and patient reserve across the three times, so curable and incurable are judged from the balance of the joined picture. An outcome expectation stated without its joining factors is speculation, not युक्ति."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w25",
-            "kind": "saq",
-            "prompt_hi": "Explain Yukti in research.",
-            "explanation_hi": "Research joins classical claims with repeated observation under controlled joining conditions, and it must name those conditions, since a therapy tested without naming its joining conditions cannot be repeated by another physician. युक्ति is what makes a trial reportable rather than merely reported."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w26",
-            "kind": "saq",
-            "prompt_hi": "Explain the contemporary analogy of systems thinking with Yukti.",
-            "explanation_hi": "The chapter's pointer is multifactorial decision aids and scoring models, which show the joining discipline at work: many factors weighed together toward an expected outcome. It is kept as a comparison and not as an identity, since no modern scoring model is classical युक्ति, and the classical reading stands on बुद्धि seeing many cause born states across the three times."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w01",
-            "kind": "saq",
-            "prompt_hi": "Describe Why Yukti is important.",
-            "explanation_hi": "Because most clinical outcomes are born of several factors joined, and no single presentation carries them. बुद्धिः पश्यति या भावान् बहुकारणयोगजान्, युक्तिस्त्रिकाला सा ज्ञेया (च. सू. ११/२५): the बुद्धि that sees states born of many causes joined, across the three times, is युक्ति. Its importance is practical: the same named drug succeeds or fails by the joining around it, dose, season, place and strength, so without युक्ति the physician blames one factor for what several produced. It also keeps failure analysis honest, since a wrong outcome is traced to faulty presentation, faulty received relation or faulty joining, each repaired inside its own प्रमाण."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w02",
-            "kind": "saq",
-            "prompt_hi": "Define Yukti and explain its significance in Ayurveda with suitable examples.",
-            "explanation_hi": "युक्ति is the बुद्धि that sees states born of many joined causes across past, present and future, या भावान् बहुकारणयोगजान् पश्यति सा युक्तिः, and the threefold aim is accomplished through it (च. सू. ११/२५). Its significance in Ayurveda is that treatment is a joining rather than a single act, चतुष्पादसंपद् destroys disease only when युक्ति joins physician, drug, attendant and patient, and excellence is a property of the joined set rather than of one foot praised alone. The examples are the chapter's own: जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः, crop arising from water, tillage, seed and season joined; मथ्यमन्थनमन्थानसंयोगादग्निसंभवः, fire arising from the churning factors together; and the same pattern inside the body, युक्तिः षड्धातुसंयोगाद्गर्भाणां संभवः."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w03",
-            "kind": "saq",
-            "prompt_hi": "Explain Yukti as an independent Pariksha and compare it with Yukti as a part of Anumana.",
-            "explanation_hi": "As an independent परीक्षा, युक्ति answers the joining question directly: how do the known factors stand together in this patient at this time, and what outcome is expected from that combination. It is consulted when the question itself is about combination and expected outcome, as in treatment response. As a part of अनुमान, युक्ति works earlier in the chain, since Charaka's अनुमान is तर्क expecting युक्ति and inside it युक्ति supplies the combined reasoning that lets mark and व्याप्ति reach the goal, as capacity is judged from function. The two placements overlap in practice and must be named apart, since independent युक्ति concludes about a combined outcome while अनुमान-युक्ति supports one inferential step, and naming the placement tells the examiner which question was actually answered."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w04",
-            "kind": "saq",
-            "prompt_hi": "Explain the multifactorial nature of Yukti using the classical agricultural example.",
-            "explanation_hi": "The agricultural example is जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः (च. सू. ११/२३). Water must come in right measure and time, since water out of season drowns the field instead of feeding it. Tillage prepares the field, since an untilled field wastes good seed and good season together. The seed must be viable, since dead seed joined with perfect water and season still yields nothing. The season carries the joining to fruit, and the same four factors in the wrong season teach that the joining has an order in time. The verse then sets गर्भ arising beside सस्य, युक्तिः षड्धातुसंयोगाद्गर्भाणां संभवः, so the multifactorial pattern is shown inside the body too."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w05",
-            "kind": "saq",
-            "prompt_hi": "Discuss the practical application of Yukti in physiology, diagnosis and Chikitsa.",
-            "explanation_hi": "In physiology, दोष movement, अग्नि power, tissue nourishment and strength arise from joined diet, regimen, season and constitution, so capacity judged from function is physiological युक्ति repeated daily. In diagnosis, findings that no single sign carries, appetite change, bowel change, fatigue, habitus change and time course, are joined with दोष and tissue assessment before a disease particular is named, and differential diagnosis is युक्ति choosing among rival joinings of the same presenting factors. In चिकित्सा, drug selection joins disease, patient, strength, suitability, dose, season, place and contraindication, and the same named drug succeeds or fails by the joining around it rather than by its name."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w06",
-            "kind": "saq",
-            "prompt_hi": "Explain how Yukti assists in selecting Aushadha, Matra, Kala and treatment strategy.",
-            "explanation_hi": "औषध selection joins disease, patient, strength, suitability and contraindication, so a drug is chosen for the joining rather than for its reputation. मात्रा joins potency with patient strength and disease stage, and a dose fault is traced inside the joining before the drug itself is condemned. काल joins administration time with disease stage and seasonal course, since the right drug at the wrong time is a युक्ति failure with a sound प्रत्यक्ष presentation. The strategy itself is the joined plan, and देश and बल are part of it, since a plan transported unchanged across place loses the factor that made it succeed at home, and strength estimation guards every other factor from being prescribed beyond the patient."
-          },
-          {
-            "question_id": "pv.yukti-pariksha-pramana.set-1.w07",
-            "kind": "saq",
-            "prompt_hi": "Discuss the role of Yukti in prognosis, prevention and research.",
-            "explanation_hi": "Prognosis joins sign clusters with counter signs and patient reserve across time, and an outcome expectation stated without its joining factors is speculation rather than युक्ति. Prevention joins exposure, season, strength and regimen before disease arises, and a prevented outcome is युक्ति success that perception can never directly inspect. Research joins classical claims with repeated observation under controlled joining conditions, since a therapy tested without naming its joining conditions cannot be repeated by another physician."
-          }
-        ]
-      }
-    ]
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w08",
+          "kind": "saq",
+          "prompt_hi": "Meaning of Yukti",
+          "explanation_hi": "युक्ति is the बुद्धि that sees states born of many joined causes across the three times, या भावान् बहुकारणयोगजान् पश्यति सा युक्तिः (च. सू. ११/२५), the examination of how factors stand together and what outcome their joining yields.",
+          "answer_points": "The बुद्धि that sees states born of many joined causes across the three times — या भावान् बहुकारणयोगजान् पश्यति सा युक्तिः (च. सू. ११/२५); it is the examination of how factors stand together and what outcome that joining is expected to yield"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w09",
+          "kind": "saq",
+          "prompt_hi": "Why Yukti is important",
+          "explanation_hi": "Because outcomes are produced by joined factors rather than by single ones. Without युक्ति the physician praises one remedy and blames one factor, while the same drug succeeds or fails by the dose, season, place and strength joined around it.",
+          "answer_points": "Because outcomes are produced by joined factors rather than by single ones; without युक्ति the physician praises one remedy and blames one factor, while the same drug succeeds or fails by what surrounds it; the examination is what keeps a single factor from being credited with a joint result"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w10",
+          "kind": "saq",
+          "prompt_hi": "Classical idea of Yukti",
+          "explanation_hi": "Charaka's definition: बुद्धिः पश्यति या भावान् बहुकारणयोगजान्, युक्तिस्त्रिकाला सा ज्ञेया त्रिवर्गः साध्यते यया (च. सू. ११/२५). The seer is बुद्धि, the object is a state born of many causes, the span is the three times, and the aim is the threefold goal accomplished through the joining.",
+          "answer_points": "बुद्धिः पश्यति या भावान् बहुकारणयोगजान्, युक्तिस्त्रिकाला सा ज्ञेया त्रिवर्गः साध्यते यया (च. सू. ११/२५); the seer is बुद्धि, the object is a state born of many causes, the scope is the three times, and the fruit is the threefold aim"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w11",
+          "kind": "saq",
+          "prompt_hi": "The agricultural example",
+          "explanation_hi": "जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः: crop arises when water, tillage, seed and season stand together, and none of the four yields it alone (च. सू. ११/२३).",
+          "answer_points": "जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः; crop arises when water, tillage, seed and season stand together, and none of the four yields it alone (च. सू. ११/२३)"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w12",
+          "kind": "saq",
+          "prompt_hi": "Yukti is not random guesswork",
+          "explanation_hi": "Because it is a work of बुद्धि on stated factors across stated times. It names its factors and their joining before it claims the outcome, so it can be examined and repeated, whereas guesswork names neither. A युक्ति judgement that ignores past, present or future is incomplete examination, and an outcome stated without its joining factors is speculation.",
+          "answer_points": "Because it is a work of बुद्धि on stated factors across stated times; it names its factors and their joining before it claims the outcome, so it can be examined and repeated, whereas guesswork names nothing and cannot be checked"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w13",
+          "kind": "saq",
+          "prompt_hi": "Define Yukti.",
+          "explanation_hi": "The बुद्धि that sees states born of many joined causes across the three times (च. सू. ११/२५), used as an examination of combination and expected outcome.",
+          "answer_points": "The बुद्धि that sees states born of many joined causes across the three times (च. सू. ११/२५); used as an examination of combination and expected outcome"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w14",
+          "kind": "saq",
+          "prompt_hi": "Explain the significance of Yukti in Ayurveda.",
+          "explanation_hi": "It is the examination that matches treatment to the particular joining of factors, so चतुष्पादसंपद्, physician, drug, attendant and patient, destroys disease only when युक्ति joins the four rightly. It also organises failure, since a wrong outcome is traced to faulty presentation, faulty received relation or faulty joining rather than to the drug alone.",
+          "answer_points": "It is the examination that matches treatment to the particular joining of factors; चतुष्पादसंपद् — physician, drug, attendant and patient — destroys disease only when युक्ति joins them, so the four parts are necessary but not sufficient"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w15",
+          "kind": "saq",
+          "prompt_hi": "Describe the classical multifactorial basis of Yukti.",
+          "explanation_hi": "The multifactorial basis is that every object of युक्ति is a भाव born of many causes joined, so single-cause statements belong to प्रत्यक्ष or अनुमान before युक्ति is called. The classical instances are crop arising from water, tillage, seed and season; fire from the churning factors; embryo from the six धातु joining; and cure from the four feet of treatment.",
+          "answer_points": "Every object of युक्ति is a भाव born of many causes joined, so single-cause statements belong to प्रत्यक्ष or अनुमान before युक्ति is called; the classical basis is stated in the agricultural verse, where water, tillage, seed and season must all stand together"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w16",
+          "kind": "saq",
+          "prompt_hi": "Explain the seed-soil-water-season example.",
+          "explanation_hi": "The seed-soil-water-season example teaches that no factor carries the outcome alone and that the order in time matters. Water out of season drowns the field, an untilled field wastes seed and season, and dead seed yields nothing however good the rest. Its clinical transfer is that drug, dose, patient strength, season, place and regimen join or fail together, so the physician examines the joining before blaming any single factor.",
+          "answer_points": "It teaches that no factor carries the outcome alone and that the order in time matters; water out of season drowns the field and an untilled field wastes the seed; the clinical reading is that the same drug in the same dose can succeed or fail by season, place and regimen"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w17",
+          "kind": "saq",
+          "prompt_hi": "Differentiate Yukti and Pratyaksha.",
+          "explanation_hi": "प्रत्यक्ष presents the factors one by one, the pulse felt, the tongue seen, the history heard, and never performs the joining itself. युक्ति works on those presented members across the three times to judge the expected outcome. Perception supplies the parts; युक्ति judges the combination.",
+          "answer_points": "प्रत्यक्ष presents the factors one by one — the pulse felt, the tongue seen, the history heard — and never performs the joining itself; युक्ति works on those presented members across time and states the expected outcome from their combination"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w18",
+          "kind": "saq",
+          "prompt_hi": "Differentiate Yukti and Anumana.",
+          "explanation_hi": "अनुमान travels from mark through व्याप्ति to goal, while युक्ति asks how many factors join rather than whether one mark pervades. अनुमान concludes a property from a sign; युक्ति concludes an outcome from a combination, and it differs by the question it asks rather than by being अनुमान renamed.",
+          "answer_points": "अनुमान travels from mark through व्याप्ति to goal, while युक्ति asks how many factors join rather than whether one mark pervades; अनुमान concludes a property from a sign, युक्ति concludes an expected outcome from a combination"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w19",
+          "kind": "saq",
+          "prompt_hi": "Explain Yukti as an independent Pariksha.",
+          "explanation_hi": "As an independent परीक्षा, युक्ति is consulted when the question is itself about combination and expected outcome, as in judging treatment response from drug, dose, season, place and strength together. Its answer is about the joined set, and it names the factors and their joining before it claims the result.",
+          "answer_points": "As an independent परीक्षा, युक्ति is consulted when the question is itself about combination and expected outcome, as in judging treatment response from drug, dose, season, place and regimen together; it stands on its own whenever no single mark can settle the matter"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w20",
+          "kind": "saq",
+          "prompt_hi": "Explain Yukti as a part/aid of Anumana.",
+          "explanation_hi": "Inside अनुमान, युक्ति supplies the combined reasoning that lets mark and व्याप्ति reach the goal, since Charaka's अनुमान is तर्क expecting युक्ति. Its work there is one inferential step, as capacity is judged from function, and it does not itself conclude about the whole treatment plan.",
+          "answer_points": "Inside अनुमान, युक्ति supplies the combined reasoning that lets mark and व्याप्ति reach the goal, since Charaka's अनुमान is तर्क expecting युक्ति; its work there is one inferential step among others, not the whole examination"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w21",
+          "kind": "saq",
+          "prompt_hi": "Explain the role of Yukti in diagnosis.",
+          "explanation_hi": "In diagnosis, युक्ति joins findings that no single sign can carry, appetite change, bowel change, fatigue, habitus change and time course, with दोष and tissue assessment before a disease particular is named. Differential diagnosis is युक्ति choosing among rival joinings of the same presenting factors.",
+          "answer_points": "In diagnosis, युक्ति joins findings that no single sign can carry — appetite change, bowel change, fatigue, habitus change and time course — with दोष and tissue assessment before a disease is named; the name follows the joining, not one finding"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w22",
+          "kind": "saq",
+          "prompt_hi": "Explain the role of Yukti in Chikitsa.",
+          "explanation_hi": "In चिकित्सा it is the main work of the chapter: the plan joins disease, patient, strength, suitability, dose, season, place, regimen and contraindication, and the same drug succeeds or fails by that joining. A prescription that names the drug and ignores the joining has not been examined.",
+          "answer_points": "In चिकित्सा it is the main work; the plan joins disease, patient, strength, suitability, dose, season, place, regimen and contraindication, and the same drug succeeds or fails by that joining; that is why treatment planning is युक्ति rather than prescription alone"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w23",
+          "kind": "saq",
+          "prompt_hi": "Explain the role of Yukti in dose selection.",
+          "explanation_hi": "Dose joins potency with patient strength and disease stage. A dose fault is traced inside the joining before the drug itself is condemned, so an under-dose in a strong patient and an over-dose in a weak one are read as joining errors rather than as failures of the drug.",
+          "answer_points": "Dose joins potency with patient strength and disease stage; a dose fault is traced inside the joining before the drug itself is condemned, so an under-dose in a strong patient and an over-dose in a weak one are read as different faults of the same kind"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w24",
+          "kind": "saq",
+          "prompt_hi": "Explain the role of Yukti in prognosis.",
+          "explanation_hi": "Prognosis joins sign clusters with counter signs and patient reserve across the three times, so curable and incurable are judged from the balance of the joined picture. An outcome expectation stated without its joining factors is speculation, not युक्ति.",
+          "answer_points": "Prognosis joins sign clusters with counter signs and patient reserve across the three times, so curable and incurable are judged from the balance of the joined picture; an outcome stated without its joining factors is speculation"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w25",
+          "kind": "saq",
+          "prompt_hi": "Explain Yukti in research.",
+          "explanation_hi": "Research joins classical claims with repeated observation under controlled joining conditions, and it must name those conditions, since a therapy tested without naming its joining conditions cannot be repeated by another physician. युक्ति is what makes a trial reportable rather than merely reported.",
+          "answer_points": "Research joins classical claims with repeated observation under controlled joining conditions, and it must name those conditions; a therapy tested without naming its joining cannot be repeated, and an unnamed joining cannot be compared with another"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w26",
+          "kind": "saq",
+          "prompt_hi": "Explain the contemporary analogy of systems thinking with Yukti.",
+          "explanation_hi": "The chapter's pointer is multifactorial decision aids and scoring models, which show the joining discipline at work: many factors weighed together toward an expected outcome. It is kept as a comparison and not as an identity, since no modern scoring model is classical युक्ति, and the classical reading stands on बुद्धि seeing many cause born states across the three times.",
+          "answer_points": "The chapter's pointer is multifactorial decision aids and scoring models, which show the joining discipline at work — many factors weighed together toward an expected outcome; it is an analogy of method, since a model states its factors and their weights, which is exactly what युक्ति asks the physician to state"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w01",
+          "kind": "saq",
+          "prompt_hi": "Describe Why Yukti is important.",
+          "explanation_hi": "Because most clinical outcomes are born of several factors joined, and no single presentation carries them. बुद्धिः पश्यति या भावान् बहुकारणयोगजान्, युक्तिस्त्रिकाला सा ज्ञेया (च. सू. ११/२५): the बुद्धि that sees states born of many causes joined, across the three times, is युक्ति. Its importance is practical: the same named drug succeeds or fails by the joining around it, dose, season, place and strength, so without युक्ति the physician blames one factor for what several produced. It also keeps failure analysis honest, since a wrong outcome is traced to faulty presentation, faulty received relation or faulty joining, each repaired inside its own प्रमाण.",
+          "answer_points": "Because most clinical outcomes are born of several factors joined, and no single presentation carries them; बुद्धिः पश्यति या भावान् बहुकारणयोगजान्, युक्तिस्त्रिकाला सा ज्ञेया (च. सू. ११/२५); without युक्ति the physician praises one remedy and blames one factor while the same drug succeeds or fails by the joining around it"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w02",
+          "kind": "saq",
+          "prompt_hi": "Define Yukti and explain its significance in Ayurveda with suitable examples.",
+          "explanation_hi": "युक्ति is the बुद्धि that sees states born of many joined causes across past, present and future, या भावान् बहुकारणयोगजान् पश्यति सा युक्तिः, and the threefold aim is accomplished through it (च. सू. ११/२५). Its significance in Ayurveda is that treatment is a joining rather than a single act, चतुष्पादसंपद् destroys disease only when युक्ति joins physician, drug, attendant and patient, and excellence is a property of the joined set rather than of one foot praised alone. The examples are the chapter's own: जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः, crop arising from water, tillage, seed and season joined; मथ्यमन्थनमन्थानसंयोगादग्निसंभवः, fire arising from the churning factors together; and the same pattern inside the body, युक्तिः षड्धातुसंयोगाद्गर्भाणां संभवः.",
+          "answer_points": "युक्ति is the बुद्धि that sees states born of many joined causes across past, present and future — या भावान् बहुकारणयोगजान् पश्यति सा युक्तिः; the threefold aim is accomplished by it; its examples are the agricultural joining of water, tillage, seed and season, and the clinical joining of drug, dose, patient, attendant and time"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "Explain Yukti as an independent Pariksha and compare it with Yukti as a part of Anumana.",
+          "explanation_hi": "As an independent परीक्षा, युक्ति answers the joining question directly: how do the known factors stand together in this patient at this time, and what outcome is expected from that combination. It is consulted when the question itself is about combination and expected outcome, as in treatment response. As a part of अनुमान, युक्ति works earlier in the chain, since Charaka's अनुमान is तर्क expecting युक्ति and inside it युक्ति supplies the combined reasoning that lets mark and व्याप्ति reach the goal, as capacity is judged from function. The two placements overlap in practice and must be named apart, since independent युक्ति concludes about a combined outcome while अनुमान-युक्ति supports one inferential step, and naming the placement tells the examiner which question was actually answered.",
+          "answer_points": "As an independent परीक्षा, युक्ति answers the joining question directly — how do the known factors stand together in this patient at this time, and what outcome is expected from that joining; as a part of अनुमान it supplies the combined reasoning that lets mark and व्याप्ति reach the goal; the difference is whether combination is the question or only the road to an answer"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "Explain the multifactorial nature of Yukti using the classical agricultural example.",
+          "explanation_hi": "The agricultural example is जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः (च. सू. ११/२३). Water must come in right measure and time, since water out of season drowns the field instead of feeding it. Tillage prepares the field, since an untilled field wastes good seed and good season together. The seed must be viable, since dead seed joined with perfect water and season still yields nothing. The season carries the joining to fruit, and the same four factors in the wrong season teach that the joining has an order in time. The verse then sets गर्भ arising beside सस्य, युक्तिः षड्धातुसंयोगाद्गर्भाणां संभवः, so the multifactorial pattern is shown inside the body too.",
+          "answer_points": "जलकर्षणबीजर्तुसंयोगात् सस्यसंभवः (च. सू. ११/२३); water must come in right measure and time, since out of season it drowns the field instead of feeding it; tillage, seed and season each contribute and none yields the crop alone; the same four-way joining is the model for a multifactor clinical outcome"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "Discuss the practical application of Yukti in physiology, diagnosis and Chikitsa.",
+          "explanation_hi": "In physiology, दोष movement, अग्नि power, tissue nourishment and strength arise from joined diet, regimen, season and constitution, so capacity judged from function is physiological युक्ति repeated daily. In diagnosis, findings that no single sign carries, appetite change, bowel change, fatigue, habitus change and time course, are joined with दोष and tissue assessment before a disease particular is named, and differential diagnosis is युक्ति choosing among rival joinings of the same presenting factors. In चिकित्सा, drug selection joins disease, patient, strength, suitability, dose, season, place and contraindication, and the same named drug succeeds or fails by the joining around it rather than by its name.",
+          "answer_points": "In physiology, दोष movement, अग्नि power, tissue nourishment and strength arise from joined diet, regimen, season and constitution; in diagnosis, findings no single sign can carry are joined before a disease is named; in चिकित्सा the plan joins disease, patient, strength, suitability, dose, season and contraindication, and the same drug succeeds or fails by that joining"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "Explain how Yukti assists in selecting Aushadha, Matra, Kala and treatment strategy.",
+          "explanation_hi": "औषध selection joins disease, patient, strength, suitability and contraindication, so a drug is chosen for the joining rather than for its reputation. मात्रा joins potency with patient strength and disease stage, and a dose fault is traced inside the joining before the drug itself is condemned. काल joins administration time with disease stage and seasonal course, since the right drug at the wrong time is a युक्ति failure with a sound प्रत्यक्ष presentation. The strategy itself is the joined plan, and देश and बल are part of it, since a plan transported unchanged across place loses the factor that made it succeed at home, and strength estimation guards every other factor from being prescribed beyond the patient.",
+          "answer_points": "औषध selection joins disease, patient, strength, suitability and contraindication, so a drug is chosen for the joining rather than for its reputation; मात्रा joins potency with patient strength and disease stage; काल joins season, stage and the time of administration; the strategy joins all three into one plan"
+        },
+        {
+          "question_id": "pv.yukti-pariksha-pramana.set-1.w07",
+          "kind": "saq",
+          "prompt_hi": "Discuss the role of Yukti in prognosis, prevention and research.",
+          "explanation_hi": "Prognosis joins sign clusters with counter signs and patient reserve across time, and an outcome expectation stated without its joining factors is speculation rather than युक्ति. Prevention joins exposure, season, strength and regimen before disease arises, and a prevented outcome is युक्ति success that perception can never directly inspect. Research joins classical claims with repeated observation under controlled joining conditions, since a therapy tested without naming its joining conditions cannot be repeated by another physician.",
+          "answer_points": "Prognosis joins sign clusters with counter signs and patient reserve across time, and an outcome expectation stated without its joining factors is speculation rather than युक्ति; prevention joins the exposures to be avoided with the constitution that must bear them; in research the same discipline names the joining conditions before a therapy is credited"
+        }
+      ]
+    }
+  ]
 }
