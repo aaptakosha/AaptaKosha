@@ -306,7 +306,9 @@ export const Question = z
     question_id: ContentId,
     legacy_id: Str.optional(),
     prompt_hi: Str,
-    options: z.array(z.strictObject({ option_id: Str, text_hi: Str })).min(2),
+    /** English rendering of the same stem; optional, additive, index-aligned with options[].text_en */
+    prompt_en: Str.optional(),
+    options: z.array(z.strictObject({ option_id: Str, text_hi: Str, text_en: Str.optional() })).min(2),
     correct_option_ids: z.array(Str),
     /** default "official"; see AnswerStatus */
     answer_status: AnswerStatus.optional(),

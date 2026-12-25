@@ -1,0 +1,1413 @@
+{
+ "schema_version": 1,
+ "content_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1",
+ "kind": "assessment",
+ "title_hi": "संस्कृतम् पत्रम् II, भागः A, विषयः 3 — अन्वयलेखनम् अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-SN-AI",
+ "chapter_ref": "note.sanskrit.paper-2.part-a.03-ashtanga-hridaya",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "provenance_note": "40 MCQs written by AaptaKosha against the topic-3 note: its three operations, its prescribed selection (Blocks A, B, C) and the पदच्छेद / अन्वय / वाक्यार्थ / भावार्थ it gives for each verse. Verses are the note's own quotations of the अष्टाङ्गहृदय सूत्रस्थान data, operative line only. AIAPGET level: application, negative framing and pair-discrimination (पदच्छेद against अन्वय, वाक्यार्थ against भावार्थ, उपक्रम as management against beginning). Bilingual on one item: Sanskrit in prompt_hi/options[].text_hi, English in prompt_en/options[].text_en in the same order, Sanskrit technical terms kept in the English line where translation would lose the distinction. Explanation in Hindi with the Sanskrit citation.",
+ "questions": [
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q01",
+   "prompt_hi": "पदच्छेदे अङ्काः केन मिलन्ति — विभाजनानां संख्यया उत तेषां यथार्थतया?",
+   "prompt_en": "In पदच्छेद, marks come from the number of splits or from their correctness?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "विभाजनानां संख्यया",
+     "text_en": "the number of splits"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "विभाजनानां यथार्थतया",
+     "text_en": "the correctness of the splits"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "समासानां पूर्णविभाजनेन एव",
+     "text_en": "only by fully splitting every compound"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अन्वयस्य क्रमेण",
+     "text_en": "by the order of the अन्वय"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§1 की तालिका: पदच्छेद में अंक विभाजनों की शुद्धता से मिलते हैं, संख्या से नहीं — और समास तोड़ना वैकल्पिक है। 'जितने अधिक टुकड़े, उतने अंक' वाली धारणा (a) ही सबसे बड़ी भूल है; अन्वय का क्रम (d) अगली क्रिया का विषय है, पदच्छेद का नहीं।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q02",
+   "prompt_hi": "अन्वये किं न कर्तव्यम्?",
+   "prompt_en": "What must NOT be done in the अन्वय?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "क्रियां अन्ते स्थापयितुम्",
+     "text_en": "place the verb last"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कर्तारं प्रथमं स्थापयितुम्",
+     "text_en": "place the subject first"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "किमपि योजयितुं वा व्याख्यातुं वा",
+     "text_en": "add or explain anything"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "पदानि पुनः क्रमयितुम्",
+     "text_en": "rearrange the words"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "§1: अन्वय में शब्द वही रहते हैं, केवल गद्य-क्रम में आते हैं — कुछ जोड़ना या समझाना मना है; क्रिया अंत में (a) और कर्ता पहले (b) तो अन्वय के नियम ही हैं। व्याख्या भावार्थ का काम है, इसलिए (c) ही उत्तर है।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q03",
+   "prompt_hi": "वाक्यार्थं भावार्थात् कः भेदः?",
+   "prompt_en": "How does वाक्यार्थ differ from भावार्थ?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "वाक्यार्थः क्रमितस्य वाक्यस्य अर्थः; भावार्थः श्लोकस्य अध्याय-गतः आशयः",
+     "text_en": "वाक्यार्थ is the meaning of the ordered sentence; भावार्थ is the sense the verse carries in its chapter"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वाक्यार्थः शब्द-सूची; भावार्थः वाक्यम्",
+     "text_en": "वाक्यार्थ is a word list; भावार्थ is a sentence"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उभौ समानौ",
+     "text_en": "the two are the same"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "वाक्यार्थः केवलं हिन्दी-भाषया",
+     "text_en": "वाक्यार्थ is only in Hindi"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§1: वाक्यार्थ क्रम में रखे वाक्य का अर्थ है, भावार्थ श्लोक का अध्याय-गत आशय — एक-दो पंक्तियों में। शब्द-सूची (b) तो वाक्यार्थ की परिभाषा से ही बाहर है, क्योंकि वहाँ पूरा वाक्य चाहिए; दोनों को एक मान लेना (c) अंक कटवाता है।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q04",
+   "prompt_hi": "अ. हृ. सू. १/१ — 'रागादिरोगान्' इति पदे कः विशेषः?",
+   "prompt_en": "In अ. हृ. सू. १/१, what is notable about 'रागादिरोगान्'?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रागः शारीरिकः रोगः",
+     "text_en": "राग is a physical disease"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "रागः मानसिकः स्थितिः, तथापि रोग-सूचौ प्रथमः",
+     "text_en": "राग is a mental state, yet it heads the list of diseases"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "रागः औषधस्य नाम",
+     "text_en": "राग is the name of a drug"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रागः केवलं छन्दः-दोषः",
+     "text_en": "राग is only a metrical fault"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/१: मङ्गलाचरण में जिन रोगों का नाश वर्णित है, उनकी सूची राग (आसक्ति) से शुरू होती है — अर्थात् अध्याय मानसिक अवस्था को ही रोग कहकर खुलता है। यही अ.हृ. की दृष्टि है; (a) तो उलटा है, क्योंकि राग शारीरिक रोग नहीं है।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q05",
+   "prompt_hi": "'आयुःकामायमानेन' — कः प्रत्यय-प्रकारः?",
+   "prompt_en": "'आयुःकामायमानेन' — what kind of form is this?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "क्त-प्रत्ययः",
+     "text_en": "a क्त participle"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "इच्छार्थकः (desiderative) कामायमान",
+     "text_en": "a desiderative, कामायमान"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "णिच्-प्रत्ययः",
+     "text_en": "a causative"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तद्धितः",
+     "text_en": "a तद्धित"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/२: कामायमान इच्छार्थक (desiderative) रूप है — 'जो आयु की कामना करता है'। इसीलिए श्लोक आयुर्वेद को तीन साध्यों (धर्म, अर्थ, सुख) का साधन बताता है — और यही पंक्ति 'अध्ययन क्यों' वाले प्रश्न का उत्तर है। क्त (a) भूतकालिक है, इच्छा नहीं बताता।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q06",
+   "prompt_hi": "'अजिग्रहत्' इति रूपं कस्य लकारस्य?",
+   "prompt_en": "'अजिग्रहत्' belongs to which लकार?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "लट्",
+     "text_en": "लट्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "लङ्",
+     "text_en": "लङ्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "लिट्",
+     "text_en": "लिट्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "विधिलिङ्",
+     "text_en": "विधिलिङ्"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/३: अजिग्रहत् ग्रह् धातु का लङ् है, अर्थ 'ग्रहण कराया', अर्थात् परम्परा में हस्तान्तरण। इसीलिए अध्याय की शब्दावली 'रचना' नहीं, 'परम्परा' है — लिट् (c) तेनिरे का है (१/४), और वही भ्रम सबसे आम है।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/३"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q07",
+   "prompt_hi": "'तेनिरे' — धातुः, लकारः, अर्थश्च?",
+   "prompt_en": "'तेनिरे' — root, लकार and sense?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "तन्, लिट्, 'विस्तारितवन्तः / रचितवन्तः'",
+     "text_en": "तन्, लिट्, 'they spread out / composed'"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "तन्, लङ्, 'अविस्तारयन्'",
+     "text_en": "तन्, लङ्, 'they did not spread'"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "डुतन्, लृट्, 'विस्तारयिष्यन्ति'",
+     "text_en": "डुतन्, लृट्, 'they will spread'"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तन्, विधिलिङ्, 'विस्तारयेयुः'",
+     "text_en": "तन्, विधिलिङ्, 'they should spread'"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/४: तेनिरे तन् धातु का लिट् (प्रथम पुरुष, बहुवचन) है — 'उन्होंने अलग-अलग तन्त्र रचे'। यही पद बताता है कि एक मूल से अनेक संहिताएँ कैसे बनीं; लङ् (b) और लृट् (c) काल बदल देते हैं, जिससे 'रचे' का अर्थ ही टूट जाता है।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/४"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q08",
+   "prompt_hi": "'रक्षार्थम्' इति पदं केन प्रकारेण सिद्धम्?",
+   "prompt_en": "How is 'रक्षार्थम्' formed?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "तद्धितेन — 'रक्षायै' इति अर्थे",
+     "text_en": "by a तद्धित, in the sense 'for the sake of protection'"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "स्त्रीलिङ्ग-प्रत्ययेन",
+     "text_en": "by a feminine affix"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "समासेन",
+     "text_en": "by compounding"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "क्त्वा-प्रत्ययेन",
+     "text_en": "by the क्त्वा affix"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. २/१: रक्षार्थम् तद्धित रूप है — 'रक्षा के लिए'। इसी श्लोक का दूसरा निर्णायक अंश 'स्वस्थः' है — दिनचर्या स्वस्थ के लिए है, रोगी के लिए नहीं; यही प्रश्न 'यह अध्याय किसके लिए है' का उत्तर देता है।",
+   "refs": [
+    "Topic 3 §3; अ. हृ. सू. २/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q09",
+   "prompt_hi": "'अवाधयन्' इति पदे कः अर्थ-भेदः निहितः?",
+   "prompt_en": "What meaning is carried by 'अवाधयन्'?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "नञ्-तत्पुरुषः — 'अपीडयन्' (चोटं न कुर्वन्)",
+     "text_en": "a नञ्-तत्पुरुष — 'not injuring'"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कर्मणि क्त — 'पीडितः'",
+     "text_en": "a passive क्त — 'injured'"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "णिच् — 'पीडयन्'",
+     "text_en": "a causative — 'causing pain'"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "क्त्वा — 'पीडयित्वा'",
+     "text_en": "a क्त्वा — 'having injured'"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. २/३: अवाधयन् नञ्-तत्पुरुष कृदन्त है — 'दाँत और मांस को बिना चोट पहुँचाए'; पूरा निर्देश इसी निषेध से सीमित है। णिच् (c) प्रेरणा देता है और अर्थ उलट देता है — यही इस पद का परीक्षा-बिन्दु है।",
+   "refs": [
+    "Topic 3 §3; अ. हृ. सू. २/३"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q10",
+   "prompt_hi": "'अशेषकायप्रसृतान्' — पदच्छेदे कः विभागः सम्यक्?",
+   "prompt_en": "Which split of 'अशेषकायप्रसृतान्' is correct?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अशेष-काय-प्रसृतान्",
+     "text_en": "अशेष-काय-प्रसृतान्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अ-शेष-काय-प्रसृत-आन्",
+     "text_en": "अ-शेष-काय-प्रसृत-आन्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "अशेषक-आय-प्रसृतान्",
+     "text_en": "अशेषक-आय-प्रसृतान्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अशेष-कायप्रसृत-आन्",
+     "text_en": "अशेष-कायप्रसृत-आन्"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/१: पद तीन अर्थवाले खण्डों में टूटता है — अशेष (समस्त) + काय (शरीर) + प्रसृत (फैले हुए), अन्त में कर्म-विभक्ति। 'अ-शेष' (b) नञ् जोड़कर अर्थ उलट देता है, और 'आन्' को अलग पद मानना (d) विभक्ति को पद बना देता है — यही दो भूलें सबसे आम हैं।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q11",
+   "prompt_hi": "'सततानुषक्तान्' — सन्धि-विच्छेदः कः?",
+   "prompt_en": "What is the correct sandhi split of 'सततानुषक्तान्'?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सतत-अनुषक्तान्",
+     "text_en": "सतत-अनुषक्तान्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सतत-आनुषक्तान्",
+     "text_en": "सतत-आनुषक्तान्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स-तत-अनुषक्तान्",
+     "text_en": "स-तत-अनुषक्तान्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सततः-अनुषक्तान्",
+     "text_en": "सततः-अनुषक्तान्"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/१: सतत + अनुषक्त = सततानुषक्त, अर्थ 'निरन्तर लगे हुए'। यहाँ विसर्ग नहीं है, इसलिए 'सततः' (d) गलत है — पदच्छेद में सन्धि तोड़ते समय विसर्ग जोड़ देना सबसे सामान्य भूल है, क्योंकि उससे पद का रूप ही बदल जाता है।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q12",
+   "prompt_hi": "अ. हृ. सू. ४/१ — वेगानां सूची कां सीमां दर्शयति?",
+   "prompt_en": "The list of वेग in अ. हृ. सू. ४/१ extends to which range?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवलं वात-विट्-मूत्र-क्षव-तृट्-क्षुधाम्",
+     "text_en": "only वात, stool, urine, sneeze, thirst and hunger"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "तानि एव, ततः निद्रा-कास-श्रम-श्वास-जृम्भा-अश्रु-छर्दि-रेतांसि अपि",
+     "text_en": "those, and then sleep, cough, fatigue, breathlessness, yawning, tears, vomiting and semen"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं त्रयः — वातः, मूत्रं, पुरीषं च",
+     "text_en": "only three — wind, urine and stool"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं मानसिकाः वेगाः",
+     "text_en": "only mental urges"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. ४/१: श्लोक में पहले छह वेग गिनाए गए हैं (वात, विट्, मूत्र, क्षव, तृट्, क्षुधा), और अन्वय के अनुसार उनके बाद निद्रा, कास, श्रम, श्वास, जृम्भा, अश्रु, छर्दि और रेतस् भी आते हैं — कुल तेरह। केवल तीन गिनना (c) सबसे बड़ी भूल है, क्योंकि श्लोक की सूची दो पंक्तियों में फैली है।",
+   "refs": [
+    "Topic 3 §4; अ. हृ. सू. ४/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q13",
+   "prompt_hi": "अ. हृ. सू. ४/२ — 'दृष्ट्यग्निवध' इति समासे किं हन्यते?",
+   "prompt_en": "In the compound 'दृष्ट्यग्निवध' (४/२), what is being killed?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दृष्टिः अग्निः च",
+     "text_en": "sight and the digestive fire"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "दृष्ट्या अग्निः",
+     "text_en": "the fire, by sight"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दृष्टेः अग्निः",
+     "text_en": "the fire of sight"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दृष्टिः एव अग्निः",
+     "text_en": "sight alone, called fire"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. ४/२: वध-शब्द यहाँ निर्णायक है — 'दृष्टि और अग्नि का वध', अर्थात् दृष्टि और जाठराग्नि दोनों की हानि; यही श्लोक को गंभीर बनाता है। 'दृष्ट्या अग्निः' (b) करण बना देता है और अर्थ बदल जाता है — समास का विग्रह बिना वध-शब्द देखे करना यही भूल है।",
+   "refs": [
+    "Topic 3 §4; अ. हृ. सू. ४/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q14",
+   "prompt_hi": "अ. हृ. सू. ४/२ मध्ये अन्वयः किं पूरयति, यत् श्लोके नास्ति?",
+   "prompt_en": "In अ. हृ. सू. ४/२, what does the अन्वय supply that the verse leaves out?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "कर्तारम्",
+     "text_en": "the subject"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "भवन्ति इति क्रियाम्",
+     "text_en": "the verb भवन्ति"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "विभक्तिम्",
+     "text_en": "a case ending"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सङ्ख्याम्",
+     "text_en": "a number"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. ४/२: श्लोक परिणामों की सूची मात्र है — क्रिया छूटी हुई है, और अन्वय 'भवन्ति' जोड़ता है। यही अन्वय का काम है: कुछ जोड़ना नहीं, बल्कि वह क्रिया लाना जो वाक्य में निहित है — इसीलिए 'कुछ भी जोड़ना मना है' का अपवाद यही है।",
+   "refs": [
+    "Topic 3 §4; अ. हृ. सू. ४/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q15",
+   "prompt_hi": "अ. हृ. सू. ११/१ — 'मूलम्' पदस्य स्थानं वाक्ये किम्?",
+   "prompt_en": "In अ. हृ. सू. ११/१, what is the place of 'मूलम्' in the sentence?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "विधेयम् (predicate) — अर्थतः प्रथमं, वाक्ये अन्ते",
+     "text_en": "the predicate — first in sense, last in the sentence"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कर्ता",
+     "text_en": "the subject"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कर्म",
+     "text_en": "the object"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "विशेषणम्",
+     "text_en": "a mere adjective"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. ११/१: दोष-धातु-मल देह का मूल हैं — मूलम् विधेय है, इसलिए अन्वय में अर्थ से पहले आता है पर वाक्य में अंत में रहता है। यही कारण है कि 'मूलम्' को कर्ता समझ लेना (b) पूरा वाक्य उलट देता है; चलः (= वात) अलग पद है, जो देह का अनुग्रह करता है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. ११/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q16",
+   "prompt_hi": "अ. हृ. सू. १२/२ — षट् नामानि कस्य स्थानानि, तेषु विशेषतः किम्?",
+   "prompt_en": "The six seats named in अ. हृ. सू. १२/२ belong to which दोष, and which is singled out?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पित्तस्य; विशेषतः नाभिः",
+     "text_en": "पित्त; the navel especially"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वातस्य; विशेषतः वस्तिः",
+     "text_en": "वात; the bladder especially"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कफस्य; विशेषतः उरः",
+     "text_en": "कफ; the chest especially"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रक्तस्य; विशेषतः हृदयम्",
+     "text_en": "रक्त; the heart especially"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १२/२: नाभि, आमाशय, स्वेद, लसीका, रुधिर और रस — ये पित्त के स्थान हैं, और 'विशेषतः' नाभि को अलग करता है। श्लोक में क्रिया ही नहीं है, इसलिए अन्वय 'स्थानानि' जोड़ता है — यही कारण है कि यह श्लोक पदच्छेद और अन्वय दोनों के लिए आदर्श उदाहरण है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १२/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q17",
+   "prompt_hi": "'नाभिरामाशयः' — सन्धि-विच्छेदः?",
+   "prompt_en": "The sandhi split of 'नाभिरामाशयः' is:",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "नाभिः + आमाशयः",
+     "text_en": "नाभिः + आमाशयः"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "नाभि + रामाशयः",
+     "text_en": "नाभि + रामाशयः"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "नाभिर + आमाशयः",
+     "text_en": "नाभिर + आमाशयः"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "नाभिः + राम + आशयः",
+     "text_en": "नाभिः + राम + आशयः"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १२/२: विसर्ग के बाद 'आ' आने से विसर्ग लुप्त होकर 'र' हो जाता है — नाभिः + आमाशयः = नाभिरामाशयः। 'रामाशय' (b) बनाना सबसे आसान भूल है, क्योंकि 'राम' शब्द पहचाना-पहचाना लगता है — सन्धि तोड़ते समय अर्थ से जाँचना ज़रूरी है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १२/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q18",
+   "prompt_hi": "अ. हृ. सू. १३/१ — वातस्य उपक्रमे कः शब्दः क्लिनिकल-सावधानीं वहति?",
+   "prompt_en": "In अ. हृ. सू. १३/१, which word carries the clinical caution in the management of वात?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "स्नेहः",
+     "text_en": "स्नेह"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "स्वेदः",
+     "text_en": "स्वेद"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मृदु",
+     "text_en": "मृदु"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उपक्रमः",
+     "text_en": "उपक्रम"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "अ. हृ. सू. १३/१: वात का उपक्रम — स्नेह, स्वेद और 'मृदु' संशोधन; मृदु ही बताता है कि शोधन कोमल होना चाहिए। मृदु छोड़ देने पर उत्तर गलत हो जाता है, क्योंकि वात-रोगी में तीव्र शोधन हानिकर है — इसीलिए यह एक शब्द पूरे उत्तर की शुद्धता तय करता है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १३/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q19",
+   "prompt_hi": "'द्वित्वात्' इति पदं कां विभक्तिं कथं साधयति?",
+   "prompt_en": "What case is 'द्वित्वात्' and what does it express?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पञ्चमी — कारणम् ('दो प्रकार के होने के कारण')",
+     "text_en": "ablative of cause — 'because of the twoness'"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "तृतीया — करणम्",
+     "text_en": "instrumental — the means"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "षष्ठी — सम्बन्धः",
+     "text_en": "genitive — relation"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सप्तमी — अधिकरणम्",
+     "text_en": "locative — location"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १४/१: द्वित्वात् पञ्चमी (कारण) है — 'उपक्रम्य के दो प्रकार होने के कारण उपक्रम भी दो ही माने गए'। यही श्लोक पूरे अध्याय का तर्क एक पंक्ति में देता है; तृतीया (b) मानने से 'साधन' का अर्थ आ जाता है और कारण-सम्बन्ध टूट जाता है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १४/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q20",
+   "prompt_hi": "'तत्पर्यायौ' — कः वचनः, कयोः पर्यायौ?",
+   "prompt_en": "'तत्पर्यायौ' — what number, and the synonyms of what?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "द्विवचनम् — संतर्पण-अपतर्पणयोः पर्यायौ बृंहण-लङ्घनौ",
+     "text_en": "dual — बृंहण and लङ्घन are the synonyms of संतर्पण and अपतर्पण"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "बहुवचनम् — बृंहण-लङ्घन-संतर्पणानां पर्यायाः",
+     "text_en": "plural — synonyms of three terms"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "एकवचनम् — केवलं बृंहणस्य पर्यायः",
+     "text_en": "singular — a synonym of बृंहण alone"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "द्विवचनम् — संतर्पणस्य द्वौ पर्यायौ",
+     "text_en": "dual — two synonyms of संतर्पण"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १४/२: इति युग्म बंद करता है और तत्पर्यायौ द्विवचन है — 'उन दोनों के पर्याय' अर्थात् बृंहण-लङ्घन, संतर्पण-अपतर्पण के। यही श्लोक Topic 2 की परिभाषाओं (बृंहण, लंघन) को इस अध्याय से जोड़ता है — द्विवचन पकड़ना ही उत्तर है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १४/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q21",
+   "prompt_hi": "'उपक्रमः' इति पदस्य अत्र अर्थः कः — 'आरम्भः' उत 'प्रबन्धः'?",
+   "prompt_en": "In this chapter, does 'उपक्रम' mean 'beginning' or 'management'?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आरम्भः",
+     "text_en": "beginning"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "प्रबन्धः / चिकित्सा-व्यवस्था",
+     "text_en": "management"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मङ्गलम्",
+     "text_en": "benediction"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उपसंहारः",
+     "text_en": "conclusion"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. १३/१: उपक्रम यहाँ 'प्रबन्ध' अर्थात् चिकित्सा-प्रबन्ध है — स्नेह, स्वेद, मृदु संशोधन; 'आरम्भ' अर्थ (a) लेने से पूरा अध्याय अर्थहीन हो जाता है। दो अर्थों वाले शब्दों में प्रसंग से चुनना पड़ता है, और यही पद पूरे दोषोपक्रमणीय अध्याय की कुंजी है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १३/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q22",
+   "prompt_hi": "संतर्पण-अपतर्पणयोः पर्यायौ कौ?",
+   "prompt_en": "Which are the synonyms of संतर्पण and अपतर्पण?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "बृंहणः, लङ्घनः",
+     "text_en": "बृंहण and लङ्घन"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "लङ्घनः, बृंहणः",
+     "text_en": "लङ्घन and बृंहण"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्नेहः, स्वेदः",
+     "text_en": "स्नेह and स्वेद"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "शोधनम्, शमनम्",
+     "text_en": "शोधन and शमन"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १४/२: बृंहण और लङ्घन इन दोनों के पर्याय हैं — जो बृहत्त्व के लिए है वह बृंहण, जो लाघव के लिए है वह लङ्घन। क्रम उलटना (b) और स्नेह/स्वेद (c) दोनों भ्रामक हैं: स्नेह-स्वेद तो वात के उपक्रम हैं (१३/१), उपक्रम के दो भेद नहीं।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १४/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q23",
+   "prompt_hi": "ब्लॉक् A तथा ब्लॉक् B — कासां सूत्रस्थान-अध्यायानां?",
+   "prompt_en": "Which सूत्रस्थान chapters fall in Block A and Block B?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "A — १, २, ३; B — दोषादि, दोषभेदीय, दोषोपक्रमणीय, द्विविधोपक्रमणीय",
+     "text_en": "A — 1, 2, 3; B — दोषादि, दोषभेदीय, दोषोपक्रमणीय, द्विविधोपक्रमणीय"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "A — १, २, ४; B — ११, १२, १३, १४",
+     "text_en": "A — 1, 2, 4; B — 11, 12, 13, 14"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "A — १, ४; B — २, ३",
+     "text_en": "A — 1, 4; B — 2, 3"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "A — ११, १२; B — १३, १४",
+     "text_en": "A — 11, 12; B — 13, 14"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "Topic 3 §1: ब्लॉक A में सूत्रस्थान १ आयुष्कामीय, २ दिनचर्या और ३ ऋतुचर्या; ब्लॉक B में दोषादिविज्ञानीय, दोषभेदीय, दोषोपक्रमणीय, द्विविधोपक्रमणीय। पाठ्यक्रम अध्यायों के नाम देता है, अंक नहीं — इसीलिए ११–१४ को 'दोष-चार अध्याय' के रूप में याद रखना पड़ता है, और वही (b) का भ्रम है।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q24",
+   "prompt_hi": "ब्लॉक् C कस्याः पुस्तकस्य, केन क्रमेण निर्दिष्टः?",
+   "prompt_en": "Block C prescribes verses from which book, by what scheme?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अष्टाङ्गहृदयस्य, अध्याय-श्लोक-क्रमेण",
+     "text_en": "the अष्टाङ्गहृदय, by chapter and verse"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "वैद्यकीय-सुभाषितसाहित्यस्य, अध्याय-श्लोक-क्रमेण",
+     "text_en": "the वैद्यकीय सुभाषितसाहित्यम्, by अध्याय and श्लोक number"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "चरकसंहितायाः, स्थान-अध्याय-क्रमेण",
+     "text_en": "the चरकसंहिता, by स्थान and chapter"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सुश्रुतसंहितायाः, अध्याय-क्रमेण",
+     "text_en": "the सुश्रुतसंहिता, by chapter"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "Topic 3 §1 व §6: ब्लॉक C संहिता-अध्याय नहीं, मुद्रित संकलन है — वैद्यकीय सुभाषितसाहित्यम् (भास्कर गोविन्द घाणेकर, चौखम्बा), और निर्देश अध्याय व श्लोक-संख्या से होता है। पहला विकल्प इसीलिए आकर्षक है कि बाकी दो ब्लॉक अष्टाङ्गहृदय के हैं।",
+   "refs": [
+    "Topic 3 §1; §6"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q25",
+   "prompt_hi": "ब्लॉक् C मध्ये कति श्लोकाः निर्दिष्टाः?",
+   "prompt_en": "How many verses does Block C prescribe?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "चत्वारिंशत्",
+     "text_en": "forty"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "एकचत्वारिंशत्",
+     "text_en": "forty-one"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "अष्टचत्वारिंशत्",
+     "text_en": "forty-eight"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "द्वात्रिंशत्",
+     "text_en": "thirty-two"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "Topic 3 §1: ब्लॉक C में इकतालीस श्लोक निर्दिष्ट हैं, बीस अध्यायों में बँटे हुए (§1 की तालिका)। अड़तालीस (c) वह संख्या है जो सुभाषित-अध्याय (Topic 4) में प्रविष्टियों की है — दोनों संख्याएँ पास हैं, इसलिए यह विकल्प जाल है।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q26",
+   "prompt_hi": "परीक्षायां पूर्णः श्लोकः पृष्टः भवति किम्?",
+   "prompt_en": "Is a whole श्लोक ever asked in the examination?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आम् — कंठस्थं कर्तुं",
+     "text_en": "yes, to be recited from memory"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "न — पदच्छेद, अन्वय, वाक्यार्थ, भावार्थ एव पृच्छ्यन्ते",
+     "text_en": "no — पदच्छेद, अन्वय, वाक्यार्थ and भावार्थ are what is asked"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं ब्लॉक् C मध्ये",
+     "text_en": "only in Block C"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं मङ्गलाचरणस्य",
+     "text_en": "only for the benediction"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "Topic 3 §1 व पूरे पेपर का नियम: पूरा श्लोक नहीं पूछा जाता — पदच्छेद, अन्वय, वाक्यार्थ, भावार्थ ही। यही NCISM का निर्देश है जो सुभाषित-अध्याय (Topic 4 §1) में भी दोहराया गया है; इसीलिए 'कंठस्थ करो' वाला उत्तर (a) पूरे पेपर के नियम के विरुद्ध है।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q27",
+   "prompt_hi": "'कनीन्यग्रसमस्थौल्यम्' — पदच्छेदे कः विभागः?",
+   "prompt_en": "The correct split of 'कनीन्यग्रसमस्थौल्यम्' is:",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "कनीनि-अग्र-सम-स्थौल्यम्",
+     "text_en": "कनीनि-अग्र-सम-स्थौल्यम्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कनी-अन्यग्र-सम-स्थौल्यम्",
+     "text_en": "कनी-अन्यग्र-सम-स्थौल्यम्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कनीन्य-ग्रसम-स्थौल्यम्",
+     "text_en": "कनीन्य-ग्रसम-स्थौल्यम्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कनीनि-अग्रसम-स्थौल्य-म्",
+     "text_en": "कनीनि-अग्रसम-स्थौल्य-म्"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. २/३: कनीनि (कनिष्ठा) + अग्र (सिरा) + सम (बराबर) + स्थौल्य (मोटाई) — चार खण्ड, अर्थ 'कनिष्ठा के अग्र के बराबर मोटा'। इसे एक-दो खण्डों में तोड़ना (b, c) अर्थ खो देता है; दन्तपवन की माप (बारह अङ्गुल, सीधा, सम-पतला) इसी पद पर टिकी है।",
+   "refs": [
+    "Topic 3 §3; अ. हृ. सू. २/३"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q28",
+   "prompt_hi": "अ. हृ. सू. १/२ — 'आयुःकामायमानेन' किं विधेयम्?",
+   "prompt_en": "In अ. हृ. सू. १/२, what is enjoined on one who desires life?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "आयुर्वेदस्य अध्ययनं केवलम्",
+     "text_en": "merely to study आयुर्वेद"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "आयुर्वेद-उपदेशेषु परमः आदरः",
+     "text_en": "the highest regard for the teachings of आयुर्वेद"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "धनस्य सञ्चयः",
+     "text_en": "the accumulation of wealth"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रोगस्य चिकित्सा",
+     "text_en": "the treatment of disease"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/२: अन्वय के अनुसार आयु की कामना करने वाले को आयुर्वेद के उपदेशों में परम आदर विधेय है, क्योंकि वे धर्म-अर्थ-सुख के साधन हैं। केवल अध्ययन (a) पर्याप्त नहीं — श्लोक 'आदर' कहता है, और यही शब्द उत्तर को सटीक बनाता है।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q29",
+   "prompt_hi": "अ. हृ. सू. १/३ — परम्परा-क्रमः कः?",
+   "prompt_en": "The order of transmission in अ. हृ. सू. १/३ is:",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "ब्रह्मा → प्रजापति → अश्विनौ → सहस्राक्षः (इन्द्रः)",
+     "text_en": "ब्रह्मा → प्रजापति → the two अश्विन् → सहस्राक्ष Indra"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "ब्रह्मा → अश्विनौ → प्रजापति → इन्द्रः",
+     "text_en": "ब्रह्मा → the अश्विन् → प्रजापति → Indra"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "ब्रह्मा → इन्द्रः → प्रजापति → अश्विनौ",
+     "text_en": "ब्रह्मा → Indra → प्रजापति → the अश्विन्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "प्रजापतिः → ब्रह्मा → इन्द्रः → अश्विनौ",
+     "text_en": "प्रजापति → ब्रह्मा → Indra → the अश्विन्"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/३: ब्रह्मा ने आयुषो वेद स्मरण कर प्रजापति को दिया, उन्होंने अश्विनीकुमारों को, और उन्होंने सहस्राक्ष इन्द्र को — यही क्रम अन्वय में स्पष्ट है। चरक (च. सू. १/४–५) का क्रम भी यही है, इसलिए दोनों जगह एक ही शृंखला याद रखनी चाहिए।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/३"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q30",
+   "prompt_hi": "अ. हृ. सू. १/४ एकस्मात् मूलात् अनेकाः संहिताः कथं जाताः इति कथयति?",
+   "prompt_en": "What does अ. हृ. सू. १/४ say about how many संहिता came from one source?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मुनयः इन्द्रात् गृहीत्वा अग्निवेश-आदिभ्यः दत्तवन्तः; ते पृथक् तन्त्राणि तेनिरे",
+     "text_en": "the sages received it from Indra and passed it to Agniveśa and the rest, who composed separate tantras"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "ब्रह्मा स्वयं सर्वाणि तन्त्राणि रचितवान्",
+     "text_en": "Brahmā himself composed all the tantras"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "प्रत्येकं मुनिः स्वतन्त्रं ज्ञानं प्राप्तवान्",
+     "text_en": "each sage received independent knowledge"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "तन्त्राणि कालान्तरे लुप्तानि",
+     "text_en": "the tantras were lost in time"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १/४: इन्द्र से मुनियों ने ग्रहण किया, उन्होंने अग्निवेश आदि को दिया, और उन्होंने अलग-अलग तन्त्र रचे (तेनिरे) — इसीलिए एक मूल से अनेक संहिताएँ हैं। यही पंक्ति 'तन्त्रों का परस्पर सम्बन्ध' वाले प्रश्न का उत्तर है, और ब्रह्मा को सबका कर्ता बताना (b) इस क्रम को नकार देता है।",
+   "refs": [
+    "Topic 3 §2; अ. हृ. सू. १/४"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q31",
+   "prompt_hi": "अ. हृ. सू. २/१ कस्य कृते दिनचर्या वदति?",
+   "prompt_en": "For whom does अ. हृ. सू. २/१ prescribe the daily routine?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रोगिणः",
+     "text_en": "the patient"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "स्वस्थस्य",
+     "text_en": "the healthy"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "वृद्धस्य एव",
+     "text_en": "the elderly only"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "बालस्य एव",
+     "text_en": "children only"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "अ. हृ. सू. २/१: 'स्वस्थः … उत्तिष्ठेत्' — दिनचर्या स्वस्थ के लिए है, अर्थात् निवारणात्मक (preventive), चिकित्सात्मक नहीं। यही अंश 'यह अध्याय किसके लिए है' वाले प्रश्न का उत्तर देता है; रोगी (a) मान लेना स्वस्थवृत्त और चिकित्सा को मिला देना है।",
+   "refs": [
+    "Topic 3 §3; अ. हृ. सू. २/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q32",
+   "prompt_hi": "अ. हृ. सू. २/१ — कस्मिन् मुहूर्ते उत्थानम्?",
+   "prompt_en": "In which मुहूर्त does अ. हृ. सू. २/१ prescribe rising?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "ब्राह्मे मुहूर्ते",
+     "text_en": "the ब्राह्म मुहूर्त"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अरुणोदये",
+     "text_en": "at अरुणोदय"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सूर्योदये",
+     "text_en": "at sunrise"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "प्रदोषे",
+     "text_en": "at dusk"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. २/१: ब्राह्मे मुहूर्ते उत्तिष्ठेत् — 'ब्राह्म मुहूर्त में उठे', और कारण दिया गया है: आयुषः रक्षार्थम्। श्लोक में मुहूर्त का नाम ही निर्णायक है; अरुणोदय (b) पर्याय जैसा लगता है, पर पाठ में 'ब्राह्म' ही है — इसीलिए श्लोक-पाठ से उत्तर लेना चाहिए, सामान्य ज्ञान से नहीं।",
+   "refs": [
+    "Topic 3 §3; अ. हृ. सू. २/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q33",
+   "prompt_hi": "अ. हृ. सू. २/३ — दन्तपवनस्य मानम्?",
+   "prompt_en": "The prescribed measure of the दन्तपवन in अ. हृ. सू. २/३ is:",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "द्वादशाङ्गुलं, प्रगुणं, कनीन्यग्रसमस्थौल्यम्",
+     "text_en": "twelve fingers long, straight, of the thickness of the little finger's tip"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अष्टाङ्गुलं, वक्रम्",
+     "text_en": "eight fingers, curved"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "द्वादशाङ्गुलं, स्थूलम्",
+     "text_en": "twelve fingers, thick"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "षडङ्गुलं, समम्",
+     "text_en": "six fingers, even"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. २/३: अन्वय में तीनों मापें आती हैं — द्वादशाङ्गुल लम्बा, प्रगुण (सीधा) और कनीन्यग्रसमस्थौल्य (कनिष्ठा के अग्र जितना मोटा); साथ में अवाधयन् — दाँत-मांस को चोट न पहुँचाए। मोटाई छोड़कर केवल लम्बाई बताना (c) आधा उत्तर है, और वक्र (b) तो पाठ के विरुद्ध है।",
+   "refs": [
+    "Topic 3 §3; अ. हृ. सू. २/३"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q34",
+   "prompt_hi": "अ. हृ. सू. ४/२ — अधोवात-रोधेन के रोगाः?",
+   "prompt_en": "Which disorders follow suppression of the downward wind, per अ. हृ. सू. ४/२?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "गुल्मः, उदावर्तः, रुक्, क्लमः — तथा वात-मूत्र-शकृत्-सङ्गः, दृष्टि-अग्नि-वधः, हृद्गदः",
+     "text_en": "गुल्म, उदावर्त, pain, fatigue — and retention of wind, urine and stool, loss of sight and fire, and heart disease"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "केवलं गुल्मः",
+     "text_en": "गुल्म alone"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "ज्वरः, अतिसारः, शोथः",
+     "text_en": "fever, diarrhoea, oedema"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं हृद्गदः",
+     "text_en": "heart disease alone"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. ४/२: अधोवात के रोध से गुल्म, उदावर्त, रुक् और क्लम होते हैं; साथ ही वात-मूत्र-शकृत् का सङ्ग, दृष्टि और अग्नि का वध, और हृद्गद। यह सूची पिछले श्लोक (४/१) की 'वेग न रोको' वाली बात का परिणाम है — दोनों को जोड़कर पढ़ना ही पूरा उत्तर है; केवल गुल्म बताना (b) सूची को छोटा कर देता है।",
+   "refs": [
+    "Topic 3 §4; अ. हृ. सू. ४/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q35",
+   "prompt_hi": "अ. हृ. सू. ११/१ — 'चलः' कः, सः देहम् केन अनुगृह्णाति?",
+   "prompt_en": "In अ. हृ. सू. ११/१, who is 'चलः' and how does he support the body?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "वातः — उत्साह, उच्छ्वास-निश्वास, चेष्टा, वेग-प्रवर्तनैः",
+     "text_en": "वात — by enthusiasm, in- and out-breath, movement and the starting of urges"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पित्तम् — पाचनेन",
+     "text_en": "पित्त — by digestion"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "कफः — स्नेहनेन",
+     "text_en": "कफ — by lubrication"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मनः — चिन्तनेन",
+     "text_en": "मनस् — by thinking"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. ११/१: चलः वात का विशेषण है (जो चलता है), और अन्वय पाँच कार्य गिनाता है — उत्साह, उच्छ्वास, निश्वास, चेष्टा और वेग-प्रवर्तन। पित्त और कफ भी दोष हैं, पर श्लोक में 'चल' केवल वात के लिए है — इसीलिए विशेषण पहचानना ही उत्तर है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. ११/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q36",
+   "prompt_hi": "अ. हृ. सू. १२/२ मध्ये अन्वयः किं शब्दम् आक्षिपति (supplies)?",
+   "prompt_en": "In अ. हृ. सू. १२/२, which word must the अन्वय supply?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "स्थानानि",
+     "text_en": "स्थानानि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "भवन्ति",
+     "text_en": "भवन्ति"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "पित्तस्य",
+     "text_en": "पित्तस्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "विशेषतः",
+     "text_en": "विशेषतः"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १२/२: छह नाम केवल समानाधिकरण में रखे हैं, कोई क्रिया या 'स्थान' शब्द नहीं; अन्वय 'स्थानानि' जोड़ता है और 'विशेषतः' से नाभि को अलग करता है। यही दिखाता है कि अन्वय कुछ 'जोड़ता' नहीं बल्कि वाक्य में निहित पद लाता है — क्रिया (b) यहाँ नहीं आती, क्योंकि वाक्य परिभाषा है, घटना नहीं।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १२/२"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q37",
+   "prompt_hi": "अ. हृ. सू. १३/१ — वात-उपक्रमे भोज्यानि कानि?",
+   "prompt_en": "In अ. हृ. सू. १३/१, which foods belong to the management of वात?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "स्वादु, अम्ल, लवण, उष्णानि; तथा अभ्यङ्ग-मर्दनम्",
+     "text_en": "sweet, sour, salty and hot foods; and anointing and massage"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कटु, तिक्त, कषाय, शीतानि",
+     "text_en": "pungent, bitter, astringent and cold"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं लघूनि",
+     "text_en": "light foods only"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं मधुराणि",
+     "text_en": "sweet foods only"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "अ. हृ. सू. १३/१: स्नेह, स्वेद, मृदु संशोधन के साथ स्वादु-अम्ल-लवण-उष्ण भोज्य और अभ्यङ्ग-मर्दन भी उपक्रम में आते हैं। कटु-तिक्त-कषाय-शीत (b) वात को बढ़ाते हैं — यही उलटा विकल्प सबसे आकर्षक है, क्योंकि वही सूची पित्त-कफ के संदर्भ में सही होती है।",
+   "refs": [
+    "Topic 3 §5; अ. हृ. सू. १३/१"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q38",
+   "prompt_hi": "अ. हृ. सू. ११/१ 'दोषधातुमलाः' — Topic 2 की कस्याः परिभाषायाः आधारः?",
+   "prompt_en": "The phrase 'दोषधातुमलाः' in ११/१ rests on which definition from Topic 2?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दूष्यस्य — दोषः कर्ता, धातुः कर्म",
+     "text_en": "दूष्य — the दोष acts, the धातु is acted on"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "त्रिगुणस्य — सत्त्व-रजस्-तमसाम्",
+     "text_en": "त्रिगुण — सत्त्व, रजस्, तमस्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सन्निपातस्य — त्रयाणां मेलनम्",
+     "text_en": "सन्निपात — the meeting of all three"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "वीर्यस्य — उष्ण-शीतयोः",
+     "text_en": "वीर्य — उष्ण and शीत"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "Topic 2 §2.4 व §2.6, और अ. हृ. सू. ११/१: दोष कर्ता हैं, धातु कर्म, और मल गौण दूष्य — इसीलिए श्लोक तीनों को एक साथ देह का मूल कहता है। त्रिगुण (b) मनस् के गुण हैं, शरीर के नहीं — यह भेद Topic 2 में स्पष्ट किया गया है और यहीं काम आता है।",
+   "refs": [
+    "Topic 3 §5; Topic 2 §2.4, §2.6"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q39",
+   "prompt_hi": "भावार्थः कियान्, किं च तेन जोड्यते?",
+   "prompt_en": "How long should a भावार्थ be, and what must it be tied to?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "एका-द्वौ पंक्ती; अध्याय-विषयेण सह",
+     "text_en": "one or two lines, tied to the topic of the chapter"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "पूरा अनुच्छेद; केवलं व्याकरणेन",
+     "text_en": "a full paragraph, tied only to grammar"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "एका पंक्तिः; केवलं शब्दार्थेन",
+     "text_en": "one line, tied only to word meanings"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "न आवश्यकः",
+     "text_en": "not required at all"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "Topic 3 §1: भावार्थ एक-दो पंक्तियों में, और अध्याय के विषय से जुड़ा होना चाहिए — यही उसे वाक्यार्थ से अलग करता है। केवल व्याकरण या केवल शब्दार्थ (b, c) लिखना भावार्थ नहीं, दोहराव है; और उसे छोड़ देना (d) सीधे अंक छोड़ना।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.03-ashtanga-hridaya.set-1.q40",
+   "prompt_hi": "अन्वये क्रियायाः स्थानं किम्?",
+   "prompt_en": "Where does the verb stand in the अन्वय?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "क्रियां मध्ये स्थापयेत्",
+     "text_en": "place the verb in the middle"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अन्वये पदानि यथास्थानं त्यक्त्वा केवलं वाक्यार्थं लिखेत्",
+     "text_en": "keep the words as they stand and write only the meaning"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "क्रियां अन्ते स्थापयेत्, कर्तारं प्रथमम्",
+     "text_en": "place the verb last and the subject first"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "प्रत्येकं पदं समासेन योजयेत्",
+     "text_en": "join every word into a compound"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "Topic 3 §1: अन्वय में शब्द गद्य-क्रम में आते हैं — कर्ता पहले, कर्म बीच में, क्रिया अंत में; कुछ जोड़ा नहीं जाता। क्रिया बीच में रखना (a) हिन्दी-वाक्य-क्रम है, संस्कृत-अन्वय का नहीं — यही सबसे सामान्य भूल है, और परीक्षा में क्रम ही अंक दिलाता है।",
+   "refs": [
+    "Topic 3 §1"
+   ],
+   "points": 1
+  }
+ ]
+}
