@@ -928,24 +928,37 @@ def rs11_ashaya_seven():
 
 
 def rs12_sira_700():
-    """Draft schematic (faculty check): sira 700 distribution (note.rs.12, सु. शा. ७/२०-२१)."""
-    s = Svg(900, 700, "सिरा — 700 वितरण schematic (draft)",
-            "Sushruta distribution blocks: limbs 400, trunk 136, above clavicle 164, total 700; 40 root sira, 98 avedhya.")
-    s.header("सिरा-वितरण — 700", "सुश्रुत, सु. शा. ७/२०-२१")
-    s.add('<g transform="translate(67.4,2.7) scale(0.956522)">')
-    rows = [("शाखा", "400", "प्रत्येक १००", P["teal"], 560), ("कोष्ठ", "136", "मध्य देह", P["saffron"], 230),
-            ("ऊर्ध्वजत्रु", "164", "जत्रु से ऊपर", P["purple"], 270)]
-    y = 165
-    for label, num, sub, c, w in rows:
-        s.rect(40, y, w, 66, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(62, y + 43, label, 27, c[2], bold=True, maxw=180)
-        s.text(62 + w - 26, y + 45, num, 30, INK, bold=True, anchor="end")
-        s.text(62, y + 92, sub, 17, MUTED, maxw=620)
-        y += 112
-    s.rect(40, y + 4, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, y + 42, "400 + 136 + 164 = 700", 27, INK, bold=True, anchor="middle")
-    s.rect(40, y + 76, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, y + 112, "मूल 40 (प्रत्येक दोष 10) — अवेध्य 98 (16 + 32 + 50)", 22, INK, bold=True, anchor="middle", maxw=700)
+    """The 700 by region, and the four वर्ण the सिरा take (सु. शा. ७/१८, ७/२०–२१; note.rs.12 §3, §6)."""
+    s = Svg(1800, 1400, "सिरा — ७०० का वितरण और दोष-वार वर्ण",
+            "Bar chart of the 700 vessels by region (400 shakha, 136 koshtha, 164 urdhvajatro), and the four colours with the dosha each belongs to.",
+            design=(900, 700))
+    s.header("सिरा — ७०० और चार वर्ण", "सु. शा. ७/२०–२१ वितरण · ७/१८ वर्ण")
+    s.add('<g transform="translate(50.0,20.0) scale(1)">')
+    # upper half: the distribution as a bar chart, since the numbers are a relation
+    zones = [("शाखा", 400, "चारों शाखाओं में, प्रति शाखा १००"), ("कोष्ठ", 136, "मध्य देह"),
+             ("ऊर्ध्वजत्रु", 164, "जत्रु से ऊपर")]
+    base_y, bar_max, row = 330, 360, 60
+    s.line(40, base_y, 840, base_y, LINE, 3)
+    for i, (name, v, note) in enumerate(zones):
+        y = 118 + i * row
+        w = bar_max * v / 400.0
+        s.rect(230, y, w, 40, fill=P["teal"][1], stroke=P["teal"][0], rx=8)
+        s.text(216, y + 29, name, 21, INK, bold=True, anchor="end", maxw=170)
+        s.text(230 + w + 12, y + 29, "".join(DEV[int(d)] for d in str(v)), 21, P["teal"][2], bold=True)
+        s.text(230, y + 58, note, 15, MUTED, maxw=420)
+    s.text(400, 372, "४०० + १३६ + १६४ = ७००", 20, INK, bold=True, anchor="middle")
+    # lower half: the four वर्ण, the दोष in its own colour, the colour in words only
+    s.line(40, 404, 840, 404, LINE, 2)
+    s.text(40, 442, "वर्ण — दोष-प्राधान्य का चिह्न (सु. शा. ७/१८)", 19, MUTED, bold=True)
+    varna = [("वात", "अरुण, वायु से पूर्ण", "blue"),
+             ("पित्त", "उष्ण और नील", "red"),
+             ("कफ", "गौर, शीत, स्थिर", "green"),
+             ("रक्त", "रोहिणी, न अति उष्ण न अति शीत", "teal")]
+    for i, (dosha, words, col) in enumerate(varna):
+        y = 486 + i * 48
+        s.rect(40, y - 22, 7, 26, fill=P[col][0], stroke="none", rx=3)
+        s.text(62, y, dosha, 21, P[col][2], bold=True, maxw=110)
+        s.text(200, y, words, 19, INK, maxw=620)
     s.add("</g>")
     return s
 
@@ -1222,7 +1235,8 @@ def rs11_utpatti_map():
         s.arrow_right(360, 412, y + 21, c[0], 3)
         s.text(430, y + 30, mat, 19, c[2], maxw=380)
         s.line(40, y + row - 12, 840, y + row - 12, LINE, 2)
-    s.text(400, 620, "एक ही शोणित से तीन भिन्न उत्पत्तियाँ — सार, फेन और किट्ट", 18, MUTED, anchor="middle", maxw=760)
+    s.text(400, 616, "एक ही शोणित से तीन भिन्न उत्पत्तियाँ — सार, फेन और किट्ट", 18, MUTED, anchor="middle", maxw=760)
+    s.text(400, 654, "शोणित, रक्त और असृक् — एक ही रक्त के तीन शब्द; प्रसाद और सार — एक ही अर्थ", 16, MUTED, anchor="middle", maxw=800)
     s.add("</g>")
     return s
 
