@@ -8,22 +8,551 @@
   "title_hi": "द्वितीय व्यावसायिक बी.ए.एम.एस.",
   "title_en": "Second Professional BAMS",
   "source": {
-    "name": "NCISM BAMS curriculum (structure as recorded in the legacy AaptaKosha migrations)",
-    "url": "https://ncismindia.org/"
+    "name": "NCISM Second Professional BAMS curriculum, 2021-22 scheme: the six subject PDFs (AyUG-DG, RB, RN, AT, SW, SA2) and the User Manual II, with Board of Ayurveda corrigendum BOA/Syllabus/31/2/2024 dated 01.01.2025 applied",
+    "url": "https://ncismindia.org/",
+    "role": "primary"
   },
   "subjects": [
+    {
+      "subject_id": "AyUG-DG",
+      "name_en": "Dravyaguna Vijnana",
+      "name_hi": "द्रव्यगुण विज्ञान",
+      "teaching_hours": {
+        "lecture": 150,
+        "non_lecture": 250,
+        "total": 400
+      },
+      "assessment": {
+        "theory_marks": 200,
+        "practical_marks": 100,
+        "viva_marks": 70,
+        "internal_marks": 30,
+        "total_marks": 400
+      },
+      "nodes": [
+        {
+          "node_id": "y2-dg-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Fundamental Dravyaguna",
+          "marks": 100.0,
+          "lecture_hours": 75.0,
+          "non_lecture_hours": 39.0,
+          "status": "structure_ready",
+          "source_locator": "AyUG-DG 2021-22, Table 6A / Table 6F paper heading",
+          "children": [
+            {
+              "node_id": "y2-dg1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Dravyaguna Vigyana",
+              "term": 1,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
+              "content_ids": [
+                "note.dg.01-dravyaguna-paribhasha-sapta-padartha"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Dravya",
+              "term": 1,
+              "marks": 6.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
+              "content_ids": [
+                "note.dg.02-dravya-panchabhautika-vargikarana"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Guna",
+              "term": 1,
+              "marks": 11.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
+              "content_ids": [
+                "note.dg.05-guna-gurvadi-paradi"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Rasa",
+              "term": 1,
+              "marks": 11.0,
+              "lecture_hours": 7.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
+              "content_ids": [
+                "note.dg.03-rasa-utpatti-shad-rasa",
+                "note.dg.04-rasa-upalabdhi-gunakarma",
+                "dg.fundamentals.set-1"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Vipaka",
+              "term": 1,
+              "marks": 6.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
+              "content_ids": [
+                "note.dg.07-vipaka"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Virya",
+              "term": 1,
+              "marks": 6.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
+              "content_ids": [
+                "note.dg.06-virya-dvividha-ashtavidha"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Prabhava",
+              "term": 1,
+              "marks": 5.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
+              "content_ids": [
+                "note.dg.08-prabhava-rasadi-sambandha"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Interrelation of Rasa-Guna-Virya-Vipaka-Prabhava",
+              "term": 1,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
+              "content_ids": [
+                "note.dg.08-prabhava-rasadi-sambandha"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Karma",
+              "term": 1,
+              "marks": 11.0,
+              "lecture_hours": 9.0,
+              "non_lecture_hours": 5.0,
+              "question_types": [
+                "MCQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
+              "content_ids": [
+                "note.dg.09-karma-dipanadi",
+                "dg.fundamentals.set-2"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Karmas of Dashemani Gana",
+              "term": 1,
+              "marks": 5.0,
+              "lecture_hours": 12.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
+              "content_ids": [
+                "note.dg.10-dashemani-mishraka-gana"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Principles of General Pharmacology",
+              "term": 3,
+              "marks": 20.0,
+              "lecture_hours": 15.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 11 (Paper I); Table 2 point 11; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
+              "content_ids": [
+                "note.dg.13-general-pharmacology-principles-pk-pd",
+                "note.dg.14-systemic-pharmacology-drug-groups",
+                "dg.fundamentals.set-3"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Mishraka Gana",
+              "term": 3,
+              "marks": 6.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
+              "content_ids": [
+                "note.dg.10-dashemani-mishraka-gana"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Nomenclature of dravya as per Nighantu, Vedic taxonomy and Botany",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
+              "content_ids": [
+                "note.dg.11-nighantu-namakarana",
+                "note.dg.bp-01-bhavaprakasha-nighantu-parichaya",
+                "bhavaprakasha.nighantu.01"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Prashasta Bheshaja, Bheshaja Pariksha and drug evaluation method with correlation as per Pharmacognosy",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
+              "content_ids": [
+                "note.dg.12-dravya-sangrahana-apamishrana"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Dravyasangrahana and Drug collection methods as per GFCP (Good Field collection practices)",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
+              "content_ids": [
+                "note.dg.12-dravya-sangrahana-apamishrana"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "GCP (Good cultivation practices), seed bank, conservation of medicinal plants, knowledge about RET (Rear, Endangered & Threatened) medicinal plants.",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 16 (Paper I); Table 2 point 16",
+              "content_ids": [
+                "note.dg.15-gacp-seed-bank-conservation-ret-plants",
+                "dravya.starter"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Abhava Pratinidhi Dravya (substitutes)",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
+              "content_ids": [
+                "note.dg.12-dravya-sangrahana-apamishrana"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Classifications and techniques of aqueous and alcoholic extracts",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 18 (Paper I); Table 2 point 18",
+              "content_ids": [
+                "note.dg.16-aqueous-alcoholic-extracts-techniques"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Adverse drug reaction and Pharmacovigilance with recent updates",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 19 (Paper I); Table 2 point 19",
+              "content_ids": [
+                "note.dg.17-adverse-drug-reaction-pharmacovigilance"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "NMPB (National Medicinal Plant Board), CCRAS (Central Council of Research in Ayurveda Sciences), API (Ayurvedic Pharmacopeia of India), GCTM (Global Centre for Traditional Medicine), PCIMH (Pharmacopeia Commission of Indian Medicine and Homeopathy)",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
+              "content_ids": [
+                "note.dg.18-nmpb-ccras-api-gctm-pcimh"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Vrikshayurveda and Ethno-medicine",
+              "term": 3,
+              "marks": 1.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 21 (Paper I); Table 2 point 21",
+              "content_ids": [
+                "note.dg.19-vrikshayurveda-ethnomedicine",
+                "dravya.starter"
+              ]
+            },
+            {
+              "node_id": "y2-dg1-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Network pharmacology and Bioinformatics",
+              "term": 3,
+              "marks": 2.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 22 (Paper I); Table 2 point 22",
+              "content_ids": [
+                "note.dg.20-network-pharmacology-bioinformatics"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "y2-dg-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Applied Dravyaguna",
+          "marks": 100.0,
+          "lecture_hours": 75.0,
+          "non_lecture_hours": 36.0,
+          "status": "structure_ready",
+          "source_locator": "AyUG-DG 2021-22, Table 6A / Table 6F paper heading",
+          "children": [
+            {
+              "node_id": "y2-dg2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Bheshajavacharaniya (Criteria’s to be considered for selection of drugs in vyadhis)",
+              "term": 2,
+              "marks": 5.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 23 (Paper II); Table 2 point 23; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-dg2-2",
+              "node_type": "unit",
+              "code": "2.1",
+              "name": "Dravya (Drug) Nama-Guna-Karma Jnana",
+              "term": 2,
+              "marks": 55.0,
+              "lecture_hours": 45.0,
+              "non_lecture_hours": 10.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 24 (Paper II); Table 2 point 24",
+              "content_ids": [
+                "dravya.starter"
+              ]
+            },
+            {
+              "node_id": "y2-dg2-3",
+              "node_type": "unit",
+              "code": "2.2",
+              "name": "Dravya (Drugs) Nama-Guna-Karma-Jnana",
+              "term": 3,
+              "marks": 40.0,
+              "lecture_hours": 29.0,
+              "non_lecture_hours": 20.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-DG 2021-22, Table 6F point 25 (Paper II); Table 2 point 25",
+              "content_ids": [
+                "dravya.starter"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "subject_id": "AyUG-RB",
       "name_en": "Rasashastra evam Bhaishajyakalpana",
       "name_hi": "रसशास्त्र एवं भैषज्यकल्पना",
+      "teaching_hours": {
+        "lecture": 150,
+        "non_lecture": 300,
+        "total": 450
+      },
+      "assessment": {
+        "theory_marks": 200,
+        "practical_marks": 100,
+        "viva_marks": 70,
+        "internal_marks": 30,
+        "total_marks": 400
+      },
       "nodes": [
         {
           "node_id": "y2-rb-paper1",
           "node_type": "paper",
           "code": "I",
           "name": "Ayurvediya Aushadhi Nirmana Vigyana",
+          "marks": 100.0,
+          "lecture_hours": 75.0,
+          "non_lecture_hours": 57.0,
           "status": "structure_ready",
-          "source_locator": "Table 2: Paper 1",
+          "source_locator": "AyUG-RB 2021-22, Table 6A / Table 6F paper heading",
           "children": [
             {
               "node_id": "y2-rb1-1",
@@ -32,8 +561,13 @@
               "name": "Chronological development of Ayurvediya Aushadhi Nirmana",
               "term": 1,
               "marks": 5.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
               "content_ids": [
                 "note.rb.13-itihasa-rasashala"
               ]
@@ -45,8 +579,14 @@
               "name": "Paribhasha (Terminology)",
               "term": 1,
               "marks": 10.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.rb.01-mana-paribhasha",
                 "note.rb.11-rasa-paribhasha-parada",
@@ -62,8 +602,14 @@
               "name": "Adharbhuta Siddhanta (Application of fundamental principles)",
               "term": 1,
               "marks": 5.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.rb.01-mana-paribhasha",
                 "note.rb.14-adharbhuta-siddhanta"
@@ -76,8 +622,14 @@
               "name": "Yantropakaranani-I (Equipments and machineries)",
               "term": 1,
               "marks": 5.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
               "content_ids": [
                 "note.rb.11-rasa-paribhasha-parada",
                 "note.rb.15-yantra-upakarana"
@@ -90,8 +642,14 @@
               "name": "Yantropakaranani-II (Equipments, fuel and Heating Devices)",
               "term": 1,
               "marks": 5.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
                 "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha",
                 "note.rb.16-puta-musha-koshthi"
@@ -104,8 +662,15 @@
               "name": "Kalpana Nirmana I (Primary & Secondary dosage forms)",
               "term": 1,
               "marks": 10.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.rb.02-panchavidha-kashaya-swarasa",
                 "note.rb.03-kalka-kalpana",
@@ -122,8 +687,15 @@
               "name": "Kalpana Nirmana-II (Method of Preparation of different dosage forms & Dietary Supplements)",
               "term": 1,
               "marks": 10.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.rb.07-vati-gutika-kalpana",
                 "note.rb.08-avaleha-kalpana",
@@ -139,8 +711,15 @@
               "name": "Rasa Dravya Parichaya-I",
               "term": 2,
               "marks": 10.0,
+              "lecture_hours": 12.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.rb.11-rasa-paribhasha-parada",
                 "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha",
@@ -157,8 +736,14 @@
               "name": "Rasa Dravya Parichaya-II",
               "term": 2,
               "marks": 5.0,
+              "lecture_hours": 7.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
                 "note.rb.22-rasa-dravya-desirable-sasyaka-kasisa-gauripashana"
               ]
@@ -170,8 +755,13 @@
               "name": "Rasadravya Parichaya-III",
               "term": 2,
               "marks": 5.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.rb.23-rasa-dravya-nice-to-know-ratna-uparatna"
               ]
@@ -183,8 +773,15 @@
               "name": "Kalpana Nirman-III (Method of Preparation of different dosage forms)",
               "term": 2,
               "marks": 10.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.rb.24-kalpana-sharkara-gudapaka-lavana-kshara-ayaskriti-lepa"
               ]
@@ -196,8 +793,15 @@
               "name": "Chaturvidha Rasayana",
               "term": 2,
               "marks": 10.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
               "content_ids": [
                 "note.rb.25-chaturvidha-rasayana-kharaliya-parpati-kupipakva-pottali",
                 "rb.rasashastra.set-3"
@@ -210,8 +814,13 @@
               "name": "Current and emerging trend in Ayurvedic pharmaceuticals",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
               "content_ids": [
                 "note.rb.26-dosage-forms-cosmetics"
               ]
@@ -223,8 +832,14 @@
               "name": "GMP (Schedule T) & Regulatory aspects of Ayurvedic drugs",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 1",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.rb.27-drugs-cosmetics-act-schedule-t-gmp",
                 "rb.aushadhi-prayoga.set-4"
@@ -236,9 +851,12 @@
           "node_id": "y2-rb-paper2",
           "node_type": "paper",
           "code": "II",
-          "name": "Paper II",
+          "name": "Ayurvediya Aushadhi Prayoga Vigyana",
+          "marks": 100.0,
+          "lecture_hours": 75.0,
+          "non_lecture_hours": 33.0,
           "status": "structure_ready",
-          "source_locator": "Question paper pattern / distribution of theory examination",
+          "source_locator": "AyUG-RB 2021-22, Table 6A / Table 6F paper heading",
           "children": [
             {
               "node_id": "y2-rb2-1",
@@ -247,8 +865,14 @@
               "name": "Aushadhi Prayoga Vigyana",
               "term": 1,
               "marks": 5.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 15 (Paper II); Table 2 point 15",
               "content_ids": [
                 "note.rb.28-aushadhi-prayoga-vigyana-prashasta-bheshaja"
               ]
@@ -260,8 +884,15 @@
               "name": "Single drug (Herbal & Mineral)",
               "term": 1,
               "marks": 10.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 16 (Paper II); Table 2 point 16",
               "content_ids": [
                 "note.rb.29-single-drug-guduchi-amalaki-bhallataka-gandhaka-gairika"
               ]
@@ -273,8 +904,15 @@
               "name": "Single drug (Bhasma, Shuddha & Pishti)",
               "term": 2,
               "marks": 15.0,
+              "lecture_hours": 12.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 17 (Paper II); Table 2 point 17",
               "content_ids": [
                 "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha",
                 "note.rb.20-dhatu-swarna-rajata-tamra-loha-naga-vanga-yashada",
@@ -289,8 +927,15 @@
               "name": "Aushadhi Kalpa-I (Compound formulations)",
               "term": 2,
               "marks": 15.0,
+              "lecture_hours": 16.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 18 (Paper II); Table 2 point 18",
               "content_ids": [
                 "note.rb.31-aushadhi-kalpa-rasa-yoga"
               ]
@@ -302,8 +947,15 @@
               "name": "Aushadhi Kalpa-II (Compound Drugs/Formulations)",
               "term": 3,
               "marks": 15.0,
+              "lecture_hours": 14.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 19 (Paper II); Table 2 point 19",
               "content_ids": [
                 "note.rb.32-aushadhi-kalpa-herbal-compound-formulations"
               ]
@@ -315,8 +967,14 @@
               "name": "Dosage Forms & Cosmetic Products",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 20 (Paper II); Table 2 point 20",
               "content_ids": [
                 "note.rb.26-dosage-forms-cosmetics"
               ]
@@ -328,8 +986,14 @@
               "name": "Nutraceuticals",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 21 (Paper II); Table 2 point 21",
               "content_ids": [
                 "note.rb.33-nutraceuticals-ayurveda"
               ]
@@ -341,8 +1005,14 @@
               "name": "Anupana Prayoga for Aushadhi Kalpa",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 22 (Paper II); Table 2 point 22",
               "content_ids": [
                 "note.rb.06-churna-kalpana",
                 "note.rb.34-anupana-prayoga",
@@ -356,8 +1026,15 @@
               "name": "Aushadhi Prayoga Marga",
               "term": 3,
               "marks": 10.0,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 23 (Paper II); Table 2 point 23",
               "content_ids": [
                 "note.rb.35-aushadhi-prayoga-marga"
               ]
@@ -369,8 +1046,13 @@
               "name": "Rational prescription along with safe dispensing of Ayurvedic formulations",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 24 (Paper II); Table 2 point 24",
               "content_ids": [
                 "note.rb.36-rational-prescription-dispensing-pharmacovigilance"
               ]
@@ -382,8 +1064,13 @@
               "name": "Traditional & Local health Practices",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 25 (Paper II); Table 2 point 25",
               "content_ids": [
                 "note.rb.37-traditional-local-health-practices-tkdl"
               ]
@@ -395,8 +1082,14 @@
               "name": "Pharmacovigilance for Ayurveda drugs",
               "term": 3,
               "marks": 5.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 6-F Paper 2",
+              "source_locator": "AyUG-RB 2021-22, Table 6F point 26 (Paper II); Table 2 point 26",
               "content_ids": [
                 "note.rb.36-rational-prescription-dispensing-pharmacovigilance"
               ]
@@ -406,17 +1099,1565 @@
       ]
     },
     {
+      "subject_id": "AyUG-RN",
+      "name_en": "Roga Nidan evam Vikriti Vijnana",
+      "name_hi": "रोग निदान एवं विकृति विज्ञान",
+      "teaching_hours": {
+        "lecture": 150,
+        "non_lecture": 300,
+        "total": 450
+      },
+      "assessment": {
+        "theory_marks": 200,
+        "practical_marks": 100,
+        "viva_marks": 70,
+        "internal_marks": 30,
+        "total_marks": 400
+      },
+      "nodes": [
+        {
+          "node_id": "y2-rn-paper1",
+          "node_type": "paper",
+          "code": "I",
+          "name": "Fundamental Principles of Vikriti Vigyan",
+          "marks": 100.0,
+          "lecture_hours": 60.0,
+          "non_lecture_hours": 20.0,
+          "status": "structure_ready",
+          "source_locator": "AyUG-RN 2021-22, Table 6A / Table 6F paper heading",
+          "children": [
+            {
+              "node_id": "y2-rn1-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Roga nidana – Pathophysiology and clinical diagnosis",
+              "term": 1,
+              "marks": 43.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
+              "content_ids": [
+                "note.roga-nidan.01-roga-nidana-pathophysiology",
+                "madhava.nidana.01",
+                "madhava.nidana.02",
+                "madhava.nidana.01-02.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Pareeksha",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
+              "content_ids": [
+                "note.roga-nidan.02-pareeksha-rogi-pareeksha"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Methods of Rogi pareeksha",
+              "term": 1,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
+              "content_ids": [
+                "note.roga-nidan.02-pareeksha-rogi-pareeksha"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Sapeksha nidana - Vyavacchedaka nidana",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
+              "content_ids": [
+                "note.roga-nidan.03-sapeksha-nidana-upashaya",
+                "madhava.nidana.01"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Upashaya/ Anupashaya",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
+              "content_ids": [
+                "note.roga-nidan.03-sapeksha-nidana-upashaya",
+                "madhava.nidana.01"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Dosha Vikriti",
+              "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
+              "content_ids": [
+                "note.roga-nidan.04-dosha-vikriti"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Doshagati and Rogamarga",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
+              "content_ids": [
+                "note.roga-nidan.05-doshagati-rogamarga",
+                "madhava.nidana.09"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Srotodushti",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
+              "content_ids": [
+                "note.roga-nidan.06-srotodushti",
+                "madhava.nidana.10"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Concept of Ama",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
+              "content_ids": [
+                "note.roga-nidan.07-ama-concept-assessment",
+                "madhava.nidana.06",
+                "madhava.nidana.06-08.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Assessment of Ama",
+              "term": 1,
+              "lecture_hours": 0.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
+              "content_ids": [
+                "note.roga-nidan.07-ama-concept-assessment",
+                "madhava.nidana.06"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Sthana samshraya – Poorvaroopa",
+              "term": 1,
+              "marks": 49.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
+              "content_ids": [
+                "note.roga-nidan.08-sthana-samshraya-poorvaroopa"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Dushya dushti",
+              "term": 1,
+              "lecture_hours": 9.0,
+              "non_lecture_hours": 9.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
+              "content_ids": [
+                "note.roga-nidan.09-dushya-dushti"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Samprapti",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
+              "content_ids": [
+                "note.roga-nidan.10-samprapti",
+                "madhava.nidana.01"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Rupa",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
+              "content_ids": [
+                "note.roga-nidan.11-rupa"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Vyadhinamakarana",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
+              "content_ids": [
+                "note.roga-nidan.12-vyadhi-namakarana"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Vyadhi",
+              "term": 1,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 16 (Paper I); Table 2 point 16",
+              "content_ids": [
+                "note.roga-nidan.12-vyadhi-namakarana"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Ashtanindita (Endocrine disorders)",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
+              "content_ids": [
+                "note.roga-nidan.15-ashtanindita-endocrine",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Janapadodhwamsa vikara (Pandemic disorders)",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 18 (Paper I); Table 2 point 18",
+              "content_ids": [
+                "note.roga-nidan.16-janapadodhwamsa",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Nidanarthakara Vyadhi, Vyadhisankara",
+              "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 19 (Paper I); Table 2 point 19",
+              "content_ids": [
+                "note.roga-nidan.13-nidanarthakara-vyadhisankara",
+                "madhava.nidana.01"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "Vyadhikshamatva",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
+              "content_ids": [
+                "note.roga-nidan.17-vyadhikshamatva",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Rogi bala Pareeksha",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 21 (Paper I); Table 2 point 21",
+              "content_ids": [
+                "note.roga-nidan.18-rogi-bala-pareeksha",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Dhatu Paka",
+              "term": 1,
+              "lecture_hours": 12.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 22 (Paper I); Table 2 point 22",
+              "content_ids": [
+                "note.roga-nidan.19-dhatu-paka",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-23",
+              "node_type": "unit",
+              "code": "23",
+              "name": "Infection and Nutritional disorders",
+              "term": 1,
+              "marks": 8.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 23 (Paper I); Table 2 point 23",
+              "content_ids": [
+                "note.roga-nidan.20-infection-nutritional-disorders",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-24",
+              "node_type": "unit",
+              "code": "24",
+              "name": "Upadrava",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 24 (Paper I); Table 2 point 24",
+              "content_ids": [
+                "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
+                "madhava.nidana.02"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-25",
+              "node_type": "unit",
+              "code": "25",
+              "name": "Arishta",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 25 (Paper I); Table 2 point 25",
+              "content_ids": [
+                "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
+                "madhava.nidana.02"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-26",
+              "node_type": "unit",
+              "code": "26",
+              "name": "Vyadhi bala pareeksha",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 26 (Paper I); Table 2 point 26",
+              "content_ids": [
+                "note.roga-nidan.21-vyadhi-bala-pareeksha",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-27",
+              "node_type": "unit",
+              "code": "27",
+              "name": "Sadhyasadhyatva – Prognosis",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 27 (Paper I); Table 2 point 27",
+              "content_ids": [
+                "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
+                "madhava.nidana.02"
+              ]
+            },
+            {
+              "node_id": "y2-rn1-28",
+              "node_type": "unit",
+              "code": "28",
+              "name": "Digital health and Artificial intelligence in the context of Roganidana",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 28 (Paper I); Table 2 point 28",
+              "content_ids": [
+                "note.roga-nidan.22-digital-health-ai",
+                "roga-nidan.paper1.units-17-28.revision"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "y2-rn-paper2",
+          "node_type": "paper",
+          "code": "II",
+          "name": "Vyadhi Vigyan, contemporary understanding and updates",
+          "marks": 100.0,
+          "lecture_hours": 90.0,
+          "non_lecture_hours": 70.0,
+          "status": "structure_ready",
+          "source_locator": "AyUG-RN 2021-22, Table 6A / Table 6F paper heading",
+          "children": [
+            {
+              "node_id": "y2-rn2-1",
+              "node_type": "unit",
+              "code": "1",
+              "name": "Agnimandya – Ajeerna, Anaha, Adhmana, Atopa",
+              "term": 2,
+              "marks": 43.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 29 (Paper II); Table 2 point 29",
+              "content_ids": [
+                "note.roga-nidan.23-paper2-vyadhi-vigyan-overview",
+                "madhava.nidana.01",
+                "madhava.nidana.06",
+                "madhava.nidana.13",
+                "madhava.nidana.16",
+                "madhava.nidana.13-17.revision"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-2",
+              "node_type": "unit",
+              "code": "2",
+              "name": "Chhardi",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 30 (Paper II); Table 2 point 30",
+              "content_ids": [
+                "madhava.nidana.15"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-3",
+              "node_type": "unit",
+              "code": "3",
+              "name": "Amlapitta",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 31 (Paper II); Table 2 point 31"
+            },
+            {
+              "node_id": "y2-rn2-4",
+              "node_type": "unit",
+              "code": "4",
+              "name": "Shoola",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 32 (Paper II); Table 2 point 32"
+            },
+            {
+              "node_id": "y2-rn2-5",
+              "node_type": "unit",
+              "code": "5",
+              "name": "Atisara, and Pravahika",
+              "term": 2,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 33 (Paper II); Table 2 point 33",
+              "content_ids": [
+                "madhava.nidana.03"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-6",
+              "node_type": "unit",
+              "code": "6",
+              "name": "Grahani",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 34 (Paper II); Table 2 point 34",
+              "content_ids": [
+                "madhava.nidana.04"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-7",
+              "node_type": "unit",
+              "code": "7",
+              "name": "Visuchika, Alasaka, Vilambika",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 35 (Paper II); Table 2 point 35"
+            },
+            {
+              "node_id": "y2-rn2-8",
+              "node_type": "unit",
+              "code": "8",
+              "name": "Common GIT diseases",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 36 (Paper II); Table 2 point 36",
+              "content_ids": [
+                "madhava.nidana.05",
+                "madhava.nidana.14"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-9",
+              "node_type": "unit",
+              "code": "9",
+              "name": "Mutrakrichhra",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 37 (Paper II); Table 2 point 37"
+            },
+            {
+              "node_id": "y2-rn2-10",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Mutraghata",
+              "term": 2,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 38 (Paper II); Table 2 point 38"
+            },
+            {
+              "node_id": "y2-rn2-11",
+              "node_type": "unit",
+              "code": "11",
+              "name": "Common Urinary diseases",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 39 (Paper II); Table 2 point 39"
+            },
+            {
+              "node_id": "y2-rn2-12",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Hikka",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 40 (Paper II); Table 2 point 40",
+              "content_ids": [
+                "madhava.nidana.12"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-13",
+              "node_type": "unit",
+              "code": "13",
+              "name": "Shwasa",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 41 (Paper II); Table 2 point 41"
+            },
+            {
+              "node_id": "y2-rn2-14",
+              "node_type": "unit",
+              "code": "14",
+              "name": "Kasa",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 42 (Paper II); Table 2 point 42",
+              "content_ids": [
+                "madhava.nidana.11"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-15",
+              "node_type": "unit",
+              "code": "15",
+              "name": "Rajayakshma & Shosha",
+              "term": 2,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 43 (Paper II); Table 2 point 43",
+              "content_ids": [
+                "madhava.nidana.10"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-16",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Common lung disorders",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 44 (Paper II); Table 2 point 44"
+            },
+            {
+              "node_id": "y2-rn2-17",
+              "node_type": "unit",
+              "code": "17",
+              "name": "Jwara",
+              "term": 2,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 45 (Paper II); Table 2 point 45",
+              "content_ids": [
+                "madhava.nidana.02"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-18",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Masurika – Romantika",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 46 (Paper II); Table 2 point 46"
+            },
+            {
+              "node_id": "y2-rn2-19",
+              "node_type": "unit",
+              "code": "19",
+              "name": "Fever",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 47 (Paper II); Table 2 point 47"
+            },
+            {
+              "node_id": "y2-rn2-20",
+              "node_type": "unit",
+              "code": "20",
+              "name": "Pandu",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 48 (Paper II); Table 2 point 48",
+              "content_ids": [
+                "madhava.nidana.08"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-21",
+              "node_type": "unit",
+              "code": "21",
+              "name": "Raktapitta",
+              "term": 2,
+              "marks": 25.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 49 (Paper II); Table 2 point 49",
+              "content_ids": [
+                "madhava.nidana.09"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-22",
+              "node_type": "unit",
+              "code": "22",
+              "name": "Hematopoietic diseases",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 50 (Paper II); Table 2 point 50"
+            },
+            {
+              "node_id": "y2-rn2-23",
+              "node_type": "unit",
+              "code": "23",
+              "name": "Hridroga",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 51 (Paper II); Table 2 point 51"
+            },
+            {
+              "node_id": "y2-rn2-24",
+              "node_type": "unit",
+              "code": "24",
+              "name": "Shotha",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 52 (Paper II); Table 2 point 52; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-25",
+              "node_type": "unit",
+              "code": "25",
+              "name": "Cardiovascular disorders",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 5.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 53 (Paper II); Table 2 point 53"
+            },
+            {
+              "node_id": "y2-rn2-26",
+              "node_type": "unit",
+              "code": "26",
+              "name": "Kamala",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 54 (Paper II); Table 2 point 54; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-27",
+              "node_type": "unit",
+              "code": "27",
+              "name": "Udara Roga",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 55 (Paper II); Table 2 point 55; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-28",
+              "node_type": "unit",
+              "code": "28",
+              "name": "Hepatobiliary diseases",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 56 (Paper II); Table 2 point 56"
+            },
+            {
+              "node_id": "y2-rn2-29",
+              "node_type": "unit",
+              "code": "29",
+              "name": "Kushtha - Maha Kushtha & Kshudra Kushtha (According to Charaka)",
+              "term": 3,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 57 (Paper II); Table 2 point 57; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-30",
+              "node_type": "unit",
+              "code": "30",
+              "name": "Sheetapitta",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 58 (Paper II); Table 2 point 58; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-31",
+              "node_type": "unit",
+              "code": "31",
+              "name": "Shwitra",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 59 (Paper II); Table 2 point 59; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-32",
+              "node_type": "unit",
+              "code": "32",
+              "name": "Visarpa",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 60 (Paper II); Table 2 point 60; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            },
+            {
+              "node_id": "y2-rn2-33",
+              "node_type": "unit",
+              "code": "33",
+              "name": "Skin diseases",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 61 (Paper II); Table 2 point 61"
+            },
+            {
+              "node_id": "y2-rn2-34",
+              "node_type": "unit",
+              "code": "34",
+              "name": "Galaganda",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 62 (Paper II); Table 2 point 62"
+            },
+            {
+              "node_id": "y2-rn2-35",
+              "node_type": "unit",
+              "code": "35",
+              "name": "Thyroid disorders",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 63 (Paper II); Table 2 point 63"
+            },
+            {
+              "node_id": "y2-rn2-36",
+              "node_type": "unit",
+              "code": "36",
+              "name": "Sthoulya – Karshya",
+              "term": 3,
+              "marks": 32.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 64 (Paper II); Table 2 point 64"
+            },
+            {
+              "node_id": "y2-rn2-37",
+              "node_type": "unit",
+              "code": "37",
+              "name": "Obesity",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 65 (Paper II); Table 2 point 65"
+            },
+            {
+              "node_id": "y2-rn2-38",
+              "node_type": "unit",
+              "code": "38",
+              "name": "Prameha",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 66 (Paper II); Table 2 point 66"
+            },
+            {
+              "node_id": "y2-rn2-39",
+              "node_type": "unit",
+              "code": "39",
+              "name": "Diabetes Mellitus and Pancreatitis",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 67 (Paper II); Table 2 point 67"
+            },
+            {
+              "node_id": "y2-rn2-40",
+              "node_type": "unit",
+              "code": "40",
+              "name": "Vatavyadhi",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 68 (Paper II); Table 2 point 68"
+            },
+            {
+              "node_id": "y2-rn2-41",
+              "node_type": "unit",
+              "code": "41",
+              "name": "Snayugata vata",
+              "term": 3,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 69 (Paper II); Table 2 point 69"
+            },
+            {
+              "node_id": "y2-rn2-42",
+              "node_type": "unit",
+              "code": "42",
+              "name": "Common neurologic and spine disorders",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 70 (Paper II); Table 2 point 70"
+            },
+            {
+              "node_id": "y2-rn2-43",
+              "node_type": "unit",
+              "code": "43",
+              "name": "Sandhigatavata and Asthi majja gata vata",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 71 (Paper II); Table 2 point 71"
+            },
+            {
+              "node_id": "y2-rn2-44",
+              "node_type": "unit",
+              "code": "44",
+              "name": "Diseases of bone, joints, and muscles",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 72 (Paper II); Table 2 point 72"
+            },
+            {
+              "node_id": "y2-rn2-45",
+              "node_type": "unit",
+              "code": "45",
+              "name": "Amavata",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 73 (Paper II); Table 2 point 73"
+            },
+            {
+              "node_id": "y2-rn2-46",
+              "node_type": "unit",
+              "code": "46",
+              "name": "Vatarakta",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 74 (Paper II); Table 2 point 74"
+            },
+            {
+              "node_id": "y2-rn2-47",
+              "node_type": "unit",
+              "code": "47",
+              "name": "Immunological & Metabolic disorders",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 75 (Paper II); Table 2 point 75"
+            },
+            {
+              "node_id": "y2-rn2-48",
+              "node_type": "unit",
+              "code": "48",
+              "name": "Klaibya & Vandhyatva",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 76 (Paper II); Table 2 point 76"
+            },
+            {
+              "node_id": "y2-rn2-49",
+              "node_type": "unit",
+              "code": "49",
+              "name": "Sexual dysfunction and Infertility",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 77 (Paper II); Table 2 point 77"
+            },
+            {
+              "node_id": "y2-rn2-50",
+              "node_type": "unit",
+              "code": "50",
+              "name": "Unmada & Apasmara",
+              "term": 3,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 78 (Paper II); Table 2 point 78"
+            },
+            {
+              "node_id": "y2-rn2-51",
+              "node_type": "unit",
+              "code": "51",
+              "name": "Vishada",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 79 (Paper II); Table 2 point 79"
+            },
+            {
+              "node_id": "y2-rn2-52",
+              "node_type": "unit",
+              "code": "52",
+              "name": "Murchha, and Sanyasa",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 80 (Paper II); Table 2 point 80",
+              "content_ids": [
+                "madhava.nidana.17"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-53",
+              "node_type": "unit",
+              "code": "53",
+              "name": "Common Psychiatric diseases",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 81 (Paper II); Table 2 point 81"
+            },
+            {
+              "node_id": "y2-rn2-54",
+              "node_type": "unit",
+              "code": "54",
+              "name": "Phiranga and Upadamsha",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 82 (Paper II); Table 2 point 82"
+            },
+            {
+              "node_id": "y2-rn2-55",
+              "node_type": "unit",
+              "code": "55",
+              "name": "Syphilis & Gonorrhoea",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 83 (Paper II); Table 2 point 83"
+            },
+            {
+              "node_id": "y2-rn2-56",
+              "node_type": "unit",
+              "code": "56",
+              "name": "Krimiroga",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 84 (Paper II); Table 2 point 84",
+              "content_ids": [
+                "madhava.nidana.07"
+              ]
+            },
+            {
+              "node_id": "y2-rn2-57",
+              "node_type": "unit",
+              "code": "57",
+              "name": "Clinical presentation of common parasitic disorders",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 85 (Paper II); Table 2 point 85"
+            },
+            {
+              "node_id": "y2-rn2-58",
+              "node_type": "unit",
+              "code": "58",
+              "name": "Khalitya & Palitya",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 86 (Paper II); Table 2 point 86"
+            },
+            {
+              "node_id": "y2-rn2-59",
+              "node_type": "unit",
+              "code": "59",
+              "name": "Shleepada",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 87 (Paper II); Table 2 point 87"
+            },
+            {
+              "node_id": "y2-rn2-60",
+              "node_type": "unit",
+              "code": "60",
+              "name": "Tuberculosis",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-RN 2021-22, Table 6F point 88 (Paper II); Table 2 point 88; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "subject_id": "AyUG-AT",
       "name_en": "Agada Tantra evam Vidhi Vaidyaka",
       "name_hi": "अगद तन्त्र एवं विधि वैद्यक",
+      "teaching_hours": {
+        "lecture": 100,
+        "non_lecture": 200,
+        "total": 300
+      },
+      "assessment": {
+        "theory_marks": 100,
+        "practical_marks": 100,
+        "viva_marks": 60,
+        "elective_marks": 10,
+        "elective_set": "Set-SA",
+        "internal_marks": 30,
+        "total_marks": 300
+      },
       "nodes": [
         {
           "node_id": "y2-at-paper1",
           "node_type": "paper",
           "code": "I",
-          "name": "Paper 1",
+          "name": "Paper I",
+          "marks": 100.0,
+          "lecture_hours": 100.0,
+          "non_lecture_hours": 60.0,
           "status": "structure_ready",
-          "source_locator": "Table 2: Paper 1",
+          "source_locator": "AyUG-AT 2021-22, Table 6A / Table 6F paper heading",
           "children": [
             {
               "node_id": "y2-at-1",
@@ -427,8 +2668,13 @@
               "marks": 13.0,
               "lecture_hours": 8.0,
               "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 1",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
               "content_ids": [
                 "note.at.01-agada-tantra-visha-paribhasha-utpatti",
                 "note.at.02-visha-dasha-guna",
@@ -445,8 +2691,13 @@
               "term": 1,
               "lecture_hours": 5.0,
               "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 2",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.at.11-chaturvimshati-upakrama",
                 "note.at.12-visha-chikitsa-siddhanta",
@@ -461,8 +2712,12 @@
               "term": 1,
               "lecture_hours": 3.0,
               "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 3",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.at.10-viruddha-ahara"
               ]
@@ -472,8 +2727,17 @@
               "node_type": "unit",
               "code": "4",
               "name": "Garavisha and Dooshivisha",
+              "term": 1,
+              "marks": 12.0,
+              "lecture_hours": 7.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 4",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
               "content_ids": [
                 "note.at.08-dushi-visha",
                 "note.at.09-gara-visha-kritrima"
@@ -484,21 +2748,36 @@
               "node_type": "unit",
               "code": "5",
               "name": "Visha Upadrava and diseases caused due to exposure to Visha/poisons",
+              "term": 1,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 5",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
                 "note.at.13-visha-upadrava-drug-occupational-toxicity"
               ]
             },
             {
-              "node_id": "y2-at1-6",
+              "node_id": "y2-at1-16",
               "node_type": "unit",
               "code": "6",
-              "name": "Asphyxial deaths",
+              "name": "Environmental Toxicology",
+              "term": 2,
+              "marks": 11.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 5.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 6",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
-                "note.at.14-asphyxial-deaths"
+                "note.at.25-environmental-toxicology-vishakta-vayu-jala-bhumi"
               ]
             },
             {
@@ -506,8 +2785,15 @@
               "node_type": "unit",
               "code": "7",
               "name": "Dermatological manifestations of visha/poisons",
+              "term": 2,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 7",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.at.15-visha-dermatological-manifestations"
               ]
@@ -517,19 +2803,55 @@
               "node_type": "unit",
               "code": "8",
               "name": "Therapeutic utility of Agada yoga",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 8",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.at.16-agada-yoga-therapeutic-utility"
               ]
             },
             {
-              "node_id": "y2-at1-9",
+              "node_id": "y2-at1-19",
               "node_type": "unit",
               "code": "9",
-              "name": "Kritrima visha / Sthavara Visha – Poisons of Metallic origin",
+              "name": "Sthavara visha – Poisons of Plant origin",
+              "term": 2,
+              "marks": 17.0,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 9",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
+              "content_ids": [
+                "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant",
+                "at.agada-tantra.set-3"
+              ]
+            },
+            {
+              "node_id": "y2-at1-9",
+              "node_type": "unit",
+              "code": "10",
+              "name": "Sthavara Visha – Poisons of Metallic origin",
+              "term": 2,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.at.04-sthavara-visha-dasha-adhishthana"
               ]
@@ -537,22 +2859,55 @@
             {
               "node_id": "y2-at1-10",
               "node_type": "unit",
-              "code": "10",
+              "code": "11",
               "name": "Jangama Visha",
+              "term": 2,
+              "lecture_hours": 10.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 10",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.at.06-jangama-visha-adhishthana-lakshana",
                 "note.at.07-sarpa-visha-darvikara-mandali-rajimanta"
               ]
             },
             {
+              "node_id": "y2-at1-21",
+              "node_type": "unit",
+              "code": "12",
+              "name": "Kritrima visha",
+              "term": 3,
+              "marks": 12.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 12 (Paper I); Table 2 point 12"
+            },
+            {
               "node_id": "y2-at1-11",
               "node_type": "unit",
-              "code": "11",
+              "code": "13",
               "name": "Substances of abuse",
+              "term": 3,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 11",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
               "content_ids": [
                 "note.at.17-madya-madatyaya-substance-abuse-ndps"
               ]
@@ -560,10 +2915,17 @@
             {
               "node_id": "y2-at1-12",
               "node_type": "unit",
-              "code": "12",
+              "code": "14",
               "name": "Agada Tantra perspectives on cancer",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 12",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.at.18-agada-tantra-cancer-perspectives"
               ]
@@ -571,95 +2933,222 @@
             {
               "node_id": "y2-at1-13",
               "node_type": "unit",
-              "code": "13",
-              "name": "Vaidya sadvritta and duties/responsibilities of medical practitioner; Forensic medicine and medical jurisprudence",
+              "code": "15",
+              "name": "Forensic medicine (Vyavahara Ayurveda) and Medical jurisprudence (Vidhi vaidyaka):",
+              "term": 1,
+              "marks": 10.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 13",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
               "content_ids": [
                 "note.at.19-vidhi-vaidyaka-intro-bns-bnss-bsa",
-                "note.at.20-vaidya-sadvritta-ethics-negligence-cpa",
                 "at.agada-tantra.set-4"
+              ]
+            },
+            {
+              "node_id": "y2-at1-22",
+              "node_type": "unit",
+              "code": "16",
+              "name": "Vaidya sadvritta : Duties and Responsibilities of medical practitioner",
+              "term": 1,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 16 (Paper I); Table 2 point 16",
+              "content_ids": [
+                "note.at.20-vaidya-sadvritta-ethics-negligence-cpa"
               ]
             },
             {
               "node_id": "y2-at1-14",
               "node_type": "unit",
-              "code": "14",
-              "name": "Legal Procedures / Injury",
+              "code": "17",
+              "name": "Legal Procedures",
+              "term": 1,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 14",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
               "content_ids": [
-                "note.at.21-legal-procedures-courts-inquest-evidence",
-                "note.at.22-injury-mechanical-firearm-thermal-dowry-death"
+                "note.at.21-legal-procedures-courts-inquest-evidence"
+              ]
+            },
+            {
+              "node_id": "y2-at1-23",
+              "node_type": "unit",
+              "code": "18",
+              "name": "Personal identity",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 18 (Paper I); Table 2 point 18",
+              "content_ids": [
+                "note.at.26-personal-identity-age-sex-dactylography-dna"
               ]
             },
             {
               "node_id": "y2-at1-15",
               "node_type": "unit",
-              "code": "15",
-              "name": "Pregnancy, delivery and abortion / Thanatology",
+              "code": "19",
+              "name": "Thanatology",
+              "term": 2,
+              "marks": 12.0,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 15",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 19 (Paper I); Table 2 point 19",
               "content_ids": [
-                "note.at.23-pregnancy-delivery-abortion-mtp-pcpndt",
                 "note.at.24-thanatology-death-autopsy-exhumation-thota"
               ]
             },
             {
-              "node_id": "y2-at1-16",
+              "node_id": "y2-at1-6",
               "node_type": "unit",
-              "code": "16",
-              "name": "Environmental Toxicology / Personal identity",
+              "code": "20",
+              "name": "Asphyxial deaths",
+              "term": 2,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 16",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
               "content_ids": [
-                "note.at.25-environmental-toxicology-vishakta-vayu-jala-bhumi",
-                "note.at.26-personal-identity-age-sex-dactylography-dna"
+                "note.at.14-asphyxial-deaths"
               ]
             },
             {
-              "node_id": "y2-at1-17",
+              "node_id": "y2-at1-24",
               "node_type": "unit",
-              "code": "17",
-              "name": "Forensic psychiatry / Forensic science laboratory",
+              "code": "21",
+              "name": "Injury",
+              "term": 2,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 17",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 21 (Paper I); Table 2 point 21",
               "content_ids": [
-                "note.at.27-forensic-psychiatry-forensic-science-laboratory"
+                "note.at.22-injury-mechanical-firearm-thermal-dowry-death"
               ]
             },
             {
-              "node_id": "y2-at1-18",
+              "node_id": "y2-at1-25",
               "node_type": "unit",
-              "code": "18",
-              "name": "Laws, Acts, Rules and Regulations",
+              "code": "22",
+              "name": "Pregnancy, delivery and abortion",
+              "term": 3,
+              "marks": 6.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 18",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 22 (Paper I); Table 2 point 22",
               "content_ids": [
-                "note.at.28-laws-acts-rules-regulations"
-              ]
-            },
-            {
-              "node_id": "y2-at1-19",
-              "node_type": "unit",
-              "code": "19",
-              "name": "Sthavara visha – Poisons of Plant origin",
-              "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 19",
-              "content_ids": [
-                "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant",
-                "at.agada-tantra.set-3"
+                "note.at.23-pregnancy-delivery-abortion-mtp-pcpndt"
               ]
             },
             {
               "node_id": "y2-at1-20",
               "node_type": "unit",
-              "code": "20",
+              "code": "23",
               "name": "Sexual offences",
+              "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I blueprint item 20",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 23 (Paper I); Table 2 point 23",
               "content_ids": [
                 "note.at.30-sexual-offences-rape-pocso"
+              ]
+            },
+            {
+              "node_id": "y2-at1-17",
+              "node_type": "unit",
+              "code": "24",
+              "name": "Forensic psychiatry.",
+              "term": 3,
+              "marks": 7.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 24 (Paper I); Table 2 point 24",
+              "content_ids": [
+                "note.at.27-forensic-psychiatry-forensic-science-laboratory"
+              ]
+            },
+            {
+              "node_id": "y2-at1-26",
+              "node_type": "unit",
+              "code": "25",
+              "name": "Forensic science laboratory",
+              "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 25 (Paper I); Table 2 point 25"
+            },
+            {
+              "node_id": "y2-at1-18",
+              "node_type": "unit",
+              "code": "26",
+              "name": "Laws, Acts, Rules and Regulations",
+              "term": 3,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
+              "status": "structure_ready",
+              "source_locator": "AyUG-AT 2021-22, Table 6F point 26 (Paper I); Table 2 point 26",
+              "content_ids": [
+                "note.at.28-laws-acts-rules-regulations"
               ]
             }
           ]
@@ -670,14 +3159,30 @@
       "subject_id": "AyUG-SA2",
       "name_en": "Samhita Adhyayan-2",
       "name_hi": "संहिता अध्ययन-२",
+      "teaching_hours": {
+        "lecture": 100,
+        "non_lecture": 140,
+        "total": 240
+      },
+      "assessment": {
+        "theory_marks": 100,
+        "viva_marks": 75,
+        "elective_marks": 10,
+        "elective_set": "Set-SB",
+        "internal_marks": 15,
+        "total_marks": 200
+      },
       "nodes": [
         {
           "node_id": "y2-sa2-paper1",
           "node_type": "paper",
           "code": "I",
-          "name": "Paper 1",
+          "name": "Paper I",
+          "marks": 100.0,
+          "lecture_hours": 100.0,
+          "non_lecture_hours": 140.0,
           "status": "structure_ready",
-          "source_locator": "Table 2: Paper 1",
+          "source_locator": "AyUG-SA2 2021-22, Table 6A / Table 6F paper heading",
           "children": [
             {
               "node_id": "y2-sa2-1",
@@ -688,8 +3193,13 @@
               "marks": 37.0,
               "lecture_hours": 3.0,
               "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 1",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
               "content_ids": [
                 "note.sa2.su13-sneha-adhyaya",
                 "sa2.charaka-sutra.set-1"
@@ -703,8 +3213,13 @@
               "term": 1,
               "lecture_hours": 2.0,
               "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 2",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.sa2.su14-sveda-adhyaya"
               ]
@@ -717,8 +3232,13 @@
               "term": 1,
               "lecture_hours": 2.0,
               "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 3",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.sa2.su15-upakalpaniya-adhyaya"
               ]
@@ -729,8 +3249,15 @@
               "code": "Cha.Su.16",
               "name": "Chikitsaprabhritiya Adhyaya",
               "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 4",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
               "content_ids": [
                 "note.sa2.su16-chikitsaprabhritiya-adhyaya"
               ]
@@ -741,8 +3268,15 @@
               "code": "Cha.Su.17",
               "name": "Kiyantashiraseeya Adhyaya",
               "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 5",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
                 "note.sa2.su17-kiyantahshirasiya-adhyaya"
               ]
@@ -753,8 +3287,15 @@
               "code": "Cha.Su.18",
               "name": "Trisotheeya Adhyaya",
               "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 6",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.sa2.su18-trishothiya-adhyaya"
               ]
@@ -765,8 +3306,14 @@
               "code": "Cha.Su.19",
               "name": "Ashtodareeya Adhyaya",
               "term": 1,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 7",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.sa2.su19-ashtodariya-adhyaya"
               ]
@@ -777,8 +3324,14 @@
               "code": "Cha.Su.20",
               "name": "Maharoga Adhyaya",
               "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 8",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.sa2.su20-maharoga-adhyaya"
               ]
@@ -789,8 +3342,15 @@
               "code": "Cha.Su.21",
               "name": "Ashtauninditeeya Adhyaya",
               "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 9",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
                 "note.sa2.su21-ashtauninditiya-adhyaya"
               ]
@@ -801,8 +3361,15 @@
               "code": "Cha.Su.22",
               "name": "Langhanabrimhaneeya Adhyaya",
               "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 10",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.sa2.su22-langhanabrimhaniya-adhyaya",
                 "sa2.charaka-sutra.set-2"
@@ -814,8 +3381,15 @@
               "code": "Cha.Su.23",
               "name": "Santarpaneeya Adhyaya",
               "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 11",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 11 (Paper I); Table 2 point 11",
               "content_ids": [
                 "note.sa2.su23-santarpaniya-adhyaya"
               ]
@@ -826,8 +3400,15 @@
               "code": "Cha.Su.24",
               "name": "Vidhishoniteeya Adhyaya",
               "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 12",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 12 (Paper I); Table 2 point 12",
               "content_ids": [
                 "note.sa2.su24-vidhishonitiya-adhyaya"
               ]
@@ -838,8 +3419,15 @@
               "code": "Cha.Su.25",
               "name": "Yajjapurusheeya Adhyaya",
               "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 13",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 13 (Paper I); Table 2 point 13",
               "content_ids": [
                 "note.sa2.su25-yajjahpurushiya-adhyaya"
               ]
@@ -850,8 +3438,15 @@
               "code": "Cha.Su.26",
               "name": "Atreyabhadrakaapyeeya Adhyaya",
               "term": 1,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 14",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 14 (Paper I); Table 2 point 14",
               "content_ids": [
                 "note.sa2.su26-atreyabhadrakapyiya-adhyaya"
               ]
@@ -862,8 +3457,14 @@
               "code": "Cha.Su.27",
               "name": "Annapaana vidhi Adhyaya",
               "term": 1,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 15",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 15 (Paper I); Table 2 point 15",
               "content_ids": [
                 "note.sa2.su27-annapanavidhi-adhyaya"
               ]
@@ -874,8 +3475,15 @@
               "code": "Cha.Su.28",
               "name": "Vividhashitapeeteeya Adhyaya",
               "term": 1,
+              "lecture_hours": 4.0,
+              "non_lecture_hours": 14.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 16",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 16 (Paper I); Table 2 point 16",
               "content_ids": [
                 "note.sa2.su28-vividhashitapitiya-adhyaya"
               ]
@@ -886,8 +3494,14 @@
               "code": "Cha.Su.29",
               "name": "Dashapraanaayataneeya Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 17",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 17 (Paper I); Table 2 point 17",
               "content_ids": [
                 "note.sa2.su29-dashapranayataniya-adhyaya"
               ]
@@ -898,8 +3512,15 @@
               "code": "Cha.Su.30",
               "name": "Arthedashamahamooleeya Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 18",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 18 (Paper I); Table 2 point 18",
               "content_ids": [
                 "note.sa2.su30-arthedashamahamuliya-adhyaya"
               ]
@@ -910,8 +3531,16 @@
               "code": "Cha.Ni.01",
               "name": "Jwara nidana Adhyaya",
               "term": 2,
+              "marks": 19.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 19",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 19 (Paper I); Table 2 point 19",
               "content_ids": [
                 "note.sa2.ni01-jvara-nidana",
                 "sa2.charaka-nidana.set-1"
@@ -923,8 +3552,15 @@
               "code": "Cha.Ni.02",
               "name": "Raktapitta nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 20",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 20 (Paper I); Table 2 point 20",
               "content_ids": [
                 "note.sa2.ni02-raktapitta-nidana"
               ]
@@ -935,8 +3571,14 @@
               "code": "Cha.Ni.03",
               "name": "Gulma nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 21",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 21 (Paper I); Table 2 point 21",
               "content_ids": [
                 "note.sa2.ni03-gulma-nidana"
               ]
@@ -947,8 +3589,15 @@
               "code": "Cha.Ni.04",
               "name": "Prameha nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 22",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 22 (Paper I); Table 2 point 22",
               "content_ids": [
                 "note.sa2.ni04-prameha-nidana"
               ]
@@ -959,8 +3608,15 @@
               "code": "Cha.Ni.05",
               "name": "Kushta nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 23",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 23 (Paper I); Table 2 point 23",
               "content_ids": [
                 "note.sa2.ni05-kushtha-nidana"
               ]
@@ -971,8 +3627,15 @@
               "code": "Cha.Ni.06",
               "name": "Shosha nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 24",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 24 (Paper I); Table 2 point 24",
               "content_ids": [
                 "note.sa2.ni06-shosha-nidana"
               ]
@@ -983,8 +3646,15 @@
               "code": "Cha.Ni.07",
               "name": "Unmada nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 25",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 25 (Paper I); Table 2 point 25",
               "content_ids": [
                 "note.sa2.ni07-unmada-nidana"
               ]
@@ -995,8 +3665,15 @@
               "code": "Cha.Ni.08",
               "name": "Apasmara nidana Adhyaya",
               "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 26",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 26 (Paper I); Table 2 point 26",
               "content_ids": [
                 "note.sa2.ni08-apasmara-nidana"
               ]
@@ -1007,8 +3684,16 @@
               "code": "Cha.Vi.01",
               "name": "Rasa vimana Adhyaya",
               "term": 3,
+              "marks": 24.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 27",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 27 (Paper I); Table 2 point 27",
               "content_ids": [
                 "note.sa2.vi01-rasa-vimana",
                 "sa2.charaka-vimana.set-1"
@@ -1020,8 +3705,15 @@
               "code": "Cha.Vi.02",
               "name": "Trividha kuksheeya Adhyaya",
               "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 28",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 28 (Paper I); Table 2 point 28",
               "content_ids": [
                 "note.sa2.vi02-trividha-kukshiya"
               ]
@@ -1032,8 +3724,15 @@
               "code": "Cha.Vi.03",
               "name": "Janapadodhwansaneeya Vimanam Adhyaya",
               "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 29",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 29 (Paper I); Table 2 point 29",
               "content_ids": [
                 "note.sa2.vi03-janapadodhvamsaniya"
               ]
@@ -1044,8 +3743,15 @@
               "code": "Cha.Vi.04",
               "name": "Trividha roga vishesha vijnyaneeya Adhyaya",
               "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 30",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 30 (Paper I); Table 2 point 30",
               "content_ids": [
                 "note.sa2.vi04-trividha-roga-vishesha-vijnaniya"
               ]
@@ -1056,8 +3762,15 @@
               "code": "Cha.Vi.05",
               "name": "Sroto vimana Adhyaya",
               "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 31",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 31 (Paper I); Table 2 point 31",
               "content_ids": [
                 "note.sa2.vi05-sroto-vimana"
               ]
@@ -1068,8 +3781,15 @@
               "code": "Cha.Vi.06",
               "name": "Roganika vimana Adhyaya",
               "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 32",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 32 (Paper I); Table 2 point 32",
               "content_ids": [
                 "note.sa2.vi06-roganika-vimana"
               ]
@@ -1080,8 +3800,15 @@
               "code": "Cha.Vi.07",
               "name": "Vyadhita rupeeya vimana Adhyaya",
               "term": 3,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 33",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 33 (Paper I); Table 2 point 33",
               "content_ids": [
                 "note.sa2.vi07-vyadhita-rupiya"
               ]
@@ -1092,8 +3819,15 @@
               "code": "Cha.Vi.08",
               "name": "Rogabhishagjiteeyam Adhyaya",
               "term": 3,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 11.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 34",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 34 (Paper I); Table 2 point 34",
               "content_ids": [
                 "note.sa2.vi08-rogabhishagjitiya"
               ]
@@ -1104,8 +3838,15 @@
               "code": "Cha.Sha.01",
               "name": "Katithapurusheeya Adhyaya",
               "term": 2,
+              "marks": 13.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 35",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 35 (Paper I); Table 2 point 35",
               "content_ids": [
                 "note.sa2.sha01-katidhapurushiya-purusha-chaturvimshati-tattva",
                 "sa2.sharirasthana.set-1"
@@ -1117,8 +3858,14 @@
               "code": "Cha.Sha.02",
               "name": "Atulyagothreeyam Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 36",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 36 (Paper I); Table 2 point 36",
               "content_ids": [
                 "note.sa2.sha02-atulyagotriya-shukra-garbha-vikriti"
               ]
@@ -1129,8 +3876,14 @@
               "code": "Cha.Sha.03",
               "name": "Khuddika garbhavakranti Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 37",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 37 (Paper I); Table 2 point 37",
               "content_ids": [
                 "note.sa2.sha03-khuddika-garbhavakranti-shad-garbhakara-bhava"
               ]
@@ -1141,8 +3894,15 @@
               "code": "Cha.Sha.04",
               "name": "Mahatee garbhavakranti Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 38",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 38 (Paper I); Table 2 point 38",
               "content_ids": [
                 "note.sa2.sha04-mahati-garbhavakranti-masanumasika-vriddhi-sattva"
               ]
@@ -1153,8 +3913,14 @@
               "code": "Cha.Sha.05",
               "name": "Purushavichaya Shareera Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 39",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 39 (Paper I); Table 2 point 39",
               "content_ids": [
                 "note.sa2.sha05-purushavichaya-loka-purusha-samya-moksha"
               ]
@@ -1165,8 +3931,14 @@
               "code": "Cha.Sha.06",
               "name": "Sareeravichaya Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 40",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 40 (Paper I); Table 2 point 40",
               "content_ids": [
                 "note.sa2.sha06-shariravichaya-sharira-dhatu-samya-garbha-poshana"
               ]
@@ -1177,8 +3949,14 @@
               "code": "Cha.Sha.07",
               "name": "Sareerasankhya sareera Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 41",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 41 (Paper I); Table 2 point 41",
               "content_ids": [
                 "note.sa2.sha07-sharirasankhya-tvak-asthi-pranayatana-anjali-pramana"
               ]
@@ -1189,8 +3967,14 @@
               "code": "Cha.Sha.08",
               "name": "Jathisutreeya Adhyaya",
               "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 12.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 42",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 42 (Paper I); Table 2 point 42",
               "content_ids": [
                 "note.sa2.sha08-jatisutriya-garbhadhana-garbhini-paricharya-jatakarma"
               ]
@@ -1201,8 +3985,15 @@
               "code": "Cha.In.1",
               "name": "Varnasvariyam Indriya Adhyaya",
               "term": 3,
+              "marks": 7.0,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 43",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 43 (Paper I); Table 2 point 43",
               "content_ids": [
                 "note.sa2.in01-varnasvariya-prakriti-vikriti-varna-svara",
                 "sa2.indriyasthana.set-1"
@@ -1214,8 +4005,13 @@
               "code": "Cha.In.2",
               "name": "Pushpitakam Indriya Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 44",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 44 (Paper I); Table 2 point 44",
               "content_ids": [
                 "note.sa2.in02-pushpitaka-arishta-gandha-rasa"
               ]
@@ -1226,8 +4022,13 @@
               "code": "Cha.In.3",
               "name": "Parimarshaneeyam Indriyam Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 45",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 45 (Paper I); Table 2 point 45",
               "content_ids": [
                 "note.sa2.in03-parimarshaniya-sparsha-arishta"
               ]
@@ -1238,8 +4039,13 @@
               "code": "Cha.In.4",
               "name": "Indriyaneekam Indriya Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 46",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 46 (Paper I); Table 2 point 46",
               "content_ids": [
                 "note.sa2.in04-indriyanika-indriya-arishta"
               ]
@@ -1250,8 +4056,14 @@
               "code": "Cha.In.5",
               "name": "Purvarupeeyam Indriyam Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 47",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 47 (Paper I); Table 2 point 47",
               "content_ids": [
                 "note.sa2.in05-purvarupiya-asadhya-purvarupa-svapna"
               ]
@@ -1262,8 +4074,13 @@
               "code": "Cha.In.6",
               "name": "Katamanisharireeyam Indriyam Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 48",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 48 (Paper I); Table 2 point 48",
               "content_ids": [
                 "note.sa2.in06-katamanishaririya-asadhya-rogi-lakshana"
               ]
@@ -1274,8 +4091,14 @@
               "code": "Cha.In.7",
               "name": "Pannarupiyam Indriyam Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 49",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 49 (Paper I); Table 2 point 49",
               "content_ids": [
                 "note.sa2.in07-pannarupiya-chaya-prabha-arishta"
               ]
@@ -1286,8 +4109,13 @@
               "code": "Cha.In.8",
               "name": "Avakshiraseeyam Indriyam Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 50",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 50 (Paper I); Table 2 point 50",
               "content_ids": [
                 "note.sa2.in08-avakshirasiya-pratichhaya-mukha-chesta-arishta"
               ]
@@ -1298,8 +4126,13 @@
               "code": "Cha.In.9",
               "name": "Yasya shyavanimittiya Indriya Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 51",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 51 (Paper I); Table 2 point 51",
               "content_ids": [
                 "note.sa2.in09-yasyashyavanimittiya-roga-arishta"
               ]
@@ -1310,8 +4143,14 @@
               "code": "Cha.In.10",
               "name": "Sadyomaraneeyam Indriya Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 52",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 52 (Paper I); Table 2 point 52",
               "content_ids": [
                 "note.sa2.in10-sadyomaraniya-sadyo-marana-lakshana"
               ]
@@ -1322,8 +4161,14 @@
               "code": "Cha.In.11",
               "name": "Anujyotiyam Indriya Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 53",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 53 (Paper I); Table 2 point 53",
               "content_ids": [
                 "note.sa2.in11-anujyotiya-kala-maryada-arishta-paribhasha"
               ]
@@ -1334,752 +4179,16 @@
               "code": "Cha.In.12",
               "name": "Gomayachurniyam Indriya Adhyaya",
               "term": 3,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 17.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Paper I topic 54",
+              "source_locator": "AyUG-SA2 2021-22, Table 6F point 54 (Paper I); Table 2 point 54",
               "content_ids": [
                 "note.sa2.in12-gomayachurniya-duta-shakuna-arogya-lakshana"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "subject_id": "AyUG-DG",
-      "name_en": "Dravyaguna Vijnana",
-      "name_hi": "द्रव्यगुण विज्ञान",
-      "nodes": [
-        {
-          "node_id": "y2-dg-paper1",
-          "node_type": "paper",
-          "code": "I",
-          "name": "Fundamental Dravyaguna",
-          "status": "structure_ready",
-          "source_locator": "Table 2: Paper 1",
-          "children": [
-            {
-              "node_id": "y2-dg1-1",
-              "node_type": "unit",
-              "code": "1",
-              "name": "Dravyaguna Vigyana",
-              "term": 1,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.01-dravyaguna-paribhasha-sapta-padartha"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-2",
-              "node_type": "unit",
-              "code": "2",
-              "name": "Dravya",
-              "term": 1,
-              "marks": 6.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.02-dravya-panchabhautika-vargikarana"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-3",
-              "node_type": "unit",
-              "code": "3",
-              "name": "Guna",
-              "term": 1,
-              "marks": 11.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.05-guna-gurvadi-paradi"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-4",
-              "node_type": "unit",
-              "code": "4",
-              "name": "Rasa",
-              "term": 1,
-              "marks": 11.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.03-rasa-utpatti-shad-rasa",
-                "note.dg.04-rasa-upalabdhi-gunakarma",
-                "dg.fundamentals.set-1"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-5",
-              "node_type": "unit",
-              "code": "5",
-              "name": "Vipaka",
-              "term": 1,
-              "marks": 6.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.07-vipaka"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-6",
-              "node_type": "unit",
-              "code": "6",
-              "name": "Virya",
-              "term": 1,
-              "marks": 6.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.06-virya-dvividha-ashtavidha"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-7",
-              "node_type": "unit",
-              "code": "7",
-              "name": "Prabhava",
-              "term": 1,
-              "marks": 5.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.08-prabhava-rasadi-sambandha"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-8",
-              "node_type": "unit",
-              "code": "8",
-              "name": "Interrelation of Rasa-Guna-Virya-Vipaka-Prabhava",
-              "term": 1,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.08-prabhava-rasadi-sambandha"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-9",
-              "node_type": "unit",
-              "code": "9",
-              "name": "Karma",
-              "term": 1,
-              "marks": 11.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.09-karma-dipanadi",
-                "dg.fundamentals.set-2"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-10",
-              "node_type": "unit",
-              "code": "10",
-              "name": "Karmas of Dashemani Gana",
-              "term": 1,
-              "marks": 5.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.10-dashemani-mishraka-gana"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-11",
-              "node_type": "unit",
-              "code": "11",
-              "name": "Principles of General Pharmacology",
-              "term": 3,
-              "marks": 20.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.13-general-pharmacology-principles-pk-pd",
-                "note.dg.14-systemic-pharmacology-drug-groups",
-                "dg.fundamentals.set-3"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-12",
-              "node_type": "unit",
-              "code": "12",
-              "name": "Mishraka Gana",
-              "term": 3,
-              "marks": 6.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.10-dashemani-mishraka-gana"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-13",
-              "node_type": "unit",
-              "code": "13",
-              "name": "Nomenclature of dravya as per Nighantu, Vedic taxonomy and Botany",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.11-nighantu-namakarana",
-                "note.dg.bp-01-bhavaprakasha-nighantu-parichaya",
-                "bhavaprakasha.nighantu.01"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-14",
-              "node_type": "unit",
-              "code": "14",
-              "name": "Prashasta Bheshaja, Bheshaja Pariksha and drug evaluation method with correlation as per Pharmacognosy",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.12-dravya-sangrahana-apamishrana"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-15",
-              "node_type": "unit",
-              "code": "15",
-              "name": "Dravyasangrahana and Drug collection methods as per GFCP",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.12-dravya-sangrahana-apamishrana"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-16",
-              "node_type": "unit",
-              "code": "16",
-              "name": "GCP (Good cultivation practices), seed bank, conservation of medicinal plants, knowledge about RET medicinal plants",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.15-gacp-seed-bank-conservation-ret-plants",
-                "dravya.starter"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-17",
-              "node_type": "unit",
-              "code": "17",
-              "name": "Abhava Pratinidhi Dravya (substitutes)",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.12-dravya-sangrahana-apamishrana"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-18",
-              "node_type": "unit",
-              "code": "18",
-              "name": "Classifications and techniques of aqueous and alcoholic extracts",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.16-aqueous-alcoholic-extracts-techniques"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-19",
-              "node_type": "unit",
-              "code": "19",
-              "name": "Adverse drug reaction and Pharmacovigilance with recent updates",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.17-adverse-drug-reaction-pharmacovigilance"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-20",
-              "node_type": "unit",
-              "code": "20",
-              "name": "NMPB, CCRAS, API, GCTM and PCIMH",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.18-nmpb-ccras-api-gctm-pcimh"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-21",
-              "node_type": "unit",
-              "code": "21",
-              "name": "Vrikshayurveda and Ethno-medicine",
-              "term": 3,
-              "marks": 1.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.19-vrikshayurveda-ethnomedicine",
-                "dravya.starter"
-              ]
-            },
-            {
-              "node_id": "y2-dg1-22",
-              "node_type": "unit",
-              "code": "22",
-              "name": "Network pharmacology and Bioinformatics",
-              "term": 3,
-              "marks": 2.0,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper I",
-              "content_ids": [
-                "note.dg.20-network-pharmacology-bioinformatics"
-              ]
-            }
-          ]
-        },
-        {
-          "node_id": "y2-dg-paper2",
-          "node_type": "paper",
-          "code": "II",
-          "name": "Paper II",
-          "status": "structure_ready",
-          "source_locator": "Question paper pattern / distribution of theory examination",
-          "content_ids": [
-            "dravya.starter",
-            "note.dg.bp-01-bhavaprakasha-nighantu-parichaya",
-            "bhavaprakasha.nighantu.01",
-            "bhavaprakasha.nighantu.02",
-            "bhavaprakasha.nighantu.03",
-            "dg.bhavaprakasha-nighantu.set-1"
-          ]
-        }
-      ]
-    },
-    {
-      "subject_id": "AyUG-RN",
-      "name_en": "Roga Nidan evam Vikriti Vijnana",
-      "name_hi": "रोग निदान एवं विकृति विज्ञान",
-      "nodes": [
-        {
-          "node_id": "y2-rn-paper1",
-          "node_type": "paper",
-          "code": "I",
-          "name": "Paper I",
-          "status": "structure_ready",
-          "source_locator": "Question paper pattern / distribution of theory examination",
-          "children": [
-            {
-              "node_id": "y2-rn1-1",
-              "node_type": "unit",
-              "code": "1",
-              "name": "Roga nidana – Pathophysiology and clinical diagnosis",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.01-roga-nidana-pathophysiology",
-                "madhava.nidana.01",
-                "madhava.nidana.02",
-                "madhava.nidana.01-02.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-2",
-              "node_type": "unit",
-              "code": "2",
-              "name": "Pareeksha",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.02-pareeksha-rogi-pareeksha"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-3",
-              "node_type": "unit",
-              "code": "3",
-              "name": "Methods of Rogi pareeksha",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.02-pareeksha-rogi-pareeksha"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-4",
-              "node_type": "unit",
-              "code": "4",
-              "name": "Sapeksha nidana - Vyavacchedaka nidana",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.03-sapeksha-nidana-upashaya",
-                "madhava.nidana.01"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-5",
-              "node_type": "unit",
-              "code": "5",
-              "name": "Upashaya/ Anupashaya",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.03-sapeksha-nidana-upashaya",
-                "madhava.nidana.01"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-6",
-              "node_type": "unit",
-              "code": "6",
-              "name": "Dosha Vikriti",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.04-dosha-vikriti"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-7",
-              "node_type": "unit",
-              "code": "7",
-              "name": "Doshagati and Rogamarga",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.05-doshagati-rogamarga",
-                "madhava.nidana.09"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-8",
-              "node_type": "unit",
-              "code": "8",
-              "name": "Srotodushti",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.06-srotodushti",
-                "madhava.nidana.10"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-9",
-              "node_type": "unit",
-              "code": "9",
-              "name": "Concept of Ama",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.07-ama-concept-assessment",
-                "madhava.nidana.06",
-                "madhava.nidana.06-08.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-10",
-              "node_type": "unit",
-              "code": "10",
-              "name": "Assessment of Ama",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.07-ama-concept-assessment",
-                "madhava.nidana.06"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-11",
-              "node_type": "unit",
-              "code": "11",
-              "name": "Sthana samshraya – Poorvaroopa",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.08-sthana-samshraya-poorvaroopa"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-12",
-              "node_type": "unit",
-              "code": "12",
-              "name": "Dushya dushti",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.09-dushya-dushti"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-13",
-              "node_type": "unit",
-              "code": "13",
-              "name": "Samprapti",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.10-samprapti",
-                "madhava.nidana.01"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-14",
-              "node_type": "unit",
-              "code": "14",
-              "name": "Rupa",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.11-rupa"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-15",
-              "node_type": "unit",
-              "code": "15",
-              "name": "Vyadhinamakarana",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.12-vyadhi-namakarana"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-16",
-              "node_type": "unit",
-              "code": "16",
-              "name": "Vyadhi",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.12-vyadhi-namakarana"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-17",
-              "node_type": "unit",
-              "code": "17",
-              "name": "Ashtanindita (Endocrine disorders)",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.15-ashtanindita-endocrine",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-18",
-              "node_type": "unit",
-              "code": "18",
-              "name": "Janapadodhwamsa vikara (Pandemic disorders)",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.16-janapadodhwamsa",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-19",
-              "node_type": "unit",
-              "code": "19",
-              "name": "Nidanarthakara Vyadhi, Vyadhisankara",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.13-nidanarthakara-vyadhisankara",
-                "madhava.nidana.01"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-20",
-              "node_type": "unit",
-              "code": "20",
-              "name": "Vyadhikshamatva",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.17-vyadhikshamatva",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-21",
-              "node_type": "unit",
-              "code": "21",
-              "name": "Rogi bala Pareeksha",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.18-rogi-bala-pareeksha",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-22",
-              "node_type": "unit",
-              "code": "22",
-              "name": "Dhatu Paka",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.19-dhatu-paka",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-23",
-              "node_type": "unit",
-              "code": "23",
-              "name": "Infection and Nutritional disorders",
-              "term": 1,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.20-infection-nutritional-disorders",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-24",
-              "node_type": "unit",
-              "code": "24",
-              "name": "Upadrava",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
-                "madhava.nidana.02"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-25",
-              "node_type": "unit",
-              "code": "25",
-              "name": "Arishta",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
-                "madhava.nidana.02"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-26",
-              "node_type": "unit",
-              "code": "26",
-              "name": "Vyadhi bala pareeksha",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.21-vyadhi-bala-pareeksha",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-27",
-              "node_type": "unit",
-              "code": "27",
-              "name": "Sadhyasadhyatva – Prognosis",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.14-upadrava-arishta-sadhyasadhyata",
-                "madhava.nidana.02"
-              ]
-            },
-            {
-              "node_id": "y2-rn1-28",
-              "node_type": "unit",
-              "code": "28",
-              "name": "Digital health and Artificial intelligence in the context of Roganidana",
-              "term": 2,
-              "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
-              "content_ids": [
-                "note.roga-nidan.22-digital-health-ai",
-                "roga-nidan.paper1.units-17-28.revision"
-              ]
-            }
-          ]
-        },
-        {
-          "node_id": "y2-rn-paper2",
-          "node_type": "paper",
-          "code": "II",
-          "name": "Paper II",
-          "status": "structure_ready",
-          "source_locator": "Question paper pattern / distribution of theory examination",
-          "children": [
-            {
-              "node_id": "y2-rn2-1",
-              "node_type": "unit",
-              "code": "1",
-              "name": "Vyadhi Vigyan – Systemic disorders by Srotas (NCISM topics 29–88)",
-              "status": "structure_ready",
-              "source_locator": "Question paper pattern / distribution of theory examination",
-              "content_ids": [
-                "note.roga-nidan.23-paper2-vyadhi-vigyan-overview",
-                "madhava.nidana.02",
-                "madhava.nidana.03",
-                "madhava.nidana.04",
-                "madhava.nidana.05",
-                "madhava.nidana.06",
-                "madhava.nidana.07",
-                "madhava.nidana.08",
-                "madhava.nidana.09",
-                "madhava.nidana.10",
-                "madhava.nidana.11",
-                "madhava.nidana.12",
-                "madhava.nidana.13",
-                "madhava.nidana.14",
-                "madhava.nidana.15",
-                "madhava.nidana.16",
-                "madhava.nidana.17",
-                "madhava.nidana.13-17.revision"
               ]
             }
           ]
@@ -2090,22 +4199,47 @@
       "subject_id": "AyUG-SW",
       "name_en": "Swasthavritta evam Yoga",
       "name_hi": "स्वस्थवृत्त एवं योग",
+      "teaching_hours": {
+        "lecture": 150,
+        "non_lecture": 250,
+        "total": 400
+      },
+      "assessment": {
+        "theory_marks": 200,
+        "practical_marks": 100,
+        "viva_marks": 60,
+        "elective_marks": 10,
+        "elective_set": "Set-SC",
+        "internal_marks": 30,
+        "total_marks": 400
+      },
       "nodes": [
         {
           "node_id": "y2-sw-paper1",
           "node_type": "paper",
           "code": "I",
           "name": "Principles of Swasthavritta, Yoga and Naturopathy",
+          "marks": 100.0,
+          "lecture_hours": 75.0,
+          "non_lecture_hours": 37.0,
           "status": "structure_ready",
-          "source_locator": "Table 2: Paper 1",
+          "source_locator": "AyUG-SW 2021-22, Table 6A / Table 6F paper heading",
           "children": [
             {
               "node_id": "y2-sw1-topic-01",
               "node_type": "topic",
               "code": "1",
               "name": "Swastha and Swasthya",
+              "term": 1,
+              "marks": 6.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 0.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 1 (Paper I); Table 2 point 1",
               "content_ids": [
                 "note.sw.01-swastha-swasthya",
                 "sw.swasthavritta.set-1"
@@ -2116,8 +4250,17 @@
               "node_type": "topic",
               "code": "2",
               "name": "Healthy Life style - Dinacharya (Daily regimen)",
+              "term": 1,
+              "marks": 38.0,
+              "lecture_hours": 8.0,
+              "non_lecture_hours": 5.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 2 (Paper I); Table 2 point 2",
               "content_ids": [
                 "note.sw.02-dinacharya",
                 "sw.swasthavritta.set-1"
@@ -2128,8 +4271,15 @@
               "node_type": "topic",
               "code": "3",
               "name": "Ratricharya",
+              "term": 1,
+              "lecture_hours": 6.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 3 (Paper I); Table 2 point 3",
               "content_ids": [
                 "note.sw.03-ratricharya-nidra-brahmacharya",
                 "sw.swasthavritta.set-1"
@@ -2140,8 +4290,16 @@
               "node_type": "topic",
               "code": "4",
               "name": "Ritucharya",
+              "term": 1,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 4 (Paper I); Table 2 point 4",
               "content_ids": [
                 "note.sw.04-ritucharya",
                 "sw.swasthavritta.set-1"
@@ -2152,8 +4310,16 @@
               "node_type": "topic",
               "code": "5",
               "name": "Roganutpadaniya",
+              "term": 1,
+              "marks": 13.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 5 (Paper I); Table 2 point 5",
               "content_ids": [
                 "note.sw.05-roganutpadaniya-vega",
                 "sw.swasthavritta.set-1"
@@ -2164,8 +4330,15 @@
               "node_type": "topic",
               "code": "6",
               "name": "Sadvritta",
+              "term": 1,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 6 (Paper I); Table 2 point 6",
               "content_ids": [
                 "note.sw.06-sadvritta",
                 "sw.swasthavritta.set-1"
@@ -2176,8 +4349,17 @@
               "node_type": "topic",
               "code": "7",
               "name": "Ahara",
+              "term": 1,
+              "marks": 20.0,
+              "lecture_hours": 20.0,
+              "non_lecture_hours": 15.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 7 (Paper I); Table 2 point 7",
               "content_ids": [
                 "note.sw.07-ahara-poshana",
                 "sw.swasthavritta.set-1"
@@ -2188,8 +4370,16 @@
               "node_type": "topic",
               "code": "8",
               "name": "Rasayana for Swastha",
+              "term": 1,
+              "marks": 5.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 8 (Paper I); Table 2 point 8",
               "content_ids": [
                 "note.sw.08-rasayana-for-swastha",
                 "sw.swasthavritta.set-1"
@@ -2200,8 +4390,17 @@
               "node_type": "topic",
               "code": "9",
               "name": "Yoga",
+              "term": 2,
+              "marks": 18.0,
+              "lecture_hours": 22.0,
+              "non_lecture_hours": 6.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 9 (Paper I); Table 2 point 9",
               "content_ids": [
                 "note.sw.09-yoga-ashtanga-asana-pranayama-shatkarma",
                 "sw.swasthavritta.set-2"
@@ -2212,8 +4411,15 @@
               "node_type": "topic",
               "code": "10",
               "name": "Naturopathy",
+              "term": 2,
+              "lecture_hours": 5.0,
+              "non_lecture_hours": 4.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 1",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 10 (Paper I); Table 2 point 10",
               "content_ids": [
                 "note.sw.10-naturopathy-prakritika-chikitsa",
                 "sw.swasthavritta.set-2"
@@ -2225,17 +4431,29 @@
           "node_id": "y2-sw-paper2",
           "node_type": "paper",
           "code": "II",
-          "name": "Paper II",
+          "name": "Public health",
+          "marks": 100.0,
+          "lecture_hours": 75.0,
+          "non_lecture_hours": 38.0,
           "status": "structure_ready",
-          "source_locator": "Question paper pattern / distribution of theory examination",
+          "source_locator": "AyUG-SW 2021-22, Table 6A / Table 6F paper heading",
           "children": [
             {
               "node_id": "y2-sw2-topic-11",
               "node_type": "topic",
               "code": "11",
               "name": "Janapadodhwamsa / Maraka Vyadhi",
+              "term": 2,
+              "marks": 15.0,
+              "lecture_hours": 37.0,
+              "non_lecture_hours": 10.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 11 (Paper II); Table 2 point 11; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
               "content_ids": [
                 "note.sw.11-janapadodhvamsa-epidemiology",
                 "sw.swasthavritta.set-2"
@@ -2246,8 +4464,17 @@
               "node_type": "topic",
               "code": "12",
               "name": "Environmental health",
+              "term": 2,
+              "marks": 17.0,
+              "lecture_hours": 10.0,
+              "non_lecture_hours": 5.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 12 (Paper II); Table 2 point 12; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
               "content_ids": [
                 "note.sw.12-environmental-health",
                 "sw.swasthavritta.set-2"
@@ -2258,8 +4485,15 @@
               "node_type": "topic",
               "code": "13",
               "name": "Disaster management",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 13 (Paper II); Table 2 point 13",
               "content_ids": [
                 "note.sw.13-disaster-management",
                 "sw.swasthavritta.set-2"
@@ -2270,8 +4504,16 @@
               "node_type": "topic",
               "code": "14",
               "name": "Occupational Health",
+              "term": 2,
+              "marks": 18.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 14 (Paper II); Table 2 point 14; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
               "content_ids": [
                 "note.sw.14-occupational-health",
                 "sw.swasthavritta.set-2"
@@ -2282,8 +4524,15 @@
               "node_type": "topic",
               "code": "15",
               "name": "School health services",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 15 (Paper II); Table 2 point 15",
               "content_ids": [
                 "note.sw.15-school-health-services",
                 "sw.swasthavritta.set-2"
@@ -2294,8 +4543,15 @@
               "node_type": "topic",
               "code": "16",
               "name": "Disinfection",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 16 (Paper II); Table 2 point 16",
               "content_ids": [
                 "note.sw.16-disinfection",
                 "sw.swasthavritta.set-2"
@@ -2306,8 +4562,17 @@
               "node_type": "topic",
               "code": "17",
               "name": "Primary health care",
+              "term": 2,
+              "marks": 22.0,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 17 (Paper II); Table 2 point 17; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
               "content_ids": [
                 "note.sw.17-primary-health-care",
                 "sw.swasthavritta.set-2"
@@ -2318,8 +4583,15 @@
               "node_type": "topic",
               "code": "18",
               "name": "Mother and Child health care",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 18 (Paper II); Table 2 point 18",
               "content_ids": [
                 "note.sw.18-mch-immunisation",
                 "sw.swasthavritta.set-3"
@@ -2330,8 +4602,15 @@
               "node_type": "topic",
               "code": "19",
               "name": "Family welfare programme",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 2.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 19 (Paper II); Table 2 point 19",
               "content_ids": [
                 "note.sw.19-family-welfare-programme",
                 "sw.swasthavritta.set-3"
@@ -2342,8 +4621,15 @@
               "node_type": "topic",
               "code": "20",
               "name": "Preventive Geriatrics",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 20 (Paper II); Table 2 point 20",
               "content_ids": [
                 "note.sw.20-preventive-geriatrics",
                 "sw.swasthavritta.set-3"
@@ -2354,8 +4640,16 @@
               "node_type": "topic",
               "code": "21",
               "name": "World Health Organization and International health agencies",
+              "term": 2,
+              "marks": 14.0,
+              "lecture_hours": 3.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 21 (Paper II); Table 2 point 21; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
               "content_ids": [
                 "note.sw.21-who-international-health-agencies",
                 "sw.swasthavritta.set-3"
@@ -2366,8 +4660,15 @@
               "node_type": "topic",
               "code": "22",
               "name": "Vital Statistics",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 22 (Paper II); Table 2 point 22",
               "content_ids": [
                 "note.sw.22-vital-statistics",
                 "sw.swasthavritta.set-3"
@@ -2378,8 +4679,15 @@
               "node_type": "topic",
               "code": "23",
               "name": "Health Administration",
+              "term": 2,
+              "lecture_hours": 2.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 23 (Paper II); Table 2 point 23",
               "content_ids": [
                 "note.sw.23-health-administration",
                 "sw.swasthavritta.set-3"
@@ -2390,8 +4698,16 @@
               "node_type": "topic",
               "code": "24",
               "name": "National Health Programmes",
+              "term": 2,
+              "marks": 14.0,
+              "lecture_hours": 7.0,
+              "non_lecture_hours": 3.0,
+              "question_types": [
+                "MCQ",
+                "LAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 24 (Paper II); Table 2 point 24; corrected by BOA/Syllabus/31/2/2024 corrigendum dated 01.01.2025",
               "content_ids": [
                 "note.sw.24-national-health-programmes",
                 "sw.swasthavritta.set-3"
@@ -2402,8 +4718,15 @@
               "node_type": "topic",
               "code": "25",
               "name": "National Health Policy",
+              "term": 2,
+              "lecture_hours": 1.0,
+              "non_lecture_hours": 1.0,
+              "question_types": [
+                "MCQ",
+                "SAQ"
+              ],
               "status": "structure_ready",
-              "source_locator": "Table 2 Paper 2",
+              "source_locator": "AyUG-SW 2021-22, Table 6F point 25 (Paper II); Table 2 point 25",
               "content_ids": [
                 "note.sw.25-national-health-policy",
                 "sw.swasthavritta.set-3"

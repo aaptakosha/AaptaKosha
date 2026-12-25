@@ -160,6 +160,7 @@ export const chips = {
   }),
   notes: (n: number): Chip => ({ label: n > 1 ? { en: `Notes ${n}`, hi: `नोट्स ${n}` } : { en: "Notes", hi: "नोट्स" }, tone: "accent" }),
   mcq: (n: number): Chip => ({ label: { en: `MCQ ${n}`, hi: `MCQ ${n}` } }),
+  dravya: (n: number): Chip => ({ label: n > 1 ? { en: `Dravya ${n}`, hi: `द्रव्य ${n}` } : { en: "Dravya", hi: "द्रव्य" } }),
   cards: (n: number): Chip => ({ label: { en: `Cards ${n}`, hi: `कार्ड ${n}` } }),
   verses: (n: number): Chip => ({ label: { en: `${n} verses`, hi: `${n} श्लोक` } }),
   topics: (n: number): Chip => ({ label: { en: `${n} topics`, hi: `${n} विषय-बिन्दु` } }),

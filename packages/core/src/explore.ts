@@ -83,12 +83,13 @@ export function paperCode(i: number): string {
   return ROMAN[i] ?? String(i + 1);
 }
 
-export type ChipKind = "notes" | "quiz" | "saq_laq" | "video";
-export const CHIP_ORDER: readonly ChipKind[] = ["notes", "quiz", "saq_laq", "video"];
+export type ChipKind = "notes" | "quiz" | "saq_laq" | "dravya" | "video";
+export const CHIP_ORDER: readonly ChipKind[] = ["notes", "quiz", "saq_laq", "dravya", "video"];
 export const CHIP_LABELS: Record<ChipKind, Bi> = {
   notes: { en: "Notes", hi: "नोट्स" },
   quiz: { en: "Quiz", hi: "क्विज़" },
   saq_laq: { en: "SAQ/LAQ", hi: "लघु/दीर्घ प्रश्न" },
+  dravya: { en: "Dravya", hi: "द्रव्य" },
   video: { en: "Video", hi: "वीडियो" },
 };
 
@@ -101,6 +102,8 @@ export type ChapterResources = {
   samhita: string[];
   /** chapter tests */
   quizzes: string[];
+  /** dravya sets (the NCISM single-drug list and similar) */
+  dravya: string[];
   /** notes whose markdown holds SAQ/LAQ/viva practice (exam section) */
   written: string[];
   /** notes whose markdown holds MCQs (playable when parsed, else shown as text) */
@@ -120,6 +123,7 @@ export function chapterResources(node: CurriculumNode, entry: (id: string) => Re
   const supportingNotes: string[] = [];
   const samhita: string[] = [];
   const quizzes: string[] = [];
+  const dravya: string[] = [];
   const add = (id: string, role: "primary" | "supporting") => {
     const e = entry(id);
     if (!e) return;
@@ -140,6 +144,7 @@ export function chapterResources(node: CurriculumNode, entry: (id: string) => Re
     if (noteLike) notes.push(id);
     else if (e.kind === "samhita_chapter") samhita.push(id);
     else if (e.kind === "assessment") quizzes.push(id);
+    else if (e.kind === "dravya_set") dravya.push(id);
   };
   const walk = (n: CurriculumNode) => {
     // content_refs is authoritative when present; legacy content_ids are primary links.
@@ -155,9 +160,10 @@ export function chapterResources(node: CurriculumNode, entry: (id: string) => Re
     supportingNotes,
     samhita,
     quizzes,
+    dravya,
     written,
     noteMcqs,
-    chips: { notes: notes.length + supportingNotes.length + samhita.length > 0, quiz: quizzes.length + noteMcqs.length > 0, saq_laq: written.length > 0, video: false },
+    chips: { notes: notes.length + supportingNotes.length + samhita.length > 0, quiz: quizzes.length + noteMcqs.length > 0, saq_laq: written.length > 0, dravya: dravya.length > 0, video: false },
   };
 }
 

@@ -64,6 +64,7 @@ export default async function UnitHub({ params }: Params) {
   const notes = r.notes.map(entry).filter((e) => !!e);
   const supportingNotes = (r.supportingNotes ?? []).map(entry).filter((e) => !!e);
   const samhita = r.samhita.map(entry).filter((e) => !!e);
+  const dravyaSets = r.dravya.map(entry).filter((e) => !!e);
   const sets = r.quizzes.map(entry).filter((e) => !!e);
   const allNotes = [...notes, ...supportingNotes];
   const docs = await Promise.all(allNotes.map((e) => (e.kind === "study_note" ? content.get(e.content_id, "study_note") : undefined)));
@@ -111,6 +112,21 @@ export default async function UnitHub({ params }: Params) {
             </li>
           ))}
         </ul>
+      )}
+      {dravyaSets.length > 0 && (
+        <>
+          <h3 className="section-title"><Bi en="Dravya" hi="द्रव्य" /></h3>
+          <ul className="hub-list">
+            {dravyaSets.map((e) => (
+              <li key={e.content_id}>
+                <Link href="/dravya" prefetch={false}>
+                  <span>🌿 {titleOf(e)}</span>
+                  <span className="muted"><Bi en="rasa, guna, virya, vipaka and karma for each drug" hi="प्रत्येक द्रव्य का रस, गुण, वीर्य, विपाक और कर्म" /></span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
       {overview && (
         <section className="card">
