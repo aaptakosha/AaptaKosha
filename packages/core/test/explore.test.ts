@@ -58,7 +58,7 @@ describe("BAMS tree", () => {
         { node_id: "c1", node_type: "chapter", code: "1", name: "One", status: "x", content_ids: ["n1", "q1"], children: [
           { node_id: "c1a", node_type: "topic", code: "1.1", name: "Sub", status: "x", content_ids: ["s1", "n1"] },
         ] },
-        { node_id: "c2", node_type: "chapter", code: "2", name: "Two", status: "x" },
+        { node_id: "c2", node_type: "chapter", code: "2", name: "Two", status: "x", content_ids: ["d1"] },
       ] },
       { node_id: "p2", node_type: "paper", code: "II", name: "Paper II", status: "x", children: [] },
     ] as CurriculumNode[],
@@ -67,6 +67,7 @@ describe("BAMS tree", () => {
     n1: { content_id: "n1", kind: "study_note", path: "n", order: 1 },
     q1: { content_id: "q1", kind: "assessment", path: "q", order: 1 },
     s1: ch("s1", "charaka", "sutrasthana", 1),
+    d1: { content_id: "d1", kind: "dravya_set", path: "d", order: 1 },
   };
 
   it("splits a subject into numbered papers", () => {
@@ -78,12 +79,16 @@ describe("BAMS tree", () => {
     expect(papers).toHaveLength(1);
     expect(papers[0]!.chapters).toHaveLength(1);
   });
-  it("collects linked content per chapter and marks SAQ/LAQ and video as not available", () => {
+  it("collects linked content per chapter, including a dravya set, and marks SAQ/LAQ and video as not available", () => {
     const r = chapterResources(subject.nodes[0]!.children![0]!, (id) => entries[id]);
     expect(r).toMatchObject({ notes: ["n1"], quizzes: ["q1"], samhita: ["s1"] });
-    expect(r.chips).toEqual({ notes: true, quiz: true, saq_laq: false, video: false });
-    const empty = chapterResources(subject.nodes[0]!.children![1]!, (id) => entries[id]);
-    expect(empty.chips).toEqual({ notes: false, quiz: false, saq_laq: false, video: false });
+    expect(r.dravya).toEqual([]);
+    expect(r.chips).toEqual({ notes: true, quiz: true, saq_laq: false, dravya: false, video: false });
+    // A chapter whose only link is a dravya set: the set is kept (not dropped) and lights its own chip.
+    const dravyaOnly = chapterResources(subject.nodes[0]!.children![1]!, (id) => entries[id]);
+    expect(dravyaOnly.dravya).toEqual(["d1"]);
+    expect(dravyaOnly.notes).toEqual([]);
+    expect(dravyaOnly.chips).toEqual({ notes: false, quiz: false, saq_laq: false, dravya: true, video: false });
   });
   it("groups content_refs into primary and supporting notes, with primary winning duplicates", () => {
     const node: CurriculumNode = {

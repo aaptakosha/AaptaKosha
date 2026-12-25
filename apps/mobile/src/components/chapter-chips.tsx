@@ -10,6 +10,7 @@ const TONE: Record<ChipKind, { color: string; soft: string }> = {
   notes: { color: colors.forest, soft: colors.forestSoft },
   quiz: { color: colors.nila, soft: colors.nilaSoft },
   saq_laq: { color: colors.sindoor, soft: colors.sindoorSoft },
+  dravya: { color: colors.turmericText, soft: colors.turmericSoft },
   video: { color: colors.plum, soft: colors.plumSoft },
 };
 
@@ -28,9 +29,10 @@ export function ChapterChips({ res, openChapter }: { res: ChapterResources; open
     notes: hrefs([...res.notes, ...(res.supportingNotes ?? []), ...res.samhita]),
     quiz: quizTargets,
     saq_laq: exam(res.written, "written"),
+    dravya: hrefs(res.dravya),
     video: [],
   };
-  const counts: Record<ChipKind, number> = { notes: res.notes.length + res.samhita.length, quiz: res.quizzes.length + res.noteMcqs.length, saq_laq: res.written.length, video: 0 };
+  const counts: Record<ChipKind, number> = { notes: res.notes.length + res.samhita.length, quiz: res.quizzes.length + res.noteMcqs.length, saq_laq: res.written.length, dravya: res.dravya.length, video: 0 };
   return (
     <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 6 }}>
       {CHIP_ORDER.map((k) => {

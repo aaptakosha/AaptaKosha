@@ -64,6 +64,7 @@ export default function ChapterScreen() {
       {res.supportingNotes?.length ? <Card><H2>{hi ? "सहायक पाठ" : "Supporting reading"}</H2><Links ids={res.supportingNotes} /></Card> : null}
       {res.samhita.length ? <Card><H2>{t("samhita_reading")}</H2><Links ids={res.samhita} /></Card> : null}
       {res.quizzes.length ? <Card><H2>{t("chapter_tests")}</H2><Links ids={res.quizzes} /></Card> : null}
+      {res.dravya.length ? <Card><H2>{hi ? "द्रव्य" : "Dravya"}</H2><Links ids={res.dravya} /></Card> : null}
       {res.written.length || res.noteMcqs.length ? (
         <Card>
           <H2>{hi ? "परीक्षा अभ्यास" : "Exam practice"}</H2>
@@ -71,7 +72,7 @@ export default function ChapterScreen() {
           {res.noteMcqs.length ? <LinkRow href={{ pathname: "/note-exam", params: { ids: res.noteMcqs.join(","), part: "mcq" } }} title={hi ? "MCQ अभ्यास" : "MCQ practice"} subtitle={mcqCount ? (hi ? `${mcqCount} प्रश्न` : `${mcqCount} questions`) : undefined} /> : null}
         </Card>
       ) : null}
-      {!res.notes.length && !res.supportingNotes?.length && !res.samhita.length && !res.quizzes.length ? (
+      {!res.notes.length && !res.supportingNotes?.length && !res.samhita.length && !res.quizzes.length && !res.dravya.length ? (
         <Card>
           <H2>{t("study_notes")}</H2>
           <SoonBadge label={t("coming_soon")} />
