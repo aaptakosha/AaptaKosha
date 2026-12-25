@@ -21,8 +21,8 @@ type Params = { params: Promise<{ year: string; subject: string }> };
  * ordinal ("Paper I", "Paper 2") is treated as unnamed and the index label is used instead.
  * Hindi has no paper name, so it keeps the ordinal label either way.
  */
-function paperHeading(p: { node: { name: string }; label: { en: string } }): string {
-  const name = p.node.name?.trim();
+function paperHeading(p: { name: string; label: { en: string } }): string {
+  const name = p.name?.trim();
   return name && !/^paper\s*[ivx\d]+$/i.test(name) ? name : p.label.en;
 }
 

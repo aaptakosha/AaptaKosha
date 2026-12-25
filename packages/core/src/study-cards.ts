@@ -65,7 +65,13 @@ export function unitSummary(node: CurriculumNode, entry: (id: string) => Registr
   };
 }
 
-export type PaperSummary = { code: string; label: { en: string; hi: string }; units: UnitSummary[] };
+export type PaperSummary = {
+  code: string;
+  label: { en: string; hi: string };
+  /** The paper's own name from the curriculum (e.g. "Applied Dravyaguna"); may be just an ordinal. */
+  name: string;
+  units: UnitSummary[];
+};
 export type SubjectSummary = {
   subject: Curriculum["subjects"][number];
   papers: PaperSummary[];
@@ -80,6 +86,7 @@ export function subjectSummary(subject: Curriculum["subjects"][number], entry: (
   const papers = subjectPapers(subject).map((p) => ({
     code: p.node.code,
     label: p.label,
+    name: p.node.name,
     units: p.chapters.map((u) => unitSummary(u, entry)),
   }));
   const all = papers.flatMap((p) => p.units);

@@ -18,8 +18,8 @@ const entry = (id: string) => content.entry(id);
  * The paper's own NCISM name when it says more than the ordinal ("Paper I", "Paper 2"); the ordinal
  * label otherwise. Hindi has no paper name in the curriculum, so it keeps the ordinal label.
  */
-const paperHeading = (p: { node: { name: string }; label: { en: string; hi: string } }, locale: "en" | "hi") => {
-  const name = p.node.name?.trim();
+const paperHeading = (p: { name: string; label: { en: string; hi: string } }, locale: "en" | "hi") => {
+  const name = p.name?.trim();
   return locale === "en" && name && !/^paper\s*[ivx\d]+$/i.test(name) ? name : p.label[locale];
 };
 
