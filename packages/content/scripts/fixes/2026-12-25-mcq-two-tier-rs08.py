@@ -4,7 +4,42 @@ import os
 import sys
 
 sys.path.insert(0, os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")))
-from mcq_tiers import build_aiapget, build_ug, load_witness, update_loaders, update_registry
+import json
+import re
+
+from mcq_tiers import build_aiapget, build_ug, load_witness, norm, update_loaders, update_registry
+
+SOURCES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources")
+
+
+def _flat(o):
+    if isinstance(o, str):
+        return o
+    if isinstance(o, list):
+        return " ".join(_flat(x) for x in o)
+    if isinstance(o, dict):
+        return " ".join(_flat(v) for v in o.values())
+    return ""
+
+
+def _load(name):
+    return json.load(open(os.path.join(SOURCES, name), encoding="utf-8"))
+
+
+def extra_witness():
+    """Vimana 8, Sutra 17/28 and Indriya 1/8 — saved snapshots, wired here because
+    mcq_tiers.WITNESS only carries the sharira-sthana files."""
+    vi = _load("charaka.vimana.08.carakasamhitaonline.json")
+    su17 = _load("charaka.sutra.17.carakasamhitaonline.json")
+    su28 = _load("charaka.sutra.28.sa-wikisource.json")
+    ind = _load("charaka.indriya.sa-wikisource.json")
+    return {
+        "chvi8": norm(_flat(vi.get("lines"))),
+        "chsu17": norm(_flat(su17.get("lines")) + " " + _flat(su17.get("verses"))),
+        "chsu28": norm(_flat(su28.get("text")) + " " + _flat(su28.get("verses"))),
+        "chind1": norm(_flat(ind["chapters"]["1"])),
+        "chind8": norm(_flat(ind["chapters"]["8"])),
+    }
 
 UG_ID = "rs.kesha-danta-nakha-sharira.set-1"
 AI_ID = "rs.kesha-danta-nakha-sharira.aiapget.set-1"
@@ -355,6 +390,13 @@ QUOTES = {
     "q03": [("ch7", "द्वात्रिंशद्दन्ताः"), ("ch7", "विंशतिर्नखाः")],
     "q05": [("su5", "हस्तपादगतानां कण्डराणां नखा अग्रप्ररोहाः")],
     "q08": [("ch7", "एकोनत्रिंशत्सहस्राणि")],
+    "q09": [("chvi8", "पारुष्यात्परुषकेशश्मश्रुरोमनखदशनवदनपाणिपादाः")],
+    "q10": [("chvi8", "क्षिप्रवलीपलितखालित्यदोषाः")],
+    "q11": [("chvi8", "स्थूलास्थिनखदन्ताश्चास्थिसाराः")],
+    "q12": [("chsu17", "केशलोमनखश्मश्रुद्विजप्रपतनं")],
+    "q13": [("chsu28", "अध्यस्थिदन्तौ दन्तास्थिभेदशूलं विवर्णता")],
+    "q14": [("chind8", "यस्य केशा निरभ्यङ्गा दृश्यन्ते")],
+    "q15": [("chind1", "पुष्पाणि नखदन्तेषु")],
 }
 
 
@@ -405,6 +447,7 @@ def post_fix():
 
 if __name__ == "__main__":
     wit = load_witness({"su3": ("sushruta.sharira.sa-wikisource.json", "3")})
+    wit.update(extra_witness())
     ug = build_ug(UG_ID, UG_EDITS, UG_PIN, "rs08-ug", "केश-दन्त-नख शारीर परीक्षा सेट 1", "केश-दन्त-नख शारीर — UG स्तर सेट 1")
     ai = build_aiapget(AI_ID, AI_TITLE, "AyUG-RS", NOTE_ID, AIAPGET, QUOTES, wit, "rs08-aiapget")
     post_fix()
