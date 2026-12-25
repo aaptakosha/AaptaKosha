@@ -152,3 +152,5 @@ Nothing has been rewritten on this basis. One row per pair.
 - `ks.tridosha.set-1.q25` ("खर (rough) — पित्त क्या है?", options तीक्ष्ण / द्रव / उष्ण / लघु): खर is a वात गुण, and all four options are गुण of पित्त. The intended pairing is not stated anywhere in the note, so any pick would be my invention.
 
 - `ks.mala.set-1.q09` (मूत्र का प्राकृत कर्म): the note's mala table did not load cleanly in the time available, and the three distractor options (क्लेद-विधृति, अवष्टम्भ, किट्ट का द्रव भाग) belong to other मल / कफ entries whose exact attribution I could not confirm. Left unwritten rather than guessed; needs the mala note's कर्म table read on a fresh run.
+
+- `pv.guna-vijnaneeyam.set-1.q22` ("Pair क्या है?"): the key is Guru–Laghu, but Manda–Tikshna, Sandra–Drava and Shita–Ushna are all genuine gurvadi pairs too, and the question does not say which guna's pair is meant. Four correct options; needs the prompt narrowed, not an explanation.
