@@ -823,6 +823,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "sa2.indriyasthana.set-1": () => import("../../data/assessments/sa2.indriyasthana.set-1.json"),
   "sa2.sharirasthana.set-1": () => import("../../data/assessments/sa2.sharirasthana.set-1.json"),
   "sa2.su14-sveda-adhyaya.set-1": () => import("../../data/assessments/sa2.su14-sveda-adhyaya.set-1.json"),
+  "sa2.su15-upakalpaniya-adhyaya.set-1": () => import("../../data/assessments/sa2.su15-upakalpaniya-adhyaya.set-1.json"),
   "sarangadhara.madhyama.01": () => import("../../data/samhita/sarangadhara/sarangadhara.madhyama.01.json"),
   "sarangadhara.madhyama.02": () => import("../../data/samhita/sarangadhara/sarangadhara.madhyama.02.json"),
   "sarangadhara.madhyama.03": () => import("../../data/samhita/sarangadhara/sarangadhara.madhyama.03.json"),
