@@ -7,6 +7,7 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, H2, LinkPress, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
+import { SocialLinks } from "../../src/components/social-links";
 import { titleOf, WEB_URL } from "../../src/links";
 import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
@@ -119,6 +120,7 @@ export default function ProfileTab() {
           <Text style={st.footText}>{SITE_HOST}</Text>
         </Pressable>
       </View>
+      <SocialLinks />
       <P muted small>{t("app_version")} {Constants.expoConfig?.version ?? ""} · {t("offline_ready")}</P>
     </Screen>
   );
