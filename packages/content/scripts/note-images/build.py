@@ -1230,28 +1230,31 @@ def rs14_srotas_mula():
 
 def rs15_kala_ladder():
     """Seven कला in Sushruta's order with seat and simile (सु. शा. ४/८-२१, note.rs.15 §5)."""
-    s = Svg(900, 700, "सप्त कला — क्रम, स्थान, उपमा या भेद",
-            "Seven membranes in order with the seat, and either the simile Sushruta gives or the distinction he draws instead.")
-    s.header("सप्त कला — क्रम, स्थान, उपमा या भेद", "सु. शा. ४/५–२१ · उपमा १, २, ४, ७ को; ३, ५, ६ में भेद या कर्म")
-    s.add('<g transform="translate(50.0,25.0) scale(1)">')
-    rows = [("मांसधरा", "मांस", "कीचड़ में बिस-मृणाल", "red"),
-            ("रक्तधरा", "रक्त, यकृत्-प्लीहा", "क्षीरी वृक्ष से दूध", "red"),
-            ("मेदोधरा", "मेद, मज्जा", "भेद: मेद, वसा, मज्जा", "saffron"),
-            ("श्लेष्मधरा", "सब सन्धियाँ", "स्नेह लगी धुरी पर चक्र", "teal"),
-            ("पुरीषधरा", "पक्वाशय, उण्डुक", "कर्म: उण्डुक में मल-विभाग", "green"),
-            ("पित्तधरा", "पक्वाशय-द्वार", "भेद: ग्रहणी = अर्गला", "blue"),
-            ("शुक्रधरा", "सर्वशरीर", "दूध में घी, ईख में रस", "purple")]
-    top, row = 128, 62
+    s = Svg(1800, 1400, "सात कला — क्रम, स्थान, उपमा",
+            "Seven membranes in order down a depth spine, each with its seat and either the simile Sushruta gives or the distinction he draws.",
+            design=(900, 700))
+    s.header("सात कला — क्रम, स्थान, उपमा", "सु. शा. ४/५–२१ · उपमा १, २, ४, ७ को; ३, ५, ६ में भेद या कर्म")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    # colour carries meaning only where the kala is named after a dosha or a dhatu:
+    # श्लेष्मधरा green, पित्तधरा red, रक्तधरा teal; the rest stay neutral.
+    rows = [("मांसधरा", "मांस", "कीचड़ में बिस-मृणाल", "muted"),
+            ("रक्तधरा", "रक्त, यकृत्-प्लीहा", "क्षीरी वृक्ष से दूध", "teal"),
+            ("मेदोधरा", "मेद, मज्जा", "भेद: मेद, वसा, मज्जा", "muted"),
+            ("श्लेष्मधरा", "सब सन्धियाँ", "स्नेह लगी धुरी पर चक्र", "green"),
+            ("पुरीषधरा", "पक्वाशय, उण्डुक", "कर्म: उण्डुक में मल-विभाग", "muted"),
+            ("पित्तधरा", "पक्वाशय-द्वार", "भेद: ग्रहणी = अर्गला", "red"),
+            ("शुक्रधरा", "सर्वशरीर", "दूध में घी, ईख में रस", "muted")]
+    spine = 88
+    top, row = 150, 68
+    s.line(spine, top - 4, spine, top + 6 * row + 34, LINE, 3)
     for i, (name, seat, sim, col) in enumerate(rows):
-        c = P[col]
+        c = P[col] if col != "muted" else (MUTED, "#f4f0e6", MUTED)
         y = top + i * row
-        s.circle(62, y + 22, 17, fill=c[0])
-        s.text(62, y + 29, "१२३४५६७"[i], 19, "#fff", bold=True, anchor="middle")
-        s.rect(92, y, 190, 44, fill=c[1], stroke=c[0], sw=2, rx=10)
-        s.text(110, y + 30, name, 22, c[2], bold=True, maxw=170)
-        s.text(300, y + 30, seat, 19, INK, maxw=200)
-        s.text(520, y + 30, sim, 17, MUTED, maxw=250)
-    s.text(400, 588, "वाग्भट: कला = धातु-आशय का क्लेद, ऊष्मा से पक्व, श्लेष्मा-स्नायु-अपरा से ढका", 17, MUTED, anchor="middle", maxw=740)
+        s.text(spine - 16, y + 26, "१२३४५६७"[i], 20, MUTED, bold=True, anchor="end")
+        s.rect(spine, y + 6, 7, 28, fill=c[0], stroke="none", rx=3)
+        s.text(spine + 22, y + 28, name, 22, c[2] if col != "muted" else INK, bold=True, maxw=200)
+        s.text(340, y + 28, seat, 19, INK, maxw=210)
+        s.text(570, y + 28, sim, 17, MUTED, maxw=270)
     s.add("</g>")
     return s
 
