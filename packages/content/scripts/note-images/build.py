@@ -963,34 +963,6 @@ def rs12_sira_700():
     return s
 
 
-def rs13_dhamani_24():
-    """Draft schematic (faculty check): dhamani 24 in three directions (note.rs.13, सु. शा. ९/४)."""
-    s = Svg(900, 700, "धमनी — 24 और तीन दिशाएँ schematic (draft)",
-            "Three direction blocks from the nabhi: upgoing 10, downgoing 10, transverse 4, total 24.")
-    s.header("धमनी — 24, तीन दिशाएँ", "सुश्रुत, सु. शा. ९/४ (blocks, not anatomy)")
-    s.add('<g transform="translate(50.0,20.0) scale(1)">')
-    chips = [("ऊर्ध्वगामी", "10", "ऊपर की ओर", P["teal"]), ("अधोगामी", "10", "नीचे की ओर", P["saffron"]),
-             ("तिर्यग्गामी", "4", "तिरछी दिशा में", P["purple"])]
-    for i, (name, num, sub, c) in enumerate(chips):
-        x = 40 + i * 248
-        s.rect(x, 145, 224, 128, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(x + 112, 186, name, 26, c[2], bold=True, anchor="middle", maxw=205)
-        s.text(x + 112, 230, num, 38, INK, bold=True, anchor="middle")
-        s.text(x + 112, 260, sub, 17, MUTED, anchor="middle")
-    s.rect(40, 300, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, 337, "कुल 24 — नाभि से उत्पन्न", 26, INK, bold=True, anchor="middle")
-    rows = [("ऊर्ध्वगा-अधोगा", "हृदय या पित्ताशय में 30 शाखाएँ", P["blue"]),
-            ("तिर्यग्गा", "रोमकूप-मुख: स्वेद बाहर, अभ्यङ्ग भीतर", P["green"])]
-    y = 385
-    for label, sub, c in rows:
-        s.rect(40, y, 720, 86, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(62, y + 38, label, 25, c[2], bold=True, maxw=300)
-        s.text(62, y + 64, sub, 19, INK, maxw=680)
-        y += 104
-    s.add("</g>")
-    return s
-
-
 def rs14_srotas_13():
     """Draft schematic (faculty check): Charaka 13 srotas groups (note.rs.14, च. वि. ५/७-८)."""
     s = Svg(900, 700, "स्रोतस् — 13 समूह schematic (draft)",
@@ -1271,37 +1243,33 @@ def rs12_sira_avedhya():
 
 # ---------------------------------------------------------------- रचना शारीर 13 (visual pass)
 def rs13_dhamani_karma():
-    """24 धमनी in three directions and what each group carries (सु. शा. ९/४-९, note.rs.13 §5-6)."""
-    s = Svg(900, 700, "धमनी — २४ का विभाजन और कर्म",
-            "Ten upward to the heart and thirty branches, ten downward through the pitta seat, four across to the hair follicles.")
-    s.header("धमनी — २४ का विभाजन और कर्म", "सु. शा. ९/३–९, सभी नाभि-प्रभवा, हृदय पर ऊर्ध्वगा ३०")
-    s.add('<g transform="translate(50.0,70.0) scale(1)">')
-    groups = [("ऊर्ध्वगा", "१० से ३०", "इन्द्रिय-विषय, श्वास, जृम्भा, क्षुत्, हास्य, वाक्, रोदन", "blue"),
-              ("अधोगा", "१०", "वात, मूत्र, पुरीष, शुक्र, आर्तव; पित्ताशय में रस-विवेचन", "saffron"),
-              ("तिर्यग्गा", "४", "रोमकूपों में: स्वेद बाहर, लेप अंदर, स्पर्श-ज्ञान", "teal")]
-    top, row = 132, 104
-    for i, (name, num, karma, col) in enumerate(groups):
-        c = P[col]
-        y = top + i * row
-        s.rect(40, y, 200, row - 22, fill=c[1], stroke=c[0], sw=2, rx=12)
-        s.text(140, y + 34, name, 26, c[2], bold=True, anchor="middle")
-        s.text(140, y + 62, num, 20, INK, anchor="middle")
-        s.rect(252, y, 508, row - 22, fill="#fff", stroke=c[0], sw=2, rx=12)
-        words, line, out = karma.split(" "), "", []
-        for w in words:
-            if len(line) + len(w) > 44:
-                out.append(line); line = w
-            else:
-                line = (line + " " + w).strip()
-        out.append(line)
-        for j, ln in enumerate(out[:2]):
-            s.text(272, y + 34 + j * 24, ln, 18, INK, maxw=470)
-    s.text(400, 480, "चरक: २०० धमनी (च. शा. ७/१४), हृदय से १० महामूल (च. सू. ३०/३) — संख्या और मूल अलग-अलग आचार्यों के", 17, MUTED, anchor="middle", maxw=740)
+    """The 24 dhamani from the nabhi in three directions (सु. शा. ९/४-५), note.rs.13 §5-6."""
+    s = Svg(1800, 1400, "धमनी — चौबीस, तीन दिशाएँ",
+            "From the nabhi: ten dhamani go up to the heart, ten go down to the pitta seat, four run across to the hair follicles.",
+            design=(900, 700))
+    s.header("धमनी — चौबीस, नाभि से तीन दिशाएँ", "सु. शा. ९/४–५")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    teal, red = P["teal"], P["red"]
+    cx, cy = 450, 380
+    for i in range(10):
+        t = (i - 4.5) / 4.5
+        s.line(cx + t * 20, cy - 26, cx + t * 84, 200, teal[0], 2.6)
+        s.line(cx + t * 20, cy + 26, cx + t * 84, 545, teal[0], 2.6)
+    for dy in (-11, 11):
+        s.line(cx - 26, cy + dy, 214, cy + dy, teal[0], 2.6)
+        s.line(cx + 26, cy + dy, 686, cy + dy, teal[0], 2.6)
+    s.circle(cx, cy, 28, fill="#ffffff", stroke=teal[0], sw=3)
+    s.text(cx, cy + 8, "नाभि", 18, teal[2], bold=True, anchor="middle")
+    s.text(450, 168, "हृदय — ३०", 22, teal[2], bold=True, anchor="middle")
+    s.text(450, 588, "पित्ताशय — ३०", 22, red[2], bold=True, anchor="middle")
+    s.text(348, 206, "१०", 20, teal[2], bold=True, anchor="end")
+    s.text(348, 512, "१०", 20, teal[2], bold=True, anchor="end")
+    s.text(196, 340, "तिर्यग्गा — ४", 20, teal[2], bold=True, anchor="end")
+    s.text(196, 428, "रोमकूप-मुख", 18, MUTED, anchor="end")
     s.add("</g>")
     return s
 
 
-# ---------------------------------------------------------------- रचना शारीर 14 (visual pass)
 def rs14_srotas_mula():
     """चरक's thirteen स्रोतस् with their मूल, in three bands (च. वि. ५/८, note.rs.14 §5)."""
     s = Svg(900, 700, "स्रोतस् और उनके मूल",
