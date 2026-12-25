@@ -1,0 +1,149 @@
+{
+ "name": "ks-20-muscle-plate",
+ "canvas": [
+  900,
+  950
+ ],
+ "title": "पेशी — आकार और कोशिका",
+ "sub": "कंकाल पेशी के छह आकार · हृदय पेशी की शाखित कोशिकाएँ",
+ "bases": [
+  {
+   "file": "../../../assets/figures/ks20/muscle/Muscle_1.png",
+   "x": 45.3,
+   "y": 168,
+   "w": 126,
+   "h": 300
+  },
+  {
+   "file": "../../../assets/figures/ks20/muscle/Muscle_2.png",
+   "x": 182.0,
+   "y": 168,
+   "w": 126,
+   "h": 300
+  },
+  {
+   "file": "../../../assets/figures/ks20/muscle/Muscle_3.png",
+   "x": 318.7,
+   "y": 168,
+   "w": 126,
+   "h": 300
+  },
+  {
+   "file": "../../../assets/figures/ks20/muscle/Muscle_4.png",
+   "x": 455.3,
+   "y": 168,
+   "w": 126,
+   "h": 300
+  },
+  {
+   "file": "../../../assets/figures/ks20/muscle/Muscle_5.png",
+   "x": 592.0,
+   "y": 168,
+   "w": 126,
+   "h": 300
+  },
+  {
+   "file": "../../../assets/figures/ks20/muscle/Muscle_6.png",
+   "x": 728.7,
+   "y": 168,
+   "w": 126,
+   "h": 300
+  },
+  {
+   "file": "../../../assets/figures/ks20/muscle/cellules_coeur.png",
+   "x": 40,
+   "y": 580,
+   "w": 620,
+   "h": 294
+  }
+ ],
+ "labels": [
+  {
+   "t": "fusiform",
+   "x": 108.3,
+   "y": 494,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "strapped",
+   "x": 245.0,
+   "y": 494,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "convergent",
+   "x": 381.7,
+   "y": 494,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "two-headed",
+   "x": 518.3,
+   "y": 494,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "bipennate",
+   "x": 655.0,
+   "y": 494,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "unipennate",
+   "x": 791.7,
+   "y": 494,
+   "anchor": "middle",
+   "colour": "teal",
+   "size": 16
+  },
+  {
+   "t": "कंकाल पेशी — छह आकार",
+   "x": 40,
+   "y": 150,
+   "colour": "slate",
+   "size": 15
+  },
+  {
+   "t": "हृदय पेशी — शाखित कोशिकाएँ",
+   "x": 40,
+   "y": 554,
+   "colour": "slate",
+   "size": 15
+  },
+  {
+   "t": "intercalated disc",
+   "x": 680,
+   "y": 700,
+   "anchor": "start",
+   "colour": "purple",
+   "size": 17,
+   "to": [
+    565,
+    686
+   ]
+  },
+  {
+   "t": "केन्द्रक",
+   "x": 330,
+   "y": 906,
+   "anchor": "middle",
+   "colour": "brown",
+   "size": 18,
+   "to": [
+    223,
+    746
+   ]
+  }
+ ],
+ "shapes": []
+}
