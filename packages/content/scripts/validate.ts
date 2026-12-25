@@ -398,6 +398,44 @@ for (const e of registry.entries) {
   }
 }
 
+// Internal QA markers ("draft", "faculty check", TODO …) are authoring state, not content.
+// A reader sees them as if they were part of the teaching, so they fail the gate like any
+// other content defect instead of waiting for someone to notice on a page.
+const QA_MARKER_RE = /\b(draft|faculty[- ]check|todo|fixme|tbd|placeholder|lorem ipsum|xxx)\b/i;
+const scanMarkers = (where: string, text: string) => {
+  for (const m of text.matchAll(new RegExp(QA_MARKER_RE.source, "gi"))) {
+    err(`${where}: internal QA marker "${m[0]}" in shipped text`);
+  }
+};
+for (const e of registry.entries) {
+  if (!existsSync(join(dataDir, e.path))) continue;
+  const doc = read(e.path) as { body_md?: string; exam_md?: string; explanation_hi?: string; answer_points?: string[] };
+  const text = [doc.body_md ?? "", doc.exam_md ?? "", doc.explanation_hi ?? "", ...(doc.answer_points ?? [])].join("\n");
+  scanMarkers(e.content_id, text);
+}
+// Registry titles are page titles; an authoring marker there is as visible as one in a note body.
+for (const e of registry.entries) {
+  const t = e as unknown as { content_id: string; title_hi?: string; title?: string; summary_hi?: string };
+  scanMarkers(`${t.content_id} (title)`, [t.title_hi ?? "", t.title ?? "", t.summary_hi ?? ""].join("\n"));
+}
+// A label cut off mid-string ("(Theories of tissue" with no closing bracket) is a truncated
+// string in the SVG source, which renders as a broken label inside a perfectly good box.
+const svgDir = join(webPublic, "notes", "img");
+if (existsSync(svgDir)) {
+  for (const f of walk(svgDir).filter((x) => x.endsWith(".svg"))) {
+    const svg = readFileSync(f, "utf8");
+    const rel = f.slice(f.indexOf("notes/img"));
+    for (const m of svg.matchAll(/<text[^>]*>([\s\S]*?)<\/text>/g)) {
+      const label = (m[1] ?? "").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").trim();
+      if (!label) continue;
+      scanMarkers(`${rel}: "${label.slice(0, 40)}"`, label);
+      const opens = (label.match(/\(/g) ?? []).length;
+      const closes = (label.match(/\)/g) ?? []).length;
+      if (opens !== closes) err(`${rel}: truncated label "${label}" — unbalanced parentheses`);
+    }
+  }
+}
+
 for (const w of warnings) console.warn(`warning: ${w}`);
 if (errors.length) {
   for (const e of errors.slice(0, 100)) console.error(`error: ${e}`);
