@@ -204,7 +204,7 @@ AaptaKosha editorial, AI-drafted; applied by `scripts/fixes/2026-12-rb-notes-13-
 ## AyUG-SA2 study notes `note.sa2.vi01`–`note.sa2.vi08` (Charaka Vimanasthana 1–8) + MCQ set `sa2.charaka-vimana.set-1` (8 Dec 2026)
 
 AaptaKosha editorial, AI-drafted; same script `scripts/fixes/2026-12-sa2-nidana-vimana-notes.py`. Every quoted line is asserted against the saved witness `scripts/fixes/sources/charaka.vimana.0N.carakasamhitaonline.json` (fetched 8 Dec 2026; verse numbers are the site's). Linked from y2 AyUG-SA2 units 27–34 (Cha.Vi.01–08). Please check:
-- **Garbled source text, deliberately not quoted**: च. वि. २/१३ (आमप्रदोष चिकित्सा — clauses out of order on the site) and च. वि. ३/१२–१४ (verse १२ truncated to `कालान्तेषु यदा नराः`, १३–१४ run together). Both are taught as paraphrase only (vi02 §4.5, vi03 §4.3); please compare with a printed edition before quoting. च. वि. ३/२० also has dropped syllables on the site (`देवो र्षति`, `तिर्व्यापद्यते`, `लिलान्युपशुष्यन्ति`) — only its clean first sentence is quoted.
+- **Garbled source text, deliberately not quoted**: च. वि. २/१३ (आमप्रदोष चिकित्सा — clauses out of order on the site) and च. वि. ३/१२–१४ (verse १२ truncated to `कालान्तेषु यदा नराः`, १३–१४ run together). Both are taught as paraphrase only (vi02 section 4.5, vi03 section 4.3); please compare with a printed edition before quoting. च. वि. ३/२० also has dropped syllables on the site (`देवो र्षति`, `तिर्व्यापद्यते`, `लिलान्युपशुष्यन्ति`) — only its clean first sentence is quoted.
 - **Spacing restored** throughout च. वि. ८ (the site prints most of the chapter with no spaces). Word splits are ours.
 - Witness typos left out of quotes: च. वि. १/६ `एनच्छ्मयन्ति` (only the first clause is quoted, rest given as a table); च. वि. ३/१८ `त्येतद्भेषजं`.
 - Taught as outline, not quoted: मात्रावत् आहार signs (वि. २/६), signs of vitiated वायु-जल-देश-काल (वि. ३/७), axle simile (वि. ३/३८), क्रिमि tables (वि. ७/१०–१३, names as on the site), क्रिमि treatment sequence (वि. ७/१६–२६), शास्त्र/आचार्य/शिष्य qualities and the 44 वादमार्ग पद list (वि. ८/३–२७), दशविध आतुर परीक्षा table (वि. ८/९५–१२२).
@@ -826,7 +826,7 @@ replaces the short older note. NCISM Topic 5 (15 marks).
 
 ## Sanskrit Chapters 1, 2 and 4 — worked examples added (12 Dec 2026)
 
-`note.sanskrit.01-varnamala-uccharana` §10.1 and `note.sanskrit.02-samjna-avyaya` §10.1 (same content_ids). Ayurveda words/phrases are
+`note.sanskrit.01-varnamala-uccharana` section 10.1 and `note.sanskrit.02-samjna-avyaya` section 10.1 (same content_ids). Ayurveda words/phrases are
 quoted from च. सू. १/४१, १/४४, २४/२३, २८/४१, च. वि. ८/७०, अ. हृ. सू. १/४, १/२०, सु. सू. १५/४१ (saved copies). **Please check (editorial,
 AI-drafted):** letter-by-letter स्थान and प्रयत्न tables (e.g. ष ईषद्विवृत, महाप्राण), प्रत्याहार answers, संयोग and गुण–वृद्धि derivations
 (वैद्य, पैत्तिक, भौतिक, दैहिक, कार्य), the पद analysis of च. सू. १/४१, the अव्यय-in-context table and the five SAQ sentences
@@ -869,12 +869,12 @@ Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Ex
 
 ## `note.sanskrit.04-dhaturupa` — Sanskrit, Chapter 9: धातुरूप-प्रकरणम् (updated 13 Dec 2026)
 
-Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id; title changed to the chapter title). NCISM Topic 9 (10 marks; 9.1 Must know, 9.2 Nice to know — not examined). Departure (CONTENT_RULES §0): one compact five-लकार table per root; no infographic.
+Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Expert review pending. Rewritten in place (same content_id; title changed to the chapter title). NCISM Topic 9 (10 marks; 9.1 Must know, 9.2 Nice to know — not examined). Departure (CONTENT_RULES section 0): one compact five-लकार table per root; no infographic.
 
 - **Quoted (72 boxes; 33 important, 39 unimportant)**, every line checked with `check_all.py`: 61 सूत्र boxes (26 important, 35 unimportant) and 11 verse boxes (7 important, 4 unimportant) from ल. सि. कौ. भ्वादि- … चुरादिप्रकरणम् (new saved copies `sanskrit.lsk.18-bhvadi` … `27-curadi`); verses च. सू. १/१–४, अ. हृ. सू. १/१, १/४–५, ४/२१–२४, ७/१४–१५, ८/१, ९/१, सु. सू. १५/४०–४१.
 - **Witness slips in the saved कौमुदी:** सत्यापपाश… चुरादिभ्यो णिच् printed as पा. २/१/२५ (correct ३/१/२५); तनादिकृञ्भ्य उः (ल. सि. कौ. ६७६) printed as ६/१/७९ (correct ३/१/७९). सु. सू. १५/४० in the saved Wikisource text reads स्विस्थस्य (for स्वस्थस्य) — quoted unchanged, flagged in the note.
 - **Syllabus readings (NCISM PDF Devanagari is garbled):** read as जि जये, जीव्, त्यज्, अद् भक्षणे, हन् हिंसागत्योः, वा गतिगन्धनयोः, जुहोत्यादि, दिवु क्रीडादौ, जॄ, क्षिप्, भुज्, ताड्, जनी, म्रियते (मृङ्), क्षाल्, भक्ष्. **Doubtful:** स्वादि "िु" read as **श्रु** (the कौमुदी teaches श्रु in भ्वादि with श्नु-type forms); आत्मनेपद चुरादि "र्ोष्" read as **घुष् (घोषयते)**. Please confirm both.
-- **Please check (editorial, AI-drafted):** all 85 conjugation tables (5 लकार each; thematic roots generated from three stems with a ण-त्व routine, athematic लट्/लङ्/लोट् hand-written, लृट् and विधिलिङ् generated) — especially the alternatives for श्वस्/स्वप् (लङ्), हा, पॄ, रुध् (रुन्द्धः/रुन्धः), भुज्, नश्/स्निह्/कृष्/स्पृश्/कृत् (लृट्), त्रस् (श्यन् optional), मृ (लृट् परस्मैपद), विद् लाभे, and the चुरादि आत्मनेपद forms; the 9.2 tables of भू and लभ् and the one-root-per-गण table; every पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, हिन्दी अनुवाद; the solved SAQ, the identify table, the वाच्य conversions and the 12 editorial sentences in §8.11.
+- **Please check (editorial, AI-drafted):** all 85 conjugation tables (5 लकार each; thematic roots generated from three stems with a ण-त्व routine, athematic लट्/लङ्/लोट् hand-written, लृट् and विधिलिङ् generated) — especially the alternatives for श्वस्/स्वप् (लङ्), हा, पॄ, रुध् (रुन्द्धः/रुन्धः), भुज्, नश्/स्निह्/कृष्/स्पृश्/कृत् (लृट्), त्रस् (श्यन् optional), मृ (लृट् परस्मैपद), विद् लाभे, and the चुरादि आत्मनेपद forms; the 9.2 tables of भू and लभ् and the one-root-per-गण table; every पदच्छेद, अन्वय, शब्दार्थ, भावार्थ, हिन्दी अनुवाद; the solved SAQ, the identify table, the वाच्य conversions and the 12 editorial sentences in section 8.11.
 - **Coming soon:** Hindi टीका for the 35 unimportant सूत्र boxes and the 4 unimportant verse boxes; full टीका for 9.2. Saving ल. सि. कौ. आत्मनेपद-/परस्मैपद-/लकारार्थप्रक्रिया failed (Wikisource rate limit) — not needed for the boxes used.
 - No PYQ data. **Glossary:** 12 terms added.
 

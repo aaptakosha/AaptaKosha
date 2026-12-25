@@ -659,7 +659,7 @@ html.locale-pending body { visibility: hidden; animation: locale-reveal 0s linea
 }
 html.auth-hint .landing { visibility: hidden; animation: locale-reveal 0s linear 3s forwards; }
 
-/* Important-shloka study layers (content rules §5) */
+/* Important-shloka study layers (content rules section 5) */
 .study-layers summary { cursor: pointer; }
 .shabdartha { display: flex; flex-wrap: wrap; gap: .35rem .9rem; margin: .4rem 0 0; }
 .shabdartha > div { display: inline-flex; gap: .3rem; }

@@ -128,7 +128,7 @@ MEANING_EN = {
     "55": "Also avoid sun, fire, riding and swimming after eating; eat when stools and urine have passed, mind is clear, belching clean, hunger present, vata moving and body light.",
 }
 
-# Important shlokas (content rules §5). pc=पदच्छेद, an=अन्वय, sh=शब्दार्थ, bh=भावार्थ, clin=🩺, exam=परीक्षा-संकेत
+# Important shlokas (content rules section 5). pc=पदच्छेद, an=अन्वय, sh=शब्दार्थ, bh=भावार्थ, clin=🩺, exam=परीक्षा-संकेत
 IMPORTANT = {
     "1": dict(
         pc="मात्राशी सर्वकालं स्यात् मात्रा हि अग्नेः प्रवर्तिका । मात्रां द्रव्याणि अपेक्षन्ते गुरूणि अपि लघूनि अपि",

@@ -1750,7 +1750,7 @@ NOTES.append(dict(
 Primary health care (PHC) is essential health care made universally accessible to individuals and families in the community, through their full participation, at a cost the community and country can afford — Declaration of Alma-Ata, 1978 ("Health for All by 2000"), reaffirmed at Astana, 2018.
 Its four principles: equitable distribution, community participation, intersectoral coordination and appropriate technology (some texts add focus on prevention).
 Its eight essential elements (mnemonic ELEMENTS): Education about health problems, Locally endemic disease control, Expanded immunisation, Maternal and child health incl. family planning, Essential drugs, Nutrition and food supply, Treatment of common diseases and injuries, Safe water and sanitation.
-India delivers PHC through a three-tier rural system — Sub-centre (now Ayushman Arogya Mandir / Health and Wellness Centre), Primary Health Centre, Community Health Centre — with ASHA and anganwadi workers at village level (population norms in §4.5; verify current IPHS).
+India delivers PHC through a three-tier rural system — Sub-centre (now Ayushman Arogya Mandir / Health and Wellness Centre), Primary Health Centre, Community Health Centre — with ASHA and anganwadi workers at village level (population norms in section 4.5; verify current IPHS).
 चरक's चतुष्पाद — physician, medicine, attendant and patient, each with their qualities — is the classical frame for a health-care team.""",
     objectives=[
         "Define primary health care as in the Alma-Ata declaration.",
@@ -1846,7 +1846,7 @@ NOTES.append(dict(
 Mother and child health (MCH) care aims to reduce maternal, perinatal, infant and child mortality and morbidity, promote reproductive health and the healthy growth and development of children — because mothers and children are a large, vulnerable, priority group.
 Its three phases for the mother: antenatal care (at least 4 visits — WHO now advises 8 contacts — verify), intranatal care (institutional, clean, skilled birth attendance) and postnatal care (check-ups within 48 hours and up to 6 weeks).
 Child care covers newborn care (warmth, early and exclusive breastfeeding, cord care, Vitamin K), growth monitoring, immunisation, nutrition (complementary feeding from 6 months), and management of diarrhoea and pneumonia.
-India's Universal Immunisation Programme (UIP, 1985) gives free vaccines against about 12 diseases — the schedule in §4.6 is the most-asked table in this paper (verify any recent additions).
+India's Universal Immunisation Programme (UIP, 1985) gives free vaccines against about 12 diseases — the schedule in section 4.6 is the most-asked table in this paper (verify any recent additions).
 सुश्रुत's कौमारभृत्य (paediatrics) — care of the child, purification of breast-milk defects, and treatment of diseases from bad milk and ग्रह — shows MCH as a classical specialty.""",
     objectives=[
         "State the objectives of MCH and the indicators used to measure it.",
@@ -1878,7 +1878,7 @@ Reduce maternal mortality (**MMR** — maternal deaths per 1,00,000 live births)
 - **At each visit:** weight, BP, pallor, oedema, fundal height, foetal heart; urine for albumin and sugar; Hb.
 - **Investigations:** Hb, blood group and Rh, urine, blood sugar, VDRL/syphilis, HIV, HBsAg, ultrasound.
 - **Supplements:** iron-folic acid (**1 tablet of 60 mg elemental iron + 500 µg folic acid daily for 180 days in pregnancy and 180 days postpartum** under Anaemia Mukt Bharat — verify), calcium, deworming after the first trimester.
-- **Td** immunisation (§4.6).
+- **Td** immunisation (section 4.6).
 - **High-risk identification:** age < 18 or > 35, height < 145 cm, previous caesarean/stillbirth, severe anaemia, hypertension, diabetes, twins, malpresentation, Rh-negative.
 - **Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)** — free ANC by a specialist on the 9th of every month.
 
@@ -2562,7 +2562,7 @@ Its signature targets include public health spending of 2.5% of GDP by 2025, lif
 - Led to NRHM (2005).
 
 ### 4.4 NHP 2017 — the current policy
-**Goal** (§ glance) — UHC with a preventive and promotive orientation.
+**Goal** (section 1, At a glance) — UHC with a preventive and promotive orientation.
 
 **Key principles** — professionalism, integrity and ethics; equity; affordability; universality; patient-centred and quality care; accountability; inclusive partnerships; **pluralism**; decentralisation; dynamism and adaptiveness.
 

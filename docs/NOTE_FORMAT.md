@@ -40,7 +40,7 @@ Reference notes in this format: `note.kriya-sharir.02-tridosha` (Chapter 3, त�
 - The box title is the reference (Devanagari, e.g. `अ. हृ. सू. १२/१०–१४`, `च. सू. १२/११`, `सु. सू. २१/५`). Add ` · Important` for important shlokas.
 - Verse lines come first and are shown in the verse style. Lines that start with a **bold** or *italic* label, or with `(`, are glosses
   and use body text (`isShlokaGlossLine`).
-- Verse text is copied from a saved source (see CONTENT_RULES §3); only spacing may change. An extract marked `…` must be checked against
+- Verse text is copied from a saved source (see CONTENT_RULES section 3); only spacing may change. An extract marked `…` must be checked against
   the source like a full line, or dropped.
 
 | Box | Use |
@@ -72,7 +72,7 @@ Reference notes in this format: `note.kriya-sharir.02-tridosha` (Chapter 3, त�
 
 ## 2. Section order
 
-From CONTENT_RULES §2, written as `## ` sections (numbered), each ending with ` · Must know` or ` · Good to know`:
+From CONTENT_RULES section 2, written as `## ` sections (numbered), each ending with ` · Must know` or ` · Good to know`:
 
 1. `# ` Title — subject, chapter number, topic (e.g. `# क्रियाशारीर — Chapter 5: पित्त दोष`), then the NCISM scope quote, the
    "AaptaKosha editorial … Expert review pending" line, the exam-pattern line and the PYQ line (if any).

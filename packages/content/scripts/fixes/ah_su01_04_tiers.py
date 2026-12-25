@@ -1,4 +1,4 @@
-"""Importance tiers for अष्टाङ्गहृदय सूत्रस्थान १–४ (content rules §5) — AaptaKosha editorial, AI-drafted Dec 2026.
+"""Importance tiers for अष्टाङ्गहृदय सूत्रस्थान १–४ (content rules section 5) — AaptaKosha editorial, AI-drafted Dec 2026.
 
 IMPORTANT[chapter][label] = full layers for important shlokas (judged by NCISM syllabus weight and how
 often the verse is asked in university / AIAPGET papers — an editorial judgement, see content-review.md).
