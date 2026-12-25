@@ -80,15 +80,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "समवायः"
+          "text_hi": "समवायः — नित्य सम्बन्ध"
         },
         {
           "option_id": "c",
-          "text_hi": "कर्म"
+          "text_hi": "कर्म — क्रिया और चेष्टा"
         },
         {
           "option_id": "d",
-          "text_hi": "विशेषः"
+          "text_hi": "विशेषः — ह्रास का कारण"
         }
       ],
       "correct_option_ids": [
@@ -106,11 +106,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सुषिर"
+          "text_hi": "सुषिर — छिद्र और अवकाश"
         },
         {
           "option_id": "b",
-          "text_hi": "क्लेद"
+          "text_hi": "क्लेद — नमी और आर्द्रता"
         },
         {
           "option_id": "c",
@@ -118,7 +118,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "प्राण"
+          "text_hi": "प्राण — श्वास और गति"
         }
       ],
       "correct_option_ids": [
@@ -166,15 +166,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रसायन"
+          "text_hi": "रसायन — धातु-पुष्टि का उपाय"
         },
         {
           "option_id": "b",
-          "text_hi": "मोक्ष"
+          "text_hi": "मोक्ष — आत्यन्तिक दुःख-निवृत्ति"
         },
         {
           "option_id": "c",
-          "text_hi": "दोष-वृद्धि"
+          "text_hi": "दोष-वृद्धि — रोग का कारण"
         },
         {
           "option_id": "d",
@@ -200,11 +200,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "च. सू. १/२४"
+          "text_hi": "च. सू. १/२४ — त्रिसूत्र वाला अध्याय"
         },
         {
           "option_id": "c",
-          "text_hi": "throughout the subject"
+          "text_hi": "च. सू. १/५३"
         },
         {
           "option_id": "d",
@@ -245,66 +245,6 @@
         "c"
       ],
       "explanation_hi": "वायु का Physiological expression (editorial summary): all movement, respiration, impulse; touch (note section 5).",
-      "refs": [
-        "note.kriya-sharir.10-ayurveda-mool-siddhanta"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.ayurveda-mool-siddhanta.set-1.q09",
-      "prompt_hi": "सिद्धान्त — Where it is used क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "च. सू. १/५३"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "throughout the subject"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "च. सू. १/२४"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "च. सू. १/४६"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "explanation_hi": "सिद्धान्त का Where it is used: throughout the subject (note section 3).",
-      "refs": [
-        "note.kriya-sharir.10-ayurveda-mool-siddhanta"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.ayurveda-mool-siddhanta.set-1.q10",
-      "prompt_hi": "आकाश — Physiological expression (editorial summary) क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "throughout the subject"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "all movement, respiration, impulse; touch"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "fluids, cohesion, lubrication; taste"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "spaces, channels (स्रोतस्), hollows; hearing"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "आकाश का Physiological expression (editorial summary): spaces, channels (स्रोतस्), hollows; hearing (note section 5).",
       "refs": [
         "note.kriya-sharir.10-ayurveda-mool-siddhanta"
       ],
@@ -376,7 +316,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "throughout the subject"
+          "text_hi": "च. सू. १/५९"
         },
         {
           "option_id": "b",
@@ -401,36 +341,6 @@
       "points": 1
     },
     {
-      "question_id": "ks.ayurveda-mool-siddhanta.set-1.q14",
-      "prompt_hi": "अग्नि (तेज) — Physiological expression (editorial summary) क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "all movement, respiration, impulse; touch"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "रूप, उष्ण, तीक्ष्ण"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "solid structure, bulk, stability; smell"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "digestion, metabolism, heat, colour, vision"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "अग्नि (तेज) का Physiological expression (editorial summary): digestion, metabolism, heat, colour, vision (note section 5).",
-      "refs": [
-        "note.kriya-sharir.10-ayurveda-mool-siddhanta"
-      ],
-      "points": 1
-    },
-    {
       "question_id": "ks.ayurveda-mool-siddhanta.set-1.q15",
       "prompt_hi": "विशेष — Where it is used क्या है?",
       "options": [
@@ -440,11 +350,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "throughout the subject"
+          "text_hi": "च. सू. १/४६"
         },
         {
           "option_id": "c",
-          "text_hi": "च. सू. १/४६"
+          "text_hi": "च. सू. १/४६ — त्रिदण्ड वाला"
         },
         {
           "option_id": "d",
@@ -590,7 +500,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "spaces, channels (स्रोतस्), hollows; hearing"
+          "text_hi": "गन्ध, गुरु, स्थिर, कठिन"
         },
         {
           "option_id": "c",
@@ -598,7 +508,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "established principle"
+          "text_hi": "स्पर्श, चल, रूक्ष, लघु"
         }
       ],
       "correct_option_ids": [
@@ -628,7 +538,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "throughout the subject"
+          "text_hi": "च. सू. १/५३"
         }
       ],
       "correct_option_ids": [
@@ -646,11 +556,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "fluids, cohesion, lubrication; taste"
+          "text_hi": "गन्ध, गुरु, स्थिर, कठिन"
         },
         {
           "option_id": "b",
-          "text_hi": "established principle"
+          "text_hi": "शब्द, सूक्ष्म, विशद"
         },
         {
           "option_id": "c",
@@ -706,11 +616,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पृथ्वी — गन्ध, गुरु, स्थिर, कठिन"
+          "text_hi": "पृथ्वी (भूमि) — गन्ध, गुरु, स्थिर, कठिन"
         },
         {
           "option_id": "b",
-          "text_hi": "आकाश — शब्द, सूक्ष्म, विशद"
+          "text_hi": "आकाश (व्योम) — शब्द, सूक्ष्म, विशद"
         },
         {
           "option_id": "c",
@@ -718,7 +628,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "जल — रस, स्निग्ध, शीत, द्रव"
+          "text_hi": "जल (अप्) — रस, स्निग्ध, शीत, द्रव"
         }
       ],
       "correct_option_ids": [

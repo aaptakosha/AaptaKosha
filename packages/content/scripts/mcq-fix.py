@@ -3,7 +3,11 @@
 
 Reads a patch JSON of the shape
   {"set": "ks.manas.set-1.json",
-   "edits": {"<question_id>": {"<option_id>": "<new text_hi>", ...}, ...}}
+   "edits": {"<question_id>": {"<option_id>": "<new text_hi>", ...}, ...},
+   "remove": ["<question_id>", ...]}
+
+"remove" is for items the audit cannot clean without changing the key or the question;
+each removal is printed with the prompt so the report can name it.
 
 Guards, checked before anything is written:
   * the set file exists and parses;
@@ -58,8 +62,19 @@ def main(path):
             hit[0]["text_hi"] = text.strip()
             touched.append((qid, oid))
 
+    removed = []
+    for qid in patch.get("remove", []):
+        if qid not in by:
+            sys.exit("missing question to remove %s" % qid)
+        removed.append((qid, by[qid]["prompt_hi"]))
+    if removed:
+        doc["questions"] = [q for q in doc["questions"] if q["question_id"] not in {r[0] for r in removed}]
+
     after = snapshot(doc)
-    if before != after:
+    if len(after["q"]) != len(before["q"]) - len(removed):
+        sys.exit("guard tripped: question count does not match removals")
+    keep_before = [x for x in before["q"] if x[0] not in {r[0] for r in removed}]
+    if keep_before != after["q"]:
         sys.exit("guard tripped: structure changed while editing")
     json.dump(doc, open(target, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
@@ -71,6 +86,8 @@ def main(path):
     print("  " + line("before", a0))
     print("  " + line("after ", a1))
     print("  options edited: %d" % len(touched))
+    for qid, prompt in removed:
+        print("  removed %s | %s" % (qid, prompt[:90]))
     for name in ("longest", "gloss", "cue"):
         left = [q for q in a1[name]]
         if left:
