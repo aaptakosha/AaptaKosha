@@ -1134,30 +1134,28 @@ def rs10_pramana_measures():
 
 def rs10_pramana_flow():
     """प्रमाण-परीक्षा का क्रम: measure to prognosis (note.rs.10 §11; सु. सू. ३५/१२, १४-१५)."""
-    s = Svg(900, 700, "प्रमाण-परीक्षा का क्रम",
-            "Five steps from taking the measure with one's own finger to the prognosis of आयु and बल.")
+    s = Svg(1800, 1400, "प्रमाण-परीक्षा का क्रम",
+            "Five steps from taking the measure with one's own finger to the prognosis of आयु and बल.",
+            design=(900, 700))
     s.header("प्रमाण-परीक्षा का क्रम", "माप से निष्कर्ष तक — सु. सू. ३५/१२, १४–१५; च. वि. ८/११७")
-    s.add('<g transform="translate(50.0,165.0) scale(1)">')
+    s.add('<g transform="translate(50.0,110.0) scale(1)">')
     steps = [("१", "इकाई तय", "अपनी अङ्गुलि,\nअपनी अञ्जलि", "teal"),
              ("२", "चार माप", "उत्सेध / विस्तार\nआयाम / परिणाह", "blue"),
              ("३", "तुलना", "आयाम = विस्तार\n(चरक)", "purple"),
              ("४", "श्रेणी", "युक्त / मध्यम\nहीन / अधिक", "saffron"),
              ("५", "फल", "आयु / बल / ओज\nवित्त", "green")]
-    w, gap = 128, 20
-    x0 = 40
+    xs = [90 + i * 160 for i in range(5)]
+    s.line(60, 150, 760, 150, LINE, 4)
     for i, (num, head, sub, col) in enumerate(steps):
         cc = P[col]
-        x = x0 + i * (w + gap)
-        s.rect(x, 132, w, 132, fill=cc[1], stroke=cc[0], sw=2, rx=14)
-        s.circle(x + w / 2, 160, 17, fill=cc[0])
-        s.text(x + w / 2, 167, num, 19, "#fff", bold=True, anchor="middle")
-        s.text(x + w / 2, 206, head, 22, cc[2], bold=True, anchor="middle", maxw=w - 12)
+        x = xs[i]
+        s.circle(x, 150, 26, fill=cc[0])
+        s.text(x, 159, num, 22, "#fff", bold=True, anchor="middle")
+        s.text(x, 238, head, 26, cc[2], bold=True, anchor="middle", maxw=150)
         for j, line in enumerate(sub.split("\n")):
-            s.text(x + w / 2, 234 + j * 22, line, 17, INK, anchor="middle", maxw=w - 12)
-        if i < 4:
-            s.arrow_right(x + w + 4, x + w + gap - 4, 198, MUTED, 3)
-    s.rect(40, 284, 720, 30, fill="#fff", stroke=LINE, sw=2, rx=10)
-    s.text(400, 305, "नाप नहीं, श्रेणी उत्तर है — सुश्रुत का प्रयोजन आयु-ज्ञान है", 17, MUTED, anchor="middle", maxw=700)
+            s.text(x, 282 + j * 30, line, 15, INK, anchor="middle", maxw=152)
+    s.line(60, 430, 760, 430, LINE, 3)
+    s.text(400, 484, "नाप नहीं, श्रेणी उत्तर है — सुश्रुत का प्रयोजन आयु-ज्ञान है", 17, MUTED, anchor="middle", maxw=720)
     s.add("</g>")
     return s
 
@@ -1243,7 +1241,7 @@ def rs12_sira_avedhya():
         for j, line in enumerate(sub.split(", ")):
             s.text(x + w / 2, 276 + j * 20, line, 15, MUTED, anchor="middle", maxw=w - 16)
     s.rect(240, 340, 320, 62, fill=P["red"][1], stroke=P["red"][0], sw=3, rx=16)
-    s.text(400, 372, "१६ + ३२ + ५० = ९८", 30, P["red"][2], bold=True, anchor="middle")
+    s.text(400, 484, "१६ + ३२ + ५० = ९८", 30, P["red"][2], bold=True, anchor="middle")
     s.text(400, 394, "अवेध्य सिरा कुल", 16, MUTED, anchor="middle")
     s.text(400, 440, "ये लगभग सभी मर्म-क्षेत्र में पड़ती हैं — सिरावेध से पहले यही सूची देखी जाती है", 17, INK, anchor="middle", maxw=730)
     s.add("</g>")
