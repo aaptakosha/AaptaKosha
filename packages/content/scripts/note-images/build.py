@@ -999,24 +999,31 @@ def rs15_kala_seven():
 
 
 def rs16_panchapanchaka():
-    """Draft schematic (faculty check): panchapanchaka five rows (note.rs.16, च. सू. ८/८-१२)."""
-    s = Svg(900, 700, "पञ्चपञ्चक — पाँच पंक्तियाँ schematic (draft)",
-            "Five rows of five: indriya, dravya, adhisthana, artha, buddhi, from Charaka Sutrasthana 8.")
-    s.header("पञ्चपञ्चक — पाँच पंक्तियाँ", "चरक, च. सू. ८/८-१२")
-    s.add('<g transform="translate(50.0,0.0) scale(1)">')
-    rows = [("इन्द्रिय", "चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन", P["teal"]),
-            ("द्रव्य", "ख, वायु, ज्योतिः, आपः, भूः", P["saffron"]),
-            ("अधिष्ठान", "अक्षिणी, कर्णौ, नासिके, जिह्वा, त्वक्", P["purple"]),
-            ("अर्थ", "शब्द, स्पर्श, रूप, रस, गन्ध", P["blue"]),
-            ("बुद्धि", "चक्षुर्बुद्धि आदि — क्षणिक, निश्चयात्मक", P["green"])]
-    y = 145
-    for label, names, c in rows:
-        s.rect(40, y, 720, 84, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(62, y + 38, label, 25, c[2], bold=True, maxw=240)
-        s.text(62, y + 66, names, 20, INK, maxw=680)
-        y += 100
+    """The five pentads as a matrix, one column per faculty (च. सू. ८/८-१२, note.rs.16 §3)."""
+    s = Svg(1800, 1400, "पञ्चपञ्चक — पाँच पंक्तियाँ, पाँच स्तम्भ",
+            "Five sets of five; a column reads one faculty with its element, seat, object and knowledge.",
+            design=(900, 700))
+    s.header("पञ्चपञ्चक — पाँच पंक्तियाँ, पाँच स्तम्भ", "च. सू. ८/८–१२ · एक स्तम्भ पढ़ें, एक इन्द्रिय का पूरा परिचय")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    xs = [196, 326, 456, 586, 716]
+    rows = [("इन्द्रिय", ["चक्षु", "श्रोत्र", "घ्राण", "रसन", "स्पर्शन"]),
+            ("द्रव्य", ["ज्योतिः", "आकाश", "भूः", "आपः", "वायु"]),
+            ("अधिष्ठान", ["अक्षिणी", "कर्णौ", "नासिके", "जिह्वा", "त्वक्"]),
+            ("अर्थ", ["रूप", "शब्द", "गन्ध", "रस", "स्पर्श"]),
+            ("बुद्धि", ["चक्षुर्बुद्धि", "श्रोत्रबुद्धि", "घ्राणबुद्धि", "रसनबुद्धि", "स्पर्शबुद्धि"])]
+    for i in range(1, 5):
+        s.line(180 + i * 130 - 16, 168, 180 + i * 130 - 16, 528, LINE, 1.4)
+    y = 190
+    for head, cells in rows:
+        s.text(44, y + 30, head, 21, MUTED, bold=True, maxw=140)
+        for x, cell in zip(xs, cells):
+            s.text(x, y + 30, cell, 19, INK, maxw=120)
+        s.line(40, y + 44, 840, y + 44, LINE, 1.8)
+        y += 76
+    s.text(44, y + 40, "पाँच पंक्तियाँ × पाँच स्तम्भ = पच्चीस पद", 18, MUTED, maxw=760)
     s.add("</g>")
     return s
+
 
 
 def rs18_marma_107():
