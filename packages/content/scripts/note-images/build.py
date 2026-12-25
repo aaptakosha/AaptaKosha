@@ -652,7 +652,7 @@ def sn01_pratyahara():
 
 # ---------------------------------------------------------------- रचना शारीर 01
 def rs01_shadanga():
-    """Draft schematic (faculty check): षडङ्ग 4+1+1 boxes, सुश्रुत/चरक terms (note.rs.01 §6)."""
+    """Draft schematic (faculty check): षडङ्ग 4+1+1 boxes, सुश्रुत/चरक terms (note.rs.01 section 6)."""
     s = Svg(800, 700, "षडङ्ग शरीर — 4 + 1 + 1 (draft schematic)",
             "Schematic boxes: head-with-neck, trunk, two arms and two legs; Sushruta and Charaka terms.")
     s.header("षडङ्ग शरीर — 4 + 1 + 1", "four limbs · one trunk · one head (schematic boxes, not anatomy)")
@@ -685,7 +685,7 @@ def rs01_shadanga():
 
 
 def rs01_shava_samshodhana_flow():
-    """Draft schematic (faculty check): सुश्रुत's five शव-संशोधन steps (note.rs.01 §9, सु. शा. ५/४९)."""
+    """Draft schematic (faculty check): सुश्रुत's five शव-संशोधन steps (note.rs.01 section 9, सु. शा. ५/४९)."""
     steps = [
         ("चयन", "समस्तगात्र | अविषोपहत | अदीर्घव्याधि | अवर्षशत", "intact · not poisoned · no long disease · under 100"),
         ("आँत खाली करना", "निःसृष्टान्त्रपुरीष", "intestines emptied of faeces"),
@@ -904,7 +904,7 @@ def rs10_pramana_anjali():
 
 # ---------------------------------------------------------------- रचना शारीर 11-14 (Batch C schematics)
 def rs12_sira_700():
-    """The 700 by region, and the four वर्ण the सिरा take (सु. शा. ७/१८, ७/२०–२१; note.rs.12 §3, §6)."""
+    """The 700 by region, and the four वर्ण the सिरा take (सु. शा. ७/१८, ७/२०–२१; note.rs.12 section 3, section 6)."""
     s = Svg(1800, 1400, "सिरा — ७०० का वितरण और दोष-वार वर्ण",
             "Bar chart of the 700 vessels by region (400 shakha, 136 koshtha, 164 urdhvajatro), and the four colours with the dosha each belongs to.",
             design=(900, 700))
@@ -940,7 +940,7 @@ def rs12_sira_700():
 
 
 def rs14_srotas_13():
-    """Charaka's thirteen srotas in three teaching groups (च. वि. ५/७-८), note.rs.14 §5."""
+    """Charaka's thirteen srotas in three teaching groups (च. वि. ५/७-८), note.rs.14 section 5."""
     s = Svg(1800, 1400, "स्रोतस् — तेरह, तीन वर्गों में",
             "Thirteen channels: three of intake, seven of tissue, three of waste; Sushruta counts eleven pairs instead.",
             design=(900, 700))
@@ -969,7 +969,7 @@ def rs14_srotas_13():
 
 # ---------------------------------------------------------------- रचना शारीर 15-18 (Batch D schematics)
 def rs15_kala_seven():
-    """Six kala with a seat, the seventh spanning the body (सु. शा. ४/५-२१, note.rs.15 §5)."""
+    """Six kala with a seat, the seventh spanning the body (सु. शा. ४/५-२१, note.rs.15 section 5)."""
     s = Svg(1800, 1400, "सप्त कला — छह स्थान-वार, सातवीं सर्वशरीरव्यापिनी",
             "Six membranes placed at their seats in order; the seventh has no seat of its own and spans the whole body.",
             design=(900, 700))
@@ -999,7 +999,7 @@ def rs15_kala_seven():
 
 
 def rs16_panchapanchaka():
-    """The five pentads as a matrix, one column per faculty (च. सू. ८/८-१२, note.rs.16 §3)."""
+    """The five pentads as a matrix, one column per faculty (च. सू. ८/८-१२, note.rs.16 section 3)."""
     s = Svg(1800, 1400, "पञ्चपञ्चक — पाँच पंक्तियाँ, पाँच स्तम्भ",
             "Five sets of five; a column reads one faculty with its element, seat, object and knowledge.",
             design=(900, 700))
@@ -1027,7 +1027,7 @@ def rs16_panchapanchaka():
 
 
 def rs18_marma_107():
-    """Four partitions of the same 107 marma, each drawn to scale (सु. शा. ६/३-८, note.rs.18 §7)."""
+    """Four partitions of the same 107 marma, each drawn to scale (सु. शा. ६/३-८, note.rs.18 section 7)."""
     s = Svg(1800, 1400, "मर्म — एक ही १०७, चार वर्गीकरण",
             "Four ways of dividing the same 107 marma, each bar drawn to scale with its parts in Sushruta's order.",
             design=(900, 700))
@@ -1062,7 +1062,7 @@ def rs18_marma_107():
 
 # ---------------------------------------------------------------- रचना शारीर 10 (visual pass)
 def rs10_pramana_measures():
-    """The four measures on one body: उत्सेध, विस्तार, आयाम, परिणाह (note.rs.10 §5, च. वि. ८/११७)."""
+    """The four measures on one body: उत्सेध, विस्तार, आयाम, परिणाह (note.rs.10 section 5, च. वि. ८/११७)."""
     # House page: 900 x 700 authored, rendered at x2 = 1800 x 1400, and the header lands on
     # the house grid (title 116, sub 184, rule 220, margins 80). The body keeps its own
     # coordinates inside one translate, so a figure migrates by moving the group, not by
@@ -1102,7 +1102,7 @@ def rs10_pramana_measures():
 
 
 def rs10_pramana_flow():
-    """प्रमाण-परीक्षा का क्रम: measure to prognosis (note.rs.10 §11; सु. सू. ३५/१२, १४-१५)."""
+    """प्रमाण-परीक्षा का क्रम: measure to prognosis (note.rs.10 section 11; सु. सू. ३५/१२, १४-१५)."""
     s = Svg(1800, 1400, "प्रमाण-परीक्षा का क्रम",
             "Five steps from taking the measure with one's own finger to the prognosis of आयु and बल.",
             design=(900, 700))
@@ -1131,7 +1131,7 @@ def rs10_pramana_flow():
 
 # ---------------------------------------------------------------- रचना शारीर 11 (visual pass)
 def rs11_ashaya_ladder():
-    """The seven आशय in वाग्भट's order, chest to pelvis, with गर्भाशय eighth (note.rs.11 §6)."""
+    """The seven आशय in वाग्भट's order, chest to pelvis, with गर्भाशय eighth (note.rs.11 section 6)."""
     s = Svg(1800, 1400, "आशय-सीढ़ी — वाग्भट का क्रम",
             "Seven receptacles from blood at the top to urine at the bottom, uterus as the eighth between pitta and pakva.",
             design=(900, 700))
@@ -1166,7 +1166,7 @@ def rs11_ashaya_ladder():
 
 
 def rs11_utpatti_map():
-    """Which organ comes from which material (सु. शा. ४/२५-३१), note.rs.11 §8."""
+    """Which organ comes from which material (सु. शा. ४/२५-३१), note.rs.11 section 8."""
     s = Svg(1800, 1400, "उत्पत्ति-चक्र — अङ्ग और उसकी सामग्री",
             "Eight organs paired with the material Sushruta derives them from: blood, froth, waste, essence.",
             design=(900, 700))
@@ -1197,7 +1197,7 @@ def rs11_utpatti_map():
 # ---------------------------------------------------------------- रचना शारीर 12 (visual pass)
 # ---------------------------------------------------------------- रचना शारीर 13 (visual pass)
 def rs13_dhamani_karma():
-    """The 24 dhamani from the nabhi in three directions (सु. शा. ९/४-५), note.rs.13 §5-6."""
+    """The 24 dhamani from the nabhi in three directions (सु. शा. ९/४-५), note.rs.13 section 5-6."""
     s = Svg(1800, 1400, "धमनी — चौबीस, तीन दिशाएँ",
             "From the nabhi: ten dhamani go up to the heart, ten go down to the pitta seat, four run across to the hair follicles.",
             design=(900, 700))
@@ -1225,7 +1225,7 @@ def rs13_dhamani_karma():
 
 
 def rs14_srotas_mula():
-    """चरक's thirteen स्रोतस् with the root pair of each, in three bands (च. वि. ५/८, note.rs.14 §5)."""
+    """चरक's thirteen स्रोतस् with the root pair of each, in three bands (च. वि. ५/८, note.rs.14 section 5)."""
     s = Svg(1800, 1400, "स्रोतस् और उनके मूल",
             "Thirteen channels in three bands, each with the pair of seats Charaka gives as its root.",
             design=(900, 700))
@@ -1253,7 +1253,7 @@ def rs14_srotas_mula():
 
 
 def rs15_kala_ladder():
-    """Seven कला in Sushruta's order with seat and simile (सु. शा. ४/८-२१, note.rs.15 §5)."""
+    """Seven कला in Sushruta's order with seat and simile (सु. शा. ४/८-२१, note.rs.15 section 5)."""
     s = Svg(1800, 1400, "सात कला — क्रम, स्थान, उपमा",
             "Seven membranes in order down a depth spine, each with its seat and either the simile Sushruta gives or the distinction he draws.",
             design=(900, 700))
@@ -1285,7 +1285,7 @@ def rs15_kala_ladder():
 
 # ---------------------------------------------------------------- रचना शारीर 16 (visual pass)
 def rs16_indriya_bhuta():
-    """Each faculty, its dominant bhuta, its seat and its object (च. सू. ८/१४, note.rs.16 §4)."""
+    """Each faculty, its dominant bhuta, its seat and its object (च. सू. ८/१४, note.rs.16 section 4)."""
     s = Svg(1800, 1400, "इन्द्रिय, प्रधान भूत, अधिष्ठान और अर्थ",
             "Five rows pairing each faculty with its dominant element, its seat, its object and the knowledge it gives.",
             design=(900, 700))

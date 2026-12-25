@@ -35,50 +35,50 @@ and write `no` beside anything you reject — the note can then be corrected aga
 
 ## 15. आत्मा
 
-- [ ] **15.1** `EDITORIAL` — §7 the आत्मलिङ्ग list is the note's reading of च. शा. १/७०–७४.
-- [ ] **15.2** `EDITORIAL` — §6 the दर्पण उपमान (the mirror simile for करण) is the note's reading of the cited verses.
-- [ ] **15.3** `EDITORIAL` — §8 पञ्चत्व is the note's reading of च. शा. ६/४.
+- [ ] **15.1** `EDITORIAL` — section 7 the आत्मलिङ्ग list is the note's reading of च. शा. १/७०–७४.
+- [ ] **15.2** `EDITORIAL` — section 6 the दर्पण उपमान (the mirror simile for करण) is the note's reading of the cited verses.
+- [ ] **15.3** `EDITORIAL` — section 8 पञ्चत्व is the note's reading of च. शा. ६/४.
 - [ ] **15.4** `EDITORIAL` — The four-fold grouping of आत्मलिङ्ग into प्राणिक, मानसिक, संज्ञानात्मक and भावात्मक is ours; the verses give a list, not these headings.
-- [ ] **15.5** `MODERN` — §9 modern correlation: the comparison with consciousness studies is a bridge only.
+- [ ] **15.5** `MODERN` — section 9 modern correlation: the comparison with consciousness studies is a bridge only.
 - [ ] **15.6** `FIGURE` — All three figures are original schematics.
 
 ## 16. निद्रा और स्वप्न
 
-- [ ] **16.1** `EDITORIAL` — §6 the mapping of चरक's seven निद्रा kinds onto सुश्रुत's three is ours.
-- [ ] **16.2** `EDITORIAL` — §7 the division of the दिवास्वप्न list into "may" and "must not" is ours.
-- [ ] **16.3** `EDITORIAL` — §9 the seven स्वप्न kinds are grouped by the note, following the cited verses.
-- [ ] **16.4** `MODERN` — §10 modern correlation: sleep stages, EEG and the two-process model are textbook material.
+- [ ] **16.1** `EDITORIAL` — section 6 the mapping of चरक's seven निद्रा kinds onto सुश्रुत's three is ours.
+- [ ] **16.2** `EDITORIAL` — section 7 the division of the दिवास्वप्न list into "may" and "must not" is ours.
+- [ ] **16.3** `EDITORIAL` — section 9 the seven स्वप्न kinds are grouped by the note, following the cited verses.
+- [ ] **16.4** `MODERN` — section 10 modern correlation: sleep stages, EEG and the two-process model are textbook material.
 - [ ] **16.5** `FIGURE` — All three figures are original schematics.
 
 ## 17. रक्त धातु
 
-- [ ] **17.1** `MODERN` — §4 blood volume, cell counts and Hb ranges are textbook values, not classical ones. Check against the prescribed textbook.
-- [ ] **17.2** `MODERN` — §8 the coagulation factor list and the cascade order.
-- [ ] **17.3** `MODERN` — §9 blood-group rules and compatibility.
-- [ ] **17.4** `EDITORIAL` — §12 the two-view statement that रक्त is आग्नेय or पाञ्चभौतिक follows सुश्रुत as the note records it; the reconciliation is ours.
+- [ ] **17.1** `MODERN` — section 4 blood volume, cell counts and Hb ranges are textbook values, not classical ones. Check against the prescribed textbook.
+- [ ] **17.2** `MODERN` — section 8 the coagulation factor list and the cascade order.
+- [ ] **17.3** `MODERN` — section 9 blood-group rules and compatibility.
+- [ ] **17.4** `EDITORIAL` — section 12 the two-view statement that रक्त is आग्नेय or पाञ्चभौतिक follows सुश्रुत as the note records it; the reconciliation is ours.
 - [ ] **17.5** `FIGURE` — All three figures are original schematics.
 
 ## 18. व्याधिक्षमत्व, बल और ओज
 
 - [ ] **18.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations from the verses, not a commentary.
-- [ ] **18.2** `MODERN` — §4 the classification of immunity, §7 the five immunoglobulin classes, §8 hypersensitivity types.
-- [ ] **18.3** `EDITORIAL` — §9–10 the arrangement of व्याधिक्षमत्व, बल and ओज into one scheme, and the three अवस्थाएँ of ओज.
+- [ ] **18.2** `MODERN` — section 4 the classification of immunity, section 7 the five immunoglobulin classes, section 8 hypersensitivity types.
+- [ ] **18.3** `EDITORIAL` — section 9–10 the arrangement of व्याधिक्षमत्व, बल and ओज into one scheme, and the three अवस्थाएँ of ओज.
 - [ ] **18.4** `NUMBERING` — The syllabus topic is Paper II Topic 10, Term II; the corpus numbers the file chapter 18. The header uses the syllabus mapping.
 - [ ] **18.5** `FIGURE` — All three figures are original schematics.
 
 ## 19. हृदय और रस संवहन
 
 - [ ] **19.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **19.2** `MODERN` — §4–6 cardiac muscle, the conducting system, the cardiac cycle and the ECG in lead II.
-- [ ] **19.3** `MODERN` — §7 blood pressure and its control. **The note deliberately gives no hypertension cut-off**, because guidelines differ; confirm that the university's own figure is taught.
-- [ ] **19.4** `MODERN` — §8 capillary exchange (Starling forces).
+- [ ] **19.2** `MODERN` — section 4–6 cardiac muscle, the conducting system, the cardiac cycle and the ECG in lead II.
+- [ ] **19.3** `MODERN` — section 7 blood pressure and its control. **The note deliberately gives no hypertension cut-off**, because guidelines differ; confirm that the university's own figure is taught.
+- [ ] **19.4** `MODERN` — section 8 capillary exchange (Starling forces).
 - [ ] **19.5** `NUMBERING` — The syllabus correspondence sits within Paper II Topic 2, Term I; the corpus numbers the file chapter 19.
 - [ ] **19.6** `FIGURE` — All three figures are original schematics.
 
 ## 20. मांस धातु
 
 - [ ] **20.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **20.2** `MODERN` — §4–8 muscle types, sarcomere, neuromuscular junction, excitation-contraction coupling, cross-bridge cycle, force grading, energy systems.
+- [ ] **20.2** `MODERN` — section 4–8 muscle types, sarcomere, neuromuscular junction, excitation-contraction coupling, cross-bridge cycle, force grading, energy systems.
 - [ ] **20.3** `MODERN` — Rigor mortis timing is given as a range because it varies with ambient temperature; confirm against forensic teaching rather than quoting it as fixed.
 - [ ] **20.4** `NUMBERING` — The syllabus topic is Paper II Topic 4, Term I; the corpus numbers the file chapter 20.
 - [ ] **20.5** `FIGURE` — All three figures are original schematics.
@@ -86,15 +86,15 @@ and write `no` beside anything you reject — the note can then be corrected aga
 ## 21. मेद धातु
 
 - [ ] **21.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **21.2** `MODERN` — §4–6 adipose types, lipogenesis, lipolysis, adipokines.
-- [ ] **21.3** `MODERN` — §7 body-fat percentages and obesity cut-offs are given as **Asian-Indian consensus teaching values**; they vary by method and guideline. Confirm against the prescribed textbook.
+- [ ] **21.2** `MODERN` — section 4–6 adipose types, lipogenesis, lipolysis, adipokines.
+- [ ] **21.3** `MODERN` — section 7 body-fat percentages and obesity cut-offs are given as **Asian-Indian consensus teaching values**; they vary by method and guideline. Confirm against the prescribed textbook.
 - [ ] **21.4** `NUMBERING` — The syllabus correspondence spans Topics 5–6 across Term I and Term II; the corpus numbers the file chapter 21.
 - [ ] **21.5** `FIGURE` — All three figures are original schematics.
 
 ## 22. शुक्र and आर्तव
 
 - [ ] **22.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **22.2** `MODERN` — §4–7 spermatogenesis, semen analysis, erectile physiology, ovarian and uterine cycles, fertilisation, lactation.
+- [ ] **22.2** `MODERN` — section 4–7 spermatogenesis, semen analysis, erectile physiology, ovarian and uterine cycles, fertilisation, lactation.
 - [ ] **22.3** `MODERN` — **WHO semen reference limits differ between the fifth and sixth editions**; the note gives both caveats and asks for the prescribed edition. Indian menopause-age teaching also varies.
 - [ ] **22.4** `NUMBERING` — The syllabus topic is Paper II Topic 8, Term II; the corpus numbers the file chapter 22.
 - [ ] **22.5** `FIGURE` — All three figures are original schematics.
@@ -102,7 +102,7 @@ and write `no` beside anything you reject — the note can then be corrected aga
 ## 23. मूत्र, स्वेद और पुरीष
 
 - [ ] **23.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **23.2** `MODERN` — §4–7 nephron, filtration, tubular handling, countercurrent mechanism, clearance, normal urine.
+- [ ] **23.2** `MODERN` — section 4–7 nephron, filtration, tubular handling, countercurrent mechanism, clearance, normal urine.
 - [ ] **23.3** `MODERN` — Laboratory reference ranges (serum creatinine, blood urea, urine protein) vary by laboratory; the note gives teaching ranges only.
 - [ ] **23.4** `NUMBERING` — The syllabus correspondence is Term III teaching; the corpus numbers the file chapter 23.
 - [ ] **23.5** `FIGURE` — All three figures are original schematics.
@@ -110,8 +110,8 @@ and write `no` beside anything you reject — the note can then be corrected aga
 ## 24. विशेष इन्द्रियाँ, निद्रा और स्वप्न
 
 - [ ] **24.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **24.2** `MODERN` — §4–7 optics, retina and phototransduction, visual pathway, hearing and equilibrium, taste, smell, cutaneous sensation, sleep stages, dream physiology. **Values marked "to verify" in the text must be checked against the prescribed textbook.**
-- [ ] **24.3** `EDITORIAL` — §8–10 the arrangement of इन्द्रिय पञ्चपञ्चक, मनस्, निद्रा and स्वप्न in one scheme.
+- [ ] **24.2** `MODERN` — section 4–7 optics, retina and phototransduction, visual pathway, hearing and equilibrium, taste, smell, cutaneous sensation, sleep stages, dream physiology. **Values marked "to verify" in the text must be checked against the prescribed textbook.**
+- [ ] **24.3** `EDITORIAL` — section 8–10 the arrangement of इन्द्रिय पञ्चपञ्चक, मनस्, निद्रा and स्वप्न in one scheme.
 - [ ] **24.4** `THIN LINK` — Charaka Sharira and Sushruta Sharira are not in this branch's samhita data; where a Sharira teaching is mentioned it is by reference only, with no verse quoted.
 - [ ] **24.5** `NUMBERING` — The file is numbered chapter 24 and its header names Unit 24, while the official correspondence overlaps Topics 13 and 16 of Term III.
 - [ ] **24.6** `FIGURE` — All three figures are original schematics.
@@ -119,9 +119,9 @@ and write `no` beside anything you reject — the note can then be corrected aga
 ## 25. वात दोष
 
 - [ ] **25.1** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
-- [ ] **25.2** `EDITORIAL` — §10 the classical-to-modern table is a teaching bridge, not identity.
+- [ ] **25.2** `EDITORIAL` — section 10 the classical-to-modern table is a teaching bridge, not identity.
 - [ ] **25.3** `THIN LINK` — चरक संहिता शारीरस्थान and सुश्रुत संहिता शारीरस्थान are not in the branch's samhita data; any Sharira teaching is by reference only.
-- [ ] **25.4** `MODERN` — §11 modern correlation: motor and sensory control, respiration, phonation, circulation, gut motility, sacral autonomic function.
+- [ ] **25.4** `MODERN` — section 11 modern correlation: motor and sensory control, respiration, phonation, circulation, gut motility, sacral autonomic function.
 - [ ] **25.5** `NUMBERING` — The note is numbered chapter 25 in the corpus while its syllabus correspondence is Unit 4 of Paper I.
 - [ ] **25.6** `FIGURE` — All three figures are original schematics.
 
@@ -130,9 +130,9 @@ and write `no` beside anything you reject — the note can then be corrected aga
 - [ ] **26.1** `DEFECT` — The body was in Hindi prose at `e461b76` and was rewritten into English this week. Read it against the old body (`git show a6a5eb0:packages/content/data/notes/note.kriya-sharir.26-kapha-dosha.json`) to confirm nothing was lost.
 - [ ] **26.2** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations.
 - [ ] **26.3** `THIN LINK` — **No separate श्लोक list exists in the repository sources for the प्राकृत कर्म of कफ**; the कर्म are therefore given भेद by भेद instead of quoted from a verse.
-- [ ] **26.4** `EDITORIAL` — §7 the भेद table follows the repository's Dosha Bheda note rearranged.
+- [ ] **26.4** `EDITORIAL` — section 7 the भेद table follows the repository's Dosha Bheda note rearranged.
 - [ ] **26.5** `EDITORIAL` — The identity of **क्लोम** is debated in the sources. The note states it as uncertain rather than resolving it; confirm that this is acceptable for teaching.
-- [ ] **26.6** `MODERN` — §12 the classical-to-modern table and the CLINICAL box.
+- [ ] **26.6** `MODERN` — section 12 the classical-to-modern table and the CLINICAL box.
 - [ ] **26.7** `FIGURE` — All three figures are original schematics.
 
 ## 27. अस्थि धातु
@@ -140,9 +140,9 @@ and write `no` beside anything you reject — the note can then be corrected aga
 - [ ] **27.1** `THIN LINK` — **No separate परिभाषा verse for अस्थि could be found.** चरक सूत्रस्थान २८ is not in the repository's samhita data, so the chapter defines अस्थि from the chain and the कर्म rather than from a definition verse. This is the item most likely to need a faculty addition.
 - [ ] **27.2** `EDITORIAL` — The पदच्छेद, अन्वय and शब्दार्थ of **अ. हृ. सू. ११/११ are wholly new**, because the repository copy of that verse carries only the हिन्दी अनुवाद and the English line. Check this verse's analysis first; it is the only fully derived one in the chapter.
 - [ ] **27.3** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ elsewhere are AaptaKosha derivations.
-- [ ] **27.4** `EDITORIAL` — §3–4 श्रेष्ठ कर्म, उपधातु and मल are taken from the repository's Dhatu note sub-sections, not from a verse.
-- [ ] **27.5** `EDITORIAL` — §5–6 the आश्रय material is rearranged from the repository's Ashraya-Ashrayi note; the statement that अस्थि-वात is the one inverted pair is that note's reading, with its cause given as तर्पण at अ. हृ. सू. ११/२७.
-- [ ] **27.6** `MODERN` — §11 the classical-to-modern table and the CLINICAL box; अध्यस्थि against exostosis, सौषिर्य against osteoporotic porosity, सौषिर्य with भ्रम and तिमिर-दर्शन against marrow failure with anaemia.
+- [ ] **27.4** `EDITORIAL` — section 3–4 श्रेष्ठ कर्म, उपधातु and मल are taken from the repository's Dhatu note sub-sections, not from a verse.
+- [ ] **27.5** `EDITORIAL` — section 5–6 the आश्रय material is rearranged from the repository's Ashraya-Ashrayi note; the statement that अस्थि-वात is the one inverted pair is that note's reading, with its cause given as तर्पण at अ. हृ. सू. ११/२७.
+- [ ] **27.6** `MODERN` — section 11 the classical-to-modern table and the CLINICAL box; अध्यस्थि against exostosis, सौषिर्य against osteoporotic porosity, सौषिर्य with भ्रम and तिमिर-दर्शन against marrow failure with anaemia.
 - [ ] **27.7** `THIN LINK` — Charaka Sharira and Sushruta Sharira are not in the branch's samhita data.
 - [ ] **27.8** `FIGURE` — All three figures are original schematics. The ११/२७ citation on the अपवाद figure was checked against the repository verse and carries नैवं (U+0928 U+0948), not एवं.
 
@@ -150,10 +150,10 @@ and write `no` beside anything you reject — the note can then be corrected aga
 
 - [ ] **28.1** `THIN LINK` — **No separate परिभाषा verse for मज्जा could be found**, and in addition **मज्जा has no principal उपधातु recorded in the sources at all**. The note states the absence rather than inventing one; confirm that the absence is the correct teaching.
 - [ ] **28.2** `EDITORIAL` — पदच्छेद, अन्वय and शब्दार्थ throughout are AaptaKosha derivations (the repository copy of each verse carried all its parts here, so only the analysis is ours).
-- [ ] **28.3** `EDITORIAL` — §4 the reading of पूरण as "filling the cavity the frame leaves" is the note's argument from अ. हृ. सू. ११/४ read against ११/१९.
-- [ ] **28.4** `EDITORIAL` — §7 वृद्धि also records **स्नेह and बल की वृद्धि**, which comes from the repository's Dhatu note, not from अ. हृ. सू. ११/११ (that verse gives नेत्राङ्गगौरव only).
-- [ ] **28.5** `EDITORIAL` — §12 the reading of **नेत्र-विट्** as the classical statement that मज्जा's economy reaches the eye, while modern anatomy keeps the eye's oil in the ocular glands. Two objects, one classical word; the note says so rather than collapsing them.
-- [ ] **28.6** `MODERN` — §11–12 the two tables and the CLINICAL box.
+- [ ] **28.3** `EDITORIAL` — section 4 the reading of पूरण as "filling the cavity the frame leaves" is the note's argument from अ. हृ. सू. ११/४ read against ११/१९.
+- [ ] **28.4** `EDITORIAL` — section 7 वृद्धि also records **स्नेह and बल की वृद्धि**, which comes from the repository's Dhatu note, not from अ. हृ. सू. ११/११ (that verse gives नेत्राङ्गगौरव only).
+- [ ] **28.5** `EDITORIAL` — section 12 the reading of **नेत्र-विट्** as the classical statement that मज्जा's economy reaches the eye, while modern anatomy keeps the eye's oil in the ocular glands. Two objects, one classical word; the note says so rather than collapsing them.
+- [ ] **28.6** `MODERN` — section 11–12 the two tables and the CLINICAL box.
 - [ ] **28.7** `THIN LINK` — Charaka Sharira and Sushruta Sharira are not in the branch's samhita data.
 - [ ] **28.8** `FIGURE` — All three figures are original schematics.
 
