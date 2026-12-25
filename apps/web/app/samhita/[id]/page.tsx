@@ -27,6 +27,14 @@ export function generateStaticParams() {
     ...structures.map((t) => ({ id: t.text_id })),
     ...content.list("samhita_chapter").map((e) => ({ id: e.content_id })),
     ...content.introNotesWithoutChapters().flatMap((e) => (e.text_id ? [{ id: e.text_id }] : [])),
+    // Every introduction note's own text id, not only the chapter-less ones: a classic that has
+    // chapters can still carry an introduction under a text id that differs from its structure
+    // file's (Rasaratna Samuccaya: /samhita/rasaratnasamuccaya vs /samhita/rasaratna-samucchaya),
+    // and with dynamicParams = false the page would otherwise 404 instead of serving the note.
+    ...content
+      .list("study_note")
+      .filter((e) => e.content_id.startsWith("note.intro.") && !!e.text_id)
+      .map((e) => ({ id: e.text_id as string })),
   ];
   return [...new Map(ids.map((x) => [x.id, x])).values()];
 }

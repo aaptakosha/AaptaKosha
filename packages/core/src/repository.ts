@@ -38,6 +38,7 @@ export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   // Classics the library has an introduction for but no chapters yet: they appear as one-line
   // "coming" rows, so their names live here rather than being parsed from a note title.
   "ashtanga-sangraha": { hi: "अष्टाङ्गसंग्रह", en: "Ashtanga Sangraha" },
+  ashtangasangraha: { hi: "अष्टाङ्गसंग्रह", en: "Ashtanga Sangraha" },
   bhela: { hi: "भेल संहिता", en: "Bhela Samhita" },
   kashyapa: { hi: "काश्यप संहिता", en: "Kashyapa Samhita" },
   yogaratnakara: { hi: "योगरत्नाकर", en: "Yoga Ratnakara" },
