@@ -834,7 +834,9 @@
         {
           "question_id": "pv.abhava-vijnaneeyam.set-1.w07",
           "kind": "laq",
-          "prompt_hi": "Discuss contemporary scientific examples that help in understanding Abhava, with their limitations."
+          "prompt_hi": "Discuss contemporary scientific examples that help in understanding Abhava, with their limitations.",
+          "explanation_hi": "Contemporary parallels are useful only when each one is tied to the abhava type it actually models, and the chapter's own note already sets the limit on that move: its clinical box says the pointer is correlation, not identity, and that no abhava here is a laboratory negative value (note.padartha-vijnanam.09, section 10). So प्रागभाव can be illustrated by 'no exposure before first contact' — the absence is real but its locus and counterpositive must be named, and a missing record is not a proof of absent exposure. प्रध्वंसाभाव can be illustrated by a lesion that is gone after treatment — the classical absence has a named counterpositive and a locus, whereas a modern negative finding is a threshold on a measurement, not the destruction of an entity. अत्यन्ताभाव can be illustrated by 'no growth in the sample' — the sample is not the patient, so absence in the sample is not absolute absence in the locus. अन्योन्याभाव can be illustrated by differential exclusion — 'this is वात, not पित्त' — but modern disease categories are not one-to-one with दोष, so the exclusion transfers only as far as the categories match. **The limitations in one line:** modern science treats absence as a negative measurement or a non-association in a counted group, while अभाव is a पदार्थ with its own locus, counterpositive, beginning and ending; the analogy is a teaching bridge and should never be written as an identity (note.padartha-vijnanam.09, section 10).",
+          "answer_points": "Correlation, not identity — no अभाव is a laboratory negative value (note section 10); प्रागभाव ~ 'no exposure before first contact', limited because a missing record is not proof; प्रध्वंसाभाव ~ lesion gone after treatment, limited because a negative finding is a measurement threshold, not destruction of an entity; अत्यन्ताभाव ~ 'no growth in the sample', limited because the sample is not the patient; अन्योन्याभाव ~ differential exclusion, limited because disease categories are not one-to-one with दोष; overall limit — modern science reads absence as negative measurement or counted non-association, while अभाव is a पदार्थ with locus, counterpositive, beginning and ending"
         }
       ]
     },
@@ -934,7 +936,9 @@
         {
           "question_id": "pv.abhava-vijnaneeyam.set-1.w23",
           "kind": "saq",
-          "prompt_hi": "Explain contemporary analogies of Abhava."
+          "prompt_hi": "Explain contemporary analogies of Abhava.",
+          "explanation_hi": "Four analogies, one per type, kept short because the limitations belong to the discussion item (note.padartha-vijnanam.09, section 10). प्रागभाव, absence before arising — 'no exposure before the first contact'; प्रध्वंसाभाव, absence after destruction — 'the lesion is gone after treatment'; अत्यन्ताभाव, absolute absence with no relation at all — 'no growth in the sample'; अन्योन्याभाव, mutual absence — 'this is वात, not पित्त', which is how differential exclusion reads. The note's clinical box uses the same four in one assessment: history claims prior absence, examination claims absolute absence in a stated locus, treatment aims at posterior absence, and differential diagnosis works by mutual absence.",
+          "answer_points": "प्रागभाव — no exposure before first contact; प्रध्वंसाभाव — lesion gone after treatment; अत्यन्ताभाव — no growth in the sample; अन्योन्याभाव — 'this is वात, not पित्त' (differential exclusion); the same four appear in one clinical assessment — history (prior), examination in a stated locus (absolute), treatment (posterior), differential (mutual)"
         }
       ]
     }
