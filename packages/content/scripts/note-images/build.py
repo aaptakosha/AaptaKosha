@@ -652,7 +652,7 @@ def sn01_pratyahara():
 
 # ---------------------------------------------------------------- रचना शारीर 01
 def rs01_shadanga():
-    """Draft schematic (faculty check): षडङ्ग 4+1+1 boxes, सुश्रुत/चरक terms (note.rs.01 §6)."""
+    """Draft schematic (faculty check): षडङ्ग 4+1+1 boxes, सुश्रुत/चरक terms (note.rs.01 section 6)."""
     s = Svg(800, 700, "षडङ्ग शरीर — 4 + 1 + 1 (draft schematic)",
             "Schematic boxes: head-with-neck, trunk, two arms and two legs; Sushruta and Charaka terms.")
     s.header("षडङ्ग शरीर — 4 + 1 + 1", "four limbs · one trunk · one head (schematic boxes, not anatomy)")
@@ -685,7 +685,7 @@ def rs01_shadanga():
 
 
 def rs01_shava_samshodhana_flow():
-    """Draft schematic (faculty check): सुश्रुत's five शव-संशोधन steps (note.rs.01 §9, सु. शा. ५/४९)."""
+    """Draft schematic (faculty check): सुश्रुत's five शव-संशोधन steps (note.rs.01 section 9, सु. शा. ५/४९)."""
     steps = [
         ("चयन", "समस्तगात्र | अविषोपहत | अदीर्घव्याधि | अवर्षशत", "intact · not poisoned · no long disease · under 100"),
         ("आँत खाली करना", "निःसृष्टान्त्रपुरीष", "intestines emptied of faeces"),
