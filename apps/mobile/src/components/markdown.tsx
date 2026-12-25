@@ -1,6 +1,8 @@
 import { Fragment, useMemo, useState } from "react";
-import { Image, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { Image, Modal, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { groupSections, isShlokaGlossLine, parseMarkdown, pngTwin, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
+import { useApp } from "../providers";
 import { SITE_URL } from "../site";
 import { colors } from "../theme";
 
@@ -29,39 +31,97 @@ function Spans({ spans }: { spans: Span[] }) {
 /**
  * Note infographic. React Native has no built-in SVG renderer, so the app loads the
  * PNG twin (rendered at 2x) of each SVG from the web app's public/notes/img/.
+ *
+ * A plate is always shown whole: it takes the column width and keeps its aspect ratio, so a
+ * diagram wider than the phone is scaled down instead of overflowing or being cropped. A plate
+ * too dense to read at that size opens full size on tap, where it pans in both directions and
+ * can be zoomed further. That full-size width is a multiple of the column, not of the file's
+ * pixel size: the pixel size a device reports is whatever it decoded, not the plate's canvas.
  */
+const FULL_SCALE = 3; // full-size view starts at 3x the column, then zooms from there
+const ZOOM_MIN = 0.5;
+const ZOOM_MAX = 2;
+
 function NoteImage({ src, alt }: { src: string; alt: string }) {
   const [ratio, setRatio] = useState(4 / 3);
   const [failed, setFailed] = useState(false);
-  // Natural pixel width and the width this figure is given. Until both are known the image keeps the
-  // plain width:100% + aspectRatio rendering, so a slow, cached or failed load can never collapse the
-  // figure to zero width. Only a plate wider than the column is given its own width, and then it pans.
-  const [natural, setNatural] = useState<number | null>(null);
+  // True once the source has loaded. Until then the figure renders at width:100% + aspectRatio, so a
+  // slow, cached or failed load can never collapse it to zero width.
+  const [ready, setReady] = useState(false);
   const [box, setBox] = useState(0);
-  const wide = natural !== null && box > 0 && natural > box + 1;
+  const [open, setOpen] = useState(false);
+  const [zoom, setZoom] = useState(1);
+  const win = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const { t } = useApp();
+  const uri = `${SITE_URL}${pngTwin(src)}`;
+
+  // Width of the full-size view: 3x the column, which is roughly the size the plate is drawn at on
+  // the website, with the zoom control moving it from 1.5x to 6x the column.
+  const fullW = (box > 0 ? box : Math.max(win.width - 32, 240)) * FULL_SCALE * zoom;
+  const fullH = fullW / ratio;
+
+  const openFull = () => {
+    if (!ready) return;
+    setZoom(1);
+    setOpen(true);
+  };
+  const bump = (f: number) => setZoom((z) => Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, z * f)));
+
   return (
     <View style={st.figure} onLayout={(e) => setBox(e.nativeEvent.layout.width)}>
       {failed ? (
         <Text style={st.caption}>[{alt || "image"}]</Text>
       ) : (
-        <ScrollView horizontal showsHorizontalScrollIndicator={wide} scrollEnabled={wide}>
+        <Pressable
+          onPress={openFull}
+          disabled={!ready}
+          accessibilityRole="button"
+          accessibilityLabel={`Open figure full size${alt ? `: ${alt}` : ""}`}
+          accessibilityState={{ disabled: !ready }}
+        >
           <Image
-            source={{ uri: `${SITE_URL}${pngTwin(src)}` }}
+            source={{ uri }}
             accessibilityLabel={alt}
             resizeMode="contain"
-            style={wide && natural !== null ? { width: natural, height: natural / ratio } : { width: "100%", aspectRatio: ratio }}
+            style={{ width: "100%", aspectRatio: ratio }}
             onLoad={(e) => {
               const { width, height } = e.nativeEvent.source;
               if (width && height) {
                 setRatio(width / height);
-                setNatural(width);
+                setReady(true);
               }
             }}
             onError={() => setFailed(true)}
           />
-        </ScrollView>
+          {ready ? <Text style={st.zoomHint}>⤢ {t("figure_full_size")}</Text> : null}
+        </Pressable>
       )}
       {alt && !failed ? <Text style={st.caption}>{alt}</Text> : null}
+      {ready ? (
+        <Modal visible={open} animationType="fade" onRequestClose={() => setOpen(false)} supportedOrientations={["portrait", "landscape"]}>
+          <View style={[st.lightbox, { paddingTop: insets.top, paddingBottom: insets.bottom }]}>
+            <View style={st.lightboxBar}>
+              <Text style={st.lightboxTitle} numberOfLines={2}>{alt || "Figure"}</Text>
+              <Pressable onPress={() => bump(1 / 1.25)} accessibilityRole="button" accessibilityLabel="Zoom out" hitSlop={8} style={st.lightboxBtn}>
+                <Text style={st.lightboxBtnText}>−</Text>
+              </Pressable>
+              <Text style={st.lightboxZoom}>{Math.round(zoom * 100)}%</Text>
+              <Pressable onPress={() => bump(1.25)} accessibilityRole="button" accessibilityLabel="Zoom in" hitSlop={8} style={st.lightboxBtn}>
+                <Text style={st.lightboxBtnText}>+</Text>
+              </Pressable>
+              <Pressable onPress={() => setOpen(false)} accessibilityRole="button" accessibilityLabel="Close" hitSlop={8} style={st.lightboxClose}>
+                <Text style={st.lightboxCloseText}>{t("close")}</Text>
+              </Pressable>
+            </View>
+            <ScrollView style={st.lightboxBody} contentContainerStyle={st.lightboxBodyContent}>
+              <ScrollView horizontal>
+                <Image source={{ uri }} accessibilityLabel={alt} resizeMode="contain" style={{ width: fullW, height: fullH }} />
+              </ScrollView>
+            </ScrollView>
+          </View>
+        </Modal>
+      ) : null}
     </View>
   );
 }
@@ -217,6 +277,17 @@ const st = StyleSheet.create({
   calloutHead: { fontSize: 14, fontWeight: "700" },
   calloutLabel: { fontSize: 12, letterSpacing: 0.5 },
   figure: { backgroundColor: colors.card, borderRadius: 10, overflow: "hidden", gap: 4 },
+  zoomHint: { fontSize: 11, fontWeight: "700", color: colors.muted, textAlign: "right", paddingHorizontal: 8, paddingVertical: 2 },
+  lightbox: { flex: 1, backgroundColor: "#0d0c0a" },
+  lightboxBar: { flexDirection: "row", alignItems: "center", gap: 8, paddingHorizontal: 12, paddingVertical: 8 },
+  lightboxTitle: { flex: 1, color: "#f6efdf", fontSize: 13, lineHeight: 18 },
+  lightboxBtn: { width: 34, height: 34, borderRadius: 8, borderWidth: 1, borderColor: "#4a453c", alignItems: "center", justifyContent: "center" },
+  lightboxBtnText: { color: "#f6efdf", fontSize: 18, fontWeight: "700", lineHeight: 22 },
+  lightboxZoom: { color: "#cfc6b0", fontSize: 12, minWidth: 38, textAlign: "center" },
+  lightboxClose: { paddingHorizontal: 10, paddingVertical: 8, borderRadius: 8, backgroundColor: "#1f5a43" },
+  lightboxCloseText: { color: "#f6efdf", fontSize: 13, fontWeight: "700" },
+  lightboxBody: { flex: 1 },
+  lightboxBodyContent: { flexGrow: 1, justifyContent: "center" },
   caption: { fontSize: 13, color: colors.muted, textAlign: "center", paddingHorizontal: 6, paddingBottom: 4 },
   verse: { fontSize: 18, lineHeight: 30, color: colors.sanskrit, fontWeight: "500" },
   headRow: { flexDirection: "row", alignItems: "center", flexWrap: "wrap", gap: 8 },
