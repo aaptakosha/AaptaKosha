@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "content_id": "rs.snayu-sharira.aiapget.set-1",
+  "kind": "assessment",
+  "title_hi": "रचना शारीर — स्नायु शारीर, AIAPGET स्तर सेट 1 (Paper I इकाई 6; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-RS",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-RS"
+  ],
+  "questions": [
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q01",
+      "prompt_hi": "सुश्रुत के अनुसार स्नायु की कुल संख्या और उसका शाखा-भाग क्रमशः क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "900 और 600"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "700 और 600"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "900 और 230"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "900 और 70"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सुश्रुत स्नायु ९०० गिनते हैं, जिनमें शाखाओं में ६००, कोष्ठ में २३० और ग्रीवा से ऊपर ७० हैं; २३० और ७० अन्य भागों की संख्याएँ हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q02",
+      "prompt_hi": "ऊर्ध्वजत्रु की 70 स्नायु किन दो भागों में और कितनी-कितनी बँटी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कटि 60 और पृष्ठ 10"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ग्रीवा 34 और मूर्धा 36"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पार्श्व 60 और उरस् 10"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ग्रीवा 36 और मूर्धा 34"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/२९ — 'षट्त्रिंशद्ग्रीवायां मूर्ध्नि चतुस्त्रिंशत्'। ग्रीवा ३६ और मूर्धा ३४, योग ७०; क्रम उलटा करना या कटि-पार्श्व की संख्याएँ रखना दोनों गलत हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q03",
+      "prompt_hi": "स्नायु के चार प्रकार कौन-से हैं और उनमें कण्डरा कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रतानवती, वृत्त, पृथु, शुषिर; कण्डरा पृथु है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "प्रतानवती, वृत्त, पृथु, शुषिर; कण्डरा वृत्त है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मृदु, खर, स्निग्ध, रूक्ष; कण्डरा खर है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्थिर, चेष्टावन्त, सन्धिगत, अस्थिगत; कण्डरा स्थिर है"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/३० — 'स्नायूश्चतुर्विधा विद्यात्… प्रतानवत्यो वृत्ताश्च पृथ्व्यश्च शुषिरास्तथा'; ५/३१ — 'वृत्तास्तु कण्डराः सर्वा'। कण्डरा वृत्त स्नायु हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q04",
+      "prompt_hi": "प्रतानवती और पृथु स्नायु के स्थान क्रमशः कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रतानवती — आमाशय-पक्वाशय के अन्त में; पृथु — बस्ति में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "प्रतानवती — केवल ग्रीवा में; पृथु — केवल मूर्धा में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्रतानवती — शाखाओं और सब सन्धियों में; पृथु — पार्श्व, उरस्, पृष्ठ, शिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्रतानवती — पार्श्व-पृष्ठ में; पृथु — शाखाओं, सन्धियों और शिर में, दोनों उलटे"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/३१ — 'प्रतानवत्यः शाखासु सर्वसन्धिषु चाप्यथ'; ५/३२ — 'पार्श्वोरसि तथा पृष्ठे पृथुलाश्च शिरस्यथ'। प्रतानवती शाखा-सन्धियों में, पृथु पार्श्व-उरस्-पृष्ठ-शिर में।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q05",
+      "prompt_hi": "शुषिर स्नायु कहाँ होती हैं और उनका आधुनिक सहसंबंध क्या दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल कण्डराओं में; रज्जु जैसी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल सन्धियों में; स्नेह-थैली जैसी"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पार्श्व, उरस् और शिर में; चपटी शीट जैसी (flat sheet) और रज्जु जैसी"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आमाशय-पक्वाशय के अन्तों में और बस्ति में; sphincter जैसी"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/३२ — 'आमपक्वाशयान्तेषु बस्तौ च शुषिराः खलु'। शुषिर स्नायु आमाशय-पक्वाशय के अन्तों और बस्ति में हैं, और इनका सहसंबंध sphincter जैसा बताया गया है (चपटी शीट पृथु का, रज्जु वृत्त का)।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q06",
+      "prompt_hi": "नौका-दृष्टान्त में फलक, बन्धन और स्नायु क्रमशः किसके प्रतीक हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "फलक — अस्थियाँ, बन्धन — स्नायु, और इनसे शरीर भारसह"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "फलक — त्वचा, बन्धन — मज्जा, और इनसे शरीर पुष्ट"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "फलक — मांस, बन्धन — सिरा, और इनसे शरीर स्थिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "फलक — स्नायु, बन्धन — अस्थियाँ, और इनसे शरीर हल्का"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/३३–३४ — 'नौर्यथा फलकास्तीर्णा बन्धनैर्बहुभिर्युता भारक्षमा भवेदप्सु… एवमेव शरीरेऽस्मिन् यावन्तः सन्धयः स्मृताः स्नायुभिर्बहुभिर्बद्धास्तेन भारसहा नराः'। फलक अस्थि, बन्धन स्नायु।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q07",
+      "prompt_hi": "स्नायु-ज्ञान से गूढ शल्य निकालने की क्षमता का आधार क्या बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थियों का शल्य को खोज लेना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बाह्य और आभ्यन्तर स्नायुओं का मार्ग जानना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल औषधि का प्रयोग"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्नायु का शल्य को स्वयं बाहर धकेलना और मार्ग बनाना"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/३६ — 'यः स्नायूः प्रविजानाति बाह्याश्चाभ्यन्तरास्तथा स गूढं शल्यमाहर्त्तुं देहाच्छक्नोति'। आधार स्नायुओं के बाह्य-आभ्यन्तर मार्ग का ज्ञान है, न कि स्नायु का शल्य धकेलना।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q08",
+      "prompt_hi": "सिरा और स्नायु की उत्पत्ति का साझा आधार और उनके पाक का क्रम क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "त्वचा का मल; पाक का उल्लेख ही नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मज्जा का सार; सिरा खर पाक और स्नायु मृदु पाक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शुक्र का अंश; दोनों का पाक समान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मेद का स्नेह; सिरा मृदु पाक और स्नायु खर पाक"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सिरा और स्नायु दोनों मेद के स्नेह से बताई गई हैं, पर पाक में भेद है — सिरा मृदु पाक और स्नायु उससे खर पाक; दोनों को समान कहना या आधार बदलना गलत है।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q09",
+      "prompt_hi": "आधुनिक सहसंबंध में ligament और tendon क्रमशः किसे जोड़ते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Ligament — अस्थि को अस्थि से; tendon — पेशी को अस्थि से"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ligament — त्वचा को पेशी से; tendon — अस्थि को त्वचा से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ligament — पेशी को अस्थि से; tendon — अस्थि को अस्थि से"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ligament — मज्जा को मेद से; tendon — स्नायु को सिरा से"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Ligament अस्थि को अस्थि से और tendon पेशी को अस्थि से जोड़ता है; दोनों को उलट देना सबसे सामान्य भूल है, और त्वचा-मज्जा वाले विकल्प दोनों से सम्बन्धित नहीं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q10",
+      "prompt_hi": "टखने के inversion sprain में सबसे अधिक क्षति किस स्नायु-बन्ध की होती है और क्यों?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Achilles tendon; वह सबसे मोटा होता है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Cruciate ligament; वह घुटने में होता है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ligamentum flavum; वह कशेरुकाओं के बीच होता है और सबसे अधिक क्षतिग्रस्त होता है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Anterior talofibular ligament; inversion में वह सबसे पहले खिंचता है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Inversion sprain में anterior talofibular ligament सबसे अधिक क्षतिग्रस्त होता है, क्योंकि inversion में वही सबसे पहले खिंचता है; Achilles tendon कण्डरा है, और cruciate तथा ligamentum flavum अन्य स्थानों के हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q11",
+      "prompt_hi": "Ligament अपेक्षाकृत धीरे क्यों ठीक होता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कम रक्त-आपूर्ति और कम कोशिकाएँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अधिक रक्त-आपूर्ति और अधिक कोशिकाएँ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कठोर अस्थि से घिरा होना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल त्वचा के नीचे होना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Ligament में रक्त-आपूर्ति कम और कोशिकाएँ भी कम होती हैं, इसलिए भरने में समय लगता है; अधिक रक्त-आपूर्ति कहना ठीक उलटा कारण है और शेष दो विकल्प कारण नहीं हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q12",
+      "prompt_hi": "Aponeurosis और deep fascia के intermuscular septa — दोनों क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Aponeurosis चपटी टेण्डन-शीट; septa गहरे प्रावरणी-विभाजन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Aponeurosis अस्थि का गड्ढा; septa मज्जा-गुहा और सिरा-जाल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Aponeurosis खोखली नली; septa त्वचा की परत"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Aponeurosis गोल कण्डरा; septa सिरा-जाल"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Aponeurosis चपटी टेण्डन-शीट है और deep fascia के intermuscular septa गहरे प्रावरणी-विभाजन हैं; गोल कण्डरा, अस्थि-गड्ढा, खोखली नली और सिरा-जाल — ये सब भिन्न संरचनाएँ हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q13",
+      "prompt_hi": "Classical परीक्षा में 'स्नायु' शब्द का अर्थ क्या लेना चाहिए और क्या नहीं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आधुनिक अर्थ में nerve; तन्तुमय ऊतक नहीं और संख्या 900 भी नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल अस्थि-पर्व; तन्तु भी नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल रक्त-नलिका; nerve भी नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बाँधने वाला तन्तुमय ऊतक; आधुनिक nerve नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "इस अध्याय में स्नायु बाँधने वाला तन्तुमय ऊतक है, आधुनिक अर्थ की nerve नहीं; यही भेद स्नायु-संख्या (९००) और स्नायु-प्रकारों के वर्णन से स्पष्ट होता है।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q14",
+      "prompt_hi": "कोष्ठ की 230 स्नायु का वितरण — कटि, पृष्ठ, पार्श्व और उरस् में क्रमशः कितनी?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "30, 60, 80, 60"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "60, 60, 80, 30"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "80, 60, 30, 60"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "60, 80, 60, 30"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/२९ — 'षष्टिः कट्यां पृष्ठेऽशीतिः पार्श्वयोः षष्टिः उरसि त्रिंशत्'। कटि ६०, पृष्ठ ८०, पार्श्व ६०, उरस् ३० — योग २३०।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q15",
+      "prompt_hi": "शाखाओं की 600 स्नायु किस प्रकार बनती हैं और एक शाखा में कितनी आती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चार शाखाओं में 100-100, योग 400"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तीन शाखाओं में 200-200, योग 600"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चार शाखाओं में 150-150, योग 600"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दो शाखाओं में 300-300, योग 600"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/२९ का वितरण एक शाखा के लिए १५० स्नायु देता है; चारों शाखाओं में १५० × ४ = ६००। शेष विकल्प या तो योग बदलते हैं या शाखाओं की संख्या।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q16",
+      "prompt_hi": "900 स्नायु के तीन भागों (शाखा, कोष्ठ, ऊर्ध्वजत्रु) का योग और शाखा-कोष्ठ का अन्तर क्रमशः क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "योग 830; अन्तर 370"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "योग 900; अन्तर 370"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "योग 900; अन्तर 230"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "योग 900; अन्तर 530"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "६०० + २३० + ७० = ९००, और शाखा-कोष्ठ का अन्तर ६०० − २३० = ३७०; ८३० योग गलत है और २३० तथा ५३० अन्तर नहीं हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q17",
+      "prompt_hi": "वृत्त स्नायु कहाँ पाई जाती हैं और उन्हें किस नाम से जाना जाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सब सन्धियों में; कण्डरा कहलाती हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आमाशय-बस्ति में; शुषिर कहलाती हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल शाखाओं में; पृथु कहलाती हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पार्श्व-शिर में; प्रतानवती कहलाती हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/३१ — 'वृत्तास्तु कण्डराः सर्वा विज्ञेयाः कुशलैरिह'। वृत्त स्नायु सब सन्धियों में हैं और कण्डरा कहलाती हैं; शेष नाम अन्य तीन प्रकारों के हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q18",
+      "prompt_hi": "पृथु और शुषिर स्नायु का contrast सही किस विकल्प में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दोनों एक ही स्थानों में और एक ही आकार की"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पृथु — आमाशय-बस्ति में; शुषिर — पार्श्व-शिर में चौड़ी और छिद्रयुक्त, अर्थात् दोनों के स्थान और आकार उलटे हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पृथु — पार्श्व, उरस्, पृष्ठ, शिर में चौड़ी; शुषिर — आमाशय-पक्वाशय के अन्त और बस्ति में छिद्रयुक्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पृथु — केवल कण्डरा; शुषिर — केवल सन्धियों में"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/३२ — पृथु स्नायु पार्श्व, उरस्, पृष्ठ और शिर में चौड़ी होती हैं, शुषिर आमाशय-पक्वाशय के अन्तों और बस्ति में छिद्रयुक्त; दोनों को एक कहना दोनों के लक्षण मिटा देता है।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q19",
+      "prompt_hi": "स्नायु का शरीर में मुख्य कार्य क्या बताया गया है और उसका आधार कौन-सा श्लोक है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अन्न का पाचन; अग्नि-वर्णन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "इन्द्रिय-ज्ञान का वहन; इन्द्रिय-वर्णन (च. सू. ८) और मन का संचालन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सन्धियों को बाँधकर शरीर को भारसह बनाना; नौका-दृष्टान्त (५/३३–३४)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रक्त का संचरण; स्रोतस्-वर्णन"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/३३–३४ का नौका-दृष्टान्त कहता है कि जैसे बन्धनों से बँधी नाव भार सहती है, वैसे स्नायुओं से बँधी सन्धियाँ शरीर को भारसह बनाती हैं; रक्त-संचरण, पाचन और इन्द्रिय-ज्ञान अन्य ऊतकों के कार्य हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q20",
+      "prompt_hi": "Retinaculum और aponeurosis — दोनों का कार्य क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Retinaculum चपटी शीट है; aponeurosis कण्डरा को ढीला छोड़ता है और स्थान पर नहीं बाँधता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों अस्थि-निर्माण में सहायक हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Retinaculum कण्डराओं को स्थान पर बाँधता है; aponeurosis चपटी टेण्डन-शीट है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों केवल त्वचा में पाए जाते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Retinaculum कण्डराओं को उनके स्थान पर बाँधे रखता है (जैसे flexor retinaculum), और aponeurosis चपटी टेण्डन-शीट है (जैसे palmar aponeurosis); दोनों अस्थि या त्वचा के निर्माण से सम्बन्धित नहीं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q21",
+      "prompt_hi": "Deep fascia का मुख्य कार्य और उससे बनने वाली संरचना क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थियों को जोड़ना; सन्धि-कैप्सूल (joint capsule) और अस्थि-निर्माण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "त्वचा को पोषण देना; रोम-मूल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पेशियों को समूहों में बाँधना; intermuscular septa"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मज्जा को ढकना; एन्डोस्टियम"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Deep fascia पेशियों को समूहों में बाँधती है और उससे intermuscular septa बनते हैं; सन्धि-कैप्सूल, रोम-मूल और एन्डोस्टियम अन्य संरचनाएँ हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q22",
+      "prompt_hi": "Achilles tendon का rupture किस प्रकार की संरचना में होता है और वह किस स्नायु-प्रकार से तुलनीय है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थि में; प्रतानवती स्नायु से तुलनीय"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कण्डरा (tendon) में; वृत्त स्नायु से तुलनीय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्रावरणी में; शुषिर स्नायु से तुलनीय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "लिगामेण्ट में; पृथु स्नायु से तुलनीय (broad) और अस्थि से जुड़ा"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Achilles tendon एक कण्डरा है, इसलिए वह शास्त्र की वृत्त स्नायु (कण्डरा) से तुलनीय है; ligament, प्रावरणी और अस्थि तीनों भिन्न संरचनाएँ हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q23",
+      "prompt_hi": "सुश्रुत और चरक — दोनों स्नायु की संख्या में क्या कहते हैं, और सिरा-स्नायु का साझा स्रोत क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दोनों 900; स्रोत शुक्र का अंश"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों 900; स्रोत मेद का स्नेह"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत 700, चरक 900; स्रोत त्वचा का मल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत 900, चरक 700; स्रोत मज्जा"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "स्नायु की संख्या दोनों आचार्यों में ९०० है, और सिरा तथा स्नायु दोनों का स्रोत मेद का स्नेह बताया गया है; संख्या बदलना या स्रोत शुक्र/मज्जा/मल कहना दोनों गलत हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q24",
+      "prompt_hi": "ग्रीवा और मूर्धा की स्नायुओं का योग कितना है और यह किस भाग में गिना जाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "70; ऊर्ध्वजत्रु में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "100; शाखाओं में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "64; ऊर्ध्वजत्रु में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "70; कोष्ठ में"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "ग्रीवा ३६ + मूर्धा ३४ = ७०, और यही ७० ऊर्ध्वजत्रु का भाग है; कोष्ठ की संख्या २३० है और शाखाओं की ६००, इसलिए शेष विकल्प भाग बदल देते हैं।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.snayu-sharira.aiapget.set-1.q25",
+      "prompt_hi": "नौका-दृष्टान्त में 'बन्धन' और 'फलक' के अर्थ को उलटने पर क्या गलत हो जाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कुछ नहीं बदलता, दोनों का अर्थ एक ही है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "स्नायु और अस्थि की भूमिकाएँ बदल जाती हैं, और भारसहन का आधार स्नायु होना छूट जाता है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल नाव का आकार बदलता है, शरीर से सम्बन्ध नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दृष्टान्त अस्थि-संख्या के लिए है, स्नायु से सम्बन्ध नहीं और भारसहन तथा सन्धि-बन्धन का प्रश्न ही नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "दृष्टान्त में फलक अस्थियाँ हैं और बन्धन स्नायु; इन्हें उलटने से यह मूल कथन छूट जाता है कि स्नायुओं से बँधी सन्धियाँ शरीर को भारसह बनाती हैं (सु. शा. ५/३३–३४)।",
+      "refs": [
+        "note.rs.06-snayu-sharira"
+      ],
+      "points": 1
+    }
+  ]
+}
