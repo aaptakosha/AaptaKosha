@@ -12,6 +12,7 @@
  *     samhita chapter listed with the same text and number, chapter notes resolve, chapter-links.json up to date.
  *  8. study-note images: every `![caption](/notes/img/name.svg)` line resolves to
  *     apps/web/public/notes/img/name.svg and its PNG twin name.png (used by the mobile app);
+ *     raster note images (`name.png`, `name.jpg`) are accepted and are their own twin;
  *     any other line starting with `![` is an error (unsupported image syntax).
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
@@ -311,7 +312,7 @@ for (const [cid, doc] of loaded) {
       err(`${cid}: source_checked but the note quotes no shloka`);
     for (const line of doc.body_md.split("\n"))
       if (line.trim().startsWith("![") && !IMAGE_LINE_RE.test(line))
-        err(`${cid}: unsupported image line "${line.trim().slice(0, 80)}" — use ![caption](/notes/img/<name>.svg) on its own line`);
+        err(`${cid}: unsupported image line "${line.trim().slice(0, 80)}" — use ![caption](/notes/img/<name>.svg|.png|.jpg) on its own line`);
     for (const src of imageSources(doc.body_md))
       for (const f of [src, pngTwin(src)]) if (!existsSync(join(webPublic, f))) err(`${cid}: image ${f} not found in apps/web/public`);
   }

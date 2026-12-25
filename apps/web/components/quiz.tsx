@@ -190,6 +190,7 @@ function QuestionView({
   return (
     <div className="card question">
       <p className="question-prompt"><span className="q-num">{n}.</span> {q.prompt_hi}</p>
+      {q.prompt_en && <p className="question-prompt-en">{q.prompt_en}</p>}
       {q.figure && <img src={q.figure.src} alt={q.figure.alt} className="question-figure" />}
       {q.tags && q.tags.length > 0 && <p className="muted small">{q.tags.join(" · ")}</p>}
       <div className="options" role="radiogroup">
@@ -206,7 +207,15 @@ function QuestionView({
               disabled={!onSelect}
               onClick={() => onSelect?.(o.option_id)}
             >
-              <span className="option-key">{optionLetter(i)}</span> {o.text_hi}
+              <span className="option-key">{optionLetter(i)}</span>{" "}
+              {o.text_en ? (
+                <span className="option-body">
+                  <span className="option-text">{o.text_hi}</span>
+                  <span className="option-text-en">{o.text_en}</span>
+                </span>
+              ) : (
+                o.text_hi
+              )}
               {revealed && <OptionMark correct={correct} chosen={selected === o.option_id} />}
             </button>
           );

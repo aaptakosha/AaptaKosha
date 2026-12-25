@@ -1,0 +1,1413 @@
+{
+ "schema_version": 1,
+ "content_id": "sn.ai.part-a.02-paribhasha.set-1",
+ "kind": "assessment",
+ "title_hi": "संस्कृतम् पत्रम् II, भागः A, विषयः 2 — परिभाषापदानि अभ्यास सेट 1 (AaptaKosha editorial; draft)",
+ "subject_id": "AyUG-SN-AI",
+ "chapter_ref": "note.sanskrit.paper-2.part-a.02-paribhasha",
+ "mode": "chapter_revision",
+ "status": "draft",
+ "provenance_note": "40 MCQs written by AaptaKosha against the topic-2 note's own लक्षण, विवरण and भेद lines and its group lists (section numbers in refs). AIAPGET level: application, negative framing and pair-discrimination; distractors drawn from the neighbouring category (दोष against धातु, मल against दूष्य, रस against गुण, लंघन against बृंहण). Bilingual on one item: Sanskrit in prompt_hi/options[].text_hi, English in prompt_en/options[].text_en in the same order, Sanskrit technical terms kept in the English line where translation would lose the distinction. Explanation in Hindi with the Sanskrit citation.",
+ "questions": [
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q01",
+   "prompt_hi": "पञ्चमहाभूत-इन्द्रिय-युग्मेषु कतमं युग्मं त्रुटितम्?",
+   "prompt_en": "Which भूत–इन्द्रिय pairing is wrong?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अप् — रसना",
+     "text_en": "अप् — रसना"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "तेजस् — चक्षुस्",
+     "text_en": "तेजस् — चक्षुस्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "वायु — घ्राणम्",
+     "text_en": "वायु — घ्राण"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "आकाश — श्रोत्रम्",
+     "text_en": "आकाश — श्रोत्र"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "Topic 2 §2.2: पृथिवी–गन्ध–घ्राण, अप्–रस–रसना, तेजस्–रूप–चक्षुस्, वायु–स्पर्श–त्वच्, आकाश–शब्द–श्रोत्र। वायु का इन्द्रिय त्वच् है, घ्राण नहीं (वह पृथिवी का) — और यही युग्म सबसे अधिक गड़बड़ाता है, क्योंकि गन्ध और वायु दोनों 'सूक्ष्म' विषय लगते हैं।",
+   "refs": [
+    "Topic 2 §2.2"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q02",
+   "prompt_hi": "त्रिगुण-सूच्यां निम्नलिखितेषु कः नास्ति?",
+   "prompt_en": "Which of these is NOT one of the त्रिगुण?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सत्त्वः",
+     "text_en": "सत्त्व"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "रजस्",
+     "text_en": "रजस्"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "तमस्",
+     "text_en": "तमस्"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "ओजस्",
+     "text_en": "ओजस्"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "§2.3: त्रिगुण = सत्त्व (प्रकाश), रजस् (प्रवृत्ति), तमस् (आवरण)। ओजस् बल/रस-सार है, गुण नहीं — यह विकल्प इसीलिए रखा गया है कि ओजस् भी 'शरीर की शक्ति' के अर्थ में गुण जैसा लगता है।",
+   "refs": [
+    "Topic 2 §2.3"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q03",
+   "prompt_hi": "दोषः इति शब्दः कस्मात्, तथा दोषत्वं केन निर्धार्यते?",
+   "prompt_en": "दोष comes from which root, and what makes a दोष a दोष?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दुष् (दूषणे) — शरीरस्य दूषण-सामर्थ्येन",
+     "text_en": "दुष् (to corrupt) — by its capacity to vitiate the body"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "दा (दाने) — दानशीलत्वेन",
+     "text_en": "दा (to give) — by its giving nature"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दिश् (दर्शने) — दर्शनेन",
+     "text_en": "दिश् (to show) — by being seen"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "द्रु (गतौ) — गत्या",
+     "text_en": "द्रु (to move) — by its movement"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§2.4: दुष् (दूषणे) से दोष; परिभाषा उसकी दूषण-क्षमता से है (वृद्धि, क्षय या स्थान-च्युति पर), न कि उसके स्थान से। स्थान (वस्ति/नाभि/उरस्) दोष का लक्षण नहीं, विवरण है — इसीलिए 'स्थान से परिभाषा' वाला विकल्प भ्रम पैदा करता है।",
+   "refs": [
+    "Topic 2 §2.4"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q04",
+   "prompt_hi": "दोषाणां स्थानानि — वातः, पित्तम्, कफः च क्रमेण कुत्र?",
+   "prompt_en": "The seats of वात, पित्त and कफ are, in order:",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "वस्तिः, नाभिः, उरः",
+     "text_en": "वस्ति, नाभि, उरस्"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "उरः, वस्तिः, नाभिः",
+     "text_en": "उरस्, वस्ति, नाभि"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "नाभिः, उरः, वस्तिः",
+     "text_en": "नाभि, उरस्, वस्ति"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "वस्तिः, उरः, नाभिः",
+     "text_en": "वस्ति, उरस्, नाभि"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§2.4: वात — वस्ति, पित्त — नाभि, कफ — उरस्। क्रम बदलते ही उत्तर बदल जाता है, इसलिए सूची क्रम से याद रखनी चाहिए; यह विवरण है, लक्षण नहीं — दोष की परिभाषा उसकी दूषण-क्षमता से होती है।",
+   "refs": [
+    "Topic 2 §2.4"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q05",
+   "prompt_hi": "दोषः धातुः च — कः कर्ता, कः कर्म?",
+   "prompt_en": "Between दोष and धातु, which acts and which is acted upon?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दोषः कर्ता, धातुः कर्म",
+     "text_en": "the दोष acts, the धातु is acted on"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "धातुः कर्ता, दोषः कर्म",
+     "text_en": "the धातु acts, the दोष is acted on"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उभौ कर्तारौ",
+     "text_en": "both act"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उभौ कर्मणी",
+     "text_en": "both are acted on"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§2.4 भेद: दोष वे हैं जो क्रिया करते हैं, धातु वे जिन पर क्रिया होती है; यही भेद आगे दूष्य की परिभाषा (§2.6) का आधार बनता है। 'उभौ कर्तारौ' (c) सुनने में संतुलित लगता है, पर आयुर्वेद का पूरा निदान-तन्त्र इसी एकतरफ़ेपन पर खड़ा है।",
+   "refs": [
+    "Topic 2 §2.4; §2.6"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q06",
+   "prompt_hi": "दूष्यं किं, तस्य लक्षणं च किम्?",
+   "prompt_en": "What is दूष्य, and what is its defining mark?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दोषाणां समुदायः; लक्षणं तीव्रता",
+     "text_en": "the aggregate of the दोष; its mark is severity"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "प्रधानतः धातुः, गौणतः मलः; लक्षणं निष्क्रियता",
+     "text_en": "primarily the धातु, secondarily the मल; its mark is passivity"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं मलः; लक्षणं त्याज्यता",
+     "text_en": "only the मल; its mark is being waste"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं मनः; लक्षणं चञ्चलता",
+     "text_en": "only मनस्; its mark is restlessness"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§2.6: दूष्य प्रधानतः सप्त धातु हैं (रस…शुक्र), गौणतः मल; लक्षण है निष्क्रियता — 'जिस पर क्रिया होती है'। (a) दूष्य को सन्निपात बना देता है, और सन्निपात की परिभाषा तीनों दोषों का एकत्र होना है (§2.8), तीव्रता नहीं — यही सबसे आकर्षक गलत विकल्प है।",
+   "refs": [
+    "Topic 2 §2.6; §2.8"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q07",
+   "prompt_hi": "सम्पर्कः आयुर्वेदे कति स्थलेषु प्रयुज्यते, तेषु कः न?",
+   "prompt_en": "सम्पर्क is used in three places in आयुर्वेद. Which of these is NOT one of them?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "इन्द्रियार्थ-सम्पर्कः",
+     "text_en": "contact of the senses with their objects"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "दोष-दूष्य-सम्पर्कः",
+     "text_en": "contact of the दोष with the दूष्य"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "औषध-शरीर-सम्पर्कः",
+     "text_en": "contact of a medicine with the body"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोष-मल-सम्पर्कः",
+     "text_en": "contact of the दोष with the मल"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "§2.7: तीन प्रयोग हैं — इन्द्रियार्थ-सम्पर्क, दोष-दूष्य-सम्पर्क और औषध-शरीर-सम्पर्क। दोष-मल-सम्पर्क नोट में नहीं है; मल दूष्य का गौण अंग है (§2.6), इसलिए यह जोड़ा तर्कसंगत लगता है पर स्थापित नहीं — इसीलिए यह उत्तर है।",
+   "refs": [
+    "Topic 2 §2.7; §2.6"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q08",
+   "prompt_hi": "सन्निपातः इति पदं किम् सूचयति — रोगस्य तीव्रताम् उत दोषाणां साहचर्यम्?",
+   "prompt_en": "Does सन्निपात mean severity of a disease, or the concurrence of the दोष?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "तीव्रताम्",
+     "text_en": "severity"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "त्रयाणां दोषाणां एकत्र साहचर्यम्",
+     "text_en": "the concurrence of all three दोष together"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं वात-पित्तयोः मेलनम्",
+     "text_en": "the meeting of वात and पित्त only"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रोगस्य दीर्घकालीनताम्",
+     "text_en": "chronicity"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§2.8: सम् + नि + पत् — 'साथ गिरना'; लक्षण है कि तीनों दोष एक स्थान पर एक समय पर हों, न कि रोग कितना तीव्र है। तीव्रता (a) और दीर्घकाल (d) रोग के वर्णन हैं, सन्निपात की परिभाषा नहीं; (c) दो दोषों तक सीमित कर देता है।",
+   "refs": [
+    "Topic 2 §2.8"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q09",
+   "prompt_hi": "द्रव्यं किं — गुण-कर्म-आश्रयः उत गुणानां समुदायः?",
+   "prompt_en": "Is द्रव्य the substratum in which गुण and कर्म inhere, or a collection of qualities?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "गुणानां समुदायः",
+     "text_en": "a collection of qualities"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "यत्र गुणाः कर्माणि च समवायेन तिष्ठन्ति, सत् समवायि-कारणं च",
+     "text_en": "that in which गुण and कर्म inhere and which is the समवायि cause of the product"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं पञ्चभूतानि",
+     "text_en": "only the five elements"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कर्म एव",
+     "text_en": "कर्म itself"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§3.1: द्रव्य वह है जिसमें गुण और कर्म रहते हैं और जो उत्पाद का समवायि कारण है — आधार, गुणों का ढेर नहीं। (a) गुणों का समुदाय द्रव्य नहीं होता, यही सांख्य-न्याय का भेद है जिस पर पूरा पदार्थ-विभाजन टिका है; (c) भूत द्रव्य के भेद हैं, परिभाषा नहीं।",
+   "refs": [
+    "Topic 2 §3.1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q10",
+   "prompt_hi": "गुणस्य लक्षणे 'निश्चेष्टत्वं' किमर्थम् आवश्यकम्?",
+   "prompt_en": "Why does the definition of गुण require that it be निश्चेष्ट (inactive)?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "गुणः द्रव्ये तिष्ठति, स्वयं न चेष्टते; क्रिया कर्मणः",
+     "text_en": "a गुण rests in the द्रव्य and does not itself move — action belongs to कर्म"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "गुणः स्वयं चेष्टते, कर्म न",
+     "text_en": "the गुण moves and कर्म does not"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "गुणः केवलं मनसि भवति",
+     "text_en": "a गुण exists only in the mind"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "गुणः कारणं न भवति",
+     "text_en": "a गुण is never a cause"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.2: गुण द्रव्य में रहता है, स्वयं निष्क्रिय है, और फिर भी कार्य का समवायि कारण है — यही संयोजन उसे कर्म से अलग करता है। कर्म द्रव्याश्रित और निर्गुण है (§3.3), इसलिए (b) ठीक उल्टा है; (d) भी गलत, क्योंकि गुण कारण होता है — बस निष्क्रिय।",
+   "refs": [
+    "Topic 2 §3.2; §3.3"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q11",
+   "prompt_hi": "सामान्यं विशेषश्च — कः वृद्धेः कारणम्, कः ह्रासस्य?",
+   "prompt_en": "Between सामान्य and विशेष, which causes increase and which decrease?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सामान्यं वृद्धेः, विशेषः ह्रासस्य",
+     "text_en": "सामान्य causes increase, विशेष decrease"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "विशेषः वृद्धेः, सामान्यं ह्रासस्य",
+     "text_en": "विशेष causes increase, सामान्य decrease"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उभौ वृद्धेः",
+     "text_en": "both cause increase"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उभौ ह्रासस्य",
+     "text_en": "both cause decrease"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.4–3.5: सामान्यं वृद्धिकारणम् (समानता बढ़ाती है), विशेषः ह्रासकारणम् (असमानता घटाती है) — यही 'like increases like' का सूत्र है जिस पर पूरा द्रव्य-गुण-कर्म सिद्धान्त चलता है। उलट देना (b) सबसे सामान्य भूल है, क्योंकि दोनों शब्द जोड़े में ही पढ़े जाते हैं।",
+   "refs": [
+    "Topic 2 §3.4–3.5"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q12",
+   "prompt_hi": "कर्म द्रव्याश्रितं निर्गुणं च — अतः तत् केन विशेष्यते?",
+   "prompt_en": "कर्म rests in द्रव्य and has no quality of its own; therefore it is described by what?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दिशा",
+     "text_en": "direction"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "गुणेन",
+     "text_en": "a quality"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "रूपेण",
+     "text_en": "form"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "सङ्ख्यया",
+     "text_en": "number"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.3: कर्म द्रव्याश्रित और निर्गुण है — अपना कोई गुण न होने से इसे केवल दिशा (ऊर्ध्व, अधः, तिर्यक् आदि) से बताया जा सकता है। गुण (b) से वर्णन करना ठीक वही भूल है जिससे परिभाषा बचाती है; रूप और संख्या तो द्रव्य/गुण के प्रसंग के हैं।",
+   "refs": [
+    "Topic 2 §3.3"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q13",
+   "prompt_hi": "'प्रकृतिः सा समावस्था' — अस्याः विपरीतं किम्, तत् च किमर्थं महत्त्वपूर्णम्?",
+   "prompt_en": "'प्रकृतिः सा समावस्था' — what is its opposite, and why does that matter?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "विकृतिः — प्रकृतेः च्युतिः, या एव चिकित्सकस्य विषयः",
+     "text_en": "विकृति — the departure from प्रकृति, which is what the physician treats"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "सामान्यम् — वृद्धिकारणम्",
+     "text_en": "सामान्य — the cause of increase"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दूष्यः — यः दुष्यते",
+     "text_en": "दूष्य — what is vitiated"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "कारणम् — यत् कार्यं जनयति",
+     "text_en": "कारण — what produces an effect"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.8–3.9: प्रकृति = सम अवस्था (दोष, शरीर, द्रव्य की), विकृति = उससे विचलन, और चिकित्सक का काम विकृति पर है। यह युग्म पूरे अध्याय का धुरी है — दोष-वृद्धि, रोग, औषध-प्रयोग सब इसी 'सम से विचलन' की भाषा में बताए जाते हैं, इसलिए शेष विकल्प 'सही शब्द, गलत जोड़ी' हैं।",
+   "refs": [
+    "Topic 2 §3.8–3.9"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q14",
+   "prompt_hi": "चतुर्थः क्रियाकालः कः, तत्र किं घटते?",
+   "prompt_en": "Which is the fourth क्रियाकाल, and what happens there?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "स्रोतस् — आमस्य प्रसरः",
+     "text_en": "स्रोतस् — spread of आम"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "स्थानसंश्रयः — दोषः स्थाने तिष्ठति, दूष्येण संसृज्यते, ततः रोगनाम",
+     "text_en": "स्थानसंश्रय — the दोष settles, combines with the दूष्य, and the disease is named"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "प्रकोपः — दोषः कुप्यति",
+     "text_en": "प्रकोप — the दोष is aggravated"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "भेदः — दोष-वर्गीकरणम्",
+     "text_en": "भेद — classification of the दोष"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§3.13: चौथा क्रियाकाल स्थानसंश्रय है — दोष स्थान पर बैठता है और वहाँ के दूष्य से मिलकर सम्मूर्च्छना बनाता है, जिससे रोग को नाम मिलता है। प्रकोप (c) पहले का चरण है और भेद (d) वर्गीकरण है — चारों एक ही श्रेणी के शब्द हैं, इसलिए क्रम पहचानना ज़रूरी है।",
+   "refs": [
+    "Topic 2 §3.13"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q15",
+   "prompt_hi": "षड्रसेषु निम्नलिखितेषु कः नास्ति?",
+   "prompt_en": "Which of these is NOT one of the six रस?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मधुरः",
+     "text_en": "मधुर"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कषायः",
+     "text_en": "कषाय"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "स्निग्धः",
+     "text_en": "स्निग्ध"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "लवणः",
+     "text_en": "लवण"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "§3.16: षड् रस — मधुर, अम्ल, लवण, कटु, तिक्त, कषाय। स्निग्ध रस नहीं, गुण है (गुरु-लघु आदि गुण-वर्ग में) — रस और गुण दोनों 'द्रव्य के धर्म' हैं और एक ही सूची में पढ़े जाते हैं, इसीलिए यह विकल्प सबसे अधिक भ्रम पैदा करता है।",
+   "refs": [
+    "Topic 2 §3.16"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q16",
+   "prompt_hi": "वीर्यं किं, तत् कदा कार्यं करोति?",
+   "prompt_en": "What is वीर्य, and when does it act?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रसः; रस-ग्रहणात् पूर्वम्",
+     "text_en": "the taste; before the taste is taken"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "उष्णं वा शीतं वा सामर्थ्यम्; रसस्य आस्वादनानन्तरम्",
+     "text_en": "the potency, उष्ण or शीत; after the रस has been tasted"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "विपाकः; जीर्णानन्तरम्",
+     "text_en": "the post-digestive taste; after digestion"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "गन्धः; घ्राणेन",
+     "text_en": "the smell; through the nose"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§3.17: वीर्य वह सामर्थ्य है जो प्रभाव उत्पन्न करता है, शास्त्र में उष्ण/शीत रूप में; और वह रस के आस्वादन के बाद काम करता है। विपाक (c) जीर्ण के बाद आता है — तीनों (रस, वीर्य, विपाक) एक ही त्रिक में हैं और क्रम से काम करते हैं, इसलिए 'कब' ही उत्तर तय करता है।",
+   "refs": [
+    "Topic 2 §3.17; §3.18"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q17",
+   "prompt_hi": "त्रिविधः विपाकः — कः त्रयाणां बाह्यः?",
+   "prompt_en": "The three-fold विपाक consists of which three, and which of these is outside it?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "मधुर, अम्ल, कटु — लवणः बाह्यः",
+     "text_en": "मधुर, अम्ल, कटु — लवण is outside"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मधुर, लवण, कटु — अम्लः बाह्यः",
+     "text_en": "मधुर, लवण, कटु — अम्ल is outside"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "मधुर, अम्ल, तिक्त — कटुः बाह्यः",
+     "text_en": "मधुर, अम्ल, तिक्त — कटु is outside"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अम्ल, लवण, कटु — मधुरः बाह्यः",
+     "text_en": "अम्ल, लवण, कटु — मधुर is outside"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.18: विपाक त्रिविध है — मधुर, अम्ल, कटु; लवण विपाक नहीं होता, जबकि रस में लवण है (§3.16)। यही भेद प्रश्न का केंद्र है — रस छह हैं, विपाक तीन, और लवण रस होकर भी विपाक नहीं।",
+   "refs": [
+    "Topic 2 §3.18; §3.16"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q18",
+   "prompt_hi": "कारणत्रये चिकित्सा प्रधानतः काभ्यां कार्यं साधयति?",
+   "prompt_en": "Of the three kinds of कारण, treatment works chiefly on which two?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "समवायि, असमवायि",
+     "text_en": "समवायि and असमवायि"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "असमवायि, निमित्त",
+     "text_en": "असमवायि and निमित्त"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "समवायि, निमित्त",
+     "text_en": "समवायि and निमित्त"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं समवायि",
+     "text_en": "समवायि alone"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§3.19: तीन कारण — समवायि, असमवायि, निमित्त; चिकित्सा मुख्यतः असमवायि और निमित्त पर काम करती है। समवायि (d) कार्य का अनिवार्य आधार है, उसे बदला नहीं जा सकता — इसीलिए 'सब पर' या 'केवल समवायि' वाले विकल्प गलत हैं।",
+   "refs": [
+    "Topic 2 §3.19"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q19",
+   "prompt_hi": "लघु इति शब्दः अस्यां सूच्यां द्वौ अर्थौ ददाति — कौ?",
+   "prompt_en": "In this topic, लघु carries two senses. Which two?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "गुणः, तत्-वर्धिका चिकित्सा (लंघनम्)",
+     "text_en": "a गुण, and the therapy that increases it (लंघन)"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "द्रव्यम्, कर्म च",
+     "text_en": "a द्रव्य and a कर्म"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "रसः, विपाकः च",
+     "text_en": "a रस and a विपाक"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोषः, मलः च",
+     "text_en": "a दोष and a मल"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.7: लघु गुण भी है और उसी गुण को बढ़ाने वाली चिकित्सा (लंघन) का नाम भी — इसीलिए यह प्रविष्टि Group B में है और लंघन Group C में (§4 सूची)। एक शब्द के दो प्रयोग पहचानना ही प्रश्न है; रस/विपाक (c) और दोष/मल (d) दोनों भिन्न वर्गों के शब्द हैं।",
+   "refs": [
+    "Topic 2 §3.7; §4"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q20",
+   "prompt_hi": "'भेद' शब्दः अस्यां प्रविष्टौ किमर्थं प्रयुक्तः?",
+   "prompt_en": "In this topic, what is 'भेद' used for?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दोष-अवस्थानां वर्गीकरणाय",
+     "text_en": "classifying the states of the दोष"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "द्रव्याणां मापनाय",
+     "text_en": "measuring substances"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "रोगाणां नामकरणाय",
+     "text_en": "naming diseases"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "औषधानां संस्करणाय",
+     "text_en": "processing drugs"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.15: भेद = विभाजन, वह बिन्दु जहाँ एक वस्तु दूसरी से अलग पहचानी जाती है; इस प्रविष्टि में यह दोष-अवस्थाओं के वर्गीकरण के लिए है। रोग का नामकरण स्थानसंश्रय का काम है (§3.13) — दोनों 'वर्गीकरण' जैसे लगते हैं, इसीलिए यह युग्म परीक्षा में आता है।",
+   "refs": [
+    "Topic 2 §3.15; §3.13"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q21",
+   "prompt_hi": "अत्यशनं अध्यशनं च — दोषः कयोः भिन्नः?",
+   "prompt_en": "अत्यशन and अध्यशन differ in which respect?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अत्यशनं मात्रायाः दोषः, अध्यशनं कालस्य",
+     "text_en": "अत्यशन is a fault of quantity, अध्यशन of timing"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अत्यशनं कालस्य, अध्यशनं मात्रायाः",
+     "text_en": "अत्यशन is of timing, अध्यशन of quantity"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उभौ मात्रायाः",
+     "text_en": "both are faults of quantity"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उभौ द्रव्यस्य",
+     "text_en": "both are faults of substance"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§4.10–4.11: अत्यशन — अधिक मात्रा/आवृत्ति/द्रव्य (अति ही दोष); अध्यशन — पिछला भोजन पचने से पहले खाना, अर्थात् काल का दोष। दोनों 'अति भोजन' लगते हैं, इसीलिए यह युग्म परीक्षा में आता है — भेद मात्रा और काल का है, द्रव्य का नहीं।",
+   "refs": [
+    "Topic 2 §4.10–4.11"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q22",
+   "prompt_hi": "विरुद्धाहारस्य उदाहरणं कतमं न?",
+   "prompt_en": "Which of these is NOT an example of विरुद्धाहार?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "क्षीरं मत्स्येन सह",
+     "text_en": "milk with fish"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मधु घृतं च समभागेन",
+     "text_en": "honey and ghee in equal parts"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "घृतं पयसा सह",
+     "text_en": "ghee with milk"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मधुरं शीतं च",
+     "text_en": "sweet with cold"
+    }
+   ],
+   "correct_option_ids": [
+    "c"
+   ],
+   "explanation_hi": "§4.4: विरुद्धाहार = परस्पर-विरोधी संयोजन; उदाहरण — क्षीर+मत्स्य, मधु+घृत समभाग। घृत और दूध सहज सहयोगी हैं (और अनेक योगों में साथ आते हैं), इसलिए वह विरुद्ध नहीं — जबकि मधु+घृत विरुद्ध है, और यही अन्तर याद रखना है।",
+   "refs": [
+    "Topic 2 §4.4"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q23",
+   "prompt_hi": "विदाहि तथा विष्टम्भ — क्रमेण किम्?",
+   "prompt_en": "विदाहि and विष्टम्भ mean, in order:",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पाके दाहकरम्; अधोगतिं मलमार्गं च रुन्धत्",
+     "text_en": "that which burns during digestion; that which blocks downward movement and the passage of मल"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अधोगतिं रुन्धत्; पाके दाहकरम्",
+     "text_en": "that which blocks downward movement; that which burns during digestion"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "शीतलम्; उष्णम्",
+     "text_en": "cooling; heating"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "स्निग्धम्; रूक्षम्",
+     "text_en": "unctuous; dry"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§4.5–4.6: विदाहि पाक के समय दाह पैदा करता है (केवल उष्णता से भिन्न), विष्टम्भ वायु की अधोगति और मल-मार्ग को रोकता है। क्रम उलटना (b) और शीत/उष्ण (c) दोनों भ्रामक हैं — विदाहि 'उष्ण' नहीं, दाहकारी है, यही इसका विशेष है।",
+   "refs": [
+    "Topic 2 §4.5–4.6"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q24",
+   "prompt_hi": "सात्म्यस्य लक्षणं किम् — सार्वत्रिकं वा व्यक्तिगतम्?",
+   "prompt_en": "Is सात्म्य a universal mark or an individual one?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "सार्वत्रिकम् — सर्वेभ्यः हितम्",
+     "text_en": "universal — good for everyone"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "व्यक्तिगतम् — यत् शरीरं कालान्तरे स्वीकरोति, लाभं च विन्दति",
+     "text_en": "individual — what this body accepts and benefits from over time"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलम् आहारस्य",
+     "text_en": "of diet alone"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलम् औषधस्य",
+     "text_en": "of medicine alone"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§4.7: सात्म्य 'स्वभाव के अनुकूल' से है — लक्षण व्यक्तिगत है, सार्वत्रिक नहीं: एक के लिए सात्म्य दूसरे के लिए असात्म्य हो सकता है। यही कारण है कि ओकसात्म्य और देशसात्म्य अलग प्रविष्टियाँ हैं (§4.8–4.9) — आहार/औषध तक सीमित करना (c, d) परिभाषा को छोटा कर देता है।",
+   "refs": [
+    "Topic 2 §4.7–4.9"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q25",
+   "prompt_hi": "योगवाही किम् — द्रव्यं वा क्रिया?",
+   "prompt_en": "Is योगवाही a substance or an action?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "द्रव्यम्, यत् औषधस्य क्रियां तस्य स्थानं प्रति वहति, स्वयं न क्रियते",
+     "text_en": "a substance that carries the drug's action to its site, without acting itself"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "क्रिया, या औषधं पचति",
+     "text_en": "an action that digests the drug"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दोषः, यः औषधं वर्धयति",
+     "text_en": "a दोष that increases the drug"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "रोगः, यः औषधेन शाम्यति",
+     "text_en": "a disease that the drug pacifies"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§4.13: योगवाही वह अनुपान/वाहन है जो औषध की क्रिया को स्थान तक पहुँचाता है — वह स्वयं क्रिया नहीं करता। अनुपान (§4.23) उसी वर्ग का व्यापक शब्द है (औषध के साथ दिया जाने वाला द्रव), इसलिए दोनों प्रविष्टियाँ पास हैं — भेद यह है कि योगवाही 'पहुँचाने' पर बल देता है।",
+   "refs": [
+    "Topic 2 §4.13; §4.23"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q26",
+   "prompt_hi": "पथ्यं अपथ्यं च — अयं भेदः कस्याः अपेक्षया?",
+   "prompt_en": "पथ्य and अपथ्य are relative to what?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रोगस्य मात्रायाः",
+     "text_en": "the dose of the drug"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अस्य रोगिणः अस्यां अवस्थायाम्",
+     "text_en": "this patient in this state"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "ऋतोः एव",
+     "text_en": "the season alone"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "देशस्य एव",
+     "text_en": "the region alone"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§4.14–4.15: पथ्य वह है जो इस रोगी को इस अवस्था में हितकर हो, अपथ्य उसका विपरीत — अर्थात् भेद व्यक्ति और अवस्था की अपेक्षा से है। ऋतु और देश (c, d) उसी निर्णय के अंग हैं (देशसात्म्य, §4.9), पर अकेले पर्याप्त नहीं — इसलिए वे 'आधे सही' विकल्प हैं।",
+   "refs": [
+    "Topic 2 §4.14–4.15; §4.9"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q27",
+   "prompt_hi": "कृतान्नवर्गः किम् — कच्चं द्रव्यं वा पक्वं भोज्यम्?",
+   "prompt_en": "Is कृतान्नवर्ग raw substances or prepared foods?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पक्वानि भोज्यानि — धान्य-क्षीर-घृतादिभिः सिद्धानि",
+     "text_en": "prepared dishes cooked from grain, milk and fat"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "कच्चानि द्रव्याणि",
+     "text_en": "raw substances"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलं फलानि",
+     "text_en": "fruits only"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलं औषधानि",
+     "text_en": "medicines only"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§4.16: कृतान्नवर्ग वह वर्ग है जिसमें पके हुए व्यंजन आते हैं (धान्य, दूध, घृत से बने), कच्चे द्रव्य नहीं। यह भेद आहार-वर्गीकरण में काम आता है — कच्चा द्रव्य और कृतान्न के गुण एक नहीं होते, इसीलिए यह अलग वर्ग है।",
+   "refs": [
+    "Topic 2 §4.16"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q28",
+   "prompt_hi": "अवस्थापाकः कां दृष्टिं माँगति?",
+   "prompt_en": "What kind of reading does अवस्थापाक require?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "एकां अन्तिम-निर्णय-दृष्टिम्",
+     "text_en": "a single final judgement"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "रोगिणः अवस्थानुसारं सोपानशः पाक-पठनम्",
+     "text_en": "a stage-wise reading of ripening according to the patient's state"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलम् औषध-मात्रायाः गणनाम्",
+     "text_en": "only a count of doses"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "केवलम् ऋतु-परिवर्तनम्",
+     "text_en": "only the change of season"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§4.17: अवस्थापाक रोग या औषध-प्रभाव के पकने को रोगी की अवस्था के अनुसार, चरण-दर-चरण पढ़ता है — एक ही बार का अन्तिम निर्णय नहीं। यही दृष्टि चिकित्सा में 'आज का लक्षण कल बदलेगा' वाली समझ देती है, इसलिए (a) ठीक उल्टा है।",
+   "refs": [
+    "Topic 2 §4.17"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q29",
+   "prompt_hi": "वेगाः कति, तेषां धारणं च किम् जनयति?",
+   "prompt_en": "How many वेग are there, and what does suppressing them cause?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "दश; बलहानिम्",
+     "text_en": "ten; loss of strength"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "त्रयोदश; रोगम्",
+     "text_en": "thirteen; disease"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "पञ्च; पाचन-वृद्धिम्",
+     "text_en": "five; better digestion"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अष्टौ; निद्रा-वृद्धिम्",
+     "text_en": "eight; more sleep"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§4.18: तेरह वेग हैं (मूत्र, पुरीष, वात आदि), और उनका दमन रोग का कारण है। यही सूत्र चरक के रोगानुत्पादनीय अध्याय (सू. ४) का केंद्र है — इसीलिए वेग की संख्या और उनका दमन एक साथ पूछे जाते हैं; शेष संख्याएँ अन्य सूचियों की हैं।",
+   "refs": [
+    "Topic 2 §4.18"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q30",
+   "prompt_hi": "लंघनं बृंहणं च — कदा किम्?",
+   "prompt_en": "लंघन and बृंहण — when is each used?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "लंघनं यदा शरीरम् आमेन गुरु; बृंहणं यदा बल-धात्वोः वृद्धिः इष्यते",
+     "text_en": "लंघन when the body is heavy with आम or excess; बृंहण when bulk, strength and धातु are to be built"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "लंघनं यदा बलं वर्धनीयम्; बृंहणं यदा आमः",
+     "text_en": "लंघन when strength must be built; बृंहण when there is आम"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उभौ सदा सह",
+     "text_en": "both always together"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उभौ केवलं स्वस्थे",
+     "text_en": "both only in health"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§4.21–4.22: लंघन = हल्का करना (उपवास, लघु आहार), आम/अतिरेक में; बृंहण = पुष्टि बढ़ाना, धातु-बल वृद्धि के लिए — दोनों एक-दूसरे के विपरीत। उलट देना (b) सबसे आसान भूल है, क्योंकि दोनों 'चिकित्सा' हैं और नाम से क्रम नहीं पता चलता।",
+   "refs": [
+    "Topic 2 §4.21–4.22"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q31",
+   "prompt_hi": "अनुपानं योगवाहिना सह कथं भिद्यते?",
+   "prompt_en": "How does अनुपान differ from योगवाही?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "अनुपानं भेदं न सहते",
+     "text_en": "अनुपान admits no difference"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अनुपानं सामान्यः शब्दः — औषधेन सह दीयमानं द्रवम्; योगवाही तस्य विशेषः, यः क्रियां स्थानं प्रति वहति",
+     "text_en": "अनुपान is the general term — the liquid given with a medicine; योगवाही is its particular case, carrying the action to the site"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "अनुपानं केवलं जलम्",
+     "text_en": "अनुपान means water only"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "अनुपानं रोगस्य नाम",
+     "text_en": "अनुपान is the name of a disease"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§4.23 और §4.13: अनुपान वह द्रव है जिसके साथ औषध दी जाती है (वहन, प्रभाव-परिवर्तन, सह्यता के लिए); योगवाही उसी का विशेष रूप है जो क्रिया को स्थान तक पहुँचाता है। दोनों को पर्याय मान लेना ही भूल है — एक वर्ग का नाम है, दूसरा उसका एक काम।",
+   "refs": [
+    "Topic 2 §4.13; §4.23"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q32",
+   "prompt_hi": "कोष्ठः किम्, तत्र किं घटते?",
+   "prompt_en": "What is कोष्ठ, and what happens there?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "शरीरस्य गुहा — जाठराग्नेः स्थानम्, यत्र आमः भवति",
+     "text_en": "the body cavity — the seat of जाठराग्नि, where आम forms"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "अस्थ्नां सन्धिः",
+     "text_en": "the joints of the bones"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "त्वचः उपरितनः स्तरः",
+     "text_en": "the upper layer of the skin"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "मनसः स्थानम्",
+     "text_en": "the seat of मनस्"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§4.2: कोष्ठ शरीर की गुहा है — जाठराग्नि का स्थान और वह जगह जहाँ आम बनता है। यह परिभाषा आगे आम-विचार (§4.3) और लंघन (§4.21) से जुड़ती है; सन्धि और त्वचा (b, c) शरीर के अन्य अंग हैं, कोष्ठ के पर्याय नहीं।",
+   "refs": [
+    "Topic 2 §4.2"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q33",
+   "prompt_hi": "आयुर्वेदस्य लक्षणं किम् अवलम्बते — रोगम् उत आयुः?",
+   "prompt_en": "The definition of आयुर्वेद turns on which word?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "रोगः — रोगस्य चिकित्सा",
+     "text_en": "रोग — the treatment of disease"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "आयुः — तस्य हितम् अहितं च, तयोः साधनं च",
+     "text_en": "आयुः — its हित and अहित, and the means to both"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "द्रव्यम् — औषधानि",
+     "text_en": "द्रव्य — medicines"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "दोषः — त्रयः दोषाः",
+     "text_en": "दोष — the three दोष"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§2.1: आयुर्वेद का लक्षण आयु शब्द पर टिका है — आयु के हित, अहित और दोनों के साधन; इसीलिए आयुर्वेद का विषय केवल रोग नहीं, जीवन-अवधि है। यही बात सुभाषित १/१ (हिताहितं सुखं दुःखम्…) से भी मिलती है, इसलिए (a) 'आधा सही, पूरा गलत' है।",
+   "refs": [
+    "Topic 2 §2.1"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q34",
+   "prompt_hi": "त्रिगुणाः कस्य गुणाः — शरीरस्य उत मनसः?",
+   "prompt_en": "The त्रिगुण are qualities of what — the body or the mind?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "शरीरस्य",
+     "text_en": "the body"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "मनसः प्रकृतेः च",
+     "text_en": "the mind and प्रकृति"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "धातूनाम्",
+     "text_en": "the धातु"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "औषधानाम्",
+     "text_en": "medicines"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§2.3: सत्त्व-रजस्-तमस् मनस् और प्रकृति के गुण हैं, शरीर के नहीं — और यही भेद Paper I के आधे प्रश्नों को तय करता है। धातु (c) शरीर के अंग हैं और उनके गुण गुरु-लघु आदि हैं, त्रिगुण नहीं; इसलिए 'शरीर' वाला विकल्प सबसे आकर्षक गलत उत्तर है।",
+   "refs": [
+    "Topic 2 §2.3"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q35",
+   "prompt_hi": "दोषः कतिभिः प्रकारैः शरीरं दूषयति?",
+   "prompt_en": "In how many ways does a दोष vitiate the body?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "द्वाभ्याम् — वृद्ध्या क्षयेण च",
+     "text_en": "two — by increase and by decrease"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "त्रिभिः — वृद्ध्या, क्षयेण, स्थानच्युत्या च",
+     "text_en": "three — by increase, decrease and displacement"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "चतुर्भिः — वृद्ध्या, क्षयेण, च्युत्या, शान्त्या च",
+     "text_en": "four — increase, decrease, displacement and pacification"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "एकेन — केवलं वृद्ध्या",
+     "text_en": "one — by increase only"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§2.4: दोष वृद्धि, क्षय या स्थान-च्युति — इन तीन अवस्थाओं में दूषित करता है; परिभाषा इसी दूषण-क्षमता से बनती है। दो (a) सबसे सामान्य भूल है क्योंकि वृद्धि-क्षय की जोड़ी प्रसिद्ध है, पर स्थान-च्युति (जैसे वात का अपने स्थान से हटना) तीसरा और निर्णायक है।",
+   "refs": [
+    "Topic 2 §2.4"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q36",
+   "prompt_hi": "रसाः, विपाकाः, वीर्य-प्रकारौ च — कति कति?",
+   "prompt_en": "How many रस, how many विपाक, and how many kinds of वीर्य?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "षट्, त्रयः, द्वौ",
+     "text_en": "six, three, two"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "षट्, षट्, द्वौ",
+     "text_en": "six, six, two"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "त्रयः, त्रयः, द्वौ",
+     "text_en": "three, three, two"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "षट्, त्रयः, त्रयः",
+     "text_en": "six, three, three"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.16–3.18: रस छह (मधुर, अम्ल, लवण, कटु, तिक्त, कषाय), विपाक तीन (मधुर, अम्ल, कटु), वीर्य दो (उष्ण, शीत)। तीनों संख्याएँ एक ही त्रिक में हैं और सबसे अधिक मिलाई जाती हैं — विपाक को छह मान लेना (b) और वीर्य को तीन (d) यही भूल है।",
+   "refs": [
+    "Topic 2 §3.16–3.18"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q37",
+   "prompt_hi": "दोषाणां समावस्था का इति उच्यते?",
+   "prompt_en": "What is the state called when the दोष are in equilibrium?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "विकृतिः",
+     "text_en": "विकृति"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "प्रकृतिः (समावस्था)",
+     "text_en": "प्रकृति, the सम state"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "सन्निपातः",
+     "text_en": "सन्निपात"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "आमः",
+     "text_en": "आम"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§3.8: 'प्रकृतिः सा समावस्था' — दोषों की सम अवस्था ही प्रकृति है, और उससे विचलन विकृति (§3.9)। सन्निपात (c) तीनों दोषों का एकत्र होना है (§2.8), समता नहीं — दोनों शब्द दोषों के बारे में हैं, पर एक स्वास्थ्य है और दूसरा रोग।",
+   "refs": [
+    "Topic 2 §3.8; §3.9; §2.8"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q38",
+   "prompt_hi": "गुणः कर्म च — कः निश्चेष्टः, कः निर्गुणः?",
+   "prompt_en": "Between गुण and कर्म, which is निश्चेष्ट and which is निर्गुण?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "गुणः निश्चेष्टः, कर्म निर्गुणम्",
+     "text_en": "गुण is inactive, कर्म has no quality"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "गुणः निर्गुणः, कर्म निश्चेष्टम्",
+     "text_en": "गुण has no quality, कर्म is inactive"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "उभौ निश्चेष्टौ",
+     "text_en": "both are inactive"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "उभौ निर्गुणौ",
+     "text_en": "both are without quality"
+    }
+   ],
+   "correct_option_ids": [
+    "a"
+   ],
+   "explanation_hi": "§3.2–3.3: गुण द्रव्य में रहता है और स्वयं निष्क्रिय है; कर्म द्रव्याश्रित और निर्गुण है — इसीलिए कर्म को केवल दिशा से बताया जा सकता है। दोनों को उलट देना (b) सबसे आसान भूल है, क्योंकि दोनों की परिभाषाएँ एक-दूसरे की भाषा में लिखी गई हैं।",
+   "refs": [
+    "Topic 2 §3.2–3.3"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q39",
+   "prompt_hi": "गण A (अष्टौ) मध्ये कः नास्ति?",
+   "prompt_en": "Which of these is NOT in Group A (the eight)?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "पञ्चमहाभूतम्",
+     "text_en": "पञ्चमहाभूत"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "त्रिगुणः",
+     "text_en": "त्रिगुण"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "दूष्यः",
+     "text_en": "दूष्य"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "आमः",
+     "text_en": "आम"
+    }
+   ],
+   "correct_option_ids": [
+    "d"
+   ],
+   "explanation_hi": "§1: गण A — आयुर्वेद, पञ्चमहाभूत, त्रिगुण, दोष, मल, दूष्य, सम्पर्क, सन्निपात। आम गण C का है (§4.3), इसलिए वही उत्तर; दूष्य (c) गण A में है, यही विकल्प सबसे अधिक भ्रम पैदा करता है क्योंकि वह दोष के साथ ही पढ़ा जाता है।",
+   "refs": [
+    "Topic 2 §1; §4.3"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "sn.ai.part-a.02-paribhasha.set-1.q40",
+   "prompt_hi": "'गुरु' इति शब्दः अस्यां प्रविष्टौ द्वौ अर्थौ ददाति। तयोः उत्तरे किं कर्तव्यम्?",
+   "prompt_en": "'गुरु' carries two senses in this topic. What should an answer do about them?",
+   "options": [
+    {
+     "option_id": "a",
+     "text_hi": "केवलं 'भारी' इति गुणम्",
+     "text_en": "only the quality 'heavy'"
+    },
+    {
+     "option_id": "b",
+     "text_hi": "उभौ अर्थौ नाम्ना सह वक्तव्यौ, एकं मौनेन न त्यक्तव्यम्",
+     "text_en": "name both senses rather than silently choosing one"
+    },
+    {
+     "option_id": "c",
+     "text_hi": "केवलम् 'आचार्यः'",
+     "text_en": "only 'teacher'"
+    },
+    {
+     "option_id": "d",
+     "text_hi": "शब्दः त्याज्यः, पर्यायः ग्राह्यः",
+     "text_en": "drop the word and take a synonym"
+    }
+   ],
+   "correct_option_ids": [
+    "b"
+   ],
+   "explanation_hi": "§7: जहाँ दो शब्द एक ही रूप लेते हैं — रस (स्वाद/धातु), गुरु (गुण/आचार्य), भेद (विभाजन/अन्तिम अवस्था) — वहाँ प्रविष्टि दोनों का नाम लेकर लिखती है, चुपचाप एक नहीं चुनती। यही विधि उत्तर में भी चाहिए; केवल 'भारी' या केवल 'आचार्य' चुनना आधा उत्तर है, और शब्द छोड़ देना (d) तो प्रश्न से भागना है।",
+   "refs": [
+    "Topic 2 §7; §3.6"
+   ],
+   "points": 1
+  }
+ ]
+}
