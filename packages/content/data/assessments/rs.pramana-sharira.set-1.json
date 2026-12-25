@@ -856,6 +856,156 @@
         "note.rs.10-pramana-sharira-anguli-anjali"
       ],
       "points": 1
+    },
+    {
+      "question_id": "rs.pramana-sharira.set-1.q26",
+      "prompt_hi": "“मज्जा 1 से जल 10 तक एक-एक बढ़ता है” — यह स्मरण-नियम किस सूची पर लागू होता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल अङ्गुलि-लम्बाई सूची पर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल सार-परीक्षा सूची पर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चरक/वाग्भट अञ्जलि-सीढ़ी पर (मज्जा 1 → जल 10)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल मर्म-संख्या सूची पर"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "मज्ज-मेदो-वसा…रसो जलं च … एकैकाञ्जलि-वर्धितम् — अ. हृ. शा. ३/८०।",
+      "refs": [
+        "note.rs.10-pramana-sharira-anguli-anjali"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.pramana-sharira.set-1.q27",
+      "prompt_hi": "आधुनिक anthropometry में BMI का सूत्र क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Height (cm) / weight (kg)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Weight (kg) / height² (m²)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Arm span + sitting height"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Head circumference / chest circumference"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "BMI = kg/m² (आधुनिक anthropometry; शास्त्रीय इकाई-रूपांतरण नहीं)।",
+      "refs": [
+        "note.rs.10-pramana-sharira-anguli-anjali"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.pramana-sharira.set-1.q28",
+      "prompt_hi": "सामान्य अनुपात में arm span ≈ height का आधुनिक महत्व क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "span हमेशा height से दुगुना होता है, आयु निश्चित जानी जाती है और माप केवल शिशुओं में ही किया जाता है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "span से आयु निश्चित-jानी जाती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "span केवल शिशुओं में मापा जाता है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "span स्पष्ट अधिक हो तो Marfan जैसे संकेत की ओर ध्यान जाता है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Arm span ≈ height normally; clearly greater span is a Marfan clue (आधुनिक correlation)।",
+      "refs": [
+        "note.rs.10-pramana-sharira-anguli-anjali"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.pramana-sharira.set-1.q29",
+      "prompt_hi": "70 kg वयस्क में total body water लगभग कितना बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शरीर-भार का लगभग 8% (~5 L)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शरीर-भार का लगभग 20% (~14 L)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शरीर-भार का लगभग 5% (~3.5 L)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शरीर-भार का लगभग 60% (~42 L)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Total body water ≈60% body weight; blood ≈7–8% (आधुनिक textbook figures)।",
+      "refs": [
+        "note.rs.10-pramana-sharira-anguli-anjali"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.pramana-sharira.set-1.q30",
+      "prompt_hi": "अञ्जलि-मूल्य को लिटर में exact बदलने के विरुद्ध चेतावनी का आधार क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अञ्जलि कोई इकाई ही नहीं है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक ने लिटर-रूपांतरण दिया है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सभी अञ्जलि-मूल्य अपरिवर्तनीय हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "इकाई व्यक्ति की अपनी अञ्जलि है और मूल्य उत्कृष्ट/परिवर्तनीय बताए गए हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "स्वाञ्जलि-आधार और वृद्धि-ह्रास-योगी कथन — च. शा. ७/१५।",
+      "refs": [
+        "note.rs.10-pramana-sharira-anguli-anjali"
+      ],
+      "points": 1
     }
   ]
 }
