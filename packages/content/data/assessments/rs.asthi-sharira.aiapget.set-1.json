@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "content_id": "rs.asthi-sharira.aiapget.set-1",
+  "kind": "assessment",
+  "title_hi": "रचना शारीर — अस्थि शारीर, AIAPGET स्तर सेट 1 (Paper I इकाई 4; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-RS",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-RS"
+  ],
+  "questions": [
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q01",
+      "prompt_hi": "शल्यतन्त्र (सुश्रुत) की अस्थि-संख्या और वेदवादियों की संख्या — दोनों क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शल्यतन्त्र 206, वेदवादी 300"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शल्यतन्त्र 300, वेदवादी 360"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शल्यतन्त्र 300, वेदवादी 206"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शल्यतन्त्र 360, वेदवादी 300"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/१८ — 'त्रीणि सषष्टान्यस्थिशतानि वेदवादिनो भाषन्ते शल्य तन्त्रेषु तु त्रीण्येव शतानि'। वेदवादी ३६० कहते हैं, शल्यतन्त्र की अपनी गणना ३००।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q02",
+      "prompt_hi": "सुश्रुत के 300 अस्थियों का वितरण — शाखा, कोष्ठ और ग्रीवा से ऊपर क्रमशः कितना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शाखा 117, कोष्ठ 120, ग्रीवा से ऊपर 63"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शाखा 120, कोष्ठ 63, ग्रीवा से ऊपर 117"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शाखा 63, कोष्ठ 117, ग्रीवा से ऊपर 120"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शाखा 120, कोष्ठ 117, ग्रीवा से ऊपर 63"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/१८ — 'सविंशमस्थिशतं शाखासु सप्तदशोत्तरं शतं श्रोणिपार्श्वपृष्ठोरःसु ग्रीवां प्रत्यूर्ध्वं त्रिषष्टिः'। शाखा १२०, कोष्ठ ११७, ग्रीवा-ऊर्ध्व ६३; योग ३००।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q03",
+      "prompt_hi": "चरक की 360 की गिनती में जो तीन जोड़े जाते हैं और सुश्रुत के पाँच अस्थि-प्रकार — ये दो भिन्न बातें हैं। चरक के तीन अतिरिक्त कौन हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दन्त, मज्जा और मेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दन्त, दन्तोलूखल और नख"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दन्तोलूखल, कपाल और रुचक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नख, कण्डरा और स्नायु"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "च. शा. ७/६ — 'त्रीणि सषष्टीनि शतान्यस्थ्नां सह दन्तोलूखलनखेन'। ३६० में दन्त, दन्तोलूखल और नख जोड़े जाते हैं; मज्जा-मेद अस्थि नहीं, और कपाल-रुचक सुश्रुत के पाँच प्रकारों में हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q04",
+      "prompt_hi": "सुश्रुत के पाँच अस्थि-प्रकारों का सही क्रम कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कपाल, रुचक, तरुण, वलय, नलक"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तरुण, वलय, कपाल, रुचक, नलक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "नलक, वलय, तरुण, रुचक, कपाल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रुचक, कपाल, नलक, तरुण, वलय"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/२० — 'एतानि पञ्चविधानि भवन्ति तद्यथा कपाल रुचक तरुण वलय नलक संज्ञानि'। यही क्रम श्लोक का है।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q05",
+      "prompt_hi": "रुचक और तरुण अस्थि के स्थान क्रमशः कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "रुचक — घ्राण-कर्ण; तरुण — दन्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रुचक — जानु-नितम्ब; तरुण — पार्श्व-पृष्ठ, उरस् और गण्ड"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रुचक — शिरःकपाल; तरुण — हस्त-पाद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रुचक — दन्त; तरुण — घ्राण, कर्ण, ग्रीवा और अक्षिकोष"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/२० — 'दशनास्तु रुचकानि घ्राणकर्णग्रीवाक्षिकोषेषु तरुणानि'। रुचक = दाँत, तरुण = नासा, कर्ण, ग्रीवा, नेत्रकोष।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q06",
+      "prompt_hi": "वलय और नलक अस्थि के स्थान तथा उनके आधुनिक सहसंबंध — सही युग्म कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वलय — जानु-अंस; नलक — केवल पसलियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वलय — पार्श्व, पृष्ठ, उरस् (ribs, vertebrae, sternum); नलक — शेष लम्बी-छोटी नलिकाकार अस्थियाँ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वलय — दाँत; नलक — नासा-कर्ण (cartilage), ग्रीवा, शिरःकपाल, हस्त-पाद और ग्रीवा-पृष्ठ की लम्बी अस्थियाँ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वलय — शिरःकपाल (flat bones); नलक — दाँत"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/२० — 'पार्श्वे पृष्ठे उरसि वलयानि शेषाणि नलकसंज्ञानि'। वलय पसली-कशेरुका-उरोस्थि जैसे घेरेदार हैं, नलक शेष नलिकाकार अस्थियाँ।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q07",
+      "prompt_hi": "कपाल अस्थि के आधुनिक flat-bone उदाहरण और उसके स्थान — दोनों क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नासा और कर्ण (flat bones: nasal cartilage, ear cartilage) तथा दाँत, ग्रीवा और शिरःकपाल की अस्थियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पार्श्व और पृष्ठ (flat bones: ribs, vertebrae)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शिरःकपाल और दाँत (flat bones: skull vault, teeth)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शिरःकपाल, जानु, नितम्ब, अंस, गण्ड, तालु (flat bones: skull vault, patella, scapula)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/२० — 'जानुनितम्बांसगण्डतालुशङ्खशिरःसु कपालानि'। कपाल = चपटी अस्थियाँ — शिरःकपाल, जानु (patella), नितम्ब, अंस (scapula), गण्ड, तालु; दाँत रुचक में और पार्श्व-पृष्ठ वलय में आते हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q08",
+      "prompt_hi": "अस्थि को 'शरीर-सार' कहने का आधार क्या है और उसका दृष्टान्त क्या दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थि में रक्त बनता है; इसीलिए उसे सार कहते हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अस्थि में वसा संचित रहती है और उसी से शरीर का भार वहन होता है, इसीलिए वह सार कहलाती है; वसा संचित रहती है और उसी से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वृक्ष के भीतर के सार की तरह अस्थि से शरीर धारण होता है; त्वचा-मांस नष्ट होने पर भी अस्थि नहीं नष्ट होती"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अस्थि सबसे भारी ऊतक है; इसीलिए उसे सार कहते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/२१–२२ — 'अभ्यन्तरगतैः सारैर्यथा तिष्ठन्ति भूरुहाः अस्थिसारैस्तथा देहा ध्रियन्ते' और 'तस्माच्चिरविनष्टेषु त्वङ्मांसेषु… अस्थीनि न विनश्यन्ति'। दृष्टान्त वृक्ष का सार है।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q09",
+      "prompt_hi": "बड़ी अस्थियों और अन्य अस्थियों के भीतर क्रमशः क्या रहता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बड़ी अस्थियों में मज्जा; अन्य में रक्त-मिश्रित मेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "बड़ी अस्थियों में मेद; अन्य में मज्जा और कुछ में दोनों"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सब में केवल मज्जा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सब में केवल मेद"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "अस्थि-भीतर के वर्णन में बड़ी अस्थियों में मज्जा और शेष में रक्त-मिश्रित मेद रहता है; यही भेद 'अस्थि-सार' और 'अस्थि-प्रदोष' के लक्षणों से जुड़ता है।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q10",
+      "prompt_hi": "अस्थि-प्रदोष के लक्षण और अस्थि-सार पुरुष के लक्षण — क्रमशः कौन-से हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अध्यस्थि और अधिदन्त; कृश अङ्ग और पतले नख-दन्त तथा पर्व और दन्त दोनों स्थूल और शरीर भी स्थूल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कृश अङ्ग और पतले नख; पर्व स्थूल और दन्त स्थूल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मृदु सन्धि-बन्धन; अध्यस्थि और अधिदन्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अध्यस्थि और अधिदन्त; पार्ष्णि, गुल्फ, जानु आदि पर्व स्थूल और अस्थि-दन्त-नख स्थूल"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "अस्थि-प्रदोष में अध्यस्थि (extra bone) और अधिदन्त (extra tooth) बताए गए हैं; अस्थि-सार पुरुष में पार्ष्णि, गुल्फ, जानु, अरत्नि, जत्रु, चिबुक, शिर और पर्व स्थूल होते हैं तथा अस्थि-दन्त-नख दृढ़। दोनों विपरीत लक्षण हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q11",
+      "prompt_hi": "शार्ङ्गधर के अनुसार स्नायु, सन्धि और अस्थि की संख्याएँ क्रमशः क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "210, 300, 200"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "300, 210, 900"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "900, 210, 300"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "900, 200, 360"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "शार्ङ्गधर स्नायु ९००, सन्धि २१० और अस्थि ३०० देते हैं — यही सुश्रुत की परम्परा है; ३६० वेदवादियों (और चरक) की गणना है और २०० सन्धि का अन्य पाठ।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q12",
+      "prompt_hi": "Intramembranous और endochondral ossification में मूल भेद क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Intramembranous cartilage model से बनता है; endochondral सीधे mesenchyme में, बिना उपास्थि के"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दोनों में पहले cartilage model बनता है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Intramembranous सीधे mesenchyme में; endochondral में पहले cartilage model बनता है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों सीधे mesenchyme में होते हैं, कोई अन्तर नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Intramembranous ossification में अस्थि सीधे mesenchyme से बनती है (जैसे शिरःकपाल की चपटी अस्थियाँ); endochondral में पहले उपास्थि का model बनता है, फिर वह अस्थि से बदलता है (लम्बी अस्थियाँ)।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q13",
+      "prompt_hi": "सबसे पहले ossification किस अस्थि में शुरू होता है और primary centres कब प्रकट होते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Femur में; जन्म के बाद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Clavicle में; गर्भ में 7वें–8वें सप्ताह से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Humerus में; पहले–दूसरे सप्ताह में और जन्म से पहले ही"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Stapes में; तीसरे मास के बाद"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Clavicle सबसे पहले ossify होती है, और primary ossification centres गर्भ में ७वें–८वें सप्ताह से प्रकट होते हैं; जन्म के बाद या तीसरे मास के बाद के विकल्प गलत हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q14",
+      "prompt_hi": "Metaphysis के विषय में कौन-सा कथन सही है और बचपन में वह किस रोग का सामान्य स्थान है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सबसे अधिक सक्रिय growth zone; बचपन में osteomyelitis का सामान्य स्थान"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "diaphysis का पर्याय; कोई विशेष कार्य नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल epiphysis से बना भाग; growth वहाँ नहीं होती"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सबसे कम सक्रिय भाग; वयस्कों में fracture का सामान्य स्थान और growth का स्थान भी"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Metaphysis सबसे अधिक सक्रिय growth zone है और बचपन में osteomyelitis का सामान्य स्थान भी; diaphysis का पर्याय होना या growth का अभाव होना दोनों गलत हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q15",
+      "prompt_hi": "Nutrient artery के प्रवेश की दिशा का नियम क्या है और वह किस ओर जाती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Growing end से दूर की ओर जाती है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Metaphysis में ही समाप्त हो जाती है और आगे नहीं बढ़ती"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सदा growing end की ओर जाती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हमेशा epiphysis में प्रवेश करती है"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Nutrient artery का नियम: वह growing end से दूर की ओर निर्देशित होती है; growing end की ओर जाना, epiphysis में प्रवेश करना या metaphysis में समाप्त हो जाना — तीनों नियम के विपरीत हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q16",
+      "prompt_hi": "नवजात में अस्थियों की संख्या और वयस्क में — दोनों क्या मानी जाती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नवजात में 206; वयस्क में 360"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "नवजात में 360; वयस्क में 270"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "नवजात में लगभग 270–300 (fused न होने के कारण); वयस्क में 206"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नवजात में ठीक 206 होती हैं (जैसे वयस्क में); वयस्क में 300 और वृद्ध में 360"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "नवजात में अस्थियाँ fused न होने से लगभग २७०–३०० गिनी जाती हैं और वयस्क में २०६; शेष विकल्प दोनों संख्याओं को उलट देते हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q17",
+      "prompt_hi": "आधुनिक वयस्क कंकाल में axial और appendicular अस्थियाँ क्रमशः कितनी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Axial 80, appendicular 126"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Axial 126, appendicular 80"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Axial 64, appendicular 62"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Axial 80, appendicular 62"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "वयस्क कंकाल २०६ में axial ८० (शिर, कशेरुका, पसली, उरोस्थि) और appendicular १२६ होती हैं; ६४ और ६२ क्रमशः ऊपरी और निचले अङ्ग की संख्याएँ हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q18",
+      "prompt_hi": "Skull की 22 अस्थियों का विघटन और उनके ossification का प्रकार क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Cranium 8 + face 14; intramembranous"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Cranium 14 + face 8; endochondral"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Cranium 6 + face 16; intramembranous"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Cranium 8 + face 14; endochondral"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Skull की २२ अस्थियाँ = cranium ८ + face १४, और चपटी skull अस्थियाँ intramembranous ossification से बनती हैं; cranium ६ या face १६ का विघटन गलत है।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q19",
+      "prompt_hi": "एक ओर की lower limb और upper limb में अस्थियाँ क्रमशः कितनी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Lower limb 126, upper limb 80"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Lower limb 62, upper limb 64"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Lower limb 64, upper limb 62"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Lower limb 80, upper limb 126"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "एक ओर की निचली शाखा में ६२ और ऊपरी शाखा में ६४ अस्थियाँ होती हैं; दोनों ओर मिलाकर १२६ appendicular अस्थियाँ बनती हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q20",
+      "prompt_hi": "शरीर की सबसे छोटी और सबसे बड़ी अस्थि — क्रमशः कौन-सी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Incus और tibia"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Pisiform और femur"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Stapes और femur"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Stapes और humerus"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सबसे छोटी अस्थि stapes (मध्य कान में) और सबसे बड़ी femur है; pisiform छोटी है पर सबसे छोटी नहीं, और humerus सबसे बड़ी नहीं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q21",
+      "prompt_hi": "Sesamoid अस्थियों के उदाहरण और उनकी विशेषता क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Maxilla और ethmoid; वायु-गुहा (sinus) वाली अस्थियाँ, जो हल्की रहती हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Patella और pisiform; कण्डरा के भीतर बनती हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ribs और sternum; घेरेदार अस्थियाँ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Vertebrae और sacrum; अक्षीय अस्थियाँ"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Sesamoid अस्थियाँ कण्डरा के भीतर बनती हैं, जैसे patella और pisiform; maxilla-ethmoid वायु-गुहा (pneumatic) वाली हैं और ribs-sternum घेरेदार (वलय) समूह के।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q22",
+      "prompt_hi": "आधुनिक fracture healing का सही क्रम कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Callus → haematoma → remodelling → granulation"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Granulation → haematoma → callus → remodelling"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Haematoma → remodelling → granulation → callus"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Haematoma → granulation → callus → remodelling"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Fracture healing का क्रम: पहले haematoma, फिर granulation tissue, फिर callus और अन्त में remodelling; शेष तीन विकल्प क्रम को तोड़ते हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q23",
+      "prompt_hi": "Pneumatic अस्थियों का समूह और उनकी विशेषता क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Maxilla, frontal, sphenoid, ethmoid; भीतर वायु-गुहा (sinus) होती है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Carpals, tarsals, vertebrae; छोटी अनियमित अस्थियाँ, जिनमें कोई गुहा नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Humerus, femur, ribs; भीतर मज्जा-गुहा होती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Patella, pisiform; कण्डरा के भीतर की अस्थियाँ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Pneumatic अस्थियों में वायु-गुहा (sinus) होती है — maxilla, frontal, sphenoid, ethmoid; मज्जा-गुहा वाली लम्बी अस्थियाँ, छोटी अनियमित अस्थियाँ और sesamoid अस्थियाँ अलग समूह हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q24",
+      "prompt_hi": "कपाल की चपटी अस्थियाँ किस प्रकार ossify होती हैं और उनके बीच की सन्धियाँ कौन-सी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Endochondral; cartilaginous सन्धियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Endochondral; hinge सन्धियाँ"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Intramembranous; suture (सीवन) सन्धियाँ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Intramembranous; ball-and-socket सन्धियाँ"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "कपाल की चपटी अस्थियाँ intramembranous ossification से बनती हैं और उनके बीच suture (सीवन) सन्धियाँ होती हैं; hinge, ball-and-socket और cartilaginous सन्धियाँ अन्य स्थानों की हैं।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.asthi-sharira.aiapget.set-1.q25",
+      "prompt_hi": "सुश्रुत के 300 के वितरण में शाखा और कोष्ठ की संख्याओं का अन्तर कितना है, और शेष भाग किस क्षेत्र का है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अन्तर 17; शेष 63 शाखा में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अन्तर 3; शेष 63 कोष्ठ में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अन्तर 57; शेष 117 ग्रीवा से ऊपर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अन्तर 3; शेष 63 ग्रीवा से ऊपर"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/१८ का वितरण: शाखा १२०, कोष्ठ ११७, ग्रीवा से ऊपर ६३। शाखा-कोष्ठ का अन्तर ३ है और शेष ६३ ग्रीवा से ऊपर का भाग है।",
+      "refs": [
+        "note.rs.04-asthi-sharira"
+      ],
+      "points": 1
+    }
+  ]
+}
