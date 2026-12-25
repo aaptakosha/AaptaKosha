@@ -1201,28 +1201,28 @@ def rs11_ashaya_ladder():
 
 def rs11_utpatti_map():
     """Which organ comes from which material (सु. शा. ४/२५-३१), note.rs.11 §8."""
-    s = Svg(900, 700, "उत्पत्ति-चक्र — अङ्ग और उसकी सामग्री",
-            "Eight organs paired with the material Sushruta derives them from: blood, froth, waste, essence.")
+    s = Svg(1800, 1400, "उत्पत्ति-चक्र — अङ्ग और उसकी सामग्री",
+            "Eight organs paired with the material Sushruta derives them from: blood, froth, waste, essence.",
+            design=(900, 700))
     s.header("उत्पत्ति — कौन किससे", "सु. शा. ४/२५–३१, युग्म याद रखें, सिद्धान्त नहीं")
     s.add('<g transform="translate(50.0,40.0) scale(1)">')
-    pairs = [("यकृत्, प्लीहा", "शोणित", "red"),
-             ("फुप्फुस", "शोणित का फेन", "blue"),
-             ("उण्डुक", "शोणित का किट्ट", "saffron"),
-             ("आन्त्र, गुद, बस्ति", "रक्त-श्लेष्म प्रसाद", "teal"),
-             ("जिह्वा", "कफ-शोणित-मांस सार", "green"),
-             ("हृदय", "शोणित-कफ प्रसाद", "purple"),
-             ("वृक्क (२)", "रक्त-मेद प्रसाद", "blue"),
-             ("वृषण (२)", "मांस-अस्र-कफ-मेद प्रसाद", "saffron")]
-    top, row = 130, 50
-    for i, (organ, mat, col) in enumerate(pairs):
-        c = P[col]
+    pairs = [("यकृत्, प्लीहा", "शोणित"),
+             ("फुप्फुस", "शोणित का फेन"),
+             ("उण्डुक", "शोणित का किट्ट"),
+             ("आन्त्र, गुद, बस्ति", "रक्त-श्लेष्म प्रसाद"),
+             ("जिह्वा", "कफ-शोणित-मांस सार"),
+             ("हृदय", "शोणित-कफ प्रसाद"),
+             ("वृक्क (२)", "रक्त-मेद प्रसाद"),
+             ("वृषण (२)", "मांस-अस्र-कफ-मेद प्रसाद")]
+    top, row = 140, 54
+    c = P["teal"]
+    for i, (organ, mat) in enumerate(pairs):
         y = top + i * row
-        s.rect(40, y, 300, row - 10, fill="#fff", stroke=c[0], sw=2, rx=10)
-        s.text(60, y + 29, organ, 21, c[2], bold=True, maxw=270)
-        s.arrow_right(350, 400, y + 20, c[0], 3)
-        s.rect(410, y, 350, row - 10, fill=c[1], stroke=c[0], sw=2, rx=10)
-        s.text(428, y + 29, mat, 19, INK, maxw=320)
-    s.text(400, 556, "एक ही शोणित से तीन भिन्न उत्पत्तियाँ — सार, फेन और किट्ट", 18, MUTED, anchor="middle", maxw=720)
+        s.text(48, y + 30, organ, 22, INK, bold=True, maxw=300)
+        s.arrow_right(360, 412, y + 21, c[0], 3)
+        s.text(430, y + 30, mat, 19, c[2], maxw=380)
+        s.line(40, y + row - 12, 840, y + row - 12, LINE, 2)
+    s.text(400, 620, "एक ही शोणित से तीन भिन्न उत्पत्तियाँ — सार, फेन और किट्ट", 18, MUTED, anchor="middle", maxw=760)
     s.add("</g>")
     return s
 
