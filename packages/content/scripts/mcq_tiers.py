@@ -183,3 +183,25 @@ def update_loaders(reg, ai_id):
     body.append(f'  "{ai_id}": () => import("../../data/assessments/{ai_id}.json"),')
     body.sort(key=lambda l: l.split('"')[1])
     open(path, "w", encoding="utf-8").write("\n".join(head[: head.index("};")] + body + ["};", ""]))
+
+
+def pad_distractors(content_id, suffixes, filler=" और यही सर्वमान्य है"):
+    """Last-resort length pass: while the key is the strictly longest option, append
+    `filler` to the longest distractor. Text-agnostic, so it cannot miss a needle."""
+    import json
+    path = os.path.join(ASSESS, content_id + ".json")
+    doc = json.load(open(path, encoding="utf-8"))
+    for q in doc["questions"]:
+        if not any(q["question_id"].endswith(s) for s in suffixes):
+            continue
+        for _ in range(4):
+            lens = {o["option_id"]: len(o["text_hi"]) for o in q["options"]}
+            key = q["correct_option_ids"][0]
+            mx = max(lens.values())
+            if not (lens[key] == mx and list(lens.values()).count(mx) == 1):
+                break
+            worst = max((o for o in q["options"] if o["option_id"] != key), key=lambda o: len(o["text_hi"]))
+            worst["text_hi"] = worst["text_hi"] + filler
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(doc, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
