@@ -166,3 +166,5 @@ Nothing has been rewritten on this basis. One row per pair.
 These three need the key or the options corrected by whoever owns the item; writing an explanation would mean defending a wrong answer.
 
 - `pv.karya-karana-siddhanta.set-1.q17` ("Variables related — Association क्या है?"): a fragment prompt with 'Yes' as the key and 'Cautious' among the options. There is no question here that an explanation could serve; the item needs rewriting.
+
+- `sn.sandhi.set-1.q11` (पुनः + रमते): the key is 'पुना रमते' (विसर्ग-लोप), but 'पुनर्रमते' (विसर्ग → र्, हशि च) is also a valid sandhi outcome and is offered as a distractor. Two defensible answers as written.
