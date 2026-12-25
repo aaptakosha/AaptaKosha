@@ -1,4 +1,4 @@
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { groupSections, isShlokaGlossLine, parseMarkdown, pngTwin, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
 import { SITE_URL } from "../site";
@@ -30,36 +30,64 @@ function Spans({ spans }: { spans: Span[] }) {
  * Note infographic. React Native has no built-in SVG renderer, so the app loads the
  * PNG twin (rendered at 2x) of each SVG from the web app's public/notes/img/.
  */
+const TWIN_SCALE = 2; // the PNG twin is a 2x raster of the SVG design width
+const MIN_FIT = 0.45; // below this scale a plate pans at its design width instead of shrinking
+
 function NoteImage({ src, alt }: { src: string; alt: string }) {
+  const uri = `${SITE_URL}${pngTwin(src)}`;
   const [ratio, setRatio] = useState(4 / 3);
   const [failed, setFailed] = useState(false);
-  // Natural pixel width and the width this figure is given. Until both are known the image keeps the
-  // plain width:100% + aspectRatio rendering, so a slow, cached or failed load can never collapse the
-  // figure to zero width. Only a plate wider than the column is given its own width, and then it pans.
+  // The PNG twin is a 2x raster of the SVG's own 800px design, so the plate's design width is
+  // natural / 2. A plate that still reads at the column's width is scaled to fit; one that would
+  // shrink past MIN_FIT is drawn at its design width and pans instead, because a 1800px figure at
+  // 430dp is a grey smudge at 0.24 scale.
   const [natural, setNatural] = useState<number | null>(null);
   const [box, setBox] = useState(0);
-  const wide = natural !== null && box > 0 && natural > box + 1;
+  const designW = natural === null ? null : natural / TWIN_SCALE;
+  const pans = designW !== null && box > 0 && box / designW < MIN_FIT;
+  useEffect(() => {
+    // onLoad's nativeEvent.source carries the pixel size on Android but not on react-native-web,
+    // where the plate would keep the 4:3 placeholder and letterbox itself; getSize reports it on both.
+    Image.getSize(
+      uri,
+      (w, h) => {
+        if (w && h) {
+          setRatio(w / h);
+          setNatural(w);
+        }
+      },
+      () => {},
+    );
+  }, [uri]);
+  const plate = (
+    <Image
+      source={{ uri }}
+      accessibilityLabel={alt}
+      resizeMode="contain"
+      style={pans && designW !== null ? { width: designW, height: designW / ratio } : { width: "100%", height: "100%" }}
+      onLoad={(e) => {
+        const { width, height } = e.nativeEvent.source ?? {};
+        if (width && height) {
+          setRatio(width / height);
+          setNatural(width);
+        }
+      }}
+      onError={() => setFailed(true)}
+    />
+  );
   return (
     <View style={st.figure} onLayout={(e) => setBox(e.nativeEvent.layout.width)}>
       {failed ? (
         <Text style={st.caption}>[{alt || "image"}]</Text>
-      ) : (
-        <ScrollView horizontal showsHorizontalScrollIndicator={wide} scrollEnabled={wide}>
-          <Image
-            source={{ uri: `${SITE_URL}${pngTwin(src)}` }}
-            accessibilityLabel={alt}
-            resizeMode="contain"
-            style={wide && natural !== null ? { width: natural, height: natural / ratio } : { width: "100%", aspectRatio: ratio }}
-            onLoad={(e) => {
-              const { width, height } = e.nativeEvent.source;
-              if (width && height) {
-                setRatio(width / height);
-                setNatural(width);
-              }
-            }}
-            onError={() => setFailed(true)}
-          />
+      ) : pans ? (
+        <ScrollView horizontal showsHorizontalScrollIndicator>
+          {plate}
         </ScrollView>
+      ) : (
+        // The plate owns an aspect ratio, so the figure reserves its height from the first frame
+        // and cannot collapse to zero width: this View is width:100% of a plain parent, never of a
+        // horizontal ScrollView's shrink-to-fit content, which is what measured 0 wide before.
+        <View style={[st.plate, { aspectRatio: ratio }]}>{plate}</View>
       )}
       {alt && !failed ? <Text style={st.caption}>{alt}</Text> : null}
     </View>
@@ -122,15 +150,44 @@ export function Markdown({ source }: { source: string }) {
 }
 
 function Table({ b }: { b: TableBlock }) {
-  return (
-    <View style={st.table}>
+  const cols = Math.max(1, b.header.length);
+  const [box, setBox] = useState(0);
+  // A four- or five-column table cannot hold readable Devanagari in a 430dp column: sharing the
+  // width clips the last column mid-word and the container hides the overflow, so the rest of the
+  // table is unreachable. Each cell gets a readable minimum instead, and when the row then exceeds
+  // the column the table pans horizontally. Two and three columns still share the width.
+  const minCell = cols >= 4 ? 112 : cols === 3 ? 96 : 78;
+  const cell = box > 0 ? Math.max(minCell, Math.floor((box - 2) / cols)) : 0;
+  const grid = (
+    <View style={[st.table, cell > 0 && { width: cell * cols + 2 }]}>
       {[b.header, ...b.rows].map((row, r) => (
         <View key={r} style={[st.tr, r === 0 && { backgroundColor: colors.forestSoft }]}>
-          {row.map((cell, c) => (
-            <Text key={c} style={[st.td, r === 0 && { fontWeight: "700" }]}><Spans spans={cell} /></Text>
+          {row.map((spans, c) => (
+            <Text
+              key={c}
+              style={[
+                st.td,
+                r === 0 && { fontWeight: "700" },
+                cell > 0 ? { width: cell, flexGrow: 0, flexBasis: cell } : { flex: 1 },
+              ]}
+            >
+              <Spans spans={spans} />
+            </Text>
           ))}
         </View>
       ))}
+    </View>
+  );
+  const pans = cell > 0 && cell * cols + 2 > box + 1;
+  return (
+    <View onLayout={(e) => setBox(e.nativeEvent.layout.width)}>
+      {pans ? (
+        <ScrollView horizontal showsHorizontalScrollIndicator>
+          {grid}
+        </ScrollView>
+      ) : (
+        grid
+      )}
     </View>
   );
 }
@@ -216,7 +273,8 @@ const st = StyleSheet.create({
   callout: { borderLeftWidth: 4, padding: 10, borderRadius: 8, gap: 4 },
   calloutHead: { fontSize: 14, fontWeight: "700" },
   calloutLabel: { fontSize: 12, letterSpacing: 0.5 },
-  figure: { backgroundColor: colors.card, borderRadius: 10, overflow: "hidden", gap: 4 },
+  figure: { backgroundColor: colors.card, borderRadius: 10, overflow: "hidden", gap: 4, width: "100%", alignSelf: "stretch" },
+  plate: { width: "100%", alignSelf: "stretch", overflow: "hidden" },
   caption: { fontSize: 13, color: colors.muted, textAlign: "center", paddingHorizontal: 6, paddingBottom: 4 },
   verse: { fontSize: 18, lineHeight: 30, color: colors.sanskrit, fontWeight: "500" },
   headRow: { flexDirection: "row", alignItems: "center", flexWrap: "wrap", gap: 8 },
