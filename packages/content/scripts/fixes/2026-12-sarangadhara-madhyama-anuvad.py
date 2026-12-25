@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Sharangadhara Madhyama Khanda 1, 3, 4, 5: per-verse Hindi anuvad, tier
-(important / unimportant, content rules §5), and for important shlokas
+(important / unimportant, content rules section 5), and for important shlokas
 पदच्छेद, अन्वय, शब्दार्थ, भावार्थ and a short AaptaKosha study note.
 
 All Hindi/analysis is AaptaKosha editorial, AI-drafted (Dec 2026), expert

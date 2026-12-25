@@ -70,7 +70,7 @@ export const Verse = z.strictObject({
   source_locator: Str.optional(),
   verification_status: Str.optional(),
   quality_flags: z.array(Str).optional(),
-  /** Content rules §5: important (PYQ / NCISM-weighted) or unimportant shloka. */
+  /** Content rules section 5: important (PYQ / NCISM-weighted) or unimportant shloka. */
   tier: z.enum(["important", "unimportant"]).optional(),
   /** पदच्छेद — sandhi-split words (Devanagari only). */
   padaccheda_sa: Str.optional(),
@@ -86,7 +86,7 @@ export type Verse = z.infer<typeof Verse>;
 const LATIN = /[A-Za-z]/;
 
 /**
- * Content-rule checks for one verse (rules §5, §9): an important shloka needs
+ * Content-rule checks for one verse (rules section 5, section 9): an important shloka needs
  * पदच्छेद, शब्दार्थ and अनुवाद or भावार्थ; an unimportant one needs अनुवाद;
  * the Sanskrit layers must not carry transliteration. अन्वय is required only
  * where the source edition of a text provides it — the Sharangadhara study
