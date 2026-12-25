@@ -37,11 +37,14 @@ def main():
             if e.get("question_count") != n:
                 e["question_count"] = n
                 counts += 1
-        t = e.get("title_hi") or ""
-        t2 = clean_title(t)
-        if t2 != t:
-            e["title_hi"] = t2
-            titles += 1
+        # both title fields can carry the marker: notes and samhita entries use
+        # title_hi, assessment entries use title
+        for field in ("title_hi", "title"):
+            t = e.get(field) or ""
+            t2 = clean_title(t)
+            if t2 != t:
+                e[field] = t2
+                titles += 1
     json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print("question_count updated: %d\ntitles cleaned: %d\nmissing files: %d" % (counts, titles, missing))
     return 1 if missing else 0

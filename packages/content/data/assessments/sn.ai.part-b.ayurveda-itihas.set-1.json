@@ -1,0 +1,1763 @@
+{
+  "schema_version": 1,
+  "content_id": "sn.ai.part-b.ayurveda-itihas.set-1",
+  "kind": "assessment",
+  "title_hi": "संस्कृतम् पत्रम् II, भागः B — आयुर्वेद इतिहास अभ्यास सेट 1 (AaptaKosha editorial)",
+  "subject_id": "AyUG-SN-AI",
+  "chapter_ref": "note.sanskrit.paper-2.part-b.01-ayurveda-itihas",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "provenance_note": "MCQs written by AaptaKosha against this chapter's own tables and verses and the NCISM syllabus for Paper II Part B (MCQ only, 20 questions, 20 marks). AIAPGET-level: application, negative framing and pair-discrimination; four plausible options with one unambiguously best; distractors drawn from the neighbouring classical category. Bilingual on one item — Sanskrit stem and options in prompt_hi/options[].text_hi, the same stem and options in the same order in prompt_en/options[].text_en, Sanskrit technical terms kept in the English line where translation would lose the distinction. Explanation in Hindi with the classical citation, plus the note section in ref. Rewritten at AIAPGET level on 24 Dec 2026; the earlier revision-level set is replaced.",
+  "questions": [
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q01",
+      "prompt_hi": "आत्रेय-सम्प्रदायस्य प्रसार-क्रमे निम्नलिखितेषु कः नास्ति?",
+      "prompt_en": "Which of the following does NOT belong to the transmission order of the आत्रेय lineage?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "धन्वन्तरिः",
+          "text_en": "धन्वन्तरि"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भरद्वाजः",
+          "text_en": "भरद्वाज"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दक्ष प्रजापतिः",
+          "text_en": "दक्ष प्रजापति"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अश्विनीकुमारौ",
+          "text_en": "the अश्विनीकुमार"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "च. सू. १/४–५ का क्रम है — ब्रह्मा → प्रजापति → अश्विनीकुमार → इन्द्र → भरद्वाज (§4.1)। धन्वन्तरि उस क्रम में नहीं, वे सुश्रुत-सम्प्रदाय के हैं (सु. सू. १/२०–२१) — दोनों सम्प्रदाय एक ही मूल से हैं, इसीलिए यही सबसे आसान भूल है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q02",
+      "prompt_hi": "धन्वन्तरि-सम्प्रदाये सुश्रुतस्य गुरुः कः?",
+      "prompt_en": "In the धन्वन्तरि lineage, who is सुश्रुत's teacher?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भरद्वाजः (इन्द्रात् आयुर्वेद-प्राप्तः)",
+          "text_en": "भरद्वाज"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "काशिराजः दिवोदासः",
+          "text_en": "काशिराज दिवोदास"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पुनर्वसु आत्रेयः",
+          "text_en": "पुनर्वसु आत्रेय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जतूकर्णः",
+          "text_en": "जतूकर्ण"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. सू. १/२०–२१ में धन्वन्तरि स्वयं कहते हैं — अहं हि धन्वन्तरिः, और वही काशिराज दिवोदास हैं (§4.1)। भरद्वाज इन्द्र से आयुर्वेद लाए (आत्रेय-शाखा), पुनर्वसु आत्रेय छह शिष्यों के गुरु — तीनों नाम 'गुरु' के प्रसंग में आते हैं, इसलिए यह भेद ज़रूरी है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q03",
+      "prompt_hi": "सु. सू. १/७ अनुसारम् अष्टसु अङ्गेषु न परिगण्यते —",
+      "prompt_en": "According to सु. सू. १/७, which is NOT counted among the eight अङ्ग?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शालाक्यम्",
+          "text_en": "शालाक्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वाजीकरणम्",
+          "text_en": "वाजीकरण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "निदानम्",
+          "text_en": "निदान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भूतविद्या",
+          "text_en": "भूतविद्या"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "अष्टौ अङ्ग हैं — शल्य, शालाक्य, कायचिकित्सा, भूतविद्या, कौमारभृत्य, अगदतन्त्र, रसायन, वाजीकरण (§4.1)। निदान इनमें नहीं; वह माधवनिदान का विषय है (§4.6) — 'निदान' शब्द आयुर्वेद में केंद्रीय है, इसीलिए यह विकल्प फुसलाता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q04",
+      "prompt_hi": "कस्मिंश्चित् ग्रन्थे अष्टौ स्थानानि १२० अध्यायाः च गण्यन्ते। सः ग्रन्थः कः?",
+      "prompt_en": "A text is described as having eight स्थान and 120 chapters. Which text is it?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भावप्रकाशः",
+          "text_en": "भावप्रकाश"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सुश्रुतसंहिता",
+          "text_en": "सुश्रुतसंहिता"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अष्टाङ्गहृदयम्",
+          "text_en": "अष्टाङ्गहृदय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरकसंहिता",
+          "text_en": "चरकसंहिता"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "चरक — ८ स्थान, १२० अध्याय (§4.3)। सुश्रुत में ६ स्थान और १८६ अध्याय हैं, इसलिए (b) निकटतम भ्रम है; अष्टाङ्गहृदय का विभाजन स्थान-संख्या में नहीं, अङ्ग-क्रम में है, और भावप्रकाश निघण्टु-प्रधान है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q05",
+      "prompt_hi": "अग्निवेश-तन्त्रे १७ चिकित्साध्यायान् कल्पं सिद्धिस्थानं च केन योजितम्?",
+      "prompt_en": "Who added the 17 चिकित्सा chapters, the कल्प and the सिद्धि स्थान to the अग्निवेश तन्त्र?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दृढबलः",
+          "text_en": "दृढबल"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "नागार्जुनः",
+          "text_en": "नागार्जुन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "डल्हणः",
+          "text_en": "डल्हण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरकः",
+          "text_en": "चरक"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "तीन हाथ हैं — अग्निवेश (मूल तन्त्र), चरक (प्रतिसंस्कार), दृढबल (अन्तिम तीन स्थान, १७ चिकित्सा अध्याय, कल्प, सिद्धि) (§4.3)। चरक ने संस्कार किया, पर स्थान नहीं जोड़े — यही निकटतम भ्रम; डल्हण टीकाकार हैं (निबन्धसंग्रह), कर्ता नहीं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q06",
+      "prompt_hi": "बालचिकित्सायाः (कौमारभृत्यस्य) प्राचीनः समर्पित-ग्रन्थः कः?",
+      "prompt_en": "Which ancient text is devoted to कौमारभृत्य (paediatrics)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भेलसंहिता",
+          "text_en": "भेलसंहिता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भावप्रकाशः",
+          "text_en": "भावप्रकाश"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शार्ङ्गधरसंहिता",
+          "text_en": "शार्ङ्गधरसंहिता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "काश्यपसंहिता",
+          "text_en": "काश्यपसंहिता"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "काश्यपसंहिता (वृद्ध जीवक, मारीच कश्यप की शिक्षा; वात्स्य द्वारा संशोधित) कौमारभृत्य का ग्रन्थ है — नेपाल से खण्डित पाण्डुलिपि (§4.3)। भेलसंहिता एक ही अपूर्ण पाण्डुलिपि में है और कौमारभृत्य-विशिष्ट नहीं; शार्ङ्गधर कल्पना-ग्रन्थ है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q07",
+      "prompt_hi": "आत्रेय-सम्प्रदायः प्रधानतः कस्याः चिकित्सायाः?",
+      "prompt_en": "The आत्रेय lineage is primarily associated with which branch?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शल्यचिकित्सा",
+          "text_en": "शल्य (surgery)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अगदतन्त्रम्",
+          "text_en": "अगदतन्त्र (toxicology)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कायचिकित्सा",
+          "text_en": "कायचिकित्सा (general medicine)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शालाक्यम्",
+          "text_en": "शालाक्य (ENT)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "आत्रेय-सम्प्रदाय अग्निवेश → चरक से कायचिकित्सा की शाखा है, धन्वन्तरि-सम्प्रदाय सुश्रुत से शल्य की (§4.1)। शालाक्य और अगदतन्त्र तो अष्टाङ्ग के अङ्ग हैं (सु. सू. १/७), किसी सम्प्रदाय के विशेष चिह्न नहीं — इसलिए वे विकल्प भ्रामक हैं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q08",
+      "prompt_hi": "अशोकस्य द्वितीये शिलालेखे न लिखितम् —",
+      "prompt_en": "Which of these is NOT recorded in Ashoka's Rock Edict II?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पशूनां चिकित्सा",
+          "text_en": "medical treatment for animals"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आयुर्वेदस्य अष्टाङ्गविभाजनम्",
+          "text_en": "the eightfold division of आयुर्वेद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मनुष्याणां चिकित्सा",
+          "text_en": "medical treatment for men"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "औषधवृक्षाणां रोपणम्",
+          "text_en": "planting of medicinal herbs"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अशोक का द्वितीय शिलालेख मनुष्य और पशु दोनों की चिकित्सा तथा औषध-वृक्षों के रोपण का उल्लेख करता है (§4.3, §4.9)। अष्टाङ्ग-विभाजन सु. सू. १/७ का विषय है, किसी शिलालेख का नहीं — दोनों को जोड़ देना ही इस प्रश्न का जाल है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q09",
+      "prompt_hi": "एकः कर्ता, द्वौ ग्रन्थौ — अष्टाङ्गसंग्रहः अष्टाङ्गहृदयं च। कर्ता कः?",
+      "prompt_en": "One author, two texts — the अष्टाङ्गसंग्रह and the अष्टाङ्गहृदय. Who is the author?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अरुणदत्तः",
+          "text_en": "अरुणदत्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वाग्भटः",
+          "text_en": "वाग्भट"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "माधवकरः",
+          "text_en": "माधवकर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चक्रपाणिदत्तः",
+          "text_en": "चक्रपाणिदत्त"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "वाग्भट — अष्टाङ्गसंग्रह और अष्टाङ्गहृदय, लगभग ६–७वीं शताब्दी; एक या दो वाग्भट थे, यह विवाद है (§4.4)। चक्रपाणि चरक-टीकाकार हैं (आयुर्वेददीपिका), माधवकर निदान के, अरुणदत्त हृदय की सर्वाङ्गसुन्दरा के — सब 'अष्टाङ्ग' के पास बैठे नाम हैं, इसलिए भेद ज़रूरी।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q10",
+      "prompt_hi": "आयुर्वेददीपिका तथा निबन्धसंग्रह — एते क्रमशः कयोः संहितयोः टीके?",
+      "prompt_en": "The आयुर्वेददीपिका and the निबन्धसंग्रह are commentaries, respectively, on which two संहिता?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चरक, सुश्रुत",
+          "text_en": "चरक and सुश्रुत"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक, अष्टाङ्गहृदय",
+          "text_en": "चरक and अष्टाङ्गहृदय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत, चरक",
+          "text_en": "सुश्रुत and चरक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत, अष्टाङ्गहृदय",
+          "text_en": "सुश्रुत and अष्टाङ्गहृदय"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "आयुर्वेददीपिका चक्रपाणिदत्त की चरक-टीका है (११वीं शताब्दी) और निबन्धसंग्रह डल्हण की सुश्रुत-टीका (१२वीं) (§4.4)। क्रम उलट देना (c) सबसे सामान्य भूल है; अष्टाङ्गहृदय की टीका अरुणदत्त की सर्वाङ्गसुन्दरा है — तीसरा युग्म।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q11",
+      "prompt_hi": "नाडीपरीक्षायाः षडङ्गकल्पनायाः मानस्य च प्रमाणग्रन्थः कः?",
+      "prompt_en": "Which text is the standard source for नाडीपरीक्षा, षडङ्ग कल्पना and मान (metrology)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "भावप्रकाशः",
+          "text_en": "भावप्रकाश"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरकसंहिता",
+          "text_en": "चरकसंहिता"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शार्ङ्गधरसंहिता",
+          "text_en": "शार्ङ्गधरसंहिता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "माधवनिदानम्",
+          "text_en": "माधवनिदान"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "शार्ङ्गधरसंहिता (१३वीं शताब्दी) ही नाडीपरीक्षा, षडङ्ग कल्पना और मान की प्रमाण-पुस्तक है (§4.4, §4.6)। माधवनिदान निदान का, भावप्रकाश निघण्टु का — तीनों लघुत्रयी के ग्रन्थ हैं, इसीलिए नाम बदल जाते हैं; कल्पना और माप का एक ही घर है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q12",
+      "prompt_hi": "माधवनिदानस्य पञ्चविधे निदाने निम्नलिखितेषु कतमं न अन्तर्भवति?",
+      "prompt_en": "Which of these is NOT one of the five components of माधव's निदान?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पूर्वरूपम्",
+          "text_en": "पूर्वरूप"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उपशयः",
+          "text_en": "उपशय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सम्प्राप्तिः",
+          "text_en": "सम्प्राप्ति"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "औषधम्",
+          "text_en": "औषध (medicine)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "पञ्चक है — निदान, पूर्वरूप, रूप, उपशय, सम्प्राप्ति (§4.6)। औषध चिकित्सा का अङ्ग है, निदान का नहीं — पाँच में से एक हटाकर 'औषध' रख देना ही इस प्रश्न की चाल है, क्योंकि उपशय (औषध/आहार से लाभ) पहले से सूची में है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q13",
+      "prompt_hi": "लघुत्रय्या सह निम्नलिखितेषु कः न गण्यते?",
+      "prompt_en": "Which of these is NOT counted in the लघुत्रयी?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "वाग्भटः",
+          "text_en": "वाग्भट (अष्टाङ्गसंग्रह)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भावप्रकाशः",
+          "text_en": "भावप्रकाश"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शार्ङ्गधरसंहिता",
+          "text_en": "शार्ङ्गधरसंहिता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "माधवनिदानम्",
+          "text_en": "माधवनिदान"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "लघुत्रयी = माधवनिदान + शार्ङ्गधर + भावप्रकाश; वाग्भट बृहत्त्रयी का तीसरा स्तम्भ है (चरक, सुश्रुत, वाग्भट) (§4.6)। दोनों त्रयी में तीन-तीन ग्रन्थ हैं, इसलिए नाम-सूची याद रखे बिना यह भेद नहीं होता।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q14",
+      "prompt_hi": "पारद-धातु-भस्म-प्रधानं रसशास्त्रम् आयुर्वेदे प्रधानतया कस्मिन् काले प्रविष्टम्?",
+      "prompt_en": "In which period did रसशास्त्र — mercury, metals and भस्म — become prominent in आयुर्वेद?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "स्वातन्त्र्यानन्तरम्",
+          "text_en": "after independence"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "संहिताकाले",
+          "text_en": "संहिता period"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मध्यकाले",
+          "text_en": "medieval period"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ब्रिटिशकाले",
+          "text_en": "British period"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "रसशास्त्र मध्यकाल (लगभग ८–१७वीं शताब्दी) में उभरा; रसरत्नसमुच्चय लगभग १३वीं शताब्दी का (§4.4)। संहिताकाल में रसशास्त्र नहीं था — चरक-सुश्रुत की औषधियाँ वनस्पति-प्रधान हैं, इसलिए (b) गलत; ब्रिटिश काल में तो यह पतन का दौर है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q15",
+      "prompt_hi": "फिरङ्ग-रोगस्य वर्णनं कस्मिन् ग्रन्थे, यः तस्य कालस्य सङ्केतः?",
+      "prompt_en": "फिरङ्ग (syphilis) is described in which text, a marker of its period?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अष्टाङ्गहृदयम्",
+          "text_en": "अष्टाङ्गहृदय"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भावप्रकाशः",
+          "text_en": "भावप्रकाश"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "माधवनिदानम्",
+          "text_en": "माधवनिदान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चरकसंहिता",
+          "text_en": "चरकसंहिता"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "भावमिश्र का भावप्रकाश (१६वीं शताब्दी) फिरङ्ग जैसे नए रोगों का वर्णन करता है — यह उस युग के सम्पर्क का चिह्न है (§4.4)। चरक, सुश्रुत और वाग्भट उससे बहुत पहले के हैं, इसलिए 'नया रोग' उनमें नहीं मिलेगा; माधवनिदान निदान का ग्रन्थ है, पर फिरङ्ग का उल्लेख भावप्रकाश का विषय है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q16",
+      "prompt_hi": "यूनानी-पद्धतेः मूलसिद्धान्तः कः?",
+      "prompt_en": "What is the core principle of the यूनानी (Unani) system?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "षण्णवतिः तत्त्वानि",
+          "text_en": "96 thathuvas"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "यिन्-याङ्",
+          "text_en": "yin and yang"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "त्रयः दोषाः",
+          "text_en": "the three दोष"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चत्वारः ह्यूमराः — रक्त, कफ, पित्त, कृष्णपित्त",
+          "text_en": "the four humours — blood, phlegm, bile, black bile"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "यूनानी में चार ह्यूमर (अरकान्-ए-अर्बा) हैं — रक्त, कफ, पीत पित्त, कृष्ण पित्त (§4.7)। तीन दोष आयुर्वेद का, ९६ तत्त्व सिद्ध का, यिन-याङ चीनी पद्धति का — चारों पद्धतियाँ एक ही तालिका में हैं, इसलिए सिद्धान्त बदलना आसान है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q17",
+      "prompt_hi": "'समः समं शमयति' इत्यस्य आधारेण 'like cures like' का पद्धतिः, तस्य प्रवर्तकः कः?",
+      "prompt_en": "Which system works on 'like cures like', and who founded it?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "यूनानी — इब्न सीना",
+          "text_en": "यूनानी — Ibn Sina"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "होम्योपैथी — हानेमान",
+          "text_en": "homeopathy — Hahnemann"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सिद्धः — अगस्त्यः",
+          "text_en": "सिद्ध — Agastya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नेचुरोपैथी — कुह्ने",
+          "text_en": "naturopathy — Kuhne"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "होम्योपैथी, हानेमान, १८वीं शताब्दी का अन्त (§4.7)। नेचुरोपैथी प्रकृति-चिकित्सा है और दवा नहीं देती; सिद्ध और यूनानी के सिद्धान्त भिन्न हैं (९६ तत्त्व; चार ह्यूमर) — 'समः समं शमयति' का सूत्र केवल होम्योपैथी का है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q18",
+      "prompt_hi": "सुरपालः, पालकाप्यः, शालिहोत्रः — एते क्रमशः केषां ग्रन्थानां कर्तारः?",
+      "prompt_en": "सुरपाल, पालकाप्य and शालिहोत्र are the authors, respectively, of which texts?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "हस्त्यायुर्वेद, अश्वायुर्वेद, वृक्षायुर्वेद",
+          "text_en": "हस्त्यायुर्वेद, अश्वायुर्वेद, वृक्षायुर्वेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अश्वायुर्वेद, वृक्षायुर्वेद, हस्त्यायुर्वेद",
+          "text_en": "अश्वायुर्वेद, वृक्षायुर्वेद, हस्त्यायुर्वेद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वृक्षायुर्वेद, हस्त्यायुर्वेद, अश्वायुर्वेद",
+          "text_en": "वृक्षायुर्वेद, हस्त्यायुर्वेद, अश्वायुर्वेद"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वृक्षायुर्वेद, अश्वायुर्वेद, हस्त्यायुर्वेद",
+          "text_en": "वृक्षायुर्वेद, अश्वायुर्वेद, हस्त्यायुर्वेद"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.8: वृक्षायुर्वेद — सुरपाल; हस्त्यायुर्वेद (मातङ्गलीला) — पालकाप्य; अश्वायुर्वेद (अश्वशास्त्र) — शालिहोत्र। तीन नाम, तीन प्राणी-वर्ग, और क्रम बदलते ही उत्तर बदल जाता है — इसीलिए यह प्रश्न क्रम पर टिका है, केवल नाम याद रखने से नहीं चलेगा।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q19",
+      "prompt_hi": "हस्तिनां चिकित्सायाः ग्रन्थः मातङ्गलीला इति अपि उच्यते। तस्य कर्ता कः?",
+      "prompt_en": "The text on elephant medicine, also called मातङ्गलीला, was written by whom?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पालकाप्यः",
+          "text_en": "पालकाप्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शालिहोत्रः",
+          "text_en": "शालिहोत्र"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुरपालः",
+          "text_en": "सुरपाल"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नकुलः",
+          "text_en": "नकुल"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "हस्त्यायुर्वेद पालकाप्य का है, जिसे मातङ्गलीला भी कहते हैं (§4.8)। शालिहोत्र अश्वों के, सुरपाल वृक्षों के; नकुल की अश्वचिकित्सा भी उद्धृत होती है — चारों 'पशु-आयुर्वेद' के नाम हैं, इसलिए प्राणी देखकर उत्तर चुनना पड़ता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q20",
+      "prompt_hi": "स्वातन्त्र्यानन्तरं देशीयचिकित्सायाः प्रथमः क्रमबद्धः सर्वेक्षणः कया समित्या कृतः?",
+      "prompt_en": "Which committee made the first systematic survey of indigenous medicine after independence?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दवे समित्या",
+          "text_en": "the Dave Committee"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उडुपा समित्या",
+          "text_en": "the Udupa Committee"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "भोरे समित्या",
+          "text_en": "the Bhore Committee"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चोपड़ा समित्या",
+          "text_en": "the Chopra Committee"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "चोपड़ा समिति (१९४६–४८) देशीय चिकित्सा का प्रथम क्रमबद्ध सर्वेक्षण करती है — प्रशिक्षण, अनुसन्धान और पञ्जीकरण की सिफारिश सहित (§4.12)। भोरे समिति (१९४३–४६) स्वास्थ्य-सर्वेक्षण करती है, देशीय चिकित्सा का सर्वेक्षण नहीं — दोनों १९४० के दशक की हैं, इसलिए यही युग्म सबसे अधिक गड़बड़ाता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q21",
+      "prompt_hi": "यदि केनचित् २०१८ तमे वर्षे पृष्टम् — 'आयुर्वेद-शिक्षायाः नियामकं केन्द्रीयम् अधिकरणं किम्?' — तदा तत्कालीनं समाधानम्?",
+      "prompt_en": "If a student asked in 2018, 'which central council regulates Ayurvedic education?', the correct answer then was:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "NCISM",
+          "text_en": "NCISM"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "CCRAS",
+          "text_en": "CCRAS"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "CCIM",
+          "text_en": "CCIM"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "PCIM&H",
+          "text_en": "PCIM&H"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "२०१८ में CCIM ही नियामक थी — IMCC अधिनियम १९७० के अन्तर्गत, १९७१ से (§4.5, §4.12)। NCISM २०२० के अधिनियम से आया और ११ जून २०२१ से CCIM का स्थान लिया; CCRAS शोध-परिषद् है, नियामक नहीं — इसलिए प्रश्न 'किस वर्ष' पर टिका है, केवल नाम पर नहीं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q22",
+      "prompt_hi": "१९७८ तमे वर्षे आयुर्वेद-अनुसन्धानस्य हेतोः किं स्थापितम्?",
+      "prompt_en": "What was established in 1978 for Ayurvedic research?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "NCISM",
+          "text_en": "NCISM"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "CCRAS",
+          "text_en": "CCRAS"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "CCIM",
+          "text_en": "CCIM"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ministry of AYUSH",
+          "text_en": "Ministry of AYUSH"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "३० मार्च १९७८ को CCRIMH विभाजित हुआ और CCRAS पञ्जीकृत हुआ (२०११ में नाम Central Council for Research in Ayurvedic Sciences) (§4.5)। CCIM नियामक है (१९७१), मन्त्रालय २०१४ का, NCISM २०२१ का — एक ही वर्ष में 'शोध' और 'नियमन' को मिला देना ही भूल है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q23",
+      "prompt_hi": "विभागीय विकासस्य सम्यक् क्रमः कः?",
+      "prompt_en": "Which sequence of departmental development is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ISM&H (१९९५) → AYUSH (२००३) → Ministry (२०१४)",
+          "text_en": "ISM&H (1995) → AYUSH (2003) → Ministry (2014)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ministry (१९९५) → AYUSH (२००३) → ISM&H (२०१४)",
+          "text_en": "Ministry (1995) → AYUSH (2003) → ISM&H (2014)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ISM&H (१९९५) → Ministry (२००३) → AYUSH (२०१४)",
+          "text_en": "ISM&H (1995) → Ministry (2003) → AYUSH (2014)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "AYUSH (१९९५) → ISM&H (२००३) → Ministry (२०१४)",
+          "text_en": "AYUSH (1995) → ISM&H (2003) → Ministry (2014)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.5: १९९५ में Department of ISM&H, नवम्बर २००३ में उसका नाम AYUSH, और ९ नवम्बर २०१४ में पूर्ण मन्त्रालय। क्रम में 'विभाग → नामान्तर → मन्त्रालय' यही एकमात्र सही शृंखला है; (c) मन्त्रालय को २००३ में रखकर क्रम तोड़ देता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q24",
+      "prompt_hi": "प्रथमः आयुर्वेद-दिवसः कस्मिन् वर्षे, तथा २०२५ तः कः दिनः नियतः?",
+      "prompt_en": "In which year was the first Ayurveda Day observed, and which date is fixed from 2025?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "२०१६, धन्वन्तरि-जयन्ती",
+          "text_en": "2016, Dhanvantari Jayanti"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "२०१४, धनतेरस",
+          "text_en": "2014, Dhanteras"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "२०१७, २३ सितम्बर",
+          "text_en": "2017, 23 September"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "२०१६, २३ सितम्बर",
+          "text_en": "2016, 23 September"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "प्रथम आयुर्वेद दिवस २०१६ में धन्वन्तरि जयन्ती/धनतेरस पर मनाया गया, और मार्च २०२५ की राजपत्र-अधिसूचना से हर वर्ष २३ सितम्बर नियत हुआ (§4.5)। (a) केवल पुराना दिन बताता है और नया नहीं; (b) में वर्ष ही गलत है — मन्त्रालय २०१४ का, दिवस २०१६ का।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q25",
+      "prompt_hi": "जामनगरे स्थितं WHO Global Centre for Traditional Medicine कस्मिन् वर्षे स्थापितम्?",
+      "prompt_en": "The WHO Global Centre for Traditional Medicine at Jamnagar was set up in which year?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "२०२२",
+          "text_en": "2022"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "२०२४",
+          "text_en": "2024"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "२०१७",
+          "text_en": "2017"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "२०२०",
+          "text_en": "2020"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "WHO Global Centre for Traditional Medicine, जामनगर (२०२२) (§4.5)। उसी शहर में ITRA है, जिसे २०२० में राष्ट्रीय महत्व का संस्थान बनाया गया — दोनों जामनगर में हैं, इसलिए वर्ष बदल जाता है; २०१७ AIIA नवदेहली का है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q26",
+      "prompt_hi": "TKDL (२००१) किमर्थं स्थापिता?",
+      "prompt_en": "Why was the TKDL set up in 2001?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आयुर्वेद-पाठ्यक्रमस्य नियमनाय",
+          "text_en": "to regulate the Ayurveda curriculum"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भारतीय-औषधज्ञानस्य दुरुपयोगि-पेटेण्ट्-निवारणाय",
+          "text_en": "to prevent wrongful patenting of Indian medicinal knowledge"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आयुर्वेद-चिकित्सकानां पञ्जीकरणाय",
+          "text_en": "to register Ayurvedic practitioners"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "औषधानां मानकीकरणाय",
+          "text_en": "to standardise drugs"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "TKDL = Traditional Knowledge Digital Library (२००१), उद्देश्य भारतीय औषध-ज्ञान के गलत पेटेंट को रोकना (§4.11)। मानकीकरण PCIM&H का काम है और पञ्जीकरण नियामक परिषद् का — चारों विकल्प 'व्यवस्था' से जुड़े हैं, पर TKDL का काम केवल पेटेंट-रक्षा है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q27",
+      "prompt_hi": "WHO-ICD-11 (२०१९) मध्ये पारम्परिकचिकित्सायाः अध्यायः समाविष्टः। अस्य वैश्वीकरण-सन्दर्भे कः अर्थः?",
+      "prompt_en": "WHO's ICD-11 (2019) includes a chapter on traditional medicine. In the context of globalisation, this means:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आयुर्वेदः सर्वत्र कानूनी रूपेण अनिवार्यः जातः",
+          "text_en": "आयुर्वेद has become legally mandatory everywhere"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आयुर्वेद-शिक्षायाः केन्द्रीय-नियामकः परिवर्तितः",
+          "text_en": "the central regulator of Ayurvedic education was changed"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आयुर्वेद-औषधानां पेटेण्ट् स्वतः सिद्धः",
+          "text_en": "patents on Ayurvedic drugs are granted automatically"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पारम्परिक-निदानानि अन्तर्राष्ट्रीय-वर्गीकरणे स्थानं प्राप्तवन्ति",
+          "text_en": "traditional diagnoses have gained a place in an international classification"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "ICD-11 में पारम्परिक चिकित्सा का अध्याय जुड़ना वैश्वीकरण का प्रमाण है — निदानों को अन्तर्राष्ट्रीय वर्गीकरण में स्थान मिलना, न कि कानूनी अनिवार्यता (§4.11)। पेटेंट तो TKDL का विषय है और नियामक-परिवर्तन NCISM (२०२१) का — तीनों अलग घटनाएँ हैं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q28",
+      "prompt_hi": "पारम्परिकचिकित्सायाः प्राथमिकस्वास्थ्यसेवायां स्थानं दत्तम् — का घोषणा, कस्मिन् वर्षे?",
+      "prompt_en": "Which declaration, and in which year, gave traditional medicine a place in primary health care?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ICD-11, २०१९",
+          "text_en": "ICD-11, 2019"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "भोरे समितिः, १९४६",
+          "text_en": "Bhore Committee, 1946"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अल्मा-आटा, १९७८",
+          "text_en": "Alma-Ata, 1978"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अल्मा-आटा, १९९५",
+          "text_en": "Alma-Ata, 1995"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "WHO की अल्मा-आटा घोषणा १९७८ में हुई और उसी ने पारम्परिक चिकित्सा को प्राथमिक स्वास्थ्य सेवा में जगह दी (§4.11)। १९९५ ISM&H विभाग का वर्ष है और ICD-11 २०१९ का — वर्ष और घटना दोनों बदल जाते हैं; भोरे समिति स्वास्थ्य-सर्वेक्षण है, घोषणा नहीं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q29",
+      "prompt_hi": "१८३५ तमे वर्षे भारते राज्यवैद्यशिक्षा पाश्चात्त्यपद्धतौ नीता। तत् कस्मात् कारणात्?",
+      "prompt_en": "In 1835 state medical education in India was turned to the Western system. Which event marks it?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "IMCC-अधिनियमः",
+          "text_en": "the IMCC Act"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "NCISM-अधिनियमः",
+          "text_en": "the NCISM Act"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कलकत्ता-मेडिकल-कालेजस्य स्थापना, मेकॉले-नीतिः",
+          "text_en": "the founding of Calcutta Medical College under Macaulay's policy"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भोरे-समितेः प्रतिवेदनम्",
+          "text_en": "the Bhore Committee report"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१८३५ में कलकत्ता मेडिकल कॉलेज की स्थापना के साथ राजकीय शिक्षा पाश्चात्त्य पद्धति पर आ गई (मेकॉले की शैक्षिक नीति) (§4.9)। IMCC १९७० का, भोरे १९४३–४६ का, NCISM २०२० का — तीनों बाद के हैं, इसलिए 'सबसे पहला मोड़' यही १८३५ है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q30",
+      "prompt_hi": "मुगलकाले आयुर्वेदस्य स्थितिः का?",
+      "prompt_en": "What was the status of Ayurveda under the Mughals?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "यूनानी-चिकित्सा शिखरे, आयुर्वेदः ग्राम्य-गुरुकुल-परम्परायां सीमितः",
+          "text_en": "Unani rose at court while Ayurveda continued in village and गुरुकुल practice"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "आयुर्वेदः सर्वथा नष्टः",
+          "text_en": "Ayurveda disappeared entirely"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "राजकीय आश्रयः पूर्णतः अक्षुण्णः",
+          "text_en": "royal patronage continued intact"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आयुर्वेदः राज्यस्य एकमात्रः पद्धतिः",
+          "text_en": "Ayurveda became the state's only system"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.9: मुगल काल में यूनानी चिकित्सा राजदरबार में शिखर पर थी, संस्कृत ग्रन्थ फ़ारसी में अनूदित हुए (मदन-उल-शिफ़ा, तिब्ब-ए-शिफ़ा), और आयुर्वेद गाँवों व गुरुकुल परम्परा में चलता रहा — 'राजकीय आश्रय का ह्रास', 'विलोप' नहीं। यही शब्द-भेद इस प्रश्न का केंद्र है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q31",
+      "prompt_hi": "बुद्धकाले राजगृहस्य विख्यातः बालचिकित्सकः, बुद्धस्य चिकित्सकः कः?",
+      "prompt_en": "The celebrated physician of the Buddha's time, physician to the Buddha, was:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "काश्यपः",
+          "text_en": "काश्यप"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अग्निवेशः",
+          "text_en": "अग्निवेश"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "नागार्जुनः",
+          "text_en": "नागार्जुन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जीवकः",
+          "text_en": "जीवक"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.3 (Buddhist period): जीवक कौमारभृत्य, बुद्ध के चिकित्सक; बौद्ध विहारों में चिकित्सालय भी जुड़े। अग्निवेश चरक-परम्परा के, नागार्जुन सुश्रुत-संस्करण से जुड़े हैं — दोनों अलग युग और अलग कथा।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q32",
+      "prompt_hi": "चिकित्सायाः शिक्षायाः प्राचीनकेन्द्रे कति प्रसिद्धे?",
+      "prompt_en": "Which two ancient centres are named for medical learning in the chapter?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "काशी, काञ्ची",
+          "text_en": "काशी and काञ्ची"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "तक्षशिला, नालन्दा",
+          "text_en": "तक्षशिला and नालन्दा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "उज्जयिनी, मथुरा",
+          "text_en": "उज्जयिनी and मथुरा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वाराणसी, पाटलीपुत्रम्",
+          "text_en": "वाराणसी and पाटलीपुत्र"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.3: बौद्ध काल में तक्षशिला और नालन्दा में चिकित्सा पढ़ाई जाती थी। शेष तीनों युग्म परम्परा में विद्या-केन्द्र हैं, पर अध्याय ने केवल तक्षशिला और नालन्दा का नाम लिया है — इसलिए उत्तर अध्याय के पाठ से तय होता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q33",
+      "prompt_hi": "गणनाथ सेनः (१८४७–१९०८) काभ्यां कार्याभ्यां स्मर्यते?",
+      "prompt_en": "आचार्य गणनाथ सेन (1847–1908) is remembered for which two contributions?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चरक-अङ्ग्रेजी-अनुवादः, पत्रिका-सम्पादनं च",
+          "text_en": "an English चरक translation, and journal editorship"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरक-संस्करणं, आयुर्वेद-शिक्षायाः सर्ववर्णेभ्यः उद्घाटनं च",
+          "text_en": "a चरक edition, and opening Ayurvedic learning to all castes"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कोट्टक्कल-संस्थापना, औषध-निर्माणं च",
+          "text_en": "founding Kottakkal, and drug manufacture"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत-टीका, रसशाला-स्थापनं च",
+          "text_en": "a सुश्रुत commentary, and a रसशाला"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.10: गणनाथ सेन — चरक का संस्करण और आयुर्वेद-शिक्षा को सभी वर्णों के लिए खोलना, बंगाल का पहला संगठित आयुर्वेद-आन्दोलन। कोट्टक्कल वारियर का, अङ्ग्रेजी अनुवाद श्रीकण्ठमूर्ति का — तीनों नाम 'आधुनिक आयुर्वेद' में हैं, इसलिए कार्य बदल जाता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q34",
+      "prompt_hi": "यादवजी त्रिकमजी (१८६४–१९४७) किं कार्यं कृतवान्?",
+      "prompt_en": "What did आचार्य यादवजी त्रिकमजी (1864–1947) do?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चरक-सुश्रुतयोः समीक्षात्मकसंस्करणे (Nirnaya Sagar)",
+          "text_en": "the critical editions of चरक and सुश्रुत (Nirnaya Sagar)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरकस्य आङ्ग्लानुवादम्",
+          "text_en": "an English translation of चरक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "आर्य-वैद्य-शालायाः स्थापनाम्",
+          "text_en": "the founding of आर्य वैद्य शाला"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भावप्रकाश-हिन्दीटीकाम्",
+          "text_en": "a Hindi commentary on भावप्रकाश"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.10: त्रिकमजी के समीक्षात्मक संस्करण (निर्णयसागर प्रेस) आज भी पूरे क्षेत्र में उद्धृत होते हैं। आर्य वैद्य शाला वारियर की, अङ्ग्रेजी चरक श्रीकण्ठमूर्ति का — तीनों एक ही सूची में, तीन अलग कार्य।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q35",
+      "prompt_hi": "कोट्टक्कल्-स्थितायाः आर्य-वैद्य-शालायाः (१९०२) संस्थापकः कः, तस्याः महत्त्वं च किम्?",
+      "prompt_en": "Who founded आर्य वैद्य शाला, Kottakkal (1902), and what does it model?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गणनाथ सेनः — शिक्षण-केन्द्रम्",
+          "text_en": "Gananath Sen — a teaching centre"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "यादवजी त्रिकमजी — संस्करण-केन्द्रम्",
+          "text_en": "Yadavji Trikamji — an editorial centre"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पी. एस. वारियरः — आधुनिक आयुर्वेद-संस्था तथा औषधालयस्य आदर्शः",
+          "text_en": "P. S. Varier — the model of a modern Ayurvedic institution and pharmacy"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पी. एम. मेहता — अनुसन्धान-केन्द्रम्",
+          "text_en": "P. M. Mehta — a research centre"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.10: वारियर (१८६९–१९२४) ने १९०२ में कोट्टक्कल में आर्य वैद्य शाला स्थापित की — आधुनिक आयुर्वेद-संस्था और औषधालय का आदर्श, जो आज भी चलता है। शेष तीनों सम्पादक या शिक्षक हैं, संस्थापक नहीं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q36",
+      "prompt_hi": "आयुर्वेद-प्रचारस्य आधुनिके युगे 'संस्थान-आधारितः' विकासः कुत्र दृश्यते?",
+      "prompt_en": "Which pair correctly matches an institute to its city?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "NIA — जामनगरम्",
+          "text_en": "NIA — Jamnagar"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "RAV — वाराणसी",
+          "text_en": "RAV — Varanasi"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ITRA — जयपुरम्",
+          "text_en": "ITRA — Jaipur"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "AIIA — नवदेहली",
+          "text_en": "AIIA — New Delhi"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.5 'Institutions to know': AIIA नवदेहली (२०१७), NIA जयपुर (१९७६), ITRA जामनगर (पूर्व IPGT&RA), RAV नवदेहली, BHU वाराणसी। (c), (a), (b) में शहर आपस में बदले हुए हैं — तीनों आयुर्वेद संस्थान, तीन अलग शहर, इसलिए यह युग्म-प्रश्न है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q37",
+      "prompt_hi": "दवे-समितेः कार्यक्षेत्रं किम् आसीत्?",
+      "prompt_en": "What was the Dave Committee's remit?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शिक्षा-मानकानि",
+          "text_en": "education standards"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "औषध-मानकानि (drug standards)",
+          "text_en": "drug standards"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "स्वास्थ्य-सर्वेक्षणम्",
+          "text_en": "a health survey"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अनुसन्धान-संरचना",
+          "text_en": "research structures"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.12: दवे समिति (१९४६) — आयुर्वेद की औषध और फार्मेसी मानक। शिक्षा-मानक श्रीवास्तव समिति के, अनुसन्धान उडुपा के, स्वास्थ्य-सर्वेक्षण भोरे के — चार समितियाँ, चार अलग काम, और सब १९४०–७० के दशकों की।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q38",
+      "prompt_hi": "उडुपा-समितेः श्रीवास्तव-समितेः च कार्यक्षेत्रे क्रमेण के?",
+      "prompt_en": "The Udupa and Shrivastava committees dealt, respectively, with:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शिक्षा-मानकानि, अनुसन्धानम्",
+          "text_en": "education standards, and research"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अनुसन्धानम्, औषध-मानकानि",
+          "text_en": "research, and drug standards"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अनुसन्धानम्, शिक्षा-मानकानि",
+          "text_en": "research, and education standards"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "औषध-मानकानि, अनुसन्धानम्",
+          "text_en": "drug standards, and research"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.12: उडुपा समिति (१९७० का दशक) — अनुसन्धान और वैज्ञानिक अध्ययन, जिससे CCRAS-जैसी संरचनाएँ बनीं; श्रीवास्तव समिति — आयुर्वेद-शिक्षा के मानक। क्रम उलटना (a) और औषध-मानक दवे समिति का विषय है (d, b) — तीन समितियाँ, तीन काम।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q39",
+      "prompt_hi": "भेलसंहितायाः विषये कतमं कथनं सम्यक्?",
+      "prompt_en": "Which statement about the भेल संहिता is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कौमारभृत्यस्य प्रमुखग्रन्थः",
+          "text_en": "it is the principal text of कौमारभृत्य"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवलं टीका-रूपेण प्राप्ता",
+          "text_en": "it survives only as a commentary"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पूर्णा, अष्टौ स्थानानि",
+          "text_en": "it is complete, with eight स्थान"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "एका एव अपूर्णा पाण्डुलिपिः (तञ्जावूर)",
+          "text_en": "it survives in a single incomplete manuscript (Thanjavur)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.3: भेल (अग्निवेश के सहपाठी) की संहिता एक ही अपूर्ण पाण्डुलिपि में मिलती है, इसीलिए उसका काल अनिश्चित है। कौमारभृत्य का प्रमुख ग्रन्थ काश्यपसंहिता है — (a) यही भ्रम पैदा करता है; (c) चरक का लक्षण है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q40",
+      "prompt_hi": "निम्नलिखितेषु कः ग्रन्थः संग्रह-कालस्य (लगभग ५००–१५०० CE) न?",
+      "prompt_en": "Which of these belongs to the संग्रह period (c. 500–1500 CE)?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अष्टाङ्गसंग्रहः",
+          "text_en": "अष्टाङ्गसंग्रह"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चरकसंहिता",
+          "text_en": "चरकसंहिता"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुतसंहिता",
+          "text_en": "सुश्रुतसंहिता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "काश्यपसंहिता",
+          "text_en": "काश्यपसंहिता"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.4: संग्रह-काल में वाग्भट के अष्टाङ्गसंग्रह और अष्टाङ्गहृदय, माधवनिदान, शार्ङ्गधर आदि आते हैं। चरक और सुश्रुत संहिता-काल के हैं और काश्यप भी उसी पुराने स्तर का — इसलिए 'संग्रह' शब्द सुनकर वाग्भट चुनना पड़ता है, कोई भी पुराना ग्रन्थ नहीं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q41",
+      "prompt_hi": "मध्यकालीननिघण्टुषु प्रधानः, कक्षायां सर्वाधिकप्रयुक्तः कः?",
+      "prompt_en": "Which medieval निघण्टु is the principal one, and the most used in the classroom?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "राज-निघण्टुः",
+          "text_en": "राज निघण्टु"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "धन्वन्तरि-निघण्टुः",
+          "text_en": "धन्वन्तरि निघण्टु"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मदनपाल-निघण्टुः",
+          "text_en": "मदनपाल निघण्टु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भावप्रकाश-निघण्टुः",
+          "text_en": "भावप्रकाश निघण्टु"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.4, §4.6: भावमिश्र का भावप्रकाश-निघण्टु मध्यकाल का प्रधान निघण्टु है और कक्षा में सर्वाधिक प्रयुक्त। धन्वन्तरि, राज और मदनपाल निघण्टु भी उसी सूची में हैं — इसलिए 'प्रधान' और 'सर्वाधिक प्रयुक्त' शब्द ही उत्तर तय करते हैं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q42",
+      "prompt_hi": "योगरत्नाकरः कस्यां शताब्द्यां, कस्य परम्परायाः?",
+      "prompt_en": "The योगरत्नाकर belongs to which century and tradition?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१३वीं शताब्दी, रसशास्त्रम्",
+          "text_en": "13th century, रसशास्त्र"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१७वीं शताब्दी, चिकित्सा-संग्रहः",
+          "text_en": "17th century, a compendium of treatment"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१६वीं शताब्दी, निघण्टुः",
+          "text_en": "16th century, a निघण्टु"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "११वीं शताब्दी, टीका",
+          "text_en": "11th century, a commentary"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.4: योगरत्नाकर लगभग १७वीं शताब्दी का चिकित्सा-संग्रह है। १३वीं रसरत्नसमुच्चय की, १६वीं भावप्रकाश की, ११वीं चक्रपाणि की — चारों शताब्दियाँ अध्याय की तालिका में हैं, इसलिए ग्रन्थ-प्रकार के साथ शताब्दी जोड़नी पड़ती है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q43",
+      "prompt_hi": "चक्रदत्तस्य कर्ता कः, सः चरके कां टीकां लिखत्?",
+      "prompt_en": "Who wrote the चक्रदत्त, and which चरक commentary is his?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चक्रपाणिदत्तः — आयुर्वेददीपिका",
+          "text_en": "चक्रपाणिदत्त — आयुर्वेददीपिका"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "डल्हणः — निबन्धसंग्रह",
+          "text_en": "डल्हण — निबन्धसंग्रह"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "माधवकरः — रुग्विनिश्चयः",
+          "text_en": "माधवकर — रुग्विनिश्चय"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अरुणदत्तः — सर्वाङ्गसुन्दरा",
+          "text_en": "अरुणदत्त — सर्वाङ्गसुन्दरा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.4: चक्रपाणिदत्त (११वीं शताब्दी) — चक्रदत्त और चरक पर आयुर्वेददीपिका। डल्हण की टीका सुश्रुत पर है (निबन्धसंग्रह), अरुणदत्त की हृदय पर (सर्वाङ्गसुन्दरा), माधवकर का ग्रन्थ निदान है, टीका नहीं — इसलिए 'कर्ता + टीका' का युग्म ही उत्तर है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q44",
+      "prompt_hi": "औषध-संहितायाः (Pharmacopoeia) आयोगः PCIM&H कुत्र स्थितः?",
+      "prompt_en": "Where is the Pharmacopoeia Commission for Indian Medicine & Homoeopathy (PCIM&H) located?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नवदेहली",
+          "text_en": "New Delhi"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जयपुरम्",
+          "text_en": "Jaipur"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गाज़ियाबादम्",
+          "text_en": "Ghaziabad"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जामनगरम्",
+          "text_en": "Jamnagar"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.5 'Institutions to know': PCIM&H गाज़ियाबाद में। जामनगर ITRA और WHO-GCTM का, जयपुर NIA का, नवदेहली AIIA और RAV का — चारों एक ही सूची में हैं, इसलिए संस्था-कार्य से शहर तय करना पड़ता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q45",
+      "prompt_hi": "राष्ट्रीय-आयुर्वेद-संस्थानम् (NIA) कदा, कुत्र स्थापितम्?",
+      "prompt_en": "The National Institute of Ayurveda (NIA) was set up when and where?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "२०१७, नवदेहली",
+          "text_en": "2017, New Delhi"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१९६७, जामनगरम्",
+          "text_en": "1967, Jamnagar"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "२०२०, जामनगरम्",
+          "text_en": "2020, Jamnagar"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१९७६, जयपुरम्",
+          "text_en": "1976, Jaipur"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "§4.5: NIA जयपुर, १९७६। १९६७ गुजरात आयुर्वेद विश्वविद्यालय (जामनगर) का, २०१७ AIIA नवदेहली का, २०२० ITRA के राष्ट्रीय महत्व का — चारों तिथियाँ एक ही अनुच्छेद में हैं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q46",
+      "prompt_hi": "गुजरात-आयुर्वेद-विश्वविद्यालयः (जामनगर) कस्मिन् वर्षे स्थापितः?",
+      "prompt_en": "Gujarat Ayurved University, Jamnagar, was established in:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१९६७",
+          "text_en": "1967"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "२०२२",
+          "text_en": "2022"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१९७६",
+          "text_en": "1976"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "२०१७",
+          "text_en": "2017"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.5: १९६७ — गुजरात आयुर्वेद विश्वविद्यालय, जामनगर; वहीं ITRA (पूर्व IPGT&RA) और WHO-GCTM (२०२२) भी हैं। १९७६ NIA जयपुर का वर्ष है — दोनों 'संस्थान-स्थापना' के वर्ष हैं, इसलिए यहाँ तिथि ही निर्णायक है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q47",
+      "prompt_hi": "चरक-वाग्भटयोः आङ्ग्लानुवादैः पूरे आङ्ग्ल-माध्यम-पाठ्यक्रमे प्रसिद्धः कः?",
+      "prompt_en": "Whose English translations of चरक and वाग्भट are used across the English-medium curriculum?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बी. जी. घाणेकरः",
+          "text_en": "B. G. Ghanekar"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "प्रियव्रत शर्मा",
+          "text_en": "Priyavrat Sharma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "के. आर. श्रीकण्ठमूर्तिः",
+          "text_en": "K. R. Srikanthamurthy"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सी. द्वारकानाथः",
+          "text_en": "C. Dwarkanath"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.10: श्रीकण्ठमूर्ति — चरक और वाग्भट (बृहत्त्रयी) के अङ्ग्रेजी अनुवाद, जो पूरे आङ्ग्ल-माध्यम पाठ्यक्रम में चलते हैं। प्रियव्रत शर्मा का काम हिन्दी-चरक का है, घाणेकर का सुश्रुत-टीका का — भाषा बदलते ही नाम बदल जाता है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q48",
+      "prompt_hi": "आचार्य प्रियव्रत शर्मा (१९२०–१९९९) कस्मै कार्याय प्रसिद्धाः?",
+      "prompt_en": "आचार्य प्रियव्रत शर्मा (1920–1999) is known for:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आङ्ग्ल-अनुवादान्",
+          "text_en": "English translations"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हिन्दी-टीका-सहितः चरकः, अनेकानां ग्रन्थानां मानक-हिन्दी-संस्करणानि च",
+          "text_en": "the चरक with Hindi commentary, and standard Hindi editions of many texts"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चरक-सुश्रुतयोः समीक्षात्मकसंस्करणे",
+          "text_en": "critical editions of चरक and सुश्रुत"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आर्य-वैद्य-शालायाः स्थापनाम्",
+          "text_en": "founding आर्य वैद्य शाला"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "§4.10: प्रियव्रत शर्मा आधुनिक युग के बड़े सम्पादक-अनुवादक हैं — हिन्दी टीका सहित चरक और अनेक ग्रन्थों के मानक हिन्दी संस्करण। समीक्षात्मक संस्करण त्रिकमजी के, अङ्ग्रेजी अनुवाद श्रीकण्ठमूर्ति के — तीन अलग योगदान।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q49",
+      "prompt_hi": "चतसृषु पद्धतिषु का दक्षिणभारते (तमिलभाषायां) उत्पन्ना, तस्याः तत्त्वसंख्या का?",
+      "prompt_en": "Which of the systems arose in South India (Tamil), and how many तत्त्व does it count?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सिद्धः — षण्णवतिः",
+          "text_en": "सिद्ध — 96"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सोवा-रिग्पा — पञ्च",
+          "text_en": "Sowa-Rigpa — five"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "यूनानी — चत्वारि",
+          "text_en": "यूनानी — four"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नेचुरोपैथी — अष्टौ",
+          "text_en": "naturopathy — eight"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "§4.7: सिद्ध (दक्षिण भारत, तमिल) — ९६ तत्त्व और मुक्कुट्रम्। यूनानी के चार ह्यूमर, सोवा-रिग्पा तिब्बती बौद्ध चिकित्सा — पद्धति और संख्या दोनों बदल जाते हैं; प्रश्न में 'दक्षिण भारत' और 'तत्त्वसंख्या' दोनों एक साथ पूछे गए हैं।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    },
+    {
+      "question_id": "sn.ai.part-b.ayurveda-itihas.set-1.q50",
+      "prompt_hi": "Ministry of AYUSH इति नाम २०२१ तमे वर्षे परिवर्त्य किम् अभवत्?",
+      "prompt_en": "In 2021 the Ministry of AYUSH was renamed as:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "NCISM",
+          "text_en": "NCISM"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ministry of ISM&H",
+          "text_en": "Ministry of ISM&H"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ministry of Ayush",
+          "text_en": "Ministry of Ayush"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Department of AYUSH",
+          "text_en": "Department of AYUSH"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "§4.5: मन्त्रालय ९ नवम्बर २०१४ को बना (Ministry of AYUSH) और १३ अप्रैल २०२१ को उसका नाम Ministry of Ayush हुआ — केवल वर्तनी-परिवर्तन, दर्जा वही। Department of AYUSH २००३ का पुराना नाम है, ISM&H १९९५ का, और NCISM एक आयोग है, मन्त्रालय नहीं — इसलिए 'नाम' और 'दर्जा' को अलग रखना ज़रूरी है।",
+      "points": 1,
+      "refs": [
+        "note.sanskrit.paper-2.part-b.01-ayurveda-itihas"
+      ]
+    }
+  ]
+}

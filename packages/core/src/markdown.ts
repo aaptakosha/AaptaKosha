@@ -41,7 +41,8 @@ export type TableBlock = { type: "table"; header: Span[][]; rows: Span[][][] };
 export type QuoteBodyBlock = { type: "paragraph"; spans: Span[] } | TableBlock;
 
 /** `![caption](/notes/img/name.svg)` alone on a line. Group 1 = caption, group 2 = src. */
-export const IMAGE_LINE_RE = /^\s*!\[([^\]\n]*)\]\((\/notes\/img\/[A-Za-z0-9][A-Za-z0-9._-]*\.svg)\)\s*$/;
+export const IMAGE_LINE_RE =
+  /^\s*!\[([^\]\n]*)\]\((\/notes\/img\/[A-Za-z0-9][A-Za-z0-9._-]*\.(?:svg|png|jpe?g))\)\s*$/;
 
 /** Every image src referenced by a note (for validation). */
 export function imageSources(md: string): string[] {

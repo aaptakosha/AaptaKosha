@@ -30,6 +30,10 @@ on_disk = set(os.listdir(IMG)) if os.path.isdir(IMG) else set()
 
 def twin(n):
     base, ext = os.path.splitext(n)
+    if ext.lower() in ('.jpg', '.jpeg'):
+        # a raster plate is its own file: it has no svg/png twin, and the site
+        # serves the jpg directly (see IMAGE_LINE_RE in packages/core/src/markdown.ts)
+        return {n}
     return {base + '.png', base + '.svg'}
 
 missing = sorted(n for n in refs if n not in on_disk)

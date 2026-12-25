@@ -99,11 +99,14 @@ describe("markdown", () => {
     for (const md of [
       "see ![x](/notes/img/a.svg) inline",
       "![x](https://example.com/a.svg)",
-      "![x](/notes/img/a.png)",
       "![x](/notes/img/../secret.svg)",
       "![x](/notes/img/a.svg) trailing",
     ])
       expect(parseMarkdown(md)[0]!.type).toBe("paragraph");
+  });
+  it("accepts a raster plate as an image block", () => {
+    expect(parseMarkdown("![x](/notes/img/a.png)")).toEqual([{ type: "image", src: "/notes/img/a.png", alt: "x" }]);
+    expect(parseMarkdown("![x](/notes/img/a.jpg)")).toEqual([{ type: "image", src: "/notes/img/a.jpg", alt: "x" }]);
   });
   it("plain text uses the image caption; imageSources/pngTwin", () => {
     const md = "# T\n\n![Tridosha zones](/notes/img/ks-03-tridosha-zones.svg)\n\n![](/notes/img/b.svg)";
