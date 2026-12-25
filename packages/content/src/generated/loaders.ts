@@ -612,6 +612,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "rs.garbha-sharira.aiapget.set-1": () => import("../../data/assessments/rs.garbha-sharira.aiapget.set-1.json"),
   "rs.garbha-sharira.set-1": () => import("../../data/assessments/rs.garbha-sharira.set-1.json"),
   "rs.indriya-sharira.set-1": () => import("../../data/assessments/rs.indriya-sharira.set-1.json"),
+  "rs.kala-sharira.aiapget.set-1": () => import("../../data/assessments/rs.kala-sharira.aiapget.set-1.json"),
   "rs.kala-sharira.set-1": () => import("../../data/assessments/rs.kala-sharira.set-1.json"),
   "rs.kesha-danta-nakha-sharira.aiapget.set-1": () => import("../../data/assessments/rs.kesha-danta-nakha-sharira.aiapget.set-1.json"),
   "rs.kesha-danta-nakha-sharira.set-1": () => import("../../data/assessments/rs.kesha-danta-nakha-sharira.set-1.json"),
