@@ -46,8 +46,9 @@ Each set follows the existing SA2 sets and the newer editorial sets
 | 3 | y2-sa2-4 | Cha.Su.16 | `sa2.su16-chikitsaprabhritiya-adhyaya.set-1` | 11 |
 | 4 | y2-sa2-5 | Cha.Su.17 | `sa2.su17-kiyantahshirasiya-adhyaya.set-1` | 11 |
 | 5 | y2-sa2-6 | Cha.Su.18 | `sa2.su18-trishothiya-adhyaya.set-1` | 10 |
+| 6 | y2-sa2-7 | Cha.Su.19 | `sa2.su19-ashtodariya-adhyaya.set-1` | 10 |
 
-Running count: **5 of 48 topics closed**, 43 remaining.
+Running count: **6 of 48 topics closed**, 42 remaining.
 
 ## Registration
 
