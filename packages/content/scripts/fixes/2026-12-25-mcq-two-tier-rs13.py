@@ -36,6 +36,9 @@ def extra_witness(wit):
     out["ch7"] = norm(_flat(_load("charaka.sharira.sa-wikisource.json")["chapters"]["7"]))
     out["ah3"] = norm(_flat(_load("ashtanga.hridaya.sharira.03.sa-wikisource.json")))
     out["chsu30"] = norm(_flat(_load("charaka.sutra.30.carakasamhitaonline.json")))
+    # Su Sha 9 verses 9-10: the Wikisource snapshot is abbreviated after verse 7, so these two
+    # come from a second saved witness (vedicsamhita.in) — see the file's own note.
+    out["su9b"] = norm(_flat(_load("sushruta.sharira.09-10.vedicsamhita.json")["verses"]))
     return out
 
 
@@ -397,8 +400,10 @@ QUOTES = {
     "q07": [("ch7", "द्वे धमनीशते")],
     "q08": [("ah3", "धमन्योनाभिसंबद्धा")],
     "q09": [("chsu30", "तत्परस्यौजसःस्थानं")],
-    "q12": [("su9", "गवाक्षित")],
+    "q12": [("su9", "गवाक्षित"), ("su9b", "शरीरं गवाक्षितं विबद्धमाततं च")],
     "q13": [("su9", "शरीरं तर्पयन्ति")],
+    "q10": [("su9b", "रसो यैरुपचीयते")],
+    "q16": [("su9b", "रसं चाभितर्पयन्त्यन्तर्बहिश्च")],
     "q15": [("su9", "अधोगमास्तु वातमूत्रपुरीषशुक्रार्तव")],
     "q25": [("su9", "शरीरं धारयन्ति")],
 }
