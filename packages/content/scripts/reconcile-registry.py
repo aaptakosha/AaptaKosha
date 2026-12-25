@@ -62,7 +62,15 @@ order = {'samhita_chapter': 0, 'curriculum_chapter': 1, 'study_note': 2, 'study_
 entries = sorted(keep.values(), key=lambda e: (order.get(e['kind'], 9), e.get('order', 0), e['content_id']))
 out = dict(cur)
 out['entries'] = entries
-json.dump(out, open(os.path.join(DATA, 'registry.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+target = os.path.join(DATA, 'registry.json')
+payload = json.dumps(out, ensure_ascii=False, indent=1)
+# Refuse to write something the next reader cannot parse (conflict markers, truncation).
+try:
+    parsed = json.loads(payload)
+    assert len(parsed.get('entries', [])) == len(entries)
+except Exception as exc:                                  # noqa: BLE001
+    sys.exit('refusing to write registry.json: it would not parse back (%s)' % exc)
+open(target, 'w', encoding='utf-8').write(payload)
 
 print('entries: main %d, y1 %d, union %d, kept %d' % (len(main_by), len(y1_by), len(merged), len(entries)))
 print('dropped (file absent): %d' % len(missing))
