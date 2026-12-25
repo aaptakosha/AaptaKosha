@@ -1540,7 +1540,37 @@ def rn38_prameha_varga():
     return s
 
 
+
+def rn63_vata_gata():
+    """वात के सात गत — from the surface to the deepest tissue, with what वात does at each (note.roga-nidan.63)."""
+    s = Svg(800, 858, "वात के सात गत — त्वक् से स्नायु तक",
+            "Seven locations of vata as layers from the skin to the ligaments and nerves: tvak, rakta, mamsa, meda, asthi, majja, snayu, each with the sign vata produces there and its modern correlate.")
+    s.header("वात के सात गत", "जहाँ वात बैठता है, वहीं का लक्षण बनता है · सतह से गहराई तक")
+    rows = [
+        ("त्वक्", "skin", "रूक्षता · स्पर्श में कमी", "dry skin, numbness", P["saffron"]),
+        ("रक्त", "blood", "दाह · वर्ण विकृति", "vasculitis, discoloration", P["red"]),
+        ("मांस", "muscle", "शूल · ग्रन्थि · शोष", "muscle pain, wasting", P["red"]),
+        ("मेद", "fat", "स्तब्धता · गुरुता", "stiffness, heaviness", P["saffron"]),
+        ("अस्थि", "bone", "अस्थि शूल · भेद", "deep bone pain", P["purple"]),
+        ("मज्जा", "marrow", "मज्जा शूल · दौर्बल्य", "marrow disease, weakness", P["purple"]),
+        ("स्नायु", "ligament, nerve", "कुब्ज · खञ्ज · संकोच", "contracture, spasticity", P["teal"]),
+    ]
+    y = 148
+    for name, eng, sign, mod, col in rows:
+        s.rect(40, y, 720, 78, fill=col[1], stroke=col[0], sw=2, rx=12)
+        s.text(64, y + 34, name, 28, col[2], bold=True)
+        s.text(64, y + 60, eng, 16, MUTED)
+        s.text(240, y + 34, sign, 19, INK, maxw=260)
+        s.text(520, y + 34, mod, 16, MUTED, maxw=230)
+        y += 86
+    s.rect(40, y + 6, 720, 74, fill="#fff", stroke=P["blue"][0], sw=2, rx=12)
+    s.text(400, y + 38, "जितना गहरा गत, उतना कृच्छ्र साध्य", 24, P["blue"][2], bold=True, anchor="middle")
+    s.text(400, y + 64, "deeper location, harder treatment — and closer to modern neurology", 16, MUTED, anchor="middle", maxw=660)
+    return s
+
+
 FIGS = {
+    "rn-63-vata-gata": rn63_vata_gata,
     "rn-40-jwara-avastha": rn40_jwara_avastha,
     "rn-38-prameha-varga": rn38_prameha_varga,
     "rn-04-kriyakala": rn04_kriyakala,
