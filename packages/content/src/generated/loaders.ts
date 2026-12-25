@@ -479,7 +479,6 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "note.rb.36-rational-prescription-dispensing-pharmacovigilance": () => import("../../data/notes/note.rb.36-rational-prescription-dispensing-pharmacovigilance.json"),
   "note.rb.37-traditional-local-health-practices-tkdl": () => import("../../data/notes/note.rb.37-traditional-local-health-practices-tkdl.json"),
   "note.rb.38-upakalpana-pramathya-ushnodaka-ksheerapaka-panaka-arka": () => import("../../data/notes/note.rb.38-upakalpana-pramathya-ushnodaka-ksheerapaka-panaka-arka.json"),
-  "note.rb.39-arka-kalpana": () => import("../../data/notes/note.rb.39-arka-kalpana.json"),
   "note.roga-nidan.01-roga-nidana-pathophysiology": () => import("../../data/notes/note.roga-nidan.01-roga-nidana-pathophysiology.json"),
   "note.roga-nidan.02-pareeksha-rogi-pareeksha": () => import("../../data/notes/note.roga-nidan.02-pareeksha-rogi-pareeksha.json"),
   "note.roga-nidan.03-sapeksha-nidana-upashaya": () => import("../../data/notes/note.roga-nidan.03-sapeksha-nidana-upashaya.json"),
