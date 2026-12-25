@@ -42,7 +42,7 @@ const pages = [
   ["/samhita/madhava-nidana/annavaha", "अतिसारनिदान"],
   ["/samhita/bhavaprakasha/purva", "/samhita/bhavaprakasha/purva/nighantu-1"],
   ["/samhita/bhavaprakasha/purva/nighantu-1", "/samhita/bhavaprakasha.nighantu.01"],
-  ["/samhita/sushruta/uttaratantra", "kcard-off"],
+  ["/samhita/sushruta/uttaratantra", "/samhita/sushruta/uttaratantra/66"],
   ["/samhita/sarangadhara/madhyama/1", "/practice/rb.bhaishajya-kalpana.set-1"],
   ["/samhita", "/samhita/kashyapa"],
   ["/study/note.intro.charaka-samhita", "आयुर्वेददीपिका"],
