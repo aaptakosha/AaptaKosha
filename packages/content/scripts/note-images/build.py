@@ -964,26 +964,31 @@ def rs12_sira_700():
 
 
 def rs14_srotas_13():
-    """Draft schematic (faculty check): Charaka 13 srotas groups (note.rs.14, च. वि. ५/७-८)."""
-    s = Svg(900, 700, "स्रोतस् — 13 समूह schematic (draft)",
-            "Charaka 13 srotas in three groups: intake 3, dhatu 7, mala 3; Sushruta 11 pairs of yogavaha.")
-    s.header("स्रोतस् — 13 समूह", "चरक, च. वि. ५/७-८")
-    s.add('<g transform="translate(50.0,5.0) scale(1)">')
-    groups = [("प्रवेश (3)", "प्राण, उदक, अन्न", P["teal"]),
-              ("धातु (7)", "रस, रक्त, मांस, मेद, अस्थि, मज्जा, शुक्र", P["saffron"]),
-              ("मल (3)", "मूत्र, पुरीष, स्वेद", P["purple"])]
-    y = 150
-    for label, names, c in groups:
-        s.rect(40, y, 720, 104, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(62, y + 44, label, 27, c[2], bold=True, maxw=260)
-        s.text(62, y + 82, names, 22, INK, maxw=680)
-        y += 128
-    s.rect(40, y + 6, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, y + 42, "चरक 13 — सुश्रुत 11 युग्म योगवाह", 25, INK, bold=True, anchor="middle", maxw=700)
+    """Charaka's thirteen srotas in three teaching groups (च. वि. ५/७-८), note.rs.14 §5."""
+    s = Svg(1800, 1400, "स्रोतस् — तेरह, तीन वर्गों में",
+            "Thirteen channels: three of intake, seven of tissue, three of waste; Sushruta counts eleven pairs instead.",
+            design=(900, 700))
+    s.header("स्रोतस् — तेरह, तीन वर्गों में", "च. वि. ५/७–८")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    teal = P["teal"]
+    cols = [("प्रवेश", "३", ["प्राण", "उदक", "अन्न"]),
+            ("धातु", "७", ["रस", "रुधिर", "मांस", "मेदस्", "अस्थि", "मज्जा", "शुक्र"]),
+            ("मल", "३", ["मूत्र", "पुरीष", "स्वेद"])]
+    for ci, (head, num, names) in enumerate(cols):
+        x = 60 + ci * 280
+        s.rect(x, 150, 6, 30, fill=teal[0], stroke="none", rx=3)
+        s.text(x + 18, 176, head, 24, teal[2], bold=True, maxw=150)
+        s.text(x + 210, 176, num, 20, MUTED, anchor="end")
+        s.line(x, 196, x + 220, 196, LINE, 2)
+        for ri, nm in enumerate(names):
+            y = 236 + ri * 40
+            s.text(x + 6, y, nm, 21, INK, maxw=200)
+            s.line(x, y + 12, x + 220, y + 12, LINE, 1.6)
+    s.line(60, 552, 840, 552, LINE, 2)
+    s.text(450, 596, "३ + ७ + ३ = १३", 26, INK, bold=True, anchor="middle")
+    s.text(450, 640, "चरक: तेरह एक ही समास में · सुश्रुत: ग्यारह युग्म, योगवाह", 17, MUTED, anchor="middle", maxw=760)
     s.add("</g>")
     return s
-
-
 
 
 # ---------------------------------------------------------------- रचना शारीर 15-18 (Batch D schematics)
@@ -1260,8 +1265,8 @@ def rs13_dhamani_karma():
         s.line(cx + 26, cy + dy, 686, cy + dy, teal[0], 2.6)
     s.circle(cx, cy, 28, fill="#ffffff", stroke=teal[0], sw=3)
     s.text(cx, cy + 8, "नाभि", 18, teal[2], bold=True, anchor="middle")
-    s.text(450, 168, "हृदय — ३०", 22, teal[2], bold=True, anchor="middle")
-    s.text(450, 588, "पित्ताशय — ३०", 22, red[2], bold=True, anchor="middle")
+    s.text(450, 168, "हृदय — त्रिधा ३०", 22, teal[2], bold=True, anchor="middle")
+    s.text(450, 588, "पित्ताशय — त्रिधा ३०", 22, red[2], bold=True, anchor="middle")
     s.text(348, 206, "१०", 20, teal[2], bold=True, anchor="end")
     s.text(348, 512, "१०", 20, teal[2], bold=True, anchor="end")
     s.text(196, 340, "तिर्यग्गा — ४", 20, teal[2], bold=True, anchor="end")
