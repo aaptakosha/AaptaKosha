@@ -145,3 +145,8 @@ Nothing has been rewritten on this basis. One row per pair.
 ## MCQ explanations — skipped (could not ground in the item's own note)
 
 - `sa1.intro-sharangadhara-samhita.set-1.q18` (भैषज्य कल्पना — Where it is used): the note's section-3 table cell is the cross-reference code "AyUG-RB", a registry pointer, not a statement about भैषज्य कल्पना. Explaining the option would mean inventing what the code stands for. Left as is; needs a parent decision on whether the code should be expanded in the note.
+
+## MCQ explanations — skipped: item has more than one defensible answer
+
+- `ks.tridosha.set-1.q12` ("पित्त — गुण क्या है?", options चल / तीक्ष्ण / रूक्ष / सर-द्रव): the key is तीक्ष्ण, but the fourth option "सर / द्रव" is also a गुण of पित्त in अ. हृ. सू. १/११. Two options are correct as written, so no explanation can rule the fourth out. The item needs the option changed, not an explanation.
+- `ks.tridosha.set-1.q25` ("खर (rough) — पित्त क्या है?", options तीक्ष्ण / द्रव / उष्ण / लघु): खर is a वात गुण, and all four options are गुण of पित्त. The intended pairing is not stated anywhere in the note, so any pick would be my invention.
