@@ -3,7 +3,8 @@ import { SITE_URL } from "@/lib/site";
 import { content } from "@/lib/content";
 import { extraPartParams } from "@/lib/chapter-pages";
 import { divisionParams, hubParams, structures } from "@/lib/structure";
-import { aiapgetYears } from "@aaptakosha/core";
+import { aiapgetYears, assemblePapers, isPyqEntry } from "@aaptakosha/core";
+import { noteExams } from "@aaptakosha/content";
 import { curriculumYears } from "@/lib/curriculum";
 import { notesBySubject } from "@/lib/notes";
 import { samhitaPractice } from "@/lib/practice";
@@ -24,10 +25,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/roadmap", "/privacy", "/terms", "/account/delete"];
   const years = await curriculumYears();
   const dravya = await content.getMany("dravya_set");
+  /** Classics with no chapters in the library yet: /samhita/<text> serves their introduction note. */
+  const introTexts = content.introNotesWithoutChapters().flatMap((e) => (e.text_id ? [e.text_id] : []));
+  /** Official AIAPGET papers, served as timed tests at /practice/paper/<key>. */
+  const papers = assemblePapers(await content.getMany("assessment", isPyqEntry));
 
-  return [
+  const all = [
     ...staticPaths.map((p) => url(p, p === "/" ? 1 : 0.8)),
     ...structures.map((t) => url(`/samhita/${t.text_id}`, 0.8)),
+    ...introTexts.map((id) => url(`/samhita/${id}`, 0.6)),
     ...divisionParams().map((p) => url(`/samhita/${p.id}/${p.page}`, 0.7)),
     ...hubParams().map((p) => url(`/samhita/${p.id}/${p.page}/${p.chapter}`, 0.6)),
     ...content.list("samhita_chapter").map((e) => url(`/samhita/${e.content_id}`)),
@@ -43,5 +49,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...content.practiceSubjects().map((s) => url(`/practice/subject/${s}`, 0.5)),
     ...content.registry.entries.filter((e) => STUDY_KINDS.has(e.kind)).map((e) => url(`/study/${e.content_id}`)),
     ...dravya.flatMap((s) => s.items.map((d) => url(`/dravya/${d.dravya_id}`, 0.5))),
+    ...Object.keys(noteExams).map((id) => url(`/study/${id}/exam`, 0.4)),
+    ...papers.map((p) => url(`/practice/paper/${p.key}`, 0.4)),
   ];
+
+  /** One entry per URL, first wins: a path reachable by two rules is declared once. */
+  return [...new Map(all.map((u) => [u.url, u])).values()];
 }
