@@ -80,6 +80,24 @@ def main(path):
                 o["text_hi"] = t2
                 deglossed.append((qid, o["option_id"]))
 
+    stripped = []
+    if patch.get("strip_text"):
+        literal = patch["strip_text"]
+        esc = re.escape(literal)
+        pat = re.compile(r"\s*[\[\(]\s*" + esc + r"\s*[\]\)]|\s*" + esc + r"\s*")
+        for q in doc.get("questions", []):
+            for o in q["options"]:
+                t = o["text_hi"]
+                if literal not in t:
+                    continue
+                t2 = " ".join(pat.sub(" ", t).split())
+                if t2 and t2 != t:
+                    o["text_hi"] = t2
+                    stripped.append((q["question_id"], o["option_id"],
+                                     o["option_id"] in q["correct_option_ids"]))
+        # strip_text may touch the key: removing a provenance marker changes no claim,
+        # but the key set itself is re-checked below by the structure guard.
+
     removed = []
     for qid in patch.get("remove", []):
         if qid not in by:
@@ -115,6 +133,12 @@ def main(path):
     print("  " + line("before", a0))
     print("  " + line("after ", a1))
     print("  options edited: %d" % len(touched))
+    if stripped:
+        keys = [q for q, o, k in stripped if k]
+        print("  marker stripped from %d options: %s"
+              % (len(stripped), ", ".join("%s.%s" % (q.split(".")[-1], o) for q, o, k in stripped)))
+        if keys:
+            print("  WARNING: stripped from the key of %s" % ", ".join(k.split(".")[-1] for k in keys))
     if deglossed:
         print("  brackets/parentheses stripped from %d non-key options: %s"
               % (len(deglossed), ", ".join("%s.%s" % (q.split(".")[-1], o) for q, o in deglossed)))
