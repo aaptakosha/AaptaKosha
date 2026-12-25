@@ -1,0 +1,73 @@
+# SA2 practice sets: topic-level MCQ sets for Samhita Adhyayan-2
+
+Branch: `content/sa2-assessment-sets-20261225`, cut from the public main tip `b1d512a`.
+Nothing is pushed; the branch is delivered as a git bundle.
+
+## What this is
+
+Samhita Adhyayan-2 (AyUG-SA2) carries 54 syllabus topics and 54 study notes, but only six
+assessment sets, all of them chapter-range sets sitting on a single node each:
+
+| existing set | node | covers |
+|---|---|---|
+| `sa2.charaka-sutra.set-1` | y2-sa2-1 | Cha.Su.13 |
+| `sa2.charaka-sutra.set-2` | y2-sa2-10 | Cha.Su.22 |
+| `sa2.charaka-nidana.set-1` | y2-sa2-19 | Cha.Ni.01 |
+| `sa2.charaka-vimana.set-1` | y2-sa2-27 | Cha.Vi.01 |
+| `sa2.sharirasthana.set-1` | y2-sa2-35 | Cha.Sha.01 |
+| `sa2.indriyasthana.set-1` | y2-sa2-43 | Cha.In.1 |
+
+So 48 topics carried a note and no MCQ practice at all. This branch adds one set per topic,
+built from that topic's own note.
+
+## House shape
+
+Each set follows the existing SA2 sets and the newer editorial sets
+(`rs.*.aiapget.set-*`, Dec 2026):
+
+- `mode: chapter_revision`, `status: draft` (AI-drafted from the note, expert review pending —
+  the same status the other Dec 2026 editorial sets carry), `subject_id: AyUG-SA2`,
+  `curriculum_refs: ["AyUG-SA2"]`.
+- Four options per question, `o1`–`o4`, one keyed answer, `points: 1`.
+- `refs` names the topic's note. Every question and every explanation is drawn from that note;
+  the explanation cites the chapter and shloka the note gives (for example `च. सू. १४/१३`).
+- Every explanation says why the key holds **and** what each distractor actually is, so a
+  reader can tell a wrong option from an unmentioned one. Explanations that only restate the
+  key are not written here; that is the defect the December audit found in 756 existing MCQs.
+- Key position is spread (no more than half the answers in one option slot) and the key is not
+  the single longest option, which the content validator checks.
+
+## Sets on this branch
+
+| # | topic node | code | set | questions |
+|---|---|---|---|---|
+| 1 | y2-sa2-2 | Cha.Su.14 | `sa2.su14-sveda-adhyaya.set-1` | 10 |
+| 2 | y2-sa2-3 | Cha.Su.15 | `sa2.su15-upakalpaniya-adhyaya.set-1` | 11 |
+| 3 | y2-sa2-4 | Cha.Su.16 | `sa2.su16-chikitsaprabhritiya-adhyaya.set-1` | 11 |
+| 4 | y2-sa2-5 | Cha.Su.17 | `sa2.su17-kiyantahshirasiya-adhyaya.set-1` | 11 |
+
+Running count: **4 of 48 topics closed**, 44 remaining.
+
+## Registration
+
+Each set is added to `packages/content/data/registry.json` (kind `assessment`, `subject_ids`
+`["AyUG-SA2"]`, `question_count`, `order` continuing the SA2 block from 329) and linked into
+its topic node's `content_ids` in `curriculum/curriculum.ncism.bams.y2.json`, the way the six
+existing sets are linked. `src/generated/loaders.ts` is regenerated to match.
+
+## Skipped topics
+
+None so far. A topic is skipped only if its note cannot support a question grounded in its own
+text; the reason is recorded here rather than padding the set. No note has been skipped yet —
+every SA2 note read so far quotes its chapter's shlokas and carries enough distinct facts for
+eight or more defensible questions.
+
+## Verification
+
+- `python3 packages/content/scripts/validate.ts` equivalent rules are checked locally per batch;
+  the full validator (`pnpm content:validate`) needs the monorepo install, which is not available
+  in this sandbox. The local check covers: registry path and `question_count` agreement,
+  duplicate ids, answer-position balance, the longest-option rule, unresolved `refs`,
+  a non-empty explanation on every MCQ, curriculum links resolving, and `loaders.ts` freshness.
+- Every explanation was written from the note named in `refs`; no question uses a fact the note
+  does not state.
