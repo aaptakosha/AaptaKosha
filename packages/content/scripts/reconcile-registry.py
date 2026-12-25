@@ -31,6 +31,9 @@ for cid, e in main_by.items():
     merged[cid] = e2
 for cid, e in y1_by.items():
     merged.setdefault(cid, e)
+# entries that arrived with a merged branch (a set the branch added) must survive the reconcile
+for e in cur.get('entries', []):
+    merged.setdefault(e['content_id'], e)
 
 keep, missing = {}, []
 for cid, e in merged.items():
