@@ -27,6 +27,16 @@ import sys
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data", "assessments")
 
 CUE_WORDS = ("केवल", "मात्र", "सभी", "कोई नहीं", "only", "always", "never", "all of")
+
+# A cue word must stand as a word. Plain substring matching made "मात्र" fire inside
+# "मात्रा" (quantity), which inflated the cue class across the corpus.
+_DEVA = "\u0900-\u097F"
+CUE_RE = re.compile(
+    "|".join(
+        r"(?<![%s\w])%s(?![%s\w])" % (_DEVA, re.escape(w), _DEVA)
+        for w in sorted(CUE_WORDS, key=len, reverse=True)
+    )
+)
 GLOSS_RE = re.compile(r"[(\[]|[A-Za-z]{3,}")
 
 
@@ -56,7 +66,7 @@ def analyse(doc):
             gloss.append(q["question_id"])
         if gd and any(gd) and gk and not any(gk):
             gloss.append(q["question_id"])
-        cu = [any(w in o["text_hi"].lower() for w in CUE_WORDS) for o in opts]
+        cu = [bool(CUE_RE.search(o["text_hi"].lower())) for o in opts]
         ck = [ci for ci, o in zip(cu, opts) if o["option_id"] in key]
         cd = [ci for ci, o in zip(cu, opts) if o["option_id"] not in key]
         if cd and all(cd) and ck and not any(ck):
