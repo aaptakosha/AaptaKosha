@@ -65,6 +65,20 @@ def main(path):
                      % (qid, new_prompt, q["prompt_hi"]))
         q["prompt_hi"] = new_prompt
 
+    restored = []
+    for qid, spec in (patch.get("prompts_restore") or {}).items():
+        q = next((x for x in doc["questions"] if x["question_id"] == qid), None)
+        if q is None:
+            sys.exit("missing question %s" % qid)
+        text = (spec.get("text") or "").strip()
+        reason = (spec.get("reason") or "").strip()
+        if not text or not text.endswith(("?", "\u0964")):
+            sys.exit("restored stem for %s must be a non-empty question" % qid)
+        if not reason:
+            sys.exit("restored stem for %s needs a reason" % qid)
+        q["prompt_hi"] = text
+        restored.append((qid, reason))
+
     before = snapshot(doc)
     a0 = audit.analyse(doc)
 
@@ -155,6 +169,8 @@ def main(path):
     print("  " + line("before", a0))
     print("  " + line("after ", a1))
     print("  options edited: %d" % len(touched))
+    for qid, reason in restored:
+        print("  restored stem %s — %s" % (qid.split(".")[-1], reason))
     if stripped:
         keys = [q for q, o, k in stripped if k]
         print("  marker stripped from %d options: %s"
