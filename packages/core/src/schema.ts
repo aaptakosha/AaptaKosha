@@ -239,6 +239,9 @@ export type CurriculumChapter = z.infer<typeof CurriculumChapter>;
 
 export type ContentRef = { id: string; role: "primary" | "supporting" };
 
+/** Which question types the NCISM syllabus (Table 6 F) allows on this topic. Absent means not yet recorded. */
+export type ExamAllowed = { mcq: boolean; saq: boolean; laq: boolean };
+
 export type CurriculumNode = {
   node_id: string;
   node_type: string;
@@ -248,6 +251,7 @@ export type CurriculumNode = {
   marks?: number;
   lecture_hours?: number;
   non_lecture_hours?: number;
+  exam_allowed?: ExamAllowed;
   status: string;
   source_locator?: string;
   content_ids?: string[];
@@ -265,6 +269,9 @@ export const CurriculumNode: z.ZodType<CurriculumNode> = z.lazy(() =>
     marks: z.number().optional(),
     lecture_hours: z.number().optional(),
     non_lecture_hours: z.number().optional(),
+    exam_allowed: z
+      .strictObject({ mcq: z.boolean(), saq: z.boolean(), laq: z.boolean() })
+      .optional(),
     status: Str,
     source_locator: Str.optional(),
     content_ids: z.array(ContentId).optional(),
