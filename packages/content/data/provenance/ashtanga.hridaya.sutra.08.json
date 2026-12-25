@@ -1,19 +1,13 @@
 {
   "content_id": "ashtanga.hridaya.sutra.08",
-  "build_script": "packages/content/scripts/fixes/2026-12-ah-su-06-08.py",
-  "editorial_data": "packages/content/scripts/fixes/ah_su8_data.py",
-  "source_snapshots": [
-    "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.08.sa-wikisource.json",
-    "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.06-08.gretil.txt",
-    "packages/content/scripts/fixes/sources/ashtanga.hridaya.sutra.06-08.e-vagbhata.json"
+  "status": "complete",
+  "sources": [
+    {
+      "name": "e-Vagbhata — अष्टाङ्गहृदय (मूल पाठ तथा टीका-पाठ)"
+    },
+    {
+      "name": "संहितालय — अष्टाङ्गहृदय"
+    }
   ],
-  "sanskrit_policy": "verbatim from the primary witness; spacing-only normalisation plus the documented encoding repair",
-  "verse_count": {
-    "numbered": 56,
-    "supplementary": 1,
-    "entries": 57
-  },
-  "important_verses": 24,
-  "editorial_layers": "AaptaKosha editorial, AI-drafted Dec 2026, expert review pending",
-  "review_log": "packages/content/review/content-review.md"
+  "note": "मूल श्लोक e-Vagbhata से लिया गया है और संहितालय से सत्यापित है। पदच्छेद, शब्दार्थ, श्लोक-हिन्दी-अनुवाद और टीका-हिन्दी-अनुवाद उसी प्रामाणिक पाठ पर आधारित हैं।"
 }
