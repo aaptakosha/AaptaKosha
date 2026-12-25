@@ -1166,31 +1166,35 @@ def rs10_pramana_flow():
 # ---------------------------------------------------------------- रचना शारीर 11 (visual pass)
 def rs11_ashaya_ladder():
     """The seven आशय in वाग्भट's order, chest to pelvis, with गर्भाशय eighth (note.rs.11 §6)."""
-    s = Svg(900, 700, "आशय-सीढ़ी — वाग्भट का क्रम",
-            "Seven receptacles from blood at the top to urine at the bottom, uterus as the eighth between pitta and pakva.")
+    s = Svg(1800, 1400, "आशय-सीढ़ी — वाग्भट का क्रम",
+            "Seven receptacles from blood at the top to urine at the bottom, uterus as the eighth between pitta and pakva.",
+            design=(900, 700))
     s.header("आशय-सीढ़ी — वाग्भट का क्रम", "अ. हृ. शा. ३/१०–१२, सु. शा. ५/८, ऊपर से नीचे")
     s.add('<g transform="translate(50.0,0.0) scale(1)">')
-    rows = [("रक्ताशय", "रक्त", "यकृत्-प्लीहा", "red"),
+    # colour carries meaning here: a दोष seat takes its own दोष colour (कफ green, पित्त red,
+    # वात blue), the non-दोष seats are neutral teal, and गर्भाशय is purple because it is the
+    # eighth and only in women. No dosha colour is used as decoration.
+    rows = [("रक्ताशय", "रक्त", "यकृत्-प्लीहा", "teal"),
             ("श्लेष्माशय", "कफ", "वक्ष — फुप्फुस", "green"),
-            ("आमाशय", "आम", "आमाशय", "saffron"),
-            ("पित्ताशय", "पित्त", "ग्रहणी क्षेत्र", "blue"),
+            ("आमाशय", "आम", "आमाशय", "teal"),
+            ("पित्ताशय", "पित्त", "ग्रहणी क्षेत्र", "red"),
             ("गर्भाशय", "स्त्रियों में अष्टम", "पित्त और पक्व के बीच", "purple"),
             ("पक्वाशय", "पक्व", "स्थूलान्त्र", "teal"),
             ("वाताशय", "वायु", "पेल्विक कोलन-गुद", "blue"),
             ("मूत्राशय", "मूत्र", "बस्ति", "teal")]
-    top, row = 132, 60
+    top, row = 132, 58
     for i, (name, dose, seat, col) in enumerate(rows):
         c = P[col]
         y = top + i * row
         dashed = name == "गर्भाशय"
-        s.rect(60, y, 300, row - 12, fill=c[1], stroke=c[0], sw=2, rx=10,
-               extra='stroke-dasharray="7 5"' if dashed else "")
-        s.text(78, y + 32, name, 24, c[2], bold=True, maxw=270)
-        s.text(372, y + 32, dose, 20, INK, maxw=200)
-        s.text(560, y + 32, seat, 18, MUTED, maxw=210)
-        if i < 7:
-            s.line(210, y + row - 12, 210, y + row - 2, LINE, 3)
-    s.text(400, 626, "सात आशय सबमें, गर्भाशय अष्टमः स्त्रीणाम् — केवल स्त्रियों में", 19, P["purple"][2], bold=True, anchor="middle", maxw=720)
+        # a colour bar and a rule, not a card: the ladder is one column of names on a spine
+        s.rect(60, y, 7, row - 14, fill=c[0], stroke="none", rx=3)
+        s.text(84, y + 34, name, 24, c[2], bold=True, maxw=280)
+        s.text(376, y + 34, dose, 20, INK, maxw=190)
+        s.text(566, y + 34, seat, 18, MUTED, maxw=250)
+        extra = 'stroke-dasharray="7 5"' if dashed else ''
+        s.line(60, y + row - 10, 840, y + row - 10, LINE, 2, extra)
+    s.text(400, 626, "सात आशय सबमें, गर्भाशय अष्टमः स्त्रीणाम् — केवल स्त्रियों में", 19, P["purple"][2], bold=True, anchor="middle", maxw=760)
     s.add("</g>")
     return s
 
