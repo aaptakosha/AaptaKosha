@@ -14,7 +14,7 @@ from pathlib import Path
 import resvg_py
 
 sys.path.insert(0, str(Path(__file__).parent))
-from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, text_width  # noqa: E402
+from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, draft_marker, text_width  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[4] / "apps/web/public/notes/img"
 
@@ -656,7 +656,7 @@ def rs01_shadanga():
     s = Svg(800, 700, "षडङ्ग शरीर — 4 + 1 + 1 (draft schematic)",
             "Schematic boxes: head-with-neck, trunk, two arms and two legs; Sushruta and Charaka terms.")
     s.header("षडङ्ग शरीर — 4 + 1 + 1", "four limbs · one trunk · one head (schematic boxes, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     pu, sa, te = P["purple"], P["saffron"], P["teal"]
     s.rect(310, 140, 180, 92, fill=pu[1], stroke=pu[0], sw=2, rx=14)
     s.text(400, 182, "शिरोग्रीव", 32, pu[2], bold=True, anchor="middle")
@@ -696,7 +696,7 @@ def rs01_shava_samshodhana_flow():
     s = Svg(800, 672, "शव-संशोधन — Sushruta's five steps (draft schematic)",
             "Flow: selection, emptying intestines, wrapping in a cage, seven nights softening in a river, gentle scraping and observation.")
     s.header("शव-संशोधन — पाँच चरण", "सु. शा. ५/४९ — कोथन से अवघर्षण तक, काटने का वर्णन नहीं")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     sa, te = P["saffron"], P["teal"]
     for i, (title, sub, gloss) in enumerate(steps):
         y = 136 + i * 86
@@ -723,7 +723,7 @@ def rs02_paribhasha_numbers():
     s = Svg(800, 520, "परिभाषा शारीर — संख्या schematic (draft)",
             "Seven tiles with Sushruta counts: kandara 16, jala 16, kurcha 6, rajju 4, sevani 7, sanghata 14, simanta 14.")
     s.header("परिभाषा — संख्या स्मरण", "सु. शा. ५/६ · 16-16-6-4-7-14-14")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     # first row 4 tiles, second row 3 tiles centred
     positions = [(40, 150), (220, 150), (400, 150), (580, 150), (130, 320), (310, 320), (490, 320)]
     for (term, num), (x, y), c in zip(items, positions, cols):
@@ -742,7 +742,7 @@ def rs03_garbha_months():
     s = Svg(800, 760, "गर्भ — मासानुमासिक वृद्धि schematic (draft)",
             "Sushruta month sequence boxes: kalala, ghana, five pindaka, dauhrida, mana, buddhi, clearer parts, unstable ojas.")
     s.header("गर्भवृद्धि — मासक्रम", "सुश्रुत - सु. शा. ३/१८, ३० (schematic boxes)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     sa, te = P["saffron"], P["teal"]
     for i, (title, sub) in enumerate(steps):
         y = 140 + i * 72
@@ -761,7 +761,7 @@ def rs04_asthi_distribution():
     s = Svg(800, 590, "अस्थि — सुश्रुत वितरण schematic (draft)",
             "Sushruta distribution blocks: limbs 120, trunk 117, above clavicle 63, total 300.")
     s.header("अस्थि-वितरण — 300", "सुश्रुत - सु. शा. ५/१८-१९ (blocks, not a skeleton)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     rows = [("शाखा", "120", "30 × 4", P["teal"], 460), ("कोष्ठ", "117", "trunk", P["saffron"], 448),
             ("ऊर्ध्वजत्रु", "63", "above clavicle", P["purple"], 242)]
     y = 170
@@ -783,7 +783,7 @@ def rs05_sandhi_eight():
     s = Svg(800, 520, "सन्धि — आठ आकृति-भेद schematic (draft)",
             "Eight name tiles for Sushruta's eight joint shape types; names only, not joint drawings.")
     s.header("सन्धि — आठ आकृति-भेद", "सु. शा. ५/२७ · नाम ही आकृति बताते हैं")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     for i, (name, c) in enumerate(zip(names, cols)):
         col = i % 4
         row = i // 4
@@ -803,7 +803,7 @@ def rs06_snayu_900():
     s = Svg(800, 600, "स्नायु — 900 वितरण schematic (draft)",
             "Sushruta distribution blocks: limbs 600, trunk 230, above neck 70, total 900.")
     s.header("स्नायु-वितरण — 900", "सुश्रुत, सु. शा. ५/२९ (blocks, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     rows = [("शाखा", "600", "150 × 4 limbs", P["teal"], 460), ("कोष्ठ", "230", "कटि 60, पृष्ठ 80, पार्श्व 60, उरस् 30", P["saffron"], 300),
             ("ऊर्ध्वजत्रु", "70", "ग्रीवा 36, मूर्धा 34", P["purple"], 170)]
     y = 165
@@ -823,7 +823,7 @@ def rs07_peshi_500():
     s = Svg(800, 590, "पेशी — 500 / 400 गणना schematic (draft)",
             "Sushruta blocks: limbs 400, trunk 66, above neck 34, total 500; Charaka states 400.")
     s.header("पेशी-सङ्ख्या — 500 बनाम 400", "सुश्रुत 500, चरक 400 (गणना-भेद; blocks, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     rows = [("शाखा", "400", "प्रत्येक शाखा 100", P["teal"], 520), ("कोष्ठ", "66", "trunk", P["saffron"], 210),
             ("ऊर्ध्वजत्रु", "34", "above neck", P["purple"], 150)]
     y = 165
@@ -843,7 +843,7 @@ def rs08_kesha_danta_nakha():
     s = Svg(800, 560, "केश-दन्त-नख — मुख्य लक्षण schematic (draft)",
             "Tiles: pitrja and parthiva nature, vata roughness, pitta early greying, asthisara thick nails and teeth.")
     s.header("केश, दन्त, नख — मुख्य लक्षण", "पितृज, पार्थिव, प्रकृति-सार (tiles, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     tiles = [
         ("पितृज", "स्थिर भाव", "सु. शा. ३/३३", P["purple"]),
         ("पार्थिव", "स्थूल, स्थिर, कठिन", "च. शा. ७/१६", P["saffron"]),
@@ -1319,6 +1319,173 @@ def rs16_indriya_bhuta():
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 17 (anatomical idiom)
+# ---------------------------------------------------------------- अगद तन्त्र 31
+def at31_first_aid():
+    """One decision sorts every man-made poison: corrosive, hydrocarbon, or neither."""
+    s = Svg(800, 790, "कृत्रिम विष — the first-aid decision",
+            "Three classes of man-made poison and what each forbids: a corrosive and a hydrocarbon are never emptied; "
+            "carbon monoxide and cyanide are treated with oxygen first. Antidote strip along the bottom.")
+    s.header("कृत्रिम विष — one decision sorts them all",
+             "corrosive, hydrocarbon, or neither · what each one forbids")
+    # start
+    s.rect(40, 130, 720, 66, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=14)
+    s.text(60, 160, "Swallowed → airway, breathing, circulation", 26, P["blue"][2], bold=True, maxw=680)
+    s.text(60, 186, "oxygen before any antidote in CO and cyanide poisoning", 21, INK, maxw=680)
+    for x in (250, 400, 550):
+        s.arrow_down(x, 198, 236, MUTED, 3)
+
+    cols = [
+        ("CORROSIVE", "acids · alkalies", "red",
+         ["NO वमन, NO tube", "dilute with water", "demulcent, analgesia", "no bicarbonate", "endoscopy in 24–48 h"]),
+        ("HYDROCARBON", "kerosene · petrol", "saffron",
+         ["NO वमन, NO tube", "oxygen, sit upright", "chest film at 6 h", "no charcoal", "observe for 6 hours"]),
+        ("NEITHER", "OP, cyanide, metal", "teal",
+         ["charcoal in 1 hour", "lavage if safe", "specific antidote", "support, monitor", "repeat the tests"]),
+    ]
+    for i, (head, sub, col, lines) in enumerate(cols):
+        c = P[col]
+        x = 40 + i * 245
+        s.rect(x, 240, 230, 236, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 16, 276, head, 23, c[2], bold=True, maxw=200)
+        s.text(x + 16, 302, sub, 21, MUTED, maxw=200)
+        for j, ln in enumerate(lines):
+            s.text(x + 16, 338 + j * 27, ln, 16, INK, maxw=200)
+
+    # antidote strip
+    s.text(40, 522, "The antidote follows the poison", 26, INK, bold=True)
+    s.line(40, 536, 760, 536, LINE, 2)
+    strip = [
+        ("organophosphate", "atropine + pralidoxime"),
+        ("cyanide", "nitrite + thiosulphate"),
+        ("oxalic acid", "calcium gluconate"),
+        ("phosphorus", "vitamin K₁"),
+        ("copper", "penicillamine"),
+        ("arsenic, mercury, lead", "DMSA · edetate for lead"),
+    ]
+    for i, (k, v) in enumerate(strip):
+        x = 40 + (i % 2) * 380
+        y = 560 + (i // 2) * 74
+        s.rect(x, y, 350, 60, fill="#fff", stroke=LINE, sw=2, rx=10)
+        s.text(x + 16, y + 24, k, 20, MUTED, maxw=318)
+        s.text(x + 16, y + 48, v, 22, INK, bold=True, maxw=318)
+    return s
+
+
+# ---------------------------------------------------------------- अगद तन्त्र 32
+def at32_metallic():
+    """Where the four metals land: a body map, not a list."""
+    s = Svg(800, 870, "चार धातु — where the four metals land",
+            "A body map: arsenic on skin and nerves, mercury on brain and gums, lead on blood and nerve and kidney, "
+            "copper on blood and liver. The chelator strip runs along the bottom.")
+    s.header("चार धातु — where the four metals land",
+             "the classical name in brackets · the organ each metal attacks")
+    INK2 = INK
+    # body
+    s.circle(400, 232, 54, fill="#fff", stroke=MUTED, sw=2)
+    s.rect(360, 292, 80, 26, fill="#fff", stroke=MUTED, sw=2, rx=8)          # neck
+    s.rect(322, 318, 156, 250, fill="#fff", stroke=MUTED, sw=2, rx=26)      # trunk
+    s.line(322, 340, 246, 470, MUTED, 18)                                   # left arm
+    s.line(478, 340, 554, 470, MUTED, 18)                                   # right arm
+    s.line(370, 568, 356, 720, MUTED, 20)                                   # left leg
+    s.line(430, 568, 444, 720, MUTED, 20)                                   # right leg
+    s.text(400, 236, "मनः", 26, MUTED, anchor="middle")
+    s.text(400, 440, "रक्त", 26, MUTED, anchor="middle")
+
+    def callout(x, y, w, col, title, lines, anchor_right=True):
+        c = P[col]
+        s.rect(x, y, w, 40 + 25 * len(lines), fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(x + 12, y + 27, title, 21, c[2], bold=True, maxw=w - 24)
+        for j, ln in enumerate(lines):
+            s.text(x + 12, y + 27 + 25 * (j + 1), ln, 18, INK2, maxw=w - 24)
+
+    # left side: skin/nerves (arsenic, lead), gut (all)
+    callout(30, 120, 280, "red", "Arsenic (गौरीपाषाण)", ["skin: rain-drop spots", "palms: keratosis", "nerves: neuropathy", "gut: rice-water stools"])
+    s.line(310, 190, 350, 220, P["red"][0], 2)
+    callout(30, 300, 280, "blue", "Lead (नाग)", ["blood: anaemia, stippling", "gum: Burton line", "nerve: wrist drop", "kidney, colic"])
+    s.line(310, 380, 322, 400, P["blue"][0], 2)
+    callout(30, 520, 280, "saffron", "All four reach the gut", ["vomiting and colic", "the acute picture", "is a gut picture"])
+    s.line(310, 560, 340, 520, P["saffron"][0], 2)
+    # right side: brain/gums (mercury), blood/liver (copper), kidney
+    callout(490, 120, 280, "purple", "Mercury (पारद)", ["brain: erethism, tremor", "gums: gingivitis, saliva", "kidney: tubular damage"])
+    s.line(490, 190, 452, 214, P["purple"][0], 2)
+    callout(490, 300, 280, "teal", "Copper (ताम्र · तुत्थ)", ["blood: haemolysis", "liver: jaundice, necrosis", "gut: blue-green vomit"])
+    s.line(490, 360, 478, 400, P["teal"][0], 2)
+    callout(490, 520, 280, "purple", "Kidney, the exit door", ["mercury, lead, copper", "each leaves by the kidney", "and each can shut it"])
+    s.line(490, 560, 470, 540, P["purple"][0], 2)
+    # chelator strip
+    s.line(40, 760, 760, 760, LINE, 2)
+    s.text(40, 786, "The chelator follows the metal", 22, INK, bold=True, maxw=720)
+    strip = [("Arsenic", "DMSA · dimercaprol"), ("Mercury", "DMSA · DMPS"), ("Lead", "edetate · DMSA"), ("Copper", "penicillamine")]
+    for i, (k, v) in enumerate(strip):
+        x = 40 + (i % 2) * 380
+        y = 812 + (i // 2) * 40
+        s.text(x, y, k, 19, MUTED, maxw=110)
+        s.text(x + 108, y, v, 20, INK, bold=True, maxw=250)
+    return s
+
+
+# ---------------------------------------------------------------- स्वस्थवृत्त 09
+def sw09_shatchakra():
+    """Six centres on one axis, with the three nadis drawn as the channels."""
+    s = Svg(800, 840, "षट्चक्र — six centres on the सुषुम्ना",
+            "Six chakras from मूलाधार at the base to आज्ञा between the eyebrows, with सहस्रार above, "
+            "इडा on the left, पिङ्गला on the right and सुषुम्ना in the centre.")
+    s.header("षट्चक्र — six centres on one axis",
+             "हठ texts place them along सुषुम्ना · इडा left, पिङ्गला right")
+    cx = 400
+    s.text(330, 160, "इडा", 22, P["blue"][2], bold=True, anchor="middle")
+    s.text(470, 160, "पिङ्गला", 22, P["red"][2], bold=True, anchor="middle")
+    s.path(f"M{cx-10},{178} C{cx-70},{360} {cx-70},{560} {cx-10},{740}", stroke=P["blue"][0], sw=6)
+    s.path(f"M{cx+10},{178} C{cx+70},{360} {cx+70},{560} {cx+10},{740}", stroke=P["red"][0], sw=6)
+    s.line(cx, 178, cx, 740, P["saffron"][0], 8)
+    rows = [
+        ("सहस्रार", "crown", "—", "teal", 196, "above the six, added later"),
+        ("आज्ञा", "between the eyebrows", "मन", "purple", 290, "command"),
+        ("विशुद्ध", "throat", "आकाश", "blue", 382, "speech"),
+        ("अनाहत", "heart", "वायु", "green", 474, "emotion"),
+        ("मणिपूर", "navel", "अग्नि", "saffron", 566, "digestion and will"),
+        ("स्वाधिष्ठान", "below the navel", "जल", "teal", 658, "reproduction"),
+        ("मूलाधार", "base", "पृथ्वी", "red", 726, "stability"),
+    ]
+    for name, site, bhuta, col, y, note in rows:
+        c = P[col]
+        s.circle(cx, y, 24, fill=c[1], stroke=c[0], sw=3)
+        s.line(cx - 24, y, 300, y, c[0], 2)
+        s.text(292, y - 4, name, 25, c[2], bold=True, anchor="end", maxw=240)
+        s.text(292, y + 22, site, 18, MUTED, anchor="end", maxw=240)
+        s.text(cx + 96, y + 2, note, 19, INK, maxw=280)
+        if bhuta != "—":
+            s.text(cx + 96, y + 26, bhuta, 18, MUTED, maxw=280)
+    s.text(cx, 790, "सुषुम्ना", 24, P["saffron"][2], bold=True, anchor="middle")
+    return s
+
+
+def sw09_bandha():
+    """Three locks, three places: throat, abdomen, perineum."""
+    s = Svg(800, 720, "तीन बन्ध — where each lock is",
+            "The three bandhas marked on one body: जालन्धर at the throat, उड्डियान at the abdomen, मूलबन्ध at the perineum, "
+            "each with the moment in the breath at which it is applied.")
+    s.header("तीन बन्ध — three locks, three places",
+             "each is a valve used inside प्राणायाम, not an exercise")
+    # body
+    s.circle(300, 210, 52, fill="#fff", stroke=MUTED, sw=2)
+    s.rect(262, 266, 76, 24, fill="#fff", stroke=MUTED, sw=2, rx=8)
+    s.rect(226, 290, 148, 260, fill="#fff", stroke=MUTED, sw=2, rx=26)
+    locks = [
+        ("जालन्धरबन्ध", "throat", "purple", 282, "chin to chest, breath held in"),
+        ("उड्डियानबन्ध", "abdomen", "saffron", 430, "navel up and back, breath out"),
+        ("मूलबन्ध", "perineum", "blue", 548, "base contracted, breath in"),
+    ]
+    for name, site, col, y, how in locks:
+        c = P[col]
+        s.rect(226, y - 18, 148, 36, fill=c[1], stroke=c[0], sw=3, rx=14)
+        s.line(374, y, 470, y, c[0], 2)
+        s.text(482, y - 4, name, 25, c[2], bold=True, maxw=300)
+        s.text(482, y + 24, site, 19, MUTED, maxw=300)
+        s.text(482, y + 48, how, 19, INK, maxw=300)
+    s.text(40, 700, "A bandha without the breath is a posture. With it, it is a valve.", 20, MUTED, maxw=720)
+    return s
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1359,6 +1526,10 @@ FIGS = {
     "rs-16-indriya-bhuta": rs16_indriya_bhuta,
 
     "rs-18-marma-107": rs18_marma_107,
+    "at-31-kritima-first-aid": at31_first_aid,
+    "at-32-metallic-poisons": at32_metallic,
+    "sw-09-shatchakra": sw09_shatchakra,
+    "sw-09-bandha": sw09_bandha,
 
 }
 
@@ -1391,7 +1562,7 @@ def main(only=None):
         fig = fn()
         svg_path = OUT / f"{name}.svg"
         svg_path.write_text(fig.render(), encoding="utf-8")
-        raster_png(svg_path, OUT / f"{name}.png", fig.w, fig.h)
+        raster_png(svg_path, OUT / f"{name}.png", fig.w, fig.total_h)
         print("wrote", name)
     for w in WARN:
         print("WARN", w)
