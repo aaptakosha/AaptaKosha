@@ -454,6 +454,8 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "note.at.28-laws-acts-rules-regulations": () => import("../../data/notes/note.at.28-laws-acts-rules-regulations.json"),
   "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant": () => import("../../data/notes/note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant.json"),
   "note.at.30-sexual-offences-rape-pocso": () => import("../../data/notes/note.at.30-sexual-offences-rape-pocso.json"),
+  "note.at.31-kritima-visha-acids-alkalies-asphyxiants-agrochemicals": () => import("../../data/notes/note.at.31-kritima-visha-acids-alkalies-asphyxiants-agrochemicals.json"),
+  "note.at.32-sthavara-visha-metallic-arsenic-mercury-lead-copper": () => import("../../data/notes/note.at.32-sthavara-visha-metallic-arsenic-mercury-lead-copper.json"),
   "note.dg.01-dravyaguna-paribhasha-sapta-padartha": () => import("../../data/notes/note.dg.01-dravyaguna-paribhasha-sapta-padartha.json"),
   "note.dg.02-dravya-panchabhautika-vargikarana": () => import("../../data/notes/note.dg.02-dravya-panchabhautika-vargikarana.json"),
   "note.dg.03-rasa-utpatti-shad-rasa": () => import("../../data/notes/note.dg.03-rasa-utpatti-shad-rasa.json"),
