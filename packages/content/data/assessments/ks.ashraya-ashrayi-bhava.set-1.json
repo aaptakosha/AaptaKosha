@@ -16,11 +16,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थि"
+          "text_hi": "अस्थि, जो वात का आश्रय है"
         },
         {
           "option_id": "b",
-          "text_hi": "स्वेद और रक्त"
+          "text_hi": "स्वेद और रक्त, जो पित्त के आश्रय माने गए हैं"
         },
         {
           "option_id": "c",
@@ -28,7 +28,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "केवल रस"
+          "text_hi": "केवल रस, जो कफ का आश्रय है"
         }
       ],
       "correct_option_ids": [
@@ -46,7 +46,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मांस"
+          "text_hi": "मांस — मांस धातु"
         },
         {
           "option_id": "b",
@@ -54,11 +54,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "रक्त"
+          "text_hi": "रक्त — रक्त धातु"
         },
         {
           "option_id": "d",
-          "text_hi": "मेद"
+          "text_hi": "मेद — मेद धातु"
         }
       ],
       "correct_option_ids": [
@@ -191,96 +191,6 @@
       "points": 1
     },
     {
-      "question_id": "ks.ashraya-ashrayi-bhava.set-1.q07",
-      "prompt_hi": "पित्त — Same-direction rule क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अ. हृ. सू. ११/२९"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अ. हृ. सू. ११/२७"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "अ. हृ. सू. ११/२६"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "रक्त-वृद्धि with पित्त-वृद्धि (e.g. रक्तपित्त)"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "explanation_hi": "पित्त का Same-direction rule: रक्त-वृद्धि with पित्त-वृद्धि (e.g. रक्तपित्त) (note section 4).",
-      "refs": [
-        "note.kriya-sharir.11-ashraya-ashrayi-bhava"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.ashraya-ashrayi-bhava.set-1.q08",
-      "prompt_hi": "आश्रय — Meaning क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "abode, container (here the धातु/मल)"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अ. हृ. सू. ११/२६"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "increasing / decreasing therapy"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "the one residing (here the दोष)"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "आश्रय का Meaning: abode, container (here the धातु/मल) (note section 3).",
-      "refs": [
-        "note.kriya-sharir.11-ashraya-ashrayi-bhava"
-      ],
-      "points": 1
-    },
-    {
-      "question_id": "ks.ashraya-ashrayi-bhava.set-1.q09",
-      "prompt_hi": "वात — Same-direction rule क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "अ. हृ. सू. ११/२७"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अ. हृ. सू. ११/२६"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "Exception — अस्थि-क्षय ⇄ वात-वृद्धि (inverse)"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "अ. हृ. सू. ११/२९"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "explanation_hi": "वात का Same-direction rule: Exception — अस्थि-क्षय ⇄ वात-वृद्धि (inverse) (note section 4).",
-      "refs": [
-        "note.kriya-sharir.11-ashraya-ashrayi-bhava"
-      ],
-      "points": 1
-    },
-    {
       "question_id": "ks.ashraya-ashrayi-bhava.set-1.q10",
       "prompt_hi": "तर्पण — Meaning क्या है?",
       "options": [
@@ -380,7 +290,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "the one residing (here the दोष)"
+          "text_hi": "मज्जा और शुक्र"
         },
         {
           "option_id": "c",
@@ -388,7 +298,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "रक्त-वृद्धि with पित्त-वृद्धि (e.g. रक्तपित्त)"
+          "text_hi": "मूत्र और पुरीष"
         }
       ],
       "correct_option_ids": [
@@ -440,11 +350,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "Exception — अस्थि-क्षय ⇄ वात-वृद्धि (inverse)"
+          "text_hi": "मज्जा और शुक्र"
         },
         {
           "option_id": "c",
-          "text_hi": "abode, container (here the धातु/मल)"
+          "text_hi": "मेद और मांस"
         },
         {
           "option_id": "d",
@@ -470,11 +380,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "Exception — अस्थि-क्षय ⇄ वात-वृद्धि (inverse)"
+          "text_hi": "अ. हृ. सू. ११/२८"
         },
         {
           "option_id": "c",
-          "text_hi": "रक्त-वृद्धि with पित्त-वृद्धि (e.g. रक्तपित्त)"
+          "text_hi": "अ. हृ. सू. ११/३१"
         },
         {
           "option_id": "d",
@@ -496,11 +406,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the one residing (here the दोष)"
+          "text_hi": "रक्त और स्वेद, जो पित्त के आश्रय हैं"
         },
         {
           "option_id": "b",
-          "text_hi": "abode, container (here the धातु/मल)"
+          "text_hi": "अस्थि और मज्जा, जो वात और कफ के आश्रय हैं"
         },
         {
           "option_id": "c",
@@ -526,7 +436,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Exception — अस्थि-क्षय ⇄ वात-वृद्धि (inverse)"
+          "text_hi": "अ. हृ. सू. ११/२९"
         },
         {
           "option_id": "b",
@@ -534,7 +444,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "abode, container (here the धातु/मल)"
+          "text_hi": "अ. हृ. सू. ११/३१"
         },
         {
           "option_id": "d",
@@ -556,7 +466,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मेद-वृद्धि with कफ-वृद्धि (e.g. स्थौल्य)"
+          "text_hi": "अ. हृ. सू. ११/३१"
         },
         {
           "option_id": "b",
@@ -564,7 +474,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "रक्त-वृद्धि with पित्त-वृद्धि (e.g. रक्तपित्त)"
+          "text_hi": "अ. हृ. सू. ११/२६"
         },
         {
           "option_id": "d",
