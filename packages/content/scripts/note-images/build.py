@@ -1319,6 +1319,111 @@ def rs16_indriya_bhuta():
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
 # ---------------------------------------------------------------- रचना शारीर 17 (anatomical idiom)
+# ---------------------------------------------------------------- अगद तन्त्र 31
+def at31_first_aid():
+    """One decision sorts every man-made poison: corrosive, hydrocarbon, or neither."""
+    s = Svg(800, 790, "कृत्रिम विष — the first-aid decision",
+            "Three classes of man-made poison and what each forbids: a corrosive and a hydrocarbon are never emptied; "
+            "carbon monoxide and cyanide are treated with oxygen first. Antidote strip along the bottom.")
+    s.header("कृत्रिम विष — one decision sorts them all",
+             "corrosive, hydrocarbon, or neither · what each one forbids")
+    # start
+    s.rect(40, 130, 720, 66, fill=P["blue"][1], stroke=P["blue"][0], sw=2, rx=14)
+    s.text(60, 160, "Swallowed → airway, breathing, circulation", 26, P["blue"][2], bold=True, maxw=680)
+    s.text(60, 186, "oxygen before any antidote in CO and cyanide poisoning", 21, INK, maxw=680)
+    for x in (250, 400, 550):
+        s.arrow_down(x, 198, 236, MUTED, 3)
+
+    cols = [
+        ("CORROSIVE", "acids · alkalies", "red",
+         ["NO वमन, NO tube", "dilute with water", "demulcent, analgesia", "no bicarbonate", "endoscopy in 24–48 h"]),
+        ("HYDROCARBON", "kerosene · petrol", "saffron",
+         ["NO वमन, NO tube", "oxygen, sit upright", "chest film at 6 h", "no charcoal", "observe for 6 hours"]),
+        ("NEITHER", "OP, cyanide, metal", "teal",
+         ["charcoal in 1 hour", "lavage if safe", "specific antidote", "support, monitor", "repeat the tests"]),
+    ]
+    for i, (head, sub, col, lines) in enumerate(cols):
+        c = P[col]
+        x = 40 + i * 245
+        s.rect(x, 240, 230, 236, fill=c[1], stroke=c[0], sw=2, rx=14)
+        s.text(x + 16, 276, head, 23, c[2], bold=True, maxw=200)
+        s.text(x + 16, 302, sub, 21, MUTED, maxw=200)
+        for j, ln in enumerate(lines):
+            s.text(x + 16, 338 + j * 27, ln, 16, INK, maxw=200)
+
+    # antidote strip
+    s.text(40, 522, "The antidote follows the poison", 26, INK, bold=True)
+    s.line(40, 536, 760, 536, LINE, 2)
+    strip = [
+        ("organophosphate", "atropine + pralidoxime"),
+        ("cyanide", "nitrite + thiosulphate"),
+        ("oxalic acid", "calcium gluconate"),
+        ("phosphorus", "vitamin K₁"),
+        ("copper", "penicillamine"),
+        ("arsenic, mercury, lead", "DMSA · edetate for lead"),
+    ]
+    for i, (k, v) in enumerate(strip):
+        x = 40 + (i % 2) * 380
+        y = 560 + (i // 2) * 74
+        s.rect(x, y, 350, 60, fill="#fff", stroke=LINE, sw=2, rx=10)
+        s.text(x + 16, y + 24, k, 20, MUTED, maxw=318)
+        s.text(x + 16, y + 48, v, 22, INK, bold=True, maxw=318)
+    return s
+
+
+# ---------------------------------------------------------------- अगद तन्त्र 32
+def at32_metallic():
+    """Where the four metals land: a body map, not a list."""
+    s = Svg(800, 870, "चार धातु — where the four metals land",
+            "A body map: arsenic on skin and nerves, mercury on brain and gums, lead on blood and nerve and kidney, "
+            "copper on blood and liver. The chelator strip runs along the bottom.")
+    s.header("चार धातु — where the four metals land",
+             "the classical name in brackets · the organ each metal attacks")
+    INK2 = INK
+    # body
+    s.circle(400, 232, 54, fill="#fff", stroke=MUTED, sw=2)
+    s.rect(360, 292, 80, 26, fill="#fff", stroke=MUTED, sw=2, rx=8)          # neck
+    s.rect(322, 318, 156, 250, fill="#fff", stroke=MUTED, sw=2, rx=26)      # trunk
+    s.line(322, 340, 246, 470, MUTED, 18)                                   # left arm
+    s.line(478, 340, 554, 470, MUTED, 18)                                   # right arm
+    s.line(370, 568, 356, 720, MUTED, 20)                                   # left leg
+    s.line(430, 568, 444, 720, MUTED, 20)                                   # right leg
+    s.text(400, 236, "मनः", 26, MUTED, anchor="middle")
+    s.text(400, 440, "रक्त", 26, MUTED, anchor="middle")
+
+    def callout(x, y, w, col, title, lines, anchor_right=True):
+        c = P[col]
+        s.rect(x, y, w, 40 + 25 * len(lines), fill=c[1], stroke=c[0], sw=2, rx=12)
+        s.text(x + 12, y + 27, title, 21, c[2], bold=True, maxw=w - 24)
+        for j, ln in enumerate(lines):
+            s.text(x + 12, y + 27 + 25 * (j + 1), ln, 18, INK2, maxw=w - 24)
+
+    # left side: skin/nerves (arsenic, lead), gut (all)
+    callout(30, 120, 280, "red", "Arsenic (गौरीपाषाण)", ["skin: rain-drop spots", "palms: keratosis", "nerves: neuropathy", "gut: rice-water stools"])
+    s.line(310, 190, 350, 220, P["red"][0], 2)
+    callout(30, 300, 280, "blue", "Lead (नाग)", ["blood: anaemia, stippling", "gum: Burton line", "nerve: wrist drop", "kidney, colic"])
+    s.line(310, 380, 322, 400, P["blue"][0], 2)
+    callout(30, 520, 280, "saffron", "All four reach the gut", ["vomiting and colic", "the acute picture", "is a gut picture"])
+    s.line(310, 560, 340, 520, P["saffron"][0], 2)
+    # right side: brain/gums (mercury), blood/liver (copper), kidney
+    callout(490, 120, 280, "purple", "Mercury (पारद)", ["brain: erethism, tremor", "gums: gingivitis, saliva", "kidney: tubular damage"])
+    s.line(490, 190, 452, 214, P["purple"][0], 2)
+    callout(490, 300, 280, "teal", "Copper (ताम्र · तुत्थ)", ["blood: haemolysis", "liver: jaundice, necrosis", "gut: blue-green vomit"])
+    s.line(490, 360, 478, 400, P["teal"][0], 2)
+    callout(490, 520, 280, "purple", "Kidney, the exit door", ["mercury, lead, copper", "each leaves by the kidney", "and each can shut it"])
+    s.line(490, 560, 470, 540, P["purple"][0], 2)
+    # chelator strip
+    s.line(40, 760, 760, 760, LINE, 2)
+    s.text(40, 786, "The chelator follows the metal", 22, INK, bold=True, maxw=720)
+    strip = [("Arsenic", "DMSA · dimercaprol"), ("Mercury", "DMSA · DMPS"), ("Lead", "edetate · DMSA"), ("Copper", "penicillamine")]
+    for i, (k, v) in enumerate(strip):
+        x = 40 + (i % 2) * 380
+        y = 812 + (i // 2) * 40
+        s.text(x, y, k, 19, MUTED, maxw=110)
+        s.text(x + 108, y, v, 20, INK, bold=True, maxw=250)
+    return s
+
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1359,6 +1464,8 @@ FIGS = {
     "rs-16-indriya-bhuta": rs16_indriya_bhuta,
 
     "rs-18-marma-107": rs18_marma_107,
+    "at-31-kritima-first-aid": at31_first_aid,
+    "at-32-metallic-poisons": at32_metallic,
 
 }
 
