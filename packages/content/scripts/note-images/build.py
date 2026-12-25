@@ -903,30 +903,6 @@ def rs10_pramana_anjali():
 
 
 # ---------------------------------------------------------------- रचना शारीर 11-14 (Batch C schematics)
-def rs11_ashaya_seven():
-    """Draft schematic (faculty check): seven ashaya tiles plus garbhashaya (note.rs.11, सु. शा. ५/८)."""
-    names = [("वाताशय", P["blue"]), ("पित्ताशय", P["red"]), ("श्लेष्माशय", P["teal"]),
-             ("रक्ताशय", P["purple"]), ("आमाशय", P["saffron"]), ("पक्वाशय", P["green"]),
-             ("मूत्राशय", P["blue"])]
-    s = Svg(900, 700, "कोष्ठ और आशय — गणना schematic (draft)",
-            "Seven ashaya name tiles, Charaka 15 koshthanga note, and garbhashaya as the eighth in women.")
-    s.header("कोष्ठ और आशय — गणना", "सुश्रुत 7 आशय - चरक 15 कोष्ठाङ्ग")
-    s.add('<g transform="translate(50.0,40.0) scale(1)">')
-    for i, (name, c) in enumerate(names):
-        col = i % 4
-        row = i // 4
-        x = 40 + col * 185
-        y = 150 + row * 140
-        s.rect(x, y, 165, 110, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(x + 82, y + 52, name, 26, c[2], bold=True, anchor="middle", maxw=150)
-        s.text(x + 82, y + 86, str(i + 1), 19, MUTED, anchor="middle")
-    s.rect(40, 438, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, 474, "गर्भाशय: 8वां, स्त्रियों में — पित्ताशय और पक्वाशय के बीच", 22, INK, bold=True, anchor="middle", maxw=700)
-    s.text(400, 540, "वाग्भट क्रम: रक्त, कफ, आम, पित्त, पक्व, वायु, मूत्र", 19, MUTED, anchor="middle", maxw=720)
-    s.add("</g>")
-    return s
-
-
 def rs12_sira_700():
     """The 700 by region, and the four वर्ण the सिरा take (सु. शा. ७/१८, ७/२०–२१; note.rs.12 §3, §6)."""
     s = Svg(1800, 1400, "सिरा — ७०० का वितरण और दोष-वार वर्ण",
@@ -1034,30 +1010,6 @@ def rs16_panchapanchaka():
         s.text(62, y + 38, label, 25, c[2], bold=True, maxw=240)
         s.text(62, y + 66, names, 20, INK, maxw=680)
         y += 100
-    s.add("</g>")
-    return s
-
-
-def rs17_twacha_seven():
-    """Draft schematic (faculty check): Sushruta seven tvacha ladder (note.rs.17, सु. शा. ४/४)."""
-    s = Svg(900, 700, "सप्त त्वचा — प्रमाण सीढ़ी schematic (draft)",
-            "Seven Sushruta skin layers as rows with vrihi fractions and disease seats, outermost to deepest.")
-    s.header("सप्त त्वचा — प्रमाण सीढ़ी", "सुश्रुत, सु. शा. ४/४ (rows, not histology)")
-    s.add('<g transform="translate(67.4,2.7) scale(0.956522)">')
-    rows = [("अवभासिनी", "1/18 व्रीहि — सिध्म", P["teal"]),
-            ("लोहिता", "1/16 व्रीहि — तिलकालक, व्यङ्ग", P["blue"]),
-            ("श्वेता", "1/12 व्रीहि — चर्मदल, मषक", P["purple"]),
-            ("ताम्रा", "1/8 व्रीहि — किलास, कुष्ठ", P["saffron"]),
-            ("वेदिनी", "1/5 व्रीहि — कुष्ठ, विसर्प", P["green"]),
-            ("रोहिणी", "1 व्रीहि — ग्रन्थि, अर्बुद, गलगण्ड", P["teal"]),
-            ("मांसधरा", "2 व्रीहि — भगन्दर, विद्रधि, अर्श", P["red"])]
-    y = 140
-    for name, sub, c in rows:
-        s.rect(40, y, 720, 56, fill=c[1], stroke=c[0], sw=2, rx=12)
-        s.text(62, y + 37, name, 23, c[2], bold=True, maxw=260)
-        s.text(340, y + 37, sub, 20, INK, maxw=400)
-        y += 68
-    s.text(400, y + 34, "चरक: 6 त्वचाएँ, रोग-आधारित नामों से", 19, MUTED, anchor="middle")
     s.add("</g>")
     return s
 
@@ -1219,33 +1171,6 @@ def rs11_utpatti_map():
 
 
 # ---------------------------------------------------------------- रचना शारीर 12 (visual pass)
-def rs12_sira_avedhya():
-    """700 split by region and the 98 अवेध्य inside them (सु. शा. ७/२०-२१, note.rs.12 §6)."""
-    s = Svg(900, 700, "अवेध्य सिरा — ९८ का क्षेत्र-वार नक्शा",
-            "Three regions with their vessel counts and the non-puncturable vessels inside each: 16, 32, 50.")
-    s.header("अवेध्य सिरा — ९८ कहाँ हैं", "सु. शा. ७/२०–२१, ४०० + १३६ + १६४ = ७००")
-    s.add('<g transform="translate(50.0,95.0) scale(1)">')
-    cols = [("शाखा", "४०० सिरा", "१६ अवेध्य", "प्रति शाखा ४", "teal"),
-            ("कोष्ठ", "१३६ सिरा", "३२ अवेध्य", "श्रोणि ८, पार्श्व २, पृष्ठ ४, उदर ४, वक्ष १४", "saffron"),
-            ("ऊर्ध्वजत्रु", "१६४ सिरा", "५० अवेध्य", "ग्रीवा १६, मुख २०, ललाट-शङ्ख-मूर्धा १४", "purple")]
-    w = 226
-    for i, (name, total, av, sub, col) in enumerate(cols):
-        c = P[col]
-        x = 40 + i * (w + 26)
-        s.rect(x, 132, w, 176, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(x + w / 2, 168, name, 26, c[2], bold=True, anchor="middle")
-        s.text(x + w / 2, 200, total, 21, INK, anchor="middle")
-        s.text(x + w / 2, 248, av, 30, c[2], bold=True, anchor="middle")
-        for j, line in enumerate(sub.split(", ")):
-            s.text(x + w / 2, 276 + j * 20, line, 15, MUTED, anchor="middle", maxw=w - 16)
-    s.rect(240, 340, 320, 62, fill=P["red"][1], stroke=P["red"][0], sw=3, rx=16)
-    s.text(400, 484, "१६ + ३२ + ५० = ९८", 30, P["red"][2], bold=True, anchor="middle")
-    s.text(400, 394, "अवेध्य सिरा कुल", 16, MUTED, anchor="middle")
-    s.text(400, 440, "ये लगभग सभी मर्म-क्षेत्र में पड़ती हैं — सिरावेध से पहले यही सूची देखी जाती है", 17, INK, anchor="middle", maxw=730)
-    s.add("</g>")
-    return s
-
-
 # ---------------------------------------------------------------- रचना शारीर 13 (visual pass)
 def rs13_dhamani_karma():
     """The 24 dhamani from the nabhi in three directions (सु. शा. ९/४-५), note.rs.13 §5-6."""
@@ -1276,36 +1201,33 @@ def rs13_dhamani_karma():
 
 
 def rs14_srotas_mula():
-    """चरक's thirteen स्रोतस् with their मूल, in three bands (च. वि. ५/८, note.rs.14 §5)."""
-    s = Svg(900, 700, "स्रोतस् और उनके मूल",
-            "Thirteen channels in three bands with the root pair of each: intake, dhatu and mala.")
-    s.header("स्रोतस् और उनके मूल", "च. वि. ५/८, तेरह स्रोतस् तीन वर्गों में")
-    s.add('<g transform="translate(50.0,0.0) scale(1)">')
-    bands = [("आहार-वाहक", "teal", [("प्राणवह", "हृदय, महास्रोतस्"), ("उदकवह", "तालुमूल, क्लोम"), ("अन्नवह", "आमाशय, वाम पार्श्व")]),
-             ("धातु-वाहक", "saffron", [("रसवह", "हृदय, दश धमन्यः"), ("रक्तवह", "यकृत्, प्लीहा"), ("मांसवह", "स्नायु, त्वक्"),
-                                        ("मेदोवह", "वृक्कौ, वपावहन"), ("अस्थिवह", "मेद, जघन"), ("मज्जवह", "अस्थीनि, सन्धयः"),
-                                        ("शुक्रवह", "वृषणौ, शेफ")]),
-             ("मल-वाहक", "purple", [("मूत्रवह", "बस्ति, वङ्क्षणौ"), ("पुरीषवह", "पक्वाशय, स्थूलगुद"), ("स्वेदवह", "मेद, लोमकूप")])]
+    """चरक's thirteen स्रोतस् with the root pair of each, in three bands (च. वि. ५/८, note.rs.14 §5)."""
+    s = Svg(1800, 1400, "स्रोतस् और उनके मूल",
+            "Thirteen channels in three bands, each with the pair of seats Charaka gives as its root.",
+            design=(900, 700))
+    s.header("स्रोतस् और उनके मूल", "च. वि. ५/८ · रुधिर = रक्त = शोणित = असृक्")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    teal = P["teal"]
+    bands = [("प्रवेश", [("प्राणवह", "हृदय, महास्रोतस्"), ("उदकवह", "तालुमूल, क्लोम"), ("अन्नवह", "आमाशय, वाम पार्श्व")]),
+             ("धातु", [("रसवह", "हृदय, दश धमन्यः"), ("रक्तवह", "यकृत्, प्लीहा"), ("मांसवह", "स्नायु, त्वक्"),
+                       ("मेदोवह", "वृक्कौ, वपावहन"), ("अस्थिवह", "मेद, जघन"), ("मज्जवह", "अस्थीनि, सन्धयः"),
+                       ("शुक्रवह", "वृषणौ, शेफ")]),
+             ("मल", [("मूत्रवह", "बस्ति, वङ्क्षणौ"), ("पुरीषवह", "पक्वाशय, स्थूलगुद"), ("स्वेदवह", "मेद, लोमकूप")])]
     y = 126
-    for name, col, rows in bands:
-        c = P[col]
-        s.text(44, y + 18, name, 19, c[2], bold=True)
-        y += 30
-        for i in range(0, len(rows), 2):
-            pair = rows[i:i + 2]
-            for j, (nm, mul) in enumerate(pair):
-                x = 44 + j * 372
-                s.rect(x, y, 356, 40, fill=c[1], stroke=c[0], sw=2, rx=9)
-                s.text(x + 14, y + 27, nm, 20, c[2], bold=True, maxw=110)
-                s.text(x + 132, y + 27, mul, 17, INK, maxw=212)
-            y += 46
-        y += 6
-    s.text(400, 636, "मूल का युग्म याद रखें: हृदय-महास्रोतस्, तालुमूल-क्लोम, यकृत्-प्लीहा, वृक्क-वपावहन", 17, MUTED, anchor="middle", maxw=730)
+    for head, rows in bands:
+        s.rect(56, y + 1, 6, 21, fill=teal[0], stroke="none", rx=3)
+        s.text(74, y + 19, head, 19, MUTED, bold=True)
+        y += 38
+        for nm, mul in rows:
+            s.text(60, y + 21, nm, 21, teal[2], bold=True, maxw=200)
+            s.text(300, y + 21, mul, 19, INK, maxw=520)
+            s.line(56, y + 28, 840, y + 28, LINE, 1.6)
+            y += 32
+        y += 8
     s.add("</g>")
     return s
 
 
-# ---------------------------------------------------------------- रचना शारीर 15 (visual pass)
 def rs15_kala_ladder():
     """Seven कला in Sushruta's order with seat and simile (सु. शा. ४/८-२१, note.rs.15 §5)."""
     s = Svg(900, 700, "सप्त कला — क्रम, स्थान, उपमा या भेद",
@@ -1368,300 +1290,9 @@ def rs16_indriya_bhuta():
 
 
 # ---------------------------------------------------------------- रचना शारीर 17 (visual pass)
-def rs17_twacha_ladder():
-    """Seven त्वचा with thickness in vrihi fractions and the disease seated in each (सु. शा. ४/४)."""
-    s = Svg(900, 700, "सप्त त्वचा — प्रमाण और रोगाधिष्ठान",
-            "Seven skin layers from the outermost one-eighteenth of a rice grain to the two-grain fleshy layer, with their diseases.")
-    s.header("सप्त त्वचा — प्रमाण और रोगाधिष्ठान", "सु. शा. ४/४, मोटाई व्रीहि के भागों में")
-    s.add('<g transform="translate(50.0,50.0) scale(1)">')
-    rows = [("अवभासिनी", "1/18", "सिध्म, पद्मकण्टक", 22),
-            ("लोहिता", "1/16", "तिलकालक, न्यच्छ, व्यङ्ग", 32),
-            ("श्वेता", "1/12", "चर्मदल, अजगल्ली, मषक", 44),
-            ("ताम्रा", "1/8", "किलास, कुष्ठ", 62),
-            ("वेदिनी", "1/5", "कुष्ठ, विसर्प", 90),
-            ("रोहिणी", "1", "ग्रन्थि, अपची, अर्बुद, श्लीपद", 120),
-            ("मांसधरा", "2", "भगन्दर, विद्रधि, अर्श", 152)]
-    top = 130
-    for i, (name, num, dis, h) in enumerate(rows):
-        col = ["red", "saffron", "green", "blue", "teal", "purple", "red"][i]
-        c = P[col]
-        y = top + i * 58
-        s.rect(40, y, 108, h, fill=c[1], stroke=c[0], sw=2, rx=6)
-        s.text(150, y + 30, name, 21, c[2], bold=True, maxw=170)
-        s.text(330, y + 30, num, 20, INK, maxw=70)
-        s.text(410, y + 30, dis, 17, MUTED, maxw=340)
-    s.text(40, 546, "प्रमाण मांसल स्थानों का है, ललाट और सूक्ष्म अङ्गुलियों का नहीं · चरक: छह त्वचाएँ", 16, MUTED, maxw=740)
-    s.add("</g>")
-    return s
-
-
-
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
-def rs18_parinama_bhuta():
-    """परिणाम x भूत x फल: the five outcome classes and the element each follows (note.rs.18 §7, सु. शा. ६/८, १६)."""
-    s = Svg(900, 700, "परिणाम और भूत — पाँच वर्ग",
-            "Five rows: सद्यःप्राणहर 19 आग्नेय, कालान्तरप्राणहर 33 सौम्य-आग्नेय, विशल्यघ्न 3 वायव्य, वैकल्यकर 44 सौम्य, रुजाकर 8 अग्नि-वायु.")
-    s.header("परिणाम और भूत — पाँच वर्ग", "सु. शा. ६/८ (संख्या) · ६/१६ (भूत): फल वही होता है जो प्रधान भूत का स्वभाव है")
-    s.add('<g transform="translate(50.0,50.0) scale(1)">')
-    rows = [("सद्यःप्राणहर", "१९", "आग्नेय", "सात दिन के भीतर मरण", "red"),
-            ("कालान्तरप्राणहर", "३३", "सौम्य-आग्नेय", "कुछ समय बाद मरण", "saffron"),
-            ("विशल्यघ्न", "३", "वायव्य", "शल्य निकलने पर मरण", "blue"),
-            ("वैकल्यकर", "४४", "सौम्य", "अङ्ग विकल होना", "green"),
-            ("रुजाकर", "८", "अग्नि-वायु", "केवल पीड़ा", "purple")]
-    y = 138
-    # column heads
-    s.text(56, y, "वर्ग", 18, MUTED, bold=True)
-    s.text(300, y, "संख्या", 18, MUTED, bold=True, anchor="middle")
-    s.text(452, y, "प्रधान भूत", 18, MUTED, bold=True, anchor="middle")
-    s.text(636, y, "फल", 18, MUTED, bold=True, anchor="middle")
-    y += 10
-    for name, num, bhuta, phal, col in rows:
-        c = P[col]
-        y += 12
-        s.rect(40, y, 720, 62, fill=c[1], stroke=c[0], sw=2, rx=12)
-        s.text(56, y + 30, name, 24, c[2], bold=True, maxw=240)
-        s.text(56, y + 50, "", 14, MUTED)
-        s.text(300, y + 40, num, 26, c[2], bold=True, anchor="middle")
-        s.text(452, y + 40, bhuta, 21, INK, anchor="middle", maxw=170)
-        s.text(636, y + 40, phal, 19, INK, anchor="middle", maxw=240)
-        y += 62
-    s.rect(40, y + 22, 720, 56, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(58, y + 48, "योग १९ + ३३ + ३ + ४४ + ८ = १०७", 20, INK, bold=True, maxw=690)
-    s.text(58, y + 70, "वर्ग बदलने पर भूत बदलता है, भूत बदलने पर फल — संख्या याद रखने से पहले यही क्रम समझें", 17, MUTED, maxw=690)
-    s.add("</g>")
-    return s
-
-
-def rs18_marma_question_chain():
-    """How to answer any मर्म question: name to रचना to क्षेत्र to परिणाम to भूत, then the trap pairs (note.rs.18 §4-9)."""
-    s = Svg(900, 700, "मर्म-प्रश्न का क्रम",
-            "Five steps from a marma name to its outcome class, with the four trap pairs that decide most objective questions.")
-    s.header("मर्म-प्रश्न का क्रम", "नाम से उत्तर तक — हर मर्म-प्रश्न इसी क्रम से हल होता है")
-    s.add('<g transform="translate(50.0,30.0) scale(1)">')
-    steps = [("१", "नाम", "मर्म कौन-सा?", "teal"),
-             ("२", "रचना", "मांस / सिरा / स्नायु\nअस्थि / सन्धि / धमनी", "blue"),
-             ("३", "क्षेत्र", "शाखा / उदर-उरः\nपृष्ठ / ऊर्ध्वजत्रु", "purple"),
-             ("४", "परिणाम", "सद्यः / कालान्तर / विशल्यघ्न\nवैकल्यकर / रुजाकर", "saffron"),
-             ("५", "भूत", "आग्नेय / सौम्य\nवायव्य / अग्नि-वायु", "green")]
-    w, gap, x0 = 130, 18, 40
-    for i, (num, head, sub, col) in enumerate(steps):
-        c = P[col]
-        x = x0 + i * (w + gap)
-        s.rect(x, 132, w, 126, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.circle(x + w / 2, 160, 16, fill=c[0])
-        s.text(x + w / 2, 167, num, 18, "#fff", bold=True, anchor="middle")
-        s.text(x + w / 2, 200, head, 22, c[2], bold=True, anchor="middle", maxw=w - 10)
-        for j, line in enumerate(sub.split("\n")):
-            s.text(x + w / 2, 226 + j * 22, line, 15, INK, anchor="middle", maxw=w - 6)
-        if i < 4:
-            s.arrow_right(x + w + 3, x + w + gap - 3, 195, MUTED, 3)
-    s.text(40, 296, "जहाँ उत्तर फँसता है — चार जोड़े", 21, INK, bold=True, maxw=720)
-    pairs = [("हृदय", "सिरा-मर्म, मांस नहीं", "सु. शा. ६/७"),
-             ("गुद", "मांस-मर्म भी, सद्यःप्राणहर भी", "सु. शा. ६/७, ९"),
-             ("अपाङ्ग", "सुश्रुत: सिरा · वाग्भट: स्नायु", "सु. शा. ६/७; अ. हृ. शा. ४/४१"),
-             ("सिरा / स्नायु", "४१-२७ सुश्रुत · ३७-२३ वाग्भट", "सु. शा. ६/४; अ. हृ. शा. ४/४२")]
-    y = 318
-    for i, (a, b, src) in enumerate(pairs):
-        col = P["red" if i % 2 == 0 else "saffron"]
-        s.rect(40, y, 720, 58, fill=col[1], stroke=col[0], sw=2, rx=12)
-        s.text(56, y + 26, a, 21, col[2], bold=True, maxw=170)
-        s.text(56, y + 47, b, 16, INK, maxw=470)
-        s.text(752, y + 36, src, 15, MUTED, anchor="end", maxw=230)
-        y += 64
-    s.text(40, y + 16, "संख्या-प्रश्न में पहले योग जाँचें: ४४ + १२ + १४ + ३७ = १०७ और १९ + ३३ + ३ + ४४ + ८ = १०७", 17, MUTED, maxw=720)
-    s.add("</g>")
-    return s
-
-
-
 # ---------------------------------------------------------------- रचना शारीर 18 (figure pass)
-def rs18_marma_four_lenses():
-    """The same 107 marma seen through four partitions (note.rs.18 §5-7; सु. शा. ६/४-८).
-
-    Four rails of equal length, one per classification, segmented in proportion to its
-    counts. The proportions carry the teaching; the words only name the classes.
-    """
-    s = Svg(900, 700, "एक ही १०७, चार दृष्टियाँ",
-            "Four proportional bars, each 107 units long: रचना 11-41-27-8-20, क्षेत्र 44-12-14-37, परिणाम 19-33-3-44-8, प्रमाण 29-16-4-4-54.")
-    s.header("एक ही १०७, चार दृष्टियाँ", "रचना · क्षेत्र · परिणाम · प्रमाण")
-    s.add('<g transform="translate(0.0,19.0) scale(1)">')
-
-    rows = [
-        ("रचना", "सु. शा. ६/४", [("मांस", 11, "teal"), ("सिरा", 41, "blue"), ("स्नायु", 27, "purple"),
-                                  ("अस्थि", 8, "green"), ("सन्धि", 20, "saffron")]),
-        ("क्षेत्र", "सु. शा. ६/५", [("शाखा", 44, "teal"), ("उदर-उरः", 12, "blue"),
-                                    ("पृष्ठ", 14, "purple"), ("ऊर्ध्वजत्रु", 37, "saffron")]),
-        ("परिणाम", "सु. शा. ६/८", [("सद्यः", 19, "red"), ("कालान्तर", 33, "saffron"), ("विशल्यघ्न", 3, "blue"),
-                                    ("वैकल्यकर", 44, "green"), ("रुजाकर", 8, "purple")]),
-        ("प्रमाण", "सु. शा. ६", [("पाणितल", 29, "teal"), ("१ अङ्गुल", 16, "blue"), ("२ अङ्गुल", 4, "purple"),
-                                 ("३ अङ्गुल", 4, "green"), ("½ अङ्गुल", 54, "saffron")]),
-    ]
-    dev = {0: "०", 1: "१", 2: "२", 3: "३", 4: "४", 5: "५", 6: "६", 7: "७", 8: "८", 9: "९"}
-    def dv(n):
-        return "".join(dev[int(c)] for c in str(n))
-
-    x0, rail_w, total = 210, 650, 107
-    unit = rail_w / total
-
-    # scale: ticks every ten marma, so a segment can be read without counting its label
-    ry = 152
-    s.line(x0, ry, x0 + rail_w, ry, MUTED, 2)
-    for v in range(0, total + 1, 10):
-        tx = x0 + v * unit
-        big = v in (0, 50, 100)
-        s.line(tx, ry - (10 if big else 5), tx, ry, MUTED, 2)
-        if v in (0, 50):
-            s.text(tx, ry - 16, dv(v), 15, MUTED, anchor="middle")
-    s.text(x0 + rail_w, ry - 16, dv(total), 16, MUTED, bold=True, anchor="end")
-
-    y = 186
-    tops, bottom = [], 0
-    for name, src, segs in rows:
-        s.text(40, y + 22, name, 25, INK, bold=True)
-        s.text(40, y + 44, src, 15, MUTED)
-        x = x0
-        outside = []
-        for label, count, col in segs:
-            c = P[col]
-            w = count * unit
-            s.rect(x, y, w, 50, fill=c[1], stroke=c[0], sw=2, rx=6)
-            if w >= 62:
-                s.text(x + w / 2, y + 22, label, 16, c[2], bold=True, anchor="middle", maxw=w - 10)
-                s.text(x + w / 2, y + 42, dv(count), 18, c[2], bold=True, anchor="middle")
-            else:
-                outside.append([x + w / 2, f"{label} {dv(count)}", c[2]])
-            x += w
-        anchors = ["middle"] * len(outside)
-        for i in range(len(outside) - 1):
-            if outside[i + 1][0] - outside[i][0] < 110:
-                if anchors[i] == "middle":
-                    anchors[i] = "end"
-                if anchors[i + 1] == "middle":
-                    anchors[i + 1] = "start"
-        for (cx, label, colr), anc in zip(outside, anchors):
-            lx = cx + (-6 if anc == "end" else 6 if anc == "start" else 0)
-            tw = text_width(label, 15, True)
-            if anc == "middle":
-                lx = min(max(lx, x0 + tw / 2 + 4), x0 + rail_w - tw / 2 - 12)
-            elif anc == "start" and lx + tw > x0 + rail_w - 2:
-                anc, lx = "end", cx - 6
-            elif anc == "end" and lx - tw < x0 + 2:
-                anc, lx = "start", cx + 6
-            s.line(cx, y - 12, cx, y - 2, colr, 2)
-            s.text(lx, y - 16, label, 15, colr, bold=True, anchor=anc)
-        tops.append(y)
-        bottom = y + 50
-        y += 118
-
-    # the same start, the same end: one whole, four partitions
-    for bx in (x0, x0 + rail_w):
-        s.line(bx, tops[0] - 6, bx, bottom + 12, MUTED, 2, 'stroke-dasharray="5 5"')
-    s.add("</g>")
-    return s
-
-
-
 # ---------------------------------------------------------------- रचना शारीर 17 (anatomical idiom)
-def rs17_twacha_section():
-    """A section through the skin, with a magnified inset of the five thin layers (सु. शा. ४/४).
-
-    Drawn as a tissue block in true proportion: the five named rind layers together are a
-    seventh of the depth, so they get an inset and रोहिणी and मांसधरा get the block. Labels
-    name the layers and their measures; the diseases seated in each go in the caption.
-    """
-    s = Svg(900, 700, "त्वचा की सात परतें",
-            "Skin section: five thin layers magnified in an inset, रोहिणी and मांसधरा at full depth.")
-    s.header("त्वचा की सात परतें", "सु. शा. ४/४")
-    s.add('<g transform="translate(0.0,10.0) scale(1)">')
-
-    P.setdefault("brown", ("#7a5636", "#eddfc8", "#5a3d24"))
-
-    def band_path(pts_top, pts_bot):
-        d = f"M{pts_top[0][0]:.1f},{pts_top[0][1]:.1f}"
-        for px, py in pts_top[1:]:
-            d += f" L{px:.1f},{py:.1f}"
-        for px, py in reversed(pts_bot):
-            d += f" L{px:.1f},{py:.1f}"
-        return d + " Z"
-
-    def edge(xa, xb, y, amp=2.4, n=6):
-        return [(xa + (xb - xa) * i / n,
-                 y + (amp if i % 2 else -amp) * (1 if i % 3 else 0.5)) for i in range(n + 1)]
-
-    cols = ["teal", "blue", "purple", "green", "saffron", "red", "brown"]
-    thin = [("अवभासिनी", "१/१८", 1 / 18), ("लोहिता", "१/१६", 1 / 16), ("श्वेता", "१/१२", 1 / 12),
-            ("ताम्रा", "१/८", 1 / 8), ("वेदिनी", "१/५", 1 / 5)]
-    deep = [("रोहिणी", "१", 1), ("मांसधरा", "२", 2)]
-
-    # ---- main block, true proportion
-    mx0, mx1, mtop, mspan = 560, 780, 150, 400
-    total = sum(u for _, _, u in thin) + sum(u for _, _, u in deep)
-    k = mspan / total
-    bounds = [mtop]
-    for _, _, u in thin + deep:
-        bounds.append(bounds[-1] + u * k)
-    allrows = thin + deep
-    for i, (name, meas, u) in enumerate(allrows):
-        c = P[cols[i]]
-        s.path(band_path(edge(mx0, mx1, bounds[i]), edge(mx0, mx1, bounds[i + 1])),
-               fill=c[1], stroke="none", sw=0)
-    for i in range(1, len(bounds)):
-        pts = edge(mx0, mx1, bounds[i])
-        d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}" + "".join(f" L{px:.1f},{py:.1f}" for px, py in pts[1:])
-        s.path(d, fill="none", stroke=P[cols[min(i, len(cols) - 1)]][0], sw=2)
-
-    # skin surface
-    s.path(f"M{mx0},{mtop - 7}" + "".join(f" L{px:.1f},{py - 7:.1f}" for px, py in edge(mx0, mx1, mtop)[1:]),
-           fill="none", stroke="#8a6a4a", sw=4)
-    for i in range(10):
-        hx = mx0 + 14 + i * (mx1 - mx0 - 28) / 9
-        s.line(hx, mtop - 20, hx, mtop - 8, "#c2a789", 2)
-
-    # the two deep layers, labelled on the right
-    for j, (name, meas, u) in enumerate(deep):
-        i = len(thin) + j
-        c = P[cols[i]]
-        ty = (bounds[i] + bounds[i + 1]) / 2
-        s.line(mx1 - 26, ty, mx1 + 26, ty, c[0], 2)
-        s.circle(mx1 + 26, ty, 3.2, fill=c[0])
-        s.text(mx1 + 34, ty - 2, name, 17, c[2], bold=True)
-        s.text(mx1 + 34, ty + 16, meas + " व्रीहि", 13, MUTED)
-
-    # surface label, leader into the top band
-    s.line(mx1 - 40, mtop - 6, mx1 + 24, mtop - 26, "#8a6a4a", 2)
-    s.circle(mx1 - 40, mtop - 6, 3.2, fill="#8a6a4a")
-    s.text(mx1 + 30, mtop - 26, "सतह", 16, "#8a6a4a", bold=True)
-
-    # ---- inset: the five thin layers, magnified
-    ix0, ix1, itop, ispan = 84, 460, 160, 330
-    k2 = ispan / sum(u for _, _, u in thin)
-    ib = [itop]
-    for _, _, u in thin:
-        ib.append(ib[-1] + u * k2)
-    for i, (name, meas, u) in enumerate(thin):
-        c = P[cols[i]]
-        s.path(band_path(edge(ix0, ix1, ib[i], 1.8, 5), edge(ix0, ix1, ib[i + 1], 1.8, 5)),
-               fill=c[1], stroke="none", sw=0)
-        pts = edge(ix0, ix1, ib[i + 1], 1.8, 5)
-        d = f"M{pts[0][0]:.1f},{pts[0][1]:.1f}" + "".join(f" L{px:.1f},{py:.1f}" for px, py in pts[1:])
-        s.path(d, fill="none", stroke=c[0], sw=2)
-        ty = (ib[i] + ib[i + 1]) / 2
-        s.text(ix0 + 12, ty + 6, name, 18, c[2], bold=True, maxw=ix1 - ix0 - 100)
-        s.text(ix1 - 12, ty + 6, meas, 15, c[2], bold=True, anchor="end")
-
-    # inset frame + connector to the rind it magnifies
-    s.rect(ix0 - 6, itop - 14, ix1 - ix0 + 12, ispan + 22, fill="none", stroke=MUTED, sw=1.5, rx=10, extra='stroke-dasharray="7 5"')
-    bx = mx0 - 16
-    s.line(bx, bounds[0], bx, bounds[5], MUTED, 2)
-    s.line(bx - 6, bounds[0], bx + 6, bounds[0], MUTED, 2)
-    s.line(bx - 6, bounds[5], bx + 6, bounds[5], MUTED, 2)
-    s.line(ix1 + 6, itop - 6, bx, bounds[0], MUTED, 1.5, 'stroke-dasharray="6 4"')
-    s.line(ix1 + 6, itop + ispan + 4, bx, bounds[5], MUTED, 1.5, 'stroke-dasharray="6 4"')
-    s.add("</g>")
-    return s
-
-
-
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
