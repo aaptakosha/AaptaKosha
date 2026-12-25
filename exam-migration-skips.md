@@ -164,3 +164,5 @@ Nothing has been rewritten on this basis. One row per pair.
 - `pv.yukti-pariksha-pramana.set-1.q18` ("Yukti का अर्थ क्या है?"): the key is "guessing the future", which is not yukti; the other three options ("just common sense", "an unsafe oversimplification", "independent of evidence") are all negatives, so the item has no correct option at all.
 
 These three need the key or the options corrected by whoever owns the item; writing an explanation would mean defending a wrong answer.
+
+- `pv.karya-karana-siddhanta.set-1.q17` ("Variables related — Association क्या है?"): a fragment prompt with 'Yes' as the key and 'Cautious' among the options. There is no question here that an explanation could serve; the item needs rewriting.
