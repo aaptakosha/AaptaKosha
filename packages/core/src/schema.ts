@@ -345,6 +345,35 @@ export const Question = z
   });
 export type Question = z.infer<typeof Question>;
 
+/**
+ * A written question: short answer, long answer or viva, migrated out of a study note's exam
+ * material. It deliberately has no `options` and no `correct_option_ids`, because there is no
+ * keyed option to pick; the answer is prose. `answer_points` is the editorial key once written,
+ * and `explanation_hi` carries the same justification an MCQ carries. Both are optional while
+ * the migrated batch is being filled: the validator reports a missing one as a warning, not an
+ * error, so a set can land before its answers are authored.
+ */
+export const WrittenQuestion = z.strictObject({
+  question_id: ContentId,
+  kind: z.enum(["saq", "laq", "viva"]),
+  prompt_hi: Str,
+  /** marks the source note stated for this question, where it stated any */
+  marks: z.number().int().positive().optional(),
+  answer_points: Str.optional(),
+  explanation_hi: Str.optional(),
+  /** verse_ids / unit_ids / content_ids the question is based on */
+  refs: z.array(Str).optional(),
+});
+export type WrittenQuestion = z.infer<typeof WrittenQuestion>;
+
+/** A run of written questions under the note heading they were migrated from. */
+export const WrittenBlock = z.strictObject({
+  /** e.g. "Short answer (short notes)", "Long answer — practice only", "Viva" */
+  heading: Str,
+  questions: z.array(WrittenQuestion).min(1),
+});
+export type WrittenBlock = z.infer<typeof WrittenBlock>;
+
 export const Assessment = z.strictObject({
   schema_version: z.literal(SCHEMA_VERSION),
   content_id: ContentId,
@@ -381,7 +410,16 @@ export const Assessment = z.strictObject({
       answer_key: z.enum(["final", "none"]),
     })
     .optional(),
-  questions: z.array(Question).min(1),
+  /**
+   * Multiple-choice questions. May be empty when a set is built from a note's written exam
+   * material alone; a set must still carry at least one question of one kind, which the content
+   * validator enforces.
+   */
+  questions: z.array(Question),
+  /**
+   * Written practice migrated from the notes (SAQ / LAQ / viva). Additive: MCQ-only sets omit it.
+   */
+  written: z.array(WrittenBlock).optional(),
 });
 export type Assessment = z.infer<typeof Assessment>;
 

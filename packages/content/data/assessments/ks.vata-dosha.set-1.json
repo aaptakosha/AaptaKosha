@@ -790,5 +790,42 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "ks.vata-dosha.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "व्युत्पत्ति and निरुक्ति"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "स्थान (sites) of वात"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "ks.vata-dosha.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "गुण (qualities) of वात"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "प्राकृत कर्म (normal functions) of वात"
+        },
+        {
+          "question_id": "ks.vata-dosha.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "Five types of वात (वात भेद)"
+        }
+      ]
+    }
   ]
 }

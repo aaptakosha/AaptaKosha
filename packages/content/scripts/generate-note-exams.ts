@@ -1,7 +1,12 @@
 /**
- * Writes src/generated/note-exams.json: for every study note with exam material in its markdown
- * (SAQ / LAQ / Viva / MCQ headings), how many written blocks, parsed MCQs and MCQ blocks it has.
- * The chapter chips read it synchronously. Run via `pnpm content:generate`.
+ * Writes src/generated/note-exams.json: for every study note with exam material, how many written
+ * questions, parsed MCQs and MCQ blocks it has. The chapter chips read it synchronously.
+ * Run via `pnpm content:generate`.
+ *
+ * Two sources, in order: the note's own markdown (legacy notes that still carry SAQ / LAQ / Viva /
+ * MCQ headings in body_md or exam_md), and the assessment set the note points at through
+ * related.assessment. The set is authoritative once exam material has been migrated out of the
+ * note, so its counts are read whenever the note names a set, not only when exam_md is present.
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -17,14 +22,21 @@ export function buildNoteExams(): Record<string, NoteExamSummary> {
     if (e.kind !== "study_note") continue;
     const doc = JSON.parse(readFileSync(join(root, "data", e.path), "utf8")) as { body_md?: string; exam_md?: string; related?: { assessment?: string } };
     const source = noteExamSource(doc);
-    if (!source) continue;
+    const setId = doc.related?.assessment;
+    // A migrated note has no exam material left in its markdown, so the set is read before the
+    // empty-source skip, or every migrated note would drop its entry.
+    if (!source && !setId) continue;
     const s = noteExamSummary(e.content_id, source);
-    if (doc.exam_md && doc.related?.assessment) {
-      const entry = reg.entries.find((x) => x.content_id === doc.related?.assessment);
+    if (setId) {
+      const entry = reg.entries.find((x) => x.content_id === setId);
       if (entry) {
-        const a = JSON.parse(readFileSync(join(root, "data", entry.path), "utf8")) as { questions?: unknown[] };
+        const a = JSON.parse(readFileSync(join(root, "data", entry.path), "utf8")) as {
+          questions?: unknown[];
+          written?: { questions?: unknown[] }[];
+        };
         s.mcq = a.questions?.length ?? 0;
         s.mcqBlocks = 0;
+        s.written = (a.written ?? []).reduce((n, b) => n + (b.questions?.length ?? 0), 0);
       }
     }
     if (s.written || s.mcq || s.mcqBlocks) out[e.content_id] = s;

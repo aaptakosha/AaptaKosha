@@ -310,5 +310,78 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "at.agada-tantra.set-4.w01",
+          "kind": "laq",
+          "prompt_hi": "Define forensic medicine and medical jurisprudence. Give an outline of the Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam with the sections important to a medical practitioner.",
+          "answer_points": "व्यवहार आयुर्वेद (forensic medicine) चिकित्सा-ज्ञान का न्याय-प्रशासन में प्रयोग है — चोट, मृत्यु, शवपरीक्षा, पहचान, श्वासावरोध, यौन अपराध और विषाक्तता। विधि वैद्यक (medical jurisprudence) वह विधि है जो चिकित्सक के आचरण को नियंत्रित करती है — पंजीकरण, आचार-संहिता, सहमति, गोपनीयता, लापरवाही और कानूनी कर्तव्य। 1 जुलाई 2024 से तीन नए आपराधिक कानून लागू — भारतीय न्याय संहिता (BNS) 2023, जिसने IPC 1860 को बदला (358 धाराएँ, अपराध और दंड); भारतीय नागरिक सुरक्षा संहिता (BNSS) 2023, जिसने CrPC 1973 को बदला (531 धाराएँ, प्रक्रिया — FIR, अन्वेषण, जाँच, गिरफ्तारी, विचारण); और भारतीय साक्ष्य अधिनियम (BSA) 2023, जिसने IEA 1872 को बदला (170 धाराएँ, साक्ष्य)।",
+          "explanation_hi": "नोट §4.1 की तुलनात्मक सारणी दोनों विषयों का प्रश्न और विषय-क्षेत्र अलग करती है, और §4.2 की सारणी तीनों नए कानून, उनके पुराने कानून, धारा-संख्या और विषय देती है; §1 और §5 दोनों 1 जुलाई 2024 की तिथि दोहराते हैं।"
+        }
+      ]
+    },
+    {
+      "heading": "Short notes",
+      "questions": [
+        {
+          "question_id": "at.agada-tantra.set-4.w02",
+          "kind": "saq",
+          "prompt_hi": "Forensic medicine vs medical jurisprudence",
+          "answer_points": "व्यवहार आयुर्वेद पूछता है — शरीर न्यायालय को क्या बताता है (चोट, मृत्यु, शवपरीक्षा, पहचान, श्वासावरोध, यौन अपराध, विषविज्ञान)। विधि वैद्यक पूछता है — विधि चिकित्सक से क्या अपेक्षा करती है (पंजीकरण, आचार, सहमति, गोपनीयता, लापरवाही, उपभोक्ता संरक्षण, अधिनियम-नियम)।",
+          "explanation_hi": "नोट §4.1 की सारणी ठीक इसी दो-स्तंभ भेद से बनी है, और §3 की शब्द-सारणी व्यवहार आयुर्वेद को \"medicine for the courts\" तथा विधि वैद्यक को \"law for the physician\" कहती है।"
+        },
+        {
+          "question_id": "at.agada-tantra.set-4.w03",
+          "kind": "saq",
+          "prompt_hi": "BNS s. 106 (IPC 304A)",
+          "answer_points": "BNS की धारा 106 (पूर्व IPC 304A) — लापरवाही या उपेक्षा से मृत्यु कारित करना। इसमें पंजीकृत चिकित्सक (RMP) के लिए अलग उपबंध है: चिकित्सकीय प्रक्रिया करते समय लापरवाही से मृत्यु होने पर अधिकतम दो वर्ष कारावास और जुर्माना, जबकि अन्य के लिए अधिकतम पाँच वर्ष।",
+          "explanation_hi": "नोट §4.3 की BNS-IPC सारणी में \"Death by negligence (includes a separate clause for registered medical practitioners) — 106 (304A)\" है, और §4.4 का चौथा बिंदु यही अंतर स्पष्ट करता है — BNS 106(1) में RMP के लिए दो वर्ष की सीमा, अन्य के लिए पाँच वर्ष।"
+        },
+        {
+          "question_id": "at.agada-tantra.set-4.w04",
+          "kind": "saq",
+          "prompt_hi": "Changes in criminal law from 1 July 2024 relevant to doctors",
+          "answer_points": "1 जुलाई 2024 से लागू परिवर्तन जो चिकित्सक से जुड़े हैं — शून्य FIR और e-FIR (BNSS 173): किसी भी थाने में या इलेक्ट्रॉनिक रूप से FIR; इलेक्ट्रॉनिक और डिजिटल अभिलेख दस्तावेज़ तथा प्राथमिक साक्ष्य (BSA), इसलिए EMR और CCTV का सम्यक् प्रमाणन आवश्यक; यौन-उत्पीड़न पीड़िता की चिकित्सकीय जाँच रिपोर्ट अन्वेषण अधिकारी तक 7 दिन में (BNSS 184); BNS 106(1) में RMP के लिए दो वर्ष की हल्की सीमा; लघु अपराधों में सामुदायिक सेवा नया दंड (BNS 4); आत्महत्या का प्रयास (पूर्व IPC 309) का BNS में सामान्य समतुल्य नहीं — Mental Healthcare Act 2017 की धारा 115 देखें; पीड़ितों को सभी अस्पतालों में निःशुल्क उपचार (BNSS 397)।",
+          "explanation_hi": "नोट §4.4 यही छह बिंदु गिनाता है और §4.3 की BNSS/BSA पंक्ति उनकी धाराएँ देती है (173, 184, 397, 26(a), 39); §7 की दूसरी MISTAKE याद दिलाती है कि 1 जुलाई 2024 से पहले के अपराध पुराने कानूनों के अंतर्गत ही चलते हैं।"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "at.agada-tantra.set-4.w05",
+          "kind": "viva",
+          "prompt_hi": "Which law replaced the CrPC?",
+          "answer_points": "भारतीय नागरिक सुरक्षा संहिता (BNSS) 2023 ने दंड प्रक्रिया संहिता (CrPC) 1973 को बदला।",
+          "explanation_hi": "नोट §4.2 की सारणी स्पष्ट करती है — BNSS 2023, 531 धाराएँ, ने CrPC 1973 को बदला और वह प्रक्रिया से जुड़ी है (FIR, अन्वेषण, जाँच, गिरफ्तारी, विचारण); §5 का चित्र भी यही मानचित्र दोहराता है।"
+        },
+        {
+          "question_id": "at.agada-tantra.set-4.w06",
+          "kind": "viva",
+          "prompt_hi": "New section for police inquest?",
+          "answer_points": "BNSS की धारा 194 (पूर्व CrPC 174) — पुलिस द्वारा जाँच (police inquest); मजिस्ट्रेट की जाँच BNSS 196 (पूर्व 176)।",
+          "explanation_hi": "नोट §4.3 की BNSS पंक्ति यही मानचित्र देती है — Police inquest 194 (174), Magistrate’s inquest 196 (176); §5 का \"Doctor’s top 5\" भी BNSS 194 को सूची में रखता है।"
+        },
+        {
+          "question_id": "at.agada-tantra.set-4.w07",
+          "kind": "viva",
+          "prompt_hi": "From which date are the new laws in force?",
+          "answer_points": "1 जुलाई 2024 से।",
+          "explanation_hi": "नोट §1 और §4.2 दोनों कहते हैं कि तीनों नए कानून 1 जुलाई 2024 से प्रभावी हुए; §4.3 का KEY जोड़ता है कि उस तिथि से पहले के अपराध पुराने कानूनों के अंतर्गत ही चलेंगे (BNSS 531)।"
+        },
+        {
+          "question_id": "at.agada-tantra.set-4.w08",
+          "kind": "viva",
+          "prompt_hi": "New section for dying declaration?",
+          "answer_points": "BSA की धारा 26(a) (पूर्व IEA 32(1)) — मरणासन्न कथन (dying declaration) का प्रावधान।",
+          "explanation_hi": "नोट §4.3 की BSA पंक्ति यही मानचित्र देती है — Dying declaration 26(a) (32(1)); §5 का \"Doctor’s top 5\" भी BSA 26 (32) को उस सूची में रखता है जो चिकित्सक को सबसे अधिक चाहिए।"
+        }
+      ]
+    }
   ]
 }

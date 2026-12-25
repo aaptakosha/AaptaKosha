@@ -490,5 +490,42 @@
       ],
       "points": 1
     }
+  ],
+  "written": [
+    {
+      "heading": "Long answer — practice only",
+      "questions": [
+        {
+          "question_id": "ks.dhatu.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "सप्त धातु — कर्म, उपधातु, मल"
+        },
+        {
+          "question_id": "ks.dhatu.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "धातु-पोषण न्याय (Theories of tissue nutrition)"
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "ks.dhatu.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "धातु-वृद्धि-क्षय (संक्षेप)"
+        }
+      ]
+    },
+    {
+      "heading": "Viva",
+      "questions": [
+        {
+          "question_id": "ks.dhatu.set-1.w04",
+          "kind": "viva",
+          "prompt_hi": "परिभाषा का संक्षेप में वर्णन कीजिए?"
+        }
+      ]
+    }
   ]
 }
