@@ -890,12 +890,14 @@ def rs10_pramana_anjali():
     for i, (v, lab) in enumerate(zip(vals, labels)):
         x = 52 + i * 70
         h = v * 15
-        c = P["blue"] if i < 5 else P["teal"]
+        c = P["teal"]   # one colour: the bar height already carries the value, and blue is वात's
         s.rect(x, base - h, 52, h, fill=c[1], stroke=c[0], sw=2, rx=8)
         s.text(x + 26, base - h - 10, DEV[int(v)] if False else "".join(DEV[int(d)] for d in str(v)), 20, c[2], bold=True, anchor="middle")
         s.text(x + 26, base + 28, lab, 16, INK, anchor="middle", maxw=64)
     s.line(40, base, 760, base, LINE, 3)
-    s.text(400, 575, "मस्तिष्क, शुक्र, श्लैष्मिक ओज = १/२ अञ्जलि", 20, MUTED, anchor="middle")
+    s.text(400, 575, "मस्तिष्क, शुक्र, श्लैष्मिक ओज = १/२ अञ्जलि", 17, MUTED, anchor="middle")
+    s.line(180, 608, 620, 608, LINE, 3)
+    s.text(400, 644, "चरक ८४ अङ्गुलि = वाग्भट ३ १/२ हस्त (१ हस्त = २४ अङ्गुलि)", 18, INK, bold=True, anchor="middle", maxw=700)
     s.add("</g>")
     return s
 
@@ -1141,10 +1143,10 @@ def rs10_pramana_flow():
     s.header("प्रमाण-परीक्षा का क्रम", "माप से निष्कर्ष तक — सु. सू. ३५/१२, १४–१५; च. वि. ८/११७")
     s.add('<g transform="translate(50.0,110.0) scale(1)">')
     steps = [("१", "इकाई तय", "अपनी अङ्गुलि,\nअपनी अञ्जलि", "teal"),
-             ("२", "चार माप", "उत्सेध / विस्तार\nआयाम / परिणाह", "blue"),
-             ("३", "तुलना", "आयाम = विस्तार\n(चरक)", "purple"),
-             ("४", "श्रेणी", "युक्त / मध्यम\nहीन / अधिक", "saffron"),
-             ("५", "फल", "आयु / बल / ओज\nवित्त", "green")]
+             ("२", "चार माप", "उत्सेध / विस्तार\nआयाम / परिणाह", "teal"),
+             ("३", "तुलना", "आयाम = विस्तार\n(चरक)", "teal"),
+             ("४", "श्रेणी", "युक्त / मध्यम\nहीन / अधिक", "teal"),
+             ("५", "फल", "आयु / बल / ओज\nवित्त", "teal")]
     xs = [90 + i * 160 for i in range(5)]
     s.line(60, 150, 760, 150, LINE, 4)
     for i, (num, head, sub, col) in enumerate(steps):
