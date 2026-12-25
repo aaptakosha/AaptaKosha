@@ -31,6 +31,11 @@
               "code": "1",
               "name": "संस्कृतवर्णानाम् परिचयः",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/01-varnamala-uccharana.md",
               "content_ids": [
@@ -44,6 +49,11 @@
               "code": "2",
               "name": "संज्ञा-प्रकरणम्",
               "term": 1,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": false,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/02-samjna-avyaya.md",
               "content_ids": [
@@ -57,6 +67,11 @@
               "code": "3",
               "name": "उपसर्गाः",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/08-upasarga-pratyaya.md",
               "content_ids": [
@@ -70,6 +85,11 @@
               "code": "4",
               "name": "अव्ययम्",
               "term": 1,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/02-samjna-avyaya.md",
               "content_ids": [
@@ -83,6 +103,11 @@
               "code": "5",
               "name": "कारक-प्रकरणम् तथा वाच्यप्रयोगः",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/05-karaka-vibhakti.md",
               "content_ids": [
@@ -96,6 +121,11 @@
               "code": "6",
               "name": "सन्धि",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/06-sandhi.md",
               "content_ids": [
@@ -109,6 +139,11 @@
               "code": "7",
               "name": "समास-प्रकरणम्",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/07-samasa.md",
               "content_ids": [
@@ -122,6 +157,11 @@
               "code": "8",
               "name": "शब्दरूपाणि",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/03-shabdarupa-sarvanama.md",
               "content_ids": [
@@ -135,6 +175,11 @@
               "code": "9",
               "name": "धातुरूपाणि",
               "term": 2,
+              "exam_allowed": {
+                "mcq": false,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "content/sanskrit/04-dhaturupa.md",
               "content_ids": [
@@ -636,13 +681,8 @@
               "term": 1,
               "lecture_hours": 15.0,
               "non_lecture_hours": 9.0,
-              "exam_allowed": {
-                "mcq": false,
-                "saq": false,
-                "laq": false
-              },
               "status": "structure_ready",
-              "source_locator": "Table 2, topic 1",
+              "source_locator": "6 F row 1 is the section header for the A.H. Sutrasthan block (50 marks); 6 G never draws a question from it, so no per-type flags are recorded.",
               "content_ids": [
                 "note.intro.charaka-samhita",
                 "sa1.intro-charaka-samhita.set-1",

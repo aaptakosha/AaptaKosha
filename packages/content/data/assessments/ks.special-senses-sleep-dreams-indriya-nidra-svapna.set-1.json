@@ -762,153 +762,148 @@
     }
   ],
   "written": [
-    {
-      "heading": "Long answer — practice only",
-      "questions": [
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w01",
-          "kind": "laq",
-          "prompt_hi": "Describe the visual pathway and the effects of lesions at different levels. Add a note on phototransduction.",
-          "answer_points": "Visual pathway: optic nerve, chiasma with nasal fibres crossing, optic tract, lateral geniculate body, optic radiation, primary visual cortex area 17. Lesions: one nerve gives blindness of that eye; chiasma gives bitemporal hemianopia; one tract or radiation gives homonymous hemianopia of the opposite side; one cortex gives homonymous hemianopia with macular sparing. Phototransduction: light converts 11-cis retinal to all-trans, activates rhodopsin, then transducin and phosphodiesterase, lowers cGMP, closes sodium channels and hyperpolarises the receptor, so less glutamate is released.",
-          "explanation_hi": "दृष्टि-मार्ग — नेत्र-तन्तु, चियास्म (जहाँ नासिका-तन्तु क्रॉस करते हैं), दृष्टि-पथ, पार्श्व जीनिकुलेट निकाय, दृष्टि-विकिरण और पश्चकपाल के क्षेत्र १७ तक। घाव — एक नेत्र-तन्तु पर उसी ओर का अंधत्व, चियास्म पर द्विपार्श्विक टेम्पोरल हेमियानोपिया, एक पथ या विकिरण पर विपरीत ओर का होमोनिमस हेमियानोपिया और एक प्रांतस्था पर मैकुला बचाकर वही दोष। प्रकाश-अनुवाद — प्रकाश 11-cis रेटिनल को all-trans बनाता है, रोडोप्सिन फिर ट्रांसड्यूसिन और फॉस्फोडाइएस्टरेज़ को सक्रिय करता है, cGMP घटता है, सोडियम चैनल बंद होते हैं और रिसेप्टर अतिध्रुवीकृत हो जाता है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w02",
-          "kind": "laq",
-          "prompt_hi": "Describe the mechanism of hearing with the auditory pathway.",
-          "answer_points": "Conduction: pinna, external canal, tympanic membrane, malleus-incus-stapes, oval window, cochlea. Middle ear matches impedance by drum area against oval window plus ossicular lever, about 20-fold pressure gain; tensor tympani and stapedius dampen loud sound. Cochlea: basilar membrane, organ of Corti, inner hair cells send and outer hair cells amplify; stereocilia bending opens potassium channels in potassium-rich endolymph and depolarises the cell. Place theory: base for high frequencies, apex for low. Pathway: cochlear nerve (VIII), cochlear nuclei, superior olivary complex, lateral lemniscus, inferior colliculus, medial geniculate body, auditory cortex areas 41 and 42, bilateral above the cochlear nuclei.",
-          "explanation_hi": "श्रवण-मार्ग — कर्णपालि, बाह्य कर्ण, कर्णपटह, मैलियस-इन्कस-स्टेपीज़, अंडाकार खिड़की और कर्णावर्त। मध्य कान कर्णपटह के क्षेत्रफल तथा अस्थियों की लीवर-क्रिया से लगभग बीस गुना दाब-लाभ देकर वायु से तरल में ध्वनि पहुँचाता है; टेन्सर टिम्पैनी और स्टेपीडियस तेज़ ध्वनि को दबाते हैं। कर्णावर्त में बेसिलर झिल्ली और कॉर्टि-अंग हैं, भीतरी केशिका-कोशिकाएँ संकेत भेजती हैं और बाहरी उसे बढ़ाती हैं; पोटैशियम-समृद्ध एंडोलिम्फ से K⁺ घुसकर कोशिका का विध्रुवण करता है। तानवाला सिद्धान्त — ऊँचे स्वर आधार पर, नीचे स्वर शिखर पर। मार्ग — अष्टम तन्त्रिका, कॉक्लियर न्यूक्लियस, ऊपरी ओलिवरी संयोजिका, पार्श्व लेम्निस्कस, अवर कॉलिकुलस, मध्य जीनिकुलेट निकाय और क्षेत्र ४१–४२, कॉक्लियर न्यूक्लियस के ऊपर दोनों ओर।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w03",
-          "kind": "laq",
-          "prompt_hi": "Describe the physiology of sleep — stages, EEG, regulation. Add the Ayurvedic concept of निद्रा and its types and स्वप्न भेद.",
-          "answer_points": "Stages with EEG: wake alpha and beta, N1 theta, N2 spindles and K-complexes, N3 delta with growth hormone, REM low-voltage fast with atonia and dreams. Cycles 4 to 6 of about 90 minutes, N3 early and REM toward morning. Regulation: suprachiasmatic circadian drive with melatonin, adenosine homeostatic pressure blocked by caffeine, ascending reticular activating system and orexin for wake, VLPO for sleep; orexin loss gives narcolepsy. Ayurveda: निद्रा comes when tired मनस् and tired senses withdraw from objects at च. सू. २१/३५, it governs सुख-दुःख and बलाबल at २१/३६, and is sevenfold at २१/५८ with रात्रिस्वभावप्रभवा as भूतधात्री. स्वप्न is sevenfold at च. इ. ५/४३–४४ with the first five fruitless and भाविक prognostic.",
-          "explanation_hi": "निद्रा की अवस्थाएँ — जागना (अल्फा/बीटा), N1 (थीटा), N2 (स्पिंडल और K-कॉम्प्लेक्स), N3 (डेल्टा, वृद्धि हार्मोन) और REM (निम्न वोल्टेज तेज़, पेशी-शिथिलता, स्वप्न)। लगभग नब्बे मिनट के चार से छह चक्र, N3 पहले भाग में और REM प्रातः की ओर। नियमन — SCN की सर्केडियन घड़ी और मेलाटोनिन, एडेनोसिन का होमियोस्टैटिक दाब जिसे कैफ़ीन रोकता है, जागरण के लिए ARAS और ओरेक्सिन, निद्रा के लिए VLPO; ओरेक्सिन का नाश नार्कोलेप्सी देता है। आयुर्वेद — थका मन और थकी इन्द्रियाँ विषयों से हटें तब निद्रा (च. सू. २१/३५), वही सुख-दुःख और बलाबल को नियंत्रित करती है (२१/३६), और सात प्रकार की है (२१/५८) जिनमें रात्रिस्वभावप्रभवा भूतधात्री है। स्वप्न सात प्रकार के हैं (च. इ. ५/४३–४४), पहले पाँच निष्फल और भाविक भविष्यसूचक।"
-        }
-      ]
-    },
-    {
-      "heading": "Short answer (short notes)",
-      "questions": [
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w04",
-          "kind": "saq",
-          "prompt_hi": "Accommodation reflex",
-          "answer_points": "Ciliary muscle contraction by the parasympathetic third nerve slackens the zonules, the elastic lens becomes more convex and its power rises; pupillary constriction and convergence complete the near triad. Presbyopia after about forty is loss of lens elasticity, not of the muscle or nerve.",
-          "explanation_hi": "परानुकंपी तीसरी तन्त्रिका से पक्ष्माभि पेशी संकुचित होती है, ज़ोन्यूल शिथिल होते हैं और लचीला लेंस अधिक उत्तल होकर शक्ति बढ़ाता है; पुतली-संकुचन और अभिसरण मिलकर निकट-त्रिक पूरा करते हैं। चालीस वर्ष के बाद प्रेस्बायोपिया लेंस की लोच की कमी है, पेशी या तन्त्रिका की नहीं।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w05",
-          "kind": "saq",
-          "prompt_hi": "Rods vs cones",
-          "answer_points": "Rods about 120 million, rhodopsin, dim light, no colour, peripheral retina, slow recovery giving dark adaptation over 20 to 30 minutes. Cones about 6 million, three opsins for colour, bright light and sharp vision, concentrated in the fovea, fast adaptation. Vitamin A as retinal is needed for rhodopsin, so deficiency gives night blindness.",
-          "explanation_hi": "रॉड लगभग बारह करोड़, रोडोप्सिन, मंद प्रकाश, वर्ण नहीं, परिधि में, धीमी पुनर्प्राप्ति से २०–३० मिनट में अंधकार-अनुकूलन। कोन लगभग साठ लाख, तीन ऑप्सिन से वर्ण, तेज़ प्रकाश और तीक्ष्ण दृष्टि, फोविया में केंद्रित, तीव्र अनुकूलन। रोडोप्सिन के लिए विटामिन A का रेटिनल आवश्यक है, इसलिए कमी से रतौंधी होती है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w06",
-          "kind": "saq",
-          "prompt_hi": "Place theory of hearing",
-          "answer_points": "The basilar membrane is narrow and stiff at the base and wide and floppy at the apex, so each frequency has a place of maximal vibration: high frequencies at the base, low at the apex. This is place theory; it explains pitch discrimination and why noise-induced loss takes high frequencies first.",
-          "explanation_hi": "बेसिलर झिल्ली आधार पर संकरी-कठोर और शिखर पर चौड़ी-लचीली होती है, इसलिए हर आवृत्ति का अधिकतम कम्पन एक निश्चित स्थान पर होता है — ऊँचे स्वर आधार पर, नीचे स्वर शिखर पर। यही तानवाला सिद्धान्त है; इससे स्वर-भेद समझ आता है और यह भी कि शोर-जनित बाधा पहले ऊँचे स्वरों को लेती है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w07",
-          "kind": "saq",
-          "prompt_hi": "Vestibular apparatus",
-          "answer_points": "Semicircular canals with cristae sense angular acceleration and rotation; utricle and saccule with maculae and otoliths sense linear acceleration and head position against gravity. Signals reach vestibular nuclei, eye muscles through the vestibulo-ocular reflex, spinal cord for posture and the cerebellum; imbalance gives vertigo with nystagmus.",
-          "explanation_hi": "अर्धचन्द्राकार नलिकाओं के क्रिस्टा कोणीय त्वरण और घूर्णन बताते हैं; यूट्रिकल और सैक्यूल की मैकुला ओटोलिथ के साथ रेखीय त्वरण तथा गुरुत्व के सापेक्ष स्थिति। संकेत वेस्टिबुलर केंद्रक, नेत्र-पेशियों (वेस्टिबुलो-ऑकुलर प्रतिवर्त), मेरुदंड और अनुमस्तिष्क तक जाते हैं; असंतुलन से चक्कर और निस्टैग्मस होता है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w08",
-          "kind": "saq",
-          "prompt_hi": "Taste pathway",
-          "answer_points": "Anterior two-thirds through the chorda tympani of VII, posterior one-third through IX, epiglottis through X, all to the nucleus tractus solitarius, then thalamus VPM and the gustatory cortex in insula and frontal operculum. Bitter has the lowest threshold.",
-          "explanation_hi": "अग्र दो-तिहाई सातवीं की कॉर्डा टिम्पैनी से, पश्च एक-तिहाई नौवीं से और एपिग्लॉटिस दसवीं से — तीनों न्यूक्लियस ट्रैक्टस सॉलिटेरियस में, फिर थैलेमस के VPM से इंसुला और अग्र ऑपरकुलम की स्वाद-प्रांतस्था तक। कड़वे का देहली-मान सबसे कम है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w09",
-          "kind": "saq",
-          "prompt_hi": "इन्द्रिय पञ्चपञ्चक",
-          "answer_points": "Five fives at च. सू. ८/३: इन्द्रिय (चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन), इन्द्रियद्रव्य (आकाश, वायु, तेजस्, जल, पृथ्वी), इन्द्रियाधिष्ठान (अक्षि, कर्ण, नासिका, जिह्वा, त्वक्), इन्द्रियार्थ (शब्द, स्पर्श, रूप, रस, गन्ध) and इन्द्रियबुद्धि. The predominance at ८/१४ is tejas in the eye, akasha in the ear, prithvi in the nose, jala in the tongue and vayu in the skin. Senses act only led by मनस् at ८/७.",
-          "explanation_hi": "च. सू. ८/३ में पाँच-पाँच — इन्द्रिय (चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन), इन्द्रियद्रव्य (आकाश, वायु, तेजस्, जल, पृथ्वी), इन्द्रियाधिष्ठान (अक्षि, कर्ण, नासिका, जिह्वा, त्वक्), इन्द्रियार्थ (शब्द, स्पर्श, रूप, रस, गन्ध) और इन्द्रियबुद्धि। ८/१४ में प्रधानता — चक्षु में तेजस्, श्रोत्र में आकाश, घ्राण में पृथ्वी, रसन में जल, स्पर्शन में वायु। ८/७ के अनुसार इन्द्रियाँ मन के नेतृत्व में ही विषय ग्रहण करती हैं।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w10",
-          "kind": "saq",
-          "prompt_hi": "भूतधात्री निद्रा",
-          "answer_points": "रात्रिस्वभावप्रभवा, the seventh of the seven kinds at च. सू. २१/५८, is the natural night sleep and is named भूतधात्री at २१/५९ — the nurse of beings, because it sustains the body as a nurse does. It is the one kind that needs no cause beyond the nature of night.",
-          "explanation_hi": "च. सू. २१/५८ के सात प्रकारों में सातवीं रात्रिस्वभावप्रभवा स्वाभाविक रात्रि-निद्रा है और २१/५९ में उसे भूतधात्री — प्राणियों की धात्री — कहा गया है, क्योंकि वह शरीर को धारण करती है। यही एक प्रकार है जिसके लिए रात्रि के स्वभाव के अतिरिक्त कोई कारण नहीं चाहिए।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w11",
-          "kind": "saq",
-          "prompt_hi": "सप्तविध स्वप्न",
-          "answer_points": "Seven at च. इ. ५/४३–४४: दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक and दोषज. The first five are fruitless; भाविक is read as a prognostic sign and दोषज arises from vitiated dosha. Frightful dreams come when the मनोवह स्रोतस् is filled with strongly vitiated दोष at ५/४१.",
-          "explanation_hi": "च. इ. ५/४३–४४ में सात — दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक और दोषज। पहले पाँच निष्फल हैं; भाविक भविष्य-सूचक माना जाता है और दोषज विकृत दोष से उठता है। ५/४१ के अनुसार मनोवह स्रोतस् में प्रबल विकृत दोष भरने पर भयानक स्वप्न आते हैं।"
-        }
-      ]
-    },
-    {
-      "heading": "Viva",
-      "questions": [
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w12",
-          "kind": "viva",
-          "prompt_hi": "Which part of the eye has the greatest refractive power?",
-          "answer_points": "The cornea, about 40 to 43 dioptres of the total 59 to 60, and it is fixed. The lens gives about 15 to 20 dioptres but is the variable part.",
-          "explanation_hi": "स्वच्छमण्डल, जो कुल ५९–६० में से लगभग ४०–४३ डायोप्टर देता है और स्थिर रहता है; लेंस लगभग १५–२० डायोप्टर देता है किन्तु परिवर्ती भाग है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w13",
-          "kind": "viva",
-          "prompt_hi": "Where is the primary visual cortex?",
-          "answer_points": "Area 17 of the occipital lobe, at the calcarine fissure.",
-          "explanation_hi": "पश्चकपाल खंड का क्षेत्र १७, कैल्केराइन विदर पर।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w14",
-          "kind": "viva",
-          "prompt_hi": "High-frequency sounds stimulate which part of the basilar membrane?",
-          "answer_points": "The base of the basilar membrane, which is narrow and stiff.",
-          "explanation_hi": "बेसिलर झिल्ली का आधार, जो संकरा और कठोर होता है।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w15",
-          "kind": "viva",
-          "prompt_hi": "Which sense has no obligatory thalamic relay?",
-          "answer_points": "Smell, the olfactory pathway, which reaches the piriform cortex and amygdala without a thalamic relay.",
-          "explanation_hi": "घ्राण — घ्राण-मार्ग सीधे पिरिफॉर्म प्रांतस्था और अमिग्डाला तक जाता है, थैलेमिक रिले के बिना।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w16",
-          "kind": "viva",
-          "prompt_hi": "Which EEG waves mark deep sleep?",
-          "answer_points": "Delta waves below 4 Hz with high amplitude, in N3 slow-wave sleep.",
-          "explanation_hi": "N3 धीमी-तरंग निद्रा में ४ हर्ट्ज़ से नीचे की डेल्टा तरंगें, ऊँचे आयाम के साथ।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w17",
-          "kind": "viva",
-          "prompt_hi": "In which sleep stage do vivid dreams occur?",
-          "answer_points": "REM sleep, the paradoxical sleep, with atonia and rapid eye movements; NREM dreaming also occurs but is less vivid.",
-          "explanation_hi": "REM निद्रा — विरोधाभासी निद्रा — जिसमें पेशी-शिथिलता और तीव्र नेत्र-गति होती है; NREM में भी स्वप्न आते हैं किन्तु कम सजीव।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w18",
-          "kind": "viva",
-          "prompt_hi": "Which महाभूत predominates in चक्षु? In घ्राण?",
-          "answer_points": "Tejas in चक्षु and prithvi in घ्राण, at च. सू. ८/१४; akasha in the ear, jala in the tongue and vayu in the skin.",
-          "explanation_hi": "चक्षु में तेजस् और घ्राण में पृथ्वी (च. सू. ८/१४); श्रोत्र में आकाश, रसन में जल और स्पर्शन में वायु।"
-        },
-        {
-          "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w19",
-          "kind": "viva",
-          "prompt_hi": "Name the seven types of स्वप्न.",
-          "answer_points": "दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक and दोषज — the first five fruitless at च. इ. ५/४३–४४.",
-          "explanation_hi": "दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक और दोषज — पहले पाँच निष्फल (च. इ. ५/४३–४४)।"
-        }
-      ]
-    }
-  ]
+      {
+        "heading": "Short answer (short notes)",
+        "questions": [
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w04",
+            "kind": "saq",
+            "prompt_hi": "Accommodation reflex",
+            "answer_points": "Ciliary muscle contraction by the parasympathetic third nerve slackens the zonules, the elastic lens becomes more convex and its power rises; pupillary constriction and convergence complete the near triad. Presbyopia after about forty is loss of lens elasticity, not of the muscle or nerve.",
+            "explanation_hi": "परानुकंपी तीसरी तन्त्रिका से पक्ष्माभि पेशी संकुचित होती है, ज़ोन्यूल शिथिल होते हैं और लचीला लेंस अधिक उत्तल होकर शक्ति बढ़ाता है; पुतली-संकुचन और अभिसरण मिलकर निकट-त्रिक पूरा करते हैं। चालीस वर्ष के बाद प्रेस्बायोपिया लेंस की लोच की कमी है, पेशी या तन्त्रिका की नहीं।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w05",
+            "kind": "saq",
+            "prompt_hi": "Rods vs cones",
+            "answer_points": "Rods about 120 million, rhodopsin, dim light, no colour, peripheral retina, slow recovery giving dark adaptation over 20 to 30 minutes. Cones about 6 million, three opsins for colour, bright light and sharp vision, concentrated in the fovea, fast adaptation. Vitamin A as retinal is needed for rhodopsin, so deficiency gives night blindness.",
+            "explanation_hi": "रॉड लगभग बारह करोड़, रोडोप्सिन, मंद प्रकाश, वर्ण नहीं, परिधि में, धीमी पुनर्प्राप्ति से २०–३० मिनट में अंधकार-अनुकूलन। कोन लगभग साठ लाख, तीन ऑप्सिन से वर्ण, तेज़ प्रकाश और तीक्ष्ण दृष्टि, फोविया में केंद्रित, तीव्र अनुकूलन। रोडोप्सिन के लिए विटामिन A का रेटिनल आवश्यक है, इसलिए कमी से रतौंधी होती है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w06",
+            "kind": "saq",
+            "prompt_hi": "Place theory of hearing",
+            "answer_points": "The basilar membrane is narrow and stiff at the base and wide and floppy at the apex, so each frequency has a place of maximal vibration: high frequencies at the base, low at the apex. This is place theory; it explains pitch discrimination and why noise-induced loss takes high frequencies first.",
+            "explanation_hi": "बेसिलर झिल्ली आधार पर संकरी-कठोर और शिखर पर चौड़ी-लचीली होती है, इसलिए हर आवृत्ति का अधिकतम कम्पन एक निश्चित स्थान पर होता है — ऊँचे स्वर आधार पर, नीचे स्वर शिखर पर। यही तानवाला सिद्धान्त है; इससे स्वर-भेद समझ आता है और यह भी कि शोर-जनित बाधा पहले ऊँचे स्वरों को लेती है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w07",
+            "kind": "saq",
+            "prompt_hi": "Vestibular apparatus",
+            "answer_points": "Semicircular canals with cristae sense angular acceleration and rotation; utricle and saccule with maculae and otoliths sense linear acceleration and head position against gravity. Signals reach vestibular nuclei, eye muscles through the vestibulo-ocular reflex, spinal cord for posture and the cerebellum; imbalance gives vertigo with nystagmus.",
+            "explanation_hi": "अर्धचन्द्राकार नलिकाओं के क्रिस्टा कोणीय त्वरण और घूर्णन बताते हैं; यूट्रिकल और सैक्यूल की मैकुला ओटोलिथ के साथ रेखीय त्वरण तथा गुरुत्व के सापेक्ष स्थिति। संकेत वेस्टिबुलर केंद्रक, नेत्र-पेशियों (वेस्टिबुलो-ऑकुलर प्रतिवर्त), मेरुदंड और अनुमस्तिष्क तक जाते हैं; असंतुलन से चक्कर और निस्टैग्मस होता है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w08",
+            "kind": "saq",
+            "prompt_hi": "Taste pathway",
+            "answer_points": "Anterior two-thirds through the chorda tympani of VII, posterior one-third through IX, epiglottis through X, all to the nucleus tractus solitarius, then thalamus VPM and the gustatory cortex in insula and frontal operculum. Bitter has the lowest threshold.",
+            "explanation_hi": "अग्र दो-तिहाई सातवीं की कॉर्डा टिम्पैनी से, पश्च एक-तिहाई नौवीं से और एपिग्लॉटिस दसवीं से — तीनों न्यूक्लियस ट्रैक्टस सॉलिटेरियस में, फिर थैलेमस के VPM से इंसुला और अग्र ऑपरकुलम की स्वाद-प्रांतस्था तक। कड़वे का देहली-मान सबसे कम है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w09",
+            "kind": "saq",
+            "prompt_hi": "इन्द्रिय पञ्चपञ्चक",
+            "answer_points": "Five fives at च. सू. ८/३: इन्द्रिय (चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन), इन्द्रियद्रव्य (आकाश, वायु, तेजस्, जल, पृथ्वी), इन्द्रियाधिष्ठान (अक्षि, कर्ण, नासिका, जिह्वा, त्वक्), इन्द्रियार्थ (शब्द, स्पर्श, रूप, रस, गन्ध) and इन्द्रियबुद्धि. The predominance at ८/१४ is tejas in the eye, akasha in the ear, prithvi in the nose, jala in the tongue and vayu in the skin. Senses act only led by मनस् at ८/७.",
+            "explanation_hi": "च. सू. ८/३ में पाँच-पाँच — इन्द्रिय (चक्षु, श्रोत्र, घ्राण, रसन, स्पर्शन), इन्द्रियद्रव्य (आकाश, वायु, तेजस्, जल, पृथ्वी), इन्द्रियाधिष्ठान (अक्षि, कर्ण, नासिका, जिह्वा, त्वक्), इन्द्रियार्थ (शब्द, स्पर्श, रूप, रस, गन्ध) और इन्द्रियबुद्धि। ८/१४ में प्रधानता — चक्षु में तेजस्, श्रोत्र में आकाश, घ्राण में पृथ्वी, रसन में जल, स्पर्शन में वायु। ८/७ के अनुसार इन्द्रियाँ मन के नेतृत्व में ही विषय ग्रहण करती हैं।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w10",
+            "kind": "saq",
+            "prompt_hi": "भूतधात्री निद्रा",
+            "answer_points": "रात्रिस्वभावप्रभवा, the seventh of the seven kinds at च. सू. २१/५८, is the natural night sleep and is named भूतधात्री at २१/५९ — the nurse of beings, because it sustains the body as a nurse does. It is the one kind that needs no cause beyond the nature of night.",
+            "explanation_hi": "च. सू. २१/५८ के सात प्रकारों में सातवीं रात्रिस्वभावप्रभवा स्वाभाविक रात्रि-निद्रा है और २१/५९ में उसे भूतधात्री — प्राणियों की धात्री — कहा गया है, क्योंकि वह शरीर को धारण करती है। यही एक प्रकार है जिसके लिए रात्रि के स्वभाव के अतिरिक्त कोई कारण नहीं चाहिए।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w11",
+            "kind": "saq",
+            "prompt_hi": "सप्तविध स्वप्न",
+            "answer_points": "Seven at च. इ. ५/४३–४४: दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक and दोषज. The first five are fruitless; भाविक is read as a prognostic sign and दोषज arises from vitiated dosha. Frightful dreams come when the मनोवह स्रोतस् is filled with strongly vitiated दोष at ५/४१.",
+            "explanation_hi": "च. इ. ५/४३–४४ में सात — दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक और दोषज। पहले पाँच निष्फल हैं; भाविक भविष्य-सूचक माना जाता है और दोषज विकृत दोष से उठता है। ५/४१ के अनुसार मनोवह स्रोतस् में प्रबल विकृत दोष भरने पर भयानक स्वप्न आते हैं।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w01",
+            "kind": "saq",
+            "prompt_hi": "Describe the visual pathway and the effects of lesions at different levels. Add a note on phototransduction.",
+            "answer_points": "Visual pathway: optic nerve, chiasma with nasal fibres crossing, optic tract, lateral geniculate body, optic radiation, primary visual cortex area 17. Lesions: one nerve gives blindness of that eye; chiasma gives bitemporal hemianopia; one tract or radiation gives homonymous hemianopia of the opposite side; one cortex gives homonymous hemianopia with macular sparing. Phototransduction: light converts 11-cis retinal to all-trans, activates rhodopsin, then transducin and phosphodiesterase, lowers cGMP, closes sodium channels and hyperpolarises the receptor, so less glutamate is released.",
+            "explanation_hi": "दृष्टि-मार्ग — नेत्र-तन्तु, चियास्म (जहाँ नासिका-तन्तु क्रॉस करते हैं), दृष्टि-पथ, पार्श्व जीनिकुलेट निकाय, दृष्टि-विकिरण और पश्चकपाल के क्षेत्र १७ तक। घाव — एक नेत्र-तन्तु पर उसी ओर का अंधत्व, चियास्म पर द्विपार्श्विक टेम्पोरल हेमियानोपिया, एक पथ या विकिरण पर विपरीत ओर का होमोनिमस हेमियानोपिया और एक प्रांतस्था पर मैकुला बचाकर वही दोष। प्रकाश-अनुवाद — प्रकाश 11-cis रेटिनल को all-trans बनाता है, रोडोप्सिन फिर ट्रांसड्यूसिन और फॉस्फोडाइएस्टरेज़ को सक्रिय करता है, cGMP घटता है, सोडियम चैनल बंद होते हैं और रिसेप्टर अतिध्रुवीकृत हो जाता है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w02",
+            "kind": "saq",
+            "prompt_hi": "Describe the mechanism of hearing with the auditory pathway.",
+            "answer_points": "Conduction: pinna, external canal, tympanic membrane, malleus-incus-stapes, oval window, cochlea. Middle ear matches impedance by drum area against oval window plus ossicular lever, about 20-fold pressure gain; tensor tympani and stapedius dampen loud sound. Cochlea: basilar membrane, organ of Corti, inner hair cells send and outer hair cells amplify; stereocilia bending opens potassium channels in potassium-rich endolymph and depolarises the cell. Place theory: base for high frequencies, apex for low. Pathway: cochlear nerve (VIII), cochlear nuclei, superior olivary complex, lateral lemniscus, inferior colliculus, medial geniculate body, auditory cortex areas 41 and 42, bilateral above the cochlear nuclei.",
+            "explanation_hi": "श्रवण-मार्ग — कर्णपालि, बाह्य कर्ण, कर्णपटह, मैलियस-इन्कस-स्टेपीज़, अंडाकार खिड़की और कर्णावर्त। मध्य कान कर्णपटह के क्षेत्रफल तथा अस्थियों की लीवर-क्रिया से लगभग बीस गुना दाब-लाभ देकर वायु से तरल में ध्वनि पहुँचाता है; टेन्सर टिम्पैनी और स्टेपीडियस तेज़ ध्वनि को दबाते हैं। कर्णावर्त में बेसिलर झिल्ली और कॉर्टि-अंग हैं, भीतरी केशिका-कोशिकाएँ संकेत भेजती हैं और बाहरी उसे बढ़ाती हैं; पोटैशियम-समृद्ध एंडोलिम्फ से K⁺ घुसकर कोशिका का विध्रुवण करता है। तानवाला सिद्धान्त — ऊँचे स्वर आधार पर, नीचे स्वर शिखर पर। मार्ग — अष्टम तन्त्रिका, कॉक्लियर न्यूक्लियस, ऊपरी ओलिवरी संयोजिका, पार्श्व लेम्निस्कस, अवर कॉलिकुलस, मध्य जीनिकुलेट निकाय और क्षेत्र ४१–४२, कॉक्लियर न्यूक्लियस के ऊपर दोनों ओर।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w03",
+            "kind": "saq",
+            "prompt_hi": "Describe the physiology of sleep — stages, EEG, regulation. Add the Ayurvedic concept of निद्रा and its types and स्वप्न भेद.",
+            "answer_points": "Stages with EEG: wake alpha and beta, N1 theta, N2 spindles and K-complexes, N3 delta with growth hormone, REM low-voltage fast with atonia and dreams. Cycles 4 to 6 of about 90 minutes, N3 early and REM toward morning. Regulation: suprachiasmatic circadian drive with melatonin, adenosine homeostatic pressure blocked by caffeine, ascending reticular activating system and orexin for wake, VLPO for sleep; orexin loss gives narcolepsy. Ayurveda: निद्रा comes when tired मनस् and tired senses withdraw from objects at च. सू. २१/३५, it governs सुख-दुःख and बलाबल at २१/३६, and is sevenfold at २१/५८ with रात्रिस्वभावप्रभवा as भूतधात्री. स्वप्न is sevenfold at च. इ. ५/४३–४४ with the first five fruitless and भाविक prognostic.",
+            "explanation_hi": "निद्रा की अवस्थाएँ — जागना (अल्फा/बीटा), N1 (थीटा), N2 (स्पिंडल और K-कॉम्प्लेक्स), N3 (डेल्टा, वृद्धि हार्मोन) और REM (निम्न वोल्टेज तेज़, पेशी-शिथिलता, स्वप्न)। लगभग नब्बे मिनट के चार से छह चक्र, N3 पहले भाग में और REM प्रातः की ओर। नियमन — SCN की सर्केडियन घड़ी और मेलाटोनिन, एडेनोसिन का होमियोस्टैटिक दाब जिसे कैफ़ीन रोकता है, जागरण के लिए ARAS और ओरेक्सिन, निद्रा के लिए VLPO; ओरेक्सिन का नाश नार्कोलेप्सी देता है। आयुर्वेद — थका मन और थकी इन्द्रियाँ विषयों से हटें तब निद्रा (च. सू. २१/३५), वही सुख-दुःख और बलाबल को नियंत्रित करती है (२१/३६), और सात प्रकार की है (२१/५८) जिनमें रात्रिस्वभावप्रभवा भूतधात्री है। स्वप्न सात प्रकार के हैं (च. इ. ५/४३–४४), पहले पाँच निष्फल और भाविक भविष्यसूचक।"
+          }
+        ]
+      },
+      {
+        "heading": "Viva",
+        "questions": [
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w12",
+            "kind": "viva",
+            "prompt_hi": "Which part of the eye has the greatest refractive power?",
+            "answer_points": "The cornea, about 40 to 43 dioptres of the total 59 to 60, and it is fixed. The lens gives about 15 to 20 dioptres but is the variable part.",
+            "explanation_hi": "स्वच्छमण्डल, जो कुल ५९–६० में से लगभग ४०–४३ डायोप्टर देता है और स्थिर रहता है; लेंस लगभग १५–२० डायोप्टर देता है किन्तु परिवर्ती भाग है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w13",
+            "kind": "viva",
+            "prompt_hi": "Where is the primary visual cortex?",
+            "answer_points": "Area 17 of the occipital lobe, at the calcarine fissure.",
+            "explanation_hi": "पश्चकपाल खंड का क्षेत्र १७, कैल्केराइन विदर पर।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w14",
+            "kind": "viva",
+            "prompt_hi": "High-frequency sounds stimulate which part of the basilar membrane?",
+            "answer_points": "The base of the basilar membrane, which is narrow and stiff.",
+            "explanation_hi": "बेसिलर झिल्ली का आधार, जो संकरा और कठोर होता है।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w15",
+            "kind": "viva",
+            "prompt_hi": "Which sense has no obligatory thalamic relay?",
+            "answer_points": "Smell, the olfactory pathway, which reaches the piriform cortex and amygdala without a thalamic relay.",
+            "explanation_hi": "घ्राण — घ्राण-मार्ग सीधे पिरिफॉर्म प्रांतस्था और अमिग्डाला तक जाता है, थैलेमिक रिले के बिना।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w16",
+            "kind": "viva",
+            "prompt_hi": "Which EEG waves mark deep sleep?",
+            "answer_points": "Delta waves below 4 Hz with high amplitude, in N3 slow-wave sleep.",
+            "explanation_hi": "N3 धीमी-तरंग निद्रा में ४ हर्ट्ज़ से नीचे की डेल्टा तरंगें, ऊँचे आयाम के साथ।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w17",
+            "kind": "viva",
+            "prompt_hi": "In which sleep stage do vivid dreams occur?",
+            "answer_points": "REM sleep, the paradoxical sleep, with atonia and rapid eye movements; NREM dreaming also occurs but is less vivid.",
+            "explanation_hi": "REM निद्रा — विरोधाभासी निद्रा — जिसमें पेशी-शिथिलता और तीव्र नेत्र-गति होती है; NREM में भी स्वप्न आते हैं किन्तु कम सजीव।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w18",
+            "kind": "viva",
+            "prompt_hi": "Which महाभूत predominates in चक्षु? In घ्राण?",
+            "answer_points": "Tejas in चक्षु and prithvi in घ्राण, at च. सू. ८/१४; akasha in the ear, jala in the tongue and vayu in the skin.",
+            "explanation_hi": "चक्षु में तेजस् और घ्राण में पृथ्वी (च. सू. ८/१४); श्रोत्र में आकाश, रसन में जल और स्पर्शन में वायु।"
+          },
+          {
+            "question_id": "ks.special-senses-sleep-dreams-indriya-nidra-svapna.set-1.w19",
+            "kind": "viva",
+            "prompt_hi": "Name the seven types of स्वप्न.",
+            "answer_points": "दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक and दोषज — the first five fruitless at च. इ. ५/४३–४४.",
+            "explanation_hi": "दृष्ट, श्रुत, अनुभूत, प्रार्थित, कल्पित, भाविक और दोषज — पहले पाँच निष्फल (च. इ. ५/४३–४४)।"
+          }
+        ]
+      }
+    ]
 }

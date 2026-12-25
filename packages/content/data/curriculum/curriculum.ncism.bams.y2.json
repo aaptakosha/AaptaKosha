@@ -40,7 +40,8 @@
               "status": "structure_ready",
               "source_locator": "Table 6-F Paper 1",
               "content_ids": [
-                "note.rb.13-itihasa-rasashala"
+                "note.rb.13-itihasa-rasashala",
+                "rb.rasashastra.set-3"
               ]
             },
             {
@@ -62,7 +63,7 @@
                 "note.rb.11-rasa-paribhasha-parada",
                 "note.rb.12-dhatu-shodhana-marana-bhasma-pariksha",
                 "note.rb.17-rasa-varga-paribhasha",
-                "rb.rasashastra.set-3"
+                "rb.bhaishajya-kalpana.set-1"
               ]
             },
             {
@@ -141,8 +142,7 @@
                 "note.rb.03-kalka-kalpana",
                 "note.rb.04-kwatha-kalpana",
                 "note.rb.05-hima-phanta-mantha",
-                "note.rb.06-churna-kalpana",
-                "rb.bhaishajya-kalpana.set-1"
+                "note.rb.06-churna-kalpana"
               ]
             },
             {
@@ -259,8 +259,7 @@
               "status": "structure_ready",
               "source_locator": "Table 6-F Paper 1",
               "content_ids": [
-                "note.rb.25-chaturvidha-rasayana-kharaliya-parpati-kupipakva-pottali",
-                "rb.rasashastra.set-3"
+                "note.rb.25-chaturvidha-rasayana-kharaliya-parpati-kupipakva-pottali"
               ]
             },
             {
@@ -296,8 +295,7 @@
               "status": "structure_ready",
               "source_locator": "Table 6-F Paper 1",
               "content_ids": [
-                "note.rb.27-drugs-cosmetics-act-schedule-t-gmp",
-                "rb.aushadhi-prayoga.set-4"
+                "note.rb.27-drugs-cosmetics-act-schedule-t-gmp"
               ]
             }
           ]
@@ -418,7 +416,8 @@
               "status": "structure_ready",
               "source_locator": "Table 6-F Paper 2",
               "content_ids": [
-                "note.rb.26-dosage-forms-cosmetics"
+                "note.rb.26-dosage-forms-cosmetics",
+                "rb.aushadhi-prayoga.set-4"
               ]
             },
             {
@@ -455,8 +454,7 @@
               "source_locator": "Table 6-F Paper 2",
               "content_ids": [
                 "note.rb.06-churna-kalpana",
-                "note.rb.34-anupana-prayoga",
-                "rb.aushadhi-prayoga.set-4"
+                "note.rb.34-anupana-prayoga"
               ]
             },
             {
@@ -557,6 +555,11 @@
               "marks": 13.0,
               "lecture_hours": 8.0,
               "non_lecture_hours": 1.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 1",
               "content_ids": [
@@ -575,12 +578,16 @@
               "term": 1,
               "lecture_hours": 5.0,
               "non_lecture_hours": 4.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 2",
               "content_ids": [
                 "note.at.11-chaturvimshati-upakrama",
-                "note.at.12-visha-chikitsa-siddhanta",
-                "at.agada-tantra.set-2"
+                "note.at.12-visha-chikitsa-siddhanta"
               ]
             },
             {
@@ -591,6 +598,11 @@
               "term": 1,
               "lecture_hours": 3.0,
               "non_lecture_hours": 2.0,
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Table 2, topic 3",
               "content_ids": [
@@ -602,6 +614,11 @@
               "node_type": "unit",
               "code": "4",
               "name": "Garavisha and Dooshivisha",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 4",
               "content_ids": [
@@ -614,10 +631,16 @@
               "node_type": "unit",
               "code": "5",
               "name": "Visha Upadrava and diseases caused due to exposure to Visha/poisons",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 5",
               "content_ids": [
-                "note.at.13-visha-upadrava-drug-occupational-toxicity"
+                "note.at.13-visha-upadrava-drug-occupational-toxicity",
+                "at.agada-tantra.set-3"
               ]
             },
             {
@@ -625,6 +648,11 @@
               "node_type": "unit",
               "code": "6",
               "name": "Asphyxial deaths",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 6",
               "content_ids": [
@@ -636,6 +664,11 @@
               "node_type": "unit",
               "code": "7",
               "name": "Dermatological manifestations of visha/poisons",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 7",
               "content_ids": [
@@ -647,6 +680,11 @@
               "node_type": "unit",
               "code": "8",
               "name": "Therapeutic utility of Agada yoga",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 8",
               "content_ids": [
@@ -658,6 +696,11 @@
               "node_type": "unit",
               "code": "9",
               "name": "Kritrima visha / Sthavara Visha – Poisons of Metallic origin",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 9",
               "content_ids": [
@@ -669,11 +712,17 @@
               "node_type": "unit",
               "code": "10",
               "name": "Jangama Visha",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 10",
               "content_ids": [
                 "note.at.06-jangama-visha-adhishthana-lakshana",
-                "note.at.07-sarpa-visha-darvikara-mandali-rajimanta"
+                "note.at.07-sarpa-visha-darvikara-mandali-rajimanta",
+                "at.agada-tantra.set-2"
               ]
             },
             {
@@ -681,6 +730,11 @@
               "node_type": "unit",
               "code": "11",
               "name": "Substances of abuse",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 11",
               "content_ids": [
@@ -692,6 +746,11 @@
               "node_type": "unit",
               "code": "12",
               "name": "Agada Tantra perspectives on cancer",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 12",
               "content_ids": [
@@ -703,6 +762,11 @@
               "node_type": "unit",
               "code": "13",
               "name": "Vaidya sadvritta and duties/responsibilities of medical practitioner; Forensic medicine and medical jurisprudence",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 13",
               "content_ids": [
@@ -716,6 +780,11 @@
               "node_type": "unit",
               "code": "14",
               "name": "Legal Procedures / Injury",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 14",
               "content_ids": [
@@ -728,6 +797,11 @@
               "node_type": "unit",
               "code": "15",
               "name": "Pregnancy, delivery and abortion / Thanatology",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 15",
               "content_ids": [
@@ -740,6 +814,11 @@
               "node_type": "unit",
               "code": "16",
               "name": "Environmental Toxicology / Personal identity",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 16",
               "content_ids": [
@@ -752,6 +831,11 @@
               "node_type": "unit",
               "code": "17",
               "name": "Forensic psychiatry / Forensic science laboratory",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 17",
               "content_ids": [
@@ -763,6 +847,11 @@
               "node_type": "unit",
               "code": "18",
               "name": "Laws, Acts, Rules and Regulations",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 18",
               "content_ids": [
@@ -774,11 +863,15 @@
               "node_type": "unit",
               "code": "19",
               "name": "Sthavara visha – Poisons of Plant origin",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": true
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 19",
               "content_ids": [
-                "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant",
-                "at.agada-tantra.set-3"
+                "note.at.29-sthavara-visha-plant-poisons-cardiac-neuro-irritant"
               ]
             },
             {
@@ -786,6 +879,11 @@
               "node_type": "unit",
               "code": "20",
               "name": "Sexual offences",
+              "exam_allowed": {
+                "mcq": true,
+                "saq": true,
+                "laq": false
+              },
               "status": "structure_ready",
               "source_locator": "Paper I blueprint item 20",
               "content_ids": [
