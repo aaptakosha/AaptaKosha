@@ -1424,6 +1424,68 @@ def at32_metallic():
     return s
 
 
+# ---------------------------------------------------------------- स्वस्थवृत्त 09
+def sw09_shatchakra():
+    """Six centres on one axis, with the three nadis drawn as the channels."""
+    s = Svg(800, 840, "षट्चक्र — six centres on the सुषुम्ना",
+            "Six chakras from मूलाधार at the base to आज्ञा between the eyebrows, with सहस्रार above, "
+            "इडा on the left, पिङ्गला on the right and सुषुम्ना in the centre.")
+    s.header("षट्चक्र — six centres on one axis",
+             "हठ texts place them along सुषुम्ना · इडा left, पिङ्गला right")
+    cx = 400
+    s.text(330, 160, "इडा", 22, P["blue"][2], bold=True, anchor="middle")
+    s.text(470, 160, "पिङ्गला", 22, P["red"][2], bold=True, anchor="middle")
+    s.path(f"M{cx-10},{178} C{cx-70},{360} {cx-70},{560} {cx-10},{740}", stroke=P["blue"][0], sw=6)
+    s.path(f"M{cx+10},{178} C{cx+70},{360} {cx+70},{560} {cx+10},{740}", stroke=P["red"][0], sw=6)
+    s.line(cx, 178, cx, 740, P["saffron"][0], 8)
+    rows = [
+        ("सहस्रार", "crown", "—", "teal", 196, "above the six, added later"),
+        ("आज्ञा", "between the eyebrows", "मन", "purple", 290, "command"),
+        ("विशुद्ध", "throat", "आकाश", "blue", 382, "speech"),
+        ("अनाहत", "heart", "वायु", "green", 474, "emotion"),
+        ("मणिपूर", "navel", "अग्नि", "saffron", 566, "digestion and will"),
+        ("स्वाधिष्ठान", "below the navel", "जल", "teal", 658, "reproduction"),
+        ("मूलाधार", "base", "पृथ्वी", "red", 726, "stability"),
+    ]
+    for name, site, bhuta, col, y, note in rows:
+        c = P[col]
+        s.circle(cx, y, 24, fill=c[1], stroke=c[0], sw=3)
+        s.line(cx - 24, y, 300, y, c[0], 2)
+        s.text(292, y - 4, name, 25, c[2], bold=True, anchor="end", maxw=240)
+        s.text(292, y + 22, site, 18, MUTED, anchor="end", maxw=240)
+        s.text(cx + 96, y + 2, note, 19, INK, maxw=280)
+        if bhuta != "—":
+            s.text(cx + 96, y + 26, bhuta, 18, MUTED, maxw=280)
+    s.text(cx, 790, "सुषुम्ना", 24, P["saffron"][2], bold=True, anchor="middle")
+    return s
+
+
+def sw09_bandha():
+    """Three locks, three places: throat, abdomen, perineum."""
+    s = Svg(800, 720, "तीन बन्ध — where each lock is",
+            "The three bandhas marked on one body: जालन्धर at the throat, उड्डियान at the abdomen, मूलबन्ध at the perineum, "
+            "each with the moment in the breath at which it is applied.")
+    s.header("तीन बन्ध — three locks, three places",
+             "each is a valve used inside प्राणायाम, not an exercise")
+    # body
+    s.circle(300, 210, 52, fill="#fff", stroke=MUTED, sw=2)
+    s.rect(262, 266, 76, 24, fill="#fff", stroke=MUTED, sw=2, rx=8)
+    s.rect(226, 290, 148, 260, fill="#fff", stroke=MUTED, sw=2, rx=26)
+    locks = [
+        ("जालन्धरबन्ध", "throat", "purple", 282, "chin to chest, breath held in"),
+        ("उड्डियानबन्ध", "abdomen", "saffron", 430, "navel up and back, breath out"),
+        ("मूलबन्ध", "perineum", "blue", 548, "base contracted, breath in"),
+    ]
+    for name, site, col, y, how in locks:
+        c = P[col]
+        s.rect(226, y - 18, 148, 36, fill=c[1], stroke=c[0], sw=3, rx=14)
+        s.line(374, y, 470, y, c[0], 2)
+        s.text(482, y - 4, name, 25, c[2], bold=True, maxw=300)
+        s.text(482, y + 24, site, 19, MUTED, maxw=300)
+        s.text(482, y + 48, how, 19, INK, maxw=300)
+    s.text(40, 700, "A bandha without the breath is a posture. With it, it is a valve.", 20, MUTED, maxw=720)
+    return s
+
 FIGS = {
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
@@ -1466,6 +1528,8 @@ FIGS = {
     "rs-18-marma-107": rs18_marma_107,
     "at-31-kritima-first-aid": at31_first_aid,
     "at-32-metallic-poisons": at32_metallic,
+    "sw-09-shatchakra": sw09_shatchakra,
+    "sw-09-bandha": sw09_bandha,
 
 }
 
