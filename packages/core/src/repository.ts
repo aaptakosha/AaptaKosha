@@ -35,7 +35,36 @@ export const TEXT_TITLES: Record<string, { hi: string; en: string }> = {
   bhavaprakasha: { hi: "भावप्रकाश", en: "Bhavaprakasha" },
   "tarka-sangraha": { hi: "तर्कसंग्रह", en: "Tarka Sangraha" },
   "rasaratna-samucchaya": { hi: "रसरत्नसमुच्चय", en: "Rasaratna Samuccaya" },
+  // Classics the library has an introduction for but no chapters yet: they appear as one-line
+  // "coming" rows, so their names live here rather than being parsed from a note title.
+  "ashtanga-sangraha": { hi: "अष्टाङ्गसंग्रह", en: "Ashtanga Sangraha" },
+  bhela: { hi: "भेल संहिता", en: "Bhela Samhita" },
+  kashyapa: { hi: "काश्यप संहिता", en: "Kashyapa Samhita" },
+  yogaratnakara: { hi: "योगरत्नाकर", en: "Yoga Ratnakara" },
+  bhaishajyaratnavali: { hi: "भैषज्यरत्नावली", en: "Bhaishajya Ratnavali" },
+  chakradatta: { hi: "चक्रदत्त", en: "Chakradatta" },
+  vangasena: { hi: "वङ्गसेन संहिता", en: "Vangasena Samhita" },
+  gadanigraha: { hi: "गदनिग्रह", en: "Gadanigraha" },
+  sahasrayoga: { hi: "सहस्रयोग", en: "Sahasrayoga" },
+  bhojanakutuhalam: { hi: "भोजनकुतूहलम्", en: "Bhojanakutuhalam" },
+  kshemakutuhalam: { hi: "क्षेमकुतूहलम्", en: "Kshemakutuhalam" },
+  basavarajeeyam: { hi: "वासवराजीयम्", en: "Basavarajeeyam" },
+  rasamrita: { hi: "रसामृतम्", en: "Rasamritam" },
+  rasatarangini: { hi: "रसतरङ्गिणी", en: "Rasa Tarangini" },
+  rasendrasarasangraha: { hi: "रसेन्द्र सारसङ्ग्रह", en: "Rasendra Sara Sangraha" },
+  siddhayogasangraha: { hi: "सिद्धयोगसङ्ग्रह", en: "Siddha Yoga Sangraha" },
+  ayurvedaprakasha: { hi: "आयुर्वेदप्रकाश", en: "Ayurveda Prakasha" },
+  ayurvedasarasangraha: { hi: "आयुर्वेद सार सङ्ग्रह", en: "Ayurveda Sara Sangraha" },
+  ayurvedicformularyofindia: { hi: "आयुर्वेदिक फॉर्मुलरी ऑफ इंडिया", en: "Ayurvedic Formulary of India" },
+  ayurvedicpharmacopoeiaofindia: { hi: "आयुर्वेदिक फार्माकोपोया ऑफ इंडिया", en: "Ayurvedic Pharmacopoeia of India" },
 };
+
+/**
+ * A text id the way a translator happened to spell it: "rasaratnasamuccaya" and
+ * "rasaratna-samucchaya" are the same text. Compare ids on this key, so a variant spelling in one
+ * introduction note can never invent a chapter-less row for a text the library already holds.
+ */
+const textIdKey = (id: string) => id.toLowerCase().replace(/[^a-z0-9]/g, "").replace(/ch/g, "c");
 
 export class ContentRepository {
   readonly registry: Registry;
@@ -91,13 +120,14 @@ export class ContentRepository {
 
   /** The introduction note for a library text: a study_note "note.intro.*" whose registry entry carries that text_id. */
   introNote(textId: string): RegistryEntry | undefined {
-    return this.registry.entries.find((e) => e.kind === "study_note" && e.text_id === textId && e.content_id.startsWith("note.intro."));
+    const key = textIdKey(textId);
+    return this.registry.entries.find((e) => e.kind === "study_note" && !!e.text_id && textIdKey(e.text_id) === key && e.content_id.startsWith("note.intro."));
   }
 
   /** Introduction notes for classics that have no chapters in the library yet (e.g. Ashtanga Sangraha, Bhela, Kashyapa). */
   introNotesWithoutChapters(): RegistryEntry[] {
-    const withChapters = new Set(this.list("samhita_chapter").map((c) => c.text_id));
-    return this.list("study_note").filter((e) => e.content_id.startsWith("note.intro.") && e.text_id && !withChapters.has(e.text_id));
+    const withChapters = new Set(this.list("samhita_chapter").flatMap((c) => (c.text_id ? [textIdKey(c.text_id)] : [])));
+    return this.list("study_note").filter((e) => e.content_id.startsWith("note.intro.") && !!e.text_id && !withChapters.has(textIdKey(e.text_id)));
   }
 
   async get<K extends ContentKind>(contentId: string, kind?: K): Promise<ContentByKind[K]> {
