@@ -1,5 +1,7 @@
 # AaptaKosha
 
+Site: **https://aaptakosha.in** — the web app, live now. Android app on Google Play.
+
 A study app for BAMS (Ayurveda) students: classical saṃhitā chapters with Sanskrit,
 Hindi anuvād and study notes, curriculum maps, flashcards with spaced repetition,
 practice questions and mock tests, a dravya reference, a daily śloka, bookmarks,

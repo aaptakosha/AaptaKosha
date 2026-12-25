@@ -60,6 +60,14 @@ export async function buildSiteIndex(): Promise<SiteIndex> {
     const alt = [e.title_en, e.title].filter((x) => x && x !== title);
     items.push(["note", title, alt.join(" · "), href]);
   }
+  // Practice sets were not in the index at all: a student who read /practice/<id> in the address bar,
+  // or remembers the paper and year, found nothing. Their slug comes in through the href.
+  for (const e of content.registry.entries) {
+    if (e.kind !== "assessment") continue;
+    const title = titleOf(e);
+    const alt = [e.title_en, ...(e.subject_ids ?? [])].filter((x): x is string => Boolean(x) && x !== title);
+    items.push(["assessment", title, alt.join(" · "), `/practice/${e.content_id}`]);
+  }
   return { items };
 }
 

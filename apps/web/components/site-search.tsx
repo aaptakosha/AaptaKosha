@@ -16,6 +16,7 @@ const TYPE_KEYS: Record<ResultType, MessageKey> = {
   topic: "search_type_topic",
   dravya: "search_type_dravya",
   note: "search_type_note",
+  assessment: "search_type_assessment",
 };
 
 export function SiteSearch({ parts }: { parts: string[] }) {

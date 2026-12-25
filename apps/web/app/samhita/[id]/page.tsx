@@ -11,7 +11,7 @@ import { TextLevel } from "@/components/samhita-levels";
 import { VerseActions } from "@/components/verse-actions";
 import { content, titleOf } from "@/lib/content";
 import { chapterDescription, getText, structures } from "@/lib/structure";
-import { pageMeta } from "@/lib/seo";
+import { describe, noteHeading, noteSummary, pageMeta } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
 /**
@@ -38,9 +38,19 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const t = getText(id);
   if (t) return { title: `${t.title.en} · ${t.title.sa}`, description: t.intro.importance.en, alternates: { canonical: `/samhita/${id}` } };
   const intro = content.introNote(id);
-  if (intro) return pageMeta(`/samhita/${id}`, titleOf(intro), "Introduction — author lineage, period, structure, importance, curriculum relevance, commentaries and exam points.");
+  if (intro) {
+    // Each classic's introduction note gets its own description; these 20 pages used to share one sentence.
+    const doc = await content.get(intro.content_id);
+    const name = titleOf(intro);
+    const summary = doc.kind === "study_note" ? noteSummary(doc.body_md) : "";
+    return pageMeta(`/samhita/${id}`, name, describe(summary || `${noteHeading(doc.kind === "study_note" ? doc.body_md : "") ?? name}:`, "author, period, structure, importance and exam points."));
+  }
   const e = content.entry(id);
-  return pageMeta(`/samhita/${id}`, e ? `${e.title_hi ?? id}` : id, e ? chapterDescription(e) : undefined);
+  // Chapter titles repeat across the classics (प्रमेहनिदान अध्याय is a chapter in Charaka, Sushruta and
+  // Ashtanga Hridaya), so name the book the chapter belongs to.
+  const text = e?.text_id ? getText(e.text_id) : undefined;
+  const chapterTitle = e ? `${e.title_hi ?? id}${text ? ` · ${text.title.en}` : ""}` : id;
+  return pageMeta(`/samhita/${id}`, chapterTitle, e ? chapterDescription(e) : undefined);
 }
 
 export default async function SamhitaIdPage({ params }: Params) {
