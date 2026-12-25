@@ -1,0 +1,102 @@
+{
+  "content_id": "rachana-sharira.05.image-licences",
+  "kind": "image_licences",
+  "note_content_id": "rs.05-sandhi-sharira",
+  "note": "Licence and credit per image used in Rachana Sharira chapter 5 (सन्धि शरीर). Six public-domain plates from Gray's Anatomy, 1918 edition, drawn by Henry Vandyke Carter, composed into one figure. सुश्रुत names eight shapes of सन्धि; five of them are shown here, plus the श्लेष्मधरा कला that the chapter describes. सामुद्ग, मण्डल and शङ्खावर्त are left out because the note itself marks their modern correlation as disputed, so there is no picture that would not assert a reading the chapter does not teach. The वायसतुण्ड cell is a sagittal section of the jaw joint, chosen because a section shows the disc and both articular cavities, which is what the chapter's argument turns on. The plates show modern gross anatomy; the chapter's classical count is its own and is stated in the caption. Component plates keep their own entries below.",
+  "images": [
+    {
+      "file_svg": "rs-05-sandhi-types.svg",
+      "file_png": "rs-05-sandhi-types.png",
+      "dev": "कोर / उलूखल / प्रतर / तुन्नसेवनी / वायसतुण्ड / श्लेष्मधरा कला",
+      "en": "the shapes of सन्धि (सुश्रुत) — hinge, ball-and-socket, intervertebral, suture, jaw joint, and the synovial membrane",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Gray (text, 1918 edition); illustrations by Henry Vandyke Carter",
+      "source_page": "see component entries",
+      "changes": "each plate cropped to its ink, scaled to fit a 202x205 cell and centred, converted to a 32-colour palette, composed as a 2-column grid; the वायसतुण्ड plate (a sagittal section of the temporomandibular joint) carries a pale yellow bone wash which was knocked out to white so the cell sits on the same white ground as the rest of the set; the SVG canvas is the figure's own width (420), so the figure renders at 420px on a desktop column and shrinks to the full column on a phone, never upscaled; in-figure labels at 15 units so they stay readable at phone width",
+      "credit_line": "सन्धि के प्रकार (सुश्रुत) — कोर knee (hinge), उलूखल hip (ball-and-socket), प्रतर intervertebral, तुन्नसेवनी skull sutures, वायसतुण्ड jaw joint, and the श्लेष्मधरा कला synovial membrane, from Gray's Anatomy (1918). The eight shapes and the count of सन्धि are the chapter's; the plates show the structures those names point to. सामुद्ग, मण्डल and शङ्खावर्त are not shown because the note marks their modern correlation disputed.",
+      "embedded": true,
+      "png_sha256": "36fb670162ef704b1e9e6e072282c4f9120289940c55d52803a6944e1532392e",
+      "png_bytes": 787406,
+      "svg_bytes": 282102
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "कोर",
+      "en": "knee, hinge",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray350.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "उलूखल",
+      "en": "hip, ball-and-socket",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray341.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "प्रतर",
+      "en": "intervertebral",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray66.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "तुन्नसेवनी",
+      "en": "skull sutures",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray188.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "वायसतुण्ड",
+      "en": "jaw joint, sagittal section",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray311.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "श्लेष्मधरा कला",
+      "en": "synovial joint",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray300.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    }
+  ]
+}

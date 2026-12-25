@@ -1,0 +1,89 @@
+{
+  "content_id": "rachana-sharira.04.image-licences",
+  "kind": "image_licences",
+  "note_content_id": "rs.04-asthi-sharira",
+  "note": "Licence and credit per image used in Rachana Sharira chapter 4 (अस्थि शरीर). Five public-domain plates from Gray's Anatomy, 1918 edition, drawn by Henry Vandyke Carter, composed into one figure showing the five types of अस्थि that सुश्रुत names. The plates show modern gross anatomy; the chapter's classical counts are its own and are stated in the caption. Component plates keep their own entries below.",
+  "images": [
+    {
+      "file_svg": "rs-04-asthi-types.svg",
+      "file_png": "rs-04-asthi-types.png",
+      "dev": "कपाल / रुचक / तरुण / वलय / नलक",
+      "en": "the five types of अस्थि (सुश्रुत) — skull, teeth, cartilage, vertebra, long bone",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Gray (text, 1918 edition); illustrations by Henry Vandyke Carter",
+      "source_page": "see component entries",
+      "changes": "each plate cropped to its ink, scaled to fit its cell and centred, converted to a 32-colour palette, composed as a two-column grid; the fifth plate (नलक, a tall thin femur) has a row of its own at 215px with the cell shrink-wrapped to the bone's aspect, so it reads at the same height as its neighbours instead of sitting small in a wide empty cell; the SVG canvas is the figure's own width (420), so the figure renders at 420px on a desktop column and shrinks to the full column on a phone, never upscaled; in-figure labels at 15 units so they stay readable at phone width",
+      "credit_line": "अस्थि के पाँच प्रकार (सुश्रुत) — कपाल skull, रुचक teeth, तरुण cartilage, वलय vertebra, नलक long bone, from Gray's Anatomy (1918). The five names and the classification are the chapter's; the plates show the structures those names point to. Modern anatomy counts 206 bones where सुश्रुत counts 300 and चरक 360 — the number is the text's, not the plate's.",
+      "embedded": true,
+      "png_sha256": "9d69972d56d4c46b4792bf51828ea10d59d51059a83078f4a7fc649665da83f0",
+      "png_bytes": 545279,
+      "svg_bytes": 208173
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "कपाल",
+      "en": "skull",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray190.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "रुचक",
+      "en": "teeth",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray1003.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "तरुण",
+      "en": "cartilage",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray961.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "वलय",
+      "en": "vertebra",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray82.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    },
+    {
+      "file_svg": null,
+      "file_png": null,
+      "dev": "नलक",
+      "en": "long bone, femur",
+      "licence": "Public domain",
+      "licence_url": null,
+      "author": "Henry Vandyke Carter",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gray244.png",
+      "changes": "shown whole in its grid cell, 32-colour palette",
+      "credit_line": "Henry Vandyke Carter, Gray's Anatomy (1918), public domain, via Wikimedia Commons",
+      "embedded": true
+    }
+  ]
+}
