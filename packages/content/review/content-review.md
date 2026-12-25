@@ -955,3 +955,25 @@ The RB work existed on two lines off 133b81a; this is the single line. The other
 - **note.rb.38 (theirs) and note.rb.39 (mine, अर्क)** — folded into one. Their rb.38 already carries अर्क as 4.10 inside the उपकल्पना note, which is where the syllabus puts it (Phanta Kalpana: Arka). So my rb.39 was deleted, and its unique material moved into their 4.10: the four parts of the अर्कपातन यन्त्र, the field set (मात्रा, अनूपान, सेवन काल, काल मर्यादा, पथ्यापथ्य, दुष्प्रभाव, shelf life), and the three अर्क-based secondary kalpanas that unit 11 needs (अर्क लवण, अर्क तैल, तुलसी अर्क शर्करा). rb.38 is now wired into **both** y2-rb1-6 and y2-rb1-11.
 - **registry / curriculum** — their rb.38 entry (order 318) kept, my rb.39 entry removed; unit 6 keeps rb.38, unit 11 gains rb.38.
 - The अर्क honesty note stays: no अर्क witness exists in this app, and rb.38's 4.10 says so in its own text with the API/AFI pages to check against.
+
+## RB — Paper I units 8–10 and the four remaining holes (25 Dec 2026)
+
+Scope: unit 8 (Rasa Dravya Parichaya-I: rb.18, rb.19, rb.20, rb.21), unit 9 (rb.22), unit 10 (rb.23) — the same field set as Paper II units 2–5 (मात्रा, अनूपान, सेवन काल, काल मर्यादा, पथ्यापथ्य, दुष्प्रभाव) plus the syllabus's "अशुद्ध / अपक्व / अविधि सेवनजन्य विकार and शान्त्युपाय" — and the four holes: रस-मण्डप, भेषजागार (unit 1, rb.13), in-vitro skin-irritation testing and case studies (units 13 / Paper II 6, rb.26).
+
+Added, per note:
+- rb.18 → 4.5 Field set — the महारस (अभ्रक, स्वर्णमाक्षिक, शिलाजतु) + one shared अशुद्ध-सेवन paragraph for the group.
+- rb.19 → 4.5 Field set — the उपरस (गन्धक, गैरिक, काङ्क्षी, हरताल/मनःशिला, हिङ्गुल) + अशुद्ध-सेवन warning (arsenic and mercury drugs).
+- rb.20 → 4.6 Field set — the धातु (स्वर्ण, रजत, ताम्र, लौह/मण्डूर, नाग, वङ्ग, यशद) + अशुद्ध/अपक्व/अविधि विकार and शान्त्युपाय.
+- rb.21 → 4.4 Field set — सुधा वर्ग, रत्न and पिष्टी.
+- rb.22 → 4.5 Field set — कासीस, सस्यक, गौरीपाषाण and the विष/उपविष, where मात्रा and शुद्धि are the whole safety rule.
+- rb.23 → 4.4 Field set — रत्न and उपरत्न (its अशुद्ध/अपक्व section already stood at 4.3).
+- rb.13 → new 4.3b रस-मण्डप and भेषजागार, with र. र. स. ६/१३–१४ and ६/१६ quoted from the repo text (rasaratna-samucchaya.06.json, verses 13–16) and a three-way table (रसशाला / रस-मण्डप / भेषजागार).
+- rb.26 → new 4.4b Skin safety and quality-control testing (OECD 442C/D/E, 439, 492, 467, microbial limits, heavy metals, stability) and new 4.3b Case studies (कण्टकरी अवलेह → granules RCT PMC10710229; दशाङ्ग क्वाथ → घन वटी PMC3157108; नवकार्षिक कषाय / वरुणादि क्वाथ comparative pharmaceutico-analytical studies).
+
+Labelling and limits, stated in the notes themselves:
+1. Every field-set table carries a **Sourcing** line: ==the मात्रा, अनूपान, सेवन काल, काल मर्यादा, पथ्यापथ्य and दुष्प्रभाव are standard AFI/textbook figures and derived rules, not quoted verses==. Where the मात्रा figure already stands in Note 30's भस्म panel it is not repeated.
+2. **भेषजागार has no quoted witness** in the repo corpus. The note says so in the table cell and in a following caveat rather than inventing a verse. रसशाला (र.र.स. ७) and रस-मण्डप (र.र.स. ६) do have witnesses.
+3. The रस-मण्डप verses come from र.र.स. chapter 6, which is the रस-लिङ्ग निर्माण chapter; the note says the मण्डप there is ritual and production space at once so the architecture is not read as a modern process step.
+4. The case studies are cited by identifier only (PMC IDs / DOIs). No claim is made about effect sizes beyond what each abstract states.
+
+Still open in RB after this pass: the निरुक्ति flag (four derivations, no quoted witness — left standing at the parent's instruction); त्रिकर्षिक/चतुर्भद्र two readings; कण्टकपञ्चमूल/तृणपञ्चमूल members from कैयदेव e-text only; five दोषघ्न classes as my reading; formulation-level मात्रा/अनूपान as AFI page citations with AFI text absent from the repo; अमृतीकरण/लोहितीकरण as process descriptions; लाक्षारस use without a definition.
