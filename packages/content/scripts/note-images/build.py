@@ -1486,7 +1486,63 @@ def sw09_bandha():
     s.text(40, 700, "A bandha without the breath is a posture. With it, it is a valve.", 20, MUTED, maxw=720)
     return s
 
+
+def rn40_jwara_avastha():
+    """ज्वर की तीन अवस्थाएँ — आम, पच्यमान, पक्व, with what changes at each (note.roga-nidan.40)."""
+    s = Svg(800, 700, "ज्वर की तीन अवस्थाएँ — आम, पच्यमान, पक्व",
+            "Three stages of jwara in order, each with its signs on the left and its treatment on the right: ama needs langhana, pachyamana needs mild dipana, pakva needs samsarjana.")
+    s.header("ज्वर की तीन अवस्थाएँ", "आम → पच्यमान → पक्व · अवस्था चिकित्सा तय करती है, दोष नहीं")
+    rows = [
+        ("आम", "जिह्वा मलिन · अरुचि · गुरुता · ज्वर स्थिर", "लङ्घन — भोजन नहीं, उष्ण जल, विश्राम", P["red"]),
+        ("पच्यमान", "जिह्वा साफ़ होने लगे · कुछ भूख · ज्वर अभी", "मृदु दीपन · यवागू · अल्प औषध", P["saffron"]),
+        ("पक्व", "जिह्वा निर्मल · भूख लौटी · ज्वर उतर रहा", "संसर्जन — यवागू, पेया, ओदन; फिर बृंहण", P["green"]),
+    ]
+    y = 150
+    for i, (name, signs, treat, col) in enumerate(rows):
+        s.rect(40, y, 720, 128, fill=col[1], stroke=col[0], sw=2, rx=14)
+        s.text(70, y + 46, name, 34, col[2], bold=True)
+        s.text(70, y + 80, signs, 19, INK, maxw=330)
+        s.text(430, y + 46, "चिकित्सा", 20, col[2], bold=True)
+        s.text(430, y + 80, treat, 19, INK, maxw=300)
+        if i < 2:
+            s.arrow_down(400, y + 128, y + 152, MUTED, 4)
+        y += 152
+    s.rect(40, y + 10, 720, 86, fill="#fff", stroke=P["blue"][0], sw=2, rx=14)
+    s.text(400, y + 46, "नियम: आम में भोजन नहीं, पक्व में भूखा नहीं", 24, P["blue"][2], bold=True, anchor="middle")
+    s.text(400, y + 76, "same ladder as अतिसार and अग्निमान्द्य — the stage decides, not the name", 18, MUTED, anchor="middle")
+    return s
+
+
+def rn38_prameha_varga():
+    """प्रमेह — twenty types by दोष with prognosis, and the ten दूष्य (note.roga-nidan.61)."""
+    s = Svg(800, 656, "प्रमेह — बीस भेद, तीन वर्ग, दस दूष्य",
+            "Twenty prameha in three groups by dosha: ten kaphaja are sadhya, six pittaja are yapya, four vataja are asadhya; below them the ten dushya named in Madhava 33/4.")
+    s.header("प्रमेह — बीस भेद", "माधव ३३/३–४ · कफज १० साध्य · पित्तज ६ याप्य · वातज ४ असाध्य")
+    groups = [
+        ("कफज", "१०", "साध्य", "दोष सतह पर, रोगी बलवान", P["green"]),
+        ("पित्तज", "६", "याप्य", "रोग रखा जा सकता है, मिटता नहीं", P["saffron"]),
+        ("वातज", "४", "असाध्य", "धातु क्षीण, रोग गहरा", P["red"]),
+    ]
+    y = 150
+    for name, num, prog, why, col in groups:
+        s.rect(40, y, 720, 104, fill=col[1], stroke=col[0], sw=2, rx=14)
+        s.text(70, y + 44, name, 30, col[2], bold=True)
+        s.text(70, y + 78, why, 18, INK, maxw=380)
+        s.text(500, y + 52, num, 40, col[2], bold=True, anchor="middle")
+        s.text(620, y + 52, prog, 26, col[2], bold=True, anchor="middle")
+        y += 118
+    s.text(500, 132, "संख्या", 16, MUTED, anchor="middle")
+    s.text(620, 132, "गति", 16, MUTED, anchor="middle")
+    s.rect(40, y + 4, 720, 118, fill="#fff", stroke=P["blue"][0], sw=2, rx=14)
+    s.text(70, y + 40, "दस दूष्य", 22, P["blue"][2], bold=True)
+    s.text(70, y + 74, "मेद · अस्र · शुक्र · अम्बु · वसा · लसीका · मज्जा · रस · ओजस् · पिशित", 19, INK, maxw=660)
+    s.text(70, y + 102, "बीस मेह इन्हीं दस को दूषित करते हैं — यही सूची परीक्षा का उत्तर है", 17, MUTED, maxw=660)
+    return s
+
+
 FIGS = {
+    "rn-40-jwara-avastha": rn40_jwara_avastha,
+    "rn-38-prameha-varga": rn38_prameha_varga,
     "rn-04-kriyakala": rn04_kriyakala,
     "rn-04-dosha-bheda-62": rn04_dosha_bheda,
     "rn-04-avarana": rn04_avarana,
