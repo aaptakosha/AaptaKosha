@@ -16,23 +16,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "शिर और ग्रीवा"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "उरस् और पृष्ठ"
         },
         {
-          "option_id": "o3",
+          "option_id": "o2",
           "text_hi": "शाखा, हनु और कटि"
         },
         {
+          "option_id": "o3",
+          "text_hi": "केवल शाखाओं में, अर्थात् हाथ-पैर में"
+        },
+        {
           "option_id": "o4",
-          "text_hi": "केवल शाखाओं (हाथ-पैर) में"
+          "text_hi": "शिर और ग्रीवा"
         }
       ],
       "correct_option_ids": [
-        "o3"
+        "o2"
       ],
       "explanation_hi": "शाखासु हन्वोः कट्यां च चेष्टावन्तस्तु सन्धयः — सु. शा. ५/२५।",
       "refs": [
@@ -46,23 +46,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "कण्ठ"
+          "text_hi": "कण्ठ — मण्डल सन्धि का स्थान"
         },
         {
           "option_id": "o2",
-          "text_hi": "श्रोत्र"
+          "text_hi": "नेत्र"
         },
         {
           "option_id": "o3",
-          "text_hi": "हृदय"
+          "text_hi": "श्रोत्र"
         },
         {
           "option_id": "o4",
-          "text_hi": "नेत्र"
+          "text_hi": "हृदय"
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o3"
       ],
       "explanation_hi": "श्रोत्र-शृङ्गाटक में शङ्खावर्त — सु. शा. ५/२७।",
       "refs": [
@@ -94,7 +94,7 @@
       "correct_option_ids": [
         "o1"
       ],
-      "explanation_hi": "Standard arthrology.",
+      "explanation_hi": "Saddle joint वह है जिसमें दोनों अस्थि-सतहें काठी जैसी होती हैं — उदाहरण प्रथम कर्प-मेटाकार्पल (अङ्गूठे का जोड़)। सबसे निकट विकल्प अङ्गूठे का interphalangeal जोड़ है, पर वह hinge है; elbow भी hinge और median atlanto-axial pivot है।",
       "refs": [
         "note.rs.05-sandhi-sharira"
       ],
@@ -106,11 +106,11 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "आमाशय-पक्वाशय के अन्त में"
+          "text_hi": "शाखाओं और सब सन्धियों में"
         },
         {
           "option_id": "o2",
-          "text_hi": "पार्श्व, उरस्, पृष्ठ में"
+          "text_hi": "आमाशय-पक्वाशय के अन्त में"
         },
         {
           "option_id": "o3",
@@ -118,11 +118,11 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "शाखाओं और सब सन्धियों में"
+          "text_hi": "पार्श्व, उरस्, पृष्ठ में"
         }
       ],
       "correct_option_ids": [
-        "o4"
+        "o1"
       ],
       "explanation_hi": "प्रतानवत्यः शाखासु सर्वसन्धिषु — सु. शा. ५/३१।",
       "refs": [
@@ -136,7 +136,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "अस्थि"
+          "text_hi": "अस्थि — क्षति पर कम हानिकर"
         },
         {
           "option_id": "o2",
@@ -144,17 +144,17 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "स्नायु"
+          "text_hi": "सिरा"
         },
         {
           "option_id": "o4",
-          "text_hi": "सिरा"
+          "text_hi": "स्नायु"
         }
       ],
       "correct_option_ids": [
-        "o3"
+        "o4"
       ],
-      "explanation_hi": "यथा स्नायुः शरीरिणाम् — सु. शा. ५/३५।",
+      "explanation_hi": "सु. शा. ५/३५ में स्नायु को सबसे अधिक हानिकर कहा गया है — 'यथा स्नायुः शरीरिणाम्' — क्योंकि स्नायु-क्षति से अङ्ग की चेष्टा और स्थिरता दोनों जाती हैं। सबसे निकट विकल्प सिरा है, पर सिरा-क्षति रक्त-स्राव तक सीमित रहती है; स्नायु की हानि स्थायी विकलता देती है।",
       "refs": [
         "note.rs.06-snayu-sharira"
       ],
@@ -166,23 +166,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "६६"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "४००"
         },
         {
+          "option_id": "o2",
+          "text_hi": "३४"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "७०"
+          "text_hi": "६६"
         },
         {
           "option_id": "o4",
-          "text_hi": "३४"
+          "text_hi": "७०"
         }
       ],
       "correct_option_ids": [
-        "o4"
+        "o2"
       ],
       "explanation_hi": "ग्रीवां प्रत्यूर्ध्वं चतुस्त्रिंशत् — सु. शा. ५/३७।",
       "refs": [
@@ -196,11 +196,11 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "५"
+          "text_hi": "१०"
         },
         {
           "option_id": "o2",
-          "text_hi": "१०"
+          "text_hi": "५"
         },
         {
           "option_id": "o3",
@@ -212,7 +212,7 @@
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "explanation_hi": "स्तनयोरेकैकस्मिन् पञ्च पञ्च — सु. शा. ५/३९।",
       "refs": [
@@ -226,23 +226,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "नख और रोम"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "दन्त और केश"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "अस्थि और मज्जा"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
           "text_hi": "कण्डरा और स्नायु"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "नख और रोम"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दन्त और केश"
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o4"
       ],
       "explanation_hi": "स्वेदो दन्तास्तथा केशास्तथैवौजश्च सप्तमम् — शा. सं. पू. ५/१७।",
       "refs": [
@@ -256,23 +256,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "स्फिक्, ग्रीवा और उदर का सूखना"
-        },
-        {
-          "option_id": "o2",
-          "text_hi": "केश, नख, दाँतों का गिरना"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "उदर की तनुता"
         },
         {
-          "option_id": "o4",
+          "option_id": "o2",
           "text_hi": "शुक्र-क्षय"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केश, नख, दाँतों का गिरना"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्फिक्, ग्रीवा और उदर का सूखना"
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o3"
       ],
       "explanation_hi": "केशलोमनखश्मश्रुद्विजप्रपतनं — च. सू. १७/६७।",
       "refs": [
@@ -290,21 +290,21 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "32"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "24"
         },
         {
-          "option_id": "o4",
+          "option_id": "o3",
           "text_hi": "28"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "32"
         }
       ],
       "correct_option_ids": [
         "o1"
       ],
-      "explanation_hi": "i2 c1 m2 per quadrant.",
+      "explanation_hi": "क्षणिक दन्त-पङ्क्ति बीस होती है — प्रत्येक quadrant में i2 c1 m2, अर्थात् ५ × ४ = २०। सबसे निकट विकल्प २४ है, पर उसके लिए प्रत्येक quadrant में एक दाँत अधिक चाहिए, जो क्षणिक पङ्क्ति में नहीं होता; ३२ स्थायी दाँतों का अङ्क है।",
       "refs": [
         "note.rs.08-kesha-danta-nakha-sharira"
       ],

@@ -16,7 +16,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "धातुओं के सम-योग में [जीवन] वहन करने वाला"
+          "text_hi": "केवल पञ्चमहाभूतों के विकारों का समुदाय होना"
         },
         {
           "option_id": "o2",
@@ -24,15 +24,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "केवल पञ्चमहाभूतों के विकारों का समुदाय होना"
+          "text_hi": "छः अङ्गों वाला [षडङ्ग]"
         },
         {
           "option_id": "o4",
-          "text_hi": "छः अङ्गों वाला"
+          "text_hi": "धातुओं के सम-योग में [जीवन] वहन करने वाला"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o4"
       ],
       "explanation_hi": "तत्र शरीरं नाम चेतनाधिष्ठानभूतं पञ्चमहाभूतविकारसमुदायात्मकं समयोगवाहि — च. शा. ६/४।",
       "refs": [
@@ -46,7 +46,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "तीक्ष्ण शस्त्र, जैसे मण्डलाग्र या वृद्धिपत्र"
+          "text_hi": "अग्नि"
         },
         {
           "option_id": "o2",
@@ -58,13 +58,13 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "अग्नि"
+          "text_hi": "तीक्ष्ण शस्त्र, जैसे मण्डलाग्र या वृद्धिपत्र"
         }
       ],
       "correct_option_ids": [
         "o2"
       ],
-      "explanation_hi": "सु. शा. ५/४९।",
+      "explanation_hi": "सु. शा. ५/४९ में शव को जल में रखकर अवघर्षण उशीर, बाल, वेणु या बल्वज की कूँची से किया जाता है — कोमल साधन से रगड़ना है। सबसे निकट विकल्प क्षार है, पर वह दूसरे प्रसंगों का शोधन-साधन है; तीक्ष्ण शस्त्र और अग्नि तो शव-संशोधन में इस काम के ही नहीं।",
       "refs": [
         "note.rs.01-shariropakramaniya"
       ],
@@ -80,19 +80,19 @@
         },
         {
           "option_id": "o2",
-          "text_hi": "सेवनी"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "जाल"
         },
         {
-          "option_id": "o4",
+          "option_id": "o3",
           "text_hi": "सीमन्त"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सेवनी"
         }
       ],
       "correct_option_ids": [
-        "o3"
+        "o2"
       ],
       "explanation_hi": "मांससिरास्नाय्वस्थिजालानि … मणिबन्धगुल्फसंश्रितानि — सु. शा. ५/१२।",
       "refs": [
@@ -106,15 +106,15 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "६ — हाथ-पैर"
+          "text_hi": "१६ — ग्रीवा और शिर के चारों ओर"
         },
         {
           "option_id": "o2",
-          "text_hi": "७ — शिर"
+          "text_hi": "६ — हाथ-पैर"
         },
         {
           "option_id": "o3",
-          "text_hi": "१६ — ग्रीवा और शिर के चारों ओर"
+          "text_hi": "७ — शिर"
         },
         {
           "option_id": "o4",
@@ -136,11 +136,11 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "आकाश"
+          "text_hi": "पृथ्वी"
         },
         {
           "option_id": "o2",
-          "text_hi": "वायु"
+          "text_hi": "आकाश — शब्द का भूत"
         },
         {
           "option_id": "o3",
@@ -148,13 +148,13 @@
         },
         {
           "option_id": "o4",
-          "text_hi": "पृथ्वी"
+          "text_hi": "वायु"
         }
       ],
       "correct_option_ids": [
-        "o4"
+        "o1"
       ],
-      "explanation_hi": "पृथिवी संहन्ति — सु. शा. ५/३।",
+      "explanation_hi": "सु. शा. ५/३ में पृथ्वी 'संहन्ति' — गर्भ को ठोस और स्थिर बनाने वाला भूत है; शेष भूत अपने-अपने गुण से जोड़ते या फैलाते हैं। सबसे निकट विकल्प जल है, क्योंकि वह क्लेदन (सिक्त करना) करता है, संहनन नहीं; आकाश और वायु तो और भी दूर हैं।",
       "refs": [
         "note.rs.03-garbha-sharira"
       ],
@@ -166,23 +166,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "शिर का बनना"
+          "text_hi": "ओज का स्थिर होना"
         },
         {
           "option_id": "o2",
-          "text_hi": "गर्भ-हृदय का प्रकट होना"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "नाभिनाडी का बनकर माता से जुड़ना"
         },
         {
+          "option_id": "o3",
+          "text_hi": "गर्भ-हृदय का प्रकट होना"
+        },
+        {
           "option_id": "o4",
-          "text_hi": "ओज का स्थिर होना"
+          "text_hi": "शिर का बनना"
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o3"
       ],
       "explanation_hi": "गर्भहृदयप्रव्यक्तिभावाच्चेतनाधातुरभिव्यक्तो भवति — सु. शा. ३/१८।",
       "refs": [
@@ -196,25 +196,25 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "वन्ध्या"
+          "text_hi": "तृणपुत्रिका"
         },
         {
           "option_id": "o2",
-          "text_hi": "वार्ता"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "पूतिप्रजा"
         },
         {
+          "option_id": "o3",
+          "text_hi": "वन्ध्या"
+        },
+        {
           "option_id": "o4",
-          "text_hi": "तृणपुत्रिका"
+          "text_hi": "वार्ता"
         }
       ],
       "correct_option_ids": [
-        "o3"
+        "o2"
       ],
-      "explanation_hi": "च. शा. ४/३०।",
+      "explanation_hi": "च. शा. ४/३० में बीजभागावयव के दूषित होने से पूतिप्रजा कन्या बताई गई है — गर्भ बनता है पर वह सड़ा हुआ या निर्जीव रहता है। सबसे निकट विकल्प वन्ध्या है, पर वहाँ गर्भ ठहरता ही नहीं; यही भेद पूतिप्रजा और वन्ध्या के बीच है।",
       "refs": [
         "note.rs.03-garbha-sharira"
       ],
@@ -226,25 +226,25 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "Ampulla of uterine tube"
+          "text_hi": "Cervix"
         },
         {
           "option_id": "o2",
-          "text_hi": "Uterine cavity (fundus region)"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "Ovary"
         },
         {
+          "option_id": "o3",
+          "text_hi": "Ampulla of uterine tube"
+        },
+        {
           "option_id": "o4",
-          "text_hi": "Cervix"
+          "text_hi": "Uterine cavity (fundus region)"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
-      "explanation_hi": "Standard embryology.",
+      "explanation_hi": "आधुनिक भ्रूण-विज्ञान में निषेचन सामान्यतः डिम्बवाहिनी के ampulla में होता है, जो अण्डाशय के पास का चौड़ा भाग है। सबसे निकट विकल्प uterine cavity है, पर वहाँ निषेचन नहीं, निषेचित डिम्ब का रोपण होता है; अण्डाशय और ग्रीवा तो और भी दूर हैं।",
       "refs": [
         "note.rs.03-garbha-sharira"
       ],
@@ -256,11 +256,11 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "जानु"
+          "text_hi": "पार्श्व"
         },
         {
           "option_id": "o2",
-          "text_hi": "पार्श्व"
+          "text_hi": "जानु, जो सक्थि में है"
         },
         {
           "option_id": "o3",
@@ -272,7 +272,7 @@
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o1"
       ],
       "explanation_hi": "पार्श्व-पृष्ठ-उरस् में वलय अस्थि — सु. शा. ५/२०।",
       "refs": [
@@ -286,25 +286,25 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "२०"
+          "text_hi": "३२"
         },
         {
           "option_id": "o2",
-          "text_hi": "२४"
+          "text_hi": "२०"
         },
         {
           "option_id": "o3",
-          "text_hi": "६०"
+          "text_hi": "२४"
         },
         {
           "option_id": "o4",
-          "text_hi": "३२"
+          "text_hi": "६०"
         }
       ],
       "correct_option_ids": [
-        "o4"
+        "o1"
       ],
-      "explanation_hi": "द्वात्रिंशद्दन्तोलूखलानि — च. शा. ७/६।",
+      "explanation_hi": "च. शा. ७/६ की ३६० अस्थियों में दन्तोलूखल बत्तीस गिने गए हैं, दाँतों के बराबर। सबसे निकट विकल्प २० है, पर वह नखों का अङ्क है; २४ और ६० किसी सूची से मेल नहीं खाते।",
       "refs": [
         "note.rs.04-asthi-sharira"
       ],

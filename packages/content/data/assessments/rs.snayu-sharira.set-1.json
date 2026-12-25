@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "rs.snayu-sharira.set-1",
   "kind": "assessment",
-  "title_hi": "रचना शारीर — स्नायु शारीर परीक्षा सेट 1 (Paper I इकाई 6; AaptaKosha editorial; draft)",
+  "title_hi": "रचना शारीर — स्नायु शारीर — UG स्तर सेट 1 (Paper I इकाई 6; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-RS",
   "mode": "chapter_revision",
   "status": "draft",
@@ -20,19 +20,19 @@
         },
         {
           "option_id": "b",
-          "text_hi": "५००"
+          "text_hi": "९००"
         },
         {
           "option_id": "c",
-          "text_hi": "७००"
+          "text_hi": "५००"
         },
         {
           "option_id": "d",
-          "text_hi": "९००"
+          "text_hi": "७००"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "नव स्नायुशतानि — सु. शा. ५/२९; च. शा. ७/१४।",
       "refs": [
@@ -46,15 +46,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "६००"
+          "text_hi": "२३०"
         },
         {
           "option_id": "b",
-          "text_hi": "४००"
+          "text_hi": "६००"
         },
         {
           "option_id": "c",
-          "text_hi": "२३०"
+          "text_hi": "४००"
         },
         {
           "option_id": "d",
@@ -62,9 +62,9 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "षट्शतानि शाखासु — सु. शा. ५/२९।",
+      "explanation_hi": "सु. शा. ५/२९ में शाखाओं में स्नायु छह सौ हैं (षट्शतानि शाखासु); शेष स्नायु कोष्ठ आदि क्षेत्रों में बँटती हैं और कुल नौ सौ बनती हैं। सबसे निकट विकल्प ४०० है, पर वह पेशियों का अङ्क है; २३० और ७० किसी क्षेत्र-गणना से मेल नहीं खाते।",
       "refs": [
         "note.rs.06-snayu-sharira"
       ],
@@ -76,7 +76,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "६००"
+          "text_hi": "२३०"
         },
         {
           "option_id": "b",
@@ -88,11 +88,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "२३०"
+          "text_hi": "६००"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
       "explanation_hi": "द्वे शते त्रिंशच्च कोष्ठे — सु. शा. ५/२९।",
       "refs": [
@@ -106,23 +106,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "३६"
-        },
-        {
-          "option_id": "b",
           "text_hi": "१००"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "२३०"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "७०"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "३६"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
       "explanation_hi": "ग्रीवां प्रत्यूर्ध्वं सप्ततिः — सु. शा. ५/२९।",
       "refs": [
@@ -136,11 +136,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "४००"
+          "text_hi": "६००"
         },
         {
           "option_id": "b",
-          "text_hi": "६००"
+          "text_hi": "४००"
         },
         {
           "option_id": "c",
@@ -152,7 +152,7 @@
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "explanation_hi": "150 × 4 = 600; यह शाखा-योग है, कुल 900 नहीं — सु. शा. ५/२९।",
       "refs": [
@@ -166,23 +166,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "कटि 60 और पृष्ठ 80"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पार्श्व 60 और उरस् 30"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अङ्गुलि 30 और जानु 10"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "कटि 60 और पृष्ठ 80, दोनों मिलाकर 140"
+        },
+        {
+          "option_id": "c",
           "text_hi": "ग्रीवा 36 और मूर्धा 34"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पार्श्व 60 और उरस् 30"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
       "explanation_hi": "ग्रीवा 36 · मूर्धा 34 = 70 — सु. शा. ५/२९ का वितरण।",
       "refs": [
@@ -196,11 +196,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "३०"
+          "text_hi": "१५०"
         },
         {
           "option_id": "b",
-          "text_hi": "८०"
+          "text_hi": "३०"
         },
         {
           "option_id": "c",
@@ -208,11 +208,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "१५०"
+          "text_hi": "८०"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "कोष्ठ: कटि 60 · पृष्ठ 80 · पार्श्व 60 · उरस् 30 — सु. शा. ५/२९।",
       "refs": [
@@ -226,23 +226,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दो प्रकार — केवल स्थिर और चेष्टावन्त"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "पाँच प्रकार — पंचभौतिक भेद के अनुसार"
-        },
-        {
-          "option_id": "c",
           "text_hi": "चार"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "आठ प्रकार — सन्धि-आकृतियों की भाँति"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दो प्रकार — केवल स्थिर और चेष्टावन्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पाँच प्रकार — पंचभौतिक भेद के अनुसार"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
       "explanation_hi": "स्नायूश्चतुर्विधा विद्यात् — सु. शा. ५/३०।",
       "refs": [
@@ -256,7 +256,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वृत्त"
+          "text_hi": "पृथु"
         },
         {
           "option_id": "b",
@@ -264,7 +264,7 @@
         },
         {
           "option_id": "c",
-          "text_hi": "पृथु"
+          "text_hi": "वृत्त"
         },
         {
           "option_id": "d",
@@ -272,7 +272,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "explanation_hi": "वृत्तास्तु कण्डराः सर्वाः — सु. शा. ५/३१।",
       "refs": [
@@ -290,19 +290,19 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल हस्त-पाद की कण्डराएँ"
+          "text_hi": "केवल जानु और गुल्फ की सन्धियाँ"
         },
         {
           "option_id": "c",
-          "text_hi": "पार्श्व, उरस्, पृष्ठ और शिर"
+          "text_hi": "केवल हस्त-पाद की कण्डराएँ"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल जानु और गुल्फ की सन्धियाँ"
+          "text_hi": "पार्श्व, उरस्, पृष्ठ और शिर"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "पार्श्वोरसि तथा पृष्ठे पृथुलाश्च शिरस्यथ — सु. शा. ५/३२।",
       "refs": [
@@ -320,15 +320,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "पार्श्व, उरस्, पृष्ठ और शिर में"
+          "text_hi": "केवल कण्डराओं के गोल सिरों में"
         },
         {
           "option_id": "c",
-          "text_hi": "पार्श्व, उरस्, पृष्ठ और शिर में फैली चौड़ी पृथु स्नायु ही"
+          "text_hi": "पार्श्व, उरस्, पृष्ठ और शिर में"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल कण्डराओं के गोल सिरों में"
+          "text_hi": "पार्श्व, उरस्, पृष्ठ और शिर में फैली चौड़ी पृथु स्नायु ही"
         }
       ],
       "correct_option_ids": [
@@ -346,23 +346,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वृत्त—बस्ति; पृथु—कण्डरा सिरे"
+          "text_hi": "पृथु—सर्वसन्धि; शुषिर—लम्बी कण्डरा और बस्ति"
         },
         {
           "option_id": "b",
-          "text_hi": "शुषिर—पृष्ठ; वृत्त—आमाशयान्त"
+          "text_hi": "वृत्त—कण्डरा; पृथु—पार्श्व/उरस्/पृष्ठ/शिर"
         },
         {
           "option_id": "c",
-          "text_hi": "पृथु—सर्वसन्धि; शुषिर—लम्बी कण्डरा"
+          "text_hi": "वृत्त—बस्ति; पृथु—कण्डरा सिरे"
         },
         {
           "option_id": "d",
-          "text_hi": "वृत्त—कण्डरा; पृथु—पार्श्व/उरस्/पृष्ठ/शिर"
+          "text_hi": "शुषिर—पृष्ठ; वृत्त—आमाशयान्त"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "प्रकारों का स्थान-भेद सु. शा. ५/३१–३२ में है; युग्म बदलना विकल्प-विश्लेषण है, नया तथ्य नहीं।",
       "refs": [
@@ -380,15 +380,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल त्वचा के आवरण के"
+          "text_hi": "त्वचा के आवरण के (skin cover) और कोई आधार नहीं"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल रक्त-संचरण के"
+          "text_hi": "मज्जा के स्नेह के"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल मज्जा के स्नेह के"
+          "text_hi": "रक्त-संचरण के मार्ग के"
         }
       ],
       "correct_option_ids": [
@@ -406,23 +406,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "केवल नाव जल पर तैरती है; शरीर का भारवहन इस उपमा से नहीं समझाया गया है"
-        },
-        {
-          "option_id": "b",
           "text_hi": "अस्थियाँ अकेली भार सह लेती हैं"
         },
         {
+          "option_id": "b",
+          "text_hi": "केवल नाव जल पर तैरती है; शरीर का भारवहन इस उपमा से नहीं समझाया गया है"
+        },
+        {
           "option_id": "c",
-          "text_hi": "स्नायुओं से बँधी सन्धियाँ शरीर को भारसह बनाती हैं"
+          "text_hi": "स्नायु का कार्य केवल सजावट है"
         },
         {
           "option_id": "d",
-          "text_hi": "स्नायु का कार्य केवल सजावट है"
+          "text_hi": "स्नायुओं से बँधी सन्धियाँ शरीर को भारसह बनाती हैं"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "स्नायुभिर्बहुभिर्बद्धाः — तेन भारसहा नराः — सु. शा. ५/३३–३४।",
       "refs": [
@@ -436,23 +436,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रक्त का संचरण करना"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "अनेक बन्धनों से सन्धियों को बाँधकर भारसहन देना"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अन्न का पाचन करना"
         },
         {
+          "option_id": "b",
+          "text_hi": "इन्द्रिय-ज्ञान का वहन और मन तथा बुद्धि का संचालन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रक्त का संचरण करना"
+        },
+        {
           "option_id": "d",
-          "text_hi": "इन्द्रिय-ज्ञान का वहन करना"
+          "text_hi": "अनेक बन्धनों से सन्धियों को बाँधकर भारसहन देना"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "उपमा का केंद्र बन्धन और भारसहन है — सु. शा. ५/३३–३४।",
       "refs": [
@@ -466,23 +466,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बाह्य और आभ्यन्तर स्नायुओं के मार्ग जानने के कारण"
+          "text_hi": "केवल औषधि-प्रयोग के कारण"
         },
         {
           "option_id": "b",
-          "text_hi": "क्योंकि स्नायु शल्य को स्वयं बाहर धकेलती है"
-        },
-        {
-          "option_id": "c",
           "text_hi": "क्योंकि अस्थियाँ शल्य को खोज लेती हैं"
         },
         {
+          "option_id": "c",
+          "text_hi": "बाह्य और आभ्यन्तर स्नायुओं के मार्ग जानने के कारण"
+        },
+        {
           "option_id": "d",
-          "text_hi": "केवल औषधि-प्रयोग के कारण"
+          "text_hi": "क्योंकि स्नायु शल्य को स्वयं बाहर धकेलती है और मार्ग खोल देती है"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "explanation_hi": "यः स्नायूः प्रविजानाति बाह्याश्चाभ्यन्तरास्तथा स गूढं शल्यमाहर्त्तुं शक्नोति — सु. शा. ५/३६।",
       "refs": [
@@ -496,11 +496,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मज्जा का सार"
+          "text_hi": "त्वचा का मल"
         },
         {
           "option_id": "b",
-          "text_hi": "शुक्र का अंश"
+          "text_hi": "मज्जा का सार"
         },
         {
           "option_id": "c",
@@ -508,7 +508,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "त्वचा का मल"
+          "text_hi": "शुक्र का अंश"
         }
       ],
       "correct_option_ids": [
@@ -526,7 +526,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "सिरा खर पाक; स्नायु मृदु पाक"
+          "text_hi": "दोनों का पाक समान बताया गया है"
         },
         {
           "option_id": "b",
@@ -534,11 +534,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "दोनों का पाक समान बताया गया है"
+          "text_hi": "पाक का उल्लेख उत्पत्ति में नहीं है"
         },
         {
           "option_id": "d",
-          "text_hi": "पाक का उल्लेख उत्पत्ति में नहीं है"
+          "text_hi": "सिरा खर पाक; स्नायु मृदु पाक"
         }
       ],
       "correct_option_ids": [
@@ -556,23 +556,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पेशी को अस्थि से"
+          "text_hi": "अस्थि को अस्थि से"
         },
         {
           "option_id": "b",
-          "text_hi": "त्वचा को पेशी से"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अस्थि को त्वचा से"
         },
         {
+          "option_id": "c",
+          "text_hi": "त्वचा को पेशी से"
+        },
+        {
           "option_id": "d",
-          "text_hi": "अस्थि को अस्थि से"
+          "text_hi": "पेशी को अस्थि से"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
       "explanation_hi": "Ligament = dense connective tissue joining bone to bone (आधुनिक पाठ-सामग्री; शास्त्रीय समीकरण नहीं)।",
       "refs": [
@@ -594,11 +594,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "स्नायु को सिरा से"
+          "text_hi": "मज्जा को मेद से"
         },
         {
           "option_id": "d",
-          "text_hi": "मज्जा को मेद से"
+          "text_hi": "स्नायु को सिरा से"
         }
       ],
       "correct_option_ids": [
@@ -620,7 +620,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "Cruciate ligament of knee"
+          "text_hi": "Cruciate ligament of knee, जो घुटने के भीतर है"
         },
         {
           "option_id": "c",
@@ -650,19 +650,19 @@
         },
         {
           "option_id": "b",
-          "text_hi": "कम रक्त-आपूर्ति और कम कोशिकाएँ"
-        },
-        {
-          "option_id": "c",
           "text_hi": "कठोर अस्थि से घिरे होने के कारण"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "केवल त्वचा के नीचे होने के कारण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कम रक्त-आपूर्ति और कम कोशिकाएँ"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "Poor vascularity and low cellularity explain slow ligament healing (आधुनिक पाठ-सामग्री)।",
       "refs": [
@@ -676,23 +676,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "गोल कण्डरा"
+          "text_hi": "अस्थि का गड्ढा"
         },
         {
           "option_id": "b",
-          "text_hi": "खोखली नली"
-        },
-        {
-          "option_id": "c",
           "text_hi": "चपटी टेण्डन-शीट"
         },
         {
+          "option_id": "c",
+          "text_hi": "खोखली नली"
+        },
+        {
           "option_id": "d",
-          "text_hi": "अस्थि का गड्ढा"
+          "text_hi": "गोल कण्डरा जो अस्थि से जुड़ता है"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
       "explanation_hi": "Aponeurosis is a flat tendon, e.g. palmar/plantar/external oblique (आधुनिक correlation)।",
       "refs": [
@@ -706,23 +706,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बाँधने वाला तन्तुमय ऊतक"
+          "text_hi": "आधुनिक हिन्दी की नाड़ी अर्थात् तंत्रिका"
         },
         {
           "option_id": "b",
-          "text_hi": "आधुनिक हिन्दी की नाड़ी (nerve)"
+          "text_hi": "बाँधने वाला तन्तुमय ऊतक"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल रक्त-नलिका"
+          "text_hi": "केवल अस्थि-पर्व"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल अस्थि-पर्व"
+          "text_hi": "केवल रक्त-नलिका"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "explanation_hi": "शारीर-प्रसंग में स्नायु ligament/tendon/fascia teaching correlation है; modern-Hindi nerve अर्थ परीक्षा-गलती है।",
       "refs": [
@@ -736,15 +736,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "केवल त्वचा की बाहरी परत से"
-        },
-        {
-          "option_id": "b",
           "text_hi": "गहरे प्रावरणी-विभाजनों से"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "अस्थि-मज्जा की गुहा से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल त्वचा की बाहरी परत से"
         },
         {
           "option_id": "d",
@@ -752,7 +752,7 @@
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "explanation_hi": "Deep fascia forms retinacula, septa and compartments (आधुनिक correlation)।",
       "refs": [
@@ -766,23 +766,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वृत्त स्नायु ही कण्डरा हैं"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शुषिर स्नायु ही कण्डरा हैं"
-        },
-        {
-          "option_id": "c",
           "text_hi": "पृथु स्नायु ही कण्डरा हैं"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "प्रतानवती स्नायु ही कण्डरा हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शुषिर स्नायु ही कण्डरा हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वृत्त स्नायु ही कण्डरा हैं"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "explanation_hi": "यह प्रत्यक्ष श्लोक-आधारित भेद है — वृत्तास्तु कण्डराः सर्वाः (सु. शा. ५/३१)।",
       "refs": [

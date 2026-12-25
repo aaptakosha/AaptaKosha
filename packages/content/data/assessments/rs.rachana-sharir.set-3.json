@@ -16,15 +16,15 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "८४"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "१२०"
         },
         {
-          "option_id": "o3",
+          "option_id": "o2",
           "text_hi": "१०८"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "८४"
         },
         {
           "option_id": "o4",
@@ -32,7 +32,7 @@
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o1"
       ],
       "explanation_hi": "सविंशमङ्गुलशतं पुरुषायाम — सु. सू. ३५/१२।",
       "refs": [
@@ -46,23 +46,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "९ अञ्जलि"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "१० अञ्जलि"
         },
         {
+          "option_id": "o2",
+          "text_hi": "९ अञ्जलि"
+        },
+        {
           "option_id": "o3",
-          "text_hi": "८ अञ्जलि"
+          "text_hi": "७ अञ्जलि"
         },
         {
           "option_id": "o4",
-          "text_hi": "७ अञ्जलि"
+          "text_hi": "८ अञ्जलि"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o2"
       ],
       "explanation_hi": "नवाञ्जलयः पूर्वस्याहारपरिणामधातोः — च. शा. ७/१५।",
       "refs": [
@@ -76,15 +76,15 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "पक्वाशय"
+          "text_hi": "गर्भाशय"
         },
         {
           "option_id": "o2",
-          "text_hi": "मूत्राशय"
+          "text_hi": "पक्वाशय"
         },
         {
           "option_id": "o3",
-          "text_hi": "गर्भाशय"
+          "text_hi": "मूत्राशय"
         },
         {
           "option_id": "o4",
@@ -92,9 +92,9 @@
         }
       ],
       "correct_option_ids": [
-        "o3"
+        "o1"
       ],
-      "explanation_hi": "स्त्रीणां गर्भाशयोऽष्टम — सु. शा. ५/८।",
+      "explanation_hi": "सु. शा. ५/८ में सात आशय सामान्य हैं और स्त्रियों में गर्भाशय आठवाँ — 'स्त्रीणां गर्भाशयोऽष्टम'। सबसे निकट विकल्प मूत्राशय है, पर वह सात सामान्य आशयों में ही आता है; पक्वाशय और रक्ताशय भी सामान्य सूची के हैं।",
       "refs": [
         "note.rs.11-koshtha-ashaya-sharira-koshthanga"
       ],
@@ -106,23 +106,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "Pancreas"
+          "text_hi": "Gall bladder, जो वपावहन नहीं माना जाता"
         },
         {
           "option_id": "o2",
-          "text_hi": "Spleen"
+          "text_hi": "Greater omentum (वसा-आधार)"
         },
         {
           "option_id": "o3",
-          "text_hi": "Gall bladder"
+          "text_hi": "Pancreas"
         },
         {
           "option_id": "o4",
-          "text_hi": "Greater omentum (वसा-आधार)"
+          "text_hi": "Spleen"
         }
       ],
       "correct_option_ids": [
-        "o4"
+        "o2"
       ],
       "explanation_hi": "च. शा. ७/१०; चक्रपाणि — वपावहनं मेदःस्थानम्।",
       "refs": [
@@ -136,7 +136,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "हृदय"
+          "text_hi": "मस्तिष्क"
         },
         {
           "option_id": "o2",
@@ -144,15 +144,15 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "नाभि"
+          "text_hi": "हृदय"
         },
         {
           "option_id": "o4",
-          "text_hi": "मस्तिष्क"
+          "text_hi": "नाभि"
         }
       ],
       "correct_option_ids": [
-        "o3"
+        "o4"
       ],
       "explanation_hi": "नाभ्यां सर्वा निबद्धास्ताः — सु. शा. ७/४।",
       "refs": [
@@ -166,7 +166,7 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "७००"
+          "text_hi": "१७५"
         },
         {
           "option_id": "o2",
@@ -174,7 +174,7 @@
         },
         {
           "option_id": "o3",
-          "text_hi": "१७५"
+          "text_hi": "७००"
         },
         {
           "option_id": "o4",
@@ -196,15 +196,15 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "२४"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "१०"
         },
         {
-          "option_id": "o3",
+          "option_id": "o2",
           "text_hi": "२००"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "२४"
         },
         {
           "option_id": "o4",
@@ -212,7 +212,7 @@
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "explanation_hi": "चतुर्विंशतिर्धमन्यो नाभिप्रभवा — सु. शा. ९/३।",
       "refs": [
@@ -226,15 +226,15 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "ऊर्ध्वगामी"
-        },
-        {
-          "option_id": "o2",
           "text_hi": "तिर्यग्गामी"
         },
         {
-          "option_id": "o3",
+          "option_id": "o2",
           "text_hi": "अधोगामी"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "ऊर्ध्वगामी — शिर की ओर"
         },
         {
           "option_id": "o4",
@@ -242,7 +242,7 @@
         }
       ],
       "correct_option_ids": [
-        "o2"
+        "o1"
       ],
       "explanation_hi": "तासां मुखानि रोमकूपप्रतिबद्धानि — सु. शा. ९/९।",
       "refs": [
@@ -286,23 +286,23 @@
       "options": [
         {
           "option_id": "o1",
-          "text_hi": "स्रोतस्"
+          "text_hi": "कला"
         },
         {
           "option_id": "o2",
-          "text_hi": "सिरा"
-        },
-        {
-          "option_id": "o3",
           "text_hi": "धमनी"
         },
         {
+          "option_id": "o3",
+          "text_hi": "स्रोतस्"
+        },
+        {
           "option_id": "o4",
-          "text_hi": "कला"
+          "text_hi": "सिरा — स्रोतस् का पर्याय नहीं"
         }
       ],
       "correct_option_ids": [
-        "o1"
+        "o3"
       ],
       "explanation_hi": "स्रोतस्तदिति विज्ञेयं सिराधमनिवर्जितम् — सु. शा. ९/१३।",
       "refs": [

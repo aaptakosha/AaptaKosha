@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "content_id": "rs.paribhasha-sharira.aiapget.set-1",
+  "kind": "assessment",
+  "title_hi": "रचना शारीर — परिभाषा शारीर, AIAPGET स्तर सेट 1 (Paper I इकाई 2; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-RS",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-RS"
+  ],
+  "questions": [
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q01",
+      "prompt_hi": "सुश्रुत के परिभाषा-सारांश (सु. शा. ५/६) में कूर्च, रज्जु और सेवनी — क्रमशः कितने?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कूर्च ६, रज्जु ४, सेवनी ७"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कूर्च १६, रज्जु ४, सेवनी १४"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कूर्च ४, रज्जु ६, सेवनी ७"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कूर्च ६, रज्जु ७, सेवनी ४"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/६ — 'षोडश कण्डराः षोडश जालानि षट् कूर्चाः चतस्रो रज्जवः सप्त सेवन्यः'। कूर्च ६, रज्जु ४, सेवनी ७; १६ कण्डरा और जाल के हैं, १४ सङ्घात-सीमन्त के।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q02",
+      "prompt_hi": "सोलह जाल किस प्रकार बनते हैं और कहाँ आश्रित बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चारों धातुओं के — प्रत्येक चार; जानु और वङ्क्षण में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मांस और सिरा के — प्रत्येक आठ; शिर और ग्रीवा में आश्रित, मणिबन्ध-गुल्फ में नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "मांस, सिरा, स्नायु और अस्थि के — प्रत्येक चार; मणिबन्ध और गुल्फ में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्नायु और अस्थि के — प्रत्येक आठ; उर और पृष्ठ में"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/१२ — 'मांससिरास्नाय्वस्थिजालानि प्रत्येकं चत्वारि तानि मणिबन्धगुल्फसंश्रितानि'। चार प्रकार × चार = १६, आश्रय मणिबन्ध और गुल्फ।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q03",
+      "prompt_hi": "कण्डराओं का वितरण और हस्त-पादगत कण्डराओं का अग्रप्ररोह — दोनों क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ग्रीवा और पृष्ठ में आठ-आठ; अग्रप्ररोह दन्त"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पाद, हस्त, ग्रीवा और पृष्ठ में चार-चार; अग्रप्ररोह नख"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चारों स्थानों में दो-दो; अग्रप्ररोह अस्थि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पाद और हस्त में आठ-आठ, ग्रीवा-पृष्ठ में शून्य; अग्रप्ररोह केश"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/११ — 'षोडश कण्डराः तासां चतस्रः पादयोः तावत्यो हस्तग्रीवापृष्ठेषु… नखा अग्रप्ररोहाः'। चार स्थानों में चार-चार, और हस्त-पाद की कण्डराओं का अग्र नख है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q04",
+      "prompt_hi": "ग्रीवा और हृदय की कण्डराएँ नीचे कहाँ समाप्त होती हैं और श्रोणि-पृष्ठ की कण्डराएँ किस ओर जाती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "ग्रीवा-हृदय की मेढ्र में; श्रोणि-पृष्ठ की नीचे की ओर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "ग्रीवा-हृदय की जिह्वा में; श्रोणि-पृष्ठ की ग्रीवा की ओर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "ग्रीवा-हृदय की नाभि में; श्रोणि-पृष्ठ की ऊपर की ओर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ग्रीवा-हृदय की पाद में; श्रोणि-पृष्ठ की शिर की ओर"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/११ का उत्तरार्ध — 'ग्रीवाहृदयनिबन्धिनीनामधोभागगतानां मेढ्रं' और 'श्रोणिपृष्ठनिबन्धिनीनामधोभागगतानां…'। अर्थात् नीचे की ओर मेढ्र तथा नितम्ब-ऊरु क्षेत्र।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q05",
+      "prompt_hi": "सेवनी कहाँ-कहाँ हैं और उनके विषय में शस्त्र का क्या निर्देश है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "जिह्वा में पाँच, शिर में दो; शस्त्र से काटनी चाहिए"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शिर में सात; शस्त्र से काटनी चाहिए"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शिर में पाँच, जिह्वा और शेफस् में एक-एक; शस्त्र से बचानी चाहिए"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शेफस् में पाँच, ग्रीवा में दो और जिह्वा में शून्य; शस्त्र से बचानी चाहिए"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/१५ — 'सप्त सेवन्यः शिरसि विभक्ताः पञ्च जिह्वाशेफसोरेकैका ताः परिहर्त्तव्याः शस्त्रेण'। सात में शिर के पाँच, जिह्वा-शेफस् में एक-एक, और शस्त्र से बचाना।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q06",
+      "prompt_hi": "कूर्चों की संख्या और उनका वितरण क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आठ — हस्त, पाद, ग्रीवा और मेढ्र में दो-दो"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चार — हस्त और पाद में एक-एक, ग्रीवा-मेढ्र में एक-एक, शेष स्थानों में शून्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छः — हस्त में दो, पाद में दो, ग्रीवा और मेढ्र में एक-एक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "छः — हस्त में चार, पाद में एक, मेढ्र में एक"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/१३ — 'षट् कूर्चाः ते हस्तपादग्रीवामेढ्रेषु हस्तयोर्द्वौ पादयोर्द्वौ ग्रीवामेढ्रयोरेकैकः'। कुल छः; हस्त २, पाद २, ग्रीवा १, मेढ्र १।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q07",
+      "prompt_hi": "रज्जुओं की संख्या, स्थिति और कार्य — तीनों क्या बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चार; पृष्ठवंश के दोनों ओर दो बाह्य दो आभ्यन्तर; पेशियों का निबन्धन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चार; पृष्ठवंश के एक ही ओर स्थित; कार्य अस्थियों का पोषण और रक्त-वहन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छः; हस्त और पाद में; सन्धियों का स्नेहन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दो; उर और उदर में; रक्त का वहन"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/१४ — 'महत्यो मांसरज्जवश्चतस्रः पृष्ठवंशमुभयतः पेशी निबन्धनार्थं द्वे बाह्ये आभ्यन्तरे च द्वे'। चार बड़ी मांस-रज्जुएँ, दो बाह्य दो आभ्यन्तर, कार्य पेशी-निबन्धन।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q08",
+      "prompt_hi": "चौदह सङ्घातों में गुल्फ, जानु और वङ्क्षण पर कितने और त्रिक-शिर पर कितने बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गुल्फ-जानु-वङ्क्षण पर एक-एक; त्रिक और शिर पर तीन-तीन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "गुल्फ-जानु-वङ्क्षण पर चार-चार; त्रिक-शिर पर शून्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "गुल्फ-जानु-वङ्क्षण पर दो-दो; त्रिक-शिर पर दो-दो"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गुल्फ-जानु-वङ्क्षण पर तीन-तीन; त्रिक और शिर पर एक-एक"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/१६ — 'चतुर्दशास्थ्नां संघाताः तेषां त्रयो गुल्फजानुवङ्क्षणेषु… त्रिकशिरसोरेकैकः'। तीन स्थानों पर तीन-तीन, त्रिक और शिर पर एक-एक।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q09",
+      "prompt_hi": "'एकेषाम्' के मत से सङ्घात अठारह कब गिने जाते हैं, और सुश्रुत का अपना मत क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "जब अस्थियों को अलग-अलग गिना जाए; सुश्रुत का मत बीस"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जब दन्तों को सङ्घात में जोड़ा जाए; सुश्रुत का मत सोलह"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "जब हस्त-पाद के सङ्घात छोड़ दिए जाएँ और दन्त जोड़े जाएँ; सुश्रुत का मत बारह"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "जब सीमन्तों को सङ्घातों से युक्त गिना जाए; सुश्रुत का मत चौदह"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/१७ — 'चतुर्दशैव सीमन्ताः ते चास्थिसङ्घातवद्गणनीयाः यतस्तैर्युक्ता अस्थिसंघाताः… खल्वष्टादशैकेषाम्'। सीमन्तों को जोड़कर कुछ आचार्य १८ कहते हैं; सुश्रुत का गणना १४ है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q10",
+      "prompt_hi": "सीमन्त किसे कहते हैं और उनकी गणना सङ्घातों की तरह क्यों की जाती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "त्वचा की रेखा; क्योंकि वे त्वचा में गिनी जाती हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जहाँ सङ्घात जुड़ते हैं वह सीमा-रेखा; क्योंकि सङ्घात उन्हीं से युक्त हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पेशी की रेखा; क्योंकि वे पेशियों से बनती हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शिर की सन्धि-रेखा; क्योंकि वे केवल शिर में होती हैं और शेष शरीर में नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/१७ — 'चतुर्दशैव सीमन्ताः ते चास्थिसङ्घातवद्गणनीयाः यतस्तैर्युक्ता अस्थिसंघाताः'। सीमन्त अस्थि-सङ्घातों के जुड़ने की रेखाएँ हैं, इसलिए उनकी गणना सङ्घातों के साथ चलती है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q11",
+      "prompt_hi": "जाल के वर्णन में 'गवाक्षित' का क्या भाव है और शरीर के विषय में उससे क्या कहा गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "परस्पर जालीदार, खिड़कीनुमा; इन्हीं से यह शरीर गवाक्षित है"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कठोर और अस्थिमय; इन्हीं से शरीर स्थिर और भार-सहन में समर्थ है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रिक्त और शुष्क; इन्हीं से शरीर हल्का है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "स्निग्ध और मृदु; इन्हीं से शरीर लचीला है"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/१२ — 'परस्परनिबद्धानि परस्परगवाक्षितानि चेति यैर्गवाक्षितमिदं शरीरम्'। जाल आपस में बँधे और जालीदार हैं, और इन्हीं से शरीर जालीदार (गवाक्षित) कहा गया।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q12",
+      "prompt_hi": "लसीका किस ग्रन्थ में और किस अवस्था में 'लसीका' शब्द पाती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चरक — त्वचा के भीतर व्रण में स्थित जल के रूप में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "वाग्भट — सन्धियों के स्नेह के रूप में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शार्ङ्गधर — स्तन्य के जलीय भाग के रूप में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत — अस्थि के भीतर स्थित मज्जा के जलीय भाग के रूप में"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "च. शा. ७/१५ — 'त्वगन्तरे व्रणगतं लसीकाशब्दं लभते'। लसीका चरक के शरीर-जल वर्णन से आती है, त्वचा के भीतर व्रण में स्थित जल के रूप में।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q13",
+      "prompt_hi": "शल्यकर्म करते समय जिह्वा और शेफस् की सेवनियाँ — संख्या और शस्त्र-निर्देश सहित क्या स्थिति है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "जिह्वा में एक, शेफस् में पाँच; बचाना चाहिए"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "जिह्वा में पाँच, शेफस् में दो; काटना चाहिए"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "प्रत्येक में एक-एक; इन्हें शस्त्र से बचाना चाहिए"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "प्रत्येक में दो-दो; इन्हें शस्त्र से काटना चाहिए"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/१५ — 'सप्त सेवन्यः शिरसि विभक्ताः पञ्च जिह्वाशेफसोरेकैका ताः परिहर्त्तव्याः शस्त्रेण'। जिह्वा और शेफस् में एक-एक, और सातों सेवनियाँ शस्त्र से वर्जित।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q14",
+      "prompt_hi": "नख को सुश्रुत किस संरचना का अग्रप्ररोह कहते हैं और किस अङ्ग में?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कूर्चों का; ग्रीवा और मेढ्र में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "रज्जुओं का अग्र भाग; पृष्ठवंश के दोनों ओर स्थित"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सेवनियों का; शिर में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हस्त-पादगत कण्डराओं का; हस्त और पाद में"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/११ — 'तत्र हस्तपादगतानां कण्डराणां नखा अग्रप्ररोहाः'। नख कण्डरा का अग्रप्ररोह है, और यह कथन हस्त-पाद की कण्डराओं का है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q15",
+      "prompt_hi": "कण्डरा (tendon) और aponeurosis में मूल अन्तर क्या है और aponeurosis का उदाहरण कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कण्डरा अस्थि से जुड़ता है, aponeurosis त्वचा से जुड़ती है; उदाहरण median raphe"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कण्डरा चपटी शीट है, aponeurosis रज्जुवत्; उदाहरण tendo calcaneus"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दोनों एक ही हैं; उदाहरण skull suture"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कण्डरा रज्जुवत् होता है, aponeurosis चपटी शीट; उदाहरण palmar aponeurosis"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Aponeurosis चौड़ी चपटी शीट जैसी कण्डरा है, जबकि कण्डरा रज्जुवत् गोल होता है; इस अध्याय का उदाहरण palmar aponeurosis है। tendo calcaneus कण्डरा का और median raphe सीवन-रेखा का उदाहरण है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q16",
+      "prompt_hi": "Retinaculum का कार्य क्या है और उसके नीचे संपीड़न से कौन-सा संलक्षण बनता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थियों को जोड़े रखना; thoracic outlet syndrome"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "त्वचा को स्थिर रखना; popliteal entrapment"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कण्डराओं को स्थान पर बाँधे रखना; carpal tunnel syndrome"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पेशियों को अस्थि से जोड़कर गति देना; cubital tunnel syndrome"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Retinaculum कण्डराओं को उनके स्थान पर बाँधे रखता है; flexor retinaculum के नीचे संपीड़न से carpal tunnel syndrome बनता है, जो इस अध्याय की सहसंबंध-तालिका में दिया है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q17",
+      "prompt_hi": "Raphe क्या है और उसका उदाहरण कौन-सा दिया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अस्थि का छिद्र; foramen magnum"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "त्वचा की सिलवट; palmar crease"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दो अर्धभागों के मिलने की सीवन-रेखा; जिह्वा की median raphe"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "पेशी का उद्गम-स्थल और अस्थि से जुड़ाव; उदाहरण tendo calcaneus"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Raphe वह सीवन-रेखा है जहाँ दो अर्धभाग मिलते हैं — जैसे जिह्वा की median raphe और शिश्न-वृषण की raphe; अस्थि-छिद्र, पेशी-उद्गम या त्वचा-सिलवट इसके उदाहरण नहीं।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q18",
+      "prompt_hi": "Anterior और posterior fontanelle सामान्यतः कितने मास में बंद होते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Anterior लगभग २–३ मास में, posterior लगभग १८ मास में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Anterior लगभग १८ मास में, posterior लगभग २–३ मास में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दोनों कभी बंद नहीं होते"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों लगभग ६ मास में"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "इस अध्याय की सहसंबंध-सामग्री: anterior fontanelle लगभग १८ मास में और posterior लगभग २–३ मास में बंद होता है; यही क्रम प्रश्न में पूछा है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q19",
+      "prompt_hi": "Skull sutures के समयपूर्व संलयन को क्या कहते हैं और यह किस अवस्था में देखा जाता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Delayed ossification; शिशु की पसलियों और अस्थियों में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Craniosynostosis; शिशु की खोपड़ी की सन्धियों में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Fontanelle persistence; नवजात के तालु में"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Suture diastasis; वयस्क की खोपड़ी में"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Skull sutures का समय से पहले संलयन craniosynostosis है; suture diastasis इसका विपरीत (सन्धि का खुलना) है, और fontanelle persistence वहाँ है जहाँ बंद होना चाहिए था।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q20",
+      "prompt_hi": "Dorsiflexion और plantar flexion में सही विपरीत युग्म कौन-सा है, और दोनों किस सन्धि पर होते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "dorsiflexion–circumduction; कूल्हे और कन्धे पर"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "dorsiflexion–eversion; घुटने पर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "dorsiflexion–pronation; कलाई पर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "dorsiflexion–plantar flexion; टखने (ankle) पर"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "गति-शब्दों में dorsiflexion और plantar flexion विपरीत युग्म हैं, और ये टखने पर पैर को ऊपर-नीचे मोड़ने की गतियाँ हैं; eversion, circumduction और pronation अन्य गतियाँ हैं।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q21",
+      "prompt_hi": "Tendo calcaneus (Achilles) का rupture कण्डरा-क्षति का प्रसिद्ध उदाहरण है। कण्डरा धीरे भरता है क्यों?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कण्डरा अस्थि से जुड़ा नहीं होता"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कण्डरा की रक्त-आपूर्ति कम होती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "कण्डरा बहुत पतला होता है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कण्डरा में तंत्रिकाएँ और रक्त-वाहिकाएँ नहीं होतीं"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "कण्डरा सघन नियमित संयोजी ऊतक है और उसकी रक्त-आपूर्ति कम है, इसलिए भरने में समय लेता है; tendo calcaneus का rupture इसका प्रसिद्ध उदाहरण है।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q22",
+      "prompt_hi": "कण्डराओं का कार्य शार्ङ्गधर किस रूप में देते हैं, और सुश्रुत उनका अग्र क्या बताते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "प्रसारण और आकुञ्चन में सहायक; अग्र नख"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पोषण-संग्रह; अग्र दन्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रक्त-वहन; अग्र केश"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सन्धियों का स्नेहन और पोषण; अग्र अस्थि"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "शा. सं. पू. ५/४३ — 'प्रसारणाकुञ्चनयोरङ्गानां कण्डरा मताः'; सु. शा. ५/११ — 'नखा अग्रप्ररोहाः'। कार्य अङ्गों का फैलाना-सिकोड़ना, और अग्र नख।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q23",
+      "prompt_hi": "परिभाषा-शारीर की सात संख्याएँ सुश्रुत से आती हैं और लसीका चरक से। इस मिलान में कौन सही है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चरक — सातों संख्याएँ; सुश्रुत — केवल लसीका"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सुश्रुत — केवल सङ्घात-सीमन्त; चरक — शेष सब"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत — लसीका और कूर्च; चरक — कण्डरा, जाल, रज्जु, सेवनी, सङ्घात और सीमन्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत — कण्डरा, जाल, कूर्च, रज्जु, सेवनी, सङ्घात, सीमन्त; चरक — लसीका"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/६ का सारांश सात पदार्थ गिनता है ('षोडश कण्डराः षोडश जालानि षट् कूर्चाः…'), और लसीका च. शा. ७/१५ से आती है ('त्वगन्तरे व्रणगतं लसीकाशब्दं लभते')।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q24",
+      "prompt_hi": "ग्रीवा के कूर्च, मेढ्र के कूर्च, शिर की सेवनियाँ और कुल रज्जुएँ — इनका योग कितना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१ + १ + ५ + २ = ९"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१ + १ + ५ + ४ = ११"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१ + १ + ७ + ४ = १३"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "२ + २ + ५ + २ = ११"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/१३ — ग्रीवा और मेढ्र में एक-एक कूर्च; ५/१५ — शिर में पाँच सेवनियाँ; ५/१४ — रज्जुएँ कुल चार। योग १+१+५+४ = ११।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.paribhasha-sharira.aiapget.set-1.q25",
+      "prompt_hi": "सुश्रुत के परिभाषा-सारांश की सातों संख्याओं (कण्डरा, जाल, कूर्च, रज्जु, सेवनी, सङ्घात, सीमन्त) का योग कितना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१६+१६+६+४+७+१४+१४ = ७७"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१६+१०+६+४+७+१४+१४ = ७१"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१६+१६+६+४+७+१४+१० = ७३"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१६+१६+८+४+७+१४+१४ = ७९"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/६ — 'षोडश कण्डराः षोडश जालानि षट् कूर्चाः चतस्रो रज्जवः सप्त सेवन्यः चतुर्दश सङ्घाताः चतुर्दशसीमन्ताः'। योग १६+१६+६+४+७+१४+१४ = ७७।",
+      "refs": [
+        "note.rs.02-paribhasha-sharira"
+      ],
+      "points": 1
+    }
+  ]
+}

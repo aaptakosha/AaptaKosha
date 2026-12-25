@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "rs.paribhasha-sharira.set-1",
   "kind": "assessment",
-  "title_hi": "रचना शारीर — परिभाषा शारीर परीक्षा सेट 1 (Paper I इकाई 2; AaptaKosha editorial; draft)",
+  "title_hi": "रचना शारीर — परिभाषा शारीर — UG स्तर सेट 1 (Paper I इकाई 2; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-RS",
   "mode": "chapter_revision",
   "status": "draft",
@@ -16,11 +16,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "6"
+          "text_hi": "16"
         },
         {
           "option_id": "b",
-          "text_hi": "16"
+          "text_hi": "6"
         },
         {
           "option_id": "c",
@@ -32,9 +32,9 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
-      "explanation_hi": "षट् कूर्चाः — सु. शा. ५/१३।",
+      "explanation_hi": "सु. शा. ५/१३ में कूर्च छह हैं — ये पेशी-प्रसंग के छह स्नायु-समूह हैं। सबसे निकट विकल्प सात है, जो इस अध्याय के अन्य अङ्कों (जैसे सिरा या आशय) से भ्रम पैदा करता है; कूर्च की गिनती छह ही है।",
       "refs": [
         "note.rs.02-paribhasha-sharira"
       ],
@@ -46,23 +46,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "केश"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "दन्त"
-        },
-        {
-          "option_id": "c",
           "text_hi": "अस्थि"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "केश"
+        },
+        {
+          "option_id": "c",
           "text_hi": "नख"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दन्त"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
       "explanation_hi": "हस्त-पादगतानां कण्डराणां नखा अग्रप्ररोहाः — सु. शा. ५/११।",
       "refs": [
@@ -76,23 +76,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शिर में 7; शस्त्र से बचाना चाहिए"
-        },
-        {
-          "option_id": "b",
           "text_hi": "शिर में 5; शस्त्र से काटना चाहिए"
         },
         {
+          "option_id": "b",
+          "text_hi": "शिर में 7; शस्त्र से काटना चाहिए"
+        },
+        {
           "option_id": "c",
-          "text_hi": "शिर में 5; शस्त्र से बचाना चाहिए"
+          "text_hi": "शिर में 7; शस्त्र से बचाना चाहिए"
         },
         {
           "option_id": "d",
-          "text_hi": "शिर में 7; शस्त्र से काटना चाहिए"
+          "text_hi": "शिर में 5; शस्त्र से बचाना चाहिए"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "सप्त सेवन्यः शिरसि विभक्ताः पञ्च … ताः परिहर्त्तव्याः शस्त्रेण — सु. शा. ५/१५। सात में शिर में पाँच, जिह्वा और शेफ में एक-एक हैं।",
       "refs": [
@@ -106,7 +106,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "20"
+          "text_hi": "12"
         },
         {
           "option_id": "b",
@@ -118,7 +118,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "12"
+          "text_hi": "20"
         }
       ],
       "correct_option_ids": [
@@ -140,15 +140,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "पाद"
+          "text_hi": "ग्रीवा"
         },
         {
           "option_id": "c",
-          "text_hi": "हस्त"
+          "text_hi": "पाद"
         },
         {
           "option_id": "d",
-          "text_hi": "ग्रीवा"
+          "text_hi": "हस्त"
         }
       ],
       "correct_option_ids": [
@@ -166,23 +166,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "4"
-        },
-        {
-          "option_id": "b",
           "text_hi": "16"
         },
         {
+          "option_id": "b",
+          "text_hi": "12"
+        },
+        {
           "option_id": "c",
-          "text_hi": "8"
+          "text_hi": "4"
         },
         {
           "option_id": "d",
-          "text_hi": "12"
+          "text_hi": "8"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "explanation_hi": "मांससिरास्नाय्वस्थिजालानि प्रत्येकं चत्वारि — चार प्रकार × चार = 16 — सु. शा. ५/१२।",
       "refs": [
@@ -196,23 +196,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हस्त 4, पाद 4, ग्रीवा 1, मेढ्र 1"
-        },
-        {
-          "option_id": "b",
           "text_hi": "हस्त 1, पाद 1, ग्रीवा 2, मेढ्र 2"
         },
         {
+          "option_id": "b",
+          "text_hi": "हस्त 2, पाद 2, ग्रीवा 2, मेढ्र 0"
+        },
+        {
           "option_id": "c",
-          "text_hi": "हस्त 2, पाद 2, ग्रीवा 1, मेढ्र 1"
+          "text_hi": "हस्त 4, पाद 4, ग्रीवा 1, मेढ्र 1"
         },
         {
           "option_id": "d",
-          "text_hi": "हस्त 2, पाद 2, ग्रीवा 2, मेढ्र 0"
+          "text_hi": "हस्त 2, पाद 2, ग्रीवा 1, मेढ्र 1"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "हस्तयोर्द्वौ पादयोर्द्वौ ग्रीवामेढ्रयोरेकैकः — सु. शा. ५/१३।",
       "refs": [
@@ -230,11 +230,11 @@
         },
         {
           "option_id": "b",
-          "text_hi": "त्वचा के भीतर व्रण में स्थित जल"
+          "text_hi": "सन्धियों का स्नेहन मात्र"
         },
         {
           "option_id": "c",
-          "text_hi": "सन्धियों का स्नेहन मात्र"
+          "text_hi": "त्वचा के भीतर व्रण में स्थित जल"
         },
         {
           "option_id": "d",
@@ -242,7 +242,7 @@
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
       "explanation_hi": "यत्तु त्वगन्तरे व्रणगतं लसीकाशब्दं लभते — च. शा. ७/१५।",
       "refs": [
@@ -256,23 +256,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Tendo calcaneus (Achilles) का rupture"
+          "text_hi": "Flexor retinaculum का मोटा होना (thickening) और तंत्रिका पर दबाव"
         },
         {
           "option_id": "b",
-          "text_hi": "Flexor retinaculum का thickening"
+          "text_hi": "Tendo calcaneus (Achilles) का rupture"
         },
         {
           "option_id": "c",
-          "text_hi": "Skull suture का fusion"
+          "text_hi": "Palmar aponeurosis का sheet"
         },
         {
           "option_id": "d",
-          "text_hi": "Palmar aponeurosis का sheet"
+          "text_hi": "Skull suture का fusion"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "explanation_hi": "rupture of the tendo calcaneus (Achilles) is the classic कण्डरा injury; tendon heals slowly because of poor blood supply.",
       "refs": [
@@ -316,23 +316,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "लगभग 18 मास"
-        },
-        {
-          "option_id": "b",
           "text_hi": "2–3 मास"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "6 मास"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "कभी बंद नहीं होता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "लगभग 18 मास"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "explanation_hi": "Fontanelles में anterior लगभग 18 मास में, posterior लगभग 2–3 मास में बंद होता है.",
       "refs": [
@@ -346,11 +346,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अस्थियों का निर्माण और उनके लिए पोषक तत्वों का संग्रह"
+          "text_hi": "अस्थियों का निर्माण और उनके लिए पोषक तत्वों का संग्रह (nutrition)"
         },
         {
           "option_id": "b",
-          "text_hi": "सन्धियों का स्नेहन"
+          "text_hi": "रक्त का वहन"
         },
         {
           "option_id": "c",
@@ -358,7 +358,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "रक्त का वहन"
+          "text_hi": "सन्धियों का स्नेहन"
         }
       ],
       "correct_option_ids": [
@@ -376,23 +376,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चारों बाह्य"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "चारों आभ्यन्तर"
-        },
-        {
-          "option_id": "c",
           "text_hi": "एक बाह्य और तीन आभ्यन्तर"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "दो बाह्य और दो आभ्यन्तर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चारों आभ्यन्तर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चारों बाह्य"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "द्वे बाह्ये आभ्यन्तरे च द्वे — सु. शा. ५/१४।",
       "refs": [
@@ -406,23 +406,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "क्योंकि सीमन्त केवल शिर में होते हैं"
+          "text_hi": "क्योंकि दोनों की संख्या भिन्न बताई गई है और गणना का आधार भी भिन्न है"
         },
         {
           "option_id": "b",
-          "text_hi": "क्योंकि दोनों पेशियों से बनते हैं"
+          "text_hi": "क्योंकि सङ्घात उन्हीं सीमन्तों से युक्त/जुड़े हैं"
         },
         {
           "option_id": "c",
-          "text_hi": "क्योंकि दोनों की संख्या भिन्न बताई गई है"
+          "text_hi": "क्योंकि दोनों पेशियों से बनते हैं"
         },
         {
           "option_id": "d",
-          "text_hi": "क्योंकि सङ्घात उन्हीं सीमन्तों से युक्त/जुड़े हैं"
+          "text_hi": "क्योंकि सीमन्त केवल शिर में होते हैं"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "चतुर्दशैव सीमन्ताः ते चास्थिसङ्घातवद्गणनीयाः यतस्तैर्युक्ता अस्थिसंघाताः — सु. शा. ५/१७।",
       "refs": [
@@ -436,23 +436,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "एक-एक"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "दो-दो"
-        },
-        {
-          "option_id": "c",
           "text_hi": "तीन-तीन"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "त्रिक में एक, शिर में तीन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "एक-एक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दो-दो"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "explanation_hi": "त्रिकशिरसोरेकैकः — सु. शा. ५/१६ (शाखाओं में तीन-तीन का क्रम इससे अलग है)।",
       "refs": [
@@ -466,7 +466,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "केवल एक पंक्ति में बँधी रज्जु"
+          "text_hi": "परस्पर जालीदार / खिड़कीनुमा रचना"
         },
         {
           "option_id": "b",
@@ -474,15 +474,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "त्वचा का चिकना आवरण"
+          "text_hi": "केवल एक ही पंक्ति में बँधी रहने वाली मजबूत रज्जु"
         },
         {
           "option_id": "d",
-          "text_hi": "परस्पर जालीदार / खिड़कीनुमा रचना"
+          "text_hi": "त्वचा का चिकना आवरण"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
       "explanation_hi": "परस्परनिबद्धानि परस्परगवाक्षितानि … यैर्गवाक्षितमिदं शरीरम् — सु. शा. ५/१२।",
       "refs": [
@@ -496,23 +496,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "नाभि"
-        },
-        {
-          "option_id": "b",
           "text_hi": "जिह्वा"
         },
         {
+          "option_id": "b",
+          "text_hi": "नाभि"
+        },
+        {
           "option_id": "c",
-          "text_hi": "मेढ्र"
+          "text_hi": "पाद"
         },
         {
           "option_id": "d",
-          "text_hi": "पाद"
+          "text_hi": "मेढ्र"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "सु. शा. ५/११ के continuation का सार: neck and heart kandara end below in the penis (मेढ्र) — core text section 4.2।",
       "refs": [
@@ -526,23 +526,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Palmar aponeurosis"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "Tendo calcaneus"
-        },
-        {
-          "option_id": "c",
           "text_hi": "Flexor retinaculum"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "Skull suture"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Palmar aponeurosis"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Tendo calcaneus"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "explanation_hi": "Aponeurosis flat sheet-like tendon है — palmar aponeurosis, galea aponeurotica, external oblique aponeurosis.",
       "refs": [
@@ -556,7 +556,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हस्त और पाद"
+          "text_hi": "केवल पाद"
         },
         {
           "option_id": "b",
@@ -564,15 +564,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "ग्रीवा और मेढ्र"
+          "text_hi": "हस्त और पाद दोनों मिलकर विवादित"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल पाद"
+          "text_hi": "ग्रीवा और मेढ्र"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "Correlation table: retinaculum/tendon-group correlation is disputed for neck and penis; hands/feet are the undisputed sites listed.",
       "refs": [
@@ -586,23 +586,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Pronation"
+          "text_hi": "Plantar flexion"
         },
         {
           "option_id": "b",
-          "text_hi": "Eversion"
+          "text_hi": "Circumduction (चक्राकार घुमाव)"
         },
         {
           "option_id": "c",
-          "text_hi": "Circumduction"
+          "text_hi": "Eversion"
         },
         {
           "option_id": "d",
-          "text_hi": "Plantar flexion"
+          "text_hi": "Pronation"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
       "explanation_hi": "Movement terms में dorsiflexion–plantar flexion विपरीत युग्म है.",
       "refs": [
@@ -616,11 +616,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Suture diastasis"
+          "text_hi": "Craniosynostosis"
         },
         {
           "option_id": "b",
-          "text_hi": "Craniosynostosis"
+          "text_hi": "Delayed ossification"
         },
         {
           "option_id": "c",
@@ -628,11 +628,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "Delayed ossification"
+          "text_hi": "Suture diastasis"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "explanation_hi": "Premature fusion of skull sutures = craniosynostosis.",
       "refs": [
@@ -646,23 +646,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "तंत्रिका-तंतुओं का गुच्छ जो संवेग का वहन करता है"
-        },
-        {
-          "option_id": "b",
           "text_hi": "अस्थि का छिद्र"
         },
         {
+          "option_id": "b",
+          "text_hi": "तंत्रिका-तंतुओं का गुच्छ जो संवेग का वहन करता है"
+        },
+        {
           "option_id": "c",
-          "text_hi": "पेशी का उद्गम"
+          "text_hi": "दो अर्धभागों के मिलने की सीवन-रेखा"
         },
         {
           "option_id": "d",
-          "text_hi": "दो अर्धभागों के मिलने की सीवन-रेखा"
+          "text_hi": "पेशी का उद्गम"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
       "explanation_hi": "Raphe seam-like line है जहाँ दो halves मिलते हैं — median raphe of tongue, penile/scrotal raphe.",
       "refs": [
@@ -676,15 +676,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "अधिक मोटाई"
+          "text_hi": "रक्त-आपूर्ति की कमी (poor blood supply)"
         },
         {
           "option_id": "b",
-          "text_hi": "अस्थि से पूर्ण संलयन"
+          "text_hi": "अधिक मोटाई"
         },
         {
           "option_id": "c",
-          "text_hi": "रक्त-आपूर्ति की कमी (poor blood supply)"
+          "text_hi": "अस्थि से पूर्ण संलयन (bony fusion)"
         },
         {
           "option_id": "d",
@@ -692,7 +692,7 @@
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
       "explanation_hi": "Tendon dense regular connective tissue है; poor blood supply के कारण धीरे heal होता है.",
       "refs": [
@@ -710,7 +710,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "प्रसारण और आकुञ्चन"
+          "text_hi": "संवेदना और स्मृति — दोनों कार्य"
         },
         {
           "option_id": "c",
@@ -718,11 +718,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "संवेदना और स्मृति"
+          "text_hi": "प्रसारण और आकुञ्चन"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "प्रसारणाकुञ्चनयोरङ्गानां कण्डरा मताः — शा. सं. पू. ५/४३।",
       "refs": [

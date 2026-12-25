@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "content_id": "rs.peshi-sharira.aiapget.set-1",
+  "kind": "assessment",
+  "title_hi": "रचना शारीर — पेशी शारीर, AIAPGET स्तर सेट 1 (Paper I इकाई 7; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-RS",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-RS"
+  ],
+  "questions": [
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q01",
+      "prompt_hi": "सुश्रुत और चरक की पेशी-संख्या तथा उनका अन्तर क्रमशः क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सुश्रुत 500, चरक 400; अन्तर 100"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सुश्रुत 400, चरक 500; अन्तर 100"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत 500, चरक 360; अन्तर 140"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत 500, चरक 400; अन्तर 900"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सुश्रुत पेशी ५०० और चरक ४०० गिनते हैं, अन्तर १००; ९०० स्नायु की संख्या है और ३६० अस्थि (वेदवादी) की, इसलिए वे विकल्प संख्या बदल देते हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q02",
+      "prompt_hi": "सुश्रुत के 500 पेशियों का वितरण — शाखा, कोष्ठ और ग्रीवा से ऊपर क्रमशः कितना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "400, 34, 66"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "400, 66, 34"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "500, 66, 34"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "66, 400, 34"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "सु. शा. ५/३७ — 'पञ्च पेशीशतानि… तासां चत्वारि शतानि शाखासु कोष्ठे षट्षष्टिः ग्रीवां प्रत्यूर्ध्वं चतुस्त्रिंशत्'। शाखा ४००, कोष्ठ ६६, ग्रीवा-ऊर्ध्व ३४ — योग ५००।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q03",
+      "prompt_hi": "स्त्रियों में अतिरिक्त पेशियाँ कितनी और कहाँ-कहाँ बताई गई हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "10 अधिक — केवल स्तनों में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "20 अधिक — स्तन 20, शेष तीनों में शून्य"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "20 अधिक — स्तन 10, अपत्यपथ 4, गर्भच्छिद्र 3, शुक्रार्तवप्रवेशिनी 3"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "34 अधिक — स्तन 10, अपत्यपथ 10, गर्भच्छिद्र 14 और शुक्रार्तवप्रवेशिनी शून्य"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सु. शा. ५/३९ — 'स्त्रीणां तु विंशतिरधिका दश तासां स्तनयोः… अपत्यपथे चतस्रः… गर्भच्छिद्रसंश्रितास्तिस्रः शुक्रार्तवप्रवेशिन्यस्तिस्र एव'। १०+४+३+३ = २०।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q04",
+      "prompt_hi": "पेशी-विभाग किसके द्वारा होता है और सुश्रुत के अनुसार पेशियाँ किन्हें ढकती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कफ-पाक से; मज्जा और मेद को ढकती हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मेद-स्नेह से; त्वचा और केश को ढकती हैं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रक्त-ऊष्मा से; शुक्र और आर्तव को ढकती हैं, अस्थि को नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "ऊष्मा-युक्त वायु से; सन्धि, अस्थि, सिरा और स्नायु को"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/३७ के अनुसार पेशी-विभाग ऊष्मा-युक्त वायु से होता है, और पेशियाँ सन्धि, अस्थि, सिरा तथा स्नायु को ढकती हैं; मेद-स्नेह सिरा-स्नायु की उत्पत्ति का आधार है, पेशी-विभाग का नहीं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q05",
+      "prompt_hi": "पेशियों से ढकी होने के कारण सिरा, स्नायु, अस्थि-पर्व और सन्धियाँ कैसी रहती हैं और यह किस श्लोक से ज्ञात होता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "बलवान् रहती हैं; सु. शा. ५/३८"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दुर्बल रहती हैं; सु. शा. ५/३७"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "विवर्ण रहती हैं; सु. शा. ५/३६"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शिथिल रहती हैं; सु. शा. ५/३९"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सु. शा. ५/३८ — 'सिरास्नाय्वस्थिपर्वाणि सन्धयश्च शरीरिणां पेशीभिः संवृतान्यत्र बलवन्ति भवन्त्यतः'। पेशियों से ढके होने से ये बलवान् रहते हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q06",
+      "prompt_hi": "स्वरूप-तालिका के युग्म — बहल/पेलव, स्थूल/अणु और पृथु/वृत्त — क्रमशः क्या दर्शाते हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चिकना/खुरदुरा, स्थिर/मृदु, बड़ा/छोटा"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "मोटा/पतला, बड़ा/छोटा, चौड़ा/गोल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चौड़ा/गोल, लंबा/छोटा, मोटा/पतला"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बड़ा/छोटा, मोटा/पतला, चिकना/खुरदुरा"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "स्वरूप-तालिका में बहल/पेलव = मोटा/पतला, स्थूल/अणु = बड़ा/छोटा और पृथु/वृत्त = चौड़ा/गोल; चिकना/खुरदुरा और स्थिर/मृदु अन्य युग्मों के अर्थ हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q07",
+      "prompt_hi": "'स्थिर' पेशी का आधुनिक उदाहरण कौन-सा दिया गया है और वह किस क्षेत्र में है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Facial muscles; चेहरे की अभिव्यक्ति में"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Platysma; ग्रीवा की त्वचा पर"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Masseter; चर्वण-पेशी के रूप में हनु पर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sartorius; जङ्घा पर"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "स्वरूप-तालिका में स्थिर पेशी का उदाहरण Masseter है, जो चर्वण-पेशी है और हनु पर कार्य करती है; Platysma, Sartorius और facial muscles चेष्टावन्त (गतिशील) पेशियों के उदाहरण हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q08",
+      "prompt_hi": "आधुनिक वर्गीकरण में skeletal muscle के लक्षण और एक उदाहरण क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अरेखित, अनैच्छिक, एक-केन्द्रकीय; आन्तरिक अंगों की भित्तियाँ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल हृदय में, शाखित तंतु; myocardium"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रेखित, ऐच्छिक, बहु-केन्द्रकीय तंतु; biceps brachii"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "तंतु-रहित संयोजी ऊतक; tendon"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Skeletal muscle रेखित (striated), ऐच्छिक और बहु-केन्द्रकीय तंतुओं वाली होती है, जैसे biceps brachii; अरेखित-अनैच्छिक smooth है, शाखित तंतु cardiac के हैं और tendon संयोजी ऊतक है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q09",
+      "prompt_hi": "Multipennate architecture का उदाहरण कौन-सा है और उसका लाभ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Biceps brachii; अधिक परास"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Orbicularis oris; केवल बन्द करना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sartorius; अधिक गति-परास"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Deltoid का मध्य भाग; अधिक बल"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Multipennate का उदाहरण deltoid का मध्य भाग है और इसका लाभ अधिक बल है; Sartorius और biceps parallel (अधिक परास) के उदाहरण हैं और orbicularis oris circular है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q10",
+      "prompt_hi": "Pennate और parallel fibre architecture का कार्य-भेद क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Pennate अधिक परास देती है; parallel अधिक बल देती है और दोनों समान हैं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Pennate अधिक बल देती है; parallel अधिक गति-परास देती है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Pennate केवल हृदय में होती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों का कार्य-भेद नहीं होता"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Pennate पेशियों में तंतु तिरछे लगते हैं, इसलिए बल अधिक मिलता है पर परास कम; parallel में परास अधिक मिलती है — दोनों को उलटना या भेद न मानना गलत है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q11",
+      "prompt_hi": "Skeletal muscle का origin सामान्यतः कैसा होता है और insertion से कैसे भिन्न है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दूरस्थ और अधिक गतिशील; insertion समीपस्थ और स्थिर, अर्थात् दोनों एक ही"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "हमेशा अस्थि-मज्जा से जुड़ा; insertion स्नायु से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "समीपस्थ और अपेक्षाकृत स्थिर; insertion दूरस्थ और अधिक गतिशील"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हमेशा त्वचा से जुड़ा; insertion अस्थि से"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Origin सामान्यतः समीपस्थ और अपेक्षाकृत स्थिर होता है, insertion दूरस्थ और अधिक गतिशील; दोनों को उलटना सबसे सामान्य भूल है, और त्वचा या मज्जा से जुड़ाव नियम नहीं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q12",
+      "prompt_hi": "भुजङ्गासन में कौन-सी पेशियाँ संकुचित और कौन-सी stretched होती हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Erector spinae/back extensors संकुचित; rectus abdominis stretched"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Hamstrings संकुचित; quadriceps stretched"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Iliopsoas संकुचित; gluteus maximus stretched"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rectus abdominis संकुचित; erector spinae stretched और दोनों स्थिर रहती हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "भुजङ्गासन में पीठ का विस्तार होता है, इसलिए erector spinae/back extensors संकुचित और rectus abdominis stretched होती है; शेष तीन विकल्प आसन की दिशा के विपरीत हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q13",
+      "prompt_hi": "शरीर की सबसे छोटी skeletal muscle और सबसे लम्बी पेशी — क्रमशः कौन-सी हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Stapedius और Sartorius"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Latissimus dorsi और Sartorius"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sartorius और Stapedius"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Stapedius और Gluteus maximus"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सबसे छोटी skeletal muscle stapedius (मध्य कान में) और सबसे लम्बी sartorius है; gluteus maximus सबसे बड़ी (भारी) है और latissimus dorsi सबसे चौड़ी में गिनी जाती है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q14",
+      "prompt_hi": "कोष्ठ और ग्रीवा से ऊपर की पेशियों का योग कितना है और वह किस संख्या का भाग है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "100; 400 का भाग"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "34; 400 का भाग"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "100; 500 का भाग"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "66; 500 का भाग"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "कोष्ठ ६६ + ग्रीवा-ऊर्ध्व ३४ = १००, और यह ५०० (सुश्रुत) का भाग है; ४०० चरक की संख्या है और ६६ तथा ३४ अलग-अलग भाग हैं, उनका योग नहीं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q15",
+      "prompt_hi": "स्त्रियों की पेशी-संख्या कुल कितनी हो जाती है और अतिरिक्त पेशियाँ किस प्रसंग की हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "520; जनन-प्रसंग (स्तन और अपत्यपथ) की"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "480; जनन-प्रसंग की"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "520; अतिरिक्त पेशियाँ स्तनों (breasts) में ही हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "540; अतिरिक्त पेशियाँ अपत्यपथ में ही हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "स्त्रियों में २० पेशियाँ अधिक होने से ५०० + २० = ५२० होती हैं, और ये स्तन तथा अपत्यपथ-गर्भच्छिद्र-प्रवेशिनी के प्रसंग की हैं; ५४० या ४८० जोड़-घटाव की गलती है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q16",
+      "prompt_hi": "यदि किसी उत्तर में लिखा हो कि सुश्रुत ने 400 पेशियाँ कहीं, तो त्रुटि क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "400 आधुनिक संख्या है, शास्त्रीय नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "400 सुश्रुत की ही संख्या है, कोई त्रुटि नहीं"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "400 स्त्रियों की संख्या है, पुरुषों की नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "400 चरक की संख्या है; सुश्रुत की 500 है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सुश्रुत ५०० और चरक ४०० पेशियाँ गिनते हैं, इसलिए सुश्रुत के नाम पर ४०० लिखना दोनों आचार्यों की संख्याएँ बदल देना है; ४०० आधुनिक संख्या भी नहीं (आधुनिक गणना ६००+ है) और स्त्रियों की संख्या ५२० है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q17",
+      "prompt_hi": "पेशियों के कारण अस्थि-पर्व और सन्धियाँ बलवान् रहते हैं — यह किस श्लोक का तर्क है और तर्क क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सु. शा. ५/३६; गूढ शल्य के कारण"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सु. शा. ५/३७; ऊष्मा-युक्त वायु के कारण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सु. शा. ५/३९; स्त्री-विशेष पेशियों के कारण और कुछ नहीं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सु. शा. ५/३८; पेशियों से संवृत होने के कारण"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "सु. शा. ५/३८ — 'सिरास्नाय्वस्थिपर्वाणि सन्धयश्च शरीरिणां पेशीभिः संवृतान्यत्र बलवन्ति भवन्त्यतः'। तर्क पेशियों से ढके होना है; ५/३७ पेशी-विभाग का और ५/३९ स्त्री-विशेष का श्लोक है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q18",
+      "prompt_hi": "सुश्रुत की 500 और आधुनिक 600+ गणना में अन्तर लिखने का सही तरीका क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "आधुनिक 600+ को शास्त्रीय संख्या कहकर लिखें और अन्तर छिपा दें"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "गणना-पद्धति और समूहीकरण का अन्तर बताकर दोनों संख्याएँ लिखें"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "एक संख्या को गलत कहकर केवल दूसरी लिखें"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों को जोड़कर 1100 लिखें"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "शास्त्रीय ५०० और आधुनिक ६००+ दोनों को गणना-पद्धति और समूहीकरण के अन्तर के साथ लिखना चाहिए; एक को गलत कहना, आधुनिक को शास्त्रीय कहना या जोड़ देना — तीनों विधियाँ गलत हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q19",
+      "prompt_hi": "Smooth muscle के स्थान और लक्षण — सही युग्म कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "कंकाल-अस्थियों की पेशियाँ; रेखित, ऐच्छिक, एक-केन्द्रकीय और बेलनाकार"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल त्वचा; रेखित, ऐच्छिक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल हृदय; शाखित, अनैच्छिक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "आन्तरिक अंग और रक्त-वाहिनियों की भित्तियाँ; अरेखित, अनैच्छिक"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Smooth muscle आन्तरिक अंगों और रक्त-वाहिनियों की भित्तियों में होती है और अरेखित-अनैच्छिक होती है; कंकाल की पेशियाँ रेखित-ऐच्छिक और हृदय की शाखित-अनैच्छिक होती हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q20",
+      "prompt_hi": "Cardiac muscle के दो लक्षण और एक विशिष्ट संरचना क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अरेखित और अनैच्छिक; शाखित तंतु"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अरेखित और ऐच्छिक; कोई विशेष संरचना नहीं (no discs)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "रेखित और ऐच्छिक; केवल एक केन्द्रक"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रेखित और अनैच्छिक; intercalated discs"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Cardiac muscle रेखित पर अनैच्छिक होती है और उसमें intercalated discs होती हैं; अरेखित-अनैच्छिक smooth का लक्षण है और शाखित तंतु cardiac के हैं पर 'अरेखित' कहना गलत है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q21",
+      "prompt_hi": "Circular पेशी का उदाहरण और कार्य क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Orbicularis oris; मुँह को बन्द करना"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Deltoid; बाहु उठाना"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Masseter; हनु चलाना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sartorius; जङ्घा को मोड़ना और घुटना उठाना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Circular पेशी का उदाहरण orbicularis oris है, जो मुँह को बन्द करती है; sartorius parallel, deltoid multipennate और masseter स्थिर पेशी का उदाहरण है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q22",
+      "prompt_hi": "Parallel-fibre पेशी के दो उदाहरण और उनका लाभ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sartorius और biceps brachii; अधिक गति-परास"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Deltoid और masseter; अधिक बल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Gluteus maximus और stapedius; स्थिरता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Orbicularis oris और masseter; मुँह बन्द करना"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Parallel पेशियों के उदाहरण sartorius और biceps brachii हैं और इनसे अधिक गति-परास मिलती है; deltoid multipennate (बल), orbicularis circular और masseter स्थिर पेशी है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q23",
+      "prompt_hi": "पेशी और स्नायु की शास्त्रीय संख्याओं का योग कितना है और उनमें कौन बड़ी संख्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "1300; स्नायु की संख्या बड़ी"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "1400; स्नायु की संख्या बड़ी"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "1400; पेशी की संख्या बड़ी"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "900; पेशी की संख्या बड़ी"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "पेशी ५०० + स्नायु ९०० = १४००, और इनमें स्नायु की संख्या बड़ी है; १३०० या ९०० योग की गलती है और पेशी की संख्या स्नायु से कम है।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q24",
+      "prompt_hi": "Muscle के आधुनिक तीन प्रकार और उनमें से ऐच्छिक कौन-सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Skeletal, smooth, cardiac; ऐच्छिक smooth और cardiac"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Striated, non-striated, pennate; ऐच्छिक pennate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Skeletal, smooth, cardiac; ऐच्छिक skeletal ही है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Voluntary, involuntary, circular; ऐच्छिक circular"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "तीन प्रकार skeletal, smooth और cardiac हैं, और इनमें ऐच्छिक केवल skeletal है; smooth और cardiac अनैच्छिक हैं, और pennate तथा circular वर्गीकरण के प्रकार नहीं बल्कि आकार-भेद हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "rs.peshi-sharira.aiapget.set-1.q25",
+      "prompt_hi": "एक छात्र ने लिखा 'शरीर की सबसे बड़ी पेशी stapedius है' — सही कथन क्या होगा?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "सबसे बड़ी latissimus dorsi और सबसे छोटी orbicularis oris"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "सबसे छोटी stapedius और सबसे बड़ी gluteus maximus"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सबसे बड़ी sartorius और सबसे छोटी masseter"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सबसे बड़ी stapedius और सबसे छोटी sartorius"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Stapedius सबसे छोटी skeletal muscle है, सबसे बड़ी नहीं; सबसे बड़ी (भारी) gluteus maximus मानी जाती है और सबसे लम्बी sartorius — इसलिए शेष विकल्प भी स्थान बदल देते हैं।",
+      "refs": [
+        "note.rs.07-peshi-sharira"
+      ],
+      "points": 1
+    }
+  ]
+}
