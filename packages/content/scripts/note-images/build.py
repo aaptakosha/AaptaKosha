@@ -969,28 +969,33 @@ def rs14_srotas_13():
 
 # ---------------------------------------------------------------- रचना शारीर 15-18 (Batch D schematics)
 def rs15_kala_seven():
-    """Seven kala in Sushruta's order (note.rs.15, सु. शा. ४/५-२१)."""
-    names = [("मांसधरा", "१", P["teal"]), ("रक्तधरा", "२", P["red"]),
-             ("मेदोधरा", "३", P["saffron"]), ("श्लेष्मधरा", "४", P["blue"]),
-             ("पुरीषधरा", "५", P["purple"]), ("पित्तधरा", "६", P["green"]),
-             ("शुक्रधरा", "७", P["teal"])]
-    s = Svg(900, 700, "सप्त कला — क्रम",
-            "Seven kala name tiles in Sushruta's order, with the dhatu-kala-ashaya definition and the 5-7 check line.")
-    s.header("सप्त कला — क्रम", "सुश्रुत, सु. शा. ४/५-२१")
-    s.add('<g transform="translate(50.0,30.0) scale(1)">')
-    for i, (name, num, c) in enumerate(names):
-        col = i % 4
-        row = i // 4
-        x = 40 + col * 185
-        y = 150 + row * 140
-        s.rect(x, y, 165, 110, fill=c[1], stroke=c[0], sw=2, rx=14)
-        s.text(x + 82, y + 50, name, 23, c[2], bold=True, anchor="middle", maxw=155)
-        s.text(x + 82, y + 84, num, 19, MUTED, anchor="middle")
-    s.rect(40, 438, 720, 58, fill="#fff", stroke=LINE, sw=2, rx=12)
-    s.text(400, 474, "कला = धातु और आशय के बीच की मर्यादा — न धातु, न आशय", 21, INK, bold=True, anchor="middle", maxw=700)
-    s.text(400, 540, "क्रम-जाँच: 5 पुरीषधरा, 6 पित्तधरा, 7 शुक्रधरा — जो सर्वशरीरव्यापिनी है", 19, MUTED, anchor="middle", maxw=720)
+    """Six kala with a seat, the seventh spanning the body (सु. शा. ४/५-२१, note.rs.15 §5)."""
+    s = Svg(1800, 1400, "सप्त कला — छह स्थान-वार, सातवीं सर्वशरीरव्यापिनी",
+            "Six membranes placed at their seats in order; the seventh has no seat of its own and spans the whole body.",
+            design=(900, 700))
+    s.header("सात कला — छह स्थान-वार, सातवीं सर्वशरीरव्यापिनी", "सु. शा. ४/५–२१")
+    s.add('<g transform="translate(0,0) scale(1)">')
+    seated = [("मांसधरा", "मांस", "muted"), ("रक्तधरा", "रक्त, यकृत्-प्लीहा", "teal"),
+              ("मेदोधरा", "मेद, मज्जा", "muted"), ("श्लेष्मधरा", "सब सन्धियाँ", "green"),
+              ("पुरीषधरा", "पक्वाशय, उण्डुक", "muted"), ("पित्तधरा", "पक्वाशय-द्वार", "red")]
+    top, row = 176, 64
+    s.line(120, top - 8, 120, top + 5 * row + 34, LINE, 3)
+    for i, (name, seat, col) in enumerate(seated):
+        c = P[col] if col != "muted" else (MUTED, "#f4f0e6", INK)
+        y = top + i * row
+        s.text(104, y + 26, "१२३४५६"[i], 20, MUTED, bold=True, anchor="end")
+        s.rect(120, y + 6, 7, 28, fill=c[0], stroke="none", rx=3)
+        s.text(142, y + 28, name, 22, c[2], bold=True, maxw=190)
+        s.text(350, y + 28, seat, 19, INK, maxw=240)
+    bx, bt, bb = 690, top - 6, top + 5 * row + 32
+    s.path(f"M{bx-18},{bt} L{bx},{bt} L{bx},{bb} L{bx-18},{bb}", stroke=P["purple"][0], sw=3)
+    s.text(bx + 30, 330, "७ शुक्रधरा", 22, P["purple"][2], bold=True, maxw=170)
+    s.text(bx + 30, 362, "सर्वशरीरव्यापिनी", 18, MUTED, maxw=170)
+    s.line(40, 600, 840, 600, LINE, 2)
+    s.text(450, 638, "कला = धातु और आशय के बीच की मर्यादा — न धातु, न आशय", 19, INK, anchor="middle", maxw=760)
     s.add("</g>")
     return s
+
 
 
 def rs16_panchapanchaka():
