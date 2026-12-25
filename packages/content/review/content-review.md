@@ -915,3 +915,7 @@ Status: **AaptaKosha editorial · AI-drafted** (`review_status: ai_drafted`). Ex
 - **Coming soon:** टीका gists for the 8 unimportant boxes. The NCISM syllabus gives no सूत्र list for this topic; only the कर्मधारय सूत्र are boxed.
 - No PYQ data. **Glossary:** 5 terms added.
 
+
+## `sn.speaking-writing-revision.set-1` — viva group split repaired (25 Dec 2026)
+
+Two items removed from the viva group and merged into the question they belong to: w08 "one normal example" and w09 "one Ayurveda example" were the two examples asked for by w07 "तृतीया विभक्ति?", split off it by a list parse. w07 now asks for both examples in its prompt and its answer gives one of each (बालकः हस्तेन फलं खादति · वैद्यः औषधेन रोगिणं चिकित्सति, च. वि. ८/८४). The written count in this set therefore drops by two; nothing was lost, the three fragments are one question. w11 "pronounce common Ayurveda terms correctly;" is left bare: this note carries no pronunciation material (no उच्चारण, वर्णमाला or pronunciation section anywhere in its body), so there is nothing to answer it from.
