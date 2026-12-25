@@ -827,6 +827,7 @@ export const LOADERS: Record<string, () => Promise<unknown>> = {
   "sa2.ni05-kushtha-nidana.set-1": () => import("../../data/assessments/sa2.ni05-kushtha-nidana.set-1.json"),
   "sa2.ni06-shosha-nidana.set-1": () => import("../../data/assessments/sa2.ni06-shosha-nidana.set-1.json"),
   "sa2.ni07-unmada-nidana.set-1": () => import("../../data/assessments/sa2.ni07-unmada-nidana.set-1.json"),
+  "sa2.ni08-apasmara-nidana.set-1": () => import("../../data/assessments/sa2.ni08-apasmara-nidana.set-1.json"),
   "sa2.sharirasthana.set-1": () => import("../../data/assessments/sa2.sharirasthana.set-1.json"),
   "sa2.su14-sveda-adhyaya.set-1": () => import("../../data/assessments/sa2.su14-sveda-adhyaya.set-1.json"),
   "sa2.su15-upakalpaniya-adhyaya.set-1": () => import("../../data/assessments/sa2.su15-upakalpaniya-adhyaya.set-1.json"),
