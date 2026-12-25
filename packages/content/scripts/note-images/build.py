@@ -1219,21 +1219,30 @@ def ks17_erythropoiesis():
     s = Svg(800, 470, "erythropoiesis — stages and control",
             "The red cell line from proerythroblast to erythrocyte, with the site, the hormone that drives it and the raw materials.")
     s.header("erythropoiesis", "मज्जा में छह चरण, और उन्हें चलाने वाले कारक")
-    stages = [("proerythroblast", "प्रथम प्रतिबद्ध कोशिका", "saffron"),
-              ("basophil erythroblast", "haemoglobin आरम्भ", "saffron"),
-              ("polychromatophil", "मिश्रित रञ्जन", "teal"),
-              ("orthochromatic", "केन्द्रक बाहर निकलता है", "teal"),
-              ("reticulocyte", "रक्त में, १–२ दिन में परिपक्व", "purple"),
-              ("erythrocyte", "परिपक्व, लगभग १२० दिन", "brown")]
+    # The six stages are a maturation sequence, so the colour is a sequence: one hue stepped
+    # through increasing depth. Two tints of the same hue would read as a grouping, and the
+    # grouping would land in the wrong place (haemoglobin starts at basophil erythroblast).
+    DEPTH = [("#faf3e8", "#8a5a2b", "#6b4420"),
+             ("#f1e2c9", "#8a5a2b", "#6b4420"),
+             ("#e6d0ae", "#81552a", "#63401d"),
+             ("#d7b489", "#78502a", "#5c3b1a"),
+             ("#bb8d58", "#6f4722", "#4a3016"),
+             ("#8a5a2b", "#6b4420", "#fffdf8")]
+    stages = [("proerythroblast", "प्रथम प्रतिबद्ध कोशिका"),
+              ("basophil erythroblast", "haemoglobin आरम्भ"),
+              ("polychromatophil", "मिश्रित रञ्जन"),
+              ("orthochromatic", "केन्द्रक बाहर निकलता है"),
+              ("reticulocyte", "रक्त में, १–२ दिन में परिपक्व"),
+              ("erythrocyte", "परिपक्व, लगभग १२० दिन")]
     x0, y0, bw, bh, gap = 34, 138, 232, 62, 14
-    for i, (name, note, col) in enumerate(stages):
-        c = P[col]
+    for i, (name, note) in enumerate(stages):
+        fillc, strokec, textc = DEPTH[i]
         row, col_i = divmod(i, 3)
         x = x0 + col_i * (bw + gap)
         y = y0 + row * (bh + 40)
-        s.rect(x, y, bw, bh, fill=c[1], stroke=c[0], sw=2, rx=12)
-        s.text(x + 14, y + 26, name, 15 if len(name) > 14 else 19, c[2], bold=True, maxw=bw - 28)
-        s.text(x + 14, y + 48, note, 16, INK, maxw=bw - 28)
+        s.rect(x, y, bw, bh, fill=fillc, stroke=strokec, sw=2, rx=12)
+        s.text(x + 14, y + 26, name, 15 if len(name) > 14 else 19, textc, bold=True, maxw=bw - 28)
+        s.text(x + 14, y + 48, note, 16, INK if i < 5 else "#fdf6ea", maxw=bw - 28)
         if col_i < 2:
             s.arrow_right(x + bw + 1, x + bw + gap - 1, y + bh / 2, LINE, 2)
     # row 1 -> row 2 connector
