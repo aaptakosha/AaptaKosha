@@ -2,7 +2,7 @@
   "schema_version": 1,
   "content_id": "rs.garbha-sharira.set-1",
   "kind": "assessment",
-  "title_hi": "रचना शारीर — गर्भ शारीर परीक्षा सेट 1 (Paper I इकाई 3; AaptaKosha editorial; draft)",
+  "title_hi": "रचना शारीर — गर्भ शारीर — UG स्तर सेट 1 (Paper I इकाई 3; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-RS",
   "mode": "chapter_revision",
   "status": "draft",
@@ -16,23 +16,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पचति"
-        },
-        {
-          "option_id": "b",
           "text_hi": "क्लेदयति"
         },
         {
+          "option_id": "b",
+          "text_hi": "पचति"
+        },
+        {
           "option_id": "c",
-          "text_hi": "विभजति"
+          "text_hi": "विवर्धयति"
         },
         {
           "option_id": "d",
-          "text_hi": "विवर्धयति"
+          "text_hi": "विभजति"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "वायुर्विभजति — सु. शा. ५/३। तेज पकाता है, जल गीला रखता है और आकाश बढ़ाता है।",
       "refs": [
@@ -46,15 +46,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पुरुष"
-        },
-        {
-          "option_id": "b",
           "text_hi": "स्त्री"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "नपुंसक"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पुरुष"
         },
         {
           "option_id": "d",
@@ -62,7 +62,7 @@
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "explanation_hi": "यदि पिण्डः पुमान् स्त्री चेत् पेशी नपुंसकं चेदर्बुदम् — सु. शा. ३/१८।",
       "refs": [
@@ -76,23 +76,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "तृतीय मास"
-        },
-        {
-          "option_id": "b",
           "text_hi": "चतुर्थ मास"
         },
         {
+          "option_id": "b",
+          "text_hi": "तृतीय मास"
+        },
+        {
           "option_id": "c",
-          "text_hi": "पञ्चम मास"
+          "text_hi": "द्वितीय मास"
         },
         {
           "option_id": "d",
-          "text_hi": "द्वितीय मास"
+          "text_hi": "पञ्चम मास"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "explanation_hi": "तृतीये मासि सर्वेन्द्रियाणि सर्वाङ्गावयवाश्च यौगपद्येनाभिनिर्वर्तन्ते — च. शा. ४/११।",
       "refs": [
@@ -110,19 +110,19 @@
         },
         {
           "option_id": "b",
-          "text_hi": "रुके हुए आर्तव से"
-        },
-        {
-          "option_id": "c",
           "text_hi": "शुक्र से"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "स्तन्य से, जो स्तनों में संचित होकर ऊपर उठती है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "रुके हुए आर्तव से"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "रुका हुआ आर्तव ऊपर आकर इकट्ठा होकर अपरा कहलाता है — सु. शा. ४/२४। अपरा = placenta, नाभिनाडी cord है।",
       "refs": [
@@ -136,23 +136,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "1 artery, 2 veins"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "2 arteries, 2 veins"
-        },
-        {
-          "option_id": "c",
           "text_hi": "2 arteries, 1 vein"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "1 artery, 1 vein"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "1 artery, 2 veins"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "2 arteries, 2 veins"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
       "explanation_hi": "Standard embryology — cord में दो arteries और एक vein Wharton's jelly में रहती हैं।",
       "refs": [
@@ -166,23 +166,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "हृदय"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "शिर"
-        },
-        {
-          "option_id": "c",
           "text_hi": "नाभि"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "पाणि-पाद"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "हृदय"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
       "explanation_hi": "पूर्वं शिरः संभवतीत्याह शौनकः, प्रधान इन्द्रियों का मूल शिर होने से — सु. शा. ३/३२।",
       "refs": [
@@ -204,15 +204,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "शुक्र, शोणित और जीव के कुक्षि में संयोग पर"
+          "text_hi": "मास-विभाग स्पष्ट होने पर और पिण्डक बन जाने पर"
         },
         {
           "option_id": "d",
-          "text_hi": "मास-विभाग स्पष्ट होने पर"
+          "text_hi": "शुक्र, शोणित और जीव के कुक्षि में संयोग पर"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "शुक्रशोणितजीवसंयोगे तु खलु कुक्षिगते गर्भसञ्ज्ञा भवति — च. शा. ४/५।",
       "refs": [
@@ -226,23 +226,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शुक्र आग्नेय, आर्तव सौम्य"
+          "text_hi": "दोनों आग्नेय"
         },
         {
           "option_id": "b",
-          "text_hi": "शुक्र सौम्य, आर्तव आग्नेय"
-        },
-        {
-          "option_id": "c",
           "text_hi": "दोनों सौम्य"
         },
         {
+          "option_id": "c",
+          "text_hi": "शुक्र आग्नेय, आर्तव सौम्य"
+        },
+        {
           "option_id": "d",
-          "text_hi": "दोनों आग्नेय"
+          "text_hi": "शुक्र सौम्य, आर्तव आग्नेय"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "सौम्यं शुक्रमार्तवमाग्नेयम् — सु. शा. ३/३; अन्य भूतों की सूक्ष्म उपस्थिति भी मानी गई है।",
       "refs": [
@@ -256,11 +256,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विभजति"
+          "text_hi": "क्लेदयति"
         },
         {
           "option_id": "b",
-          "text_hi": "क्लेदयति"
+          "text_hi": "विभजति"
         },
         {
           "option_id": "c",
@@ -286,23 +286,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "विभजति"
+          "text_hi": "विवर्धयति"
         },
         {
           "option_id": "b",
-          "text_hi": "पचति"
+          "text_hi": "क्लेदयति अर्थात् गीला रखता है"
         },
         {
           "option_id": "c",
-          "text_hi": "क्लेदयति (गीला रखता है)"
+          "text_hi": "पचति"
         },
         {
           "option_id": "d",
-          "text_hi": "विवर्धयति"
+          "text_hi": "विभजति"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
       "explanation_hi": "आकाशं विवर्धयति — सु. शा. ५/३; विस्तार/अवकाश आकाश का कार्य है।",
       "refs": [
@@ -320,7 +320,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "पाँच पिण्डक"
+          "text_hi": "दौहृद"
         },
         {
           "option_id": "c",
@@ -328,7 +328,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "दौहृद"
+          "text_hi": "पाँच पिण्डक"
         }
       ],
       "correct_option_ids": [
@@ -350,7 +350,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "स्त्री"
+          "text_hi": "नपुंसक"
         },
         {
           "option_id": "c",
@@ -358,11 +358,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "नपुंसक"
+          "text_hi": "स्त्री"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "नपुंसकं चेदर्बुदमिति — सु. शा. ३/१८; पिण्ड पुरुष और पेशी स्त्री के चिह्न हैं।",
       "refs": [
@@ -376,23 +376,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "दोनों हाथ, दोनों पैर और शिर"
+          "text_hi": "केवल चार अङ्ग और नाभि"
         },
         {
           "option_id": "b",
-          "text_hi": "दोनों नेत्र, दोनों कर्ण और नासा"
+          "text_hi": "दोनों हाथ, दोनों पैर और शिर"
         },
         {
           "option_id": "c",
-          "text_hi": "हृदय, यकृत, प्लीहा, फुप्फुस और बस्ति"
+          "text_hi": "दोनों नेत्र, दोनों कर्ण और नासा"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल चार अङ्ग और नाभि"
+          "text_hi": "हृदय, यकृत, प्लीहा, फुप्फुस और बस्ति"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "explanation_hi": "तृतीय मास में दो हाथों, दो पैरों और शिर के लिए पाँच पिण्डक — सु. शा. ३/१८ का वर्णन।",
       "refs": [
@@ -440,15 +440,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "बुद्धि"
-        },
-        {
-          "option_id": "c",
           "text_hi": "ओज"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "चेतना मात्र"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "बुद्धि"
         }
       ],
       "correct_option_ids": [
@@ -466,23 +466,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मन"
-        },
-        {
-          "option_id": "b",
           "text_hi": "ओज"
         },
         {
+          "option_id": "b",
+          "text_hi": "बुद्धि"
+        },
+        {
           "option_id": "c",
-          "text_hi": "दौहृद (गर्भिणी की इच्छाएँ)"
+          "text_hi": "दौहृद अर्थात् गर्भिणी की इच्छाएँ"
         },
         {
           "option_id": "d",
-          "text_hi": "बुद्धि"
+          "text_hi": "मन"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "षष्ठे बुद्धिः — सु. शा. ३/३०; पाँचवें में मन प्रतिबुद्धतर कहा गया है।",
       "refs": [
@@ -496,23 +496,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "चतुर्थ में ओज अस्थिर; सप्तम में मन जाग्रत"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "चतुर्थ में कार्श्य; सप्तम में बुद्धि"
-        },
-        {
-          "option_id": "c",
           "text_hi": "चतुर्थ में स्थिरता और माता गुरुगात्र; सप्तम में सब भावों से पोषण और माता क्लान्ततम"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
+          "text_hi": "चतुर्थ में ओज अस्थिर और माता गुरुगात्र; सप्तम में मन जाग्रत, बुद्धि और सब भावों से पोषण"
+        },
+        {
+          "option_id": "c",
           "text_hi": "चतुर्थ में ओज स्थिर; सप्तम में स्थिरता"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चतुर्थ में कार्श्य; सप्तम में बुद्धि"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
       "explanation_hi": "चतुर्थे मासि स्थिरत्वम् … सप्तमे मासि गर्भः सर्वैर्भावैराप्याय्यते, तस्मात् गर्भिणी क्लान्ततमा — च. शा. ४/२०, ४/२३।",
       "refs": [
@@ -534,11 +534,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "मन प्रतिबुद्धतर होता है"
+          "text_hi": "बुद्धि उत्पन्न होती है"
         },
         {
           "option_id": "d",
-          "text_hi": "बुद्धि उत्पन्न होती है"
+          "text_hi": "मन प्रतिबुद्धतर होता है"
         }
       ],
       "correct_option_ids": [
@@ -556,15 +556,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "बीज = germ cell; बीजभाग = उसका अङ्ग-निर्माण भाग; बीजभागावयव = उसका उपभाग"
+          "text_hi": "तीनों एक ही स्तर के नाम हैं"
         },
         {
           "option_id": "b",
-          "text_hi": "बीजभाग = germ cell; बीज = अङ्ग-भाग; उपभाग सबसे बड़ा"
+          "text_hi": "बीज = germ cell; बीजभाग = उसका अङ्ग-निर्माण भाग; बीजभागावयव = उसका उपभाग"
         },
         {
           "option_id": "c",
-          "text_hi": "तीनों एक ही स्तर के नाम हैं"
+          "text_hi": "बीजभाग = germ cell; बीज = अङ्ग-भाग; बीजभागावयव = उपभाग, जो सबसे बड़ा होता है"
         },
         {
           "option_id": "d",
@@ -572,7 +572,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "explanation_hi": "बीज, बीजभाग और बीजभागावयव क्रमशः germ cell, उसका organ-forming part और उसका sub-part हैं — च. शा. ४/३०।",
       "refs": [
@@ -586,23 +586,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "वार्ता"
+          "text_hi": "तृणपुत्रिक नामक विकृत पुत्र (तिनके जैसा शुष्क)"
         },
         {
           "option_id": "b",
-          "text_hi": "तृणपुत्रिक नामक विकृत पुत्र"
-        },
-        {
-          "option_id": "c",
           "text_hi": "यमल"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "वन्ध्या (बाँझ) कन्या"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वार्ता"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
       "explanation_hi": "यदा … गर्भाशयबीजभागः प्रदोषमापद्यते, तदा वन्ध्यां जनयति — च. शा. ४/३०। यह प्रश्न बीजभाग-स्तर का है, उपभाग-स्तर का दुष्प्रभाव इससे अलग पूछा गया है।",
       "refs": [
@@ -620,15 +620,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "केवल यमल"
+          "text_hi": "नपुंसक संतान ही उत्पन्न होती है"
         },
         {
           "option_id": "c",
-          "text_hi": "केवल नपुंसक"
+          "text_hi": "यमल संतान ही उत्पन्न होती है"
         },
         {
           "option_id": "d",
-          "text_hi": "केवल वन्ध्या कन्या की उत्पत्ति, अन्य कोई विकृति नहीं"
+          "text_hi": "वन्ध्या कन्या ही उत्पन्न होती है, अन्य कोई विकृति नहीं"
         }
       ],
       "correct_option_ids": [
@@ -650,7 +650,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "कृतवीर्य — शिर; पाराशर्य — मध्य"
+          "text_hi": "कृतवीर्य — हृदय; पाराशर्य — नाभि"
         },
         {
           "option_id": "c",
@@ -658,11 +658,11 @@
         },
         {
           "option_id": "d",
-          "text_hi": "कृतवीर्य — हृदय; पाराशर्य — नाभि"
+          "text_hi": "कृतवीर्य — शिर; पाराशर्य — मध्य"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "b"
       ],
       "explanation_hi": "सु. शा. ३/३२ की तालिका: कृतवीर्य हृदय को, पाराशर्य नाभि को पहले मानते हैं।",
       "refs": [
@@ -680,19 +680,19 @@
         },
         {
           "option_id": "b",
-          "text_hi": "मार्कण्डेय — पाणि-पाद; सुभूति गौतम — मध्य शरीर"
-        },
-        {
-          "option_id": "c",
           "text_hi": "मार्कण्डेय — शिर; सुभूति गौतम — नाभि"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "मार्कण्डेय — हृदय; सुभूति गौतम — शिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मार्कण्डेय — पाणि-पाद; सुभूति गौतम — मध्य शरीर"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
       "explanation_hi": "सु. शा. ३/३२: मार्कण्डेय पाणि-पाद (गति का मूल), सुभूति गौतम मध्य शरीर (सब अङ्ग उसी से जुड़े) मानते हैं।",
       "refs": [
@@ -714,15 +714,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "सब अङ्ग क्रमशः मासों में अलग-अलग बनते हैं"
+          "text_hi": "सब अङ्ग-प्रत्यङ्ग एक साथ संभव होते हैं; आम्रफल/वंशाङ्कुर दृष्टान्त दिया गया है"
         },
         {
           "option_id": "d",
-          "text_hi": "सब अङ्ग-प्रत्यङ्ग एक साथ संभव होते हैं; आम्रफल/वंशाङ्कुर दृष्टान्त दिया गया है"
+          "text_hi": "सब अङ्ग क्रमशः मासों में अलग-अलग बनते हैं, प्रत्येक मास में एक ही अङ्ग पूर्ण होता है"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
       "explanation_hi": "सर्वाण्यङ्गप्रत्यङ्गानि युगपत् संभवन्तीत्याह धन्वन्तरिः — सु. शा. ३/३२; चरक का यौगपद्य (च. शा. ४/११) भी इसी से मेल खाता है।",
       "refs": [
@@ -736,7 +736,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "यकृत-प्लीहा फेन से; फुप्फुस किट्ट से"
+          "text_hi": "तीनों शोणित-कफ से"
         },
         {
           "option_id": "b",
@@ -744,11 +744,11 @@
         },
         {
           "option_id": "c",
-          "text_hi": "तीनों शोणित-कफ से"
+          "text_hi": "यकृत किट्ट से; प्लीहा-फुप्फुस फेन से"
         },
         {
           "option_id": "d",
-          "text_hi": "यकृत किट्ट से; प्लीहा-फुप्फुस फेन से"
+          "text_hi": "यकृत-प्लीहा फेन से; फुप्फुस किट्ट से बनते हैं"
         }
       ],
       "correct_option_ids": [
@@ -766,15 +766,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "उण्डुक शोणित-किट्ट से; हृदय शोणित-कफ से"
+          "text_hi": "उण्डुक मेद से; हृदय किट्ट से"
         },
         {
           "option_id": "b",
-          "text_hi": "उण्डुक शोणित-फेन से; हृदय शोणित से"
+          "text_hi": "उण्डुक शोणित-फेन से; हृदय शोणित से बनता है"
         },
         {
           "option_id": "c",
-          "text_hi": "उण्डुक मेद से; हृदय किट्ट से"
+          "text_hi": "उण्डुक शोणित-किट्ट से; हृदय शोणित-कफ से"
         },
         {
           "option_id": "d",
@@ -782,7 +782,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "c"
       ],
       "explanation_hi": "शोणितकिट्टप्रभव उण्डुकः — सु. शा. ४/२५; हृदय शोणित-कफ से (सु. शा. ४/२६–३१ का सार)।",
       "refs": [
@@ -796,23 +796,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मातृज स्थिर (दृढ़) होते हैं; पितृज मृदु (कोमल) माने जाते हैं"
-        },
-        {
-          "option_id": "b",
           "text_hi": "मातृज मृदु (कोमल); पितृज स्थिर (दृढ़)"
         },
         {
-          "option_id": "c",
+          "option_id": "b",
           "text_hi": "दोनों मृदु"
         },
         {
-          "option_id": "d",
+          "option_id": "c",
           "text_hi": "दोनों स्थिर"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "मातृज स्थिर (दृढ़) होते हैं; पितृज मृदु (कोमल) माने जाते हैं"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "a"
       ],
       "explanation_hi": "मातृज भाव मृदु और पितृज स्थिर कहे गए हैं — सु. शा. ३/३३; च. शा. ३/६–७।",
       "refs": [
@@ -826,23 +826,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "रसज पिता से; आत्मज माता से; सात्म्यज शुक्र से"
-        },
-        {
-          "option_id": "b",
           "text_hi": "तीनों मातृज के ही प्रकार हैं"
         },
         {
+          "option_id": "b",
+          "text_hi": "रसज पिता से; आत्मज माता से; सात्म्यज शुक्र से, जो माता के रस-पोषण और ओज पर निर्भर रहता है"
+        },
+        {
           "option_id": "c",
-          "text_hi": "रसज माता के पोषण से; आत्मज आत्मा से; सात्म्यज अभ्यस्त हितकर पदार्थों से"
+          "text_hi": "रसज शुक्र से; आत्मज रस से; सात्म्यज सत्त्व से"
         },
         {
           "option_id": "d",
-          "text_hi": "रसज शुक्र से; आत्मज रस से; सात्म्यज सत्त्व से"
+          "text_hi": "रसज माता के पोषण से; आत्मज आत्मा से; सात्म्यज अभ्यस्त हितकर पदार्थों से"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
       "explanation_hi": "रसज शरीर-उपचय/बल/वर्ण आदि माता के पोषण से, आत्मज इन्द्रिय/ज्ञान आदि आत्मा से और सात्म्यज वीर्य/आरोग्य आदि अभ्यस्त हितकरों से — सु. शा. ३/३३।",
       "refs": [
@@ -856,7 +856,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पहले नाभिनाडी; बाद में उपस्नेह"
+          "text_hi": "पहले उपस्नेह; बाद में नाभिनाडी माता की रसवहा नाडी से जुड़ी"
         },
         {
           "option_id": "b",
@@ -864,15 +864,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "पहले अपरा; बाद में उपस्नेह मात्र"
+          "text_hi": "पहले अपरा बनती है; बाद में केवल उपस्नेह चलता है, नाभिनाडी नहीं"
         },
         {
           "option_id": "d",
-          "text_hi": "पहले उपस्नेह; बाद में नाभिनाडी माता की रसवहा नाडी से जुड़ी"
+          "text_hi": "पहले नाभिनाडी; बाद में उपस्नेह"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "a"
       ],
       "explanation_hi": "असंजाताङ्गप्रत्यङ्ग… उपस्नेहो जीवयति; … गर्भनाभिनाडीप्रतिबद्धा … मातुराहाररसवीर्यमभिवहति — सु. शा. ३/३१।",
       "refs": [
@@ -886,11 +886,11 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "यकृत तक; यकृत बढ़ता है"
+          "text_hi": "नाभि तक; नाभिनाडी बनती है"
         },
         {
           "option_id": "b",
-          "text_hi": "नाभि तक; नाभिनाडी बनती है"
+          "text_hi": "यकृत तक; यकृत बढ़ता है"
         },
         {
           "option_id": "c",
@@ -920,7 +920,7 @@
         },
         {
           "option_id": "b",
-          "text_hi": "शुक्र का योनि में प्रवेश मात्र"
+          "text_hi": "अपरा का निर्माण"
         },
         {
           "option_id": "c",
@@ -928,7 +928,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "अपरा का निर्माण"
+          "text_hi": "शुक्र का योनि में प्रवेश मात्र"
         }
       ],
       "correct_option_ids": [
@@ -946,15 +946,15 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आभुग्न और अभिमुख सोता है; प्रसव में शिर से योनि की ओर आता है"
-        },
-        {
-          "option_id": "b",
           "text_hi": "ऋजु और उन्मुख सोता है; पाद से आता है"
         },
         {
+          "option_id": "b",
+          "text_hi": "आभुग्न और अभिमुख सोता है; प्रसव में शिर से योनि की ओर आता है"
+        },
+        {
           "option_id": "c",
-          "text_hi": "केवल पादिक स्थिति; स्वभाव से नहीं आता"
+          "text_hi": "केवल पादिक स्थिति; स्वभाव से शिर पहले नहीं आता, पाद पहले आता है"
         },
         {
           "option_id": "d",
@@ -962,7 +962,7 @@
         }
       ],
       "correct_option_ids": [
-        "a"
+        "b"
       ],
       "explanation_hi": "आभुग्नोऽभिमुखः शेते गर्भो गर्भाशये … स योनिं शिरसा याति — सु. शा. ५/४५; आधुनिक तुलना: flexion attitude, vertex presentation।",
       "refs": [
@@ -976,23 +976,23 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Implantation day 6–7 पर anterior wall में; ectopic का स्थान ovary है"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "Implantation day 6–7 पर गर्भाशय की posterior wall में शुरू होता है; ectopic का सामान्यतम स्थान ampulla है"
-        },
-        {
-          "option_id": "c",
           "text_hi": "Implantation day 1 पर होता है; ectopic का स्थान cervix है"
         },
         {
-          "option_id": "d",
+          "option_id": "b",
           "text_hi": "Implantation day 12–14 पर शुरू होता है; ectopic का स्थान uterus है"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Implantation day 6–7 पर गर्भाशय की posterior wall में शुरू होता है; ectopic का सामान्यतम स्थान ampulla है"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Implantation day 6–7 पर anterior wall में शुरू होता है; ectopic pregnancy का स्थान ovary, cervix और abdominal cavity है"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
       "explanation_hi": "Implantation day 6–7, posterior uterine wall; commonest ectopic site ampulla।",
       "refs": [
@@ -1006,7 +1006,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "Ectoderm से"
+          "text_hi": "Endoderm से"
         },
         {
           "option_id": "b",
@@ -1014,15 +1014,15 @@
         },
         {
           "option_id": "c",
-          "text_hi": "Endoderm से"
+          "text_hi": "Neural crest से मात्र"
         },
         {
           "option_id": "d",
-          "text_hi": "Neural crest से मात्र"
+          "text_hi": "Ectoderm से"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
       "explanation_hi": "Ectoderm — epidermis, hair, nails, tooth enamel, nervous system, lens।",
       "refs": [
