@@ -13,12 +13,12 @@
       "licence_url": null,
       "author": "see component entries",
       "source_page": "see component entries",
-      "changes": "each photo cropped to 202x150 and resized, composed as a 2x3 grid; the grid is drawn 420px wide on an 800px canvas so the figure renders 420px wide, centred",
+      "changes": "each photo cropped to a 202x150 cell and resized, composed as a 2x3 grid; the canvas is the figure's own 420px width and in-figure labels are set at 15 units, so the figure sits at 420 on a desktop column and shrinks to the column width on a phone, never upscaled",
       "credit_line": "षड् रस और उनके प्रतिनिधि — मधुर मधु, अम्ल आमलक, लवण सैन्धव, कटु मरिच, तिक्त निम्ब, कषाय खदिर. Photos: Scott Bauer, USDA ARS (public domain), Salil Kumar Mukherjee CC BY-SA 4.0 (आमलक and खदिर), Lech Darski CC BY-SA 4.0, Misterneedlemouse CC0, Kevinsooryan CC BY-SA 3.0; all via Wikimedia Commons",
       "embedded": true,
-      "png_sha256": "8bbe2ef04053b33b40bb81350dfb966a692084b33565dcd85de4d561761cfc51",
-      "png_bytes": 1202321,
-      "svg_bytes": 237622
+      "png_sha256": "dc340a514d81ec31bc5467cc5935e5dc78dba1cd707b132a6573c5bcabc5eee0",
+      "png_bytes": 1204983,
+      "svg_bytes": 237628
     },
     {
       "file_svg": null,

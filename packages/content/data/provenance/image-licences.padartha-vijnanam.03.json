@@ -13,12 +13,12 @@
       "licence_url": null,
       "author": "see component entries",
       "source_page": "see component entries",
-      "changes": "composed as a 2x2 grid, each photo cropped to 202x150; the grid is drawn 420px wide on an 800px canvas so the figure renders 420px wide, centred",
+      "changes": "composed as a 2x2 grid, each photo cropped to a 202x150 cell and letterboxed where the plate is shown whole; the canvas is the figure's own 420px width and in-figure labels are set at 15 units, so the figure sits at 420 on a desktop column and shrinks to the column width on a phone, never upscaled",
       "credit_line": "पार्थिव द्रव्य — माष black gram, गोधूम wheat, क्षीर milk, गुड jaggery. Photos: Sanjay Acharya CC BY-SA 3.0, Santeri Viinamäki CC BY-SA 4.0, Mangosapiens CC BY-SA 4.0; गोधूम from Köhler's Medizinal-Pflanzen 1897, public domain; all via Wikimedia Commons",
       "embedded": true,
-      "png_sha256": "2e7b499f41cda0d046f3702e6508dbcda3030ffbca4f02294fb638dc000cad9e",
-      "png_bytes": 674174,
-      "svg_bytes": 142772
+      "png_sha256": "1935990766cabe11fc931c2e7b92da096469139146c932f939f7e6aaa69421a1",
+      "png_bytes": 676025,
+      "svg_bytes": 142780
     },
     {
       "file_svg": null,
@@ -81,26 +81,12 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "author": "Krzysztof Ziarnek, Kenraiz",
       "source_page": "https://commons.wikimedia.org/wiki/File:Piper_longum_kz02.jpg",
-      "changes": "resized and padded so it renders 420px wide in an 800px column",
+      "changes": "resized to 420px wide and captioned under the photograph; the canvas is the figure's own width and the label is set at 15 units, so the figure sits at 420 on a desktop column and shrinks to the column width on a phone, never upscaled",
       "credit_line": "Photo: Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, via Wikimedia Commons",
       "embedded": true,
-      "png_sha256": "e80e99062f5c8369bd78fe02bd764c6562efb6d16d15ed182199715eb1c73a7f",
-      "png_bytes": 767420,
-      "svg_bytes": 340059
-    },
-    {
-      "file_svg": "pv-03-chandana.svg",
-      "file_png": "pv-03-chandana.png",
-      "dev": "चन्दन",
-      "en": "sandalwood, Santalum album",
-      "licence": "Public domain",
-      "licence_url": null,
-      "author": "Franz Eugen Köhler",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Santalum_album_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-128.jpg",
-      "changes": "none",
-      "credit_line": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen (1897), public domain, via Wikimedia Commons",
-      "embedded": false,
-      "note": "held: chapter 3 does not name चन्दन; files are not in the repo"
+      "png_sha256": "84a01e7815e1642dc27bd8889a6df53067403684bb9219311aa2b9f382af001a",
+      "png_bytes": 1159923,
+      "svg_bytes": 198807
     }
   ]
 }
