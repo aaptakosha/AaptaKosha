@@ -29,7 +29,9 @@ function Links({ ids }: { ids: string[] }) {
     <>
       {ids.map((id) => {
         const href = hrefForId(id);
-        return href ? <LinkRow key={id} href={href} title={titleOf(entry(id))} subtitle={entry(id)?.title_en} /> : null;
+        const title = titleOf(entry(id));
+        const en = entry(id)?.title_en;
+        return href ? <LinkRow key={id} href={href} title={title} subtitle={en && en !== title ? en : undefined} /> : null;
       })}
     </>
   );

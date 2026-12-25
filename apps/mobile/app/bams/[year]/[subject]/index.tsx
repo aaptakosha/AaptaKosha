@@ -56,6 +56,7 @@ export default function SubjectScreen() {
             const chips: string[] = [];
             if (u.notes) chips.push(locale === "hi" ? `नोट्स ${u.notes}` : `Notes ${u.notes}`);
             if (u.mcq) chips.push(`MCQ ${u.mcq}`);
+            if (u.dravya) chips.push(u.dravya > 1 ? (locale === "hi" ? `द्रव्य ${u.dravya}` : `Dravya ${u.dravya}`) : locale === "hi" ? "द्रव्य" : "Dravya");
             if (u.topics) chips.push(locale === "hi" ? `${u.topics} विषय-बिन्दु` : `${u.topics} topics`);
             const meta = [u.node.term ? `${t("term")} ${u.node.term}` : "", u.node.marks ? `${u.node.marks} marks` : ""].filter(Boolean).join(" · ");
             return (

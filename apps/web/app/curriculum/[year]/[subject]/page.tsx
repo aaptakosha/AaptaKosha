@@ -68,6 +68,7 @@ export default async function SubjectPage({ params }: Params) {
               const c: Chip[] = [];
               if (u.notes) c.push(chips.notes(u.notes));
               if (u.mcq) c.push(chips.mcq(u.mcq));
+              if (u.dravya) c.push(chips.dravya(u.dravya));
               if (u.topics) c.push(chips.topics(u.topics));
               const meta = [u.node.term ? `Term ${u.node.term}` : "", u.node.marks ? `${u.node.marks} marks` : ""].filter(Boolean).join(" · ");
               return (

@@ -114,16 +114,19 @@ export default async function UnitHub({ params }: Params) {
         </ul>
       )}
       {dravyaSets.length > 0 && (
-        <ul className="hub-list">
-          {dravyaSets.map((e) => (
-            <li key={e.content_id}>
-              <Link href="/dravya" prefetch={false}>
-                <span lang="hi">🌿 {titleOf(e)}</span>
-                <span className="muted"><Bi en="rasa, guna, virya, vipaka and karma for each drug" hi="प्रत्येक द्रव्य का रस, गुण, वीर्य, विपाक और कर्म" /></span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <>
+          <h3 className="section-title"><Bi en="Dravya" hi="द्रव्य" /></h3>
+          <ul className="hub-list">
+            {dravyaSets.map((e) => (
+              <li key={e.content_id}>
+                <Link href="/dravya" prefetch={false}>
+                  <span>🌿 {titleOf(e)}</span>
+                  <span className="muted"><Bi en="rasa, guna, virya, vipaka and karma for each drug" hi="प्रत्येक द्रव्य का रस, गुण, वीर्य, विपाक और कर्म" /></span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
       {overview && (
         <section className="card">
