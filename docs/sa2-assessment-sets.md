@@ -88,11 +88,12 @@ Each set follows the existing SA2 sets and the newer editorial sets
 | 45 | y2-sa2-51 | Cha.In.9 | `sa2.in09-yasyashyavanimittiya.set-1` | 9 |
 | 46 | y2-sa2-52 | Cha.In.10 | `sa2.in10-sadyomaraniya.set-1` | 9 |
 | 47 | y2-sa2-53 | Cha.In.11 | `sa2.in11-anujyotiya.set-1` | 9 |
+| 48 | y2-sa2-54 | Cha.In.12 | `sa2.in12-gomayachurniya.set-1` | 8 |
 
-Running count: **47 of 48 topics closed**, 1 remaining. The Sharira block (Sha.02-Sha.08) is complete. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
-which already carried `sa2.charaka-sutra.set-2`) and Cha.Ni.02 to Cha.Ni.06 now each have a topic
-set; the rest of the Charaka Nidana block (Ni.07, Ni.08) and then Vimana, Sharirasthana and
-Indriyasthana are next.
+Running count: **48 of 48 topics closed**, none remaining. All four Charaka blocks now carry a
+topic-level set: Sutra 14-30 (except Su.22, which already had `sa2.charaka-sutra.set-2`), Nidana
+02-08, Vimana 02-08, Sharira 02-08 and Indriyasthana 2-12. Together with the six pre-existing
+sets, every one of the 54 SA2 topics now has MCQ practice built from its own note.
 
 ## Registration
 
@@ -103,10 +104,10 @@ existing sets are linked. `src/generated/loaders.ts` is regenerated to match.
 
 ## Skipped topics
 
-None so far. A topic is skipped only if its note cannot support a question grounded in its own
-text; the reason is recorded here rather than padding the set. No note has been skipped yet —
-every SA2 note read so far quotes its chapter's shlokas and carries enough distinct facts for
-eight or more defensible questions.
+None. A topic is skipped only if its note cannot support a question grounded in its own text;
+the reason would be recorded here rather than padding the set. Every one of the 48 notes read
+quotes its chapter's shlokas and carries enough distinct facts for eight or more defensible
+questions, so no topic was skipped.
 
 ## Verification
 
