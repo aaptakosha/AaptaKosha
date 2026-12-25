@@ -14,7 +14,7 @@ from pathlib import Path
 import resvg_py
 
 sys.path.insert(0, str(Path(__file__).parent))
-from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, text_width  # noqa: E402
+from svglib import DOSHA, INK, LINE, MUTED, P, WARN, Svg, draft_marker, text_width  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[4] / "apps/web/public/notes/img"
 
@@ -656,7 +656,7 @@ def rs01_shadanga():
     s = Svg(800, 700, "षडङ्ग शरीर — 4 + 1 + 1 (draft schematic)",
             "Schematic boxes: head-with-neck, trunk, two arms and two legs; Sushruta and Charaka terms.")
     s.header("षडङ्ग शरीर — 4 + 1 + 1", "four limbs · one trunk · one head (schematic boxes, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     pu, sa, te = P["purple"], P["saffron"], P["teal"]
     s.rect(310, 140, 180, 92, fill=pu[1], stroke=pu[0], sw=2, rx=14)
     s.text(400, 182, "शिरोग्रीव", 32, pu[2], bold=True, anchor="middle")
@@ -696,7 +696,7 @@ def rs01_shava_samshodhana_flow():
     s = Svg(800, 672, "शव-संशोधन — Sushruta's five steps (draft schematic)",
             "Flow: selection, emptying intestines, wrapping in a cage, seven nights softening in a river, gentle scraping and observation.")
     s.header("शव-संशोधन — पाँच चरण", "सु. शा. ५/४९ — कोथन से अवघर्षण तक, काटने का वर्णन नहीं")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     sa, te = P["saffron"], P["teal"]
     for i, (title, sub, gloss) in enumerate(steps):
         y = 136 + i * 86
@@ -723,7 +723,7 @@ def rs02_paribhasha_numbers():
     s = Svg(800, 520, "परिभाषा शारीर — संख्या schematic (draft)",
             "Seven tiles with Sushruta counts: kandara 16, jala 16, kurcha 6, rajju 4, sevani 7, sanghata 14, simanta 14.")
     s.header("परिभाषा — संख्या स्मरण", "सु. शा. ५/६ · 16-16-6-4-7-14-14")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     # first row 4 tiles, second row 3 tiles centred
     positions = [(40, 150), (220, 150), (400, 150), (580, 150), (130, 320), (310, 320), (490, 320)]
     for (term, num), (x, y), c in zip(items, positions, cols):
@@ -742,7 +742,7 @@ def rs03_garbha_months():
     s = Svg(800, 760, "गर्भ — मासानुमासिक वृद्धि schematic (draft)",
             "Sushruta month sequence boxes: kalala, ghana, five pindaka, dauhrida, mana, buddhi, clearer parts, unstable ojas.")
     s.header("गर्भवृद्धि — मासक्रम", "सुश्रुत - सु. शा. ३/१८, ३० (schematic boxes)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     sa, te = P["saffron"], P["teal"]
     for i, (title, sub) in enumerate(steps):
         y = 140 + i * 72
@@ -761,7 +761,7 @@ def rs04_asthi_distribution():
     s = Svg(800, 590, "अस्थि — सुश्रुत वितरण schematic (draft)",
             "Sushruta distribution blocks: limbs 120, trunk 117, above clavicle 63, total 300.")
     s.header("अस्थि-वितरण — 300", "सुश्रुत - सु. शा. ५/१८-१९ (blocks, not a skeleton)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     rows = [("शाखा", "120", "30 × 4", P["teal"], 460), ("कोष्ठ", "117", "trunk", P["saffron"], 448),
             ("ऊर्ध्वजत्रु", "63", "above clavicle", P["purple"], 242)]
     y = 170
@@ -783,7 +783,7 @@ def rs05_sandhi_eight():
     s = Svg(800, 520, "सन्धि — आठ आकृति-भेद schematic (draft)",
             "Eight name tiles for Sushruta's eight joint shape types; names only, not joint drawings.")
     s.header("सन्धि — आठ आकृति-भेद", "सु. शा. ५/२७ · नाम ही आकृति बताते हैं")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     for i, (name, c) in enumerate(zip(names, cols)):
         col = i % 4
         row = i // 4
@@ -803,7 +803,7 @@ def rs06_snayu_900():
     s = Svg(800, 600, "स्नायु — 900 वितरण schematic (draft)",
             "Sushruta distribution blocks: limbs 600, trunk 230, above neck 70, total 900.")
     s.header("स्नायु-वितरण — 900", "सुश्रुत, सु. शा. ५/२९ (blocks, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     rows = [("शाखा", "600", "150 × 4 limbs", P["teal"], 460), ("कोष्ठ", "230", "कटि 60, पृष्ठ 80, पार्श्व 60, उरस् 30", P["saffron"], 300),
             ("ऊर्ध्वजत्रु", "70", "ग्रीवा 36, मूर्धा 34", P["purple"], 170)]
     y = 165
@@ -823,7 +823,7 @@ def rs07_peshi_500():
     s = Svg(800, 590, "पेशी — 500 / 400 गणना schematic (draft)",
             "Sushruta blocks: limbs 400, trunk 66, above neck 34, total 500; Charaka states 400.")
     s.header("पेशी-सङ्ख्या — 500 बनाम 400", "सुश्रुत 500, चरक 400 (गणना-भेद; blocks, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     rows = [("शाखा", "400", "प्रत्येक शाखा 100", P["teal"], 520), ("कोष्ठ", "66", "trunk", P["saffron"], 210),
             ("ऊर्ध्वजत्रु", "34", "above neck", P["purple"], 150)]
     y = 165
@@ -843,7 +843,7 @@ def rs08_kesha_danta_nakha():
     s = Svg(800, 560, "केश-दन्त-नख — मुख्य लक्षण schematic (draft)",
             "Tiles: pitrja and parthiva nature, vata roughness, pitta early greying, asthisara thick nails and teeth.")
     s.header("केश, दन्त, नख — मुख्य लक्षण", "पितृज, पार्थिव, प्रकृति-सार (tiles, not anatomy)")
-    s.text(760, 58, "DRAFT — faculty check", 15, MUTED, anchor="end")
+    draft_marker(s)
     tiles = [
         ("पितृज", "स्थिर भाव", "सु. शा. ३/३३", P["purple"]),
         ("पार्थिव", "स्थूल, स्थिर, कठिन", "च. शा. ७/१६", P["saffron"]),
@@ -1562,7 +1562,7 @@ def main(only=None):
         fig = fn()
         svg_path = OUT / f"{name}.svg"
         svg_path.write_text(fig.render(), encoding="utf-8")
-        raster_png(svg_path, OUT / f"{name}.png", fig.w, fig.h)
+        raster_png(svg_path, OUT / f"{name}.png", fig.w, fig.total_h)
         print("wrote", name)
     for w in WARN:
         print("WARN", w)

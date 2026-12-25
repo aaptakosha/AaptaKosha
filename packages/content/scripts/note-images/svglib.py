@@ -3,6 +3,7 @@
 Palette matches the note callouts (apps/web/app/globals.css .callout-*,
 apps/mobile/src/components/markdown.tsx CALLOUT).
 """
+import os
 from html import escape
 from pathlib import Path
 
@@ -26,6 +27,17 @@ DOSHA = {"वात": "blue", "पित्त": "red", "कफ": "green"}
 
 _fonts = {}
 WARN = []
+
+# The shipped figures are what students see, so an internal QA label must never reach one:
+# content validate rejects the phrase in a shipped asset. Set NOTE_IMAGES_QA=1 to draw it
+# while a schematic is still with the faculty.
+QA = os.environ.get("NOTE_IMAGES_QA") == "1"
+
+
+def draft_marker(s, x=760, y=58, label="DRAFT — faculty check"):
+    """Draw the faculty-check label on a draft schematic, only in a QA build."""
+    if QA:
+        s.text(x, y, label, 15, MUTED, anchor="end")
 
 
 def text_width(s, size, bold=False):
@@ -159,16 +171,33 @@ class Svg:
             self.text(40, 92, sub, 21, MUTED, maxw=self.dw - 80)
         self.line(40, 110 if sub else 76, self.dw - 40, 110 if sub else 76, c[0], 3)
 
+    @property
+    def footer(self):
+        """Height of the strip reserved under the drawing for the house mark.
+
+        The mark used to be drawn at h-16, which is inside whatever the last card was doing:
+        on a figure whose content runs to the bottom edge it landed on the card's border and
+        was half covered. It now has a band of its own below the content, and the canvas is
+        that much taller. Nothing the drawing code places moves.
+        """
+        return 34 if self.k != 1.0 else 24
+
+    @property
+    def total_h(self):
+        return self.h + self.footer
+
     def render(self, for_raster=False):
         defs = f"<defs>{''.join(self.defs)}</defs>" if self.defs else ""
         body = "".join(p if isinstance(p, str) else self._text_el(*p[1:], for_raster) for p in self.parts)
         if self.k != 1.0:
             body = f'<g transform="translate({self.ox:g},{self.oy:g}) scale({self.k:g})">{body}</g>'
+        hh = self.total_h
+        mark_y = self.h + self.footer - 8
         return (
-            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}" width="{self.w}" height="{self.h}" '
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {hh}" width="{self.w}" height="{hh}" '
             f'font-family="{FONT}" role="img" aria-labelledby="t d">'
             f'<title id="t">{escape(self.title)}</title><desc id="d">{escape(self.desc)}</desc>{defs}'
-            f'<rect width="{self.w}" height="{self.h}" rx="18" fill="{PAPER}" stroke="{LINE}" stroke-width="2"/>'
+            f'<rect width="{self.w}" height="{hh}" rx="18" fill="{PAPER}" stroke="{LINE}" stroke-width="2"/>'
             + body
-            + f'<text x="{self.w-24}" y="{self.h-16}" font-size="{26 if self.k != 1.0 else 15}" fill="#b5ad98" text-anchor="end">AaptaKosha</text></svg>\n'
+            + f'<text x="{self.w-24}" y="{mark_y:g}" font-size="{26 if self.k != 1.0 else 15}" fill="#b5ad98" text-anchor="end">AaptaKosha</text></svg>\n'
         )
