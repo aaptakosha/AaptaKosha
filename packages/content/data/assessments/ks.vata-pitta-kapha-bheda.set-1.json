@@ -140,15 +140,15 @@
         },
         {
           "option_id": "b",
-          "text_hi": "आलोचक"
+          "text_hi": "आलोचक — रूप का ग्रहण"
         },
         {
           "option_id": "c",
-          "text_hi": "साधक"
+          "text_hi": "साधक — बुद्धि और मन"
         },
         {
           "option_id": "d",
-          "text_hi": "पाचक"
+          "text_hi": "पाचक — अन्न का पाक"
         }
       ],
       "correct_option_ids": [
@@ -436,7 +436,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "A power, a function (पाक, दहन)"
+          "text_hi": "एक शक्ति, एक कार्य — पाक और दहन"
         },
         {
           "option_id": "b",
@@ -448,7 +448,7 @@
         },
         {
           "option_id": "d",
-          "text_hi": "Inferred from digestion, heat"
+          "text_hi": "पाचन और उष्णता से अनुमेय"
         }
       ],
       "correct_option_ids": [
@@ -611,36 +611,6 @@
       "points": 1
     },
     {
-      "question_id": "ks.vata-pitta-kapha-bheda.set-1.q21",
-      "prompt_hi": "विस्र / पूति (fleshy / foul smell) — च. क्या है?",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "—"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "✔ both"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "✔"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "Ulceration, excess hunger, irritability, anger"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "explanation_hi": "विस्र / पूति (fleshy / foul smell) का च.: — (note section 7).",
-      "refs": [
-        "note.kriya-sharir.03-vata-pitta-kapha-bheda"
-      ],
-      "points": 1
-    },
-    {
       "question_id": "ks.vata-pitta-kapha-bheda.set-1.q22",
       "prompt_hi": "सस्नेह — When increased क्या है?",
       "options": [
@@ -796,7 +766,7 @@
       "options": [
         {
           "option_id": "a",
-          "text_hi": "नाभि (special seat) — पक्वामाशयमध्य (main seat)"
+          "text_hi": "नाभि (special seat) — पक्वामाशयमध्य (main seat), दोनों सही"
         },
         {
           "option_id": "b",
