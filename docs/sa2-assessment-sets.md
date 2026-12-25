@@ -47,8 +47,20 @@ Each set follows the existing SA2 sets and the newer editorial sets
 | 4 | y2-sa2-5 | Cha.Su.17 | `sa2.su17-kiyantahshirasiya-adhyaya.set-1` | 11 |
 | 5 | y2-sa2-6 | Cha.Su.18 | `sa2.su18-trishothiya-adhyaya.set-1` | 10 |
 | 6 | y2-sa2-7 | Cha.Su.19 | `sa2.su19-ashtodariya-adhyaya.set-1` | 10 |
+| 7 | y2-sa2-8 | Cha.Su.20 | `sa2.su20-maharoga-adhyaya.set-1` | 10 |
+| 8 | y2-sa2-9 | Cha.Su.21 | `sa2.su21-ashtauninditiya-adhyaya.set-1` | 10 |
+| 9 | y2-sa2-11 | Cha.Su.23 | `sa2.su23-santarpaniya-adhyaya.set-1` | 10 |
+| 10 | y2-sa2-12 | Cha.Su.24 | `sa2.su24-vidhishonitiya-adhyaya.set-1` | 10 |
+| 11 | y2-sa2-13 | Cha.Su.25 | `sa2.su25-yajjahpurushiya-adhyaya.set-1` | 10 |
+| 12 | y2-sa2-14 | Cha.Su.26 | `sa2.su26-atreyabhadrakapyiya-adhyaya.set-1` | 10 |
+| 13 | y2-sa2-15 | Cha.Su.27 | `sa2.su27-annapanavidhi-adhyaya.set-1` | 10 |
+| 14 | y2-sa2-16 | Cha.Su.28 | `sa2.su28-vividhashitapitiya-adhyaya.set-1` | 10 |
+| 15 | y2-sa2-17 | Cha.Su.29 | `sa2.su29-dashapranayataniya-adhyaya.set-1` | 10 |
+| 16 | y2-sa2-18 | Cha.Su.30 | `sa2.su30-arthedashamahamuliya-adhyaya.set-1` | 10 |
 
-Running count: **6 of 48 topics closed**, 42 remaining.
+Running count: **16 of 48 topics closed**, 32 remaining. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
+which already carried `sa2.charaka-sutra.set-2`) now each have a topic set; the Charaka Nidana,
+Vimana, Sharirasthana and Indriyasthana topics are next.
 
 ## Registration
 
