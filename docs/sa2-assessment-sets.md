@@ -73,8 +73,9 @@ Each set follows the existing SA2 sets and the newer editorial sets
 | 30 | y2-sa2-34 | Cha.Vi.08 | `sa2.vi08-rogabhishagjitiya.set-1` | 12 |
 | 31 | y2-sa2-36 | Cha.Sha.02 | `sa2.sha02-atulyagotriya.set-1` | 12 |
 | 32 | y2-sa2-37 | Cha.Sha.03 | `sa2.sha03-khuddika-garbhavakranti.set-1` | 11 |
+| 33 | y2-sa2-38 | Cha.Sha.04 | `sa2.sha04-mahati-garbhavakranti.set-1` | 11 |
 
-Running count: **32 of 48 topics closed**, 16 remaining. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
+Running count: **33 of 48 topics closed**, 15 remaining. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
 which already carried `sa2.charaka-sutra.set-2`) and Cha.Ni.02 to Cha.Ni.06 now each have a topic
 set; the rest of the Charaka Nidana block (Ni.07, Ni.08) and then Vimana, Sharirasthana and
 Indriyasthana are next.
