@@ -1,345 +1,794 @@
 {
- "schema_version": 1,
- "content_id": "pv.karma-vijnaneeyam.set-1",
- "kind": "assessment",
- "title_hi": "पदार्थ विज्ञानम् — अध्याय 5 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
- "subject_id": "AyUG-PV",
- "chapter_ref": "note.padartha-vijnanam.05-karma-vijnaneeyam",
- "mode": "chapter_revision",
- "status": "draft",
- "curriculum_refs": [
-  "AyUG-PV"
- ],
- "questions": [
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q01",
-   "prompt_hi": "तर्कसंग्रह ५ defines कर्म as",
-   "options": [
+  "schema_version": 1,
+  "content_id": "pv.karma-vijnaneeyam.set-1",
+  "kind": "assessment",
+  "title_hi": "पदार्थ विज्ञान — Karma Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 5; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-PV",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "questions": [
     {
-     "option_id": "a",
-     "text_hi": "Any activity of speech, mind and body, since कर्म is what a person initiates"
+      "question_id": "pv.karma-vijnaneeyam.set-1.q01",
+      "prompt_hi": "In the Vaisheshika framework, कर्म is one of the:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Padartha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Dravya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Guna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rasa"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Padartha",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "b",
-     "text_hi": "A quality of द्रव्य, since it rests in a substance and does not act"
+      "question_id": "pv.karma-vijnaneeyam.set-1.q02",
+      "prompt_hi": "In Vaisheshika, Karma resides in",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Guna"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Samanya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Dravya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Vishesha"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Dravya",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "c",
-     "text_hi": "Motion, in five directions and no more, since every movement resolves into one of them"
+      "question_id": "pv.karma-vijnaneeyam.set-1.q03",
+      "prompt_hi": "The immediate result associated with Karma is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Rasa"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Samyoga and Vibhaga"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Gandha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Buddhi"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Samyoga and Vibhaga",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "d",
-     "text_hi": "The result of an action, since कर्म names what an action leaves behind"
+      "question_id": "pv.karma-vijnaneeyam.set-1.q04",
+      "prompt_hi": "Upward movement is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Avaksepana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Gamana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Prasarana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Utksepana"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Utksepana",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q05",
+      "prompt_hi": "Downward movement is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Avaksepana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Utksepana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Akunchana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Gamana"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Avaksepana",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q06",
+      "prompt_hi": "Contraction/flexion is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Prasarana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Gamana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Akunchana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Utksepana"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Akunchana",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q07",
+      "prompt_hi": "Extension is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Avaksepana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Prasarana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Akunchana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Utksepana"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Prasarana",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q08",
+      "prompt_hi": "General locomotion is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Akunchana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Utksepana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Vibhaga"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Gamana"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Gamana",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q09",
+      "prompt_hi": "Which is NOT one of the five Vaisheshika Karmas?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Vamana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Utksepana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Prasarana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Gamana"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Vamana",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q10",
+      "prompt_hi": "Ayurvedic Karma is often used to describe",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Only upward movement"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Only fate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Function/action/effect"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Only conjunction"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Function/action/effect",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q11",
+      "prompt_hi": "Quality/property — Karma क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Padartha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Action/activity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Example: movement"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Produces conjunction/disjunction"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Quality/property का Karma: Action/activity (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q12",
+      "prompt_hi": "Central meaning — Darshana/Vaisheshika क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Padartha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Central"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Indirect"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Activity/movement"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Central meaning का Darshana/Vaisheshika: Activity/movement (note §9).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q13",
+      "prompt_hi": "Inward — Prasarana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Outward"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Increases extension"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Resides in Dravya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Example: movement"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Inward का Prasarana: Outward (note §14).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q14",
+      "prompt_hi": "Avaksepana — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Upward movement"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Action/activity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Downward movement"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Lowering arm"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Avaksepana का Meaning: Downward movement (note §16).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q15",
+      "prompt_hi": "Rasa — Broad functional role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Reproductive and generative function"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Nourishment and fluid transport"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Life-supporting circulation and vitality"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Covering and structural support"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Rasa का Broad functional role: Nourishment and fluid transport (note §25).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q16",
+      "prompt_hi": "Promote digestion — Karma direction क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Resides in Dravya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Langhana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Anulomana/Rechana where appropriate"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Deepana/Pachana"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Promote digestion का Karma direction: Deepana/Pachana (note §30).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q17",
+      "prompt_hi": "Samyoga — Useful contemporary analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "contact/coming together"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "upward displacement/velocity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "extension/expansion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "downward displacement"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Samyoga का Useful contemporary analogy: contact/coming together (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q18",
+      "prompt_hi": "Gamana means only walking — Correct understanding क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "They are Ayurvedic therapeutic procedures"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Classical Karma is transient"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "It is general locomotion/movement"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "It includes upward movement generally"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Gamana means only walking का Correct understanding: It is general locomotion/movement (note §36).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q19",
+      "prompt_hi": "Resides in Dravya — Karma क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Padartha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Resides in Dravya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Example: movement"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Central"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Resides in Dravya का Karma: Resides in Dravya (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q20",
+      "prompt_hi": "Example — Darshana/Vaisheshika क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Aushadha Karma"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Activity/movement"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Padartha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Utksepana"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Example का Darshana/Vaisheshika: Utksepana (note §9).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q21",
+      "prompt_hi": "Contraction/flexion — Prasarana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Extension/expansion"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Increases extension"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Outward"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Action/activity"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Contraction/flexion का Prasarana: Extension/expansion (note §14).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q22",
+      "prompt_hi": "Gamana — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Walking"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Downward movement"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "General locomotion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Extension/expansion"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Gamana का Meaning: General locomotion (note §16).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q23",
+      "prompt_hi": "Mamsa — Broad functional role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Reproductive and generative function"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Covering and structural support"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Nourishment and fluid transport"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Lubrication and energy/storage-related function"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Mamsa का Broad functional role: Covering and structural support (note §25).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §6: Karma as a Padartha)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Does not itself produce conjunction/disjunction as Karma — Produces conjunction/disjunction"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Example: Guru, Snigdha — Example: movement"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Quality/property — Action/activity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Resides in Dravya — Produces conjunction/disjunction"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Resides in Dravya का Karma: Resides in Dravya है, Produces conjunction/disjunction नहीं (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q25",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §9: Karma Lakshana — Darshana versus Charaka/Ayurveda)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Conjunction/disjunction — Indirect"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Therapeutic application — Indirect"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Relation to Dravya — Resides in Dravya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Main philosophical role — Padartha"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Conjunction/disjunction का Darshana/Vaisheshika: Central है, Indirect नहीं (note §9).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karma-vijnaneeyam.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §16: Five Karmas — master table)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Avaksepana — Downward movement"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Utksepana — Upward movement"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Gamana — Downward movement"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Akunchana — Contraction/flexion"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Gamana का Meaning: General locomotion है, Downward movement नहीं (note §16).",
+      "refs": [
+        "note.padartha-vijnanam.05-karma-vijnaneeyam"
+      ],
+      "points": 1
     }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "उत्क्षेपण, अपक्षेपण, आकुञ्चन, प्रसरण and गमन exhaust the list because the list is of directions of movement, not of actions."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q02",
-   "prompt_hi": "Which is not one of the five वैशेषिक कर्म?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "गमन"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "उत्क्षेपण"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "आकुञ्चन"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "वमन"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "वमन is a therapeutic procedure, not a direction of motion; the five are the closed list of तर्कसंग्रह ५."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q03",
-   "prompt_hi": "अपक्षेपण is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Expansion, the outward direction, as in stretching out a limb"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Throwing or casting downward"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Throwing upward, the direction away from the earth"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Contraction, the inward direction, as in bending a limb"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The pair उत्क्षेपण and अपक्षेपण are the vertical directions, away from the earth and toward it, and some texts write the second as अवक्षेपण."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q04",
-   "prompt_hi": "आकुञ्चन and प्रसरण are",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Contraction and expansion"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Upward and downward movement"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Conjunction and disjunction"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Motion and rest"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The inward and outward pair, which with the vertical pair and गमन makes five directions."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q05",
-   "prompt_hi": "च. सू. ११/३९ defines कर्म as",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "वाङ्मनःशरीरप्रवृत्तिः, the activity of speech, mind and body"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "The five directions of motion, as the वैशेषिक list gives them"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The disturbance of the दोष, since wrong action provokes them"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The result of an action, since what a deed leaves behind is its कर्म"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "And the definition is an undertaking rather than a displacement, which is what lets conduct become a cause of disease."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q06",
-   "prompt_hi": "The decisive difference between the दर्शन and Ayurvedic senses of कर्म is that",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The दर्शन includes speech but not mind, since speech is audible and mind is not, so only speech counts"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "The दर्शन stops at the body, while Ayurveda counts what is said and thought as कर्म too"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The दर्शन counts five and Ayurveda four, since Ayurveda leaves out गमन as a kind of कर्म"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Ayurveda denies motion altogether, and counts only conduct, leaving motion to the दर्शन"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Which is why Ayurveda can treat conduct as a हेतु and the दर्शन cannot."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q07",
-   "prompt_hi": "The three modes of कर्म in च. सू. ११/४० are",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "उत्क्षेपण, आकुञ्चन and गमन, the directions of movement"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "वाक्, मनस् and शरीर, the three channels"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "अतियोग, अयोग and मिथ्यायोग, that is, too much, too little and wrong"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "सुख, दुःख and मोह, the three that disturb the mind"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Too much, too little and wrong, the same three modes that govern इन्द्रियार्थ and काल."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q08",
-   "prompt_hi": "Three channels crossed with three modes give",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Three, since the modes collapse into the channels"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Six kinds of कर्म"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Twelve, one for each month"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Nine, which the texts work out rather than name"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The crossing is what the chapter calls the threefold विकल्प, and a worked example is given for each channel."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q09",
-   "prompt_hi": "प्रज्ञापराध, on च. सू. ११/४१, is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "A दोष provoked by food taken in the wrong measure"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "A fourth kind of कर्म, added to the three already counted"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "A ritual fault, since the offence is against the teaching"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The name for all nine kinds when they are wrong, and not a fourth kind added to them"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The definition is exhaustive rather than additional, which is why the chapter insists it is not a fourth category."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q10",
-   "prompt_hi": "The order of events in प्रज्ञापराध is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "बुद्धि fails, the wrong कर्म follows, then the दोष are provoked"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "The wrong कर्म provokes बुद्धि, which provokes the दोष"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "दोष are provoked, then बुद्धि fails, then the wrong कर्म follows"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "All three happen at once and cannot be ordered"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The offence is in the choosing, which is why conduct can be corrected before the दोष settle."
-  },
-  {
-   "question_id": "pv.karma-vijnaneeyam.set-1.q11",
-   "prompt_hi": "च. सू. ११/५५ shows that the word कर्म also covers",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Only surgical work, since the surgeon's act is the most visible form of कर्म"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Only the पञ्चकर्म, the five procedures of purification that every physician performs"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "चिकित्सा itself, through अन्तःपरिमार्जन, बहिःपरिमार्जन and शस्त्रप्रणिधान"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Only the patient's conduct, since कर्म is what the patient did wrong in the first place"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.05-karma-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The same word serves for what the patient did wrong and for what the physician does to put it right."
-  }
- ]
+  ]
 }

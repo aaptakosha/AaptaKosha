@@ -2,9 +2,8 @@
   "schema_version": 1,
   "content_id": "pv.anumana-pariksha-pramana.set-1",
   "kind": "assessment",
-  "title_hi": "पदार्थ विज्ञानम् — अध्याय 13 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+  "title_hi": "पदार्थ विज्ञान — Anumana Pariksha / Pramana परीक्षा सेट 1 (Paper II इकाई 4; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-PV",
-  "chapter_ref": "note.padartha-vijnanam.13-anumana-pariksha-pramana",
   "mode": "chapter_revision",
   "status": "draft",
   "curriculum_refs": [
@@ -13,393 +12,843 @@
   "questions": [
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q01",
-      "prompt_hi": "अनुमान is",
+      "prompt_hi": "The fact to be established is called",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the knowledge that results from the act"
+          "text_hi": "Hetu"
         },
         {
           "option_id": "b",
-          "text_hi": "the rule of co-occurrence between हेतु and साध्य"
+          "text_hi": "Paksha"
         },
         {
           "option_id": "c",
-          "text_hi": "the subject about which the conclusion is drawn"
+          "text_hi": "Drishtanta"
         },
         {
           "option_id": "d",
-          "text_hi": "the instrument that produces अनुमिति"
+          "text_hi": "Sadhya"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "Sadhya",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "अनुमितिकरणमनुमानम्"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q02",
-      "prompt_hi": "परामर्श is",
+      "prompt_hi": "The subject in which Sadhya is to be established is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the act of seeing the rule as applying to this case"
+          "text_hi": "Paksha"
         },
         {
           "option_id": "b",
-          "text_hi": "the sign, taken as present in the subject and as a reason"
+          "text_hi": "Hetu"
         },
         {
           "option_id": "c",
-          "text_hi": "the rule of co-occurrence itself"
+          "text_hi": "Vyapti"
         },
         {
           "option_id": "d",
-          "text_hi": "the conclusion that follows from the two"
+          "text_hi": "Tarka"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Paksha",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "Without it there are two true statements and no conclusion"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q03",
-      "prompt_hi": "पक्ष is the subject in which the साध्य is",
+      "prompt_hi": "The reason/sign is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "established"
+          "text_hi": "Sadhya"
         },
         {
           "option_id": "b",
-          "text_hi": "doubtful"
+          "text_hi": "Paksha"
         },
         {
           "option_id": "c",
-          "text_hi": "refuted"
+          "text_hi": "Hetu"
         },
         {
           "option_id": "d",
-          "text_hi": "absent"
+          "text_hi": "Anumiti"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
+      "explanation_hi": "Hetu",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "सन्दिग्धसाध्यवान् पक्षः"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q04",
-      "prompt_hi": "विपक्ष is the subject in which the साध्य is",
+      "prompt_hi": "Invariable relation is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "known to be present"
+          "text_hi": "Tarka"
         },
         {
           "option_id": "b",
-          "text_hi": "irrelevant"
+          "text_hi": "Vyapti"
         },
         {
           "option_id": "c",
-          "text_hi": "known to be absent"
+          "text_hi": "Drishtanta"
         },
         {
           "option_id": "d",
-          "text_hi": "doubtful"
+          "text_hi": "Pratyaksha"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
+      "explanation_hi": "Vyapti",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "The place where the rule is tested for exceptions"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q05",
-      "prompt_hi": "An उपाधि is",
+      "prompt_hi": "Resulting inferential knowledge is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "a second हेतु offered in support of the first reason"
+          "text_hi": "Sadhya"
         },
         {
           "option_id": "b",
-          "text_hi": "a type of दृष्टान्त used to confirm the rule"
+          "text_hi": "Hetu"
         },
         {
           "option_id": "c",
-          "text_hi": "a false conclusion already refuted by प्रत्यक्ष"
+          "text_hi": "Paksha"
         },
         {
           "option_id": "d",
-          "text_hi": "a hidden condition that counterfeits व्याप्ति"
+          "text_hi": "Anumiti"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "Anumiti",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "Remove the उपाधि and the rule fails"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q06",
-      "prompt_hi": "The five लक्षण of हेतु do not include",
+      "prompt_hi": "Which is commonly included in Charaka's classification?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आकाङ्क्षा"
+          "text_hi": "Purvavat"
         },
         {
           "option_id": "b",
-          "text_hi": "पक्षधर्मता"
+          "text_hi": "Samyoga"
         },
         {
           "option_id": "c",
-          "text_hi": "अबाधितत्व"
+          "text_hi": "Samavaya"
         },
         {
           "option_id": "d",
-          "text_hi": "विपक्षव्यावृत्ति"
+          "text_hi": "Upamana"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Purvavat",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "आकाङ्क्षा belongs to वाक्य, not to हेतु"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q07",
-      "prompt_hi": "सव्यभिचार is a हेतु that",
+      "prompt_hi": "Positive concomitance is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "is unestablished in the subject of the argument"
+          "text_hi": "Vyatireka"
         },
         {
           "option_id": "b",
-          "text_hi": "is absent from the पक्ष and from the सपक्ष"
+          "text_hi": "Badhita"
         },
         {
           "option_id": "c",
-          "text_hi": "occurs where the साध्य is absent"
+          "text_hi": "Anvaya"
         },
         {
           "option_id": "d",
-          "text_hi": "proves the opposite of what is claimed"
+          "text_hi": "Asiddha"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Anvaya",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "Deviation: it wanders beyond the साध्य"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q08",
-      "prompt_hi": "सत्प्रतिपक्ष is a हेतु",
+      "prompt_hi": "An invalid apparent reason is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "refuted by another प्रमाण before the argument is made"
+          "text_hi": "Vyapti"
         },
         {
           "option_id": "b",
-          "text_hi": "matched by an equally good reason for the contrary"
+          "text_hi": "Hetvabhasa"
         },
         {
           "option_id": "c",
-          "text_hi": "too narrow to apply beyond a single case"
+          "text_hi": "Sadhya"
         },
         {
           "option_id": "d",
-          "text_hi": "absent from the subject and from its contrary"
+          "text_hi": "Drishtanta"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "Hetvabhasa",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "Two reasons balance and the case is undecided"
+      "points": 1
     },
     {
       "question_id": "pv.anumana-pariksha-pramana.set-1.q09",
-      "prompt_hi": "तर्क produces",
+      "prompt_hi": "A Hetu that is not established is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "doubt about the conclusion, which it then removes"
+          "text_hi": "Viruddha"
         },
         {
           "option_id": "b",
-          "text_hi": "direct perception of the object under discussion"
+          "text_hi": "Savyabhichara"
         },
         {
           "option_id": "c",
-          "text_hi": "no knowledge, but removes a false व्याप्ति"
+          "text_hi": "Badhita"
         },
         {
           "option_id": "d",
-          "text_hi": "valid knowledge of what it sets out to prove"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "It is अयथार्थ and it keeps the other instruments honest"
-    },
-    {
-      "question_id": "pv.anumana-pariksha-pramana.set-1.q10",
-      "prompt_hi": "Charaka's त्रिविध अनुमान is counted by",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the number of अवयव"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the kind of हेतु"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "relation"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "time"
+          "text_hi": "Asiddha"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "Asiddha",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "प्रत्यक्षपूर्व, त्रिकाल and त्रिविध run on the three times"
+      "points": 1
     },
     {
-      "question_id": "pv.anumana-pariksha-pramana.set-1.q11",
-      "prompt_hi": "प्रत्यक्षपूर्व means every inference",
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q10",
+      "prompt_hi": "Reasoning used to test consistency is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "is preceded by perception"
+          "text_hi": "Tarka"
         },
         {
           "option_id": "b",
-          "text_hi": "produces perception in the listener"
+          "text_hi": "Sadhya"
         },
         {
           "option_id": "c",
-          "text_hi": "is about the present moment only"
+          "text_hi": "Paksha"
         },
         {
           "option_id": "d",
-          "text_hi": "needs a sentence to be stated in"
+          "text_hi": "Pratyaksha"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Tarka",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "व्याप्ति is built from cases once observed"
+      "points": 1
     },
     {
-      "question_id": "pv.anumana-pariksha-pramana.set-1.q12",
-      "prompt_hi": "A fallacy is repaired by",
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q11",
+      "prompt_hi": "Viruddha — Basic problem क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "insisting on the conclusion"
+          "text_hi": "Inference is contradicted by stronger knowledge"
         },
         {
           "option_id": "b",
-          "text_hi": "changing the reason"
+          "text_hi": "Establishes a conclusion through Hetu and Vyapti"
         },
         {
           "option_id": "c",
-          "text_hi": "adding a second reason"
+          "text_hi": "Hetu supports the opposite conclusion"
         },
         {
           "option_id": "d",
-          "text_hi": "quoting a text"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "The conclusion was never the part in doubt"
-    },
-    {
-      "question_id": "pv.anumana-pariksha-pramana.set-1.q13",
-      "prompt_hi": "स्वार्थ अनुमान needs",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "three अवयव"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "all five अवयव"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "none of the five"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "a sentence and a listener"
+          "text_hi": "Counter-reason defeats the inference"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Viruddha का Basic problem: Hetu supports the opposite conclusion (note §40).",
       "refs": [
         "note.padartha-vijnanam.13-anumana-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "The members are for परार्थ, the demonstration to another"
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q12",
+      "prompt_hi": "Helps remove doubt — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Functions as Pramana in accepted frameworks"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Formal inferential process"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Establishes a conclusion through Hetu and Vyapti"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Helps remove doubt का Anumana: Functions as Pramana in accepted frameworks (note §42).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q13",
+      "prompt_hi": "Satpratipaksha — Basic problem क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Establishes a conclusion through Hetu and Vyapti"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Hetu is not established"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Counter-reason defeats the inference"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Satpratipaksha का Basic problem: Counter-reason defeats the inference (note §40).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q14",
+      "prompt_hi": "Aids reasoning and testing — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Produces inferential knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Establishes a conclusion through Hetu and Vyapti"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Formal inferential process"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Functions as Pramana in accepted frameworks"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Aids reasoning and testing का Anumana: Produces inferential knowledge (note §42).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q15",
+      "prompt_hi": "Asiddha — Basic problem क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Inference is contradicted by stronger knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Hetu supports the opposite conclusion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Hetu is not established"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Counter-reason defeats the inference"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Asiddha का Basic problem: Hetu is not established (note §40).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q16",
+      "prompt_hi": "Often supportive — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Produces inferential knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Formal inferential process"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Hetu supports the opposite conclusion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Counter-reason defeats the inference"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Often supportive का Anumana: Formal inferential process (note §42).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q17",
+      "prompt_hi": "Badhita — Basic problem क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Hetu supports the opposite conclusion"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Produces inferential knowledge"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Inference is contradicted by stronger knowledge"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Badhita का Basic problem: Inference is contradicted by stronger knowledge (note §40).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q18",
+      "prompt_hi": "Examines consequences/consistency — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Establishes a conclusion through Hetu and Vyapti"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Hetu supports the opposite conclusion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Functions as Pramana in accepted frameworks"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Examines consequences/consistency का Anumana: Establishes a conclusion through Hetu and Vyapti (note §42).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q19",
+      "prompt_hi": "Savyabhichara — Basic problem क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Inference is contradicted by stronger knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Hetu is not established"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Produces inferential knowledge"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Savyabhichara का Basic problem: Irregular/inconclusive Hetu (note §40).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q20",
+      "prompt_hi": "Anumana (अनुमान) का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "a reason contradicted by stronger knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "inferential cognition"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "the cognition of the Hetu as qualified by its presence in the Paksha and its pervasion by the Sadhya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "inference from an observed effect to a previously operative cause"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Anumana (अनुमान) — inferential cognition (note §4).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q21",
+      "prompt_hi": "“There का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "an irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "a Hetu that actually establishes the opposite or contradicts the intended Sadhya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "pervaded by fire.”"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "fire on the hill.”"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "“There — fire on the hill.” (note §4).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q22",
+      "prompt_hi": "Tarka का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "reasoning used to test the plausibility/consistency of a proposition by considering its consequences"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "a reason for further inference, not automatic proof of causation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "a Hetu that actually establishes the opposite or contradicts the intended Sadhya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "negative concomitance"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Tarka — reasoning used to test the plausibility/consistency of a proposition by considering its consequences (note §41).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q23",
+      "prompt_hi": "Anumana का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "to be proved"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "negative concomitance"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "disciplined inference, not guesswork"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "a reason for further inference, not automatic proof of causation"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Anumana — disciplined inference, not guesswork (note §49).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q24",
+      "prompt_hi": "Hetvabhasa का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "inference from an observed cause to an effect expected to follow"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "a fallacious or apparent Hetu — something that appears to be a valid reason but fails to establish the conclusion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "the inferential knowledge produced through the inferential process"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "the reason/sign on the basis of which the Sadhya is inferred"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Hetvabhasa — a fallacious or apparent Hetu — something that appears to be a valid reason but fails to establish the conclusion (note §33).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q25",
+      "prompt_hi": "Anumiti का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "a Hetu that actually establishes the opposite or contradicts the intended Sadhya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "guessing"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "transparent about its evidence and its uncertainty"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "the inferential knowledge produced through the inferential process"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Anumiti — the inferential knowledge produced through the inferential process (note §15).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q26",
+      "prompt_hi": "“This hill has smoke, and smoke का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "pervaded by fire.”"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "fire on the hill.”"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "a property of the Paksha (hill)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "the invariable/pervasive relation between Hetu and Sadhya required for reliable inference"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "“This hill has smoke, and smoke — pervaded by fire.” (note §14).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q27",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §40: Hetvabhasa — master table)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Satpratipaksha — Counter-reason defeats the inference"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Savyabhichara — Irregular/inconclusive Hetu"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Badhita — Counter-reason defeats the inference"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Asiddha — Hetu is not established"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Badhita का Basic problem: Inference is contradicted by stronger knowledge है, Counter-reason defeats the inference नहीं (note §40).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.anumana-pariksha-pramana.set-1.q28",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §42: Tarka versus Anumana)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Helps remove doubt — Functions as Pramana in accepted frameworks"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Aids reasoning and testing — Functions as Pramana in accepted frameworks"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Examines consequences/consistency — Establishes a conclusion through Hetu and Vyapti"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Often supportive — Formal inferential process"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Aids reasoning and testing का Anumana: Produces inferential knowledge है, Functions as Pramana in accepted frameworks नहीं (note §42).",
+      "refs": [
+        "note.padartha-vijnanam.13-anumana-pariksha-pramana"
+      ],
+      "points": 1
     }
   ]
 }

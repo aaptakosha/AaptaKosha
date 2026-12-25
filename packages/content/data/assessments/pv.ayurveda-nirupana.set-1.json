@@ -1,405 +1,914 @@
 {
- "schema_version": 1,
- "content_id": "pv.ayurveda-nirupana.set-1",
- "kind": "assessment",
- "title_hi": "पदार्थ विज्ञानम् — अध्याय 1 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
- "subject_id": "AyUG-PV",
- "chapter_ref": "note.padartha-vijnanam.01-ayurveda-nirupana",
- "mode": "chapter_revision",
- "status": "draft",
- "curriculum_refs": [
-  "AyUG-PV"
- ],
- "questions": [
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q01",
-   "prompt_hi": "च. सू. १/४२ defines आयु as a संयोग. Which four does it join?",
-   "options": [
+  "schema_version": 1,
+  "content_id": "pv.ayurveda-nirupana.set-1",
+  "kind": "assessment",
+  "title_hi": "पदार्थ विज्ञान — Ayurveda Nirupana परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-PV",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "questions": [
     {
-     "option_id": "a",
-     "text_hi": "शरीर, इन्द्रिय, सत्त्व and आत्मा"
+      "question_id": "pv.ayurveda-nirupana.set-1.q01",
+      "prompt_hi": "Sharira — Broad meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Mind/psychological faculty"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Shabda"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Self"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Sharira का Broad meaning: Body (note §4).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
     },
     {
-     "option_id": "b",
-     "text_hi": "द्रव्य, गुण, कर्म and समवाय, the six पदार्थ less सामान्य and विशेष"
+      "question_id": "pv.ayurveda-nirupana.set-1.q02",
+      "prompt_hi": "Chakshu — Principal object क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Rasa"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Shabda"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Gandha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rupa"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Chakshu का Principal object: Rupa (note §5).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
     },
     {
-     "option_id": "c",
-     "text_hi": "वात, पित्त, कफ and रस, the three दोष together with the rasa that carries them"
+      "question_id": "pv.ayurveda-nirupana.set-1.q03",
+      "prompt_hi": "Jivita — Meaning / emphasis क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "That which is living"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Continuously proceeding"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "That which sustains"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Jivita का Meaning / emphasis: That which is living (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
     },
     {
-     "option_id": "d",
-     "text_hi": "हेतु, लिङ्ग, औषध and आयु, the instruments of treatment with the life they serve"
+      "question_id": "pv.ayurveda-nirupana.set-1.q04",
+      "prompt_hi": "Wholesomeness — Question क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Is physiological equilibrium maintained?"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Are the determinants beneficial or harmful?"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Is the life comfortable or distressing?"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Wholesomeness का Question: Are the determinants beneficial or harmful? (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q05",
+      "prompt_hi": "Ahara — Central question क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "What produces disease?"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "What supports life and health?"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "How is disease recognized?"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "What patterns of activity are appropriate?"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Ahara का Central question: What supports life and health? (note §12).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q06",
+      "prompt_hi": "Pratitantra — Learning focus क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Principle specific to a particular system"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Thematic foundation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Working premise"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "System-specific doctrine"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Pratitantra का Learning focus: System-specific doctrine (note §14).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q07",
+      "prompt_hi": "Manas is irrelevant to health — Correct understanding क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Mental/psychological factors are integral to Ayurvedic understanding"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Siddhanta denotes an established doctrinal/principial position"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "In Padartha Vijnanam it has a broader philosophical and epistemological meaning"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Manas is irrelevant to health का Correct understanding: Mental/psychological factors are integral to Ayurvedic understanding (note §18).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q08",
+      "prompt_hi": "Sarvatantra — Remember क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sensory faculties"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Self/conscious principle"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Broadly accepted doctrine"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Mind/psychological dimension"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Sarvatantra का Remember: Broadly accepted doctrine (note §19).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q09",
+      "prompt_hi": "Sattva/Manas — Broad meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sense faculties"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Mind/psychological faculty"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Self"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Body"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Sattva/Manas का Broad meaning: Mind/psychological faculty (note §4).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q10",
+      "prompt_hi": "Tvak — Principal object क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Rasa"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sense faculties"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Shabda"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sparsha"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Tvak का Principal object: Sparsha (note §5).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q11",
+      "prompt_hi": "Nityaga — Meaning / emphasis क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Continuously proceeding"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "That which is living"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Continuation / continuity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sense faculties"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Nityaga का Meaning / emphasis: Continuously proceeding (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q12",
+      "prompt_hi": "Health — Question क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Are the determinants beneficial or harmful?"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Is the life comfortable or distressing?"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Is physiological equilibrium maintained?"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Body"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Health का Question: Is physiological equilibrium maintained? (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q13",
+      "prompt_hi": "Nidana — Central question क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "How is disease recognized?"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "What produces disease?"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "What supports life and health?"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "How is disease managed?"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Nidana का Central question: What produces disease? (note §12).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q14",
+      "prompt_hi": "Sarvatantra — Learning focus क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Thematic foundation"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Working premise"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "System-specific doctrine"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "General accepted doctrine"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Sarvatantra का Learning focus: General accepted doctrine (note §14).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q15",
+      "prompt_hi": "Ayu means only lifespan — Correct understanding क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Ayu encompasses the integrated living individual"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Prevention and preservation of health are equally fundamental"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Mental/psychological factors are integral to Ayurvedic understanding"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Siddhanta denotes an established doctrinal/principial position"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Ayu means only lifespan का Correct understanding: Ayu encompasses the integrated living individual (note §18).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q16",
+      "prompt_hi": "Siddhanta — Remember क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sensory faculties"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Self/conscious principle"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Established principle"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Mind/psychological dimension"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Siddhanta का Remember: Established principle (note §19).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q17",
+      "prompt_hi": "Atma — Broad meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Shabda"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Self"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sense faculties"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Conscious principle associated with the living person"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Atma का Broad meaning: Self (note §4).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q18",
+      "prompt_hi": "Shrotra — Principal object क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sparsha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Rasa"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Shabda"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Shrotra का Principal object: Shabda (note §5).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q19",
+      "prompt_hi": "Anubandha — Meaning / emphasis क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Continuation / continuity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "That which sustains"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Continuously proceeding"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "That which is living"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Anubandha का Meaning / emphasis: Continuation / continuity (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q20",
+      "prompt_hi": "Duration — Question क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Is physiological equilibrium maintained?"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "How long does life continue?"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sense faculties"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Duration का Question: How long does life continue? (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q21",
+      "prompt_hi": "Vihara — Central question क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "What produces disease?"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "What patterns of activity are appropriate?"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "How is disease managed?"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "How is disease recognized?"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Vihara का Central question: What patterns of activity are appropriate? (note §12).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q22",
+      "prompt_hi": "Adhikarana — Learning focus क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Working premise"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "System-specific doctrine"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Physical substrate and site of physiological processes"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Thematic foundation"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Adhikarana का Learning focus: Thematic foundation (note §14).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q23",
+      "prompt_hi": "Siddhanta means any opinion — Correct understanding क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Siddhanta denotes an established doctrinal/principial position"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Mental/psychological factors are integral to Ayurvedic understanding"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Body"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ayurveda is a comprehensive knowledge system concerning life and health"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Siddhanta means any opinion का Correct understanding: Siddhanta denotes an established doctrinal/principial position (note §18).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §4: Meaning of Ayu)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sattva/Manas — Mind/psychological faculty"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Indriya — Sense faculties"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sharira — Mind/psychological faculty"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Atma — Self"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Sharira का Broad meaning: Body है, Mind/psychological faculty नहीं (note §4).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q25",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §5: Components of Ayu in detail)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Rasana — Rasa"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Tvak — Rasa"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ghrana — Gandha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Chakshu — Rupa"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Tvak का Principal object: Sparsha है, Rasa नहीं (note §5).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §6: Important synonyms and conceptual expressions for Ayu)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Dhari — That which sustains"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Nityaga — Continuously proceeding"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ayu — Life"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Jivita — That which sustains"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Jivita का Meaning / emphasis: That which is living है, That which sustains नहीं (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q27",
+      "prompt_hi": "Ayu is primarily described as the integrated relationship of:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Dosha, Dhatu and Mala"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sharira, Indriya, Sattva and Atma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Rasa, Rakta and Mamsa"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Agni, Ama and Srotas"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Correct answer: B — Sharira, Indriya, Sattva and Atma.",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q28",
+      "prompt_hi": "The first fundamental aim of Ayurveda is:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Only treatment of disease"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Preservation of health"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Preparation of medicines"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Surgical intervention"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Correct answer: B — Preservation of health.",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q29",
+      "prompt_hi": "The principle concerned with an established doctrinal position is:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Pramana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Siddhanta"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Upamana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sannikarsha"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Correct answer: B — Siddhanta.",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.ayurveda-nirupana.set-1.q30",
+      "prompt_hi": "Which is NOT one of the commonly taught four types of Siddhanta?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sarvatantra"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Pratitantra"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Adhikarana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Pratyaksha"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Correct answer: D — Pratyaksha.",
+      "refs": [
+        "note.padartha-vijnanam.01-ayurveda-nirupana"
+      ],
+      "points": 1
     }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "The sutra is शरीरेन्द्रियसत्त्वात्मसंयोगो धारि जीवितम्, and the definition turns on the joining rather than on any member."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q02",
-   "prompt_hi": "Why does च. सू. १/४२ add the synonyms नित्यग and अनुबन्ध instead of giving a second definition?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "To fill out the metre of the verse, since the definition reads as complete without them"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "To rule out a life that is momentary: continuity is part of the लक्षण"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "To name the two kinds of आयु, सुख and दुःख, which the same chapter defines separately"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "To distinguish हितायु from अहितायु, since those two differ in conduct and not in comfort"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "Both words say going on, so a conjunction that does not continue is not आयु however brief or long."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q03",
-   "prompt_hi": "In the आयु definition, सत्त्व stands for",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The three गुण of सांख्य"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "मनस्"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Truthfulness of conduct"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "प्राण"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "सत्त्व in this compound is मनस्, the third strand beside शरीर and इन्द्रिय, which is why मनोविकार counts as a disorder of आयु."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q04",
-   "prompt_hi": "Which word in च. सू. १/४२ carries the claim that the joining must hold, so that a body whose senses and mind have come apart is not आयु?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "संयोग"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "धारि"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "जीवितम्"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "पर्याय"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "धारि is what sustains, so the conjunction must still be held together and not merely have existed."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q05",
-   "prompt_hi": "च. सू. १/४१ defines आयुर्वेद by its subject matter. Which pair heads the list?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "हित and अहित, the pair the sutra opens with and the rest of the list follows from"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "सुख and दुःख"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "द्रव्य and गुण"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "हेतु and लिङ्ग"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "The sutra opens हिताहितं सुखं दुःखमायुः, so benefit and harm come first and the rest of the list follows from them."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q06",
-   "prompt_hi": "Which of these is not among the things च. सू. १/४१ says आयुर्वेद states?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "हित and अहित, the pair that opens the sutra and fixes its subject matter"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "आयु and its मान, the measure by which the length of a life is stated"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "सुख and दुःख, the pair that runs beside हित and अहित in the same line"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The eight अङ्ग of the science, which the sutra nowhere lists among its subjects"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "The sutra names what benefits and harms, pleasure and pain, आयु and its measure; the eight अङ्ग are the science's limbs, not items in its definition."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q07",
-   "prompt_hi": "सु. सू. १/१५ supplies for the word आयुर्वेद",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "A निरुक्ति, आयु plus वेद, and not a definition"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "A definition of आयु itself, drawn from the sutra that comes before it"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The प्रयोजन of the science, stated as the two acts a physician performs"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The four kinds of सिद्धान्त, which the same author sets out elsewhere"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "The sutra works the word, आयुः वेदयतीति आयुर्वेदः, so it tells you what the name says and leaves the definition to च. सू. १/४१."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q08",
-   "prompt_hi": "सु. सू. १/१४ states the प्रयोजन of आयुर्वेद as",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "One act, the protection of the healthy, with the treatment of the sick left to the physician"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Two acts, the relief of the diseased and the protection of the healthy, stated as one aim in two halves"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Three acts, including the training of physicians and the testing of drugs before use"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Four acts, one for each component of आयु, since each of them has to be protected"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "व्याध्युपसृष्टानां व्याधिपरिमोक्षः and स्वस्थस्य रक्षणं are given as a pair, and the pair is the whole of the aim."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q09",
-   "prompt_hi": "च. वि. ८/३७ makes a conclusion a सिद्धान्त only when it has passed three tests. Which three?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "परीक्षा, हेतु and स्थापना"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "श्रवण, मनन and निदिध्यासन"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "प्रत्यक्ष, अनुमान and आप्तोपदेश"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "उत्पत्ति, स्थिति and लय"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "The sutra says परीक्षकैः बहुविधं परीक्ष्य हेतुभिश्च साधयित्वा स्थाप्यते, so examination, proof and establishment are all required."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q10",
-   "prompt_hi": "Which is not one of the four सिद्धान्त named in च. वि. ८/३७?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "सर्वतन्त्र"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "प्रतितन्त्र"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "अधिकरण"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "प्रत्यक्ष"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "प्रत्यक्ष is a प्रमाण, not a सिद्धान्त; the four are सर्वतन्त्र, प्रतितन्त्र, अधिकरण and अभ्युपगम."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q11",
-   "prompt_hi": "The examples given for सर्वतन्त्र सिद्धान्त in च. वि. ८/३७ are",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "There are causes, there are diseases, there are means of cure"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "There are six रस here and eight elsewhere"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "There are five इन्द्रिय here and six elsewhere"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "All disorders arise from the दोष here and only from the भूत elsewhere"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "The three examples are what no treatise denies, which is the test of the kind; the other three options are the प्रतितन्त्र examples."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q12",
-   "prompt_hi": "अभ्युपगम सिद्धान्त is a conclusion that is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Accepted in every treatise, so that no school could deny it without contradicting itself"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Accepted in one treatise and denied in another, where the traditions genuinely differ"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Assumed provisionally so that discussion can proceed, and dropped as soon as the argument ends"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Proved by प्रत्यक्ष alone, so that nothing beyond the senses has to be accepted"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "It is taken up by agreement for the sake of the argument, and it is why a statement offered without हेतु can be used in debate but not written down as settled."
-  },
-  {
-   "question_id": "pv.ayurveda-nirupana.set-1.q13",
-   "prompt_hi": "सुखायु and दुःखायु are divided from हितायु and अहितायु by",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The length of life, since a longer life is taken to be the more comfortable one"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Whether the life is comfortable or afflicted, against whether the conduct is wholesome"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Whether the person is a householder or a renunciate, since the two carry different duties and different exposures to hardship"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The season of birth, since the constitution is fixed at conception and shows through the life"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.01-ayurveda-nirupana"
-   ],
-   "points": 1,
-   "explanation_hi": "च. सू. ३०/२४ describes सुखायु by freedom from bodily and mental disease and by the enjoyment it allows, while हित and अहित judge the conduct itself."
-  }
- ]
+  ]
 }

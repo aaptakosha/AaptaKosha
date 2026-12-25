@@ -1,315 +1,794 @@
 {
- "schema_version": 1,
- "content_id": "pv.vishesha-vijnaneeyam.set-1",
- "kind": "assessment",
- "title_hi": "पदार्थ विज्ञानम् — अध्याय 7 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
- "subject_id": "AyUG-PV",
- "chapter_ref": "note.padartha-vijnanam.07-vishesha-vijnaneeyam",
- "mode": "chapter_revision",
- "status": "draft",
- "curriculum_refs": [
-  "AyUG-PV"
- ],
- "questions": [
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q01",
-   "prompt_hi": "In the दर्शनों, विशेष is",
-   "options": [
+  "schema_version": 1,
+  "content_id": "pv.vishesha-vijnaneeyam.set-1",
+  "kind": "assessment",
+  "title_hi": "पदार्थ विज्ञान — Vishesha Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 7; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-PV",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "questions": [
     {
-     "option_id": "a",
-     "text_hi": "A synonym for उपाधि, the mark by which a class is recognised"
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q01",
+      "prompt_hi": "विशेष is a technical principle used to account for:",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Commonness"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Inherence"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Substance"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Particularity/differentiation"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Particularity/differentiation",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "b",
-     "text_hi": "The cause of increase, since particularity draws like things together"
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q02",
+      "prompt_hi": "The complementary concept to Vishesha is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Samanya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Dravya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Guna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Karma"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Samanya",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "c",
-     "text_hi": "The individuator of eternal substances, and it is अनन्त"
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q03",
+      "prompt_hi": "In Ayurvedic therapeutic reasoning, Vishesha is mainly associated with",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Samavaya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Kshaya/Hrasa"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Production of Dravya"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Kshaya/Hrasa",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "d",
-     "text_hi": "Any difference between two things, since particularity separates them"
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q04",
+      "prompt_hi": "Which is a valid use of Vishesha?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Treat every disease with an arbitrary opposite"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Select a clinically appropriate differentiating intervention"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ignore Agni"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ignore dose"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Select a clinically appropriate differentiating intervention",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q05",
+      "prompt_hi": "Which statement is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Vishesha means every ordinary difference."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Vishesha is identical to Samavaya."
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Vishesha can never cause harm."
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Philosophical and therapeutic meanings must be distinguished."
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Philosophical and therapeutic meanings must be distinguished.",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q06",
+      "prompt_hi": "Vishesha — Functional tendency क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Kshaya/Hrasa"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Difference/dissimilarity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Particularity"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Vishesha का Functional tendency: Kshaya/Hrasa (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q07",
+      "prompt_hi": "Sheeta — Appropriate contrasting quality क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Tikshna, where clinically appropriate"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Chala, where clinically appropriate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ushna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Laghu"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Sheeta का Appropriate contrasting quality: Ushna (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q08",
+      "prompt_hi": "Typical application — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Brimhana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Generality"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Commonness/similarity"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Typical application का Samanya: Brimhana (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q09",
+      "prompt_hi": "Samanya — Functional tendency क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Similarity/commonness"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Decrease"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Difference/dissimilarity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Vriddhi"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Samanya का Functional tendency: Vriddhi (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q10",
+      "prompt_hi": "Mridu — Appropriate contrasting quality क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Khara, where appropriate"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Chala, where clinically appropriate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Laghu"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ushna"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Mridu का Appropriate contrasting quality: Khara, where appropriate (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q11",
+      "prompt_hi": "Basic idea — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Increase"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Commonness/similarity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Nourishment/increase"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Basic idea का Samanya: Commonness/similarity (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q12",
+      "prompt_hi": "Vishesha — Main relationship क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Kshaya/Hrasa"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Dissimilarity/differentiation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ushna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Chala, where clinically appropriate"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Vishesha का Main relationship: Dissimilarity/differentiation (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q13",
+      "prompt_hi": "Snigdha — Appropriate contrasting quality क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Ushna"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Khara, where appropriate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Chala, where clinically appropriate"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ruksha"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Snigdha का Appropriate contrasting quality: Ruksha (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q14",
+      "prompt_hi": "Clinical use — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Nourishment/increase"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Similar Guna/Dravya/Karma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Increase"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Vriddhi"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Clinical use का Samanya: Nourishment/increase (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q15",
+      "prompt_hi": "Samanya — Main relationship क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Laghu"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ruksha"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Similarity/commonness"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ushna"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Samanya का Main relationship: Similarity/commonness (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q16",
+      "prompt_hi": "Sthira — Appropriate contrasting quality क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Laghu"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Chala, where clinically appropriate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ruksha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Tikshna, where clinically appropriate"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Sthira का Appropriate contrasting quality: Chala, where clinically appropriate (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q17",
+      "prompt_hi": "Risk if misused — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Generality"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Brimhana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Nourishment/increase"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Aggravation/excess"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Risk if misused का Samanya: Aggravation/excess (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q18",
+      "prompt_hi": "Manda — Appropriate contrasting quality क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Tikshna, where clinically appropriate"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ushna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Chala, where clinically appropriate"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Similarity/commonness"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Manda का Appropriate contrasting quality: Tikshna, where clinically appropriate (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q19",
+      "prompt_hi": "Main association — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Brimhana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Increase"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Nourishment/increase"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Main association का Samanya: Vriddhi (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q20",
+      "prompt_hi": "Guru — Appropriate contrasting quality क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Similarity/commonness"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Laghu"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Khara, where appropriate"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Tikshna, where clinically appropriate"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Guru का Appropriate contrasting quality: Laghu (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q21",
+      "prompt_hi": "Ayurvedic direction — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Vriddhi"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Similar Guna/Dravya/Karma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Commonness/similarity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Increase"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Ayurvedic direction का Samanya: Increase (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q22",
+      "prompt_hi": "Examples — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Similar Guna/Dravya/Karma"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Increase"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Brimhana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Commonness/similarity"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Examples का Samanya: Similar Guna/Dravya/Karma (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q23",
+      "prompt_hi": "Philosophical role — Samanya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Nourishment/increase"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Similar Guna/Dravya/Karma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Generality"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Vriddhi"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Philosophical role का Samanya: Generality (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q24",
+      "prompt_hi": "Typical application — Vishesha क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Particularity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Langhana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Pacification/reduction"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Opposing Guna/Dravya/Karma"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Typical application का Vishesha: Langhana (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q25",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §11: Vishesha and Guna)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Snigdha — Ruksha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sthira — Chala, where clinically appropriate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sheeta — Ushna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Mridu — Ruksha"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Mridu का Appropriate contrasting quality: Khara, where appropriate है, Ruksha नहीं (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.vishesha-vijnaneeyam.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §22: Vishesha and Samanya: comparative table)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Typical application — Aggravation/excess"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Risk if misused — Aggravation/excess"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ayurvedic direction — Increase"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Basic idea — Commonness/similarity"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Typical application का Samanya: Brimhana है, Aggravation/excess नहीं (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
+      ],
+      "points": 1
     }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "तर्कसंग्रह ७ uses the word for what makes an eternal substance this one, so translating it as difference is already a mistranslation."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q02",
-   "prompt_hi": "विशेष is called अनन्त because",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "It cannot be described, since the particular escapes every general word we have"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "It applies to everything equally, so no single instance can be picked out by it"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "It lasts forever in one substance, since an eternal substance never changes its identity"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Each eternal substance has its own individuator, so they are without number"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The individuators are as many as the eternal substances they individuate, which is why the word cannot mean a general property of difference."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q03",
-   "prompt_hi": "In आयुर्वेद, विशेष is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "A synonym for सामान्य, since both words name what things share and differ only in direction"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Dissimilarity, पृथक्त्वकृत्, the reverse of shared purpose and the cause of decrease"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "A kind of प्रमाण, since it is by difference alone that a particular thing is known at all"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The individuator of eternal substances, which is the sense the दर्शन gives the word in its own list"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "च. सू. १/४५ makes it ह्रासकर, and the Ayurvedic sense is about effect where the दार्शनिक sense is about individuation."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q04",
-   "prompt_hi": "विशेष is what makes a prescription individual because it",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Selects the drug against the गुण that has risen, in the measure this patient can carry"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Replaces the need for examination, since the drug is chosen by the rule alone once the class is known"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Reduces the dose automatically, since a smaller measure suits every constitution equally well"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Applies to classes rather than persons, since a class is what can be treated with confidence"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The drug is chosen by the contrary quality and the measure is set by the patient, which is the whole clinical use of the category."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q05",
-   "prompt_hi": "The grounds of difference the chapter works with are",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "प्रकृति, देश, काल and मात्रा, the four grounds on which a difference that matters is located"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "द्रव्य, गुण and कर्म, the three objects of difference"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "वात, पित्त and कफ, the three दोष"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "प्रत्यक्ष, अनुमान and आगम, the three प्रमाण"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Constitution, place, season and dose are where a difference that matters clinically is actually located."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q06",
-   "prompt_hi": "Ayurveda classifies विशेष by its object into",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "भाव and अभाव, the two kinds of पदार्थ"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "द्रव्य, गुण and कर्म, the three objects on which a difference can fall"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "जाति and उपाधि, the two kinds of universal"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "पर and अपर, the two kinds by scope"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The same three the पदार्थ list runs through, so a difference can be one of substance, of quality or of action."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q07",
-   "prompt_hi": "The बौद्ध place the particular at the centre of their account and call it",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "उपाधि, the mark that stands in for a class"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "समवाय, the relation of inherence"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "स्वलक्षण, the mark peculiar to one thing alone, which the बौद्ध take as the only real"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "जाति, the universal the वैशेषिक accept"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "For them the particular alone is real and the universal is a construction, which is the sharpest contrast with the वैशेषिक account."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q08",
-   "prompt_hi": "विशेष fails in practice when",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The dose is too small, so the difference the rule names is never actually applied"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "The drug is not fresh, so its गुण have faded since the day it was gathered"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The season is ignored entirely, so a drug suited to another ऋतु altogether is used"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "A class is treated instead of a person, since the average is not the patient"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The category is meant to individualise, so using it to sort patients into types and stopping there inverts its purpose."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q09",
-   "prompt_hi": "सामान्य and विशेष are related as",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Shared purpose and its reverse, so one increases and the other decreases"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Two names for the same thing, since both describe what a thing shares"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Cause and effect, since likeness produces and difference destroys what is produced"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Instruments of knowledge, since both are listed among the प्रमाण of the schools"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The pair is one mechanism read in two directions, which is why neither can be taught without the other."
-  },
-  {
-   "question_id": "pv.vishesha-vijnaneeyam.set-1.q10",
-   "prompt_hi": "A finding that holds across a hundred patients is applied unchanged to the hundred and first. Which category has been misused?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "समवाय, because the relation was assumed"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "विशेष, because the individual difference was not sought"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "अभाव, because the absence was not checked"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "सामान्य, because the shared property was read as a shared effect"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.07-vishesha-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The shared property is real, but the individual प्रकृति, देश, काल and मात्रा decide the measure, and that is the work of विशेष."
-  }
- ]
+  ]
 }

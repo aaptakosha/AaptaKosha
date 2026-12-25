@@ -1,375 +1,854 @@
 {
- "schema_version": 1,
- "content_id": "pv.guna-vijnaneeyam.set-1",
- "kind": "assessment",
- "title_hi": "पदार्थ विज्ञानम् — अध्याय 4 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
- "subject_id": "AyUG-PV",
- "chapter_ref": "note.padartha-vijnanam.04-guna-vijnaneeyam",
- "mode": "chapter_revision",
- "status": "draft",
- "curriculum_refs": [
-  "AyUG-PV"
- ],
- "questions": [
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q01",
-   "prompt_hi": "च. सू. १/५१ defines गुण by contrast with द्रव्य. Which description is the sutra's?",
-   "options": [
+  "schema_version": 1,
+  "content_id": "pv.guna-vijnaneeyam.set-1",
+  "kind": "assessment",
+  "title_hi": "पदार्थ विज्ञान — Guna Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 4; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-PV",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "questions": [
     {
-     "option_id": "a",
-     "text_hi": "That which moves and causes conjunction, since a quality is known by what it does"
+      "question_id": "pv.guna-vijnaneeyam.set-1.q01",
+      "prompt_hi": "The Vaisheshika system traditionally recognizes how many गुण?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "10"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "20"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "24"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "41"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "24",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "b",
-     "text_hi": "That which is seen and measured, since a quality is what the senses report"
+      "question_id": "pv.guna-vijnaneeyam.set-1.q02",
+      "prompt_hi": "How many Gunas are included in the NCISM Ayurvedic 41-Guna framework?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "24"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "41"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "30"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "36"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "41",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "c",
-     "text_hi": "That which is made of the five भूत, since every quality is material"
+      "question_id": "pv.guna-vijnaneeyam.set-1.q03",
+      "prompt_hi": "Which is an Sartha Guna?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Guru"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Yukti"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Abhyasa"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rasa"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Rasa",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "d",
-     "text_hi": "The आश्रित, resting in द्रव्य and itself निश्चेष्ट"
+      "question_id": "pv.guna-vijnaneeyam.set-1.q04",
+      "prompt_hi": "Which is the opposite of Guru?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Laghu"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Tikshna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ushna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sara"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Laghu",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q05",
+      "prompt_hi": "Which pair is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Shita–Ruksha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sara–Sukshma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Guru–Laghu"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Manda–Snigdha"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Guru–Laghu",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q06",
+      "prompt_hi": "Which is a Paradi Guna?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Gandha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Yukti"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Snigdha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rupa"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Yukti",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q07",
+      "prompt_hi": "Which is an Adhyatma Guna?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Parimana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Samyoga"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Rasa"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Buddhi"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Buddhi",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q08",
+      "prompt_hi": "The total 41 is obtained as",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "5 + 20 + 10 + 6"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "5 + 24 + 6"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "10 + 20 + 11"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "24 + 17"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "5 + 20 + 10 + 6",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q09",
+      "prompt_hi": "Samskara is classified under",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sartha Guna"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Gurvadi Guna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Paradi Guna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Adhyatma Guna"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Paradi Guna",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q10",
+      "prompt_hi": "Gunapradhanyata refers primarily to",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Number of Dravyas"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Predominance/importance of a Guna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Number of Doshas"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Enumeration of Rasas"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Predominance/importance of a Guna",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q11",
+      "prompt_hi": "Helps explain tendency and effect — Karma क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Action performed by Dravya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Example: movement/action"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "24"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Describes activity/process"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Helps explain tendency and effect का Karma: Describes activity/process (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q12",
+      "prompt_hi": "Vaisheshika — Orientation क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Philosophical/categorical"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Psychological/self-related qualities"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "24"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Sensory objects"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Vaisheshika का Orientation: Philosophical/categorical (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q13",
+      "prompt_hi": "Sparsha — Indriya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Touch"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Action/activity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Tvagindriya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rasanendriya"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Sparsha का Indriya: Tvagindriya (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q14",
+      "prompt_hi": "Manda — Opposite क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Guru"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Tikshna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Laghu"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Shita"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Manda का Opposite: Tikshna (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q15",
+      "prompt_hi": "Buddhi — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Pleasure"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Desire"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Aversion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Cognition/intellect"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Buddhi का Meaning: Cognition/intellect (note §12).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q16",
+      "prompt_hi": "Kapha — Opposing therapeutic direction क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Laghu, Ruksha, Ushna, Tikshna, Sara"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Shita, Manda, etc. according to context"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Snigdha, Guru, Ushna, Sthira"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ayurvedic, therapeutic and experiential"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Kapha का Opposing therapeutic direction: Laghu, Ruksha, Ushna, Tikshna, Sara (note §15).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q17",
+      "prompt_hi": "Abhyanga — Qualitative reasoning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Ruksha/drying direction"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ushna/warming direction"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Snigdha/unctuous direction"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Action performed by Dravya"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Abhyanga का Qualitative reasoning: Snigdha/unctuous direction (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q18",
+      "prompt_hi": "Guru/Laghu — Helpful contemporary analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "fluidity/viscosity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "density, composition, digestive load"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "combination"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "measurement/dose"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Guru/Laghu का Helpful contemporary analogy: density, composition, digestive load (note §24).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q19",
+      "prompt_hi": "Number emphasized — Ayurvedic NCISM framework क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Strong"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sartha, Gurvadi, Paradi, Adhyatma"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Explicitly taught"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "41"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Number emphasized का Ayurvedic NCISM framework: 41 (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q20",
+      "prompt_hi": "One Guna alone determines treatment — Correct understanding क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Clinical effect depends on the integrated profile and context"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Guna is quality; Karma is action"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "NCISM teaches the 41-Guna framework"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Guna is a technical category of property"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "One Guna alone determines treatment का Correct understanding: Clinical effect depends on the integrated profile and context (note §29).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q21",
+      "prompt_hi": "1 — Sensory faculty क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Shabda"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Skin"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ear"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Philosophical/categorical"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "1 का Sensory faculty: Ear (note §33).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q22",
+      "prompt_hi": "1 — Pair क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Manda–Tikshna"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Guru–Laghu"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sandra–Drava"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Shita–Ushna"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "1 का Pair: Guru–Laghu (note §33).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q23",
+      "prompt_hi": "Resides in Dravya — Karma क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "5"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Action/activity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Describes activity/process"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Action performed by Dravya"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Resides in Dravya का Karma: Action performed by Dravya (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q24",
+      "prompt_hi": "Sartha/Indriyartha — Orientation क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Sensory objects"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "5"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Opposed qualitative pairs"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Philosophical/categorical"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Sartha/Indriyartha का Orientation: Sensory objects (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q25",
+      "prompt_hi": "Rasa — Indriya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Action/activity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Tvagindriya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Rasanendriya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Taste"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Rasa का Indriya: Rasanendriya (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §6: Lakshana of Guna)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Resides in Dravya — Action performed by Dravya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Quality/property — Action performed by Dravya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Example: Guru, Snigdha — Example: movement/action"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Helps explain tendency and effect — Describes activity/process"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Quality/property का Karma: Action/activity है, Action performed by Dravya नहीं (note §6).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q27",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §7: Classification and enumeration according to different Darshanas)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Paradi — 10"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Gurvadi — 20"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Vaisheshika — 24"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Adhyatma — 10"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Adhyatma का Important enumeration: 6 है, 10 नहीं (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.guna-vijnaneeyam.set-1.q28",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §8: Sartha Guna / Indriyartha Guna)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Gandha — Tvagindriya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sparsha — Tvagindriya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Rasa — Rasanendriya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Rupa — Chakshurindriya"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Gandha का Indriya: Ghranendriya है, Tvagindriya नहीं (note §8).",
+      "refs": [
+        "note.padartha-vijnanam.04-guna-vijnaneeyam"
+      ],
+      "points": 1
     }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "समवायी तु निश्चेष्टः कारणं गुणः: a quality inheres in its substance and does not act, which is why only the substance acts."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q02",
-   "prompt_hi": "How many गुण does Charaka count, and in how many groups?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Six, matching the पदार्थ"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Twenty, in two groups"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Forty-one, in four groups"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Twenty-four, in two groups"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "च. सू. १/४९ gives the count and the four boundaries together, and the syllabus itself names the 41."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q03",
-   "prompt_hi": "The four groups of the 41 are",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "सार्थ 5, गुर्वादि 20, अध्यात्मिक 6, परादि 10 (total 41)"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "सार्थ 6, गुर्वादि 20, अध्यात्मिक 10, परादि 5 (total 41)"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "सार्थ 10, गुर्वादि 20, अध्यात्मिक 6, परादि 5"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "सार्थ 5, गुर्वादि 10, अध्यात्मिक 6, परादि 20"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Five plus twenty plus six plus ten gives 41, and each group answers a different clinical question."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q04",
-   "prompt_hi": "The five सार्थ गुण are",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "पर, अपर, युक्ति, संख्या, संयोग"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "शब्द, स्पर्श, रूप, रस, गन्ध, the five objects of the senses"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "गुरु, लघु, शीत, उष्ण, स्निग्ध"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "बुद्धि, इच्छा, द्वेष, सुख, दुःख"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "सार्थ means with their object, so these five are the objects of the five senses, the only gunas a patient reports directly."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q05",
-   "prompt_hi": "बुद्धि, इच्छा, द्वेष, सुख, दुःख and प्रयत्न together form",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The परादि group, the ten that therapy cannot do without"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "The गुर्वादि group"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The सार्थ group"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The अध्यात्मिक group"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The verse calls them बुद्धिः प्रयत्नान्ताः, and they are kept because मनोविकार and सत्त्वावजय turn on them."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q06",
-   "prompt_hi": "Why does Charaka insist on the ten परादि गुण?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Because they are the objects of the senses, and every drug is known through them"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Because they are the oldest part of the list, and the tradition preserves their order"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Because therapy cannot proceed correctly without them, as च. सू. २६/३५ says"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Because they replace the twenty गुर्वादि in every prescription that names a measure"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Number, measure, conjunction, separation, practice and the rest are what a prescription is actually built out of."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q07",
-   "prompt_hi": "Which of these belongs to the परादि group?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "संस्कार, the refinement a substance undergoes"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "गुरु, the heaviness that nourishes"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "रस, the taste the tongue reports"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "बुद्धि, the faculty that decides"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "संस्कार is one of the ten; रस is सार्थ, गुरु is गुर्वादि and बुद्धि is अध्यात्मिक."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q08",
-   "prompt_hi": "The वैशेषिक system enumerates twenty-four गुण. How does the chapter relate that to Charaka's 41?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Charaka's 41 is older, and the 24 a later abbreviation made for teaching"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Charaka's 41 is the वैशेषिक set expanded for clinical use"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The two counts contradict each other, and only one of them can be Charaka's"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "They count different things, so neither count can be compared with the other"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The गुरु-आदि twenty and the परादि ten are added and the आत्म-gunas kept, so the 41 is a working set rather than a rival list."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q09",
-   "prompt_hi": "The commonest confusion in the chapter is between",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "द्रव्य and कर्म, since a substance and its action are easily taken for one thing"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "सार्थ and गुर्वादि, since both groups name qualities a physician prescribes by"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Charaka and Sushruta, since the two authors count the gunas differently"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "गुण as quality and गुण as the three constituents of प्रकृति in सांख्य"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "सांख्य's three गुण are constitutive and active, Charaka's are resting and motionless, and a note that merges them is wrong at the root."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q10",
-   "prompt_hi": "गुणप्राधान्यता explains why",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The gunas are the same in every substance, so only the dose and the season can differ"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Some drugs carry no gunas at all, and act by द्रव्य-प्रभाव alone with no quality to name"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "The same द्रव्य becomes medicine or poison according to which गुण predominates"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "A drug acts only through its taste, since taste is the guna a patient can report"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The substance is the same and the predominance decides the action, which is the ground of both prescription and of drug interaction."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q11",
-   "prompt_hi": "च. सू. २६/१३ says a dravya acts in three ways. Which three?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "By taste, by potency and by post-digestion effect"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "By द्रव्य-प्रभाव, by गुण-प्रभाव, or by both"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "By वात, पित्त and कफ"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "By प्रत्यक्ष, अनुमान and आप्तोपदेश"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Which is why गुण is not the only determinant and why a whole-drug action can be predicted from neither of its gunas alone."
-  },
-  {
-   "question_id": "pv.guna-vijnaneeyam.set-1.q12",
-   "prompt_hi": "Which pair belongs to the twenty गुर्वादि gunas?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "शीत and उष्ण, the opposed pair a physician works with in every prescription"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "संख्या and परिमाण"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "शब्द and रूप"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "बुद्धि and इच्छा"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.04-guna-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The twenty are the opposed pairs a physician prescribes by, while संख्या and परिमाण are परादि and शब्द and रूप are सार्थ."
-  }
- ]
+  ]
 }

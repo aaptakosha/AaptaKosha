@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "content_id": "sn.panchatantra.set-1",
+  "kind": "assessment",
+  "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — पञ्चतन्त्रम् परीक्षा सेट 1 (Paper II इकाई 5; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SN-AI",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-SN-AI"
+  ],
+  "questions": [
+    {
+      "question_id": "sn.panchatantra.set-1.q01",
+      "prompt_hi": "पञ्चतन्त्रम् unit में prescribed section और कहानियों की संख्या क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मित्रसम्प्रदाय — 10 stories"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल 1 कहानी (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "अपरिक्षितकारकम् — 5 prescribed stories"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कोई prescribed कहानी नहीं (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Prescribed section अपरिक्षितकारकम् है, 5 stories सूचीबद्ध हैं। (note §3).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q02",
+      "prompt_hi": "पञ्चतन्त्रम् को syllabus में क्यों शामिल किया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल metre सीखने के लिए (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Narrative prose से practical Sanskrit reading विकसित करने के लिए"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल अलंकार के लिए (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल कोश के लिए (note में वर्णित) (note में वर्णित) (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "यह unit narrative prose से sentence structure, कारक-विभक्ति, verb forms आदि सिखाता है। (note §4).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q03",
+      "prompt_hi": "Story study के Step B में क्या mark करना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल मुख्य पात्र (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल metre (note में वर्णित) (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल पर्याय (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कर्ता, कर्म, क्रिया, important विभक्ति, धातु, उपसर्ग और अव्यय"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Step B: grammar mark करें — कर्ता, कर्म, क्रिया, विभक्ति, धातु, उपसर्ग, अव्यय। (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q04",
+      "prompt_hi": "Step C की mini vocabulary list का क्रम क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Word → form → base word/dhātu → meaning in context"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Meaning → word → metre → form (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Form → translation → word → धातु (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल word और अर्थ (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Step C: word → form → base/dhātu → meaning in context। (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q05",
+      "prompt_hi": "Step D (Translate) में पहले क्या करना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "पहले fluent translation, literal कभी नहीं"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल literal sense (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "पहले literal sense, फिर fluent translation"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल सारांश (note में वर्णित) (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Step D: first literal sense; then fluent translation। (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q06",
+      "prompt_hi": "Step E (Explain) में क्या बताना है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल metre (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Story की sequence और central teaching"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल शब्दार्थ (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल author का नाम (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Step E में sequence और central teaching बताएँ। (note §5).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q07",
+      "prompt_hi": "इस text से जुड़ा examination focus क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल छन्द (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल अलंकार (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल कोश (note में वर्णित) (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Practical grammar/application, विशेषकर वाच्य प्रयोग"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "NCISM guidance इस text को practical grammar/application, वाच्य प्रयोग से जोड़ती है। (note §4).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.panchatantra.set-1.q08",
+      "prompt_hi": "Text integrity rule क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Authorised prescribed edition को source text रखें; modern paraphrase को syllabus text न कहें"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Modern paraphrase ही syllabus text मान लें (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "किसी भी edition से बदलकर लिखें (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल सारांश रखें (note में वर्णित) (note में वर्णित) (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Authorised prescribed edition ही source text रहे — paraphrase को syllabus text न कहें। (note §6).",
+      "refs": [
+        "note.sanskrit.paper-2.part-a.05-panchatantra"
+      ],
+      "points": 1
+    }
+  ]
+}

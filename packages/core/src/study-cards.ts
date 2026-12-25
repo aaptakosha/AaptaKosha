@@ -56,11 +56,12 @@ export function unitSummary(node: CurriculumNode, entry: (id: string) => Registr
   return {
     node,
     topics: countDescendants(node),
+    // Notes badge counts primary notes only; supporting notes are labelled separately on the unit page.
     notes: r.notes.length,
     samhita: r.samhita.length,
     quizzes: r.quizzes.length,
     mcq,
-    live: r.notes.length + r.samhita.length + r.quizzes.length > 0,
+    live: r.notes.length + r.supportingNotes.length + r.samhita.length + r.quizzes.length > 0,
   };
 }
 

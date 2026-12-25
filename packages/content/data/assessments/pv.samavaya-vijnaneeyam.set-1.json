@@ -1,315 +1,794 @@
 {
- "schema_version": 1,
- "content_id": "pv.samavaya-vijnaneeyam.set-1",
- "kind": "assessment",
- "title_hi": "पदार्थ विज्ञानम् — अध्याय 8 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
- "subject_id": "AyUG-PV",
- "chapter_ref": "note.padartha-vijnanam.08-samavaya-vijnaneeyam",
- "mode": "chapter_revision",
- "status": "draft",
- "curriculum_refs": [
-  "AyUG-PV"
- ],
- "questions": [
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q01",
-   "prompt_hi": "तर्कसंग्रह ८ defines समवाय as",
-   "options": [
+  "schema_version": 1,
+  "content_id": "pv.samavaya-vijnaneeyam.set-1",
+  "kind": "assessment",
+  "title_hi": "पदार्थ विज्ञान — Samavaya Vijnaneeyam परीक्षा सेट 1 (Paper I इकाई 8; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-PV",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-PV"
+  ],
+  "questions": [
     {
-     "option_id": "a",
-     "text_hi": "A conjunction that can be broken, as when a drug is taken away from the body"
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q01",
+      "prompt_hi": "Samavaya means",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Similarity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Particularity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Inherence"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Absence"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Inherence",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "b",
-     "text_hi": "The absence of a relation, since what is not joined is not related at all"
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q02",
+      "prompt_hi": "Samavaya is associated with",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yutasiddha only"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ayutasiddha"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Abhava only"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Samyoga only"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Ayutasiddha",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "c",
-     "text_hi": "The inseparable relation that binds quality and action to substance"
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q03",
+      "prompt_hi": "Which is a classical example of Samavaya?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Book on table"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Two chairs side by side"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Student near teacher"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Dravya and Guna"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Dravya and Guna",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
-     "option_id": "d",
-     "text_hi": "A relation between two substances only, since only substances can be related"
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q04",
+      "prompt_hi": "Samavaya is classically considered",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Nitya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Anitya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Random"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Optional"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Nitya",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q05",
+      "prompt_hi": "Samyoga differs from Samavaya because Samyoga is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Inseparable"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Eternal"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Separable conjunction"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "A universal"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Separable conjunction",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q06",
+      "prompt_hi": "Which statement is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Samavaya means physical contact."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Samavaya is a technical philosophical relation."
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Samavaya means ordinary proximity."
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Samavaya and Samanya are identical."
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Samavaya is a technical philosophical relation.",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q07",
+      "prompt_hi": "Can the relation cease while entities remain independently possible? — Samavaya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yes"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Inseparable"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ayutasiddha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Not in the relevant Samavaya relation"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Can the relation cease while entities remain independently possible? का Samavaya: Not in the relevant Samavaya relation (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q08",
+      "prompt_hi": "Book on table — Entities क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Book + table"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Flower + redness"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Chair + chair"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Conjunction"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Book on table का Entities: Book + table (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q09",
+      "prompt_hi": "Nature — Samavaya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Nitya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Not in the relevant Samavaya relation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Inseparable"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ayutasiddha"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Nature का Samavaya: Inseparable (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q10",
+      "prompt_hi": "Two nearby chairs — Entities क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Flower + redness"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Chair + chair"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Proximity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Cloth + threads/parts"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Two nearby chairs का Entities: Chair + chair (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q11",
+      "prompt_hi": "Relation type — Samavaya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Dravya–Guna"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Inherence"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Nitya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ayutasiddha"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Relation type का Samavaya: Ayutasiddha (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q12",
+      "prompt_hi": "Red flower — Entities क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Flower + redness"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Chair + chair"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Yes"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Dravya–Guna"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Red flower का Entities: Flower + redness (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q13",
+      "prompt_hi": "Example — Samavaya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Not in the relevant Samavaya relation"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ayutasiddha"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Dravya–Guna"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Two objects coming into contact"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Example का Samavaya: Dravya–Guna (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q14",
+      "prompt_hi": "Moving ball — Entities क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yes"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ball + motion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Cloth + threads/parts"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Flower + redness"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Moving ball का Entities: Ball + motion (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q15",
+      "prompt_hi": "Classical status — Samavaya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Ayutasiddha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Dravya–Guna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Inseparable"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Nitya"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Classical status का Samavaya: Nitya (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q16",
+      "prompt_hi": "Cloth — Entities क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Cloth + threads/parts"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Flower + redness"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Chair + chair"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ball + motion"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Cloth का Entities: Cloth + threads/parts (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q17",
+      "prompt_hi": "Meaning — Samavaya क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Dravya–Guna"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Nitya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Inherence"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Inseparable"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Meaning का Samavaya: Inherence (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q18",
+      "prompt_hi": "Book on table — Reason क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Proximity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Conjunction"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Whole–part"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Book + table"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Book on table का Reason: Conjunction (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q19",
+      "prompt_hi": "Can the relation cease while entities remain independently possible? — Samyoga क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Anitya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Conjunction/contact"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Separable"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Yes"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Can the relation cease while entities remain independently possible? का Samyoga: Yes (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q20",
+      "prompt_hi": "Two nearby chairs — Reason क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Proximity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Whole–part"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Dravya–Karma"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Chair + chair"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Two nearby chairs का Reason: Proximity (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q21",
+      "prompt_hi": "Nature — Samyoga क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Two objects coming into contact"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Yes"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Separable"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Yutasiddha/separably related entities"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Nature का Samyoga: Separable (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q22",
+      "prompt_hi": "Red flower — Reason क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Conjunction"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Dravya–Guna"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Whole–part"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Flower + redness"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Red flower का Reason: Dravya–Guna (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q23",
+      "prompt_hi": "Relation type — Samyoga क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Anitya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ayutasiddha"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Conjunction/contact"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Yutasiddha/separably related entities"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Relation type का Samyoga: Yutasiddha/separably related entities (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q24",
+      "prompt_hi": "Moving ball — Reason क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Dravya–Karma"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Conjunction"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Whole–part"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ball + motion"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Moving ball का Reason: Dravya–Karma (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q25",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §11: Samavaya versus Samyoga)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Relation type — Ayutasiddha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Meaning — Inherence"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Nature — Ayutasiddha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Example — Dravya–Guna"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Nature का Samavaya: Inseparable है, Ayutasiddha नहीं (note §11).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.samavaya-vijnaneeyam.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §28: Practical classroom exercise)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Book on table — Book + table"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Two nearby chairs — Book + table"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Moving ball — Ball + motion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Cloth — Cloth + threads/parts"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Two nearby chairs का Entities: Chair + chair है, Book + table नहीं (note §28).",
+      "refs": [
+        "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
+      ],
+      "points": 1
     }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "It is what makes a गुण belong to its द्रव्य rather than sit beside it."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q02",
-   "prompt_hi": "The marks of समवाय in the दर्शन are that it is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Many, momentary and divisible, since every relation comes and goes"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Produced by conjunction, since contact is what brings a quality to a thing"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Perceptible by the eye, since a quality is seen in the substance that holds it"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "One, eternal and not a part of what it relates, so it is neither many, nor momentary, nor divisible"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "One relation serves every pair, it does not come and go with the things related, and it is not itself a piece of them."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q03",
-   "prompt_hi": "In आयुर्वेद, समवाय is stated as",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "अप्र्थग्भाव, the guṇa never occurring apart from its dravya"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "The cause of increase, since whatever inheres grows with its substance"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "संयोग, contact between a drug and the body, which is the sense Ayurveda uses"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "A kind of प्रमाण, since the relation is known by inference from its effect"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "च. सू. १/५० gives the Ayurvedic form, and it is the same claim the दर्शन makes in its own vocabulary."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q04",
-   "prompt_hi": "संयोग differs from समवाय in that संयोग is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "A quality of आकाश only, since sound is said to be its distinguishing mark"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "A separable conjunction, so the things joined can come apart, as a drug and a body do when the drug is stopped"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Eternal and inseparable, since the things joined cannot be told apart"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "The same relation under another name, and the texts use the two words alike"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "A drug touching the body is संयोग, while its गुण inhering in it is समवाय, and the two cannot be substituted for each other."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q05",
-   "prompt_hi": "The classical example used for समवाय is",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "द्रव्य and its गुण"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "A pot and the ground it stands on"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Two logs joined together"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Fire and smoke"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The quality cannot be lifted off the substance, which is exactly what the relation is meant to explain."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q06",
-   "prompt_hi": "अयुतसिद्ध, used of the two relata of समवाय, means",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "They are equal in size, since an inseparable pair must match in extent"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "They are both eternal, since nothing that inheres passes away with its substance"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "They are inseparable, neither able to exist apart from the other"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "They are produced together, since neither can arise before the other"
-    }
-   ],
-   "correct_option_ids": [
-    "c"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "Inseparability is the mark, and it is why the relation is not a contact between two independent things."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q07",
-   "prompt_hi": "समवाय explains why a drug's quality",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "Is the same in every preparation, since a quality is fixed by its substance"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "Can be transferred to another drug by mixing, so that the second carries it too"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Can be measured in isolation, since a quality can be weighed or tested on its own"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Cannot be given without the drug, since the quality has no separate existence"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "A prescription therefore names a substance and its qualities together, and a claim about a quality alone is incomplete."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q08",
-   "prompt_hi": "A substitute for a drug must carry the same relation because",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "The relation is what makes the drug costly, since inherence is what a buyer is really paying for in the price"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "What is wanted is the quality inhering in a substance, not the quality as a free-standing item"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "Substitution is forbidden outright in the texts, and no substitute may be given under any circumstance"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "Substitutes are always cheaper, so the relation is exactly what the physician saves by ignoring it"
-    }
-   ],
-   "correct_option_ids": [
-    "b"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The replacement has to hold the quality the same way the original did, which is why substitution is argued on गुण and not on appearance."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q09",
-   "prompt_hi": "समवाय goes wrong in practice when a quality is treated as",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "A subject of examination, since a quality is what the physician tests for"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "A reason for choosing a drug, since the gunas are what a prescription names"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "A mark of the substance, since a quality is how a substance is recognised"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "A thing that can be moved, added or taken away on its own, as though a quality could be carried about in a jar"
-    }
-   ],
-   "correct_option_ids": [
-    "d"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "That is the error the chapter names, and it produces prescriptions that promise a quality while changing nothing."
-  },
-  {
-   "question_id": "pv.samavaya-vijnaneeyam.set-1.q10",
-   "prompt_hi": "समवाय is a पदार्थ but not a द्रव्य. What follows?",
-   "options": [
-    {
-     "option_id": "a",
-     "text_hi": "It is a category of the knowable that carries no qualities of its own and does no action"
-    },
-    {
-     "option_id": "b",
-     "text_hi": "It is the same as अभाव, since a relation is not a thing in its own right and so counts as an absence"
-    },
-    {
-     "option_id": "c",
-     "text_hi": "It is a kind of आकाश, since it is present wherever both of its relata are found together"
-    },
-    {
-     "option_id": "d",
-     "text_hi": "It cannot be discussed at all, since only substances can be named, counted or argued about"
-    }
-   ],
-   "correct_option_ids": [
-    "a"
-   ],
-   "refs": [
-    "note.padartha-vijnanam.08-samavaya-vijnaneeyam"
-   ],
-   "points": 1,
-   "explanation_hi": "The six include relations as well as substances, which is why a category can be real without being a thing that acts."
-  }
- ]
+  ]
 }

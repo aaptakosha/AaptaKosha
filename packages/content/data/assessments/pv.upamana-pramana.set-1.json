@@ -2,9 +2,8 @@
   "schema_version": 1,
   "content_id": "pv.upamana-pramana.set-1",
   "kind": "assessment",
-  "title_hi": "पदार्थ विज्ञानम् — अध्याय 15 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+  "title_hi": "पदार्थ विज्ञान — Upamana Pramana परीक्षा सेट 1 (Paper II इकाई 6; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-PV",
-  "chapter_ref": "note.padartha-vijnanam.15-upamana-pramana",
   "mode": "chapter_revision",
   "status": "draft",
   "curriculum_refs": [
@@ -13,303 +12,723 @@
   "questions": [
     {
       "question_id": "pv.upamana-pramana.set-1.q01",
-      "prompt_hi": "उपमान is the instrument of",
+      "prompt_hi": "Upamana primarily involves",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "शब्द"
+          "text_hi": "Comparison/similarity"
         },
         {
           "option_id": "b",
-          "text_hi": "अनुमिति"
+          "text_hi": "Absence"
         },
         {
           "option_id": "c",
-          "text_hi": "उपमिति"
+          "text_hi": "Destruction"
         },
         {
           "option_id": "d",
-          "text_hi": "प्रत्यक्ष"
+          "text_hi": "Action (note में वर्णित)"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
+      "explanation_hi": "Comparison/similarity",
       "refs": [
         "note.padartha-vijnanam.15-upamana-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "तर्कसंग्रह ३/४७"
+      "points": 1
     },
     {
       "question_id": "pv.upamana-pramana.set-1.q02",
-      "prompt_hi": "उपमिति is knowledge of",
+      "prompt_hi": "The classical example of Upamana involves",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the relation between a name and its bearer"
+          "text_hi": "Smoke and fire"
         },
         {
           "option_id": "b",
-          "text_hi": "the rule of inference that joins sign to cause"
+          "text_hi": "Seed and water only"
         },
         {
           "option_id": "c",
-          "text_hi": "the meaning of a sentence taken as a whole"
+          "text_hi": "Gavaya and cow"
         },
         {
           "option_id": "d",
-          "text_hi": "the nature of the animal, which likeness does not give"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.15-upamana-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "It tells you what a thing is called, not what it is"
-    },
-    {
-      "question_id": "pv.upamana-pramana.set-1.q03",
-      "prompt_hi": "The instrument proper in उपमान is",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the sentence"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the memory of the sentence"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "the name"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सादृश्यज्ञान"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.15-upamana-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "The sentence is the अवान्तरव्यापार"
-    },
-    {
-      "question_id": "pv.upamana-pramana.set-1.q04",
-      "prompt_hi": "The four steps end with",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the sentence heard and remembered"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the name joined to the bearer"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "the likeness perceived in the forest"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "the memory of the sentence at the right moment"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.15-upamana-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "Only the last is the knowledge उपमान produces"
-    },
-    {
-      "question_id": "pv.upamana-pramana.set-1.q05",
-      "prompt_hi": "अतिदेश वाक्य means",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "a definition, stating what a thing is in itself and by nature"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the sentence that tells you what a thing is like"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "a proof text, quoted in support of a rule"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "a refutation of the opposing view of the matter"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.15-upamana-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "'A gavaya is like a cow'"
-    },
-    {
-      "question_id": "pv.upamana-pramana.set-1.q06",
-      "prompt_hi": "Charaka's four omit उपमान because",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "he did not know the न्याय school's list of प्रमाण"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "likeness is unreliable as evidence in medicine"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "it is a modern addition to the classical list"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "Ayurveda fixes names by the शास्त्र, not by likeness"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.15-upamana-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "Ayurveda uses likeness to teach, not to name"
-    },
-    {
-      "question_id": "pv.upamana-pramana.set-1.q07",
-      "prompt_hi": "प्रतिनिधि means",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "a false perception of a thing that is present"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "a simile used in teaching a relation"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "a substitute for a prescribed drug"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "a class of inference drawn from a sign"
+          "text_hi": "Sound and ear"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Gavaya and cow",
       "refs": [
         "note.padartha-vijnanam.15-upamana-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "One of the four words Ayurveda uses for likeness in practice"
+      "points": 1
     },
     {
-      "question_id": "pv.upamana-pramana.set-1.q08",
-      "prompt_hi": "दृष्टान्त in an argument is",
+      "question_id": "pv.upamana-pramana.set-1.q03",
+      "prompt_hi": "The unfamiliar object in the classical example is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "an instance offered to show a rule"
+          "text_hi": "Cow (note में वर्णित)"
         },
         {
           "option_id": "b",
-          "text_hi": "a mere ornament, added for effect in argument"
+          "text_hi": "Gavaya"
         },
         {
           "option_id": "c",
-          "text_hi": "a kind of हेतु, used as a reason in the argument"
+          "text_hi": "Fire"
         },
         {
           "option_id": "d",
-          "text_hi": "the same as उपमान, since both use likeness"
-        }
-      ],
-      "correct_option_ids": [
-        "a"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.15-upamana-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "It supports a rule; it does not name anything"
-    },
-    {
-      "question_id": "pv.upamana-pramana.set-1.q09",
-      "prompt_hi": "Likeness is not व्याप्ति because",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "it is always false when applied to medicine"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "cow-like does not entail gavaya"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "it needs no observation to establish it at all"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "it belongs to प्रत्यक्ष and not to inference"
+          "text_hi": "Smoke"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "Gavaya",
       "refs": [
         "note.padartha-vijnanam.15-upamana-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "A buffalo is cow-like and is not a gavaya"
+      "points": 1
     },
     {
-      "question_id": "pv.upamana-pramana.set-1.q10",
-      "prompt_hi": "A simile carries",
+      "question_id": "pv.upamana-pramana.set-1.q04",
+      "prompt_hi": "The classical Upamana example primarily concerns knowledge of",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "a name"
+          "text_hi": "Karma (note में वर्णित)"
         },
         {
           "option_id": "b",
-          "text_hi": "a fact"
+          "text_hi": "Absence"
         },
         {
           "option_id": "c",
-          "text_hi": "a substance"
+          "text_hi": "Dosha only"
         },
         {
           "option_id": "d",
-          "text_hi": "a relation"
+          "text_hi": "Word-object relation"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "Word-object relation",
       "refs": [
         "note.padartha-vijnanam.15-upamana-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "The त्रिदण्ड says mutual dependence and not that the body has three legs"
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q05",
+      "prompt_hi": "Which statement is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Upamana is a specific epistemological concept."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Every comparison is Upamana. (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Similarity always proves identity."
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Upamana is identical to Anumana."
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Upamana is a specific epistemological concept.",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q06",
+      "prompt_hi": "Upamana can assist Ayurvedic learning by",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Replacing all examination (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Eliminating the need for evidence"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Helping recognition of unfamiliar objects"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Proving every therapeutic claim"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Helping recognition of unfamiliar objects",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q07",
+      "prompt_hi": "Which is an appropriate safety principle?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Similarity proves identical action."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Comparison may aid recognition but should be verified appropriately."
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Similarity should never be used."
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Comparison replaces diagnosis. (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Comparison may aid recognition but should be verified appropriately.",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q08",
+      "prompt_hi": "NCISM specifically includes application of Upamana in",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Only philosophy"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Only anatomy (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Only history"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Therapeutics and research"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Therapeutics and research",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q09",
+      "prompt_hi": "Description of gavaya — Role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Verbal instruction"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Connecting feature"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Familiar known object"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Based on Hetu and Vyapti"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Description of gavaya का Role: Verbal instruction (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q10",
+      "prompt_hi": "Does not reduce to mere guess — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Smoke-fire example"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Central in inferential conclusion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Requires inferential relation"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Connecting feature"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Does not reduce to mere guess का Anumana: Requires inferential relation (note §13).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q11",
+      "prompt_hi": "Encounter with gavaya — Role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Verbal instruction"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Direct recognition"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Familiar known object"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Based on Hetu and Vyapti"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Encounter with gavaya का Role: Direct recognition (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q12",
+      "prompt_hi": "Classical gavaya example — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Familiar known object"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Based on Hetu and Vyapti"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Requires inferential relation"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Smoke-fire example"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Classical gavaya example का Anumana: Smoke-fire example (note §13).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q13",
+      "prompt_hi": "Similarity — Role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Connecting feature"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Familiar known object"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Direct recognition"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Verbal instruction"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Similarity का Role: Connecting feature (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q14",
+      "prompt_hi": "Central in word-object recognition — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Connecting feature (Similarity)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Requires inferential relation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Central in inferential conclusion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Verbal instruction"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Central in word-object recognition का Anumana: Central in inferential conclusion (note §13).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q15",
+      "prompt_hi": "Knowledge of word-object relation — Role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Verbal instruction (Description of gavaya)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Upamana-related cognition"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Based on Hetu and Vyapti"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Familiar known object"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Knowledge of word-object relation का Role: Upamana-related cognition (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q16",
+      "prompt_hi": "Based on comparison/similarity — Anumana क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Verbal instruction (Description of gavaya)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Familiar known object"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Connecting feature"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Based on Hetu and Vyapti"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Based on comparison/similarity का Anumana: Based on Hetu and Vyapti (note §13).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q17",
+      "prompt_hi": "Cow — Role क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Familiar known object"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Connecting feature"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Based on Hetu and Vyapti"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Direct recognition"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Cow का Role: Familiar known object (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q18",
+      "prompt_hi": "Upamana का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "automatically Upamana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "the Pramana associated with knowledge through comparison or similarity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "any comparison"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "important in Upamana"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Upamana — any comparison (note §33).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q19",
+      "prompt_hi": "Similarity का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "automatically Upamana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "an aid to understanding, not an automatic proof of therapeutic equivalence"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "important in Upamana (Similarity)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "only useful in philosophy"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Similarity — an aid to understanding, not an automatic proof of therapeutic equivalence (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q20",
+      "prompt_hi": "Sadrishya (similarity) का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "only useful in philosophy"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "automatically Upamana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "an aid to understanding, not an automatic proof of therapeutic equivalence"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "important in Upamana"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Sadrishya (similarity) — important in Upamana (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q21",
+      "prompt_hi": "Upamana (उपमान) का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the Pramana associated with knowledge through comparison or similarity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "an aid to understanding, not an automatic proof of therapeutic equivalence"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "the same as Anumana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "only useful in philosophy"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Upamana (उपमान) — the Pramana associated with knowledge through comparison or similarity (note §3).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q22",
+      "prompt_hi": "Modern pattern recognition का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "important in Upamana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "only useful in philosophy"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "automatically Upamana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "an aid to understanding, not an automatic proof of therapeutic equivalence"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Modern pattern recognition — automatically Upamana (note §33).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q23",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §7: Components of the classical example)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Encounter with gavaya — Direct recognition"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Similarity — Direct recognition"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Cow — Familiar known object"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Knowledge of word-object relation — Upamana-related cognition"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Similarity का Role: Connecting feature है, Direct recognition नहीं (note §7).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.upamana-pramana.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §13: Upamana and Anumana)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Based on comparison/similarity — Based on Hetu and Vyapti"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Does not reduce to mere guess — Requires inferential relation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Central in word-object recognition — Central in inferential conclusion"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Classical gavaya example — Based on Hetu and Vyapti"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Classical gavaya example का Anumana: Smoke-fire example है, Based on Hetu and Vyapti नहीं (note §13).",
+      "refs": [
+        "note.padartha-vijnanam.15-upamana-pramana"
+      ],
+      "points": 1
     }
   ]
 }

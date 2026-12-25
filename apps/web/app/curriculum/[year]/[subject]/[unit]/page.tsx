@@ -62,10 +62,23 @@ export default async function UnitHub({ params }: Params) {
   const r = chapterResources(unit.node, entry, noteExams);
   const examNotes = [...new Set([...r.written, ...r.noteMcqs])].map(entry).filter((e) => !!e);
   const notes = r.notes.map(entry).filter((e) => !!e);
+  const supportingNotes = (r.supportingNotes ?? []).map(entry).filter((e) => !!e);
   const samhita = r.samhita.map(entry).filter((e) => !!e);
   const sets = r.quizzes.map(entry).filter((e) => !!e);
-  const docs = await Promise.all(notes.map((e) => (e.kind === "study_note" ? content.get(e.content_id, "study_note") : undefined)));
-  const status = new Map(notes.map((e, i) => [e.content_id, docs[i]?.review_status]));
+  const allNotes = [...notes, ...supportingNotes];
+  const docs = await Promise.all(allNotes.map((e) => (e.kind === "study_note" ? content.get(e.content_id, "study_note") : undefined)));
+  const status = new Map(allNotes.map((e, i) => [e.content_id, docs[i]?.review_status]));
+  const noteLink = (e: (typeof allNotes)[number]) => {
+    const st = status.get(e.content_id);
+    return (
+      <li key={e.content_id}>
+        <Link href={`/study/${e.content_id}`} prefetch={false}>
+          <span lang="hi">{titleOf(e)}</span>
+          <span className="muted">{st === "source_checked" ? <Bi en="Source-checked" hi="स्रोत-जाँचा" /> : st === "expert_reviewed" ? <Bi en="Expert-reviewed" hi="विशेषज्ञ-समीक्षित" /> : st === "ai_drafted" ? <Bi en="AI-drafted" hi="AI-ड्राफ़्ट" /> : null}</span>
+        </Link>
+      </li>
+    );
+  };
 
   // Real unit overview for the Read tab, condensed from the first linked note that yields one.
   let overview: ReturnType<typeof unitOverview>;
@@ -149,20 +162,16 @@ export default async function UnitHub({ params }: Params) {
     </div>
   );
 
-  const notesPanel = notes.length ? (
-    <ul className="hub-list">
-      {notes.map((e) => {
-        const st = status.get(e.content_id);
-        return (
-          <li key={e.content_id}>
-            <Link href={`/study/${e.content_id}`} prefetch={false}>
-              <span lang="hi">{titleOf(e)}</span>
-              <span className="muted">{st === "source_checked" ? <Bi en="Source-checked" hi="स्रोत-जाँचा" /> : st === "expert_reviewed" ? <Bi en="Expert-reviewed" hi="विशेषज्ञ-समीक्षित" /> : st === "ai_drafted" ? <Bi en="AI-drafted" hi="AI-ड्राफ़्ट" /> : null}</span>
-            </Link>
-          </li>
-        );
-      })}
-    </ul>
+  const notesPanel = notes.length || supportingNotes.length ? (
+    <div className="stack">
+      {notes.length ? <ul className="hub-list">{notes.map((e) => noteLink(e))}</ul> : null}
+      {supportingNotes.length ? (
+        <section>
+          <h3 className="section-title"><Bi en="Supporting reading" hi="सहायक पाठ" /></h3>
+          <ul className="hub-list">{supportingNotes.map((e) => noteLink(e))}</ul>
+        </section>
+      ) : null}
+    </div>
   ) : (
     <p className="hub-empty"><Bi en="Notes for this unit are coming soon." hi="इस इकाई के नोट्स जल्द आ रहे हैं।" /></p>
   );

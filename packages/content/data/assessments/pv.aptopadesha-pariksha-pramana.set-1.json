@@ -2,9 +2,8 @@
   "schema_version": 1,
   "content_id": "pv.aptopadesha-pariksha-pramana.set-1",
   "kind": "assessment",
-  "title_hi": "पदार्थ विज्ञानम् — अध्याय 11 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+  "title_hi": "पदार्थ विज्ञान — Aptopadesha Pariksha / Pramana परीक्षा सेट 1 (Paper II इकाई 2; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-PV",
-  "chapter_ref": "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana",
   "mode": "chapter_revision",
   "status": "draft",
   "curriculum_refs": [
@@ -13,333 +12,783 @@
   "questions": [
     {
       "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q01",
-      "prompt_hi": "आप्त is one who is",
+      "prompt_hi": "Aptopadesha (authoritative verbal testimony) is best described as:",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "well read in the संहिता and its commentaries"
+          "text_hi": "Random opinion"
         },
         {
           "option_id": "b",
-          "text_hi": "accepted by the majority of practising physicians"
+          "text_hi": "Guesswork"
         },
         {
           "option_id": "c",
-          "text_hi": "free of रजस् and तमस्, never contradicted"
+          "text_hi": "Reliable authoritative instruction"
         },
         {
           "option_id": "d",
-          "text_hi": "senior in years, in office and in following"
+          "text_hi": "Direct perception only"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Reliable authoritative instruction",
       "refs": [
         "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "च. सू. ११/१८; the test is the state of the instrument, not office"
+      "points": 1
     },
     {
       "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q02",
-      "prompt_hi": "असंशय in the definition of आप्तोपदेश asserts that",
+      "prompt_hi": "The trustworthy source of verbal testimony is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the listener has no doubt"
+          "text_hi": "Prameya"
         },
         {
           "option_id": "b",
-          "text_hi": "the word of आप्त is free of doubt"
+          "text_hi": "Apta"
         },
         {
           "option_id": "c",
-          "text_hi": "the sentence is grammatically complete"
+          "text_hi": "Aprama"
         },
         {
           "option_id": "d",
-          "text_hi": "every sentence from a good man is true"
+          "text_hi": "Guna"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "Apta",
       "refs": [
         "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "It says what आप्त means, not that every utterance is well formed"
+      "points": 1
     },
     {
       "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q03",
-      "prompt_hi": "The four conditions of आप्तागम do not include",
+      "prompt_hi": "Primary conventional meaning is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "recited without interruption"
+          "text_hi": "Lakshana"
         },
         {
           "option_id": "b",
-          "text_hi": "composed by those who examined"
+          "text_hi": "Vyanjana"
         },
         {
           "option_id": "c",
-          "text_hi": "approved by the शिष्ट"
+          "text_hi": "Tatparya"
         },
         {
           "option_id": "d",
-          "text_hi": "not contrary to the received meaning"
+          "text_hi": "Abhidha"
         }
       ],
       "correct_option_ids": [
-        "a"
+        "d"
       ],
+      "explanation_hi": "Abhidha",
       "refs": [
         "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "च. सू. ११/२७ lists four conditions, none of them about recitation"
+      "points": 1
     },
     {
       "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q04",
-      "prompt_hi": "शब्द as a प्रमाण means",
+      "prompt_hi": "Secondary indicative meaning is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the meaning of a single word taken by itself"
+          "text_hi": "Lakshana"
         },
         {
           "option_id": "b",
-          "text_hi": "any written text, copied and preserved without error"
+          "text_hi": "Abhidha"
         },
         {
           "option_id": "c",
-          "text_hi": "sound as a गुण of आकाश, heard by the ear"
+          "text_hi": "Sannidhi"
         },
         {
           "option_id": "d",
-          "text_hi": "a sentence from one who speaks what is so"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "शब्द is आप्तवाक्य; the गुण शब्द belongs to द्रव्य-गुण discussion"
-    },
-    {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q05",
-      "prompt_hi": "शक्ति is",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the tone of the utterance and the occasion of it"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the settled relation between word and meaning"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "natural resemblance between word and thing"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "the speaker's private intention in using it"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "शक्ति is संकेत, a convention that has to be learned"
-    },
-    {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q06",
-      "prompt_hi": "लक्षणा is used when",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the speaker is unreliable, unknown or partial"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the sentence is long and its parts scattered"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "the literal sense cannot be connected"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "the literal sense is inconvenient to the reader"
-        }
-      ],
-      "correct_option_ids": [
-        "c"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "The secondary meaning serves sentences whose primary sense fails"
-    },
-    {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q07",
-      "prompt_hi": "तात्पर्य is",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the condition that makes the other three usable"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the same as योग्यता, the fitting of word-meanings"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "a kind of संकेत, fixed by usage and by convention"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "a fifth वृत्ति, standing alongside the other four"
+          "text_hi": "Akanksha"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Lakshana",
       "refs": [
         "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "Without fixed intent the words are parsed and not understood"
+      "points": 1
     },
     {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q08",
-      "prompt_hi": "The three conditions of वाक्यार्थज्ञान are",
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q05",
+      "prompt_hi": "Suggested meaning is",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "आप्त, शिष्ट and विबुद्ध, the three names"
+          "text_hi": "Pratyaksha"
         },
         {
           "option_id": "b",
-          "text_hi": "अभिधा, लक्षणा, व्यञ्जना"
+          "text_hi": "Yogyata"
         },
         {
           "option_id": "c",
-          "text_hi": "प्रत्यक्ष, अनुमान and शब्द, the three instruments"
+          "text_hi": "Vyanjana"
         },
         {
           "option_id": "d",
-          "text_hi": "आकाङ्क्षा, योग्यता, सन्निधि"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "तर्कसंग्रह ३/४९"
-    },
-    {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q09",
-      "prompt_hi": "A सूत्र quoted in half fails which condition",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "तात्पर्य"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "आकाङ्क्षा"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "योग्यता"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सन्निधि"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "Half a सूत्र is a different sentence, not a short one"
-    },
-    {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q10",
-      "prompt_hi": "आप्तोपदेश supplies",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "the fit of many causes to the case in front of him"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "the language in which anything can be described"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "the evidence of the senses about the body"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "the rule of inference from sign to cause"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
-      ],
-      "points": 1,
-      "explanation_hi": "It gives the frame; it does not examine the patient"
-    },
-    {
-      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q11",
-      "prompt_hi": "A sentence is rejected",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "when it is recent"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "because a fallible person said it"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "when the three conditions fail"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "because a venerable person said it"
+          "text_hi": "Shaktigraha"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Vyanjana",
       "refs": [
         "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
       ],
-      "points": 1,
-      "explanation_hi": "The test is the sentence and the speaker, not his standing"
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q06",
+      "prompt_hi": "Overall intended purport is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Abhidha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Tatparyakhya"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sannidhi"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Prameya"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Tatparyakhya",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q07",
+      "prompt_hi": "Expectancy among words is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yogyata"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Sannidhi"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Vyanjana"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Akanksha"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Akanksha",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q08",
+      "prompt_hi": "Semantic compatibility is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yogyata"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Akanksha"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Tatparya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Abhidha"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Yogyata",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q09",
+      "prompt_hi": "Proximity of words is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Lakshana"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Shabda"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sannidhi"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Apta"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Sannidhi",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q10",
+      "prompt_hi": "Which statement is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Every online statement is Shabda Pramana."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Reliable testimony requires a trustworthy source and appropriate interpretation."
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Authority depends only on fame."
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Aptopadesha eliminates the need for clinical examination."
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Reliable testimony requires a trustworthy source and appropriate interpretation.",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q11",
+      "prompt_hi": "Consistency — Significance क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Understands the subject"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Communicates intelligibly"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Statement applies to the issue"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Not internally contradictory without explanation"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Consistency का Significance: Not internally contradictory without explanation (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q12",
+      "prompt_hi": "Lakshana — Core function क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Secondary/indicative meaning"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Intended purport"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Primary/direct meaning"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Communicates accurately"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Lakshana का Core function: Secondary/indicative meaning (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q13",
+      "prompt_hi": "Sannidhi — Simple memory क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Need"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Suggested"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Near"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Direct"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Sannidhi का Simple memory: Near (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q14",
+      "prompt_hi": "Can be critically examined — Ordinary opinion क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Communicates accurately"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Often unsupported"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "May be biased"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Understands the subject"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Can be critically examined का Ordinary opinion: Often unsupported (note §39).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q15",
+      "prompt_hi": "Apta — Modern educational analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Literal/conventional meaning"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Reliable testimony/instruction"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Suggested implication"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Competent, trustworthy source"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Apta का Modern educational analogy: Competent, trustworthy source (note §44).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q16",
+      "prompt_hi": "Contextual relevance — Significance क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Statement applies to the issue"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "No deliberate deception"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Understands the subject"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Appropriate expertise"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Contextual relevance का Significance: Statement applies to the issue (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q17",
+      "prompt_hi": "Vyanjana — Core function क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Communicates accurately"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Secondary/indicative meaning"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Suggested meaning"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Primary/direct meaning"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Vyanjana का Core function: Suggested meaning (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q18",
+      "prompt_hi": "Akanksha — Simple memory क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Fit"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Need"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Near"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Direct"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Akanksha का Simple memory: Need (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q19",
+      "prompt_hi": "Knowledge-based — Ordinary opinion क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "May lack context"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Understands the subject"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "May be biased"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "May be speculative"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Knowledge-based का Ordinary opinion: May be speculative (note §39).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q20",
+      "prompt_hi": "Abhidha — Modern educational analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Literal/conventional meaning"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Suggested implication"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Learning established terminology"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Overall intended meaning"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Abhidha का Modern educational analogy: Literal/conventional meaning (note §44).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q21",
+      "prompt_hi": "Knowledge — Significance क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "No deliberate deception"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Communicates intelligibly"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Understands the subject"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Not internally contradictory without explanation"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Knowledge का Significance: Understands the subject (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q22",
+      "prompt_hi": "Tatparyakhya — Core function क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Secondary/indicative meaning"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Intended purport"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Overall intention"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Suggested meaning"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Tatparyakhya का Core function: Intended purport (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q23",
+      "prompt_hi": "Yogyata — Simple memory क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Direct"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Suggested"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Indicated"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Fit"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Yogyata का Simple memory: Fit (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §10: Characteristics of a reliable Apta)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Competence — Not internally contradictory without explanation"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Consistency — Not internally contradictory without explanation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Trustworthiness — No deliberate deception"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Knowledge — Understands the subject"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Competence का Significance: Appropriate expertise है, Not internally contradictory without explanation नहीं (note §10).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q25",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §22: Four Shabdavrittis — master table)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Tatparyakhya — Intended purport"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Vyanjana — Suggested meaning"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Abhidha — Intended purport"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Lakshana — Secondary/indicative meaning"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Abhidha का Core function: Primary/direct meaning है, Intended purport नहीं (note §22).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.aptopadesha-pariksha-pramana.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §39: Aptopadesha versus ordinary opinion)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Reliable source — Unknown/reliability uncertain"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Contextually grounded — Unknown/reliability uncertain"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Intention to communicate truth — May be biased"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Knowledge-based — May be speculative"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Contextually grounded का Ordinary opinion: May lack context है, Unknown/reliability uncertain नहीं (note §39).",
+      "refs": [
+        "note.padartha-vijnanam.11-aptopadesha-pariksha-pramana"
+      ],
+      "points": 1
     }
   ]
 }

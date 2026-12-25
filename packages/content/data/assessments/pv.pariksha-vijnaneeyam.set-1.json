@@ -2,9 +2,8 @@
   "schema_version": 1,
   "content_id": "pv.pariksha-vijnaneeyam.set-1",
   "kind": "assessment",
-  "title_hi": "पदार्थ विज्ञानम् — अध्याय 10 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+  "title_hi": "पदार्थ विज्ञान — Pariksha Vijnaneeyam परीक्षा सेट 1 (Paper II इकाई 1; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-PV",
-  "chapter_ref": "note.padartha-vijnanam.10-pariksha-vijnaneeyam",
   "mode": "chapter_revision",
   "status": "draft",
   "curriculum_refs": [
@@ -13,303 +12,783 @@
   "questions": [
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q01",
-      "prompt_hi": "परीक्षा is best rendered as",
+      "prompt_hi": "Pramana means",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "proof, in the sense of a demonstration"
+          "text_hi": "Object of knowledge"
         },
         {
           "option_id": "b",
-          "text_hi": "the instrument of knowledge, taken as a whole"
+          "text_hi": "Invalid knowledge"
         },
         {
           "option_id": "c",
-          "text_hi": "examination from every side"
+          "text_hi": "Knower"
         },
         {
           "option_id": "d",
-          "text_hi": "verbal testimony from a reliable source"
+          "text_hi": "Means of valid knowledge"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
+      "explanation_hi": "Means of valid knowledge",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "परि + ईक्ष्: to look round a thing until what it is can be said"
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q02",
-      "prompt_hi": "Charaka's four परीक्षा are",
+      "prompt_hi": "Prameya means",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "प्रत्यक्ष, अनुमान, उपमान and शब्द, the न्याय four"
+          "text_hi": "Object of knowledge"
         },
         {
           "option_id": "b",
-          "text_hi": "आप्तोपदेश, प्रत्यक्ष, अनुमान, युक्ति"
+          "text_hi": "Means of knowledge"
         },
         {
           "option_id": "c",
-          "text_hi": "प्रत्यक्ष, अनुमान, शब्द and अर्थापत्ति, the प्रभाकर four"
+          "text_hi": "Valid knowledge"
         },
         {
           "option_id": "d",
-          "text_hi": "शब्द, उपमान, अर्थापत्ति and अनुपलब्धि, the भाट्ट six"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
-      ],
-      "points": 1,
-      "explanation_hi": "च. सू. ११/१७; युक्ति stands where the न्याय put उपमान"
-    },
-    {
-      "question_id": "pv.pariksha-vijnaneeyam.set-1.q03",
-      "prompt_hi": "प्रमा is defined as",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "certainty felt by the knower about the thing"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "an experience that conforms to the thing"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "a sentence from a speaker who is reliable"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "the absence of doubt in the physician's mind"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
-      ],
-      "points": 1,
-      "explanation_hi": "तर्कसंग्रह २/३४: तद्वति तत्प्रकारक अनुभव"
-    },
-    {
-      "question_id": "pv.pariksha-vijnaneeyam.set-1.q04",
-      "prompt_hi": "The three forms of अप्रमा are",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "संशय, विपर्यय, तर्क"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "प्रत्यक्ष, अनुमान, शब्द"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "प्रमा, प्रमाण, प्रमेय"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "सत्, असत्, अव्यक्त"
+          "text_hi": "Error"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Object of knowledge",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "Doubt, error and hypothetical reasoning are the three ways of being wrong"
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q03",
+      "prompt_hi": "The knower is",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Prameya"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Pramana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Pramata"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Aprama"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Pramata",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q04",
+      "prompt_hi": "Which is NOT one of the Chaturvidha-Parikshavidhi?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Aptopadesha"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Upamana"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Pratyaksha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Anumana"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Upamana",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q05",
-      "prompt_hi": "The seat of ज्ञान is",
+      "prompt_hi": "Rational integration of multiple clinical factors is best represented by",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "मन"
+          "text_hi": "Pratyaksha"
         },
         {
           "option_id": "b",
-          "text_hi": "बुद्धि"
+          "text_hi": "Aprama"
         },
         {
           "option_id": "c",
-          "text_hi": "आत्मा"
+          "text_hi": "Prameya"
         },
         {
           "option_id": "d",
-          "text_hi": "इन्द्रिय"
+          "text_hi": "Yukti"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
+      "explanation_hi": "Yukti",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "प्रमाता is the आत्मा as अधिकरण; मन and इन्द्रिय are its instruments"
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q06",
-      "prompt_hi": "A school that accepts only one प्रमाण is",
+      "prompt_hi": "Which statement is correct?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "न्याय"
+          "text_hi": "Enumeration of Pramanas varies among philosophical schools."
         },
         {
           "option_id": "b",
-          "text_hi": "सांख्य"
+          "text_hi": "Every Darshana accepts identical Pramanas."
         },
         {
           "option_id": "c",
-          "text_hi": "चार्वाक"
+          "text_hi": "Pramana and Prameya are synonyms."
         },
         {
           "option_id": "d",
-          "text_hi": "भाट्ट मीमांसा"
+          "text_hi": "Pariksha has no clinical relevance."
         }
       ],
       "correct_option_ids": [
-        "c"
+        "a"
       ],
+      "explanation_hi": "Enumeration of Pramanas varies among philosophical schools.",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "चार्वाक admits प्रत्यक्ष alone"
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q07",
-      "prompt_hi": "The school that accepts six प्रमाण is",
+      "prompt_hi": "Pramata — Meaning क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "न्याय, with its four प्रमाण"
+          "text_hi": "Valid knowledge"
         },
         {
           "option_id": "b",
-          "text_hi": "भाट्ट मीमांसा"
+          "text_hi": "Pratyaksha, Anumana, Upamana, Shabda"
         },
         {
           "option_id": "c",
-          "text_hi": "सांख्य, with its three प्रमाण"
+          "text_hi": "Knower"
         },
         {
           "option_id": "d",
-          "text_hi": "बौद्ध, with its two प्रमाण"
+          "text_hi": "Means of valid knowledge"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "c"
       ],
+      "explanation_hi": "Pramata का Meaning: Knower (note §15).",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "भाट्ट adds अर्थापत्ति and अनुपलब्धि to the four"
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q08",
-      "prompt_hi": "Charaka's order of the four प्रमाण begins with आप्तोपदेश because",
+      "prompt_hi": "Buddhist traditions — Commonly associated Pramanas क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "it is the oldest of the four sources in the whole tradition"
+          "text_hi": "Pratyaksha, Anumana, Upamana, Shabda"
         },
         {
           "option_id": "b",
-          "text_hi": "the language of medicine is received before it is used"
+          "text_hi": "Enumeration varies by school; commonly emphasizes Pratyaksha and Anumana in major epistemological traditions"
         },
         {
           "option_id": "c",
-          "text_hi": "it is the most certain of the four in practice"
+          "text_hi": "Knower"
         },
         {
           "option_id": "d",
-          "text_hi": "the others depend on the senses for their data"
+          "text_hi": "Commonly three: Pratyaksha, Anumana, Shabda"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "Buddhist traditions का Commonly associated Pramanas: Enumeration varies by school; commonly emphasizes Pratyaksha and Anumana in major epistemological traditions (note §19).",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "Medicine begins inside a tradition; the physician inherits the terms he uses"
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q09",
-      "prompt_hi": "The subsumption of four प्रमाण under three परीक्षा means",
+      "prompt_hi": "Yukti — Example क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "उपमान is rejected as an instrument of knowledge"
+          "text_hi": "Observed sign"
         },
         {
           "option_id": "b",
-          "text_hi": "युक्ति is not a प्रमाण but a practical skill only"
+          "text_hi": "Classical description"
         },
         {
           "option_id": "c",
-          "text_hi": "युक्ति is an instrument inside अनुमान and a task in its own right"
+          "text_hi": "Physician/examiner"
         },
         {
           "option_id": "d",
-          "text_hi": "प्रत्यक्ष is the only परीक्षा that counts in practice"
+          "text_hi": "Selecting treatment from multiple factors"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "d"
       ],
+      "explanation_hi": "Yukti का Example: Selecting treatment from multiple factors (note §25).",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "The reduction counts instruments; the work of fitting remains"
+      "points": 1
     },
     {
       "question_id": "pv.pariksha-vijnaneeyam.set-1.q10",
-      "prompt_hi": "In निदान the step that decides is",
+      "prompt_hi": "Yukti — Contemporary analogy क्या है?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the perception of the sign in the patient"
+          "text_hi": "Integrated clinical reasoning"
         },
         {
           "option_id": "b",
-          "text_hi": "the inference from the sign to the cause"
+          "text_hi": "Knower"
         },
         {
           "option_id": "c",
-          "text_hi": "the fit of the four means to one patient"
+          "text_hi": "Means of valid knowledge"
         },
         {
           "option_id": "d",
-          "text_hi": "the quotation of the text that names it"
+          "text_hi": "Object known"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Yukti का Contemporary analogy: Integrated clinical reasoning (note §36).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q11",
+      "prompt_hi": "Aprama — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Valid knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Incorrect conclusion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Invalid knowledge"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Object known"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Aprama का Meaning: Invalid knowledge (note §15).",
       "refs": [
         "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
       ],
-      "points": 1,
-      "explanation_hi": "The diagnosis is a युक्ति, and it is the part that must be defended"
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q12",
+      "prompt_hi": "Nyaya — Commonly associated Pramanas क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Knower"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Pratyaksha, Anumana, Upamana, Shabda"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Traditionally emphasizes Pratyaksha and Anumana in classical formulations"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Broader enumeration, including additional Pramanas"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Nyaya का Commonly associated Pramanas: Pratyaksha, Anumana, Upamana, Shabda (note §19).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q13",
+      "prompt_hi": "Pratyaksha — Example क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Inferring hidden condition"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Selecting treatment from multiple factors"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Physician/examiner"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Observed sign"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Pratyaksha का Example: Observed sign (note §25).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q14",
+      "prompt_hi": "Anumana — Contemporary analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Inference/diagnostic reasoning"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Means of valid knowledge"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Established literature/guidelines"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Knower"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Anumana का Contemporary analogy: Inference/diagnostic reasoning (note §36).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q15",
+      "prompt_hi": "Pramana — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Pratyaksha, Anumana, Upamana, Shabda"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Invalid knowledge"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Means of valid knowledge"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Object known"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Pramana का Meaning: Means of valid knowledge (note §15).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q16",
+      "prompt_hi": "Vedanta — Commonly associated Pramanas क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Traditionally emphasizes Pratyaksha and Anumana in classical formulations"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Often recognizes six in its developed epistemology"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Broader enumeration, including additional Pramanas"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Commonly three: Pratyaksha, Anumana, Shabda"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Vedanta का Commonly associated Pramanas: Often recognizes six in its developed epistemology (note §19).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q17",
+      "prompt_hi": "Aptopadesha — Example क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Selecting treatment from multiple factors"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Physician/examiner"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Examination method"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Classical description"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Aptopadesha का Example: Classical description (note §25).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q18",
+      "prompt_hi": "Pratyaksha — Contemporary analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Direct observation/examination"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Knower"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Object known"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Established literature/guidelines"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Pratyaksha का Contemporary analogy: Direct observation/examination (note §36).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q19",
+      "prompt_hi": "Prameya — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Means of valid knowledge"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Invalid knowledge"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Object known"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Knower"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Prameya का Meaning: Object known (note §15).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q20",
+      "prompt_hi": "Sankhya/Yoga — Commonly associated Pramanas क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Knower"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Commonly three: Pratyaksha, Anumana, Shabda"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Traditionally emphasizes Pratyaksha and Anumana in classical formulations"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Pratyaksha, Anumana, Upamana, Shabda"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Sankhya/Yoga का Commonly associated Pramanas: Commonly three: Pratyaksha, Anumana, Shabda (note §19).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q21",
+      "prompt_hi": "Anumana — Example क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Selecting treatment from multiple factors"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Physician/examiner"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Examination method"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Inferring hidden condition"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Anumana का Example: Inferring hidden condition (note §25).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q22",
+      "prompt_hi": "Aptopadesha — Contemporary analogy क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Established literature/guidelines"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Knower"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Object known"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Integrated clinical reasoning"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Aptopadesha का Contemporary analogy: Established literature/guidelines (note §36).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q23",
+      "prompt_hi": "Prama — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Knower"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Correct conclusion"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Valid knowledge"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Object known"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Prama का Meaning: Valid knowledge (note §15).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q24",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §15: The five terms — master table)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Pramata — Knower"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Pramana — Knower"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Aprama — Invalid knowledge"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Prama — Valid knowledge"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Pramana का Meaning: Means of valid knowledge है, Knower नहीं (note §15).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q25",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §19: Major philosophical differences)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Mimamsa — Broader enumeration, including additional Pramanas"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Vaisheshika — Traditionally emphasizes Pratyaksha and Anumana in classical formulations"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Sankhya/Yoga — Commonly three: Pratyaksha, Anumana, Shabda"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Vedanta — Broader enumeration, including additional Pramanas"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Vedanta का Commonly associated Pramanas: Often recognizes six in its developed epistemology है, Broader enumeration, including additional Pramanas नहीं (note §19).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.pariksha-vijnaneeyam.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §25: Fourfold examination — master table)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yukti — Reliable authoritative instruction"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Aptopadesha — Reliable authoritative instruction"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Anumana — Inference"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Pratyaksha — Direct perception"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Yukti का Core idea: Rational integration है, Reliable authoritative instruction नहीं (note §25).",
+      "refs": [
+        "note.padartha-vijnanam.10-pariksha-vijnaneeyam"
+      ],
+      "points": 1
     }
   ]
 }

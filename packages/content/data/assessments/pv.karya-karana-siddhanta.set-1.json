@@ -2,9 +2,8 @@
   "schema_version": 1,
   "content_id": "pv.karya-karana-siddhanta.set-1",
   "kind": "assessment",
-  "title_hi": "पदार्थ विज्ञानम् — अध्याय 16 परीक्षा सेट 1 (AaptaKosha editorial; draft)",
+  "title_hi": "पदार्थ विज्ञान — Karya–Karana Siddhanta परीक्षा सेट 1 (Paper II इकाई 7; AaptaKosha editorial; draft)",
   "subject_id": "AyUG-PV",
-  "chapter_ref": "note.padartha-vijnanam.16-karya-karana-siddhanta",
   "mode": "chapter_revision",
   "status": "draft",
   "curriculum_refs": [
@@ -13,363 +12,843 @@
   "questions": [
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q01",
-      "prompt_hi": "कारण is defined as",
+      "prompt_hi": "In a cause-effect relation, कार्य is the:",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "what invariably precedes the effect"
+          "text_hi": "Effect"
         },
         {
           "option_id": "b",
-          "text_hi": "the agent that brings the effect about"
+          "text_hi": "Cause"
         },
         {
           "option_id": "c",
-          "text_hi": "the material out of which it is made"
+          "text_hi": "Quality"
         },
         {
           "option_id": "d",
-          "text_hi": "what acts with power and intention"
+          "text_hi": "Action"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Effect",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "कार्यनियतपूर्ववृत्ति"
+      "points": 1
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q02",
-      "prompt_hi": "कार्य is defined as",
+      "prompt_hi": "Karana means",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "what is desired, then produced and then enjoyed"
+          "text_hi": "Effect"
         },
         {
           "option_id": "b",
-          "text_hi": "what is produced and can be perceived"
+          "text_hi": "Absence"
         },
         {
           "option_id": "c",
-          "text_hi": "what is visible and can be pointed to"
+          "text_hi": "Cause"
         },
         {
           "option_id": "d",
-          "text_hi": "what contradicts its own prior absence"
+          "text_hi": "Similarity"
         }
       ],
       "correct_option_ids": [
-        "d"
+        "c"
       ],
+      "explanation_hi": "Cause",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "प्रागभावप्रतियोगि"
+      "points": 1
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q03",
-      "prompt_hi": "करण is",
+      "prompt_hi": "Which is a classical type of Karana?",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the effect that follows"
+          "text_hi": "Rasa"
         },
         {
           "option_id": "b",
-          "text_hi": "the agent who occasions it"
+          "text_hi": "Samavayi"
         },
         {
           "option_id": "c",
-          "text_hi": "the असाधारण कारण"
+          "text_hi": "Vipaka"
         },
         {
           "option_id": "d",
-          "text_hi": "the widest of the three causes"
+          "text_hi": "Agni"
         }
       ],
       "correct_option_ids": [
-        "c"
+        "b"
       ],
+      "explanation_hi": "Samavayi",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "The cause peculiar to this effect and shared with no other"
+      "points": 1
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q04",
-      "prompt_hi": "समवायि कारण in the cloth is",
+      "prompt_hi": "Satkaryavada states that",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the weaver's effort"
+          "text_hi": "Effect is absolutely unrelated to cause"
         },
         {
           "option_id": "b",
-          "text_hi": "the threads"
+          "text_hi": "Cause never changes"
         },
         {
           "option_id": "c",
-          "text_hi": "the loom"
+          "text_hi": "All phenomena are unreal"
         },
         {
           "option_id": "d",
-          "text_hi": "the conjunction of threads"
+          "text_hi": "Effect pre-exists in cause"
         }
       ],
       "correct_option_ids": [
-        "b"
+        "d"
       ],
+      "explanation_hi": "Effect pre-exists in cause",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "The effect inheres in it"
+      "points": 1
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q05",
-      "prompt_hi": "असमवायि कारण in medicine is best seen in",
+      "prompt_hi": "Parinamavada emphasizes",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the स्रोतस्, the measure, the contact"
+          "text_hi": "Real transformation"
         },
         {
           "option_id": "b",
-          "text_hi": "the season, the place and the state of the air"
+          "text_hi": "Absolute absence"
         },
         {
           "option_id": "c",
-          "text_hi": "the physician, his instruction and his skill"
+          "text_hi": "Word-object relation"
         },
         {
           "option_id": "d",
-          "text_hi": "the धातु out of which the state is made"
+          "text_hi": "Momentary perception only"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Real transformation",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "Joined to the effect without inherence"
+      "points": 1
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q06",
-      "prompt_hi": "धातुसाम्य is",
+      "prompt_hi": "Vivartavada emphasizes",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "a लिङ्ग, from which the state is inferred"
+          "text_hi": "Atomic combination only"
         },
         {
           "option_id": "b",
-          "text_hi": "a कारण, which precedes the state"
+          "text_hi": "Absence"
         },
         {
           "option_id": "c",
-          "text_hi": "a कार्य"
+          "text_hi": "Apparent transformation"
         },
         {
           "option_id": "d",
-          "text_hi": "a करण, the instrument of the change"
+          "text_hi": "Direct perception"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Apparent transformation",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "A state produced by causes, and the purpose of the तन्त्र"
+      "points": 1
     },
     {
       "question_id": "pv.karya-karana-siddhanta.set-1.q07",
-      "prompt_hi": "The question the twelve वाद answer is",
+      "prompt_hi": "Asatkaryavada holds that",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "what knowledge is, and how it arises from प्रमाण"
+          "text_hi": "Effect is pre-existent in cause"
         },
         {
           "option_id": "b",
-          "text_hi": "what a cause is, and how many kinds there are"
+          "text_hi": "Effect is not pre-existent in the same sense"
         },
         {
           "option_id": "c",
-          "text_hi": "whether the world is eternal, and whether it has a cause"
+          "text_hi": "Cause and effect are identical"
         },
         {
           "option_id": "d",
-          "text_hi": "does the कार्य exist in the कारण before it is produced"
-        }
-      ],
-      "correct_option_ids": [
-        "d"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.16-karya-karana-siddhanta"
-      ],
-      "points": 1,
-      "explanation_hi": "Every वाद is a position on it or a consequence"
-    },
-    {
-      "question_id": "pv.karya-karana-siddhanta.set-1.q08",
-      "prompt_hi": "सत्कार्यवाद holds that the effect",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "did not exist before it was produced"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "is already present in the cause"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "has no cause and no explanation at all"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "is only an appearance of the cause"
+          "text_hi": "No causation exists"
         }
       ],
       "correct_option_ids": [
         "b"
       ],
+      "explanation_hi": "Effect is not pre-existent in the same sense",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "The curd is in the milk; production is manifestation"
+      "points": 1
     },
     {
-      "question_id": "pv.karya-karana-siddhanta.set-1.q09",
-      "prompt_hi": "विवर्तवाद holds that",
+      "question_id": "pv.karya-karana-siddhanta.set-1.q08",
+      "prompt_hi": "Kshanabhanguravada is associated with",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "the effect is new and did not exist in the cause before"
+          "text_hi": "Jain philosophy only"
         },
         {
           "option_id": "b",
-          "text_hi": "the cause really changes into the effect and ceases to be itself"
+          "text_hi": "Samkhya only"
         },
         {
           "option_id": "c",
-          "text_hi": "everything is momentary, and nothing at all persists"
+          "text_hi": "Charaka only"
         },
         {
           "option_id": "d",
-          "text_hi": "the cause does not change and the effect is an appearance"
+          "text_hi": "Buddhist philosophy"
         }
       ],
       "correct_option_ids": [
         "d"
       ],
+      "explanation_hi": "Buddhist philosophy",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "The rope is not a snake"
+      "points": 1
     },
     {
-      "question_id": "pv.karya-karana-siddhanta.set-1.q10",
-      "prompt_hi": "पिलुपाक and पिठरपाक differ in that",
+      "question_id": "pv.karya-karana-siddhanta.set-1.q09",
+      "prompt_hi": "Anekantavada is associated with",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "पिलुपाक destroys the old whole and पिठरपाक transforms it"
+          "text_hi": "Jain philosophy"
         },
         {
           "option_id": "b",
-          "text_hi": "both transform the whole and neither destroys it"
+          "text_hi": "Nyaya only"
         },
         {
           "option_id": "c",
-          "text_hi": "neither concerns atoms, but only the whole substance"
+          "text_hi": "Vaisheshika only"
         },
         {
           "option_id": "d",
-          "text_hi": "both destroy the old whole and build a new one"
+          "text_hi": "Advaita only"
         }
       ],
       "correct_option_ids": [
         "a"
       ],
+      "explanation_hi": "Jain philosophy",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "One builds a new whole from atoms, the other changes the whole"
+      "points": 1
     },
     {
-      "question_id": "pv.karya-karana-siddhanta.set-1.q11",
-      "prompt_hi": "स्वभाववाद holds that things arise",
+      "question_id": "pv.karya-karana-siddhanta.set-1.q10",
+      "prompt_hi": "Nidana Parivarjana illustrates",
       "options": [
         {
           "option_id": "a",
-          "text_hi": "from ईश्वर, by his will and at his time"
+          "text_hi": "Abhava only"
         },
         {
           "option_id": "b",
-          "text_hi": "from their own nature without external cause"
+          "text_hi": "Upamana only"
         },
         {
           "option_id": "c",
-          "text_hi": "from atoms combining in various ways by chance"
+          "text_hi": "Causal modification"
         },
         {
           "option_id": "d",
-          "text_hi": "from nothing, without cause or reason"
-        }
-      ],
-      "correct_option_ids": [
-        "b"
-      ],
-      "refs": [
-        "note.padartha-vijnanam.16-karya-karana-siddhanta"
-      ],
-      "points": 1,
-      "explanation_hi": "Charaka reports it and does not refute it"
-    },
-    {
-      "question_id": "pv.karya-karana-siddhanta.set-1.q12",
-      "prompt_hi": "स्वभावोपरमवाद is dangerous when",
-      "options": [
-        {
-          "option_id": "a",
-          "text_hi": "it is applied to chronic disease"
-        },
-        {
-          "option_id": "b",
-          "text_hi": "it is never used"
-        },
-        {
-          "option_id": "c",
-          "text_hi": "it is invoked too early"
-        },
-        {
-          "option_id": "d",
-          "text_hi": "it is stated in Sanskrit"
+          "text_hi": "Shabda only"
         }
       ],
       "correct_option_ids": [
         "c"
       ],
+      "explanation_hi": "Causal modification",
       "refs": [
         "note.padartha-vijnanam.16-karya-karana-siddhanta"
       ],
-      "points": 1,
-      "explanation_hi": "It tells you when to stop, not why nothing could be done"
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q11",
+      "prompt_hi": "Which statement is correct?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Correlation always proves causation."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Multifactorial causation is common in biology."
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Temporal sequence alone proves causation."
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Every disease has one cause."
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Multifactorial causation is common in biology.",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q12",
+      "prompt_hi": "Classical Paramanu should be",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Declared identical to modern subatomic particles"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Ignored"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Considered a clinical Dosha"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Treated as a philosophical concept"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Treated as a philosophical concept",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q13",
+      "prompt_hi": "Effect before manifestation — Asatkaryavada क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Not pre-existent in same sense"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Gross object"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "New production"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Production through causal conditions"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Effect before manifestation का Asatkaryavada: Not pre-existent in same sense (note §24).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q14",
+      "prompt_hi": "Focus — Pilupaka क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Conceptual model of transformation"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Subtle/atomic units"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Transformation at constituent level"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Transformation of constituted object"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Focus का Pilupaka: Transformation at constituent level (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q15",
+      "prompt_hi": "Parinamavada — Major philosophical association क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Buddhist traditions"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Samkhya/Vedanta contexts"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Various naturalistic traditions"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Jainism"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Parinamavada का Major philosophical association: Samkhya/Vedanta contexts (note §38).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q16",
+      "prompt_hi": "Kala — Core meaning / application क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "The doer, chief agent or cause/reason relevant to accomplishment of the action"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "The fruit or outcome expected from the action"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "The action/effect to be accomplished"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Time/season or temporal circumstance"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Kala का Core meaning / application: Time/season or temporal circumstance (note §46).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q17",
+      "prompt_hi": "Variables related — Association क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Yes"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Exists in cause"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Cautious"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Continuity"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Variables related का Association: Yes (note §48).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q18",
+      "prompt_hi": "Main emphasis — Asatkaryavada क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Gross object"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Continuity"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Emergence"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Production through causal conditions"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Main emphasis का Asatkaryavada: Emergence (note §24).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q19",
+      "prompt_hi": "Context — Pilupaka क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Conceptual model of transformation"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Nyaya–Vaisheshika debate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Transformation at constituent level"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Continuity"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Context का Pilupaka: Nyaya–Vaisheshika debate (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q20",
+      "prompt_hi": "Swabhavoparamavada — Major philosophical association क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Buddhist traditions"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Jainism"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Samkhya"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Ayurvedic context"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Swabhavoparamavada का Major philosophical association: Ayurvedic context (note §38).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q21",
+      "prompt_hi": "Karana — Core meaning / application क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "The doer, chief agent or cause/reason relevant to accomplishment of the action"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Place, habitat or setting in which the action occurs"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Source/origin from which the action or effect arises"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "The fruit or outcome expected from the action"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Karana का Core meaning / application: The doer, chief agent or cause/reason relevant to accomplishment of the action (note §46).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q22",
+      "prompt_hi": "Intervention evidence — Association क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Cautious"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Manifestation/transformation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Not necessary"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Exists in cause"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Intervention evidence का Association: Not necessary (note §48).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q23",
+      "prompt_hi": "Causal model — Asatkaryavada क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Gross object"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "New production"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Emergence"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Manifestation/transformation"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Causal model का Asatkaryavada: New production (note §24).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q24",
+      "prompt_hi": "Ayurvedic use — Pilupaka क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Transformation at constituent level"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Subtle/atomic units"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Exists in cause"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Conceptual model of transformation"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Ayurvedic use का Pilupaka: Conceptual model of transformation (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q25",
+      "prompt_hi": "Paramanuvada — Major philosophical association क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Nyaya–Vaisheshika"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Jainism"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Advaita Vedanta"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Various naturalistic traditions"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Paramanuvada का Major philosophical association: Nyaya–Vaisheshika (note §38).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q26",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §24: Satkaryavada versus Asatkaryavada)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Main emphasis — Continuity"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Causal model — Manifestation/transformation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Typical philosophical association — Continuity"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Clinical teaching value — Transformation"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Typical philosophical association का Satkaryavada: Samkhya है, Continuity नहीं (note §24).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q27",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §31: Pilupaka and Pitharapaka — comparison)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Context — Nyaya–Vaisheshika debate"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Focus — Nyaya–Vaisheshika debate"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Ayurvedic use — Conceptual model of transformation"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Main explanatory level — Subtle/atomic units"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Focus का Pilupaka: Transformation at constituent level है, Nyaya–Vaisheshika debate नहीं (note §31).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "pv.karya-karana-siddhanta.set-1.q28",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §38: Comparative table of major theories)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Satkaryavada — Effect pre-exists in cause"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Parinamavada — Real transformation"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Anekantavada — Reality has multiple aspects"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Pitharapaka — Effect pre-exists in cause"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Pitharapaka का Central idea: Transformation at gross-object level है, Effect pre-exists in cause नहीं (note §38).",
+      "refs": [
+        "note.padartha-vijnanam.16-karya-karana-siddhanta"
+      ],
+      "points": 1
     }
   ]
 }

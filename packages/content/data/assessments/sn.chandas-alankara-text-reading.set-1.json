@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "content_id": "sn.chandas-alankara-text-reading.set-1",
+  "kind": "assessment",
+  "title_hi": "संस्कृत एवं आयुर्वेद इतिहास — छन्द, अलंकार एवं पाठ-वाचन परीक्षा सेट 1 (Paper II इकाई A; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SN-AI",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-SN-AI"
+  ],
+  "questions": [
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q01",
+      "prompt_hi": "गद्य और पद्य का सही अर्थ कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "गद्य — prose; पद्य — verse"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "गद्य — verse; पद्य — prose"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "दोनों केवल छन्द के नाम हैं"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों अलंकार के प्रकार हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Ayurvedic texts में गद्य (prose) और पद्य (verse) दोनों प्रयुक्त होते हैं। (note §3).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q02",
+      "prompt_hi": "अनुष्टुभ्/श्लोक की पहचान किससे होती है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दो pāda, प्रत्येक में सोलह अक्षर (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल गद्य-वाक्य (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चार pāda, प्रत्येक में लगभग आठ syllabic positions"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कोई metrical structure नहीं (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Traditional śloka में सामान्यतः चार pāda होते हैं, प्रत्येक में लगभग आठ syllabic positions। (note §4).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q03",
+      "prompt_hi": "छन्द किससे सम्बन्धित है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल शब्दार्थ से"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Metrical structure से"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल अलंकार से"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "केवल कोश से (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "छन्द metrical structure से सम्बन्धित है। (note §4).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q04",
+      "prompt_hi": "अलंकार क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शब्दरूप की तालिका (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कोश देखने की विधि (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "वाक्य का विभक्ति-प्रयोग (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Expression को बढ़ाने वाला poetic figure"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "अलंकार poetic figure है जो expression को बढ़ाता है। (note §5).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q05",
+      "prompt_hi": "उपमा, रूपक और अनुप्रास के अर्थ क्रमशः क्या हैं?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Simile, metaphorical identification, sound repetition/alliteration"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Verse, prose, metre (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Root, stem, suffix (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "कर्ता, कर्म, क्रिया (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "उपमा simile, रूपक metaphorical identification और अनुप्रास sound repetition है। (note §5).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q06",
+      "prompt_hi": "पदच्छेद का कार्य क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल ऊँचे स्वर में पढ़ना (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शब्दों का क्रम बदलना ही (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Continuous verse को meaningful words में अलग करना"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Metre गिनना (note में वर्णित) (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "पदच्छेद continuous verse को meaningful words में अलग करता है। (note §7).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q07",
+      "prompt_hi": "अन्वय क्या करता है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल सन्धि तोड़ना (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Words को syntactically clearer order में rearrange करना, विशेषकर verse में"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल कोश खोलना (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Metre बदल देना (note में वर्णित) (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अन्वय words को syntactically clearer order में रखता है। (note §8).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q08",
+      "prompt_hi": "Verse में शब्दक्रम के बारे में सही कथन कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Verse में शब्दक्रम हमेशा आधुनिक भाषा जैसा ही रहता है (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Verse में क्रिया कभी नहीं आती (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Verse पढ़ने के लिए grammar की जरूरत नहीं (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Verse information compress करता है, इसलिए grammatical order अपेक्षित आधुनिक क्रम से भिन्न हो सकता है"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Verse compress करता है; grammatical order भिन्न हो सकता है। (note §3).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q09",
+      "prompt_hi": "Prescribed verse के लिए five-line template की पहली पंक्ति क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "मूलपाठ"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "अन्वय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शब्दार्थ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "भावार्थ"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Template: मूलपाठ, पदच्छेद, अन्वय, शब्दार्थ, भावार्थ। (note §9).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q10",
+      "prompt_hi": "पढ़ने का सही क्रम कौन सा है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "अर्थ → संहितारूप → अन्वय → पदच्छेद"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "पदच्छेद → संहितारूप → अर्थ → अन्वय"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "संहितारूप → पदच्छेद → अन्वय → अर्थ"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "अन्वय → अर्थ → पदच्छेद → संहितारूप"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "Workflow: संहितारूप → पदच्छेद → अन्वय → अर्थ। (note §7).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q11",
+      "prompt_hi": "छन्द और अलंकार में अन्तर के लिए exam focus क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "दोनों एक ही हैं (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Metrical structure बनाम poetic figure — दोनों की पहचान"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "छन्द शब्दार्थ है और अलंकार विभक्ति है (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "दोनों कोश के प्रकार हैं (note में वर्णित)"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "Exam focus में छन्द/अलंकार के अन्तर जानना बताया गया है। (note §5).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sn.chandas-alankara-text-reading.set-1.q12",
+      "prompt_hi": "अर्थपूर्ण recitation का सूत्र क्या बताया गया है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "केवल pronunciation (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "केवल metre counting (note में वर्णित)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "केवल कोश (note में वर्णित) (note में वर्णित)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Pronunciation + grammar + context = meaningful recitation"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Core skill: Pronunciation + grammar + context = meaningful recitation। (note §10).",
+      "refs": [
+        "note.sanskrit.10-chandas-alankara-text-reading"
+      ],
+      "points": 1
+    }
+  ]
+}

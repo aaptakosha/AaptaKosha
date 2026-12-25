@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "content_id": "sa1.intro-sushruta-samhita.set-1",
+  "kind": "assessment",
+  "title_hi": "संहिता अध्ययन-1 — author, period, structure, commentaries परीक्षा सेट 1 (Paper I इकाई 1; AaptaKosha editorial; draft)",
+  "subject_id": "AyUG-SA1",
+  "mode": "chapter_revision",
+  "status": "draft",
+  "curriculum_refs": [
+    "AyUG-SA1"
+  ],
+  "questions": [
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q01",
+      "prompt_hi": "सुश्रुत संहिता के कुल अध्याय (उत्तरतन्त्र सहित)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "१५०"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "६६"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "१८६"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१२०"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "१८६ — १२० + उत्तरतन्त्र ६६ = १८६।",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q02",
+      "prompt_hi": "निबन्धसंग्रह टीका के लेखक",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "इन्दु"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "डल्हण"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चक्रपाणि"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गयदास"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "डल्हण — डल्हण, ~१२वीं शताब्दी।",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q03",
+      "prompt_hi": "सुश्रुत के अनुसार यन्त्रों की संख्या",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "२०"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "१०७"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "६०"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "१०१"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "१०१ — सु. सू. ७ — १०१ यन्त्र; शस्त्र २० (सु. सू. ८)।",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q04",
+      "prompt_hi": "सुश्रुत संहिता का प्रतिसंस्कर्ता (डल्हण के अनुसार)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "नागार्जुन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "दृढबल"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चन्द्रट"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "वृद्ध जीवक"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "नागार्जुन — नागार्जुन; चन्द्रट ने पाठशुद्धि की।",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q05",
+      "prompt_hi": "सुश्रुत संहिता में शवच्छेदन का वर्णन",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "चिकित्सास्थान १"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "उत्तरतन्त्र १"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "शारीरस्थान ५"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सूत्रस्थान ७"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "शारीरस्थान ५ — सु. शा. ५।",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q06",
+      "prompt_hi": "शस्त्र — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the later 'supplementary' section"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "sharp instruments"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "blunt instruments"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "practice on models before surgery"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "शस्त्र का Meaning: sharp instruments (note §3).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q07",
+      "prompt_hi": "Redactor — Person क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "surgery — first of the अष्टाङ्ग in सुश्रुत"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "काशिराज दिवोदास धन्वन्तरि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत (son of विश्वामित्र, per tradition)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "नागार्जुन"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Redactor का Person: नागार्जुन (note §4).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q08",
+      "prompt_hi": "सूत्रस्थान — Core subject क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "principles, instruments, surgical training, व्रण, आहार"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "diseases of surgical interest (वातव्याधि, अर्श, अश्मरी, भगन्दर …)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "toxicology (विष)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "anatomy, embryology, शवच्छेदन, मर्म, सिरा"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "सूत्रस्थान का Core subject: principles, instruments, surgical training, व्रण, आहार (note §6).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q09",
+      "prompt_hi": "भानुमती — Commentator क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the later 'supplementary' section"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "गयदास"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "चक्रपाणिदत्त"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "only the सूत्रस्थान part survives"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "भानुमती का Commentator: चक्रपाणिदत्त (note §7).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q10",
+      "prompt_hi": "यन्त्र — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "surgery — first of the अष्टाङ्ग in सुश्रुत"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "blunt instruments"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "vital points"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "practice on models before surgery"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "यन्त्र का Meaning: blunt instruments (note §3).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q11",
+      "prompt_hi": "Author — Person क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the later 'supplementary' section"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चन्द्रट (son of तीसट)"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "नागार्जुन"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "सुश्रुत (son of विश्वामित्र, per tradition)"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Author का Person: सुश्रुत (son of विश्वामित्र, per tradition) (note §4).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q12",
+      "prompt_hi": "निदानस्थान — Core subject क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "diseases of surgical interest (वातव्याधि, अर्श, अश्मरी, भगन्दर …)"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "anatomy, embryology, शवच्छेदन, मर्म, सिरा"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "principles, instruments, surgical training, व्रण, आहार"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शालाक्य, कौमारभृत्य, कायचिकित्सा, भूतविद्या, तन्त्रयुक्ति"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "निदानस्थान का Core subject: diseases of surgical interest (वातव्याधि, अर्श, अश्मरी, भगन्दर …) (note §6).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q13",
+      "prompt_hi": "निबन्धसंग्रह — Commentator क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the only complete commentary in print; ~12th c."
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चक्रपाणिदत्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "डल्हण"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "surgery — first of the अष्टाङ्ग in सुश्रुत"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "निबन्धसंग्रह का Commentator: डल्हण (note §7).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q14",
+      "prompt_hi": "अष्टविध शस्त्रकर्म — Meaning क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "blunt instruments"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "eight surgical procedures"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "sharp instruments"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "surgery — first of the अष्टाङ्ग in सुश्रुत"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "अष्टविध शस्त्रकर्म का Meaning: eight surgical procedures (note §3).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q15",
+      "prompt_hi": "Teacher — Person क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the later 'supplementary' section"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "surgery — first of the अष्टाङ्ग in सुश्रुत"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "सुश्रुत (son of विश्वामित्र, per tradition)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "काशिराज दिवोदास धन्वन्तरि"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Teacher का Person: काशिराज दिवोदास धन्वन्तरि (note §4).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q16",
+      "prompt_hi": "उत्तरतन्त्र — Core subject क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शालाक्य, कौमारभृत्य, कायचिकित्सा, भूतविद्या, तन्त्रयुक्ति"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "treatment: व्रण, fractures, पञ्चकर्म, रसायन"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "anatomy, embryology, शवच्छेदन, मर्म, सिरा"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "toxicology (विष)"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "उत्तरतन्त्र का Core subject: शालाक्य, कौमारभृत्य, कायचिकित्सा, भूतविद्या, तन्त्रयुक्ति (note §6).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q17",
+      "prompt_hi": "सुश्रुतार्थसन्दीपन भाष्य — Commentator क्या है?",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "the later 'supplementary' section"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "चक्रपाणिदत्त"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "हाराणचन्द्र चक्रवर्ती"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "गयदास"
+        }
+      ],
+      "correct_option_ids": [
+        "c"
+      ],
+      "explanation_hi": "सुश्रुतार्थसन्दीपन भाष्य का Commentator: हाराणचन्द्र चक्रवर्ती (note §7).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q18",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §3: Key Sanskrit terms)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "शवच्छेदन — dissection of a cadaver"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "शल्य तन्त्र — dissection of a cadaver"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "योग्या — practice on models before surgery"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "शस्त्र — sharp instruments"
+        }
+      ],
+      "correct_option_ids": [
+        "b"
+      ],
+      "explanation_hi": "शल्य तन्त्र का Meaning: surgery — first of the अष्टाङ्ग in सुश्रुत है, dissection of a cadaver नहीं (note §3).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q19",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §4: Author, redactors and lineage (परम्परा))",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Redactor — नागार्जुन"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "Teacher — काशिराज दिवोदास धन्वन्तरि"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "Author — सुश्रुत (son of विश्वामित्र, per tradition)"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "Text-corrector — नागार्जुन"
+        }
+      ],
+      "correct_option_ids": [
+        "d"
+      ],
+      "explanation_hi": "Text-corrector का Person: चन्द्रट (son of तीसट) है, नागार्जुन नहीं (note §4).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa1.intro-sushruta-samhita.set-1.q20",
+      "prompt_hi": "निम्नलिखित में से कौन सा युग्म सही नहीं है? (note §6: Structure — sections and chapters)",
+      "options": [
+        {
+          "option_id": "a",
+          "text_hi": "Subtotal — 8"
+        },
+        {
+          "option_id": "b",
+          "text_hi": "कल्पस्थान — 8"
+        },
+        {
+          "option_id": "c",
+          "text_hi": "निदानस्थान — 16"
+        },
+        {
+          "option_id": "d",
+          "text_hi": "चिकित्सास्थान — 40"
+        }
+      ],
+      "correct_option_ids": [
+        "a"
+      ],
+      "explanation_hi": "Subtotal का Chapters: 120 है, 8 नहीं (note §6).",
+      "refs": [
+        "note.intro.sushruta-samhita"
+      ],
+      "points": 1
+    }
+  ]
+}
