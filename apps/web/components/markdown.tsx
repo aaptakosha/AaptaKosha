@@ -131,7 +131,11 @@ function BlockList({ blocks, titleH1 = false }: { blocks: Block[]; titleH1?: boo
             // Plain <img>: note infographics are static SVGs in public/notes/img/ (no optimisation needed).
             return (
               <figure key={i} className="note-figure">
-                <img src={b.src} alt={b.alt} loading="lazy" decoding="async" />
+                {/* The scroll wrapper is the figure's own viewport: on a narrow screen the plate keeps a
+                    legible floor width and pans inside this box, while the caption stays at column width. */}
+                <div className="note-figure-scroll">
+                  <img src={b.src} alt={b.alt} loading="lazy" decoding="async" />
+                </div>
                 {b.alt && <figcaption>{b.alt}</figcaption>}
               </figure>
             );

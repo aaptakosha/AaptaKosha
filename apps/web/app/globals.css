@@ -385,7 +385,15 @@ th { background: var(--neem-soft); }
 .note-figure { margin: 18px 0; text-align: center; }
 /* The canvas carries the size: a 420-wide plate renders 420 and a 800-wide diagram renders 800,
    and each shrinks to the column on a phone. Never upscaled, never stretched to a fixed cap. */
-.note-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; }
+.note-figure { max-width: 100%; }
+.note-figure-scroll { max-width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+.note-figure-scroll img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 10px; }
+/* Below the plate's own width, stop shrinking: a 720 plate at a 350 column puts 11-unit labels under
+   5px. Give the figure a legible floor and let it pan inside its own box instead. The caption below
+   stays at column width, so the scroll never moves the text. */
+@media (max-width: 719px) {
+  .note-figure-scroll img { min-width: 640px; max-width: none; margin: 0; }
+}
 .note-figure figcaption { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
 /* study-note callouts: > [!SHLOKA|KEY|MEMORY|MISTAKE|EXAM|CLINICAL] title */
 .callout { --c: var(--neem); --c-soft: var(--neem-soft); --c-text: var(--neem); border-left: 4px solid var(--c); background: var(--c-soft); border-radius: 10px; margin: 14px 0; padding: 8px 14px; }
