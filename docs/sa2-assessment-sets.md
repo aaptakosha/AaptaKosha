@@ -81,8 +81,9 @@ Each set follows the existing SA2 sets and the newer editorial sets
 | 38 | y2-sa2-44 | Cha.In.2 | `sa2.in02-pushpitaka.set-1` | 10 |
 | 39 | y2-sa2-45 | Cha.In.3 | `sa2.in03-parimarshaniya.set-1` | 9 |
 | 40 | y2-sa2-46 | Cha.In.4 | `sa2.in04-indriyanika.set-1` | 9 |
+| 41 | y2-sa2-47 | Cha.In.5 | `sa2.in05-purvarupiya.set-1` | 10 |
 
-Running count: **40 of 48 topics closed**, 8 remaining. The Sharira block (Sha.02-Sha.08) is complete. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
+Running count: **41 of 48 topics closed**, 7 remaining. The Sharira block (Sha.02-Sha.08) is complete. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
 which already carried `sa2.charaka-sutra.set-2`) and Cha.Ni.02 to Cha.Ni.06 now each have a topic
 set; the rest of the Charaka Nidana block (Ni.07, Ni.08) and then Vimana, Sharirasthana and
 Indriyasthana are next.
