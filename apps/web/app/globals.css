@@ -392,7 +392,22 @@ th { background: var(--neem-soft); }
    5px. Give the figure a legible floor and let it pan inside its own box instead. The caption below
    stays at column width, so the scroll never moves the text. */
 @media (max-width: 719px) {
-  .note-figure-scroll img { min-width: 640px; max-width: none; margin: 0; }
+  /* Natural width, never a fixed floor: a 640px floor would upscale the 420-canvas plates the
+     image pipeline now authors, and an upscaled plate is blurrier than a panned one. A 720 or 800
+     plate renders at its own size and pans; a 420 plate renders at 420 and pans only slightly. */
+  .note-figure-scroll img { max-width: none; min-width: 0; margin: 0; }
+}
+.note-figure-view { position: relative; }
+/* The fade sits over the plate, not behind it, and is mounted only while the reader has not reached
+   the end — so the cue cannot claim there is more to see when there is not. */
+.note-figure-fade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 36px;
+  pointer-events: none;
+  background: linear-gradient(to left, var(--patra-light), rgba(0, 0, 0, 0));
 }
 .note-figure figcaption { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
 /* study-note callouts: > [!SHLOKA|KEY|MEMORY|MISTAKE|EXAM|CLINICAL] title */

@@ -1,6 +1,7 @@
 import { groupSections, isShlokaGlossLine, parseMarkdown, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
 import { Fragment, type ReactNode } from "react";
 import { NoteExpandAll } from "./note-expand-all";
+import { FigureScroll } from "@/components/figure-scroll";
 
 const CALLOUT_LABEL: Record<CalloutKind, { icon: string; label: string }> = {
   shloka: { icon: "ॐ", label: "श्लोक" },
@@ -131,11 +132,9 @@ function BlockList({ blocks, titleH1 = false }: { blocks: Block[]; titleH1?: boo
             // Plain <img>: note infographics are static SVGs in public/notes/img/ (no optimisation needed).
             return (
               <figure key={i} className="note-figure">
-                {/* The scroll wrapper is the figure's own viewport: on a narrow screen the plate keeps a
-                    legible floor width and pans inside this box, while the caption stays at column width. */}
-                <div className="note-figure-scroll">
-                  <img src={b.src} alt={b.alt} loading="lazy" decoding="async" />
-                </div>
+                {/* The scroll wrapper is the figure's own viewport: on a narrow screen the plate keeps its
+                    natural width and pans inside this box, while the caption stays at column width. */}
+                <FigureScroll src={b.src} alt={b.alt} />
                 {b.alt && <figcaption>{b.alt}</figcaption>}
               </figure>
             );
