@@ -58,10 +58,15 @@ Each set follows the existing SA2 sets and the newer editorial sets
 | 15 | y2-sa2-17 | Cha.Su.29 | `sa2.su29-dashapranayataniya-adhyaya.set-1` | 10 |
 | 16 | y2-sa2-18 | Cha.Su.30 | `sa2.su30-arthedashamahamuliya-adhyaya.set-1` | 10 |
 | 17 | y2-sa2-20 | Cha.Ni.02 | `sa2.ni02-raktapitta-nidana.set-1` | 10 |
+| 18 | y2-sa2-21 | Cha.Ni.03 | `sa2.ni03-gulma-nidana.set-1` | 10 |
+| 19 | y2-sa2-22 | Cha.Ni.04 | `sa2.ni04-prameha-nidana.set-1` | 10 |
+| 20 | y2-sa2-23 | Cha.Ni.05 | `sa2.ni05-kushtha-nidana.set-1` | 10 |
+| 21 | y2-sa2-24 | Cha.Ni.06 | `sa2.ni06-shosha-nidana.set-1` | 10 |
 
-Running count: **17 of 48 topics closed**, 31 remaining. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
-which already carried `sa2.charaka-sutra.set-2`) now each have a topic set, and the Charaka Nidana
-block has started; the remaining Nidana, Vimana, Sharirasthana and Indriyasthana topics are next.
+Running count: **21 of 48 topics closed**, 27 remaining. Cha.Su.13 to Cha.Su.30 (except Cha.Su.22,
+which already carried `sa2.charaka-sutra.set-2`) and Cha.Ni.02 to Cha.Ni.06 now each have a topic
+set; the rest of the Charaka Nidana block (Ni.07, Ni.08) and then Vimana, Sharirasthana and
+Indriyasthana are next.
 
 ## Registration
 
