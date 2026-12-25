@@ -1,5 +1,5 @@
 import { Fragment, useMemo, useState } from "react";
-import { Image, Pressable, StyleSheet, Text, View } from "react-native";
+import { Image, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { groupSections, isShlokaGlossLine, parseMarkdown, pngTwin, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
 import { SITE_URL } from "../site";
 import { colors } from "../theme";
@@ -33,22 +33,33 @@ function Spans({ spans }: { spans: Span[] }) {
 function NoteImage({ src, alt }: { src: string; alt: string }) {
   const [ratio, setRatio] = useState(4 / 3);
   const [failed, setFailed] = useState(false);
+  // Natural pixel width and the width this figure is given. Until both are known the image keeps the
+  // plain width:100% + aspectRatio rendering, so a slow, cached or failed load can never collapse the
+  // figure to zero width. Only a plate wider than the column is given its own width, and then it pans.
+  const [natural, setNatural] = useState<number | null>(null);
+  const [box, setBox] = useState(0);
+  const wide = natural !== null && box > 0 && natural > box + 1;
   return (
-    <View style={st.figure}>
+    <View style={st.figure} onLayout={(e) => setBox(e.nativeEvent.layout.width)}>
       {failed ? (
         <Text style={st.caption}>[{alt || "image"}]</Text>
       ) : (
-        <Image
-          source={{ uri: `${SITE_URL}${pngTwin(src)}` }}
-          accessibilityLabel={alt}
-          resizeMode="contain"
-          style={{ width: "100%", aspectRatio: ratio }}
-          onLoad={(e) => {
-            const { width, height } = e.nativeEvent.source;
-            if (width && height) setRatio(width / height);
-          }}
-          onError={() => setFailed(true)}
-        />
+        <ScrollView horizontal showsHorizontalScrollIndicator={wide} scrollEnabled={wide}>
+          <Image
+            source={{ uri: `${SITE_URL}${pngTwin(src)}` }}
+            accessibilityLabel={alt}
+            resizeMode="contain"
+            style={wide && natural !== null ? { width: natural, height: natural / ratio } : { width: "100%", aspectRatio: ratio }}
+            onLoad={(e) => {
+              const { width, height } = e.nativeEvent.source;
+              if (width && height) {
+                setRatio(width / height);
+                setNatural(width);
+              }
+            }}
+            onError={() => setFailed(true)}
+          />
+        </ScrollView>
       )}
       {alt && !failed ? <Text style={st.caption}>{alt}</Text> : null}
     </View>
