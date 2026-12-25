@@ -169,8 +169,13 @@ function WrittenBlocks({ blocks }: { blocks: WrittenBlock[] }) {
                     </Pressable>
                     {shown ? (
                       <View style={st.answer}>
-                        {q.answer_points ? <P><Text style={st.answerLabel}>{hi ? "उत्तर" : "Answer"}: </Text>{q.answer_points}</P> : null}
-                        {q.explanation_hi ? <P muted small>{q.explanation_hi}</P> : null}
+                        {q.answer_points ? (
+                          <>
+                            <Text style={st.answerLabel}>{hi ? "उत्तर" : "Answer"}</Text>
+                            <Markdown source={q.answer_points} />
+                          </>
+                        ) : null}
+                        {q.explanation_hi ? <Markdown source={q.explanation_hi} /> : null}
                       </View>
                     ) : null}
                   </>
