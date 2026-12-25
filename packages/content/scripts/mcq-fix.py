@@ -20,6 +20,7 @@ Then rewrites the file and prints mcq-audit before/after for that set.
 """
 import json
 import os
+import re
 import sys
 import importlib.util
 
@@ -47,7 +48,7 @@ def main(path):
 
     by = {q["question_id"]: q for q in doc["questions"]}
     touched = []
-    for qid, opts in patch["edits"].items():
+    for qid, opts in (patch.get("edits") or {}).items():
         if qid not in by:
             sys.exit("missing question %s" % qid)
         q = by[qid]
@@ -59,8 +60,25 @@ def main(path):
                 sys.exit("refusing to edit the key of %s" % qid)
             if not text.strip():
                 sys.exit("empty replacement for %s in %s" % (oid, qid))
-            hit[0]["text_hi"] = text.strip()
+            if text.startswith("+ "):
+                # append mode, for long verse paraphrases that should not be retyped
+                hit[0]["text_hi"] = hit[0]["text_hi"].rstrip() + " " + text[2:].strip()
+            else:
+                hit[0]["text_hi"] = text.strip()
             touched.append((qid, oid))
+
+    deglossed = []
+    for qid in patch.get("degloss", []):
+        if qid not in by:
+            sys.exit("missing question to degloss %s" % qid)
+        for o in by[qid]["options"]:
+            if o["option_id"] in by[qid]["correct_option_ids"]:
+                continue
+            t = o["text_hi"]
+            t2 = re.sub(r"[\[\]]", "", t).replace("(", "").replace(")", "")
+            if t2 != t:
+                o["text_hi"] = t2
+                deglossed.append((qid, o["option_id"]))
 
     removed = []
     for qid in patch.get("remove", []):
@@ -86,6 +104,9 @@ def main(path):
     print("  " + line("before", a0))
     print("  " + line("after ", a1))
     print("  options edited: %d" % len(touched))
+    if deglossed:
+        print("  brackets/parentheses stripped from %d non-key options: %s"
+              % (len(deglossed), ", ".join("%s.%s" % (q.split(".")[-1], o) for q, o in deglossed)))
     for qid, prompt in removed:
         print("  removed %s | %s" % (qid, prompt[:90]))
     for name in ("longest", "gloss", "cue"):
