@@ -1039,3 +1039,4 @@ Where the saved text looks wrong, it is kept and logged here rather than silentl
 - **च. सू. १५/१७–१८ (उपकल्पनीय), verse numbering.** The saved unit for the त्रिवृत् कल्क verse carries the
   label `17-18`; the chapter's printed numbering in the editions checked gives the same passage as 17–18,
   so the label is kept.
+- **च. सू. २९/१–२** — the opening verse (अथातो दशप्राणायतनीयमध्यायं व्याख्यास्यामः) is quoted in the note without अन्वय: the saved source text has पदच्छेद but no अन्वय for this verse. Quoted with `allow_missing` rather than inventing one.
