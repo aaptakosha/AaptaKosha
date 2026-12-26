@@ -51,7 +51,8 @@ Sutra Sthana (topics 1-18) complete. Nidana Sthana begins at topic 19 (Cha.Ni.01
 | 20 | y2-sa2-20 | Cha.Ni.02 | note.sa2.ni02-raktapitta-nidana | done — 15.1k words, 13 shlokas, set rebuilt, figure |
 | 21 | y2-sa2-21 | Cha.Ni.03 | note.sa2.ni03-gulma-nidana | done — 16.3k words, 11 shlokas, set rebuilt (MCQ + SAQ, no LAQ per syllabus), figure |
 | 22 | y2-sa2-22 | Cha.Ni.04 | note.sa2.ni04-prameha-nidana | done — 18.0k words, 16 shlokas, set rebuilt, figure |
-| 23–26 | y2-sa2-23…26 | Cha.Ni.05–08 | see curriculum file | pending |
+| 23 | y2-sa2-23 | Cha.Ni.05 | note.sa2.ni05-kushtha-nidana | done — 14.2k words, 9 shlokas, set rebuilt, figure |
+| 24–26 | y2-sa2-24…26 | Cha.Ni.06–08 | see curriculum file | pending |
 | 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
 | 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
 | 43–54 | y2-sa2-43…54 | Cha.In.1–12 | see curriculum file | pending (43 needs a new set) |
