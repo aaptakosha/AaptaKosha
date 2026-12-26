@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CONTACT_EMAIL } from "@aaptakosha/core";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -16,7 +17,7 @@ export default function PrivacyPage() {
       <h2>Who we are</h2>
       <p>
         AaptaKosha (https://aaptakosha.in and the AaptaKosha Android app) is a study resource for BAMS students.
-        Contact: aaptakosha@gmail.com.
+        Contact: {CONTACT_EMAIL}.
       </p>
 
       <h2>What we collect</h2>
@@ -72,7 +73,7 @@ export default function PrivacyPage() {
         Deletion removes your sign-in account (email, and name and picture from Google), your profile, progress, bookmarks, notes,
         flashcard reviews, quiz attempts, streaks and device push tokens. Error reports and feedback you sent are kept without your account or email attached, so content
         corrections and bug fixes are not lost. Copies may remain in the database provider&apos;s routine backups until they expire. If you cannot
-        sign in, email aaptakosha@gmail.com from your account&apos;s address and we will delete it within 30 days.
+        sign in, email {CONTACT_EMAIL} from your account&apos;s address and we will delete it within 30 days.
       </p>
 
       <h2>Children</h2>

@@ -29,3 +29,5 @@ export * from "./today";
 export * from "./roadmap";
 export * from "./reminders";
 export * from "./privacy";
+export * from "./contact";
+export * from "./auth-storage";

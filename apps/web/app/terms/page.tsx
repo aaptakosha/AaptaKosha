@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CONTACT_EMAIL, CONTACT_MAILTO } from "@aaptakosha/core";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
@@ -18,7 +19,7 @@ export default function TermsPage() {
       <h2>Who we are</h2>
       <p>
         AaptaKosha (https://aaptakosha.in and the AaptaKosha Android app) is a study resource for BAMS students. Contact:
-        aaptakosha@gmail.com. By using the website or app you agree to these terms. If you do not agree, please do not use them.
+        {CONTACT_EMAIL}. By using the website or app you agree to these terms. If you do not agree, please do not use them.
       </p>
 
       <h2>Cost</h2>
@@ -88,7 +89,7 @@ export default function TermsPage() {
       </p>
 
       <p>
-        Questions: <a href="mailto:aaptakosha@gmail.com">aaptakosha@gmail.com</a>
+        Questions: <a href={CONTACT_MAILTO}>{CONTACT_EMAIL}</a>
       </p>
     </article>
   );
