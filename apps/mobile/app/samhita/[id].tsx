@@ -1,6 +1,6 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useRef, useState } from "react";
-import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
+import { FlatList, Pressable, StyleSheet, Text, View, type TextStyle } from "react-native";
 import { countLabel, buildReaderGroups, chapterReviewSummary, readingPercent, recordProgress, adjacentChapters, availableLayers, showVerseBadge, showsLayer, sthanaTitle, verseReview, verseReviewBadgeFor, withGroupLayers, type Layer, type ReaderSettings, type RegistryEntry, type VerseReview, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Loading, Notice, P, Pill } from "../../src/components/ui";
@@ -9,8 +9,8 @@ import { ReviewBadge } from "../../src/components/review-badge";
 import { VerseActions } from "../../src/components/verse-actions";
 import { VerseMenuButton, VerseNotes } from "../../src/components/verse-menu";
 import { useApp } from "../../src/providers";
-import { TINT_COLORS, useReaderSettings, type TintColors } from "../../src/reader-settings";
-import { colors, samhitaAccent } from "../../src/theme";
+import { tintColors, useReaderSettings, type TintColors } from "../../src/reader-settings";
+import { samhitaAccent, useColors, themed } from "../../src/theme";
 import { useContent } from "../../src/use-content";
 
 const allChapters = content.list("samhita_chapter");
@@ -34,12 +34,16 @@ function rowsOf(ch: SamhitaChapter): Row[] {
   return rows;
 }
 
-function Collapsible({ title, children, color = colors.forest }: { title: string; children: React.ReactNode; color?: string }) {
+function Collapsible({ title, children, color }: { title: string; children: React.ReactNode; color?: string }) {
+  const st = useSt();
+  const colors = useColors();
+  const ink = color ?? colors.forest;
+
   const [open, setOpen] = useState(false);
   return (
     <View>
       <Pressable onPress={() => setOpen((o) => !o)} accessibilityRole="button" accessibilityState={{ expanded: open }} hitSlop={4}>
-        <Text style={[st.layerLabel, { color }]}>{open ? "▾" : "▸"} {title}</Text>
+        <Text style={[st.layerLabel, { color: ink }]}>{open ? "▾" : "▸"} {title}</Text>
       </Pressable>
       {open ? children : null}
     </View>
@@ -47,22 +51,24 @@ function Collapsible({ title, children, color = colors.forest }: { title: string
 }
 
 /** Text styles that follow the reading settings and paper tint. */
-function textStyles(rs: ReaderSettings, tint: TintColors) {
+function textStyles(rs: ReaderSettings, tint: TintColors, layerLabel: TextStyle) {
+
   return {
     sanskrit: { fontSize: rs.shloka, lineHeight: Math.round(rs.shloka * rs.lh), color: tint.sanskrit },
     hindi: { fontSize: rs.hindi, lineHeight: Math.round(rs.hindi * rs.lh), color: tint.ink },
-    label: [st.layerLabel, { color: tint.label }],
+    label: [layerLabel, { color: tint.label }],
   };
 }
 
 type Editing = { verseId: string; noteId: string } | null;
 
-function VerseCard({ v, index, chapterId, summary, rs, tint, editing, setEditing }: { v: Verse; index: number; chapterId: string; summary: { review: VerseReview; count: number }[]; rs: ReaderSettings; tint: TintColors; editing: Editing; setEditing: (e: Editing) => void }) {
+function VerseCard({ v, index, chapterId, summary, rs, tint, editing, setEditing }: { v: Verse; index: number; chapterId: string; summary: { review: VerseReview; count: number }[]; rs: ReaderSettings; tint: TintColors; editing: Editing; setEditing: (e: Editing) => void }) {  const st = useSt();
+
   const { t } = useApp();
   // The chapter head shows per-state counts; a verse repeats only what differs from the majority (and doubtful readings).
   const r = verseReview(v);
   const review = r && showVerseBadge(r, summary) ? verseReviewBadgeFor(r) : undefined;
-  const ts = textStyles(rs, tint);
+  const ts = textStyles(rs, tint, st.layerLabel);
   const show = (l: Layer) => showsLayer(rs.layer, l);
   const P2 = ({ children, lang }: { children: React.ReactNode; lang?: "en" }) => <Text style={[ts.hindi, lang === "en" && { fontSize: Math.max(14, rs.hindi - 2) }]} selectable>{children}</Text>;
   return (
@@ -107,7 +113,8 @@ function VerseCard({ v, index, chapterId, summary, rs, tint, editing, setEditing
   );
 }
 
-function ChapterNav({ prev, next, accent, onOpen, withTitles }: { prev?: RegistryEntry; next?: RegistryEntry; accent: string; onOpen: (id: string) => void; withTitles?: boolean }) {
+function ChapterNav({ prev, next, accent, onOpen, withTitles }: { prev?: RegistryEntry; next?: RegistryEntry; accent: string; onOpen: (id: string) => void; withTitles?: boolean }) {  const st = useSt();
+
   const { t } = useApp();
   if (!prev && !next) return null;
   return (
@@ -118,13 +125,15 @@ function ChapterNav({ prev, next, accent, onOpen, withTitles }: { prev?: Registr
   );
 }
 
-export default function Reader() {
+export default function Reader() {  const colors = useColors();
+  const st = useSt();
+
   const { id, verse } = useLocalSearchParams<{ id: string; verse?: string }>();
   const { t, locale, update } = useApp();
   const { doc: rawChapter, error } = useContent(id, "samhita_chapter");
   const ch = useMemo(() => (rawChapter ? withGroupLayers(rawChapter) : rawChapter), [rawChapter]);
   const { settings: rs, update: setRs } = useReaderSettings();
-  const tint = TINT_COLORS[rs.tint];
+  const tint = tintColors(colors)[rs.tint];
   const [editing, setEditing] = useState<Editing>(null);
   const rows = useMemo(() => (ch ? rowsOf(ch) : []), [ch]);
   const review = useMemo(() => (ch ? chapterReviewSummary(ch.verses) : []), [ch]);
@@ -157,11 +166,11 @@ export default function Reader() {
 
   const target = verse ? rows.findIndex((r) => r.type === "verse" && (r.verse.verse_id === verse || r.verse.legacy_id === verse)) : -1;
 
-  const accent = samhitaAccent(ch.text_id);
+  const accent = samhitaAccent(colors, ch.text_id);
   const sthana = sthanaTitle(ch.text_id, ch.section_id);
   const { prev, next } = adjacentChapters(ch.content_id, allChapters);
   const open = (id: string) => router.replace({ pathname: "/samhita/[id]", params: { id } });
-  const ts = textStyles(rs, tint);
+  const ts = textStyles(rs, tint, st.layerLabel);
   const hasSources = Boolean(ch.editorial_notes?.length || ch.sources.length);
 
   return (
@@ -289,7 +298,7 @@ export default function Reader() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   reviewRow: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
   verse: { gap: 4, borderRadius: 14, borderWidth: 1, padding: 14 },
   h1: { fontSize: 26, fontWeight: "700" },
@@ -308,4 +317,4 @@ const st = StyleSheet.create({
   block: { backgroundColor: colors.forestSoft, borderRadius: 10, padding: 12 },
   eyebrow: { fontSize: 12, fontWeight: "700", letterSpacing: 0.6, textTransform: "uppercase" },
   prevNext: { flexDirection: "row", gap: 10 },
-});
+}));

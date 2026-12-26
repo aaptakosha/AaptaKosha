@@ -4,14 +4,16 @@ import { StyleSheet, Text, View } from "react-native";
 import { ROADMAP, ROADMAP_STATUS_LABEL, type RoadmapStatus } from "@aaptakosha/core";
 import { Card, P, Screen, SectionTitle } from "../src/components/ui";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { useColors, themed } from "../src/theme";
 
 const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned", "shipped"];
-const TONE: Record<RoadmapStatus, string> = { shipped: colors.ochre, in_progress: colors.forest, next: colors.turmeric, planned: colors.nila };
 
-export default function RoadmapScreen() {
+export default function RoadmapScreen() {  const st = useSt();
+
   const { locale } = useApp();
+  const colors = useColors();
   const hi = locale === "hi";
+  const TONE: Record<RoadmapStatus, string> = { shipped: colors.ochre, in_progress: colors.forest, next: colors.turmeric, planned: colors.nila };
   return (
     <Screen>
       <Stack.Screen options={{ title: hi ? "आगामी सुविधाएँ" : "What's coming" }} />
@@ -37,7 +39,7 @@ export default function RoadmapScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   title: { fontSize: 16, fontWeight: "700", color: colors.ink },
   when: { fontSize: 12.5, fontWeight: "700" },
-});
+}));

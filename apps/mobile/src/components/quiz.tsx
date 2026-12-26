@@ -17,7 +17,7 @@ import {
 } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { useApp } from "../providers";
-import { colors } from "../theme";
+import { useColors, themed } from "../theme";
 import { Button, Card, Eyebrow, P, ProgressBar, Sanskrit } from "./ui";
 
 type Props = {
@@ -47,7 +47,9 @@ function useSourceVerse(q: PoolQuestion | undefined, show: boolean): Verse | und
   return verse;
 }
 
-export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: Props) {
+export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: Props) {  const colors = useColors();
+  const st = useSt();
+
   const { t, update, locale } = useApp();
   // One seed per attempt: options are shuffled once and stay stable for that attempt.
   const [seed, setSeed] = useState<string>(() => newId());
@@ -166,7 +168,9 @@ export function Quiz({ questions: all, mode, assessmentId, subjectIds, mock }: P
   );
 }
 
-function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion; n: number; selected: string | null; revealed: boolean; onSelect?: (id: string) => void }) {
+function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion; n: number; selected: string | null; revealed: boolean; onSelect?: (id: string) => void }) {  const colors = useColors();
+  const st = useSt();
+
   const { t } = useApp();
   const source = useSourceVerse(q, revealed);
   const ok = selected != null && q.correct_option_ids.includes(selected);
@@ -218,12 +222,12 @@ function QuestionCard({ q, n, selected, revealed, onSelect }: { q: PoolQuestion;
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   bar: { flexDirection: "row", justifyContent: "space-between" },
   barText: { fontWeight: "700", color: colors.forest },
   optMark: { fontWeight: "700", fontSize: 16, marginLeft: "auto", paddingLeft: 8 },
   prompt: { fontSize: 17, fontWeight: "600", color: colors.ink, lineHeight: 26 },
-  option: { flexDirection: "row", gap: 10, borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 12, backgroundColor: "#fff" },
+  option: { flexDirection: "row", gap: 10, borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 12, backgroundColor: colors.fieldBg },
   optSel: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   optOk: { borderColor: colors.ok, backgroundColor: colors.okSoft },
   optBad: { borderColor: colors.bad, backgroundColor: colors.badSoft },
@@ -232,4 +236,4 @@ const st = StyleSheet.create({
   feedback: { borderRadius: 10, padding: 12, gap: 4 },
   nav: { flexDirection: "row", justifyContent: "space-between", gap: 8 },
   score: { fontSize: 40, fontWeight: "700", color: colors.forest },
-});
+}));

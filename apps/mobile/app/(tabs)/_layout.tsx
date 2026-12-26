@@ -4,7 +4,7 @@ import type { ComponentProps } from "react";
 import { Pressable, Text, View, type ColorValue } from "react-native";
 import { KoshaMark } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { useColors } from "../../src/theme";
 
 type Icon = ComponentProps<typeof Ionicons>["name"];
 const icon = (name: Icon, focusedName: Icon) =>
@@ -12,7 +12,8 @@ const icon = (name: Icon, focusedName: Icon) =>
     return <Ionicons name={focused ? focusedName : name} color={color as string} size={size} />;
   };
 
-function Brand() {
+function Brand() {  const colors = useColors();
+
   return (
     <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
       <KoshaMark size={24} />
@@ -22,7 +23,8 @@ function Brand() {
 }
 
 /** Five tabs: Home · Samhita · Curriculum · Practice · Me (route names bams/profile kept so old links work). Everything else opens as a stack screen. */
-export default function TabsLayout() {
+export default function TabsLayout() {  const colors = useColors();
+
   const { t } = useApp();
   return (
     <Tabs

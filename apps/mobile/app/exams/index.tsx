@@ -4,7 +4,7 @@ import { content } from "@aaptakosha/content";
 import { Card, H2, LinkRow, P, Screen, Tile } from "../../src/components/ui";
 import { titleOf } from "../../src/links";
 import { useApp } from "../../src/providers";
-import { palette } from "../../src/theme";
+import { paletteFor, useColors, themed } from "../../src/theme";
 
 const assessments = content.list("assessment");
 const pyqSets = assessments.filter(isPyqEntry);
@@ -12,12 +12,15 @@ const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0),
 
 /** Exams hub: mock tests, AIAPGET preparation, previous-year questions. */
 export default function ExamsScreen() {
+  const st = useSt();
+  const colors = useColors();
+
   const { t, locale } = useApp();
   return (
     <Screen>
       <View style={st.grid}>
-        <Tile href="/mock" icon="timer-outline" title={t("mock_test")} subtitle={countLabel(locale, totalQuestions, "questions")} {...palette.sindoor} />
-        <Tile href="/exams/aiapget" icon="ribbon-outline" title={t("aiapget_prep")} subtitle={t("aiapget_prep_sub")} {...palette.nila} />
+        <Tile href="/mock" icon="timer-outline" title={t("mock_test")} subtitle={countLabel(locale, totalQuestions, "questions")} {...paletteFor(colors).sindoor} />
+        <Tile href="/exams/aiapget" icon="ribbon-outline" title={t("aiapget_prep")} subtitle={t("aiapget_prep_sub")} {...paletteFor(colors).nila} />
       </View>
       <Card>
         <H2>{t("aiapget_pyq")}</H2>
@@ -33,4 +36,4 @@ export default function ExamsScreen() {
   );
 }
 
-const st = StyleSheet.create({ grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 } });
+const useSt = themed((_colors) => StyleSheet.create({ grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 } }));

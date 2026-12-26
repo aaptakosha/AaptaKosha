@@ -8,7 +8,7 @@ import { titleOf } from "../../../../src/links";
 import { notesBySubject } from "../../../../src/notes-data";
 import { findSubjectIn, useCurricula } from "../../../../src/bams";
 import { useApp } from "../../../../src/providers";
-import { colors } from "../../../../src/theme";
+import { useColors } from "../../../../src/theme";
 import { router } from "expo-router";
 import { titlePair } from "../../../../src/title-pair";
 
@@ -28,7 +28,8 @@ const paperHeading = (p: { name: string; label: { en: string; hi: string } }, lo
  * Notes are shown only inside units; notes not mapped to any unit appear in a small "Other notes" card at the bottom,
  * followed by a single link to the subject's full notes library.
  */
-export default function SubjectScreen() {
+export default function SubjectScreen() {  const colors = useColors();
+
   const { year, subject } = useLocalSearchParams<{ year: string; subject: string }>();
   const { t, locale } = useApp();
   const curricula = useCurricula();

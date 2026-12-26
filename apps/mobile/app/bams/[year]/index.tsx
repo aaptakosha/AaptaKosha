@@ -6,13 +6,14 @@ import { LevelCard, LevelCover } from "../../../src/components/level-card";
 import { ComingSoon, Loading, P, Screen } from "../../../src/components/ui";
 import { useCurricula } from "../../../src/bams";
 import { useApp } from "../../../src/providers";
-import { colors } from "../../../src/theme";
+import { useColors } from "../../../src/theme";
 import { titlePair } from "../../../src/title-pair";
 
 const entry = (id: string) => content.entry(id);
 
 /** One professional year: cover, then subject cards (greyed "Coming soon" when nothing is linked yet). */
-export default function YearScreen() {
+export default function YearScreen() {  const colors = useColors();
+
   const { year } = useLocalSearchParams<{ year: string }>();
   const { t, locale } = useApp();
   const curricula = useCurricula();

@@ -5,10 +5,11 @@ import { Card, LinkRow, P, Screen } from "../../src/components/ui";
 import { titleOf } from "../../src/links";
 import { notesBySubject } from "../../src/notes-data";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { useColors } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
 
-export default function SubjectNotes() {
+export default function SubjectNotes() {  const colors = useColors();
+
   const { subject } = useLocalSearchParams<{ subject: string }>();
   const { locale } = useApp();
   const g = notesBySubject.find((x) => x.subject === subject);

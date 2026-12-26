@@ -8,9 +8,10 @@ import { Pressable, StyleSheet, Text, View } from "react-native";
 import { computeWeeklySummary, fill, subjectName, weeklyLine, weeklyRange, MIN_SUBJECT_QUESTIONS, type WeeklySubject } from "@aaptakosha/core";
 import { useApp } from "../providers";
 import { Card, P, ProgressBar } from "./ui";
-import { colors } from "../theme";
+import { themed, useColors } from "../theme";
 
 export function WeeklySummaryCard({ chapterIds }: { chapterIds: readonly string[] }) {
+  const st = useSt();
   const { t, locale, data } = useApp();
   const [open, setOpen] = useState(false);
   const week = useMemo(() => computeWeeklySummary(data, new Date(), { chapterIds: new Set(chapterIds) }), [data, chapterIds]);
@@ -66,6 +67,7 @@ export function WeeklySummaryCard({ chapterIds }: { chapterIds: readonly string[
 }
 
 function Figure({ value, label, sub }: { value: string; label: string; sub?: string }) {
+  const st = useSt();
   return (
     <View style={st.figure}>
       <Text style={st.figureValue}>{value}</Text>
@@ -76,6 +78,8 @@ function Figure({ value, label, sub }: { value: string; label: string; sub?: str
 }
 
 function SubjectRow({ subject }: { subject: WeeklySubject }) {
+  const colors = useColors();
+  const st = useSt();
   const { t, locale } = useApp();
   const moved = subject.change !== undefined && subject.change !== 0;
   const up = (subject.change ?? 0) > 0;
@@ -96,7 +100,7 @@ function SubjectRow({ subject }: { subject: WeeklySubject }) {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   head: { flexDirection: "row", justifyContent: "space-between", alignItems: "baseline", gap: 10, flexWrap: "wrap" },
   title: { fontSize: 16, fontWeight: "700", color: colors.forest },
   line: { fontSize: 17, lineHeight: 26, color: colors.ink },
@@ -112,4 +116,4 @@ const st = StyleSheet.create({
   subjectName: { flex: 1, fontSize: 14, color: colors.ink },
   subjectFigures: { fontSize: 13, color: colors.muted, fontVariant: ["tabular-nums"] },
   change: { fontSize: 13, fontWeight: "700", fontVariant: ["tabular-nums"] },
-});
+}));

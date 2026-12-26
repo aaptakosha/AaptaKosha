@@ -7,7 +7,7 @@ import { ComingSoon, Loading, P, Screen, Tile } from "../../src/components/ui";
 import { aiapget, assessments, practiceSubjects } from "../../src/practice-data";
 import { useApp } from "../../src/providers";
 import { scoreLine, scoreMatch } from "../../src/score";
-import { colors, palette } from "../../src/theme";
+import { paletteFor, useColors, themed } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
 
 const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
@@ -21,7 +21,9 @@ type TabKey = "y1" | "y2" | "y3" | "aiapget";
  * here: the samhita-wise list is gone because all of its sets already sit under their own paper.
  * Year membership comes from the NCISM curriculum content, not a list in this file.
  */
-export default function PracticeTab() {
+export default function PracticeTab() {  const colors = useColors();
+  const st = useSt();
+
   const { t, locale, data } = useApp();
   const curricula = useCurricula();
   const [tab, setTab] = useState<TabKey>("y1");
@@ -44,8 +46,8 @@ export default function PracticeTab() {
   return (
     <Screen>
       <View style={st.tiles}>
-        <Tile href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} subtitle={t("daily_quiz_sub")} {...palette.nila} />
-        <Tile href="/flashcards" icon="albums-outline" title={t("nav_flashcards")} subtitle="SM-2" {...palette.plum} />
+        <Tile href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} subtitle={t("daily_quiz_sub")} {...paletteFor(colors).nila} />
+        <Tile href="/flashcards" icon="albums-outline" title={t("nav_flashcards")} subtitle="SM-2" {...paletteFor(colors).plum} />
       </View>
 
       <LibraryRow
@@ -121,7 +123,7 @@ export default function PracticeTab() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   tiles: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
   tabs: { flexDirection: "row", gap: 3, backgroundColor: colors.paperDeep, borderRadius: 13, padding: 3 },
   // 14 + a 16dp line = 44dp, Android's minimum touch target; the container grows to 52.
@@ -133,4 +135,4 @@ const st = StyleSheet.create({
   subText: { flexShrink: 1, fontSize: 11.5, color: colors.muted },
   subCount: { fontSize: 11.5, fontWeight: "700", color: colors.muted },
   list: { marginTop: 2 },
-});
+}));

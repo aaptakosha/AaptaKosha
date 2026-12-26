@@ -6,12 +6,10 @@ import { content } from "@aaptakosha/content";
 import { Card, Loading, P, Screen } from "../src/components/ui";
 import { GroupTitle, LevelCard } from "../src/components/level-card";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { useColors, themed } from "../src/theme";
 import { useAsync } from "../src/use-content";
 
 type Deck = { deck_id: string; title: string; cards: Flashcard[] };
-
-const GRADE_COLORS: Record<ReviewButton, string> = { again: colors.bad, hard: colors.turmeric, good: colors.forest, easy: colors.ok };
 
 /** SM-2 spaced-repetition review across the flashcard decks and the Dravya cards. */
 export default function FlashcardsScreen() {
@@ -27,6 +25,10 @@ export default function FlashcardsScreen() {
 }
 
 function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?: string; dravyaIds: string[] }) {
+  const colors = useColors();
+  const GRADE_COLORS: Record<ReviewButton, string> = { again: colors.badFill, hard: colors.turmericFill, good: colors.forestFill, easy: colors.okFill };
+  const st = useSt();
+
   const { t, data, update, locale } = useApp();
   const hi = locale === "hi";
   const [mode, setMode] = useState<"review" | "browse">("review");
@@ -84,7 +86,7 @@ function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?
       <View style={st.modes}>
         {(["review", "browse"] as const).map((m) => (
           <Pressable key={m} accessibilityRole="button" accessibilityState={{ selected: mode === m }} onPress={() => setMode(m)} style={[st.mode, mode === m && st.modeOn]}>
-            <Text style={[st.chipText, mode === m && { color: "#fff", fontWeight: "700" }]}>
+            <Text style={[st.chipText, mode === m && { color: colors.onForest, fontWeight: "700" }]}>
               {m === "review" ? (hi ? "दोहराएँ (SM-2)" : "Review (SM-2)") : hi ? `सभी कार्ड देखें (${cards.length})` : `Browse all (${cards.length})`}
             </Text>
           </Pressable>
@@ -115,7 +117,7 @@ function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?
           <P>🌿 {t("all_done")}</P>
           {cards.length ? (
             <Pressable accessibilityRole="button" onPress={() => setMode("browse")} style={[st.mode, st.modeOn]}>
-              <Text style={{ color: "#fff", fontWeight: "700" }}>{hi ? "सभी कार्ड फिर से देखें →" : "Browse all cards again →"}</Text>
+              <Text style={{ color: colors.onForest, fontWeight: "700" }}>{hi ? "सभी कार्ड फिर से देखें →" : "Browse all cards again →"}</Text>
             </Pressable>
           ) : null}
         </Card>
@@ -127,7 +129,9 @@ function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?
 }
 
 /** Every card in the deck, swipe left/right; tap a card to flip it. Does not change the SM-2 schedule. */
-function Browse({ cards }: { cards: Flashcard[] }) {
+function Browse({ cards }: { cards: Flashcard[] }) {  const colors = useColors();
+  const st = useSt();
+
   const { locale } = useApp();
   const { width } = useWindowDimensions();
   const w = width - 32;
@@ -167,7 +171,8 @@ function Browse({ cards }: { cards: Flashcard[] }) {
 }
 
 /** Deck cards grouped by subject (curriculum order); each opens a review of that deck. */
-function DeckGroups({ decks }: { decks: Deck[] }) {
+function DeckGroups({ decks }: { decks: Deck[] }) {  const colors = useColors();
+
   const { t, locale, data } = useApp();
   const subjectOf = (id: string) => (id.startsWith("deck.sarangadhara") ? "samhita" : content.entry(id.replace(/^deck\.(dravya\.)/, "$1"))?.subject_ids?.[0]);
   const groups = groupBySubject(decks, (d) => subjectOf(d.deck_id), SUBJECT_ORDER);
@@ -198,19 +203,19 @@ function DeckGroups({ decks }: { decks: Deck[] }) {
 
 const SUBJECT_ORDER = ["AyUG-SN-AI", "AyUG-PV", "AyUG-SA1", "AyUG-RS", "AyUG-KS", "AyUG-RB", "AyUG-AT", "AyUG-SA2", "AyUG-DG", "AyUG-RN", "AyUG-SW"];
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   decks: { gap: 8, paddingVertical: 2 },
   modes: { flexDirection: "row", gap: 8 },
   mode: { borderWidth: 1, borderColor: colors.forest, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 7 },
   modeOn: { backgroundColor: colors.forest },
-  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6, backgroundColor: "#fff" },
+  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6, backgroundColor: colors.fieldBg },
   chipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   chipText: { color: colors.muted, fontSize: 13 },
-  card: { minHeight: 260, backgroundColor: "#fff", borderRadius: 18, borderWidth: 1, borderColor: colors.line, padding: 20, justifyContent: "center", alignItems: "center", gap: 12 },
+  card: { minHeight: 260, backgroundColor: colors.fieldBg, borderRadius: 18, borderWidth: 1, borderColor: colors.line, padding: 20, justifyContent: "center", alignItems: "center", gap: 12 },
   front: { fontSize: 14, color: colors.muted, textAlign: "center" },
   face: { fontSize: 20, lineHeight: 32, color: colors.ink, textAlign: "center" },
   hint: { fontSize: 13, color: colors.forest, fontWeight: "700" },
   grades: { flexDirection: "row", gap: 8 },
   grade: { flex: 1, borderRadius: 12, paddingVertical: 12, alignItems: "center" },
-  gradeText: { color: "#fff", fontWeight: "700" },
-});
+  gradeText: { color: colors.onForest, fontWeight: "700" },
+}));

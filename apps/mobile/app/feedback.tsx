@@ -10,7 +10,7 @@ import { filledTooFast, type MessageKey } from "@aaptakosha/core";
 import { Button, Notice, P, Screen } from "../src/components/ui";
 import { useApp } from "../src/providers";
 import { supabase } from "../src/supabase";
-import { colors } from "../src/theme";
+import { useColors, themed } from "../src/theme";
 
 type Kind = "general" | "content_error" | "bug";
 const KINDS: { kind: Kind; key: MessageKey }[] = [
@@ -21,7 +21,9 @@ const KINDS: { kind: Kind; key: MessageKey }[] = [
 const MAX_MESSAGE = 2000;
 const isKind = (v: unknown): v is Kind => v === "general" || v === "content_error" || v === "bug";
 
-export default function FeedbackScreen() {
+export default function FeedbackScreen() {  const colors = useColors();
+  const st = useSt();
+
   const params = useLocalSearchParams<{ kind?: string; ref?: string }>();
   const { t, session, configured } = useApp();
   const contentRef = params.ref?.slice(0, 200);
@@ -123,13 +125,13 @@ export default function FeedbackScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   label: { fontWeight: "700", color: colors.ink, marginTop: 4 },
   row: { flexDirection: "row", gap: 8, flexWrap: "wrap" },
-  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6, backgroundColor: "#fff" },
+  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6, backgroundColor: colors.fieldBg },
   chipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   chipText: { color: colors.muted },
   star: { fontSize: 30, color: colors.muted },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: "#fff", fontSize: 15, textAlignVertical: "top", color: colors.ink },
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: colors.fieldBg, fontSize: 15, textAlignVertical: "top", color: colors.ink },
   error: { color: colors.bad, fontWeight: "600" },
-});
+}));

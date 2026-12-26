@@ -8,11 +8,13 @@ import { Modal, Pressable, StyleSheet, Text, TextInput, View } from "react-nativ
 import { deleteNote, isBookmarked, liveNotes, toggleBookmark, upsertNote } from "@aaptakosha/core";
 import { useApp } from "../providers";
 import type { TintColors } from "../reader-settings";
-import { colors } from "../theme";
+import { useColors, themed } from "../theme";
 import { Button } from "./ui";
 
 /** The ⋯ button; ★ when the verse is bookmarked. */
-export function VerseMenuButton({ contentId, verseId, label, tint, onAddNote }: { contentId: string; verseId: string; label: string; tint: TintColors; onAddNote: () => void }) {
+export function VerseMenuButton({ contentId, verseId, label, tint, onAddNote }: { contentId: string; verseId: string; label: string; tint: TintColors; onAddNote: () => void }) {  const colors = useColors();
+  const st = useSt();
+
   const { t, data, update } = useApp();
   const [open, setOpen] = useState(false);
   const marked = isBookmarked(data, contentId, verseId);
@@ -43,7 +45,9 @@ export function VerseMenuButton({ contentId, verseId, label, tint, onAddNote }: 
 }
 
 /** The learner's notes on one verse, with edit/delete, and the editor when open. */
-export function VerseNotes({ contentId, verseId, editing, setEditing, tint }: { contentId: string; verseId: string; editing: string | null; setEditing: (id: string | null) => void; tint: TintColors }) {
+export function VerseNotes({ contentId, verseId, editing, setEditing, tint }: { contentId: string; verseId: string; editing: string | null; setEditing: (id: string | null) => void; tint: TintColors }) {  const colors = useColors();
+  const st = useSt();
+
   const { t, data, update } = useApp();
   const notes = liveNotes(data, contentId).filter((n) => n.verse_id === verseId);
   const [draft, setDraft] = useState("");
@@ -86,10 +90,10 @@ export function VerseNotes({ contentId, verseId, editing, setEditing, tint }: { 
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   btn: { borderWidth: 1, borderRadius: 999, minWidth: 34, height: 30, paddingHorizontal: 8, alignItems: "center", justifyContent: "center", marginLeft: "auto" },
   btnText: { fontSize: 16, fontWeight: "700", lineHeight: 18 },
-  backdrop: { flex: 1, backgroundColor: "rgba(0,0,0,0.3)", justifyContent: "center", padding: 32 },
+  backdrop: { flex: 1, backgroundColor: colors.overlay, justifyContent: "center", padding: 32 },
   menu: { backgroundColor: colors.card, borderRadius: 16, paddingVertical: 8, overflow: "hidden" },
   menuTitle: { fontSize: 13, color: colors.muted, paddingHorizontal: 18, paddingVertical: 8 },
   item: { flexDirection: "row", alignItems: "center", gap: 12, paddingHorizontal: 18, paddingVertical: 14 },
@@ -99,5 +103,5 @@ const st = StyleSheet.create({
   note: { borderRadius: 10, padding: 10, gap: 4 },
   noteText: { fontSize: 15 },
   link: { textDecorationLine: "underline", fontSize: 13 },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, minHeight: 80, backgroundColor: "#fff", fontSize: 15, textAlignVertical: "top", color: colors.ink },
-});
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, minHeight: 80, backgroundColor: colors.fieldBg, fontSize: 15, textAlignVertical: "top", color: colors.ink },
+}));

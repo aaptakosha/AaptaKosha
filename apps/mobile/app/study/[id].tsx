@@ -3,13 +3,13 @@ import { StyleSheet, Text, View } from "react-native";
 import { curriculumVersesInOrder, noteReviewBadge, type CurriculumChapter, type StudyModule, type StudyNote } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Markdown } from "../../src/components/markdown";
-import { Button, Card, Eyebrow, H1, H2, Loading, P, Sanskrit, Screen, s } from "../../src/components/ui";
+import { Button, Card, Eyebrow, H1, H2, Loading, P, Sanskrit, Screen, useS } from "../../src/components/ui";
 import { ReviewBadge } from "../../src/components/review-badge";
 import { VerseActions } from "../../src/components/verse-actions";
 import { titleOf } from "../../src/links";
 import { useApp } from "../../src/providers";
 import { useScrollProgress } from "../../src/scroll-progress";
-import { colors } from "../../src/theme";
+import { useColors, themed } from "../../src/theme";
 import { useContent } from "../../src/use-content";
 
 const KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]);
@@ -48,6 +48,9 @@ function Note({ doc }: { doc: StudyNote }) {
 }
 
 function Table({ headers, rows }: { headers: string[]; rows: string[][] }) {
+  const colors = useColors();
+  const st = useSt();
+
   return (
     <View style={st.table}>
       {[headers, ...rows].map((r, i) => (
@@ -60,6 +63,8 @@ function Table({ headers, rows }: { headers: string[]; rows: string[][] }) {
 }
 
 function Module({ doc }: { doc: StudyModule }) {
+  const s = useS();  const st = useSt();
+
   const { t } = useApp();
   const rel = doc.related ?? {};
   return (
@@ -107,6 +112,8 @@ function Module({ doc }: { doc: StudyModule }) {
 }
 
 function Chapter({ doc }: { doc: CurriculumChapter }) {
+  const s = useS();  const st = useSt();
+
   const { t } = useApp();
   const verses = curriculumVersesInOrder(doc);
   const samhita = doc.samhita_ref && content.has(doc.samhita_ref) ? doc.samhita_ref : undefined;
@@ -149,10 +156,10 @@ function Chapter({ doc }: { doc: CurriculumChapter }) {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   table: { borderWidth: 1, borderColor: colors.line, borderRadius: 8, overflow: "hidden" },
   tr: { flexDirection: "row", borderBottomWidth: 1, borderBottomColor: colors.line },
   td: { flex: 1, padding: 6, fontSize: 14, color: colors.ink },
   actions: { flexDirection: "row", gap: 8, flexWrap: "wrap" },
   label: { fontWeight: "700", color: colors.turmeric },
-});
+}));

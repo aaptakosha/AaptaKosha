@@ -5,10 +5,11 @@ import { P, Screen } from "../../../src/components/ui";
 import { aiapget } from "../../../src/practice-data";
 import { useApp } from "../../../src/providers";
 import { scoreLine, scoreMatch } from "../../../src/score";
-import { colors } from "../../../src/theme";
+import { useColors } from "../../../src/theme";
 
 /** One AIAPGET year: the timed full paper (+4 / −1) and its parts as cards with best score. */
-export default function AiapgetYearScreen() {
+export default function AiapgetYearScreen() {  const colors = useColors();
+
   const { year } = useLocalSearchParams<{ year: string }>();
   const { t, locale, data } = useApp();
   const y = aiapget.find((x) => String(x.year) === year);

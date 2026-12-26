@@ -4,13 +4,14 @@ import { ActivityIndicator } from "react-native";
 import { completeAuth } from "../../src/auth";
 import { Button, Card, P, Screen } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { useColors } from "../../src/theme";
 
 /**
  * Landing route for aaptakosha://auth/callback (Google, email sign-in link,
  * sign-up confirmation, password reset). Exchanges the PKCE code for a session.
  */
-export default function AuthCallback() {
+export default function AuthCallback() {  const colors = useColors();
+
   const params = useLocalSearchParams<Record<string, string>>();
   const { t } = useApp();
   const [error, setError] = useState<string | null>(null);
