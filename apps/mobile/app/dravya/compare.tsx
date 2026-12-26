@@ -4,11 +4,13 @@ import { COMPARE_MAX, compareRows, parseDravyaIds, type DravyaSet, type MessageK
 import { content } from "@aaptakosha/content";
 import { Button, Card, Loading, P, Screen } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { useColors, themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
 /** Side-by-side comparison of 2–3 dravya: one card per property, one line per dravya. */
-export default function DravyaCompare() {
+export default function DravyaCompare() {  const colors = useColors();
+  const st = useSt();
+
   const { ids } = useLocalSearchParams<{ ids?: string }>();
   const { t, locale } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
@@ -41,11 +43,11 @@ export default function DravyaCompare() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   title: { fontSize: 22, fontWeight: "700", color: colors.forest },
   k: { fontWeight: "700", color: colors.turmericText, marginBottom: 4 },
   row: { flexDirection: "row", gap: 8, paddingVertical: 4, borderTopWidth: 1, borderTopColor: colors.line },
   name: { width: 96, fontWeight: "700", color: colors.forest },
   v: { flex: 1, color: colors.ink },
   soon: { alignSelf: "flex-start", fontSize: 12, color: colors.muted, backgroundColor: colors.paperDeep, paddingHorizontal: 9, paddingVertical: 2, borderRadius: 999, overflow: "hidden" },
-});
+}));

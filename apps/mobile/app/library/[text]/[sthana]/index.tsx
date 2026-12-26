@@ -4,21 +4,24 @@ import { chapterState, divisionGroups, divisionSummary, findDivision, findText }
 import { chapterLinks, content, samhitaStructures } from "@aaptakosha/content";
 import { LinkPress, P, Screen, SoonBadge } from "../../../../src/components/ui";
 import { useApp } from "../../../../src/providers";
-import { colors, samhitaAccent } from "../../../../src/theme";
-import { libraryStyles as st } from "../../../../src/components/library-styles";
+import { samhitaAccent, useColors } from "../../../../src/theme";
+import { useLibraryStyles as useSt } from "../../../../src/components/library-styles";
 import { titleLines } from "../../../../src/title-pair";
 
 const has = (id: string) => content.has(id);
 
 /** One Sthana/Khanda: its intro and every chapter (unwritten ones greyed "Coming soon"); a chapter opens its hub. */
 export default function SthanaScreen() {
+  const st = useSt();
+  const colors = useColors();
+
   const { text, sthana } = useLocalSearchParams<{ text: string; sthana: string }>();
   const { locale, data } = useApp();
   const t = text ? findText(samhitaStructures, text) : undefined;
   const d = sthana ? findDivision(t, sthana) : undefined;
   if (!t || !d) return <Screen><P>Not found</P></Screen>;
   const s = divisionSummary(d, has, chapterLinks);
-  const accent = samhitaAccent(t.text_id);
+  const accent = samhitaAccent(colors, t.text_id);
   const L = (b: { en: string; hi: string }) => b[locale];
   return (
     <Screen>

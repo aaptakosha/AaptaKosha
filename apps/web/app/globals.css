@@ -844,6 +844,32 @@ span.review-badge { cursor: default; }
 .about-points { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
 .about-points li { padding-left: 2px; }
 
+/* ---------- exam countdown and pacing (Dec 2026) ---------- */
+/* One card per scope: the days left, one quiet line, and a disclosure with the arithmetic. */
+.exam-plan-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.exam-count { display: flex; align-items: baseline; gap: 8px; margin: 2px 0 8px; }
+.exam-count b { font-size: 2.4rem; line-height: 1; font-weight: 700; color: var(--neem); font-variant-numeric: tabular-nums; }
+.exam-line { font-size: 1.05rem; margin: 0 0 6px; }
+.exam-target { font-weight: 700; }
+.exam-form { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) auto; gap: 14px; align-items: end; }
+.exam-field { display: grid; gap: 6px; min-width: 0; }
+.exam-field label { font-weight: 700; font-size: 0.85rem; color: var(--neem); }
+.exam-field select, .exam-field input { font: inherit; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--patra-light); color: var(--masi); max-width: 100%; }
+.exam-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0 0; }
+.exam-derivation { margin-top: 10px; overflow-x: auto; }
+.exam-derivation > summary { cursor: pointer; color: var(--neem); font-weight: 600; padding: 6px 0; }
+.exam-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin-top: 6px; }
+.exam-table th, .exam-table td { padding: 6px 6px; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
+.exam-table th:first-child, .exam-table td:first-child { text-align: left; }
+.exam-table thead th { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.exam-table tbody th { font-weight: 600; color: var(--masi); }
+.exam-notes { margin: 8px 0 0; }
+.exam-empty { border-style: dashed; }
+@media (max-width: 640px) {
+  .exam-form { grid-template-columns: 1fr; }
+  .exam-count b { font-size: 2rem; }
+  .exam-table { font-size: 0.84rem; }
+  .exam-table th, .exam-table td { padding: 5px 4px; }
 /* ---------- weekly summary (/progress) ---------- */
 .weekly { display: grid; gap: 8px; }
 .weekly-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }

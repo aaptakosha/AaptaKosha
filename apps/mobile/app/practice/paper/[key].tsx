@@ -12,7 +12,7 @@ import { Button, Card, Eyebrow, Loading, Notice, P, Screen } from "../../../src/
 import { hrefFor, titleOf } from "../../../src/links";
 import { useApp } from "../../../src/providers";
 import { SITE_URL } from "../../../src/site";
-import { colors } from "../../../src/theme";
+import { useColors, themed } from "../../../src/theme";
 import { useAsync } from "../../../src/use-content";
 
 type RefLink = { href: Href; label: string };
@@ -66,7 +66,9 @@ export default function PaperScreen() {
   );
 }
 
-function FullPaper({ questions, durationMinutes, marking, totalInPaper, legend }: { questions: PoolQuestion[]; durationMinutes: number; marking: { correct: number; wrong: number }; totalInPaper: number; legend: string }) {
+function FullPaper({ questions, durationMinutes, marking, totalInPaper, legend }: { questions: PoolQuestion[]; durationMinutes: number; marking: { correct: number; wrong: number }; totalInPaper: number; legend: string }) {  const colors = useColors();
+  const st = useSt();
+
   const { locale } = useApp();
   const hi = locale === "hi";
   const [started, setStarted] = useState(false);
@@ -157,7 +159,7 @@ function FullPaper({ questions, durationMinutes, marking, totalInPaper, legend }
             accessibilityLabel={`${hi ? "प्रश्न" : "Question"} ${x.source_number ?? i + 1}${answers[x.question_id] ? (hi ? ", उत्तर दिया" : ", answered") : ""}`}
             style={[st.cell, answers[x.question_id] ? st.cellDone : null, i === index && st.cellCurrent]}
           >
-            <Text style={[st.cellText, answers[x.question_id] ? { color: "#fff" } : null]}>{x.source_number ?? i + 1}</Text>
+            <Text style={[st.cellText, answers[x.question_id] ? { color: colors.onForest } : null]}>{x.source_number ?? i + 1}</Text>
           </Pressable>
         ))}
       </View>
@@ -166,7 +168,9 @@ function FullPaper({ questions, durationMinutes, marking, totalInPaper, legend }
   );
 }
 
-function PaperQuestion({ q, selected, onSelect, review, refLinks = {} }: { q: PoolQuestion; selected: string | null; onSelect?: (id: string) => void; review?: boolean; refLinks?: Record<string, RefLink> }) {
+function PaperQuestion({ q, selected, onSelect, review, refLinks = {} }: { q: PoolQuestion; selected: string | null; onSelect?: (id: string) => void; review?: boolean; refLinks?: Record<string, RefLink> }) {  const colors = useColors();
+  const st = useSt();
+
   const { t, locale } = useApp();
   const hi = locale === "hi";
   const status = answerStatus(q);
@@ -221,7 +225,7 @@ function PaperQuestion({ q, selected, onSelect, review, refLinks = {} }: { q: Po
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   lead: { fontSize: 17, fontWeight: "700", color: colors.ink, textAlign: "center" },
   score: { fontSize: 34, fontWeight: "700", color: colors.forest },
   h2: { fontSize: 18, fontWeight: "700", color: colors.forest },
@@ -230,13 +234,13 @@ const st = StyleSheet.create({
   timer: { fontSize: 18, fontWeight: "700", color: colors.forest, fontVariant: ["tabular-nums"] },
   nav: { flexDirection: "row", gap: 10, flexWrap: "wrap" },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 6 },
-  cell: { width: 40, height: 36, borderRadius: 8, borderWidth: 1, borderColor: colors.line, alignItems: "center", justifyContent: "center", backgroundColor: "#fff" },
+  cell: { width: 40, height: 36, borderRadius: 8, borderWidth: 1, borderColor: colors.line, alignItems: "center", justifyContent: "center", backgroundColor: colors.fieldBg },
   cellDone: { backgroundColor: colors.forest, borderColor: colors.forest },
   cellCurrent: { borderColor: colors.turmeric, borderWidth: 2 },
   cellText: { fontSize: 13, color: colors.ink, fontVariant: ["tabular-nums"] },
   prompt: { fontSize: 16, lineHeight: 25, color: colors.ink },
   figure: { width: "100%", height: 200 },
-  option: { flexDirection: "row", gap: 10, alignItems: "flex-start", borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 12, backgroundColor: "#fff" },
+  option: { flexDirection: "row", gap: 10, alignItems: "flex-start", borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 12, backgroundColor: colors.fieldBg },
   optSel: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   optOk: { borderColor: colors.ok, backgroundColor: colors.okSoft },
   optBad: { borderColor: colors.bad, backgroundColor: colors.badSoft },
@@ -244,4 +248,4 @@ const st = StyleSheet.create({
   optText: { flex: 1, fontSize: 15, lineHeight: 22, color: colors.ink },
   mark: { fontWeight: "700", fontSize: 16 },
   ref: { color: colors.forest, textDecorationLine: "underline", fontSize: 14 },
-});
+}));

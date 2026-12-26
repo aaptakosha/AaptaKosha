@@ -14,16 +14,24 @@ import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
 import { useYear } from "../../src/year";
 import { YearChips } from "../../src/components/year-choices";
-import { colors } from "../../src/theme";
+import { useColors, useTheme, themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
 const chapters = content.list("samhita_chapter");
 const CHAPTER_IDS = chapters.map((c) => c.content_id);
 
+/** The three appearance states, the same as the website's switch. */
+const THEME_CHOICES = ["system", "light", "dark"] as const;
+const themeLabel = (c: (typeof THEME_CHOICES)[number], locale: Locale) =>
+  c === "system" ? (locale === "hi" ? "यन्त्र अनुसार" : "Device") : c === "light" ? (locale === "hi" ? "उजला" : "Light") : locale === "hi" ? "गहरा" : "Dark";
+
 /** Profile tab: account and sync, language, progress and streaks, bookmarks/notes, feedback. */
-export default function ProfileTab() {
+export default function ProfileTab() {  const colors = useColors();
+  const st = useSt();
+
   const { t, locale, setLocale, data, session, configured, sync, syncNow, signOut } = useApp();
   const { year, choose: chooseYear } = useYear();
+  const { choice, setChoice } = useTheme();
   const cardIds = useAsync(async () => {
     const decks = await content.decks();
     const dravya = await content.getMany("dravya_set");
@@ -68,6 +76,15 @@ export default function ProfileTab() {
         <P muted small>{t("year_change_note")}</P>
         <YearChips year={year} locale={locale} onChoose={chooseYear} noneLabel={t("year_your")} />
         <P muted small>{year ? (BAMS_YEARS.find((y) => y.year === year)?.title[locale] ?? "") : t("year_not_set")}</P>
+        <H2>{locale === "hi" ? "रंग" : "Appearance"}</H2>
+        <P small muted>{locale === "hi" ? "यन्त्र अनुसार अपने आप, या उजला/गहरा तय करें। यह चुनाव इस फ़ोन पर याद रहता है।" : "Follow the device, or pin light or dark. The choice is remembered on this phone."}</P>
+        <View style={st.row} accessibilityRole="radiogroup">
+          {THEME_CHOICES.map((c) => (
+            <Pressable key={c} accessibilityRole="radio" accessibilityState={{ checked: choice === c }} onPress={() => setChoice(c)} style={[st.chip, choice === c && st.chipOn]}>
+              <Text style={[st.chipText, choice === c && { color: colors.forest, fontWeight: "700" }]}>{themeLabel(c, locale)}</Text>
+            </Pressable>
+          ))}
+        </View>
       </Card>
       <WeeklySummaryCard chapterIds={CHAPTER_IDS} />
 
@@ -107,6 +124,7 @@ export default function ProfileTab() {
         <MeTile href="/bookmarks" icon="star-outline" title={t("nav_bookmarks")} count={d.bookmarks} tone={colors.turmericText} />
         <MeTile href="/notes" icon="create-outline" title={t("nav_notes")} count={d.notes} tone={colors.plum} />
         <MeTile href="/search" icon="search-outline" title={t("search")} tone={colors.nila} />
+        <MeTile href="/exam-countdown" icon="calendar-outline" title={t("exam_title")} tone={colors.sindoor} />
         <MeTile href="/notifications" icon="notifications-outline" title={t("notifications_title")} tone={colors.forest} />
         <MeTile href="/roadmap" icon="compass-outline" title={locale === "hi" ? "आगामी सुविधाएँ" : "Roadmap"} tone={colors.ochreText} />
         <MeTile href="/feedback" icon="chatbubble-ellipses-outline" title={t("feedback")} tone={colors.sindoor} />
@@ -140,11 +158,13 @@ export default function ProfileTab() {
 }
 
 /** One Me shortcut as a card in a 2-column grid: icon, title and (where relevant) a count. */
-function MeTile({ href, icon, title, count, tone }: { href: Href; icon: ComponentProps<typeof Ionicons>["name"]; title: string; count?: number; tone: string }) {
+function MeTile({ href, icon, title, count, tone }: { href: Href; icon: ComponentProps<typeof Ionicons>["name"]; title: string; count?: number; tone: string }) {  const colors = useColors();
+  const st = useSt();
+
   return (
     <LinkPress href={href} style={st.tile} accessibilityLabel={count === undefined ? title : `${title}, ${count}`}>
       <View style={st.tileTop}>
-        <View style={[st.tileIcon, { backgroundColor: tone }]}><Ionicons name={icon} size={20} color="#fff" /></View>
+        <View style={[st.tileIcon, { backgroundColor: tone }]}><Ionicons name={icon} size={20} color={colors.onAccent} /></View>
         {count !== undefined ? <Text style={[st.tileCount, { color: tone }]}>{count}</Text> : <Ionicons name="chevron-forward" size={18} color={colors.muted} />}
       </View>
       <Text style={st.tileTitle} numberOfLines={2}>{title}</Text>
@@ -152,7 +172,8 @@ function MeTile({ href, icon, title, count, tone }: { href: Href; icon: Componen
   );
 }
 
-function Stat({ value, label, sub }: { value: string; label: string; sub?: string }) {
+function Stat({ value, label, sub }: { value: string; label: string; sub?: string }) {  const st = useSt();
+
   return (
     <Card style={st.stat}>
       <Text style={st.statValue}>{value}</Text>
@@ -162,10 +183,10 @@ function Stat({ value, label, sub }: { value: string; label: string; sub?: strin
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   row: { flexDirection: "row", gap: 10, flexWrap: "wrap", alignItems: "center" },
   between: { flexDirection: "row", justifyContent: "space-between" },
-  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 16, paddingVertical: 8, backgroundColor: "#fff" },
+  chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 16, paddingVertical: 8, backgroundColor: colors.fieldBg },
   chipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   chipText: { color: colors.muted, fontSize: 15 },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
@@ -174,7 +195,7 @@ const st = StyleSheet.create({
   heat: { flexDirection: "row", gap: 4, flexWrap: "wrap" },
   cell: { width: 18, height: 18, borderRadius: 4, backgroundColor: colors.line },
   link: { color: colors.forest, fontWeight: "700", textDecorationLine: "underline" },
-  tile: { width: "47%", flexGrow: 1, minHeight: 96, backgroundColor: colors.card, borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 12, gap: 10, justifyContent: "space-between", elevation: 1, shadowColor: "#000", shadowOpacity: 0.06, shadowRadius: 4, shadowOffset: { width: 0, height: 1 } },
+  tile: { width: "47%", flexGrow: 1, minHeight: 96, backgroundColor: colors.card, borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 12, gap: 10, justifyContent: "space-between", elevation: 1, shadowColor: colors.shadow, shadowOpacity: 0.06, shadowRadius: 4, shadowOffset: { width: 0, height: 1 } },
   tileTop: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" },
   tileIcon: { width: 36, height: 36, borderRadius: 11, alignItems: "center", justifyContent: "center" },
   tileCount: { fontSize: 20, fontWeight: "700" },
@@ -182,4 +203,4 @@ const st = StyleSheet.create({
   footer: { flexDirection: "row", flexWrap: "wrap", gap: 10 },
   footLink: { flexDirection: "row", alignItems: "center", gap: 6, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.card, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 8 },
   footText: { color: colors.forest, fontWeight: "600", fontSize: 14 },
-});
+}));

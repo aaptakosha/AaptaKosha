@@ -2,11 +2,12 @@ import Ionicons from "@expo/vector-icons/Ionicons";
 import { router, type Href } from "expo-router";
 import type { ComponentProps, ReactNode } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, type PressableProps, type ScrollViewProps, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
-import { colors, radius, space } from "../theme";
+import { radius, space, useColors, themed } from "../theme";
 
 type IconName = ComponentProps<typeof Ionicons>["name"];
 
-export function Screen({ children, scroll = true, scrollProps }: { children: ReactNode; scroll?: boolean; scrollProps?: ScrollViewProps }) {
+export function Screen({ children, scroll = true, scrollProps }: { children: ReactNode; scroll?: boolean; scrollProps?: ScrollViewProps }) {  const s = useS();
+
   if (!scroll) return <View style={s.screen}>{children}</View>;
   return (
     <ScrollView style={s.screen} contentContainerStyle={s.screenContent} keyboardShouldPersistTaps="handled" {...scrollProps}>
@@ -15,23 +16,29 @@ export function Screen({ children, scroll = true, scrollProps }: { children: Rea
   );
 }
 
-export function Card({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
+export function Card({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {  const s = useS();
+
   return <View style={[s.card, style]}>{children}</View>;
 }
 
-export function H1({ children }: { children: ReactNode }) {
+export function H1({ children }: { children: ReactNode }) {  const s = useS();
+
   return <Text style={s.h1}>{children}</Text>;
 }
-export function H2({ children }: { children: ReactNode }) {
+export function H2({ children }: { children: ReactNode }) {  const s = useS();
+
   return <Text style={s.h2}>{children}</Text>;
 }
-export function P({ children, muted, small, style }: { children: ReactNode; muted?: boolean; small?: boolean; style?: StyleProp<TextStyle> }) {
+export function P({ children, muted, small, style }: { children: ReactNode; muted?: boolean; small?: boolean; style?: StyleProp<TextStyle> }) {  const s = useS();
+
   return <Text style={[s.p, muted && s.muted, small && s.small, style]}>{children}</Text>;
 }
-export function Eyebrow({ children }: { children: ReactNode }) {
+export function Eyebrow({ children }: { children: ReactNode }) {  const s = useS();
+
   return <Text style={s.eyebrow}>{children}</Text>;
 }
-export function Sanskrit({ children, large }: { children: ReactNode; large?: boolean }) {
+export function Sanskrit({ children, large }: { children: ReactNode; large?: boolean }) {  const s = useS();
+
   return <Text style={[s.sanskrit, large && { fontSize: 21, lineHeight: 36 }]} selectable>{children}</Text>;
 }
 
@@ -49,7 +56,9 @@ export function Button({
   disabled?: boolean;
   small?: boolean;
   style?: StyleProp<ViewStyle>;
-}) {
+}) {  const colors = useColors();
+  const s = useS();
+
   const bg = variant === "solid" ? colors.forest : variant === "accent" ? colors.turmeric : variant === "danger" ? colors.bad : "transparent";
   return (
     <Pressable
@@ -82,7 +91,9 @@ export function LinkPress({ href, style, pressedStyle, children, ...rest }: Omit
   );
 }
 
-export function LinkRow({ href, title, subtitle, right }: { href: Href; title: string; subtitle?: string; right?: string }) {
+export function LinkRow({ href, title, subtitle, right }: { href: Href; title: string; subtitle?: string; right?: string }) {  const colors = useColors();
+  const s = useS();
+
   return (
     <LinkPress href={href} style={s.row} pressedStyle={{ backgroundColor: colors.forestSoft }}>
       <View style={{ flex: 1 }}>
@@ -95,15 +106,19 @@ export function LinkRow({ href, title, subtitle, right }: { href: Href; title: s
   );
 }
 
-export function Pill({ text, warn }: { text: string; warn?: boolean }) {
-  return <Text style={[s.pill, warn && { backgroundColor: colors.turmericSoft, color: "#8a5a13" }]}>{text}</Text>;
+export function Pill({ text, warn }: { text: string; warn?: boolean }) {  const colors = useColors();
+  const s = useS();
+
+  return <Text style={[s.pill, warn && { backgroundColor: colors.turmericSoft, color: colors.turmericText }]}>{text}</Text>;
 }
 
-export function Notice({ children }: { children: ReactNode }) {
+export function Notice({ children }: { children: ReactNode }) {  const s = useS();
+
   return <View style={s.notice}>{typeof children === "string" ? <Text style={s.p}>{children}</Text> : children}</View>;
 }
 
-export function ProgressBar({ percent }: { percent: number }) {
+export function ProgressBar({ percent }: { percent: number }) {  const s = useS();
+
   return (
     <View style={s.track}>
       <View style={[s.fill, { width: `${Math.max(0, Math.min(100, percent))}%` }]} />
@@ -111,7 +126,8 @@ export function ProgressBar({ percent }: { percent: number }) {
   );
 }
 
-export function Loading() {
+export function Loading() {  const colors = useColors();
+
   return (
     <View style={{ padding: 40 }}>
       <ActivityIndicator color={colors.forest} />
@@ -119,7 +135,7 @@ export function Loading() {
   );
 }
 
-export const s = StyleSheet.create({
+export const useS = themed((colors) => StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.paper },
   screenContent: { padding: space(4), paddingBottom: space(12), gap: space(3) },
   card: { backgroundColor: colors.card, borderRadius: radius, borderWidth: 1, borderColor: colors.line, padding: space(4), gap: space(2) },
@@ -133,7 +149,7 @@ export const s = StyleSheet.create({
   btn: { borderRadius: 999, paddingVertical: 12, paddingHorizontal: 18, alignItems: "center", justifyContent: "center" },
   btnGhost: { borderWidth: 1, borderColor: colors.forest },
   btnSmall: { paddingVertical: 7, paddingHorizontal: 14 },
-  btnText: { color: "#fff", fontWeight: "700", fontSize: 16 },
+  btnText: { color: colors.onForest, fontWeight: "700", fontSize: 16 },
   row: { flexDirection: "row", alignItems: "center", gap: space(2), paddingVertical: space(3), paddingHorizontal: space(2), borderBottomWidth: 1, borderBottomColor: colors.line },
   rowTitle: { fontSize: 16, color: colors.ink, fontWeight: "600" },
   chev: { fontSize: 22, color: colors.muted },
@@ -142,10 +158,11 @@ export const s = StyleSheet.create({
   track: { height: 8, borderRadius: 99, backgroundColor: colors.forestSoft, overflow: "hidden" },
   fill: { height: 8, borderRadius: 99, backgroundColor: colors.forest },
   layerLabel: { fontSize: 12, fontWeight: "700", color: colors.forest, letterSpacing: 0.4, marginTop: space(2) },
-});
+}));
 
 /** The Kosha mark (three palm leaves tied with a cord), drawn with Views so no SVG dependency is needed. Decorative. */
-export function KoshaMark({ size = 28 }: { size?: number }) {
+export function KoshaMark({ size = 28 }: { size?: number }) {  const colors = useColors();
+
   const u = size / 32;
   const leaf = (top: number, left: number, color: string) => (
     <View style={{ position: "absolute", top: top * u, left: left * u, width: 23 * u, height: 5.5 * u, borderRadius: 2.75 * u, backgroundColor: color }} />
@@ -168,7 +185,8 @@ export function KoshaMark({ size = 28 }: { size?: number }) {
 }
 
 /** Thin five-colour band used under headers on the website. */
-export function PaletteBand() {
+export function PaletteBand() {  const colors = useColors();
+
   return (
     <View style={{ flexDirection: "row", height: 3, borderRadius: 2, overflow: "hidden", opacity: 0.85 }} accessible={false}>
       {[colors.forest, colors.turmeric, colors.sindoor, colors.nila, colors.plum].map((c) => <View key={c} style={{ flex: 1, backgroundColor: c }} />)}
@@ -176,7 +194,8 @@ export function PaletteBand() {
   );
 }
 
-export function SectionTitle({ children, right }: { children: ReactNode; right?: ReactNode }) {
+export function SectionTitle({ children, right }: { children: ReactNode; right?: ReactNode }) {  const s = useS();
+
   return (
     <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginTop: space(2) }}>
       <Text style={s.h2} accessibilityRole="header">{children}</Text>
@@ -186,7 +205,10 @@ export function SectionTitle({ children, right }: { children: ReactNode; right?:
 }
 
 /** A clean, honest "Coming soon" state for sections that have no checked content yet. */
-export function ComingSoon({ title, note, icon = "hourglass-outline" }: { title: string; note: string; icon?: IconName }) {
+export function ComingSoon({ title, note, icon = "hourglass-outline" }: { title: string; note: string; icon?: IconName }) {  const colors = useColors();
+  const s2 = useS2();
+  const s = useS();
+
   return (
     <View style={s2.soon} accessibilityLabel={`${title}. ${note}`}>
       <View style={s2.soonIcon}><Ionicons name={icon} size={30} color={colors.turmericText} /></View>
@@ -196,15 +218,19 @@ export function ComingSoon({ title, note, icon = "hourglass-outline" }: { title:
   );
 }
 
-export function SoonBadge({ label }: { label: string }) {
+export function SoonBadge({ label }: { label: string }) {  const s2 = useS2();
+
   return <Text style={s2.soonBadge}>{label}</Text>;
 }
 
 /** A colourful grid tile (Explore, BAMS years). */
 export function Tile({ href, title, subtitle, icon, strong, soft, ink, badge }: { href: Href; title: string; subtitle?: string; icon: IconName; strong: string; soft: string; ink: string; badge?: string }) {
+  const colors = useColors();
+  const s2 = useS2();
+
   return (
     <LinkPress href={href} accessibilityLabel={[title, subtitle, badge].filter(Boolean).join(". ")} style={[s2.tile, { backgroundColor: soft, borderColor: strong }]}>
-      <View style={[s2.tileIcon, { backgroundColor: strong }]}><Ionicons name={icon} size={22} color="#fff" /></View>
+      <View style={[s2.tileIcon, { backgroundColor: strong }]}><Ionicons name={icon} size={22} color={colors.onAccent} /></View>
       <Text style={[s2.tileTitle, { color: ink }]} numberOfLines={2}>{title}</Text>
       {subtitle ? <Text style={s2.tileSub} numberOfLines={2}>{subtitle}</Text> : null}
       {badge ? <SoonBadge label={badge} /> : null}
@@ -213,20 +239,25 @@ export function Tile({ href, title, subtitle, icon, strong, soft, ink, badge }: 
 }
 
 /** Small pill that opens something (chapter chips: Notes / Quiz / SAQ-LAQ / Video). Disabled chips show "soon". */
-export function Chip({ label, onPress, active = true, color = colors.forest, soft = colors.forestSoft }: { label: string; onPress?: () => void; active?: boolean; color?: string; soft?: string }) {
+export function Chip({ label, onPress, active = true, color, soft }: { label: string; onPress?: () => void; active?: boolean; color?: string; soft?: string }) {
+  const colors = useColors();
+  const tone = color ?? colors.forest;
+  const tint = soft ?? colors.forestSoft;
+  const s2 = useS2();
+
   return (
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
       accessibilityState={{ disabled: !active }}
-      style={({ pressed }) => [s2.chip, active ? { borderColor: color, backgroundColor: soft } : s2.chipOff, pressed && { opacity: 0.8 }]}
+      style={({ pressed }) => [s2.chip, active ? { borderColor: tone, backgroundColor: tint } : s2.chipOff, pressed && { opacity: 0.8 }]}
     >
-      <Text style={[s2.chipText, { color: active ? color : colors.muted }]}>{label}</Text>
+      <Text style={[s2.chipText, { color: active ? tone : colors.muted }]}>{label}</Text>
     </Pressable>
   );
 }
 
-const s2 = StyleSheet.create({
+const useS2 = themed((colors) => StyleSheet.create({
   soon: { alignItems: "center", gap: space(2), padding: space(6), backgroundColor: colors.card, borderRadius: radius, borderWidth: 1, borderColor: colors.line, borderStyle: "dashed" },
   soonIcon: { width: 60, height: 60, borderRadius: 30, backgroundColor: colors.turmericSoft, alignItems: "center", justifyContent: "center" },
   soonBadge: { alignSelf: "flex-start", fontSize: 11, fontWeight: "700", color: colors.turmericText, backgroundColor: colors.turmericSoft, paddingHorizontal: 8, paddingVertical: 2, borderRadius: 999, overflow: "hidden" },
@@ -237,4 +268,4 @@ const s2 = StyleSheet.create({
   chip: { borderWidth: 1, borderRadius: 999, paddingHorizontal: 11, paddingVertical: 5, minHeight: 32, justifyContent: "center" },
   chipOff: { borderColor: colors.line, backgroundColor: colors.paper, borderStyle: "dashed" },
   chipText: { fontSize: 13, fontWeight: "600" },
-});
+}));

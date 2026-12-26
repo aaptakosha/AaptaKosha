@@ -1,6 +1,6 @@
 import type { Href } from "expo-router";
 import { StyleSheet, Text, View } from "react-native";
-import { colors } from "../theme";
+import { themed } from "../theme";
 import { LinkPress } from "./ui";
 
 /**
@@ -8,7 +8,8 @@ import { LinkPress } from "./ui";
  * the title in the app language, the other script under it, and the row's own hairline carrying the
  * read progress. No cards, so the list stays readable as the library grows past twenty texts.
  */
-export function LibraryGroupHead({ label }: { label: string }) {
+export function LibraryGroupHead({ label }: { label: string }) {  const s = useS();
+
   return (
     <View style={s.group}>
       <Text style={s.groupText}>{label}</Text>
@@ -35,7 +36,8 @@ export function LibraryRow({
   sub?: string;
   accent: string;
   progress?: { done: number; total: number };
-}) {
+}) {  const s = useS();
+
   const pct = progress && progress.total ? Math.round((progress.done / progress.total) * 100) : 0;
   const label = [main, sub, meta, state].filter(Boolean).join(". ");
   return (
@@ -59,7 +61,8 @@ export function LibraryRow({
 }
 
 /** A text the library has an introduction for but no chapters yet: one line, code, both names, and its mark. */
-export function ComingRow({ code, main, sub, mark }: { code: string; main: string; sub?: string; mark: string }) {
+export function ComingRow({ code, main, sub, mark }: { code: string; main: string; sub?: string; mark: string }) {  const s = useS();
+
   return (
     <View style={s.rowSoon} accessible accessibilityLabel={[main, sub, mark].filter(Boolean).join(". ")}>
       <Text style={s.codeSoon}>{code}</Text>
@@ -72,7 +75,7 @@ export function ComingRow({ code, main, sub, mark }: { code: string; main: strin
   );
 }
 
-const s = StyleSheet.create({
+const useS = themed((colors) => StyleSheet.create({
   group: { flexDirection: "row", alignItems: "center", gap: 10, marginTop: 8, marginBottom: 2 },
   groupText: { fontSize: 11, fontWeight: "700", letterSpacing: 1.1, textTransform: "uppercase", color: colors.turmericText },
   groupRule: { flex: 1, height: 1, backgroundColor: colors.line },
@@ -84,16 +87,16 @@ const s = StyleSheet.create({
   code: { fontWeight: "700", letterSpacing: 0.3 },
   state: { fontSize: 11.5, lineHeight: 15, fontWeight: "700", letterSpacing: 0.2, color: colors.muted },
   title: { fontSize: 19, lineHeight: 25, fontWeight: "700", color: colors.ink, marginTop: 3 },
-  sub: { fontSize: 16, lineHeight: 26, color: "#4a4436" },
+  sub: { fontSize: 16, lineHeight: 26, color: colors.mutedStrong },
   rule: { position: "absolute", left: 16, right: 0, bottom: 0, height: 1, backgroundColor: colors.line },
   fill: { position: "absolute", left: 0, bottom: -1, height: 2, borderRadius: 2 },
-  chev: { position: "absolute", right: 0, top: "50%", marginTop: -13, fontSize: 19, color: "#c0b294" },
+  chev: { position: "absolute", right: 0, top: "50%", marginTop: -13, fontSize: 19, color: colors.disabledInk },
   // The code, both names and the mark keep one left edge and one right edge: a long name wraps inside
   // the middle column, and the mark holds its own column so it never drops to a line of its own.
   rowSoon: { flexDirection: "row", alignItems: "center", gap: 8, paddingTop: 9, paddingBottom: 10, paddingLeft: 16, borderBottomWidth: 1, borderBottomColor: colors.line },
   codeSoon: { minWidth: 40, flexShrink: 0, fontSize: 11, fontWeight: "700", letterSpacing: 0.3, color: colors.turmericText, opacity: 0.45 },
   soonBody: { flex: 1, flexDirection: "row", flexWrap: "wrap", alignItems: "baseline", columnGap: 8 },
-  titleSoon: { fontSize: 15, fontWeight: "600", color: "#6f6a5c" },
-  subSoon: { fontSize: 14, color: "#8a8474" },
+  titleSoon: { fontSize: 15, fontWeight: "600", color: colors.mutedStrong },
+  subSoon: { fontSize: 14, color: colors.muted },
   mark: { flexShrink: 0, fontSize: 11.5, fontWeight: "700", color: colors.turmericText },
-});
+}));

@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
+import * as SystemUI from "expo-system-ui";
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from "react-native";
 import { router, Stack, usePathname, useRootNavigationState, type ErrorBoundaryProps } from "expo-router";
 import { StatusBar } from "expo-status-bar";
@@ -7,7 +8,7 @@ import { yearAsked } from "@aaptakosha/core";
 import { NotificationsBridge } from "../src/components/notifications-bridge";
 import { AppProviders, useApp } from "../src/providers";
 import { installGlobalErrorHandler, reportError } from "../src/report-error";
-import { colors } from "../src/theme";
+import { ThemeProvider, themed, useColors, useScheme, useTheme } from "../src/theme";
 
 installGlobalErrorHandler();
 
@@ -23,14 +24,15 @@ const isPublicRoute = (path: string) => PUBLIC_ROUTES.includes(path) || path.sta
 const SYNC_GRACE_MS = 2500;
 
 /** Screen-level crash fallback (expo-router): report, then offer a retry. */
-export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
+export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {  const colors = useColors();
+
   useEffect(() => reportError(error, { fatal: true }), [error]);
   return (
     <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24, backgroundColor: colors.paper }}>
       <Text style={{ fontSize: 18, fontWeight: "700", color: colors.forest, textAlign: "center" }}>कुछ गड़बड़ हुई · Something went wrong</Text>
       <Text style={{ marginTop: 8, textAlign: "center" }}>This error has been reported automatically.</Text>
-      <Pressable onPress={() => void retry()} accessibilityRole="button" style={{ marginTop: 16, paddingVertical: 10, paddingHorizontal: 20, borderRadius: 8, backgroundColor: colors.forest }}>
-        <Text style={{ color: colors.paper, fontWeight: "700" }}>फिर प्रयास करें · Try again</Text>
+      <Pressable onPress={() => void retry()} accessibilityRole="button" style={{ marginTop: 16, paddingVertical: 10, paddingHorizontal: 20, borderRadius: 8, backgroundColor: colors.forestFill }}>
+        <Text style={{ color: colors.onForest, fontWeight: "700" }}>फिर प्रयास करें · Try again</Text>
       </Pressable>
     </View>
   );
@@ -39,11 +41,16 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
 /**
  * Every screen needs a signed-in account. This gate holds the navigation in place and sends a
  * signed-out visitor to Sign in, and a signed-in reader who has not answered the year question
- * yet to the picker. Nothing behind it renders for a signed-out visitor: an opaque cover sits over
- * the navigation until the redirect has happened.
+ * yet to the picker. Nothing behind it renders for a signed-out visitor: an opaque, themed cover
+ * sits over the navigation until the redirect has happened.
+ *
+ * It sits inside ThemeProvider, so the cover and the sign-in screen it leads to are already
+ * painted in the resolved scheme rather than flashing light on a dark device.
  */
 function AuthGate({ children }: { children: ReactNode }) {
   const { t, session, authReady, configured, ready, data, sync } = useApp();
+  const colors = useColors();
+  const st = useSt();
   const path = usePathname() ?? "/";
   const nav = useRootNavigationState();
   const uid = session?.user.id ?? null;
@@ -112,6 +119,7 @@ function AuthGate({ children }: { children: ReactNode }) {
 }
 
 function RootStack() {
+  const colors = useColors();
   const { t } = useApp();
   return (
     <AuthGate>
@@ -131,6 +139,7 @@ function RootStack() {
         <Stack.Screen name="daily-shloka" options={{ title: t("daily_shloka") }} />
         <Stack.Screen name="saved" options={{ title: t("saved_title") }} />
         <Stack.Screen name="exams/index" options={{ title: t("exams_title") }} />
+        <Stack.Screen name="exam-countdown" options={{ title: t("exam_title") }} />
         <Stack.Screen name="exams/aiapget" options={{ title: t("aiapget_prep") }} />
         <Stack.Screen name="tools/index" options={{ title: t("tools_title") }} />
         <Stack.Screen name="community/index" options={{ title: t("community_title") }} />
@@ -154,19 +163,44 @@ function RootStack() {
   );
 }
 
+/**
+ * The chrome follows the scheme: the status bar icons flip, and the window background (which the Android
+ * navigation bar sits over) is painted with the page paper, so neither strip stays white in dark mode.
+ */
+function ThemedShell() {
+  const scheme = useScheme();
+  const colors = useColors();
+  const { ready } = useTheme();
+  useEffect(() => {
+    void SystemUI.setBackgroundColorAsync(colors.paper).catch(() => undefined);
+  }, [colors.paper]);
+  // Theme resolves before auth: until the stored choice is read, show a blank in the paper colour,
+  // never a white frame that would flip a moment later.
+  if (!ready) {
+    return <View style={{ flex: 1, backgroundColor: colors.paper }} />;
+  }
+  return (
+    <>
+      <StatusBar style={scheme === "dark" ? "light" : "dark"} />
+      <RootStack />
+      <NotificationsBridge />
+    </>
+  );
+}
+
 export default function RootLayout() {
   return (
     <SafeAreaProvider>
-      <AppProviders>
-        <StatusBar style="dark" />
-        <RootStack />
-        <NotificationsBridge />
-      </AppProviders>
+      <ThemeProvider>
+        <AppProviders>
+          <ThemedShell />
+        </AppProviders>
+      </ThemeProvider>
     </SafeAreaProvider>
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   cover: {
     ...StyleSheet.absoluteFill,
     alignItems: "center",
@@ -177,4 +211,4 @@ const st = StyleSheet.create({
   },
   coverTitle: { fontSize: 18, fontWeight: "700", color: colors.forest, textAlign: "center" },
   coverNote: { fontSize: 14, lineHeight: 22, color: colors.muted, textAlign: "center" },
-});
+}));

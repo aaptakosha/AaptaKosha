@@ -36,6 +36,7 @@ const MORE: { title: { hi: string; en: string }; items: Item[] }[] = [
     title: { hi: "मेरा", en: "Mine" },
     items: [
       { href: "/progress", hi: "प्रगति", en: "Progress" },
+      { href: "/exam", hi: "परीक्षा उलटी गिनती", en: "Exam countdown" },
       { href: "/bookmarks", hi: "बुकमार्क", en: "Bookmarks" },
       { href: "/notes#mine", hi: "मेरे नोट्स", en: "My notes" },
     ],

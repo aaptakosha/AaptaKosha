@@ -7,11 +7,12 @@ import { Button, Card, H2, Loading, Notice, P, Sanskrit, Screen } from "../../sr
 import { VerseActions } from "../../src/components/verse-actions";
 import { useApp } from "../../src/providers";
 import { SITE_URL } from "../../src/site";
-import { colors } from "../../src/theme";
+import { themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
 /** One dravya: identity, rasa panchaka, karma, gana, nighantu verse, identification, photos with credits. */
-export default function DravyaDossier() {
+export default function DravyaDossier() {  const st = useSt();
+
   const { id } = useLocalSearchParams<{ id: string }>();
   const { t, locale } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
@@ -120,7 +121,8 @@ export default function DravyaDossier() {
   );
 }
 
-function Prop({ k, v }: { k: MessageKey; v?: string }) {
+function Prop({ k, v }: { k: MessageKey; v?: string }) {  const st = useSt();
+
   const { t } = useApp();
   return (
     <View style={st.prop}>
@@ -135,7 +137,7 @@ function Section({ title, children }: { title: MessageKey; children: ReactNode }
   return <Card><H2>{t(title)}</H2>{children}</Card>;
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   cover: { width: "100%", aspectRatio: 4 / 3, backgroundColor: colors.paperDeep },
   center: { alignItems: "center", justifyContent: "center" },
   photo: { width: "100%", aspectRatio: 4 / 3, borderRadius: 10, backgroundColor: colors.paperDeep },
@@ -147,4 +149,4 @@ const st = StyleSheet.create({
   v: { flex: 1, color: colors.ink, fontSize: 15, lineHeight: 24 },
   soon: { alignSelf: "flex-start", fontSize: 12, color: colors.muted, backgroundColor: colors.paperDeep, paddingHorizontal: 9, paddingVertical: 2, borderRadius: 999, overflow: "hidden" },
   credit: { fontSize: 12, color: colors.muted, paddingVertical: 3 },
-});
+}));

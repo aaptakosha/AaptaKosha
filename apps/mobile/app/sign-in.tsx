@@ -5,12 +5,13 @@ import { Button, Card, Notice, P, Screen } from "../src/components/ui";
 import { AUTH_REDIRECT, signInWithGoogle } from "../src/auth";
 import { useApp } from "../src/providers";
 import { supabase } from "../src/supabase";
-import { colors } from "../src/theme";
+import { themed } from "../src/theme";
 
 type Mode = "in" | "up" | "reset";
 
 /** Email + password, email sign-in link, password reset and Google (Supabase OAuth), all returning via aaptakosha://auth/callback. */
-export default function SignInScreen() {
+export default function SignInScreen() {  const st = useSt();
+
   const { t, session, configured } = useApp();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -125,12 +126,12 @@ export default function SignInScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   h: { fontSize: 18, fontWeight: "700", color: colors.forest },
   label: { fontWeight: "700", color: colors.ink },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: "#fff", fontSize: 16, color: colors.ink },
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: colors.fieldBg, fontSize: 16, color: colors.ink },
   or: { textAlign: "center", color: colors.muted },
   link: { color: colors.forest, textDecorationLine: "underline", fontWeight: "600", paddingVertical: 4 },
   bad: { color: colors.bad, fontWeight: "600" },
   ok: { color: colors.ok, fontWeight: "600" },
-});
+}));

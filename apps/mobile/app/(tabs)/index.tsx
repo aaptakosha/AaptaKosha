@@ -7,6 +7,10 @@ import {
   dayKey,
   EXPLORE_SECTIONS,
   dailyMcqPool,
+  examDayLabel,
+  examPaceText,
+  examPlans,
+  examScopeName,
   greetingKey,
   isPyqEntry,
   pickDailyMcq,
@@ -21,13 +25,15 @@ import { useState } from "react";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Eyebrow, LinkPress, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors, palette, samhitaAccent } from "../../src/theme";
+import { paletteFor, samhitaAccent, useColors, themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 import { useGreetingName } from "../../src/use-greeting-name";
 import { appHref } from "../../src/web-routes";
 
 /** Home (the website's Today bento, native): greeting with the learner's name, continue reading, today's shloka, streak and goal, quiz & practice, due flashcards, MCQ of the day, quick links, Explore grid. */
-export default function HomeTab() {
+export default function HomeTab() {  const colors = useColors();
+  const st = useSt();
+
   const { t, data, locale, setLocale } = useApp();
   const today = dayKey();
   const days = Object.keys(data.study_days);
@@ -44,8 +50,15 @@ export default function HomeTab() {
   const due = Object.values(data.cards).filter((c) => c && Date.parse(c.due_at) <= Date.now()).length;
   const latestEntry = latest ? content.entry(latest.content_id) : undefined;
   const mcq = useAsync(async () => pickDailyMcq(dailyMcqPool(await content.getMany("assessment", (e) => !isPyqEntry(e)))), [today]);
+  const curricula = useAsync(() => content.getMany("curriculum"), []);
+  const nextExam = curricula
+    ? examPlans(data, content.registry.entries, curricula, today)
+        .filter((p) => p.status !== "date_passed")
+        .sort((a, b) => (a.exam_date ?? "").localeCompare(b.exam_date ?? ""))[0]
+    : undefined;
+  const examLine = nextExam ? examPaceText(locale, nextExam) : undefined;
   const studiedToday = days.includes(today);
-  const accent = samhitaAccent(daily?.chapter.text_id);
+  const accent = samhitaAccent(colors, daily?.chapter.text_id);
   const name = useGreetingName();
 
   return (
@@ -62,7 +75,7 @@ export default function HomeTab() {
       {latest && latestEntry ? (
         <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
           <Pressable accessibilityRole="link">
-            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(latestEntry.text_id).strong }}>
+            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(colors, latestEntry.text_id).strong }}>
               <Eyebrow>{t("continue_reading")}</Eyebrow>
               <P>{latestEntry.title_hi}</P>
               <ProgressBar percent={latest.percent} />
@@ -113,10 +126,30 @@ export default function HomeTab() {
         </Card>
       </View>
 
+      <LinkPress href="/exam-countdown" accessibilityLabel={t("exam_title")}>
+        <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.sindoor }}>
+          <Eyebrow>{t("exam_title")}</Eyebrow>
+          {nextExam ? (
+            <>
+              <View style={st.countRow}>
+                <Text style={[st.statValue, { color: colors.sindoor }]}>{nextExam.days_left}</Text>
+                <P small muted>
+                  {t(nextExam.days_left === 1 ? "exam_day_left" : "exam_days_left")} · {examScopeName(locale, nextExam.scope)}
+                  {nextExam.exam_date ? ` · ${examDayLabel(locale, nextExam.exam_date)}` : ""}
+                </P>
+              </View>
+              <P small>{examLine ? `${examLine.head} ${examLine.detail}` : t("exam_no_progress")}</P>
+            </>
+          ) : (
+            <P small muted>{t("exam_no_date")} {t("exam_no_date_hint")}</P>
+          )}
+        </Card>
+      </LinkPress>
+
       <SectionTitle>{t("quiz_and_practice")}</SectionTitle>
       <View style={st.row2}>
-        <BigAction href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} sub={t("daily_quiz_sub")} tone={palette.nila} />
-        <BigAction href="/practice" icon="create-outline" title={t("custom_practice")} sub={t("custom_practice_sub")} tone={palette.sindoor} />
+        <BigAction href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} sub={t("daily_quiz_sub")} tone={paletteFor(colors).nila} />
+        <BigAction href="/practice" icon="create-outline" title={t("custom_practice")} sub={t("custom_practice_sub")} tone={paletteFor(colors).sindoor} />
       </View>
 
       <Link href="/flashcards" asChild>
@@ -151,7 +184,7 @@ export default function HomeTab() {
       <SectionTitle>{t("explore")}</SectionTitle>
       <View style={st.grid}>
         {EXPLORE_SECTIONS.map((sec) => {
-          const tone = palette[sec.color];
+          const tone = paletteFor(colors)[sec.color];
           return (
             <Tile
               key={sec.id}
@@ -173,7 +206,9 @@ export default function HomeTab() {
 }
 
 /** Today's MCQ: one question a day for everyone; tap an option to see the answer. */
-function McqCard({ q }: { q: DailyMcq }) {
+function McqCard({ q }: { q: DailyMcq }) {  const colors = useColors();
+  const st = useSt();
+
   const { locale } = useApp();
   const hi = locale === "hi";
   const [picked, setPicked] = useState<string | null>(null);
@@ -205,34 +240,38 @@ function McqCard({ q }: { q: DailyMcq }) {
 }
 
 function BigAction({ href, icon, title, sub, tone }: { href: "/daily-quiz" | "/practice"; icon: "flash-outline" | "create-outline"; title: string; sub: string; tone: { strong: string; soft: string; ink: string } }) {
+  const colors = useColors();
+  const st = useSt();
+
   return (
     <LinkPress href={href} style={[st.big, { backgroundColor: tone.strong, borderColor: tone.strong }]} accessibilityLabel={`${title}. ${sub}`}>
-      <View style={st.bigIcon}><Ionicons name={icon} size={24} color="#fff" /></View>
+      <View style={st.bigIcon}><Ionicons name={icon} size={24} color={colors.onForest} /></View>
       <Text style={st.bigTitle}>{title}</Text>
       <Text style={st.bigSub}>{sub}</Text>
     </LinkPress>
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   hello: { flexDirection: "row", alignItems: "center", gap: 8 },
   greet: { fontSize: 24, fontWeight: "700", color: colors.ink },
   row2: { flexDirection: "row", gap: 12 },
+  countRow: { flexDirection: "row", alignItems: "baseline", gap: 8 },
   stat: { flex: 1, gap: 4 },
   statValue: { fontSize: 26, fontWeight: "700", color: colors.turmericText },
   dots: { flexDirection: "row", gap: 5 },
   dot: { width: 11, height: 11, borderRadius: 6, backgroundColor: colors.paperDeep },
-  big: { flex: 1, borderRadius: 16, borderWidth: 1, padding: 14, gap: 6, minHeight: 130, elevation: 2, shadowColor: "#000", shadowOpacity: 0.12, shadowRadius: 6, shadowOffset: { width: 0, height: 2 } },
+  big: { flex: 1, borderRadius: 16, borderWidth: 1, padding: 14, gap: 6, minHeight: 130, elevation: 2, shadowColor: colors.shadow, shadowOpacity: 0.12, shadowRadius: 6, shadowOffset: { width: 0, height: 2 } },
   bigIcon: { width: 40, height: 40, borderRadius: 12, backgroundColor: "rgba(255,255,255,0.18)", alignItems: "center", justifyContent: "center" },
-  bigTitle: { color: "#fff", fontSize: 17, fontWeight: "700" },
-  bigSub: { color: "#fff", fontSize: 12.5, lineHeight: 18 },
+  bigTitle: { color: colors.onForest, fontSize: 17, fontWeight: "700" },
+  bigSub: { color: colors.onForest, fontSize: 12.5, lineHeight: 18 },
   link: { fontWeight: "700", marginTop: 4 },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
   quick: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
   quickChip: { borderWidth: 1, borderColor: colors.plum, backgroundColor: colors.plumSoft, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 8 },
   quickText: { color: colors.plum, fontWeight: "600" },
-  opt: { borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 11, backgroundColor: "#fff" },
+  opt: { borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 11, backgroundColor: colors.fieldBg },
   optOk: { borderColor: colors.ok, backgroundColor: colors.okSoft },
   optBad: { borderColor: colors.bad, backgroundColor: colors.badSoft },
   optText: { fontSize: 15, lineHeight: 22, color: colors.ink },
-});
+}));

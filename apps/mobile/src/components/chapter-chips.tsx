@@ -3,16 +3,8 @@ import { View } from "react-native";
 import { CHIP_LABELS, CHIP_ORDER, type ChapterResources, type ChipKind } from "@aaptakosha/core";
 import { hrefForId } from "../links";
 import { useApp } from "../providers";
-import { colors } from "../theme";
+import { useColors } from "../theme";
 import { Chip } from "./ui";
-
-const TONE: Record<ChipKind, { color: string; soft: string }> = {
-  notes: { color: colors.forest, soft: colors.forestSoft },
-  quiz: { color: colors.nila, soft: colors.nilaSoft },
-  saq_laq: { color: colors.sindoor, soft: colors.sindoorSoft },
-  dravya: { color: colors.turmericText, soft: colors.turmericSoft },
-  video: { color: colors.plum, soft: colors.plumSoft },
-};
 
 /**
  * Notes / Quiz / SAQ-LAQ / Video chips for one syllabus chapter. A chip with exactly one target opens it,
@@ -20,6 +12,14 @@ const TONE: Record<ChipKind, { color: string; soft: string }> = {
  */
 export function ChapterChips({ res, openChapter }: { res: ChapterResources; openChapter: () => void }) {
   const { t, locale } = useApp();
+  const colors = useColors();
+  const TONE: Record<ChipKind, { color: string; soft: string }> = {
+    notes: { color: colors.forest, soft: colors.forestSoft },
+    quiz: { color: colors.nila, soft: colors.nilaSoft },
+    saq_laq: { color: colors.sindoor, soft: colors.sindoorSoft },
+    dravya: { color: colors.turmericText, soft: colors.turmericSoft },
+    video: { color: colors.plum, soft: colors.plumSoft },
+  };
   const ids = (l: string[]) => l.join(",");
   const exam = (l: string[], part: "written" | "mcq"): Href[] => (l.length ? [{ pathname: "/note-exam", params: { ids: ids(l), part } }] : []);
   const hrefs = (l: string[]) => l.map((id) => hrefForId(id)).filter((h): h is Href => !!h);

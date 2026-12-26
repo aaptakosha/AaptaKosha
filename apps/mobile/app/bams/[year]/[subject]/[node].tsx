@@ -7,11 +7,12 @@ import { Card, H2, LinkRow, Loading, P, Pill, Screen, SoonBadge } from "../../..
 import { findSubjectIn, useCurricula } from "../../../../src/bams";
 import { hrefForId, titleOf } from "../../../../src/links";
 import { useApp } from "../../../../src/providers";
-import { colors } from "../../../../src/theme";
+import { themed } from "../../../../src/theme";
 
 const entry = (id: string) => content.entry(id);
 
-function Topics({ nodes, depth = 0 }: { nodes: CurriculumNode[]; depth?: number }) {
+function Topics({ nodes, depth = 0 }: { nodes: CurriculumNode[]; depth?: number }) {  const st = useSt();
+
   return (
     <>
       {nodes.map((n) => (
@@ -38,7 +39,8 @@ function Links({ ids }: { ids: string[] }) {
 }
 
 /** One syllabus chapter: everything linked to it (notes, Samhita reading, quizzes), its topics, and what is still coming. */
-export default function ChapterScreen() {
+export default function ChapterScreen() {  const st = useSt();
+
   const { year, subject, node } = useLocalSearchParams<{ year: string; subject: string; node: string }>();
   const { t, locale } = useApp();
   const hi = locale === "hi";
@@ -93,7 +95,7 @@ export default function ChapterScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   h1: { fontSize: 23, fontWeight: "700", color: colors.ink },
   topic: { fontSize: 15, lineHeight: 22, color: colors.ink },
-});
+}));

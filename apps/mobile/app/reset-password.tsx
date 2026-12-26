@@ -4,10 +4,11 @@ import { StyleSheet, Text, TextInput } from "react-native";
 import { Button, Card, Notice, Screen } from "../src/components/ui";
 import { useApp } from "../src/providers";
 import { supabase } from "../src/supabase";
-import { colors } from "../src/theme";
+import { themed } from "../src/theme";
 
 /** Set a new password after opening a reset link (the recovery session is already active). */
-export default function ResetPassword() {
+export default function ResetPassword() {  const st = useSt();
+
   const { t, session } = useApp();
   const [pw, setPw] = useState("");
   const [pw2, setPw2] = useState("");
@@ -53,8 +54,8 @@ export default function ResetPassword() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   label: { fontWeight: "700", color: colors.ink },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: "#fff", fontSize: 16, color: colors.ink },
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: colors.fieldBg, fontSize: 16, color: colors.ink },
   bad: { color: colors.bad, fontWeight: "600" },
-});
+}));

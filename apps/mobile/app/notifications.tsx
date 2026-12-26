@@ -6,7 +6,7 @@ import { remindersChanged } from "../src/components/notifications-bridge";
 import { Button, Card, Loading, Notice, P, Screen } from "../src/components/ui";
 import { ensurePermission, loadReminderSettings, permissionStatus, saveReminderSettings } from "../src/notifications";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { useColors, themed } from "../src/theme";
 
 const LABEL: Record<ReminderKind, { en: string; hi: string; subEn: string; subHi: string }> = {
   shloka: { en: "Shloka of the day", hi: "आज का श्लोक", subEn: "Every day, with the day's verse", subHi: "हर दिन, उस दिन के श्लोक के साथ" },
@@ -14,7 +14,9 @@ const LABEL: Record<ReminderKind, { en: string; hi: string; subEn: string; subHi
   cards: { en: "Flashcards due", hi: "बकाया फ़्लैशकार्ड", subEn: "Only when cards are due for review", subHi: "केवल जब कार्ड दोहराने हों" },
 };
 
-export default function NotificationsScreen() {
+export default function NotificationsScreen() {  const colors = useColors();
+  const st = useSt();
+
   const { locale } = useApp();
   const hi = locale === "hi";
   const [settings, setSettings] = useState<ReminderSettings | null>(null);
@@ -64,7 +66,7 @@ export default function NotificationsScreen() {
                 <Text style={st.title}>{hi ? l.hi : l.en}</Text>
                 <P small muted>{hi ? l.subHi : l.subEn}</P>
               </View>
-              <Switch value={r.on} onValueChange={(on) => change(k, { on })} accessibilityLabel={hi ? l.hi : l.en} trackColor={{ true: colors.forest, false: colors.line }} thumbColor="#fff" />
+              <Switch value={r.on} onValueChange={(on) => change(k, { on })} accessibilityLabel={hi ? l.hi : l.en} trackColor={{ true: colors.forest, false: colors.line }} thumbColor={colors.onForest} />
             </View>
             {r.on ? (
               <View style={st.row} accessibilityRole="adjustable" accessibilityLabel={`${hi ? "समय" : "Time"}, ${hi ? l.hi : l.en}`} accessibilityValue={{ text: formatReminderTime(r) }} accessibilityActions={[{ name: "increment" }, { name: "decrement" }]} onAccessibilityAction={(e) => shift(k, e.nativeEvent.actionName === "increment" ? 15 : -15)}>
@@ -86,7 +88,8 @@ export default function NotificationsScreen() {
   );
 }
 
-function Step({ label, onPress }: { label: string; onPress: () => void }) {
+function Step({ label, onPress }: { label: string; onPress: () => void }) {  const st = useSt();
+
   return (
     <Pressable onPress={onPress} style={st.step} accessible={false} hitSlop={4}>
       <Text style={st.stepText}>{label}</Text>
@@ -94,12 +97,12 @@ function Step({ label, onPress }: { label: string; onPress: () => void }) {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   row: { flexDirection: "row", alignItems: "center", gap: 10 },
   title: { fontSize: 16, fontWeight: "700", color: colors.ink },
   label: { fontSize: 14, color: colors.muted },
   time: { flex: 1, flexDirection: "row", alignItems: "center", justifyContent: "flex-end", gap: 6 },
   clock: { fontSize: 18, fontWeight: "700", color: colors.forest, minWidth: 58, textAlign: "center", fontVariant: ["tabular-nums"] },
-  step: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 8, paddingVertical: 6, backgroundColor: "#fff" },
+  step: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 8, paddingVertical: 6, backgroundColor: colors.fieldBg },
   stepText: { fontSize: 12, color: colors.forest, fontWeight: "600" },
-});
+}));
