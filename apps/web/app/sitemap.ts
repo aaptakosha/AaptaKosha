@@ -14,10 +14,14 @@ const STUDY_KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]
 
 /** Public, indexable pages only. Signed-in pages (bookmarks, progress), auth and /admin are left out. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const now = new Date();
+  /**
+   * No lastModified on purpose. Every entry used to carry the build clock, which is not when the page
+   * changed: a single uniform value shared by every URL is one Google discounts, and a date that only
+   * says "we deployed" is worse than no date. There is no per-page date in the content to emit - the
+   * registry carries no date field - so the field is left out rather than faked.
+   */
   const url = (path: string, priority = 0.6): MetadataRoute.Sitemap[number] => ({
     url: `${SITE_URL}${path}`,
-    lastModified: now,
     priority,
   });
 
