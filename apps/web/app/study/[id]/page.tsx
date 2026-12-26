@@ -15,6 +15,35 @@ export const dynamicParams = false;
 
 const KINDS = new Set(["study_note", "study_module", "curriculum_chapter"]);
 
+type Entry = NonNullable<ReturnType<typeof content.entry>>;
+
+/**
+ * The other study pages of the same subject, in curriculum order, so a reader who finishes a chapter
+ * has somewhere to go. Before this, a study page linked to no other study page at all: the only links
+ * out were to the samhita reader and to practice.
+ */
+function siblingsOf(id: string): { prev?: Entry; next?: Entry } {
+  const entry = content.entry(id);
+  const subject = entry?.subject_ids?.[0];
+  if (!subject) return {};
+  const peers = content.registry.entries
+    .filter((e) => KINDS.has(e.kind) && e.subject_ids?.[0] === subject)
+    .sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || a.content_id.localeCompare(b.content_id));
+  const i = peers.findIndex((e) => e.content_id === id);
+  if (i < 0) return {};
+  return { prev: peers[i - 1], next: peers[i + 1] };
+}
+
+function StudySiblings({ prev, next }: { prev?: Entry; next?: Entry }) {
+  if (!prev && !next) return null;
+  return (
+    <nav className="verse-actions-row" aria-label="More in this subject">
+      {prev && <Link className="btn btn-ghost" href={`/study/${prev.content_id}`}>← {titleOf(prev) || prev.content_id}</Link>}
+      {next && <Link className="btn btn-ghost" href={`/study/${next.content_id}`}>{titleOf(next) || next.content_id} →</Link>}
+    </nav>
+  );
+}
+
 export function generateStaticParams() {
   return content.registry.entries.filter((e) => KINDS.has(e.kind)).map((e) => ({ id: e.content_id }));
 }
@@ -39,6 +68,7 @@ export default async function StudyPage({ params }: Params) {
   const { id } = await params;
   const entry = content.entry(id);
   if (!entry || !KINDS.has(entry.kind)) notFound();
+  const sib = siblingsOf(id);
   const doc = await content.get(id);
 
   if (doc.kind === "study_note") {
@@ -55,6 +85,7 @@ export default async function StudyPage({ params }: Params) {
           </section>
         )}
         {noteExams[id] && <section className="verse-actions-row"><Link className="btn" href={`/study/${id}/exam`}>📝 SAQ / LAQ / Viva{noteExams[id].mcq ? ` · MCQ ${noteExams[id].mcq}` : ""}</Link></section>}
+        <StudySiblings {...sib} />
         <ReadingTracker contentId={id} verseIds={[]} />
       </div>
     );
@@ -93,6 +124,7 @@ export default async function StudyPage({ params }: Params) {
           {doc.related?.assessment && <Link className="btn" href={`/practice/${doc.related.assessment}`}>✅ <T k="nav_practice" /></Link>}
           {doc.related?.note && <Link className="btn btn-ghost" href={`/study/${doc.related.note}`}>📖 <T k="study_notes" /></Link>}
         </section>
+        <StudySiblings {...sib} />
         <ReadingTracker contentId={id} verseIds={[]} />
       </div>
     );
@@ -131,6 +163,7 @@ export default async function StudyPage({ params }: Params) {
       </section>
       <section className="card"><h2 className="section-title"><T k="key_terms" /></h2><p className="terms">{doc.key_terms.map((k) => <span key={k} className="chip">{k}</span>)}</p></section>
       <section className="card"><h2 className="section-title"><T k="exam_focus" /></h2><ul>{doc.exam_focus.map((x) => <li key={x}>{x}</li>)}</ul></section>
+      <StudySiblings {...sib} />
       <ReadingTracker contentId={id} verseIds={verses.map((v) => v.verse_id)} />
     </div>
   );
