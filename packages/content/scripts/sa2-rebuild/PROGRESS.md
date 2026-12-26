@@ -44,7 +44,9 @@ in more than 40% of items or when one option slot holds more than half the keys.
 | 15 | y2-sa2-15 | Cha.Su.27 | note.sa2.su27-annapanavidhi-adhyaya | done — 11.2k words, 16 shlokas, set rebuilt, figure |
 | 16 | y2-sa2-16 | Cha.Su.28 | note.sa2.su28-vividhashitapitiya-adhyaya | done — 8.4k words, 9 shlokas, set rebuilt, figure |
 | 17 | y2-sa2-17 | Cha.Su.29 | note.sa2.su29-dashapranayataniya-adhyaya | done — 8.5k words, 6 shlokas (verse 1-2 quoted without anvaya, source has none), set rebuilt, figure |
-| 18 | y2-sa2-18 | Cha.Su.30 | note.sa2.su30-arthedashamahamuliya-adhyaya | pending |
+| 18 | y2-sa2-18 | Cha.Su.30 | note.sa2.su30-arthedashamahamuliya-adhyaya | done — 9.4k words, 16 shlokas, set rebuilt, figure |
+
+Sutra Sthana (topics 1-18) complete. Nidana Sthana begins at topic 19 (Cha.Ni.01).
 | 19–26 | y2-sa2-19…26 | Cha.Ni.01–08 | see curriculum file | pending (19 needs a new set) |
 | 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
 | 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
