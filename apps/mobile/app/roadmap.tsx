@@ -6,8 +6,8 @@ import { Card, P, Screen, SectionTitle } from "../src/components/ui";
 import { useApp } from "../src/providers";
 import { colors } from "../src/theme";
 
-const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned"];
-const TONE: Record<RoadmapStatus, string> = { in_progress: colors.forest, next: colors.turmeric, planned: colors.nila };
+const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned", "shipped"];
+const TONE: Record<RoadmapStatus, string> = { shipped: colors.ochre, in_progress: colors.forest, next: colors.turmeric, planned: colors.nila };
 
 export default function RoadmapScreen() {
   const { locale } = useApp();
