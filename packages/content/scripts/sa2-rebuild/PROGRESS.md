@@ -56,10 +56,14 @@ Sutra Sthana (topics 1-18) complete. Nidana Sthana begins at topic 19 (Cha.Ni.01
 | 25 | y2-sa2-25 | Cha.Ni.07 | note.sa2.ni07-unmada-nidana | done — 16.6k words, 14 shlokas, set rebuilt, figure |
 | 26 | y2-sa2-26 | Cha.Ni.08 | note.sa2.ni08-apasmara-nidana | done — 13.0k words, 16 shlokas, set rebuilt, figure |
 
-Nidana Sthana (topics 19-26) complete. Vimana Sthana begins at topic 27 (Cha.Vi.01 Rasa vimana).
+Nidana Sthana (topics 19-26) complete. Vimana Sthana began at topic 27 (Cha.Vi.01 Rasa vimana);
+29 (Cha.Vi.03) is the last chapter of this build — the user parked SA2 on 26 Dec 2026 ("leave SA2 for now,
+we will do it later"). Branch content/sa2-pilot-standard is left as is at that commit: not pushed, not merged,
+no OTA. Resume at topic 30 (Cha.Vi.04) when he asks.
 
 | 27 | y2-sa2-27 | Cha.Vi.01 | note.sa2.vi01-rasa-vimana | done — 13.9k words, 19 shlokas, new per-topic set (shared sa2.charaka-vimana.set-1 kept), figure |
 | 28 | y2-sa2-28 | Cha.Vi.02 | note.sa2.vi02-trividha-kukshiya | done — 12.4k words, 8 shlokas, set rebuilt, figure |
+| 29 | y2-sa2-29 | Cha.Vi.03 | note.sa2.vi03-janapadodhvamsaniya | done — 18.7k words, 14 shlokas, set rebuilt in place, figure |
 | 29–34 | y2-sa2-29…34 | Cha.Vi.03–08 | see curriculum file | pending |
 | 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
 | 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
