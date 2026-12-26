@@ -63,7 +63,7 @@ const pages = [
   ["/samhita/charaka.sutra.01/2", "part-nav"],
   ["/samhita/ashtanga.hridaya.sutra.06", "data-pages"],
   ["/samhita/charaka.sutra.01", "पदच्छेद · अन्वय"],
-  ["/samhita/charaka.sutra.01/3", "विरेचन में प्रयोग करनी चाहिए"],
+  ["/samhita/charaka.sutra.01/2", "विरेचन में प्रयोग करनी चाहिए"],
   ["/study/note.at.07-sarpa-visha-darvikara-mandali-rajimanta", "च. चि. २३/१२४–१२६"],
   ["/practice/at.agada-tantra.set-1", "अगद तन्त्र"],
   ["/study/note.at.19-vidhi-vaidyaka-intro-bns-bnss-bsa", "BNSS"],

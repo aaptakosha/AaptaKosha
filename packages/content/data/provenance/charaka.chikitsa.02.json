@@ -1,9 +1,20 @@
 {
   "content_id": "charaka.chikitsa.02",
-  "legacy_path": "docs/charaka-samhitalaya-notes/chikitsa/charaka_chikitsa2_pranakamiyarasayanapadah_samhitalaya_final.md",
+  "resliced_from": [
+    "charaka.chikitsa.05",
+    "charaka.chikitsa.06",
+    "charaka.chikitsa.07",
+    "charaka.chikitsa.08"
+  ],
   "legacy_fields": {
-    "verse_count": 16,
+    "verse_count": 51,
     "language_policy": "Hindi-only explanatory layer; Sanskrit original retained separately",
     "recitation_policy": "NCISM-starred groups marked important; anvaya only on starred groups"
-  }
+  },
+  "legacy_path": [
+    "docs/charaka-samhitalaya-notes/chikitsa/charaka_chikitsa5_samyogasaramuliyovajikaranapadah_samhitalaya_final.md",
+    "docs/charaka-samhitalaya-notes/chikitsa/charaka_chikitsa6_asiktaksiriyovajikaranapadah_samhitalaya_final.md",
+    "docs/charaka-samhitalaya-notes/chikitsa/charaka_chikitsa7_masaparnabhrtiyovajikaranapadah_samhitalaya_final.md",
+    "docs/charaka-samhitalaya-notes/chikitsa/charaka_chikitsa8_pumanjatabaladikovajikaranapadah_samhitalaya_final.md"
+  ]
 }

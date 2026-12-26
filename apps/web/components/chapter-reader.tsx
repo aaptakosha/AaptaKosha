@@ -10,7 +10,7 @@
  *   another part are forwarded there (versePageRedirect).
  */
 import Link from "next/link";
-import { adjacentChapters, chapterReviewSummary, hasStudyLayers, showVerseBadge, sthanaTitle, verseReview, verseReviewBadgeFor, type RegistryEntry, type SamhitaChapter, type Verse, type VerseReview } from "@aaptakosha/core";
+import { adjacentChapters, chapterReviewSummary, hasStudyLayers, showVerseBadge, sthanaTitle, verseReview, verseReviewBadgeFor, withGroupLayers, type RegistryEntry, type SamhitaChapter, type Verse, type VerseReview } from "@aaptakosha/core";
 import { Count, T } from "@/components/providers";
 import { LayerLoader } from "@/components/layer-loader";
 import { ReaderControls } from "@/components/reader-controls";
@@ -124,7 +124,8 @@ function PartNav({ id, page, count, where }: { id: string; page: number; count: 
   );
 }
 
-export function ChapterReader({ ch, page }: { ch: SamhitaChapter; page: number }) {
+export function ChapterReader({ ch: rawChapter, page }: { ch: SamhitaChapter; page: number }) {
+  const ch = withGroupLayers(rawChapter);
   const pages = chapterPages(ch);
   const part = pages[page - 1]!;
   const count = pages.length;
