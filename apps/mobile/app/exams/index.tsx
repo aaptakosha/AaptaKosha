@@ -36,4 +36,4 @@ export default function ExamsScreen() {
   );
 }
 
-const useSt = themed((colors) => StyleSheet.create({ grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 } }));
+const useSt = themed((_colors) => StyleSheet.create({ grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 } }));

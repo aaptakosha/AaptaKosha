@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from "react-native";
 import { curriculumVersesInOrder, noteReviewBadge, type CurriculumChapter, type StudyModule, type StudyNote } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Markdown } from "../../src/components/markdown";
-import { Button, Card, Eyebrow, H1, H2, Loading, P, Sanskrit, Screen, useS } from "../../src/components/ui";
+import { Button, Card, Eyebrow, H1, H2, Loading, P, Sanskrit, Screen } from "../../src/components/ui";
 import { ReviewBadge } from "../../src/components/review-badge";
 import { VerseActions } from "../../src/components/verse-actions";
 import { titleOf } from "../../src/links";
@@ -47,8 +47,8 @@ function Note({ doc }: { doc: StudyNote }) {
   );
 }
 
-function Table({ headers, rows }: { headers: string[]; rows: string[][] }) {  const colors = useColors();
-  const s = useS();
+function Table({ headers, rows }: { headers: string[]; rows: string[][] }) {
+  const colors = useColors();
   const st = useSt();
 
   return (
