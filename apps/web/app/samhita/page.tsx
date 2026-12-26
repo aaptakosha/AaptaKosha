@@ -6,7 +6,7 @@ import { SamhitaTextCards, type SamhitaCardData } from "@/components/year-order"
 import { content, titleOf } from "@/lib/content";
 import { accentClass, SAMHITA_SHORT } from "@/lib/samhita-style";
 import { structures, summaryOfText } from "@/lib/structure";
-import { PROF_YEARS, samhitaPaths, subjectYearMap, textYearCounts } from "@aaptakosha/core";
+import { PROF_YEARS, subjectYearMap, textYearCounts } from "@aaptakosha/core";
 
 export const metadata: Metadata = { title: "Samhitas", description: "Read the classical Ayurveda samhitas chapter by chapter: Sanskrit shloka with Hindi anuvad, vyakhya and tika, for Charaka, Sushruta, Ashtanga Hridaya and more.", alternates: { canonical: "/samhita" } };
 
