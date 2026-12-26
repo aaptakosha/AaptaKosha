@@ -94,6 +94,7 @@ export default function ProfileTab() {
         <MeTile href="/bookmarks" icon="star-outline" title={t("nav_bookmarks")} count={d.bookmarks} tone={colors.turmericText} />
         <MeTile href="/notes" icon="create-outline" title={t("nav_notes")} count={d.notes} tone={colors.plum} />
         <MeTile href="/search" icon="search-outline" title={t("search")} tone={colors.nila} />
+        <MeTile href="/exam-countdown" icon="calendar-outline" title={t("exam_title")} tone={colors.sindoor} />
         <MeTile href="/notifications" icon="notifications-outline" title={t("notifications_title")} tone={colors.forest} />
         <MeTile href="/roadmap" icon="compass-outline" title={locale === "hi" ? "आगामी सुविधाएँ" : "Roadmap"} tone={colors.ochreText} />
         <MeTile href="/feedback" icon="chatbubble-ellipses-outline" title={t("feedback")} tone={colors.sindoor} />

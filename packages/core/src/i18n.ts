@@ -345,6 +345,48 @@ const en = {
   pyq_source: "Source",
   pyq_your_answer: "your answer",
   pyq_correct_answer: "correct answer",
+  count_note_one: "note",
+  count_notes: "notes",
+  exam_title: "Exam countdown",
+  exam_intro: "Set the date. The target comes from what is left in the material you have, and nothing else.",
+  exam_scope_label: "This exam is for",
+  exam_scope_year: "Whole year",
+  exam_scope_subject: "One subject",
+  exam_date_label: "Exam date",
+  exam_remove: "Remove date",
+  exam_edit: "Change the date",
+  exam_days_left: "days left",
+  exam_day_left: "day left",
+  exam_exam_today: "The paper is today.",
+  exam_date_passed: "That date has passed.",
+  exam_no_date: "No exam date yet.",
+  exam_no_date_hint: "Set a date for your year or for one subject. Today's target then comes from what is left.",
+  exam_no_progress: "Nothing recorded in this scope yet, so there is no pace to show.",
+  exam_no_progress_hint: "Read one chapter or answer a few questions, and the line starts from there.",
+  exam_no_content: "No study material is linked to this scope yet.",
+  exam_on_pace: "On pace.",
+  exam_slightly_behind: "A little behind the line.",
+  exam_behind: "Behind the line.",
+  exam_behind_by: "Behind the line by",
+  exam_today: "Today",
+  exam_nothing_left: "Nothing left here. Read something else, or rest.",
+  exam_where_from: "Where this comes from",
+  exam_measure_chapters: "Chapters",
+  exam_measure: "Measure",
+  exam_measure_notes: "Notes",
+  exam_measure_questions: "Questions",
+  exam_done: "done",
+  exam_left: "left",
+  exam_per_day: "a day",
+  exam_line_today: "line today",
+  exam_units: "Syllabus units with material",
+  exam_set_on: "Date set on",
+  exam_span: "days from that date to the paper",
+  exam_rule: "A chapter or note counts once it is read to the end; a question counts once it is answered.",
+  exam_catch_up: "The daily target already carries the catch-up, so it stays a little larger until the line is level.",
+  exam_scope_empty: "No scope has a date yet.",
+  exam_next_paper: "Next paper",
+  exam_not_set: "No date",
 } as const;
 
 export type MessageKey = keyof typeof en;
@@ -690,6 +732,48 @@ const hi: Record<MessageKey, string> = {
   pyq_source: "स्रोत",
   pyq_your_answer: "आपका उत्तर",
   pyq_correct_answer: "सही उत्तर",
+  count_note_one: "नोट",
+  count_notes: "नोट्स",
+  exam_title: "परीक्षा उलटी गिनती",
+  exam_intro: "तारीख़ चुनें। लक्ष्य उसी से बनता है जो आपकी सामग्री में बाक़ी है — और कुछ नहीं।",
+  exam_scope_label: "यह परीक्षा किसकी है",
+  exam_scope_year: "पूरा वर्ष",
+  exam_scope_subject: "एक विषय",
+  exam_date_label: "परीक्षा की तारीख़",
+  exam_remove: "तारीख़ हटाएँ",
+  exam_edit: "तारीख़ बदलें",
+  exam_days_left: "दिन बाक़ी",
+  exam_day_left: "दिन बाक़ी",
+  exam_exam_today: "प्रश्नपत्र आज है।",
+  exam_date_passed: "यह तारीख़ बीत चुकी है।",
+  exam_no_date: "अभी परीक्षा की तारीख़ नहीं है।",
+  exam_no_date_hint: "अपने वर्ष या किसी एक विषय की तारीख़ चुनें। फिर आज का लक्ष्य उसी से बनेगा जो बाक़ी है।",
+  exam_no_progress: "इस दायरे में अभी कुछ दर्ज नहीं है, इसलिए गति दिखाने को कुछ नहीं।",
+  exam_no_progress_hint: "एक अध्याय पढ़ें या कुछ प्रश्न हल करें — रेखा वहीं से शुरू होगी।",
+  exam_no_content: "इस दायरे से जुड़ी अभी कोई सामग्री नहीं है।",
+  exam_on_pace: "समय पर।",
+  exam_slightly_behind: "रेखा से थोड़ा पीछे।",
+  exam_behind: "रेखा से पीछे।",
+  exam_behind_by: "रेखा से इतना पीछे",
+  exam_today: "आज",
+  exam_nothing_left: "यहाँ कुछ बाक़ी नहीं। कुछ और पढ़ें, या आराम करें।",
+  exam_where_from: "यह कहाँ से आया",
+  exam_measure_chapters: "अध्याय",
+  exam_measure: "माप",
+  exam_measure_notes: "नोट्स",
+  exam_measure_questions: "प्रश्न",
+  exam_done: "पूरे",
+  exam_left: "बाक़ी",
+  exam_per_day: "प्रति दिन",
+  exam_line_today: "आज की रेखा",
+  exam_units: "सामग्री वाली पाठ्यक्रम इकाइयाँ",
+  exam_set_on: "तारीख़ चुनी",
+  exam_span: "उस दिन से प्रश्नपत्र तक के दिन",
+  exam_rule: "अध्याय या नोट तभी गिना जाता है जब पूरा पढ़ा जाए; प्रश्न तभी जब उत्तर दिया जाए।",
+  exam_catch_up: "आज का लक्ष्य पिछड़ा हुआ हिस्सा भी जोड़कर बनता है, इसलिए रेखा बराबर होने तक यह थोड़ा बड़ा रहता है।",
+  exam_scope_empty: "अभी किसी दायरे की तारीख़ नहीं है।",
+  exam_next_paper: "अगला प्रश्नपत्र",
+  exam_not_set: "तारीख़ नहीं",
 };
 
 export const MESSAGES: Record<Locale, Record<MessageKey, string>> = { en, hi };
@@ -699,10 +783,11 @@ export function t(locale: Locale, key: MessageKey): string {
 }
 
 const COUNT_NOUN = {
-  chapters: "count_chapter_one",
-  questions: "count_question_one",
-  verses: "count_verse_one",
-} as const satisfies Record<string, MessageKey>;
+  chapters: { one: "count_chapter_one", many: "chapters" },
+  questions: { one: "count_question_one", many: "questions" },
+  verses: { one: "count_verse_one", many: "verses" },
+  notes: { one: "count_note_one", many: "count_notes" },
+} as const satisfies Record<string, { one: MessageKey; many: MessageKey }>;
 export type CountNoun = keyof typeof COUNT_NOUN;
 
 /**
@@ -710,7 +795,8 @@ export type CountNoun = keyof typeof COUNT_NOUN;
  * see the number and the noun as separate nodes ("12chapters"). Hindi nouns here do not change form.
  */
 export function countLabel(locale: Locale, n: number, noun: CountNoun): string {
-  const word = n === 1 ? t(locale, COUNT_NOUN[noun]) : t(locale, noun);
+  const keys = COUNT_NOUN[noun];
+  const word = n === 1 ? t(locale, keys.one) : t(locale, keys.many);
   return `${n} ${word}`;
 }
 

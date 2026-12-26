@@ -27,5 +27,6 @@ export * from "./reader-settings";
 export * from "./search";
 export * from "./today";
 export * from "./roadmap";
+export * from "./exam-plan";
 export * from "./reminders";
 export * from "./privacy";

@@ -4,6 +4,7 @@ import { Bi } from "@/components/bi";
 import { DailyShloka, type DailyItem } from "@/components/daily-shloka";
 import { HomeGate } from "@/components/home-gate";
 import { TodayBento, type DailyMcq } from "@/components/today-bento";
+import { ExamSummaryCard } from "@/components/exam-countdown";
 import { ExploreGrid, HowItWorks, LandingCta, libraryNames, type ExploreCounts, type LandingLinks } from "@/components/landing";
 import { T } from "@/components/providers";
 import { SamhitaShelf } from "@/components/samhita-shelf";
@@ -175,6 +176,7 @@ export default async function HomePage() {
         <p className="muted"><Bi hi="आज का एक श्लोक, एक MCQ और बकाया कार्ड — बस इतना।" en="One shloka, one MCQ and your due cards. That's today." /></p>
       </header>
       <TodayBento titles={titles} mcqs={await dailyMcqs()} />
+      <ExamSummaryCard entries={registry.entries} curricula={curricula} />
       {shloka}
     </div>
   );
