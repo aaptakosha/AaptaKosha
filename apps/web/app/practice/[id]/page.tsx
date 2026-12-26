@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const title = titleOf(e) || id;
   const n = e?.question_count;
   const ch = e?.chapter_ref ? titleOf(content.entry(e.chapter_ref)) : "";
-  return pageMeta(`/practice/${id}`, title, describe(`${title}: ${n ? `${n} ` : ""}MCQs with answers and explanations`, ch && ch !== title ? `on ${ch}` : "", "for BAMS exams and AIAPGET — free practice on AaptaKosha."));
+  return pageMeta(`/practice/${id}`, title, describe(`${title}: ${n ? `${n} ` : ""}MCQs with answers and explanations`, ch && ch !== title ? `on ${ch}` : "", "for BAMS exams and P-NET (AIAPGET) — free practice on AaptaKosha."));
 }
 
 export default async function AssessmentPage({ params }: Params) {

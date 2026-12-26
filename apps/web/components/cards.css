@@ -13,8 +13,8 @@
 /* chips */
 .chip-row { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .kchip { font-size: 0.78rem; line-height: 1.2; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--patra); color: var(--masi); white-space: nowrap; }
-.kchip-accent { background: var(--haridra-soft); border-color: #ecd3a6; color: var(--haridra-text); font-weight: 600; }
-.kchip-pending { background: var(--patra); border-style: dashed; border-color: #cdb98d; color: var(--haridra-text); }
+.kchip-accent { background: var(--haridra-soft); border-color: color-mix(in srgb, var(--haridra) 35%, var(--line)); color: var(--haridra-text); font-weight: 600; }
+.kchip-pending { background: var(--patra); border-style: dashed; border-color: var(--line-strong); color: var(--haridra-text); }
 
 /* progress ring */
 .kring { display: inline-flex; align-items: center; gap: 10px; flex: none; }
@@ -30,7 +30,7 @@
 .kcard-link {
   display: flex; flex-direction: column; height: 100%; min-height: 150px; padding: 14px 16px 14px 18px; text-decoration: none; color: var(--masi);
   background: var(--patra-light); border: 1px solid var(--line); border-radius: var(--radius);
-  box-shadow: 0 1px 2px rgba(60, 45, 15, 0.05); position: relative; overflow: hidden;
+  box-shadow: var(--shadow); position: relative; overflow: hidden;
   transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
 }
 /* palm-leaf binding: a thin accent band and two string holes */
@@ -45,9 +45,9 @@ a.kcard-link:focus-visible { outline-offset: 3px; }
 .kcard-sub { font-size: 0.82rem; color: var(--accent-ink); margin-top: 4px; }
 .kcard .chip-row { margin-top: auto; padding-top: 10px; }
 .kcard-soon { margin-top: auto; padding-top: 10px; font-size: 0.78rem; font-weight: 600; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
-.kcard-off .kcard-link { background: repeating-linear-gradient(135deg, var(--patra) 0 9px, #f2e9d6 9px 18px); border-style: dashed; box-shadow: none; }
+.kcard-off .kcard-link { background: repeating-linear-gradient(135deg, var(--patra) 0 9px, var(--patra-deep) 9px 18px); border-style: dashed; box-shadow: none; }
 .kcard-off .kcard-link::before { opacity: 0.25; }
-.kcard-off .kcard-sa, .kcard-off .kcard-en { color: #8a8372; }
+.kcard-off .kcard-sa, .kcard-off .kcard-en { color: var(--off-ink); }
 .kcard-off .kcard-no { background: var(--patra-deep); color: var(--muted); }
 
 /* level heading groups (e.g. Charaka Sutrasthana's catushkas) */
@@ -92,7 +92,7 @@ a.kcard-link:focus-visible { outline-offset: 3px; }
 .klineage .who { display: inline-flex; flex-direction: column; background: var(--patra); border: 1px solid var(--line); border-radius: 10px; padding: 4px 10px; line-height: 1.3; }
 .klineage .who b { font: 600 1rem var(--font-text); }
 .klineage .who small { color: var(--muted); }
-.kdraft { display: inline-block; margin: 10px 0 0; font-size: 0.78rem; font-weight: 600; color: var(--haridra-text); background: var(--haridra-soft); border: 1px dashed #dfc08b; border-radius: 999px; padding: 2px 10px; }
+.kdraft { display: inline-block; margin: 10px 0 0; font-size: 0.78rem; font-weight: 600; color: var(--haridra-text); background: var(--haridra-soft); border: 1px dashed var(--line-strong); border-radius: 999px; padding: 2px 10px; }
 
 /* chapter hub tabs */
 .hub { margin-top: 18px; }
@@ -136,8 +136,8 @@ a.bento-tile:hover { border-color: var(--haridra); }
 .bento-options { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
 .bento-option { width: 100%; text-align: left; font: inherit; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--patra); color: var(--masi); cursor: pointer; }
 .bento-option:disabled { cursor: default; }
-.bento-option.right { border-color: var(--neem); background: #e4efe2; font-weight: 600; }
-.bento-option.wrong { border-color: var(--sindoor, #b2452c); background: #f6e1da; }
+.bento-option.right { border-color: var(--neem); background: var(--ok-soft); font-weight: 600; }
+.bento-option.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .bento-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
 .bento-links a { color: var(--neem); font-weight: 600; text-decoration: none; }
 .bento-links a:hover { text-decoration: underline; }

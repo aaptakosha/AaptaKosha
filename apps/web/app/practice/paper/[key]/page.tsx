@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { assemblePapers, isPyqEntry } from "@aaptakosha/core";
+import { assemblePapers, examName, isPyqEntry } from "@aaptakosha/core";
 import { T } from "@/components/providers";
 import { FullPaper } from "@/components/full-paper";
 import { content } from "@/lib/content";
@@ -20,7 +20,7 @@ export async function generateStaticParams() {
 
 type Params = { params: Promise<{ key: string }> };
 
-const titleFor = (p: { exam: string; year: number; stream: string }) => `${p.exam} ${p.year} ${p.stream} (official NTA paper)`;
+const titleFor = (p: { exam: string; year: number; stream: string }) => `${examName(p.exam)} ${p.year} ${p.stream} (official NTA paper)`;
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { key } = await params;
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return pageMeta(
     `/practice/paper/${key}`,
     titleFor(p.paper),
-    describe(`${p.paper.exam} ${p.paper.year} ${p.paper.stream} official NTA paper as a timed test: ${p.questions.length} questions, ${p.paper.duration_minutes} minutes, +${p.paper.marks_correct} / ${p.paper.marks_wrong} marking, with answer key and explanations.`),
+    describe(`${examName(p.paper.exam)} ${p.paper.year} ${p.paper.stream} official NTA paper as a timed test: ${p.questions.length} questions, ${p.paper.duration_minutes} minutes, +${p.paper.marks_correct} / ${p.paper.marks_wrong} marking, with answer key and explanations.`),
   );
 }
 

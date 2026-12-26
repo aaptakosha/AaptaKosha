@@ -33,7 +33,7 @@ export type ExploreSection = {
 export const EXPLORE_SECTIONS: readonly ExploreSection[] = [
   { id: "samhita", route: "/samhita", title: { en: "Samhitas", hi: "संहिता" }, blurb: { en: "Read the classics, Sthana by Sthana", hi: "स्थान-क्रम से मूल ग्रन्थ" }, icon: "library-outline", color: "neem", status: "live" },
   { id: "bams", route: "/bams", title: { en: "BAMS Course", hi: "बी.ए.एम.एस. पाठ्यक्रम" }, blurb: { en: "Year-wise subjects and chapters", hi: "वर्षवार विषय और अध्याय" }, icon: "school-outline", color: "nila", status: "live" },
-  { id: "exams", route: "/exams", title: { en: "Exams", hi: "परीक्षा" }, blurb: { en: "PYQ, mock tests, AIAPGET", hi: "पिछले प्रश्न, मॉक टेस्ट, AIAPGET" }, icon: "document-text-outline", color: "sindoor", status: "live" },
+  { id: "exams", route: "/exams", title: { en: "Exams", hi: "परीक्षा" }, blurb: { en: "PYQ, mock tests, P-NET (AIAPGET)", hi: "पिछले प्रश्न, मॉक टेस्ट, P-NET (AIAPGET)" }, icon: "document-text-outline", color: "sindoor", status: "live" },
   { id: "daily-shloka", route: "/daily-shloka", title: { en: "Daily Shloka", hi: "आज का श्लोक" }, blurb: { en: "One verse a day", hi: "प्रतिदिन एक श्लोक" }, icon: "sunny-outline", color: "haridra", status: "live" },
   { id: "revise", route: "/flashcards", title: { en: "Flashcards", hi: "फ़्लैशकार्ड" }, blurb: { en: "Revise with spaced repetition", hi: "अन्तराल-पुनरावृत्ति से दोहराएँ" }, icon: "albums-outline", color: "plum", status: "live" },
   { id: "dravya", route: "/dravya", title: { en: "Dravya cards", hi: "द्रव्य कार्ड" }, blurb: { en: "Rasa, guna, virya, vipaka", hi: "रस, गुण, वीर्य, विपाक" }, icon: "leaf-outline", color: "neem", status: "live" },
