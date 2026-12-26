@@ -2,12 +2,14 @@ import { BAMS_YEARS, countLabel } from "@aaptakosha/core";
 import { useState } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useCurricula } from "../../src/bams";
-import { LibraryRow } from "../../src/components/library-row";
+import { EntityCard } from "../../src/components/entity-card";
 import { ComingSoon, Loading, P, Screen, Tile } from "../../src/components/ui";
 import { aiapget, assessments, practiceSubjects } from "../../src/practice-data";
 import { useApp } from "../../src/providers";
 import { scoreLine, scoreMatch } from "../../src/score";
+import { subjectColour, subjectMonogram } from "../../src/subject-visuals";
 import { colors, palette } from "../../src/theme";
+import { useTheme } from "../../src/theme-mode";
 import { titlePair } from "../../src/title-pair";
 
 const totalQuestions = assessments.reduce((a, e) => a + (e.question_count ?? 0), 0);
@@ -23,6 +25,7 @@ type TabKey = "y1" | "y2" | "y3" | "aiapget";
  */
 export default function PracticeTab() {
   const { t, locale, data } = useApp();
+  const { mode } = useTheme();
   const curricula = useCurricula();
   const [tab, setTab] = useState<TabKey>("y1");
   if (!curricula) return <Loading />;
@@ -47,14 +50,15 @@ export default function PracticeTab() {
         <Tile href="/flashcards" icon="albums-outline" title={t("nav_flashcards")} subtitle="SM-2" {...palette.plum} />
       </View>
 
-      <LibraryRow
+      <EntityCard
         href="/mock"
-        code="MOCK"
-        meta={countLabel(locale, totalQuestions, "questions")}
-        state={scoreLine(data.attempts, scoreMatch.mock(), locale)}
-        main={locale === "hi" ? "समयबद्ध मॉक टेस्ट" : "Timed mock test"}
-        sub={locale === "hi" ? "Timed mock test" : "समयबद्ध मॉक टेस्ट"}
+        monogram="Mk"
         accent={colors.sindoor}
+        accentInk={colors.sindoor}
+        title={locale === "hi" ? "समयबद्ध मॉक टेस्ट" : "Timed mock test"}
+        subtitle={locale === "hi" ? "Timed mock test" : "समयबद्ध मॉक टेस्ट"}
+        meta={[countLabel(locale, totalQuestions, "questions"), scoreLine(data.attempts, scoreMatch.mock(), locale)].filter(Boolean).join(" · ")}
+        soonLabel={t("coming_soon")}
       />
 
       <View>
@@ -72,15 +76,17 @@ export default function PracticeTab() {
         {tab === "aiapget" ? (
           <View style={st.list}>
             {aiapget.map((y) => (
-              <LibraryRow
+              <EntityCard
                 key={y.year}
                 href={{ pathname: "/practice/aiapget/[year]", params: { year: String(y.year) } }}
-                code={String(y.year)}
-                meta={[countLabel(locale, y.questions, "questions"), locale === "hi" ? `${y.parts.length} भाग` : `${y.parts.length} parts`].join(" · ")}
-                state={scoreLine(data.attempts, scoreMatch.assessment(y.parts.map((p) => p.content_id)), locale)}
-                main={`AIAPGET ${y.year}`}
-                sub={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"}
+                monogram={String(y.year).slice(2)}
                 accent={colors.sindoor}
+                accentInk={colors.sindoor}
+                title={`AIAPGET ${y.year}`}
+                subtitle={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"}
+                chips={[countLabel(locale, y.questions, "questions"), locale === "hi" ? `${y.parts.length} भाग` : `${y.parts.length} parts`]}
+                meta={scoreLine(data.attempts, scoreMatch.assessment(y.parts.map((p) => p.content_id)), locale) || undefined}
+                soonLabel={t("coming_soon")}
               />
             ))}
           </View>
@@ -94,15 +100,17 @@ export default function PracticeTab() {
               {withSets.map(({ subject, sets }) => {
                 const pair = titlePair(locale, subject.name_hi, subject.name_en);
                 return (
-                  <LibraryRow
+                  <EntityCard
                     key={subject.subject_id}
                     href={{ pathname: "/practice/subject/[subject]", params: { subject: subject.subject_id } }}
-                    code={subject.subject_id.replace(/^AyUG-/, "")}
-                    meta={[locale === "hi" ? `${sets.length} सेट` : `${sets.length} sets`, countLabel(locale, sets.reduce((a, e) => a + (e.question_count ?? 0), 0), "questions")].join(" · ")}
-                    state={scoreLine(data.attempts, scoreMatch.subject(subject.subject_id), locale)}
-                    main={pair.sa}
-                    sub={pair.en}
-                    accent={colors.nila}
+                    monogram={subjectMonogram(subject.subject_id, locale)}
+                    accent={subjectColour(subject.subject_id, mode).tile}
+                    accentInk={subjectColour(subject.subject_id, mode).ink}
+                    title={pair.sa}
+                    subtitle={pair.en}
+                    chips={[locale === "hi" ? `${sets.length} सेट` : `${sets.length} sets`, countLabel(locale, sets.reduce((a, e) => a + (e.question_count ?? 0), 0), "questions")]}
+                    meta={scoreLine(data.attempts, scoreMatch.subject(subject.subject_id), locale) || undefined}
+                    soonLabel={t("coming_soon")}
                   />
                 );
               })}

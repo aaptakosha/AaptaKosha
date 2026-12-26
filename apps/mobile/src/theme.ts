@@ -32,6 +32,8 @@ export const colors = {
   sub: "#4a4436",
   /** Chevron on a card. */
   chev: "#c0b294",
+  /** Dashed border of a "coming soon" card; a hairline at `line` disappears on the dark field. */
+  soonLine: "#c9b998",
 } as const;
 
 /** The same keys as `colors`, each a plain colour string, so a second theme can supply its own. */
@@ -72,6 +74,7 @@ export const darkColors: ThemeColors = {
   sanskrit: "#e8dcc4",
   sub: "#c8bda6",
   chev: "#6b6255",
+  soonLine: "#6b6255",
 };
 
 /** Tile colours by palette key: strong (icon/edge), ink (text on soft) and soft (background). */

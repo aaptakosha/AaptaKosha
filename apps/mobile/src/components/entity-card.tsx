@@ -61,12 +61,12 @@ export function EntityCard({
   const label = accessibilityLabel ?? [title, subtitle, code, meta, ...chips].filter(Boolean).join(". ");
 
   const body = (
-    <View style={[s.card, { backgroundColor: isSoon ? colors.paper : colors.card, borderColor: colors.line, borderStyle: isSoon ? "dashed" : "solid" }]}>
+    <View style={[s.card, { backgroundColor: isSoon ? colors.paper : colors.card, borderColor: isSoon ? colors.soonLine : colors.line, borderStyle: isSoon ? "dashed" : "solid" }]}>
       <View style={[s.panel, { backgroundColor: accent, opacity: isSoon ? 0.42 : 1 }]}>
         <Text style={s.mono} numberOfLines={1}>{monogram}</Text>
       </View>
       <View style={s.body}>
-        <Text style={[size === "samhita" ? s.titleS : s.title, { color: isSoon ? colors.muted : accentInk }]}>{title}</Text>
+        <Text style={[size === "samhita" ? s.titleS : s.title, { color: accentInk }]}>{title}</Text>
         {subtitle || code ? (
           <Text style={[size === "samhita" ? s.subS : s.sub, { color: colors.sub }]} numberOfLines={2}>
             {subtitle}
@@ -82,7 +82,7 @@ export function EntityCard({
           </View>
         ) : null}
         {progress ? (
-          <View style={[s.track, { backgroundColor: colors.line }]}>
+          <View style={[s.track, { backgroundColor: accent + "26" }]}>
             {progress.done > 0 ? <View style={[s.fill, { width: `${Math.max(2, pct)}%`, backgroundColor: accent }]} /> : null}
           </View>
         ) : null}
