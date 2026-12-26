@@ -1,11 +1,13 @@
 import { countLabel, samhitaSthanas, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { StyleSheet, Text, View } from "react-native";
-import { ComingRow, LibraryGroupHead, LibraryRow } from "../../src/components/library-row";
+import { EntityCard } from "../../src/components/entity-card";
+import { ComingRow, LibraryGroupHead } from "../../src/components/library-row";
 import { Screen } from "../../src/components/ui";
 import { LIBRARY_GROUPS, libraryGroupOf, libraryRankOf, type LibraryGroupId } from "../../src/library-texts";
 import { useApp } from "../../src/providers";
-import { colors, SAMHITA_SHORT, samhitaAccent } from "../../src/theme";
+import { SAMHITA_SHORT, samhitaAccentKey } from "../../src/theme";
+import { useTheme } from "../../src/theme-mode";
 import { titlePair } from "../../src/title-pair";
 
 const chapters = content.list("samhita_chapter");
@@ -18,12 +20,14 @@ const fmt = (template: string, a: string | number, b?: string | number) =>
   template.split("{a}").join(String(a)).split("{b}").join(String(b ?? ""));
 
 /**
- * Samhita library: the texts the library holds as rows (colour spine, counts above the title, read
- * progress on the row rule), the classics it has an introduction for as one-line "coming" rows, all
- * under the group they belong to. Groups and their order live in src/library-texts.ts.
+ * Samhita library: the texts the library holds as cards (monogram panel in the text's colour, counts
+ * under the title, read progress on the card rule), the classics it has an introduction for as one-line
+ * "coming" rows, all under the group they belong to. The card is the same component the subject screens
+ * use, so the two lists cannot drift apart. Groups and their order live in src/library-texts.ts.
  */
 export default function SamhitaTab() {
   const { t, locale, data } = useApp();
+  const { palette, colors } = useTheme();
 
   const rows: Row[] = [];
   for (const text of content.samhitaLibrary()) {
@@ -54,8 +58,8 @@ export default function SamhitaTab() {
   return (
     <Screen>
       <View style={st.head}>
-        <Text style={st.headSub}>{t("samhita_library_sub")}</Text>
-        <Text style={st.headCount}>{fmt(t("samhita_library_count"), inLibrary, rows.length)}</Text>
+        <Text style={[st.headSub, { color: colors.muted }]}>{t("samhita_library_sub")}</Text>
+        <Text style={[st.headCount, { color: colors.muted }]}>{fmt(t("samhita_library_count"), inLibrary, rows.length)}</Text>
       </View>
       {LIBRARY_GROUPS.map((group: { id: LibraryGroupId; label: { en: string; hi: string } }) => {
         const list = byGroup[group.id];
@@ -70,17 +74,20 @@ export default function SamhitaTab() {
               const meta = [sthanaLabel(r.sthanas), countLabel(locale, r.held, "chapters"), r.soon ? `${r.soon} ${t("coming_soon").toLowerCase()}` : ""]
                 .filter(Boolean)
                 .join(" · ");
+              const accent = palette[samhitaAccentKey(r.id)];
               return (
-                <LibraryRow
+                <EntityCard
                   key={r.id}
                   href={{ pathname: "/library/[text]", params: { text: r.id } }}
-                  code={code}
+                  monogram={code}
+                  accent={accent.strong}
+                  accentInk={accent.ink}
+                  title={pair.sa}
+                  subtitle={pair.en}
                   meta={meta}
-                  state={r.done === 0 ? t("not_started") : fmt(t("read_progress"), r.done, r.held)}
-                  main={pair.sa}
-                  sub={pair.en}
-                  accent={samhitaAccent(r.id).strong}
                   progress={{ done: r.done, total: r.held }}
+                  soonLabel={t("coming_soon")}
+                  size="samhita"
                 />
               );
             })}
@@ -93,7 +100,7 @@ export default function SamhitaTab() {
 
 const st = StyleSheet.create({
   head: { flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: 10, marginBottom: 2 },
-  headSub: { flexShrink: 1, fontSize: 12.5, color: colors.muted },
-  headCount: { fontSize: 11.5, fontWeight: "700", color: colors.muted },
-  group: { marginTop: 4 },
+  headSub: { flexShrink: 1, fontSize: 12.5 },
+  headCount: { fontSize: 11.5, fontWeight: "700" },
+  group: { marginTop: 4, gap: 10 },
 });

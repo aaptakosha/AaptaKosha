@@ -21,7 +21,9 @@ import { useState } from "react";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Eyebrow, LinkPress, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors, palette, samhitaAccent } from "../../src/theme";
+import { colors, palette, SAMHITA_SHORT, samhitaAccent, samhitaAccentKey } from "../../src/theme";
+import { useTheme } from "../../src/theme-mode";
+import { EntityCard } from "../../src/components/entity-card";
 import { useAsync } from "../../src/use-content";
 import { useGreetingName } from "../../src/use-greeting-name";
 import { appHref } from "../../src/web-routes";
@@ -29,6 +31,7 @@ import { appHref } from "../../src/web-routes";
 /** Home (the website's Today bento, native): greeting with the learner's name, continue reading, today's shloka, streak and goal, quiz & practice, due flashcards, MCQ of the day, quick links, Explore grid. */
 export default function HomeTab() {
   const { t, data, locale, setLocale } = useApp();
+  const { palette: themePalette } = useTheme();
   const today = dayKey();
   const days = Object.keys(data.study_days);
   const streak = computeStreak(days, today);
@@ -60,15 +63,19 @@ export default function HomeTab() {
       <PaletteBand />
 
       {latest && latestEntry ? (
-        <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
-          <Pressable accessibilityRole="link">
-            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(latestEntry.text_id).strong }}>
-              <Eyebrow>{t("continue_reading")}</Eyebrow>
-              <P>{latestEntry.title_hi}</P>
-              <ProgressBar percent={latest.percent} />
-            </Card>
-          </Pressable>
-        </Link>
+        <EntityCard
+          href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }}
+          monogram={SAMHITA_SHORT[latestEntry.text_id ?? ""]?.[locale] ?? "·"}
+          accent={themePalette[samhitaAccentKey(latestEntry.text_id)].strong}
+          accentInk={themePalette[samhitaAccentKey(latestEntry.text_id)].ink}
+          title={TEXT_TITLES[latestEntry.text_id]?.en ?? latestEntry.text_id ?? ""}
+          subtitle={latestEntry.title_hi}
+          meta={`${t("continue_reading")} · ${Math.round(latest.percent)}%`}
+          progress={{ done: latest.percent, total: 100 }}
+          soon={false}
+          soonLabel={t("coming_soon")}
+          size="samhita"
+        />
       ) : (
         <Link href="/samhita" asChild>
           <Pressable accessibilityRole="link">

@@ -34,7 +34,8 @@ export const colors = {
   chev: "#c0b294",
 } as const;
 
-export type ThemeColors = typeof colors;
+/** The same keys as `colors`, each a plain colour string, so a second theme can supply its own. */
+export type ThemeColors = { [K in keyof typeof colors]: string };
 
 /**
  * Dark theme. Same keys as `colors`, so a screen reads tokens and never a literal. The field is a warm
@@ -109,6 +110,11 @@ const SAMHITA_ACCENT: Record<string, PaletteKey> = {
   "rasaratna-samucchaya": "masi",
   ashtangasangraha: "sona",
 };
+/** The palette key a text draws from, for callers that need the whole entry in the current theme. */
+export function samhitaAccentKey(textId: string | undefined): PaletteKey {
+  return (textId && SAMHITA_ACCENT[textId]) || "neem";
+}
+
 export function samhitaAccent(textId: string | undefined) {
   return palette[(textId && SAMHITA_ACCENT[textId]) || "neem"];
 }

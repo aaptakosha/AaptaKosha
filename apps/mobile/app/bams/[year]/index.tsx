@@ -1,12 +1,14 @@
 import { Stack, useLocalSearchParams } from "expo-router";
 import { View } from "react-native";
-import { BAMS_YEARS, subjectSummary } from "@aaptakosha/core";
+import { BAMS_YEARS, paperLabel, subjectSummary } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { LevelCard, LevelCover } from "../../../src/components/level-card";
+import { EntityCard } from "../../../src/components/entity-card";
+import { LevelCover } from "../../../src/components/level-card";
 import { ComingSoon, Loading, P, Screen } from "../../../src/components/ui";
 import { useCurricula } from "../../../src/bams";
 import { useApp } from "../../../src/providers";
-import { colors } from "../../../src/theme";
+import { subjectColour, subjectMonogram } from "../../../src/subject-visuals";
+import { useTheme } from "../../../src/theme-mode";
 import { titlePair } from "../../../src/title-pair";
 
 const entry = (id: string) => content.entry(id);
@@ -15,6 +17,7 @@ const entry = (id: string) => content.entry(id);
 export default function YearScreen() {
   const { year } = useLocalSearchParams<{ year: string }>();
   const { t, locale } = useApp();
+  const { mode, colors } = useTheme();
   const curricula = useCurricula();
   const y = BAMS_YEARS.find((x) => String(x.year) === year);
   if (!y) return <Screen><P>Not found: {year}</P></Screen>;
@@ -33,17 +36,22 @@ export default function YearScreen() {
       ) : (
         <View style={{ gap: 10 }}>
           {subs.map((s) => {
-            const chips = [locale === "hi" ? `${s.papers.length} प्रश्नपत्र` : `${s.papers.length} papers`, locale === "hi" ? `${s.liveUnits}/${s.units} इकाइयाँ` : `${s.liveUnits}/${s.units} units`];
+            const chips = [paperLabel(locale, s.papers.length), locale === "hi" ? `${s.liveUnits}/${s.units} इकाइयाँ` : `${s.liveUnits}/${s.units} units`];
             if (s.notes) chips.push(locale === "hi" ? `नोट्स ${s.notes}` : `Notes ${s.notes}`);
             else if (s.mcq) chips.push(`MCQ ${s.mcq}`);
+            const { tile, ink } = subjectColour(s.subject.subject_id, mode);
+            const pair = titlePair(locale, s.subject.name_hi, s.subject.name_en);
             return (
-              <LevelCard
+              <EntityCard
                 key={s.subject.subject_id}
                 href={s.live ? { pathname: "/bams/[year]/[subject]", params: { year: String(y.year), subject: s.subject.subject_id } } : undefined}
-                number={s.subject.subject_id.replace(/^AyUG-/, "")}
-                {...titlePair(locale, s.subject.name_hi, s.subject.name_en)}
+                monogram={subjectMonogram(s.subject.subject_id, locale)}
+                accent={tile}
+                accentInk={ink}
+                title={pair.sa}
+                subtitle={pair.en}
+                code={s.subject.subject_id}
                 chips={chips}
-                accent={colors.nila}
                 soonLabel={t("coming_soon")}
               />
             );
