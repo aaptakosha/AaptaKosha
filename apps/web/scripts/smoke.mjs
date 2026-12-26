@@ -25,6 +25,8 @@ const pages = [
   ["/notes/AyUG-KS", "/study/note.kriya-sharir.01-sharir"],
   ["/flashcards", "flashcards"],
   ["/roadmap", "Android"],
+  ["/about", "All India Institute of Ayurveda"],
+  ["/about", "https://aaptakosha.in/about"],
   ["/samhita", "चरक"],
   ["/samhita", "/samhita/charaka"],
   // card IA (Dec 2026): text → sthana → chapter hub; the reader stays the Read tab
