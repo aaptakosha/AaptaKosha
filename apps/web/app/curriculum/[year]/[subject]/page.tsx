@@ -5,6 +5,8 @@ import { Bi } from "@/components/bi";
 import { Breadcrumbs, CardGrid, chips, CollectionCard, CoverCard, type Chip } from "@/components/cards";
 import { curriculumYears, findSubject } from "@/lib/curriculum";
 import { curriculumPaths } from "@aaptakosha/core";
+import { titleOf } from "@/lib/content";
+import { notesBySubject } from "@/lib/notes";
 import { describe, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -39,6 +41,7 @@ export default async function SubjectPage({ params }: Params) {
   const f = await findSubject(year, subject);
   if (!f) notFound();
   const { y, s } = f;
+  const study = (await notesBySubject()).find((g) => g.subject === s.subject.subject_id);
   const cover: Chip[] = [chips.papers(s.papers.length), chips.units(s.liveUnits, s.units)];
   if (s.notes) cover.push(chips.notes(s.notes));
   return (
@@ -85,6 +88,21 @@ export default async function SubjectPage({ params }: Params) {
           </CardGrid>
         </section>
       ))}
+      {study && study.items.length > 0 && (
+        <section className="kgroup">
+          <div className="kgroup-head">
+            <h2><Bi en="Study notes and chapter guides" hi="अध्ययन नोट्स और अध्याय मार्गदर्शिका" /></h2>
+            <span className="muted"><Bi en={`${study.items.length} pages`} hi={`${study.items.length} पृष्ठ`} /></span>
+          </div>
+          {/* The subject page linked only to its unit hubs; these are the study pages themselves. */}
+          <div className="verse-actions-row">
+            {study.items.slice(0, 12).map((e) => (
+              <Link key={e.content_id} className="btn btn-ghost" href={`/study/${e.content_id}`} prefetch={false}>{titleOf(e) || e.content_id}</Link>
+            ))}
+            {study.items.length > 12 && <Link className="btn btn-ghost" href={`/notes/${s.subject.subject_id}`} prefetch={false}><Bi en="All notes →" hi="सभी नोट्स →" /></Link>}
+          </div>
+        </section>
+      )}
     </div>
   );
 }
