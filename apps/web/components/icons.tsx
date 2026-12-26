@@ -16,6 +16,9 @@ const P = {
   heart: <><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" /></>,
   translate: <><path d="M3.5 5.5h9M8 3.5v2M5.5 5.5c.8 3.2 3 5.6 6 7M10.5 5.5c-.8 3.6-3.2 6.4-6.5 8" /><path d="M12.5 20.5l4-9 4 9M14 17.5h5" /></>,
   roadmap: <><path d="M4 5.5l5-2 6 2 5-2v15l-5 2-6-2-5 2z" /><path d="M9 3.5v15M15 5.5v15" /></>,
+  sun: <><circle cx="12" cy="12" r="4.2" /><path d="M12 2.4v2.3M12 19.3v2.3M2.4 12h2.3M19.3 12h2.3M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" /></>,
+  moon: <><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z" /></>,
+  contrast: <><circle cx="12" cy="12" r="8.4" /><path d="M12 3.6a8.4 8.4 0 0 1 0 16.8z" fill="currentColor" stroke="none" /></>,
 } as const;
 
 export type IconName = keyof typeof P;

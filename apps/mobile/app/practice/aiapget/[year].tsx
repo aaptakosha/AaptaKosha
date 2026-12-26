@@ -15,8 +15,8 @@ export default function AiapgetYearScreen() {
   if (!y) return <Screen><P>Not found</P></Screen>;
   return (
     <Screen>
-      <Stack.Screen options={{ title: `AIAPGET ${y.year}` }} />
-      <LevelCover eyebrow={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"} sa={`AIAPGET ${y.year}`} en="Ayurveda" chips={[`MCQ ${y.questions}`]} accent={colors.sindoor} />
+      <Stack.Screen options={{ title: `P-NET (AIAPGET) ${y.year}` }} />
+      <LevelCover eyebrow={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"} sa={`P-NET (AIAPGET) ${y.year}`} en="Ayurveda" chips={[`MCQ ${y.questions}`]} accent={colors.sindoor} />
       <LevelCard
         href={{ pathname: "/practice/paper/[key]", params: { key: paperKey({ exam: "AIAPGET", year: y.year, stream: "Ayurveda" }) } }}
         number="⏱"

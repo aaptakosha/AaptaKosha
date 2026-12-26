@@ -4,7 +4,7 @@ import { Bi } from "@/components/bi";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "What AaptaKosha is: notes for every NCISM subject and unit, the samhita library, practice with an answer and explanation on every item, and AIAPGET papers.",
+    "What AaptaKosha is: notes for every NCISM subject and unit, the samhita library, practice with an answer and explanation on every item, and P-NET (AIAPGET) papers.",
   alternates: { canonical: "/about" },
 };
 
@@ -36,8 +36,8 @@ const IN_IT = [
     hi: "हर इकाई के लिए अभ्यास: MCQ और लिखित प्रश्न, हर प्रश्न पर उत्तर और व्याख्या के साथ।",
   },
   {
-    en: "AIAPGET papers, with the full paper timed.",
-    hi: "AIAPGET के प्रश्नपत्र, पूरे प्रश्नपत्र के साथ समय-सीमा में।",
+    en: "P-NET (AIAPGET) papers, with the full paper timed.",
+    hi: "P-NET (AIAPGET) के प्रश्नपत्र, पूरे प्रश्नपत्र के साथ समय-सीमा में।",
   },
 ];
 

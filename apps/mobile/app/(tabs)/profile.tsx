@@ -8,6 +8,7 @@ import { BAMS_YEARS, computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type
 import { content } from "@aaptakosha/content";
 import { Button, Card, H2, LinkPress, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
 import { SocialLinks } from "../../src/components/social-links";
+import { WeeklySummaryCard } from "../../src/components/weekly-summary";
 import { titleOf, WEB_URL } from "../../src/links";
 import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
@@ -17,6 +18,7 @@ import { colors } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
 const chapters = content.list("samhita_chapter");
+const CHAPTER_IDS = chapters.map((c) => c.content_id);
 
 /** Profile tab: account and sync, language, progress and streaks, bookmarks/notes, feedback. */
 export default function ProfileTab() {
@@ -67,6 +69,7 @@ export default function ProfileTab() {
         <YearChips year={year} locale={locale} onChoose={chooseYear} noneLabel={t("year_your")} />
         <P muted small>{year ? (BAMS_YEARS.find((y) => y.year === year)?.title[locale] ?? "") : t("year_not_set")}</P>
       </Card>
+      <WeeklySummaryCard chapterIds={CHAPTER_IDS} />
 
       <H2>{t("study_dashboard")}</H2>
       <View style={st.grid}>

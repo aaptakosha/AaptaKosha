@@ -81,13 +81,25 @@ const jsonLd = {
 // On "/", a saved Supabase session marks auth-hint so the landing page doesn't flash before the Today view.
 const LOCALE_BOOT = `try{var d=document.documentElement;if(localStorage.getItem("aaptakosha:locale")==="hi"){d.lang="hi";d.classList.add("locale-pending")}if(location.pathname==="/"){for(var i=0;i<localStorage.length;i++){if(/^sb-.+-auth-token$/.test(localStorage.key(i)||"")){d.classList.add("auth-hint");break}}}}catch(e){}`;
 
-export const viewport: Viewport = { themeColor: "#1F5A43", width: "device-width", initialScale: 1 };
+// Follows the device by default; the header's appearance switch pins data-theme="light|dark" (see theme-toggle.tsx).
+const THEME_BOOT = `try{var t=localStorage.getItem("aaptakosha:theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
+
+// The address bar keeps the brand green in both schemes, darkened for the dark paper.
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#1F5A43" },
+    { media: "(prefers-color-scheme: dark)", color: "#123B2D" },
+  ],
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${mukta.variable} ${notoSerif.variable} ${tiro.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: LOCALE_BOOT }} />
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
       </head>
       <body>
         <script
