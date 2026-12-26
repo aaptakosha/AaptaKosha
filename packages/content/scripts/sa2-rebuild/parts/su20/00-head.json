@@ -1,0 +1,86 @@
+{
+ "nid": "su20",
+ "note_id": "note.sa2.su20-maharoga-adhyaya",
+ "set_id": "sa2.su20-maharoga-adhyaya.set-1",
+ "node_id": "y2-sa2-8",
+ "source": "charaka.sutra.20",
+ "ref_abbr": "च. सू. २०",
+ "title_field": "Samhita Adhyayan-2 — चरक सूत्रस्थान २०: महारोगाध्याय (Maharoga Adhyaya)",
+ "heading": "संहिता अध्ययन-२ · चरक सूत्रस्थान २०: महारोगाध्याय (Maharoga Adhyaya) · NCISM Topic 8",
+ "scope": "NCISM Paper I · Topic 8 (Cha.Su.20 Maharoga Adhyaya) · Term 1 · Lecture 2 h · Non-lecture 2 h",
+ "credit": "AaptaKosha editorial · source-checked (Dec 2026) · expert review pending. Verses are quoted from the app's own text of चरक संहिता सूत्रस्थान २०; पदच्छेद and अन्वय are that text's, the हिन्दी अनुवाद of each verse and everything else is AaptaKosha's own writing. For study only, not self-treatment.",
+ "set_title": "संहिता अध्ययन-२ — चरक सूत्रस्थान २०: महारोगाध्याय अभ्यास सेट (Paper I इकाई 8; AaptaKosha editorial)",
+ "figure": {
+  "name": "sa2-su20-maharoga",
+  "layout": "bands",
+  "title": "महारोगाध्याय — चार रोग, तीन स्थान, ८०-४०-२० विकार",
+  "sub": "च. सू. २०/३–१२",
+  "desc": "The chapter's architecture: four kinds of disease, the seats of the three doshas, and the numbers of nanatmaja disorders attributed to each dosha.",
+  "bands": [
+   {
+    "title": "चार रोग",
+    "count": 4,
+    "col": "saffron",
+    "cols": 4,
+    "items": [
+     {
+      "big": "आगन्तु",
+      "line1": "बाह्य हेतु"
+     },
+     {
+      "big": "वातज",
+      "line1": "वात वैषम्य"
+     },
+     {
+      "big": "पित्तज",
+      "line1": "पित्त वैषम्य"
+     },
+     {
+      "big": "श्लेष्मज",
+      "line1": "कफ वैषम्य"
+     }
+    ]
+   },
+   {
+    "title": "तीन दोष-स्थान",
+    "count": 3,
+    "col": "red",
+    "cols": 3,
+    "items": [
+     {
+      "big": "वात",
+      "line1": "बस्ति, पक्वाशय आदि"
+     },
+     {
+      "big": "पित्त",
+      "line1": "रस, रुधिर, आमाशय"
+     },
+     {
+      "big": "कफ",
+      "line1": "उरः, शिर, ग्रीवा, मेद"
+     }
+    ]
+   },
+   {
+    "title": "नानात्मज विकार",
+    "count": 3,
+    "col": "teal",
+    "cols": 3,
+    "items": [
+     {
+      "big": "वात ८०",
+      "line1": "रौक्ष्य, शैत्य, लाघव से पहचान"
+     },
+     {
+      "big": "पित्त ४०",
+      "line1": "ओष, प्लोष, दाह, दवथु आदि"
+     },
+     {
+      "big": "कफ २०",
+      "line1": "तृप्ति, तन्द्रा, निद्राधिक्य आदि"
+     }
+    ]
+   }
+  ]
+ }
+}
