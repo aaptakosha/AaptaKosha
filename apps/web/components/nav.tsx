@@ -6,6 +6,7 @@ import type { Locale } from "@aaptakosha/core";
 import { Icon, type IconName } from "./icons";
 import { KoshaMark } from "./kosha-mark";
 import { useLocale, useUserData } from "./providers";
+import { ThemeToggle } from "./theme-toggle";
 
 type Item = { href: string; hi: string; en: string };
 const pick = (l: Locale, x: { hi: string; en: string }) => (l === "hi" ? x.hi : x.en);
@@ -25,7 +26,7 @@ const MORE: { title: { hi: string; en: string }; items: Item[] }[] = [
       { href: "/curriculum", hi: "पाठ्यक्रम", en: "Curriculum" },
       { href: "/dravya", hi: "द्रव्य कार्ड", en: "Dravya cards" },
       { href: "/mock", hi: "मॉक टेस्ट", en: "Mock test" },
-      { href: "/practice/aiapget", hi: "AIAPGET PYQ", en: "AIAPGET PYQ" },
+      { href: "/practice/aiapget", hi: "P-NET (AIAPGET) PYQ", en: "P-NET (AIAPGET) PYQ" },
       { href: "/flashcards", hi: "फ़्लैशकार्ड", en: "Flashcards" },
       { href: "/notes", hi: "अध्ययन नोट्स", en: "Study notes" },
       { href: "/search", hi: "खोजें", en: "Search" },
@@ -125,6 +126,7 @@ export function Nav() {
           <Link href="/search" className="icon-chip search-mobile" aria-label={t("search")}>
             <Icon name="search" size={20} />
           </Link>
+          <ThemeToggle />
           <button type="button" className="chip lang-chip" onClick={() => setLocale(locale === "hi" ? "en" : "hi")} aria-label={t("language")}>
             {locale === "hi" ? "EN" : "हि"}
           </button>

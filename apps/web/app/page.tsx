@@ -138,7 +138,10 @@ export default async function HomePage() {
             <Link href="/practice" className="btn btn-large btn-ghost"><Bi hi="अभ्यास" en="Practice" /></Link>
             <Link href="/curriculum" className="btn btn-large btn-ghost"><Bi hi="BAMS पाठ्यक्रम" en="BAMS Course" /></Link>
           </div>
-          <p className="muted small"><Bi hi="साइन-इन ज़रूरी नहीं" en="No sign-in needed" /></p>
+          <p className="muted small">
+            <Bi hi="साइन-इन ज़रूरी नहीं।" en="No sign-in needed." />{" "}
+            <Link href="/sign-in?mode=up" className="feature-link"><Bi hi="मुफ़्त खाता बनाएँ" en="Create a free account" /> →</Link>
+          </p>
         </div>
         <div className="hero-leaf">{shloka}</div>
       </section>

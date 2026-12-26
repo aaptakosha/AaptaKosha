@@ -129,11 +129,11 @@ export function ExploreGrid({ counts }: { counts: ExploreCounts }) {
     {
       icon: "timer",
       tone: "tone-sindoor",
-      title: { hi: "परीक्षा · AIAPGET", en: "Exams · AIAPGET" },
+      title: { hi: "परीक्षा · P-NET (AIAPGET)", en: "Exams · P-NET (AIAPGET)" },
       line: { hi: `${n(counts.pyqQuestions)} पिछले वर्षों के प्रश्न (NTA उत्तर-कुंजी सहित) और समयबद्ध मॉक टेस्ट`, en: `${n(counts.pyqQuestions)} previous-year questions with NTA's answer keys, and a timed mock test` },
       href: "/practice/aiapget",
       links: [
-        { href: "/practice/aiapget", label: { hi: "AIAPGET PYQ", en: "AIAPGET PYQ" } },
+        { href: "/practice/aiapget", label: { hi: "P-NET (AIAPGET) PYQ", en: "P-NET (AIAPGET) PYQ" } },
         { href: "/mock", label: { hi: "मॉक टेस्ट", en: "Mock test" } },
       ],
     },
@@ -245,6 +245,7 @@ export function LandingCta() {
       <p className="muted"><Bi hi="साइन-इन ज़रूरी नहीं। आज का श्लोक पढ़ें, कुछ MCQ करें, और कल फिर आएँ।" en="No sign-in needed. Read today's shloka, try a few MCQs, come back tomorrow." /></p>
       <div className="cta-row cta-center">
         <Link href="/samhita" className="btn btn-large"><Bi hi="पढ़ना शुरू करें" en="Start reading" /></Link>
+        <Link href="/sign-in?mode=up" className="btn btn-large btn-ghost"><Bi hi="मुफ़्त खाता बनाएँ" en="Create a free account" /></Link>
         <span className="btn btn-large btn-ghost btn-soon" aria-disabled="true">
           <Bi hi="Android ऐप" en="Get the Android app" /> <span className="soon-pill"><Bi hi="जल्द" en="Coming soon" /></span>
         </span>
