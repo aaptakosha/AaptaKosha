@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { deckCards, dravyaCards } from "@aaptakosha/core";
 import { DashboardView } from "@/components/dashboard";
 import { T } from "@/components/providers";
+import { YearControl } from "@/components/year-picker";
 import { content, titleOf } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Progress", description: "Your AaptaKosha study progress: chapters read, flashcards reviewed, MCQ scores and your study streak.", alternates: { canonical: "/progress" } };
@@ -15,6 +16,7 @@ export default async function ProgressPage() {
   return (
     <div className="stack">
       <h1><T k="progress_title" /></h1>
+      <YearControl />
       <DashboardView chapters={chapters} cardIds={cardIds} titles={titles} />
     </div>
   );

@@ -4,13 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import { getSupabase } from "@/lib/supabase";
 import { useLocale, useUserData } from "./providers";
 
-export function SignInForm() {
+export function SignInForm({ initialMode = "in" }: { initialMode?: "in" | "up" }) {
   const { t } = useLocale();
   const { session, configured } = useUserData();
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [mode, setMode] = useState<"in" | "up" | "reset">("in");
+  const [mode, setMode] = useState<"in" | "up" | "reset">(initialMode);
   const [msg, setMsg] = useState<string | null>(null);
   const [info, setInfo] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
