@@ -1025,3 +1025,17 @@ Labelling and limits, stated in the notes themselves:
 4. The case studies are cited by identifier only (PMC IDs / DOIs). No claim is made about effect sizes beyond what each abstract states.
 
 Still open in RB after this pass: the निरुक्ति flag (four derivations, no quoted witness — left standing at the parent's instruction); त्रिकर्षिक/चतुर्भद्र two readings; कण्टकपञ्चमूल/तृणपञ्चमूल members from कैयदेव e-text only; five दोषघ्न classes as my reading; formulation-level मात्रा/अनूपान as AFI page citations with AFI text absent from the repo; अमृतीकरण/लोहितीकरण as process descriptions; लाक्षारस use without a definition.
+
+## SA2 rebuild — doubtful readings (opened 26 Dec 2026)
+
+Branch `content/sa2-pilot-standard`. The notes quote every verse from the app's own chapter files
+(`packages/content/data/samhita/charaka/…`); पदच्छेद and अन्वय are copied from those files unchanged,
+because a split that differs from the saved text would make the note disagree with the reader it links to.
+Where the saved text looks wrong, it is kept and logged here rather than silently corrected.
+
+- **च. सू. १३/९–११ (स्नेहाध्याय), पदच्छेद.** The saved split reads `स्नेहानाम् द्विविधा सौम्यैः योनिः स्थावर-जङ्गमा`,
+  where the verse has the vocative `सौम्य` and no instrumental. Kept as saved; the correct split is
+  `सौम्य योनिः`. Needs a pass over the whole Charaka पदच्छेद corpus, since the same joiner produced it.
+- **च. सू. १५/१७–१८ (उपकल्पनीय), verse numbering.** The saved unit for the त्रिवृत् कल्क verse carries the
+  label `17-18`; the chapter's printed numbering in the editions checked gives the same passage as 17–18,
+  so the label is kept.

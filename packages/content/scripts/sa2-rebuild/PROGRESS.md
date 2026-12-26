@@ -15,7 +15,13 @@ Branch `content/sa2-pilot-standard`, cut from main `0ed444e`. Nothing pushed, no
 7. `python3 packages/content/scripts/sa2-rebuild/register.py <nid>` — registry + curriculum content_ids.
 8. `python3 packages/content/scripts/sa2-rebuild/note_exams.py <nid>` — generated counts.
 9. `tsx packages/content/scripts/generate-loaders.ts` and `generate-chapter-links.ts`.
-10. Commit `content(sa2): rebuild topic N <name> to the pilot standard, with its own set`.
+10. `python3 packages/content/scripts/sa2-rebuild/check.py` — independent audit: re-reads each note and
+    re-checks every quoted verse line against the saved text, plus badges, figure files and the last line.
+11. Commit `content(sa2): rebuild topic N <name> to the pilot standard, with its own set`.
+
+Two traps already hit, worth remembering: the note must contain its `image` block or build.py refuses
+(it wants exactly one figure), and the MCQ checker fails a set when the key is the single longest option
+in more than 40% of items or when one option slot holds more than half the keys.
 
 ## Chapter status (54 topics, syllabus order)
 
