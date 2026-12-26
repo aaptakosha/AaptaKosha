@@ -739,3 +739,36 @@ span.review-badge { cursor: default; }
 .about-page { max-width: 820px; }
 .about-points { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
 .about-points li { padding-left: 2px; }
+
+/* ---------- weekly summary (/progress) ---------- */
+.weekly { display: grid; gap: 8px; }
+.weekly-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.weekly-head .section-title { margin: 0; }
+.weekly-line { font-family: var(--font-text); font-size: 1.22rem; line-height: 1.5; margin: 0; color: var(--masi); }
+.weekly-nothing { margin: 0; }
+.weekly-detail > summary { cursor: pointer; color: var(--neem); font-weight: 600; padding: 6px 0; min-height: 32px; }
+.weekly-detail > summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.weekly-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 8px 0 4px; }
+.weekly-figure { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--patra); }
+.weekly-figure p { margin: 0; }
+.weekly-figure-value { font-size: 1.5rem; line-height: 1.2; font-weight: 700; color: var(--neem); font-variant-numeric: tabular-nums; }
+.weekly-figure-label { font-size: 0.85rem; color: var(--muted); }
+.weekly-figure-sub { margin-top: 2px; }
+.weekly-subjects { margin-top: 14px; }
+.weekly-subjects h3 { font-size: 0.95rem; color: var(--neem); margin: 0 0 6px; }
+.weekly-subjects ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-width: 760px; }
+.weekly-subject { display: grid; grid-template-columns: minmax(0, 1fr) minmax(60px, 1.5fr) auto 46px; gap: 10px; align-items: center; }
+.weekly-subject-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.weekly-track { height: 8px; border-radius: 99px; background: var(--patra-deep); overflow: hidden; }
+.weekly-track > span { display: block; height: 100%; background: var(--neem); }
+.weekly-subject-figures { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.weekly-change { font-variant-numeric: tabular-nums; font-weight: 700; text-align: right; }
+.weekly-change.up { color: var(--ok); }
+.weekly-change.down { color: var(--bad); }
+.weekly-note { margin: 8px 0 0; }
+@media (max-width: 560px) {
+  .weekly-line { font-size: 1.1rem; }
+  .weekly-subject { grid-template-columns: minmax(0, 1fr) auto 40px; }
+  .weekly-track { display: none; }
+  .weekly-figures { grid-template-columns: 1fr 1fr; }
+}

@@ -11,6 +11,7 @@ export * from "./curriculum";
 export * from "./flashcards";
 export * from "./dravya";
 export * from "./dashboard";
+export * from "./weekly";
 export * from "./markdown";
 export * from "./i18n";
 export * from "./userdata";
