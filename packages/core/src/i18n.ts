@@ -1,3 +1,14 @@
+/**
+ * The exam's name. NTA renamed AIAPGET to P-NET in December 2026; students know it by both names, so
+ * every user-facing mention carries both. Ids ("AIAPGET", "aiapget") and paper keys stay as they are.
+ */
+export const EXAM_NAME = "P-NET (AIAPGET)";
+
+/** What to show for an exam id such as "AIAPGET": the id never changes, only the label. */
+export function examName(exam: string): string {
+  return exam === "AIAPGET" ? EXAM_NAME : exam;
+}
+
 /** UI strings in English and Hindi. Content language (Sanskrit/Hindi) is never translated by this. */
 export type Locale = "hi" | "en";
 export const LOCALES: readonly Locale[] = ["hi", "en"];
@@ -13,8 +24,8 @@ const en = {
   nav_practice: "Practice",
   nav_flashcards: "Flashcards",
   nav_dravya: "Dravya",
-  aiapget_pyq: "AIAPGET PYQ",
-  aiapget_pyq_note: "Previous-year questions from the official NTA AIAPGET Ayurveda papers, answered from NTA's final answer keys.",
+  aiapget_pyq: "P-NET (AIAPGET) PYQ",
+  aiapget_pyq_note: "Previous-year questions from the official NTA P-NET (AIAPGET) Ayurveda papers, answered from NTA's final answer keys.",
   nav_progress: "Progress",
   nav_me: "Me",
   nav_bookmarks: "Bookmarks",
@@ -158,6 +169,22 @@ const en = {
   synced: "Synced",
   offline_ready: "All texts are stored on this device for offline reading.",
   language: "Language",
+  opening: "Opening AaptaKosha…",
+  year_prompt_title: "Which professional year are you in?",
+  year_prompt_sub: "Your year's subjects and Samhita chapters are shown first. You can change this any time in Me.",
+  year_1: "1st professional",
+  year_2: "2nd professional",
+  year_3: "3rd professional (final)",
+  year_not_now: "Not now",
+  year_your: "Your year",
+  year_your_note: "Your subjects and Samhita chapters come first",
+  year_not_set: "Not set — everything in its usual order",
+  year_change_note: "Shown first in Curriculum, Practice and the Samhita library. Change it any time.",
+  year_option_subjects: "{a} subjects",
+  sign_in_required: "Sign in to use AaptaKosha",
+  sign_in_required_note: "Your reading, notes and progress belong to your account. Sign in to continue.",
+  sign_in_unavailable: "Sign-in is not set up in this build",
+  sign_in_unavailable_note: "This build has no Supabase keys, so no account can sign in. Rebuild with EXPO_PUBLIC_SUPABASE_URL and EXPO_PUBLIC_SUPABASE_ANON_KEY set.",
   academic_disclaimer:
     "Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.",
   check_email: "Check your email to confirm your account.",
@@ -289,7 +316,7 @@ const en = {
   samhita_reading: "Samhita reading",
   subject_pyq: "Previous-year papers (university)",
   exams_title: "Exams",
-  aiapget_prep: "AIAPGET preparation",
+  aiapget_prep: "P-NET (AIAPGET) preparation",
   aiapget_prep_sub: "Previous-year papers and subject-wise preparation",
   subject_notes: "Subject-wise notes",
   model_papers: "Model papers",
@@ -360,8 +387,8 @@ const hi: Record<MessageKey, string> = {
   nav_practice: "अभ्यास",
   nav_flashcards: "फ्लैशकार्ड",
   nav_dravya: "द्रव्य",
-  aiapget_pyq: "AIAPGET PYQ",
-  aiapget_pyq_note: "NTA के आधिकारिक AIAPGET आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
+  aiapget_pyq: "P-NET (AIAPGET) PYQ",
+  aiapget_pyq_note: "NTA के आधिकारिक P-NET (AIAPGET) आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
   nav_progress: "प्रगति",
   nav_me: "मैं",
   nav_bookmarks: "बुकमार्क",
@@ -505,6 +532,22 @@ const hi: Record<MessageKey, string> = {
   synced: "सिंक पूर्ण",
   offline_ready: "सभी ग्रन्थ इस उपकरण पर सुरक्षित हैं — बिना इंटरनेट पढ़ सकते हैं।",
   language: "भाषा",
+  opening: "आप्तकोश खुल रहा है…",
+  year_prompt_title: "आप किस व्यावसायिक वर्ष में हैं?",
+  year_prompt_sub: "आपके वर्ष के विषय और संहिता-अध्याय पहले दिखेंगे। इसे ‘मैं’ में कभी भी बदल सकते हैं।",
+  year_1: "प्रथम व्यावसायिक",
+  year_2: "द्वितीय व्यावसायिक",
+  year_3: "तृतीय व्यावसायिक (अन्तिम)",
+  year_not_now: "अभी नहीं",
+  year_your: "आपका वर्ष",
+  year_your_note: "आपके विषय और संहिता-अध्याय पहले",
+  year_not_set: "चुना नहीं गया — सब कुछ सामान्य क्रम में",
+  year_change_note: "पाठ्यक्रम, अभ्यास और संहिता-पुस्तकालय में पहले दिखेगा। कभी भी बदल सकते हैं।",
+  year_option_subjects: "{a} विषय",
+  sign_in_required: "आप्तकोश का उपयोग करने के लिए साइन इन करें",
+  sign_in_required_note: "आपका पठन, नोट्स और प्रगति आपके खाते के साथ रहते हैं। जारी रखने के लिए साइन इन करें।",
+  sign_in_unavailable: "इस बिल्ड में साइन-इन सक्रिय नहीं है",
+  sign_in_unavailable_note: "इस बिल्ड में Supabase कुंजियाँ नहीं हैं, इसलिए कोई खाता साइन इन नहीं कर सकता। EXPO_PUBLIC_SUPABASE_URL और EXPO_PUBLIC_SUPABASE_ANON_KEY के साथ फिर बनाएँ।",
   academic_disclaimer:
     "शास्त्रीय योग केवल शैक्षणिक अध्ययन हेतु प्रस्तुत हैं। ये चिकित्सकीय परामर्श या स्व-चिकित्सा के निर्देश नहीं हैं।",
   check_email: "खाते की पुष्टि हेतु अपना ईमेल देखें।",
@@ -636,7 +679,7 @@ const hi: Record<MessageKey, string> = {
   samhita_reading: "संहिता पाठ",
   subject_pyq: "पिछले वर्षों के प्रश्नपत्र (विश्वविद्यालय)",
   exams_title: "परीक्षा",
-  aiapget_prep: "AIAPGET तैयारी",
+  aiapget_prep: "P-NET (AIAPGET) तैयारी",
   aiapget_prep_sub: "पिछले वर्षों के प्रश्नपत्र और विषयवार तैयारी",
   subject_notes: "विषयवार नोट्स",
   model_papers: "मॉडल प्रश्नपत्र",
@@ -742,7 +785,7 @@ const SUBJECT_NAMES: Record<string, { en: string; hi: string }> = {
   "AyUG-SA2": { en: "Samhita Adhyayan-2", hi: "संहिता अध्ययन-२" },
   "AyUG-RN": { en: "Roga Nidan evam Vikriti Vijnana", hi: "रोग निदान एवं विकृति विज्ञान" },
   "AyUG-SW": { en: "Swasthavritta evam Yoga", hi: "स्वस्थवृत्त एवं योग" },
-  AIAPGET: { en: "AIAPGET PYQ (Ayurveda)", hi: "AIAPGET पिछले वर्षों के प्रश्न (आयुर्वेद)" },
+  AIAPGET: { en: "P-NET (AIAPGET) PYQ (Ayurveda)", hi: "P-NET (AIAPGET) पिछले वर्षों के प्रश्न (आयुर्वेद)" },
 };
 
 export function subjectName(subjectId: string, locale: Locale): string {

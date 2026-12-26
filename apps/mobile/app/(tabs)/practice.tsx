@@ -32,7 +32,8 @@ export default function PracticeTab() {
 
   const tabs: { key: TabKey; label: string }[] = [
     ...BAMS_YEARS.map((y) => ({ key: `y${y.year}` as TabKey, label: y.short[locale] })),
-    { key: "aiapget" as TabKey, label: "AIAPGET" },
+    // The tab strip is four narrow tabs: "P-NET" alone here, the full "P-NET (AIAPGET) <year>" in every row below.
+    { key: "aiapget" as TabKey, label: "P-NET" },
   ];
   const year = tab === "aiapget" ? undefined : Number(tab.slice(1));
   const curriculum = curricula.find((c) => c.year === year);
@@ -82,7 +83,7 @@ export default function PracticeTab() {
                 monogram={String(y.year).slice(2)}
                 accent={colors.sindoor}
                 accentInk={colors.sindoor}
-                title={`AIAPGET ${y.year}`}
+                title={`P-NET (AIAPGET) ${y.year}`}
                 subtitle={locale === "hi" ? "आधिकारिक NTA प्रश्नपत्र" : "Official NTA paper"}
                 chips={[countLabel(locale, y.questions, "questions"), locale === "hi" ? `${y.parts.length} भाग` : `${y.parts.length} parts`]}
                 meta={scoreLine(data.attempts, scoreMatch.assessment(y.parts.map((p) => p.content_id)), locale) || undefined}
