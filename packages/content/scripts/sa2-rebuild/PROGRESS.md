@@ -58,11 +58,8 @@ Sutra Sthana (topics 1-18) complete. Nidana Sthana begins at topic 19 (Cha.Ni.01
 
 Nidana Sthana (topics 19-26) complete. Vimana Sthana begins at topic 27 (Cha.Vi.01 Rasa vimana).
 
-Note for topic 27: the curriculum lists the shared set `sa2.charaka-vimana.set-1` for it. Per the standing
-judgment call (topics 1, 10, 19, 27, 35, 43 get their own per-topic set), author a new set
-`sa2.vi01-rasa-vimana.set-1` in `parts/vi01/set/` and keep the shared one in content_ids — register.py adds
-the per-topic set alongside; never delete the shared id. Source `charaka.vimana.01` has 26 verses (3-26
-quotable, all with पदच्छेद and अन्वय).
+| 27 | y2-sa2-27 | Cha.Vi.01 | note.sa2.vi01-rasa-vimana | done — 13.9k words, 19 shlokas, new per-topic set (shared sa2.charaka-vimana.set-1 kept), figure |
+| 28–34 | y2-sa2-28…34 | Cha.Vi.02–08 | see curriculum file | pending |
 | 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
 | 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
 | 43–54 | y2-sa2-43…54 | Cha.In.1–12 | see curriculum file | pending (43 needs a new set) |
