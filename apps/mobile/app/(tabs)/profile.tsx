@@ -4,13 +4,15 @@ import { Link, router, type Href } from "expo-router";
 import * as WebBrowser from "expo-web-browser";
 import type { ComponentProps } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
+import { BAMS_YEARS, computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, H2, LinkPress, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
 import { SocialLinks } from "../../src/components/social-links";
 import { titleOf, WEB_URL } from "../../src/links";
 import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
+import { useYear } from "../../src/year";
+import { YearChips } from "../../src/components/year-choices";
 import { colors } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
@@ -19,6 +21,7 @@ const chapters = content.list("samhita_chapter");
 /** Profile tab: account and sync, language, progress and streaks, bookmarks/notes, feedback. */
 export default function ProfileTab() {
   const { t, locale, setLocale, data, session, configured, sync, syncNow, signOut } = useApp();
+  const { year, choose: chooseYear } = useYear();
   const cardIds = useAsync(async () => {
     const decks = await content.decks();
     const dravya = await content.getMany("dravya_set");
@@ -56,6 +59,13 @@ export default function ProfileTab() {
             </Pressable>
           ))}
         </View>
+      </Card>
+
+      <Card>
+        <H2>{t("year_your")}</H2>
+        <P muted small>{t("year_change_note")}</P>
+        <YearChips year={year} locale={locale} onChoose={chooseYear} noneLabel={t("year_your")} />
+        <P muted small>{year ? (BAMS_YEARS.find((y) => y.year === year)?.title[locale] ?? "") : t("year_not_set")}</P>
       </Card>
 
       <H2>{t("study_dashboard")}</H2>
