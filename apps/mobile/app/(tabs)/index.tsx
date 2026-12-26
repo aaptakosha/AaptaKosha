@@ -7,6 +7,10 @@ import {
   dayKey,
   EXPLORE_SECTIONS,
   dailyMcqPool,
+  examDayLabel,
+  examPaceText,
+  examPlans,
+  examScopeName,
   greetingKey,
   isPyqEntry,
   pickDailyMcq,
@@ -44,6 +48,13 @@ export default function HomeTab() {
   const due = Object.values(data.cards).filter((c) => c && Date.parse(c.due_at) <= Date.now()).length;
   const latestEntry = latest ? content.entry(latest.content_id) : undefined;
   const mcq = useAsync(async () => pickDailyMcq(dailyMcqPool(await content.getMany("assessment", (e) => !isPyqEntry(e)))), [today]);
+  const curricula = useAsync(() => content.getMany("curriculum"), []);
+  const nextExam = curricula
+    ? examPlans(data, content.registry.entries, curricula, today)
+        .filter((p) => p.status !== "date_passed")
+        .sort((a, b) => (a.exam_date ?? "").localeCompare(b.exam_date ?? ""))[0]
+    : undefined;
+  const examLine = nextExam ? examPaceText(locale, nextExam) : undefined;
   const studiedToday = days.includes(today);
   const accent = samhitaAccent(daily?.chapter.text_id);
   const name = useGreetingName();
@@ -112,6 +123,26 @@ export default function HomeTab() {
           <ProgressBar percent={goalPct} />
         </Card>
       </View>
+
+      <LinkPress href="/exam-countdown" accessibilityLabel={t("exam_title")}>
+        <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.sindoor }}>
+          <Eyebrow>{t("exam_title")}</Eyebrow>
+          {nextExam ? (
+            <>
+              <View style={st.countRow}>
+                <Text style={[st.statValue, { color: colors.sindoor }]}>{nextExam.days_left}</Text>
+                <P small muted>
+                  {t(nextExam.days_left === 1 ? "exam_day_left" : "exam_days_left")} · {examScopeName(locale, nextExam.scope)}
+                  {nextExam.exam_date ? ` · ${examDayLabel(locale, nextExam.exam_date)}` : ""}
+                </P>
+              </View>
+              <P small>{examLine ? `${examLine.head} ${examLine.detail}` : t("exam_no_progress")}</P>
+            </>
+          ) : (
+            <P small muted>{t("exam_no_date")} {t("exam_no_date_hint")}</P>
+          )}
+        </Card>
+      </LinkPress>
 
       <SectionTitle>{t("quiz_and_practice")}</SectionTitle>
       <View style={st.row2}>
@@ -218,6 +249,7 @@ const st = StyleSheet.create({
   hello: { flexDirection: "row", alignItems: "center", gap: 8 },
   greet: { fontSize: 24, fontWeight: "700", color: colors.ink },
   row2: { flexDirection: "row", gap: 12 },
+  countRow: { flexDirection: "row", alignItems: "baseline", gap: 8 },
   stat: { flex: 1, gap: 4 },
   statValue: { fontSize: 26, fontWeight: "700", color: colors.turmericText },
   dots: { flexDirection: "row", gap: 5 },

@@ -42,6 +42,7 @@ function RootStack() {
       <Stack.Screen name="daily-shloka" options={{ title: t("daily_shloka") }} />
       <Stack.Screen name="saved" options={{ title: t("saved_title") }} />
       <Stack.Screen name="exams/index" options={{ title: t("exams_title") }} />
+      <Stack.Screen name="exam-countdown" options={{ title: t("exam_title") }} />
       <Stack.Screen name="exams/aiapget" options={{ title: t("aiapget_prep") }} />
       <Stack.Screen name="tools/index" options={{ title: t("tools_title") }} />
       <Stack.Screen name="community/index" options={{ title: t("community_title") }} />

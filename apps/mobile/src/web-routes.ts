@@ -48,6 +48,8 @@ export function appHref(webPath: string): Href | undefined {
       return qs.get("q") ? { pathname: "/search", params: { q: qs.get("q")! } } : "/search";
     case "roadmap":
       return "/roadmap";
+    case "exam":
+      return "/exam-countdown";
     case "sign-in":
       return "/sign-in";
     default:
