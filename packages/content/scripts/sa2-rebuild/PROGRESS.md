@@ -1,0 +1,55 @@
+# SA2 rebuild — progress ledger
+
+Branch `content/sa2-pilot-standard`, cut from main `0ed444e`. Nothing pushed, nothing merged.
+
+## The pipeline (per chapter, in this order)
+
+1. `parts/<nid>/00-head.json` — ids, heading, scope, credit, set title, figure spec, `node_id`.
+2. `parts/<nid>/note/NN.json` — lists of sections (`h`, `label`, `blocks`), in reading order.
+3. `parts/<nid>/set/NN.json` — MCQ lists (`q`, `en`, `options[4]`, `key`, `why`, `refs`) and one
+   `{laq:[], saq:[]}` file.
+4. `python3 packages/content/scripts/sa2-rebuild/build_set.py <nid>` — writes the assessment set.
+5. `python3 packages/content/scripts/sa2-rebuild/figs.py <nid>` — writes the SVG + PNG twin.
+6. `python3 packages/content/scripts/sa2-rebuild/build.py <nid>` — writes the note; fails if any
+   quoted verse line, पदच्छेद or अन्वय is not in the saved samhita text.
+7. `python3 packages/content/scripts/sa2-rebuild/register.py <nid>` — registry + curriculum content_ids.
+8. `python3 packages/content/scripts/sa2-rebuild/note_exams.py <nid>` — generated counts.
+9. `tsx packages/content/scripts/generate-loaders.ts` and `generate-chapter-links.ts`.
+10. Commit `content(sa2): rebuild topic N <name> to the pilot standard, with its own set`.
+
+## Chapter status (54 topics, syllabus order)
+
+| # | node | code | note id | status |
+|---|---|---|---|---|
+| 1 | y2-sa2-1 | Cha.Su.13 | note.sa2.su13-sneha-adhyaya | done — 8.4k words, 22 shlokas, new set, figure |
+| 2 | y2-sa2-2 | Cha.Su.14 | note.sa2.su14-sveda-adhyaya | done — 9.8k words, 17 shlokas, set rebuilt, figure |
+| 3 | y2-sa2-3 | Cha.Su.15 | note.sa2.su15-upakalpaniya-adhyaya | next |
+| 4–18 | y2-sa2-4…18 | Cha.Su.16–30 | see curriculum file | pending |
+| 19–26 | y2-sa2-19…26 | Cha.Ni.01–08 | see curriculum file | pending (19 needs a new set) |
+| 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
+| 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
+| 43–54 | y2-sa2-43…54 | Cha.In.1–12 | see curriculum file | pending (43 needs a new set) |
+
+Set ids: topics 2–9, 11–18, 20–26, 28–34, 36–42, 44–54 rebuild their existing
+`sa2.<chapter>.set-1` in place. Topics 1, 10, 19, 27, 35, 43 need a new per-topic set
+(topic 1 and 10 done / to do respectively): `sa2.<chapter-slug>.set-1`, published, linked from the
+note's `related.assessment` and added to the node's `content_ids`; the chapter-range set stays linked.
+
+## Conventions fixed by the two chapters already built
+
+- Heading: `संहिता अध्ययन-२ · चरक <section> <no>: <title_hi> (<English name>) · NCISM Topic N`.
+- Section badges: ` · Must know` / ` · Good to know` on every `## `.
+- Shloka box: `> [!SHLOKA] <abbr>/<label> · Must know|Important`, verse lines from the saved text,
+  then `**पदच्छेद:**`, `**अन्वय:**`, `**हिन्दी अनुवाद** (AaptaKosha editorial):`, `*English:*`.
+- Boxes used: KEY, MEMORY, MISTAKE, CLINICAL. No EXAM box; no MCQ text in the body.
+- Last line: the generated `> **Practice:**` pointer to the set.
+- `review_status` stays `source_checked` (these notes were already source-checked).
+- Set: 4 options, one key, explanation naming what each distractor is, `prompt_en`, LAQ+SAQ with
+  answer points; key not the single longest option in more than 40% of items; ≤50% keys per slot.
+- Figure: one per chapter, `sa2-<code>-<slug>`, bands/flow/rows layout from the head spec.
+
+## Open items to log
+
+- `charaka.sutra.13` padaccheda for verse 9–11 reads `सौम्यैः` where the verse has the vocative
+  `सौम्य`; kept as the saved text has it, to be listed in `packages/content/review/content-review.md`
+  with the other doubtful readings at the end of the subject.

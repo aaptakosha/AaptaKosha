@@ -88,6 +88,7 @@ def build(nid):
 def check(set_id, qs):
     errs = []
     slots = {}
+    longest_keys = set()
     for q in qs:
         if len(q["options"]) != 4:
             errs.append(f"{q['question_id']}: {len(q['options'])} options")
@@ -99,12 +100,14 @@ def check(set_id, qs):
         if key not in texts:
             errs.append(f"{q['question_id']}: key {key} not an option")
             continue
-        longest = max(texts, key=lambda k: len(texts[k]))
-        if key == longest and len(texts[key]) > len(texts[longest]) - 1:
-            others = [len(v) for k, v in texts.items() if k != key]
-            if len(texts[key]) > max(others) + 2:
-                errs.append(f"{q['question_id']}: key is the longest option")
+        lens = {k: len(v) for k, v in texts.items()}
+        mx = max(lens.values())
+        tops = [k for k, v in lens.items() if v == mx]
+        if len(tops) == 1 and tops[0] == key:
+            longest_keys.add(q["question_id"])
     n = len(qs)
+    if n >= 5 and len(longest_keys) > 0.4 * n:
+        errs.append(f"key is the longest option in {len(longest_keys)}/{n} questions (max 40%)")
     for slot, c in slots.items():
         if c > n / 2:
             errs.append(f"{slot} holds {c} of {n} keys (over half)")
