@@ -8,6 +8,7 @@ import { computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } fr
 import { content } from "@aaptakosha/content";
 import { Button, Card, H2, LinkPress, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
 import { SocialLinks } from "../../src/components/social-links";
+import { WeeklySummaryCard } from "../../src/components/weekly-summary";
 import { titleOf, WEB_URL } from "../../src/links";
 import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
@@ -15,6 +16,7 @@ import { useColors, useTheme, themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
 const chapters = content.list("samhita_chapter");
+const CHAPTER_IDS = chapters.map((c) => c.content_id);
 
 /** The three appearance states, the same as the website's switch. */
 const THEME_CHOICES = ["system", "light", "dark"] as const;
@@ -77,6 +79,7 @@ export default function ProfileTab() {  const colors = useColors();
           ))}
         </View>
       </Card>
+      <WeeklySummaryCard chapterIds={CHAPTER_IDS} />
 
       <H2>{t("study_dashboard")}</H2>
       <View style={st.grid}>

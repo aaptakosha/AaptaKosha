@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/roadmap" },
 };
 
-const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned"];
+const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned", "shipped"];
 
 export default function RoadmapPage() {
   return (
@@ -20,8 +20,8 @@ export default function RoadmapPage() {
         <h1><Bi hi="आगामी सुविधाएँ" en="What's coming" /></h1>
         <p className="lead muted">
           <Bi
-            hi="हम आप्तकोश को आगे क्या-क्या दे रहे हैं — और किस क्रम में। कोई सुझाव हो तो नीचे ‘प्रतिक्रिया’ से बताएँ।"
-            en="What we're building next for AaptaKosha, and in what order. Have an idea? Tell us through Feedback in the footer."
+            hi="हम आप्तकोश को आगे क्या-क्या दे रहे हैं, और क्या पहले ही दे चुके हैं। कोई सुझाव हो तो नीचे ‘प्रतिक्रिया’ से बताएँ।"
+            en="What we're building next, and what we have already shipped. Have an idea? Tell us through Feedback in the footer."
           />
         </p>
       </header>

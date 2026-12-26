@@ -1,3 +1,14 @@
+/**
+ * The exam's name. NTA renamed AIAPGET to P-NET in December 2026; students know it by both names, so
+ * every user-facing mention carries both. Ids ("AIAPGET", "aiapget") and paper keys stay as they are.
+ */
+export const EXAM_NAME = "P-NET (AIAPGET)";
+
+/** What to show for an exam id such as "AIAPGET": the id never changes, only the label. */
+export function examName(exam: string): string {
+  return exam === "AIAPGET" ? EXAM_NAME : exam;
+}
+
 /** UI strings in English and Hindi. Content language (Sanskrit/Hindi) is never translated by this. */
 export type Locale = "hi" | "en";
 export const LOCALES: readonly Locale[] = ["hi", "en"];
@@ -13,8 +24,8 @@ const en = {
   nav_practice: "Practice",
   nav_flashcards: "Flashcards",
   nav_dravya: "Dravya",
-  aiapget_pyq: "AIAPGET PYQ",
-  aiapget_pyq_note: "Previous-year questions from the official NTA AIAPGET Ayurveda papers, answered from NTA's final answer keys.",
+  aiapget_pyq: "P-NET (AIAPGET) PYQ",
+  aiapget_pyq_note: "Previous-year questions from the official NTA P-NET (AIAPGET) Ayurveda papers, answered from NTA's final answer keys.",
   nav_progress: "Progress",
   nav_me: "Me",
   nav_bookmarks: "Bookmarks",
@@ -34,6 +45,7 @@ const en = {
   not_started: "Not started",
   read_progress: "{a} of {b} read",
   chapters: "chapters",
+  days: "days",
   verses: "verses",
   completeness_full: "Full study layers",
   completeness_partial: "Partial — Sanskrit text, study layers in progress",
@@ -144,6 +156,28 @@ const en = {
   quiz_average: "Quiz average",
   cards_learned: "Cards learned",
   minutes_week: "Minutes this week",
+  weekly_title: "This week",
+  weekly_nothing: "Nothing recorded this week.",
+  weekly_see: "See the week",
+  weekly_chapters: "Chapters read",
+  weekly_chapters_split: "{finished} finished · {progress} in progress",
+  weekly_questions: "Questions answered",
+  weekly_accuracy: "Accuracy",
+  weekly_accuracy_last: "Last week {accuracy}%",
+  weekly_accuracy_first: "No questions last week to compare with",
+  weekly_days: "Days studied",
+  weekly_minutes: "Minutes in practice sets",
+  weekly_by_subject: "Accuracy by subject",
+  weekly_by_subject_note: "A change shows once a subject has at least {min} questions in both weeks.",
+  weekly_no_subject_note: "Per-subject accuracy comes from single-subject practice sets; a mixed mock test counts in the week's total.",
+  weekly_change_up: "up {points}",
+  weekly_change_down: "down {points}",
+  weekly_line_both: "{chapters}, {questions} at {accuracy}% accuracy.",
+  weekly_line_questions: "{questions} at {accuracy}% accuracy.",
+  weekly_line_chapters: "{chapters} read.",
+  weekly_line_days: "{days} of study.",
+  weekly_move_up: "{subject} up {points} points.",
+  weekly_move_down: "{subject} down {points} points.",
   bookmarks_empty: "No bookmarks yet. Bookmark any shloka and it shows up here.",
   notes_empty: "No notes yet. Add one from any shloka.",
   sign_in: "Sign in",
@@ -158,6 +192,22 @@ const en = {
   synced: "Synced",
   offline_ready: "All texts are stored on this device for offline reading.",
   language: "Language",
+  opening: "Opening AaptaKosha…",
+  year_prompt_title: "Which professional year are you in?",
+  year_prompt_sub: "Your year's subjects and Samhita chapters are shown first. You can change this any time in Me.",
+  year_1: "1st professional",
+  year_2: "2nd professional",
+  year_3: "3rd professional (final)",
+  year_not_now: "Not now",
+  year_your: "Your year",
+  year_your_note: "Your subjects and Samhita chapters come first",
+  year_not_set: "Not set — everything in its usual order",
+  year_change_note: "Shown first in Curriculum, Practice and the Samhita library. Change it any time.",
+  year_option_subjects: "{a} subjects",
+  sign_in_required: "Sign in to use AaptaKosha",
+  sign_in_required_note: "Your reading, notes and progress belong to your account. Sign in to continue.",
+  sign_in_unavailable: "Sign-in is not set up in this build",
+  sign_in_unavailable_note: "This build has no Supabase keys, so no account can sign in. Rebuild with EXPO_PUBLIC_SUPABASE_URL and EXPO_PUBLIC_SUPABASE_ANON_KEY set.",
   academic_disclaimer:
     "Classical formulations are presented for academic study only. They are not medical advice or instructions for self-treatment.",
   check_email: "Check your email to confirm your account.",
@@ -289,7 +339,7 @@ const en = {
   samhita_reading: "Samhita reading",
   subject_pyq: "Previous-year papers (university)",
   exams_title: "Exams",
-  aiapget_prep: "AIAPGET preparation",
+  aiapget_prep: "P-NET (AIAPGET) preparation",
   aiapget_prep_sub: "Previous-year papers and subject-wise preparation",
   subject_notes: "Subject-wise notes",
   model_papers: "Model papers",
@@ -338,6 +388,7 @@ const en = {
   not_found_home: "Go to home",
   not_found_search: "Search AaptaKosha",
   count_chapter_one: "chapter",
+  count_day_one: "day",
   count_question_one: "question",
   count_verse_one: "verse",
   pyq_numbers_legend: "Numbers are the original paper's. Missing numbers are questions not added yet because their text did not extract cleanly from NTA's paper (mostly match-lists, Sanskrit quotes and option letters still being checked).",
@@ -358,8 +409,8 @@ const hi: Record<MessageKey, string> = {
   nav_practice: "अभ्यास",
   nav_flashcards: "फ्लैशकार्ड",
   nav_dravya: "द्रव्य",
-  aiapget_pyq: "AIAPGET PYQ",
-  aiapget_pyq_note: "NTA के आधिकारिक AIAPGET आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
+  aiapget_pyq: "P-NET (AIAPGET) PYQ",
+  aiapget_pyq_note: "NTA के आधिकारिक P-NET (AIAPGET) आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
   nav_progress: "प्रगति",
   nav_me: "मैं",
   nav_bookmarks: "बुकमार्क",
@@ -379,6 +430,7 @@ const hi: Record<MessageKey, string> = {
   not_started: "शुरू नहीं किया",
   read_progress: "{b} में से {a} पढ़े",
   chapters: "अध्याय",
+  days: "दिन",
   verses: "श्लोक",
   completeness_full: "पूर्ण अध्ययन-स्तर",
   completeness_partial: "आंशिक — संस्कृत पाठ उपलब्ध, अध्ययन-स्तर प्रगति पर",
@@ -489,6 +541,28 @@ const hi: Record<MessageKey, string> = {
   quiz_average: "प्रश्नोत्तरी औसत",
   cards_learned: "सीखे गए कार्ड",
   minutes_week: "इस सप्ताह (मिनट)",
+  weekly_title: "इस सप्ताह",
+  weekly_nothing: "इस सप्ताह कुछ दर्ज नहीं।",
+  weekly_see: "सप्ताह देखें",
+  weekly_chapters: "पढ़े गए अध्याय",
+  weekly_chapters_split: "{finished} पूरे · {progress} जारी",
+  weekly_questions: "हल किए गए प्रश्न",
+  weekly_accuracy: "सटीकता",
+  weekly_accuracy_last: "पिछले सप्ताह {accuracy}%",
+  weekly_accuracy_first: "तुलना के लिए पिछले सप्ताह कोई प्रश्न नहीं",
+  weekly_days: "अध्ययन के दिन",
+  weekly_minutes: "अभ्यास-सेट के मिनट",
+  weekly_by_subject: "विषय के अनुसार सटीकता",
+  weekly_by_subject_note: "बदलाव तभी दिखता है जब दोनों सप्ताह में उस विषय के कम से कम {min} प्रश्न हों।",
+  weekly_no_subject_note: "विषय-वार सटीकता एक विषय के अभ्यास-सेट से बनती है; मिश्रित मॉक टेस्ट सप्ताह के कुल में गिना जाता है।",
+  weekly_change_up: "{points} ऊपर",
+  weekly_change_down: "{points} नीचे",
+  weekly_line_both: "{chapters}, {questions}, {accuracy}% सटीकता।",
+  weekly_line_questions: "{questions}, {accuracy}% सटीकता।",
+  weekly_line_chapters: "{chapters} पढ़े।",
+  weekly_line_days: "{days} अध्ययन।",
+  weekly_move_up: "{subject} में {points}% सुधार।",
+  weekly_move_down: "{subject} में {points}% गिरावट।",
   bookmarks_empty: "अभी कोई बुकमार्क नहीं। किसी भी श्लोक को बुकमार्क करें, वह यहाँ दिखेगा।",
   notes_empty: "अभी कोई नोट नहीं। किसी भी श्लोक से नोट जोड़ें।",
   sign_in: "साइन इन",
@@ -503,6 +577,22 @@ const hi: Record<MessageKey, string> = {
   synced: "सिंक पूर्ण",
   offline_ready: "सभी ग्रन्थ इस उपकरण पर सुरक्षित हैं — बिना इंटरनेट पढ़ सकते हैं।",
   language: "भाषा",
+  opening: "आप्तकोश खुल रहा है…",
+  year_prompt_title: "आप किस व्यावसायिक वर्ष में हैं?",
+  year_prompt_sub: "आपके वर्ष के विषय और संहिता-अध्याय पहले दिखेंगे। इसे ‘मैं’ में कभी भी बदल सकते हैं।",
+  year_1: "प्रथम व्यावसायिक",
+  year_2: "द्वितीय व्यावसायिक",
+  year_3: "तृतीय व्यावसायिक (अन्तिम)",
+  year_not_now: "अभी नहीं",
+  year_your: "आपका वर्ष",
+  year_your_note: "आपके विषय और संहिता-अध्याय पहले",
+  year_not_set: "चुना नहीं गया — सब कुछ सामान्य क्रम में",
+  year_change_note: "पाठ्यक्रम, अभ्यास और संहिता-पुस्तकालय में पहले दिखेगा। कभी भी बदल सकते हैं।",
+  year_option_subjects: "{a} विषय",
+  sign_in_required: "आप्तकोश का उपयोग करने के लिए साइन इन करें",
+  sign_in_required_note: "आपका पठन, नोट्स और प्रगति आपके खाते के साथ रहते हैं। जारी रखने के लिए साइन इन करें।",
+  sign_in_unavailable: "इस बिल्ड में साइन-इन सक्रिय नहीं है",
+  sign_in_unavailable_note: "इस बिल्ड में Supabase कुंजियाँ नहीं हैं, इसलिए कोई खाता साइन इन नहीं कर सकता। EXPO_PUBLIC_SUPABASE_URL और EXPO_PUBLIC_SUPABASE_ANON_KEY के साथ फिर बनाएँ।",
   academic_disclaimer:
     "शास्त्रीय योग केवल शैक्षणिक अध्ययन हेतु प्रस्तुत हैं। ये चिकित्सकीय परामर्श या स्व-चिकित्सा के निर्देश नहीं हैं।",
   check_email: "खाते की पुष्टि हेतु अपना ईमेल देखें।",
@@ -634,7 +724,7 @@ const hi: Record<MessageKey, string> = {
   samhita_reading: "संहिता पाठ",
   subject_pyq: "पिछले वर्षों के प्रश्नपत्र (विश्वविद्यालय)",
   exams_title: "परीक्षा",
-  aiapget_prep: "AIAPGET तैयारी",
+  aiapget_prep: "P-NET (AIAPGET) तैयारी",
   aiapget_prep_sub: "पिछले वर्षों के प्रश्नपत्र और विषयवार तैयारी",
   subject_notes: "विषयवार नोट्स",
   model_papers: "मॉडल प्रश्नपत्र",
@@ -683,6 +773,7 @@ const hi: Record<MessageKey, string> = {
   not_found_home: "मुख्य पृष्ठ पर जाएँ",
   not_found_search: "आप्तकोश में खोजें",
   count_chapter_one: "अध्याय",
+  count_day_one: "दिन",
   count_question_one: "प्रश्न",
   count_verse_one: "श्लोक",
   pyq_numbers_legend: "क्रमांक मूल प्रश्नपत्र के हैं। छूटे क्रमांक वे प्रश्न हैं जो अभी जोड़े नहीं गए, क्योंकि NTA के प्रश्नपत्र से उनका पाठ साफ़ नहीं निकला (अधिकतर सुमेलन-सूचियाँ, संस्कृत उद्धरण और विकल्प-अक्षर, जिनकी जाँच चल रही है)।",
@@ -700,6 +791,7 @@ export function t(locale: Locale, key: MessageKey): string {
 
 const COUNT_NOUN = {
   chapters: "count_chapter_one",
+  days: "count_day_one",
   questions: "count_question_one",
   verses: "count_verse_one",
 } as const satisfies Record<string, MessageKey>;
@@ -712,6 +804,31 @@ export type CountNoun = keyof typeof COUNT_NOUN;
 export function countLabel(locale: Locale, n: number, noun: CountNoun): string {
   const word = n === 1 ? t(locale, COUNT_NOUN[noun]) : t(locale, noun);
   return `${n} ${word}`;
+}
+
+/** Replace the {a}, {b}… placeholders a message carries with the values given. */
+export function fill(message: string, values: Record<string, string | number>): string {
+  return message.replace(/\{(\w+)\}/g, (whole, key: string) => (key in values ? String(values[key]) : whole));
+}
+
+const MONTHS_SHORT: Record<Locale, readonly string[]> = {
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  hi: ["जन॰", "फ़र॰", "मार्च", "अप्रैल", "मई", "जून", "जुल॰", "अग॰", "सित॰", "अक्तू॰", "नव॰", "दिस॰"],
+};
+
+/** "20 Dec" from a YYYY-MM-DD day key. */
+export function shortDay(locale: Locale, key: string): string {
+  const [, month, day] = key.split("-").map(Number);
+  return `${day} ${MONTHS_SHORT[locale][(month ?? 1) - 1] ?? ""}`;
+}
+
+/** "20 – 26 Dec", or "28 Nov – 4 Dec" when the week crosses a month. */
+export function dayRange(locale: Locale, start: string, end: string): string {
+  if (start.slice(0, 7) === end.slice(0, 7)) {
+    const [, , day] = start.split("-").map(Number);
+    return `${day} – ${shortDay(locale, end)}`;
+  }
+  return `${shortDay(locale, start)} – ${shortDay(locale, end)}`;
 }
 
 export function isLocale(v: unknown): v is Locale {
@@ -730,7 +847,7 @@ const SUBJECT_NAMES: Record<string, { en: string; hi: string }> = {
   "AyUG-SA2": { en: "Samhita Adhyayan-2", hi: "संहिता अध्ययन-२" },
   "AyUG-RN": { en: "Roga Nidan evam Vikriti Vijnana", hi: "रोग निदान एवं विकृति विज्ञान" },
   "AyUG-SW": { en: "Swasthavritta evam Yoga", hi: "स्वस्थवृत्त एवं योग" },
-  AIAPGET: { en: "AIAPGET PYQ (Ayurveda)", hi: "AIAPGET पिछले वर्षों के प्रश्न (आयुर्वेद)" },
+  AIAPGET: { en: "P-NET (AIAPGET) PYQ (Ayurveda)", hi: "P-NET (AIAPGET) पिछले वर्षों के प्रश्न (आयुर्वेद)" },
 };
 
 export function subjectName(subjectId: string, locale: Locale): string {

@@ -6,14 +6,14 @@ import { Card, P, Screen, SectionTitle } from "../src/components/ui";
 import { useApp } from "../src/providers";
 import { useColors, themed } from "../src/theme";
 
-const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned"];
+const ORDER: RoadmapStatus[] = ["in_progress", "next", "planned", "shipped"];
 
 export default function RoadmapScreen() {  const st = useSt();
 
   const { locale } = useApp();
   const colors = useColors();
   const hi = locale === "hi";
-  const TONE: Record<RoadmapStatus, string> = { in_progress: colors.forest, next: colors.turmeric, planned: colors.nila };
+  const TONE: Record<RoadmapStatus, string> = { shipped: colors.ochre, in_progress: colors.forest, next: colors.turmeric, planned: colors.nila };
   return (
     <Screen>
       <Stack.Screen options={{ title: hi ? "आगामी सुविधाएँ" : "What's coming" }} />
