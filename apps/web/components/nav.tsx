@@ -6,6 +6,7 @@ import type { Locale } from "@aaptakosha/core";
 import { Icon, type IconName } from "./icons";
 import { KoshaMark } from "./kosha-mark";
 import { useLocale, useUserData } from "./providers";
+import { ThemeToggle } from "./theme-toggle";
 
 type Item = { href: string; hi: string; en: string };
 const pick = (l: Locale, x: { hi: string; en: string }) => (l === "hi" ? x.hi : x.en);
@@ -124,6 +125,7 @@ export function Nav() {
           <Link href="/search" className="icon-chip search-mobile" aria-label={t("search")}>
             <Icon name="search" size={20} />
           </Link>
+          <ThemeToggle />
           <button type="button" className="chip lang-chip" onClick={() => setLocale(locale === "hi" ? "en" : "hi")} aria-label={t("language")}>
             {locale === "hi" ? "EN" : "हि"}
           </button>
