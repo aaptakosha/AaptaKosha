@@ -178,3 +178,37 @@ export function paginateReader(groups: ReaderGroup[], weigh: (item: ReaderItem) 
 function verseIdsOf(groups: ReaderGroup[]): string[] {
   return groups.flatMap((g) => g.items.flatMap((i) => (i.type === "verse" ? [i.verse.verse_id] : [])));
 }
+
+/**
+ * A Samhitalaya group carries one Hindi translation, one shabdartha and one tika for
+ * several shlokas. The reader shows them on every verse of the group, so a verse never
+ * reads as untranslated when its group has a translation. Padaccheda and anvaya are
+ * per verse and are never carried.
+ */
+export function withGroupLayers(chapter: SamhitaChapter): SamhitaChapter {
+  const unitOf = new Map<string, string | undefined>();
+  for (const u of chapter.units) for (const id of u.verse_ids) if (!unitOf.has(id)) unitOf.set(id, u.unit_id);
+  let anchor: Verse | undefined;
+  let currentUnit: string | undefined;
+  let seen = false;
+  const verses = chapter.verses.map((v) => {
+    // a verse outside any unit stays with the group before it, as buildReaderGroups renders it
+    const unit = unitOf.get(v.verse_id);
+    if (!seen) {
+      seen = true;
+      currentUnit = unit;
+    } else if (unit !== undefined && unit !== currentUnit) {
+      anchor = undefined;
+      currentUnit = unit;
+    }
+    const out: Verse = { ...v };
+    if (anchor) {
+      if (!out.anuvad_hi && anchor.anuvad_hi) out.anuvad_hi = anchor.anuvad_hi;
+      if (!out.shabdartha?.length && anchor.shabdartha?.length) out.shabdartha = anchor.shabdartha;
+      if (!out.tika?.length && anchor.tika?.length) out.tika = anchor.tika;
+    }
+    if (!anchor && (out.anuvad_hi || out.shabdartha?.length || out.tika?.length)) anchor = out;
+    return out;
+  });
+  return { ...chapter, verses };
+}

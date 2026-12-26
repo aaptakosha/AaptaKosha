@@ -1,7 +1,7 @@
 import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useCallback, useMemo, useRef, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, View } from "react-native";
-import { countLabel, buildReaderGroups, chapterReviewSummary, readingPercent, recordProgress, adjacentChapters, availableLayers, showVerseBadge, showsLayer, sthanaTitle, verseReview, verseReviewBadgeFor, type Layer, type ReaderSettings, type RegistryEntry, type VerseReview, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
+import { countLabel, buildReaderGroups, chapterReviewSummary, readingPercent, recordProgress, adjacentChapters, availableLayers, showVerseBadge, showsLayer, sthanaTitle, verseReview, verseReviewBadgeFor, withGroupLayers, type Layer, type ReaderSettings, type RegistryEntry, type VerseReview, type SamhitaChapter, type TikaBlock, type Verse } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Loading, Notice, P, Pill } from "../../src/components/ui";
 import { ReaderToolbar } from "../../src/components/reader-toolbar";
@@ -121,7 +121,8 @@ function ChapterNav({ prev, next, accent, onOpen, withTitles }: { prev?: Registr
 export default function Reader() {
   const { id, verse } = useLocalSearchParams<{ id: string; verse?: string }>();
   const { t, locale, update } = useApp();
-  const { doc: ch, error } = useContent(id, "samhita_chapter");
+  const { doc: rawChapter, error } = useContent(id, "samhita_chapter");
+  const ch = useMemo(() => (rawChapter ? withGroupLayers(rawChapter) : rawChapter), [rawChapter]);
   const { settings: rs, update: setRs } = useReaderSettings();
   const tint = TINT_COLORS[rs.tint];
   const [editing, setEditing] = useState<Editing>(null);
