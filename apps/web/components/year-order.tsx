@@ -6,7 +6,7 @@
  * "Your year" marker depend on the choice, and that choice lives on the device until it syncs.
  * Wording of the marker is the app's (`year_your` in core i18n), not a second phrase.
  */
-import { translate, yearFirst } from "@aaptakosha/core";
+import { t as coreT, yearFirst } from "@aaptakosha/core";
 import { CardGrid, CollectionCard, type Chip } from "./cards";
 import { BestScore } from "./study-stats";
 import { useYear } from "./year";
@@ -14,7 +14,7 @@ import { useYear } from "./year";
 const ORD = ["1st", "2nd", "3rd"];
 
 /** "Your year", the same words the app uses (core i18n key year_your), in both site languages. */
-const yourYear: Chip = { label: { en: translate("en", "year_your"), hi: translate("hi", "year_your") }, tone: "accent" };
+const yourYear: Chip = { label: { en: coreT("en", "year_your"), hi: coreT("hi", "year_your") }, tone: "accent" };
 
 export type YearCardData = { year: number; href?: string; sa: string; en?: string; chips: Chip[] };
 

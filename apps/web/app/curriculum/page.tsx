@@ -20,7 +20,7 @@ export default async function CurriculumPage() {
     year: y.year,
     hi: y.title.hi,
     en: y.title.en,
-    subjects: y.subjects.map((s) => ({ hi: s.subject.name_hi, en: s.subject.name_en })),
+    subjects: y.subjects.map((s) => ({ hi: s.subject.name_hi ?? s.subject.name_en, en: s.subject.name_en })),
   }));
   const cards: YearCardData[] = years.map((y) => {
     const units = y.subjects.reduce((a, s) => a + s.units, 0);
