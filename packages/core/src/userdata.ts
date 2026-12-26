@@ -54,7 +54,7 @@ export type QuizAttempt = {
 export type StudyDay = { day: string; minutes: number; activities: number; updated_at: string };
 
 /** Keys of per-account preferences synced between the app and the website (table user_prefs). */
-export const PREF_KEYS = ["reader", "locale"] as const;
+export const PREF_KEYS = ["reader", "locale", "year"] as const;
 export type PrefKey = (typeof PREF_KEYS)[number];
 /** A preference set by the learner on one device (reader settings, UI language); last write wins. */
 export type Pref = { key: PrefKey; value: unknown; updated_at: string };
