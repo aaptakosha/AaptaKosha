@@ -7,7 +7,7 @@ import { YearChoice } from "../src/components/year-choices";
 import { useCurricula } from "../src/bams";
 import { useApp } from "../src/providers";
 import { useYear } from "../src/year";
-import { colors, space } from "../src/theme";
+import { space, themed } from "../src/theme";
 
 /**
  * First-run year picker, shown once after the first sign-in (the root gate sends every signed-in
@@ -16,6 +16,7 @@ import { colors, space } from "../src/theme";
  * later in Me → Your year.
  */
 export default function YearPickerScreen() {
+  const s = useS();
   const { t, locale } = useApp();
   const { choose } = useYear();
   const curricula = useCurricula();
@@ -59,7 +60,7 @@ export default function YearPickerScreen() {
   );
 }
 
-const s = StyleSheet.create({
+const useS = themed((colors) => StyleSheet.create({
   content: { padding: space(4), paddingBottom: space(12), gap: space(3) },
   head: { flexDirection: "row", alignItems: "center", gap: space(2) },
   brand: { fontSize: 20, fontWeight: "700", color: colors.forest },
@@ -68,4 +69,4 @@ const s = StyleSheet.create({
   list: { gap: space(3), marginTop: space(2) },
   foot: { gap: space(2), marginTop: space(4) },
   footNote: { fontSize: 13, lineHeight: 20, color: colors.muted, textAlign: "center" },
-});
+}));

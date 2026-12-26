@@ -5,7 +5,7 @@
  */
 import { BAMS_YEARS, type Curriculum, type Locale, type ProfYear } from "@aaptakosha/core";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { colors, radius, space } from "../theme";
+import { radius, space, themed, useColors } from "../theme";
 import { titlePair } from "../title-pair";
 
 /** The subjects a year teaches, for the line under its name. */
@@ -38,6 +38,8 @@ export function YearChoice({
   /** "{a} subjects", already translated */
   subjectLabel: (n: number) => string;
 }) {
+  const colors = useColors();
+  const s = useS();
   const title = titlePair(locale, year.title.hi, year.title.en);
   const n = subjectCount(curricula, year.year);
   const subjects = subjectLine(curricula, year.year, locale);
@@ -75,6 +77,7 @@ export function YearChips({
   onChoose: (y: ProfYear) => void;
   noneLabel: string;
 }) {
+  const s = useS();
   return (
     <View style={s.chips} accessibilityRole="radiogroup" accessibilityLabel={noneLabel}>
       {BAMS_YEARS.map((y) => {
@@ -97,7 +100,7 @@ export function YearChips({
   );
 }
 
-const s = StyleSheet.create({
+const useS = themed((colors) => StyleSheet.create({
   choice: {
     flexDirection: "row",
     alignItems: "center",
@@ -130,4 +133,4 @@ const s = StyleSheet.create({
   chipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   chipText: { fontSize: 14, color: colors.muted, fontWeight: "600" },
   chipTextOn: { color: colors.forest, fontWeight: "700" },
-});
+}));

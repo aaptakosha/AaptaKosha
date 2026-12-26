@@ -7,7 +7,7 @@ import { useCurricula } from "../../src/bams";
 import { useApp } from "../../src/providers";
 import { BAMS_YEARS } from "@aaptakosha/core";
 import { useYear } from "../../src/year";
-import { colors } from "../../src/theme";
+import { useColors } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
 
 const entry = (id: string) => content.entry(id);
@@ -19,6 +19,7 @@ const ORD = ["1st", "2nd", "3rd"];
  * The reader's own year comes first and is marked, so the screen opens on it; every other year stays one tap away.
  */
 export default function CurriculumTab() {
+  const colors = useColors();
   const { t, locale } = useApp();
   const { year } = useYear();
   const curricula = useCurricula();

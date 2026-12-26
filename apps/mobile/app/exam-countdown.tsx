@@ -23,7 +23,7 @@ import {
 import { content } from "@aaptakosha/content";
 import { Button, Card, Eyebrow, H2, Loading, Notice, P, ProgressBar, Screen, SectionTitle } from "../src/components/ui";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { themed, useColors } from "../src/theme";
 import { useAsync } from "../src/use-content";
 
 type T = (k: MessageKey) => string;
@@ -41,6 +41,8 @@ const MEASURE_LABEL: Record<ExamMeasure["kind"], MessageKey> = {
  * shows where every number comes from.
  */
 export default function ExamCountdownScreen() {
+  const colors = useColors();
+  const st = useSt();
   const { t, locale, data, ready, update } = useApp();
   const curricula = useAsync(() => content.getMany("curriculum"), []);
   const entries = content.registry.entries;
@@ -141,6 +143,8 @@ export default function ExamCountdownScreen() {
 }
 
 function PickChip({ label, active, onPress }: { label: string; active: boolean; onPress: () => void }) {
+  const colors = useColors();
+  const st = useSt();
   return (
     <Pressable
       onPress={onPress}
@@ -155,6 +159,7 @@ function PickChip({ label, active, onPress }: { label: string; active: boolean; 
 
 /** One scope's card: days left, the quiet line, and (on request) the arithmetic behind it. */
 function PlanCard({ plan, t, locale, onRemove }: { plan: ExamPlan; t: T; locale: Locale; onRemove: () => void }) {
+  const st = useSt();
   const [showMath, setShowMath] = useState(false);
   const line = examPaceText(locale, plan);
   const name = examScopeName(locale, plan.scope);
@@ -217,7 +222,7 @@ function PlanCard({ plan, t, locale, onRemove }: { plan: ExamPlan; t: T; locale:
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   group: { gap: 6, marginBottom: 10 },
   chips: { flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 6 },
   chip: { borderWidth: 1, borderColor: colors.line, backgroundColor: colors.paper, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 7, minHeight: 34, justifyContent: "center" },
@@ -234,4 +239,4 @@ const st = StyleSheet.create({
   mathRow: { gap: 2 },
   mathLabel: { fontSize: 13, fontWeight: "700", color: colors.ink },
   mathNum: { fontSize: 13, color: colors.muted },
-});
+}));
