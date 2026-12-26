@@ -22,7 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority,
   });
 
-  const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/roadmap", "/privacy", "/terms", "/account/delete"];
+  const staticPaths = ["/", "/samhita", "/curriculum", "/practice", "/flashcards", "/dravya", "/mock", "/search", "/about", "/roadmap", "/privacy", "/terms", "/account/delete"];
   const years = await curriculumYears();
   const dravya = await content.getMany("dravya_set");
   /** Classics with no chapters in the library yet: /samhita/<text> serves their introduction note. */

@@ -734,3 +734,8 @@ span.review-badge { cursor: default; }
 .part-link { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 16px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--accent-ink); background: var(--patra-light); font-weight: 600; }
 .part-link.on { background: var(--accent-soft); border-color: var(--accent); }
 .part-of { font-size: 0.6em; font-weight: 600; }
+
+/* about page: the approved copy as points, one card per section */
+.about-page { max-width: 820px; }
+.about-points { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
+.about-points li { padding-left: 2px; }
