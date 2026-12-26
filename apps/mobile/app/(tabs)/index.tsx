@@ -242,7 +242,7 @@ const makeStyles = (c: ThemeColors) => StyleSheet.create({
   quick: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
   quickChip: { borderWidth: 1, borderColor: c.plum, backgroundColor: c.plumSoft, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 8 },
   quickText: { color: c.plum, fontWeight: "600" },
-  opt: { borderWidth: 1, borderColor: c.line, borderRadius: 12, padding: 11, backgroundColor: "#fff" },
+  opt: { borderWidth: 1, borderColor: c.line, borderRadius: 12, padding: 11, backgroundColor: c.card },
   optOk: { borderColor: c.ok, backgroundColor: c.okSoft },
   optBad: { borderColor: c.bad, backgroundColor: c.badSoft },
   optText: { fontSize: 15, lineHeight: 22, color: c.ink },
