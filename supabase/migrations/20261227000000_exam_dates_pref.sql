@@ -6,4 +6,4 @@
 
 alter table public.user_prefs drop constraint if exists user_prefs_key_check;
 alter table public.user_prefs
-  add constraint user_prefs_key_check check (key in ('reader', 'locale', 'exam'));
+  add constraint user_prefs_key_check check (key in ('reader', 'locale', 'year', 'exam'));
