@@ -388,6 +388,8 @@ const en = {
   not_found_home: "Go to home",
   not_found_search: "Search AaptaKosha",
   count_chapter_one: "chapter",
+  count_paper_one: "paper",
+  count_paper_other: "papers",
   count_day_one: "day",
   count_question_one: "question",
   count_verse_one: "verse",
@@ -773,6 +775,8 @@ const hi: Record<MessageKey, string> = {
   not_found_home: "मुख्य पृष्ठ पर जाएँ",
   not_found_search: "आप्तकोश में खोजें",
   count_chapter_one: "अध्याय",
+  count_paper_one: "प्रश्नपत्र",
+  count_paper_other: "प्रश्नपत्र",
   count_day_one: "दिन",
   count_question_one: "प्रश्न",
   count_verse_one: "श्लोक",
@@ -804,6 +808,14 @@ export type CountNoun = keyof typeof COUNT_NOUN;
 export function countLabel(locale: Locale, n: number, noun: CountNoun): string {
   const word = n === 1 ? t(locale, COUNT_NOUN[noun]) : t(locale, noun);
   return `${n} ${word}`;
+}
+
+/**
+ * "1 paper", "2 papers", "२ प्रश्नपत्र" as one string. Hindi does not change the noun, so both forms
+ * carry प्रश्नपत्र. Kept apart from countLabel because "papers" is already a UI label ("Papers").
+ */
+export function paperLabel(locale: Locale, n: number): string {
+  return `${n} ${t(locale, n === 1 ? "count_paper_one" : "count_paper_other")}`;
 }
 
 /** Replace the {a}, {b}… placeholders a message carries with the values given. */

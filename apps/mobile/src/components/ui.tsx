@@ -3,36 +3,44 @@ import { router, type Href } from "expo-router";
 import type { ComponentProps, ReactNode } from "react";
 import { ActivityIndicator, Pressable, ScrollView, StyleSheet, Text, View, type PressableProps, type ScrollViewProps, type StyleProp, type TextStyle, type ViewStyle } from "react-native";
 import { colors, radius, space } from "../theme";
+import { useTheme } from "../theme-mode";
 
 type IconName = ComponentProps<typeof Ionicons>["name"];
 
 export function Screen({ children, scroll = true, scrollProps }: { children: ReactNode; scroll?: boolean; scrollProps?: ScrollViewProps }) {
-  if (!scroll) return <View style={s.screen}>{children}</View>;
+  const { colors: t } = useTheme();
+  if (!scroll) return <View style={[s.screen, { backgroundColor: t.paper }]}>{children}</View>;
   return (
-    <ScrollView style={s.screen} contentContainerStyle={s.screenContent} keyboardShouldPersistTaps="handled" {...scrollProps}>
+    <ScrollView style={[s.screen, { backgroundColor: t.paper }]} contentContainerStyle={s.screenContent} keyboardShouldPersistTaps="handled" {...scrollProps}>
       {children}
     </ScrollView>
   );
 }
 
 export function Card({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
-  return <View style={[s.card, style]}>{children}</View>;
+  const { colors: t } = useTheme();
+  return <View style={[s.card, { backgroundColor: t.card, borderColor: t.line }, style]}>{children}</View>;
 }
 
 export function H1({ children }: { children: ReactNode }) {
-  return <Text style={s.h1}>{children}</Text>;
+  const { colors: t } = useTheme();
+  return <Text style={[s.h1, { color: t.ink }]}>{children}</Text>;
 }
 export function H2({ children }: { children: ReactNode }) {
-  return <Text style={s.h2}>{children}</Text>;
+  const { colors: t } = useTheme();
+  return <Text style={[s.h2, { color: t.forest }]}>{children}</Text>;
 }
 export function P({ children, muted, small, style }: { children: ReactNode; muted?: boolean; small?: boolean; style?: StyleProp<TextStyle> }) {
-  return <Text style={[s.p, muted && s.muted, small && s.small, style]}>{children}</Text>;
+  const { colors: t } = useTheme();
+  return <Text style={[s.p, { color: t.ink }, muted && { color: t.muted }, small && s.small, style]}>{children}</Text>;
 }
 export function Eyebrow({ children }: { children: ReactNode }) {
-  return <Text style={s.eyebrow}>{children}</Text>;
+  const { colors: t } = useTheme();
+  return <Text style={[s.eyebrow, { color: t.turmericText }]}>{children}</Text>;
 }
 export function Sanskrit({ children, large }: { children: ReactNode; large?: boolean }) {
-  return <Text style={[s.sanskrit, large && { fontSize: 21, lineHeight: 36 }]} selectable>{children}</Text>;
+  const { colors: t } = useTheme();
+  return <Text style={[s.sanskrit, { color: t.sanskrit }, large && { fontSize: 21, lineHeight: 36 }]} selectable>{children}</Text>;
 }
 
 export function Button({
@@ -104,9 +112,10 @@ export function Notice({ children }: { children: ReactNode }) {
 }
 
 export function ProgressBar({ percent }: { percent: number }) {
+  const { colors: t } = useTheme();
   return (
-    <View style={s.track}>
-      <View style={[s.fill, { width: `${Math.max(0, Math.min(100, percent))}%` }]} />
+    <View style={[s.track, { backgroundColor: t.forestSoft }]}>
+      <View style={[s.fill, { backgroundColor: t.forest, width: `${Math.max(0, Math.min(100, percent))}%` }]} />
     </View>
   );
 }
@@ -177,9 +186,10 @@ export function PaletteBand() {
 }
 
 export function SectionTitle({ children, right }: { children: ReactNode; right?: ReactNode }) {
+  const { colors: t } = useTheme();
   return (
     <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", marginTop: space(2) }}>
-      <Text style={s.h2} accessibilityRole="header">{children}</Text>
+      <Text style={[s.h2, { color: t.forest }]} accessibilityRole="header">{children}</Text>
       {right}
     </View>
   );
@@ -197,7 +207,8 @@ export function ComingSoon({ title, note, icon = "hourglass-outline" }: { title:
 }
 
 export function SoonBadge({ label }: { label: string }) {
-  return <Text style={s2.soonBadge}>{label}</Text>;
+  const { colors: t } = useTheme();
+  return <Text style={[s2.soonBadge, { color: t.turmericText, backgroundColor: t.turmericSoft }]}>{label}</Text>;
 }
 
 /** A colourful grid tile (Explore, BAMS years). */

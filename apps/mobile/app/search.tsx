@@ -9,11 +9,14 @@ import { useEffect, useMemo, useState } from "react";
 import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { rankSearch, SEARCH_MAX_RESULTS, searchDocs, type MessageKey, type SearchDoc, type SearchResultType, type SiteSearchItem } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
+import { EntityCard } from "../src/components/entity-card";
 import { P } from "../src/components/ui";
 import { titleOf } from "../src/links";
 import { useApp } from "../src/providers";
 import { SITE_URL } from "../src/site";
+import { subjectColour, subjectMonogram } from "../src/subject-visuals";
 import { colors } from "../src/theme";
+import { useTheme } from "../src/theme-mode";
 import { appHref } from "../src/web-routes";
 
 const TYPE_KEYS: Record<SearchResultType, MessageKey> = {
@@ -42,7 +45,8 @@ function localDocs(): SearchDoc[] {
 
 export default function SearchScreen() {
   const params = useLocalSearchParams<{ q?: string }>();
-  const { t } = useApp();
+  const { t, locale } = useApp();
+  const { mode } = useTheme();
   const [query, setQuery] = useState(params.q ?? "");
   const [remote, setRemote] = useState<SearchDoc[]>([]);
   const [siteLoaded, setSiteLoaded] = useState(false);
@@ -102,6 +106,22 @@ export default function SearchScreen() {
           ListEmptyComponent={pending === 0 ? <P muted>{t("search_no_results")}</P> : undefined}
           renderItem={({ item: d }) => {
             const href = appHref(d.href);
+            if (d.type === "subject") {
+              const subjectId = d.href.split("/").filter(Boolean).pop() ?? "";
+              const look = subjectColour(subjectId, mode);
+              return (
+                <EntityCard
+                  href={href ?? undefined}
+                  monogram={subjectMonogram(subjectId, locale)}
+                  accent={look.tile}
+                  accentInk={look.ink}
+                  title={d.title}
+                  subtitle={d.sub}
+                  soon={false}
+                  soonLabel={t("coming_soon")}
+                />
+              );
+            }
             return (
               <Pressable disabled={!href} onPress={() => href && router.push(href)} accessibilityRole="link" style={({ pressed }) => [st.result, pressed && { opacity: 0.8 }]}>
                 <Text style={st.pill}>{t(TYPE_KEYS[d.type])}</Text>

@@ -28,7 +28,54 @@ export const colors = {
   bad: "#b3412e",
   badSoft: "#f8e3dc",
   sanskrit: "#3b2b12",
+  /** The other-script line on a card (Devanagari under an English title, and the reverse). */
+  sub: "#4a4436",
+  /** Chevron on a card. */
+  chev: "#c0b294",
+  /** Dashed border of a "coming soon" card; a hairline at `line` disappears on the dark field. */
+  soonLine: "#c9b998",
 } as const;
+
+/** The same keys as `colors`, each a plain colour string, so a second theme can supply its own. */
+export type ThemeColors = { [K in keyof typeof colors]: string };
+
+/**
+ * Dark theme. Same keys as `colors`, so a screen reads tokens and never a literal. The field is a warm
+ * near-black rather than grey so the paper feel survives; cards sit one step above it and the rule
+ * between them stays visible. Accents are lifted versions of the light ones: a colour that works as ink
+ * on cream is too dark to read on this field.
+ */
+export const darkColors: ThemeColors = {
+  paper: "#17140f",
+  paperDeep: "#2a251e",
+  card: "#201c16",
+  ink: "#f0e9da",
+  muted: "#a9a191",
+  line: "#35302a",
+  forest: "#7fc9a6",
+  forestSoft: "#1d2a23",
+  turmeric: "#c8862a",
+  turmericText: "#d8ab63",
+  turmericSoft: "#2c2418",
+  sindoor: "#cb4a35",
+  sindoorSoft: "#2e1c17",
+  nila: "#365793",
+  nilaSoft: "#1b2333",
+  plum: "#7f466b",
+  plumSoft: "#2a1f26",
+  ochre: "#9a6a1f",
+  ochreText: "#d8ab63",
+  ochreSoft: "#2c2418",
+  sona: "#c9a75a",
+  ok: "#6fbf8f",
+  okSoft: "#1d2a23",
+  bad: "#e08b7a",
+  badSoft: "#2e1c17",
+  sanskrit: "#e8dcc4",
+  sub: "#c8bda6",
+  chev: "#6b6255",
+  soonLine: "#6b6255",
+};
 
 /** Tile colours by palette key: strong (icon/edge), ink (text on soft) and soft (background). */
 export const palette: Record<PaletteKey, { strong: string; ink: string; soft: string }> = {
@@ -40,6 +87,18 @@ export const palette: Record<PaletteKey, { strong: string; ink: string; soft: st
   plum: { strong: colors.plum, ink: colors.plum, soft: colors.plumSoft },
   sona: { strong: colors.sona, ink: colors.turmericText, soft: "#f4ecd9" },
   masi: { strong: colors.ink, ink: colors.ink, soft: colors.paperDeep },
+};
+
+/** The same eight tiles for the dark theme: a tile light enough to sit on the card, ink light enough to read. */
+export const paletteDark: Record<PaletteKey, { strong: string; ink: string; soft: string }> = {
+  neem: { strong: "#277154", ink: "#3bac80", soft: "#1d2a23" },
+  haridra: { strong: "#b3761f", ink: "#d8ab63", soft: "#2c2418" },
+  sindoor: { strong: "#cb4a35", ink: "#db8173", soft: "#2e1c17" },
+  nila: { strong: "#365793", ink: "#7d9bcf", soft: "#1b2333" },
+  ochre: { strong: "#9a6a1f", ink: "#cd8d29", soft: "#2c2418" },
+  plum: { strong: "#7f466b", ink: "#bf8aac", soft: "#2a1f26" },
+  sona: { strong: "#a07c33", ink: "#cd8d29", soft: "#2c2418" },
+  masi: { strong: "#3a352c", ink: "#d8d0bf", soft: "#2a251e" },
 };
 
 /** Per-Samhita accent (library spines, reader header), same mapping as the website. */
@@ -54,6 +113,11 @@ const SAMHITA_ACCENT: Record<string, PaletteKey> = {
   "rasaratna-samucchaya": "masi",
   ashtangasangraha: "sona",
 };
+/** The palette key a text draws from, for callers that need the whole entry in the current theme. */
+export function samhitaAccentKey(textId: string | undefined): PaletteKey {
+  return (textId && SAMHITA_ACCENT[textId]) || "neem";
+}
+
 export function samhitaAccent(textId: string | undefined) {
   return palette[(textId && SAMHITA_ACCENT[textId]) || "neem"];
 }

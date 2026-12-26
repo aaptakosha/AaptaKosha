@@ -17,11 +17,13 @@ import {
   TODAY_QUICK_LINKS,
   type DailyMcq,
 } from "@aaptakosha/core";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { content } from "@aaptakosha/content";
 import { Button, Card, Eyebrow, LinkPress, Loading, P, PaletteBand, ProgressBar, Sanskrit, Screen, SectionTitle, Tile } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
-import { colors, palette, samhitaAccent } from "../../src/theme";
+import { SAMHITA_SHORT, samhitaAccentKey, type ThemeColors } from "../../src/theme";
+import { useTheme } from "../../src/theme-mode";
+import { EntityCard } from "../../src/components/entity-card";
 import { useAsync } from "../../src/use-content";
 import { useGreetingName } from "../../src/use-greeting-name";
 import { appHref } from "../../src/web-routes";
@@ -29,6 +31,8 @@ import { appHref } from "../../src/web-routes";
 /** Home (the website's Today bento, native): greeting with the learner's name, continue reading, today's shloka, streak and goal, quiz & practice, due flashcards, MCQ of the day, quick links, Explore grid. */
 export default function HomeTab() {
   const { t, data, locale, setLocale } = useApp();
+  const { colors: themeColors, palette: themePalette } = useTheme();
+  const st = useStyles();
   const today = dayKey();
   const days = Object.keys(data.study_days);
   const streak = computeStreak(days, today);
@@ -45,7 +49,7 @@ export default function HomeTab() {
   const latestEntry = latest ? content.entry(latest.content_id) : undefined;
   const mcq = useAsync(async () => pickDailyMcq(dailyMcqPool(await content.getMany("assessment", (e) => !isPyqEntry(e)))), [today]);
   const studiedToday = days.includes(today);
-  const accent = samhitaAccent(daily?.chapter.text_id);
+  const accent = themePalette[samhitaAccentKey(daily?.chapter.text_id)];
   const name = useGreetingName();
 
   return (
@@ -60,19 +64,23 @@ export default function HomeTab() {
       <PaletteBand />
 
       {latest && latestEntry ? (
-        <Link href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }} asChild>
-          <Pressable accessibilityRole="link">
-            <Card style={{ borderLeftWidth: 4, borderLeftColor: samhitaAccent(latestEntry.text_id).strong }}>
-              <Eyebrow>{t("continue_reading")}</Eyebrow>
-              <P>{latestEntry.title_hi}</P>
-              <ProgressBar percent={latest.percent} />
-            </Card>
-          </Pressable>
-        </Link>
+        <EntityCard
+          href={{ pathname: "/samhita/[id]", params: latest.last_verse_id ? { id: latest.content_id, verse: latest.last_verse_id } : { id: latest.content_id } }}
+          monogram={SAMHITA_SHORT[latestEntry.text_id ?? ""]?.[locale] ?? "·"}
+          accent={themePalette[samhitaAccentKey(latestEntry.text_id)].strong}
+          accentInk={themePalette[samhitaAccentKey(latestEntry.text_id)].ink}
+          title={TEXT_TITLES[latestEntry.text_id ?? ""]?.en ?? latestEntry.text_id ?? ""}
+          subtitle={latestEntry.title_hi}
+          meta={`${t("continue_reading")} · ${Math.round(latest.percent)}%`}
+          progress={{ done: latest.percent, total: 100 }}
+          soon={false}
+          soonLabel={t("coming_soon")}
+          size="samhita"
+        />
       ) : (
         <Link href="/samhita" asChild>
           <Pressable accessibilityRole="link">
-            <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.forest }}>
+            <Card style={{ borderLeftWidth: 4, borderLeftColor: themeColors.forest }}>
               <Eyebrow>{t("continue_reading")}</Eyebrow>
               <P>{locale === "hi" ? "किसी संहिता से शुरू करें →" : "Start with a Samhita →"}</P>
             </Card>
@@ -98,16 +106,16 @@ export default function HomeTab() {
       </Card>
 
       <View style={st.row2}>
-        <Card style={[st.stat, { backgroundColor: colors.turmericSoft, borderColor: colors.turmeric }]}>
+        <Card style={[st.stat, { backgroundColor: themeColors.turmericSoft, borderColor: themeColors.turmeric }]}>
           <Text style={st.statValue}>🔥 {streak.current}</Text>
           <P small>{t("streak_days")}</P>
           <View style={st.dots}>
-            {recentDays(days, 7, today).map((d) => <View key={d.day} style={[st.dot, d.studied && { backgroundColor: colors.turmeric }]} />)}
+            {recentDays(days, 7, today).map((d) => <View key={d.day} style={[st.dot, d.studied && { backgroundColor: themeColors.turmeric }]} />)}
           </View>
           <P small muted>{studiedToday ? (locale === "hi" ? "आज पढ़ाई हो गई" : "Studied today") : locale === "hi" ? "आज अभी पढ़ाई नहीं" : "Not studied yet today"}</P>
         </Card>
-        <Card style={[st.stat, { backgroundColor: colors.forestSoft, borderColor: colors.forest }]}>
-          <Text style={[st.statValue, { color: colors.forest }]}>{Math.min(done, DAILY_GOAL_ACTIVITIES)}/{DAILY_GOAL_ACTIVITIES}</Text>
+        <Card style={[st.stat, { backgroundColor: themeColors.forestSoft, borderColor: themeColors.forest }]}>
+          <Text style={[st.statValue, { color: themeColors.forest }]}>{Math.min(done, DAILY_GOAL_ACTIVITIES)}/{DAILY_GOAL_ACTIVITIES}</Text>
           <P small>{done >= DAILY_GOAL_ACTIVITIES ? `✓ ${t("goal_done")}` : `${t("today_goal")} · ${t("goal_activities")}`}</P>
           <ProgressBar percent={goalPct} />
         </Card>
@@ -115,14 +123,14 @@ export default function HomeTab() {
 
       <SectionTitle>{t("quiz_and_practice")}</SectionTitle>
       <View style={st.row2}>
-        <BigAction href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} sub={t("daily_quiz_sub")} tone={palette.nila} />
-        <BigAction href="/practice" icon="create-outline" title={t("custom_practice")} sub={t("custom_practice_sub")} tone={palette.sindoor} />
+        <BigAction href="/daily-quiz" icon="flash-outline" title={t("daily_quiz")} sub={t("daily_quiz_sub")} tone={themePalette.nila} />
+        <BigAction href="/practice" icon="create-outline" title={t("custom_practice")} sub={t("custom_practice_sub")} tone={themePalette.sindoor} />
       </View>
 
       <Link href="/flashcards" asChild>
         <Pressable accessibilityRole="link">
-          <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.plum, flexDirection: "row", alignItems: "center", gap: 12 }}>
-            <Text style={[st.statValue, { color: colors.plum }]}>{due}</Text>
+          <Card style={{ borderLeftWidth: 4, borderLeftColor: themeColors.plum, flexDirection: "row", alignItems: "center", gap: 12 }}>
+            <Text style={[st.statValue, { color: themeColors.plum }]}>{due}</Text>
             <View style={{ flex: 1 }}>
               <Eyebrow>{locale === "hi" ? "बकाया फ़्लैशकार्ड" : "Due flashcards"}</Eyebrow>
               <P small muted>{due ? (locale === "hi" ? "अभी दोहराएँ" : "Review them now") : locale === "hi" ? "सब पूरा · नए कार्ड सीखें" : "All caught up · learn new cards"}</P>
@@ -134,7 +142,7 @@ export default function HomeTab() {
 
       {mcq ? <McqCard q={mcq} /> : null}
 
-      <Card style={{ borderLeftWidth: 4, borderLeftColor: colors.plum }}>
+      <Card style={{ borderLeftWidth: 4, borderLeftColor: themeColors.plum }}>
         <Eyebrow>{locale === "hi" ? "त्वरित लिंक" : "Quick links"}</Eyebrow>
         <View style={st.quick}>
           {TODAY_QUICK_LINKS.map((q) => {
@@ -151,7 +159,7 @@ export default function HomeTab() {
       <SectionTitle>{t("explore")}</SectionTitle>
       <View style={st.grid}>
         {EXPLORE_SECTIONS.map((sec) => {
-          const tone = palette[sec.color];
+          const tone = themePalette[sec.color];
           return (
             <Tile
               key={sec.id}
@@ -175,6 +183,8 @@ export default function HomeTab() {
 /** Today's MCQ: one question a day for everyone; tap an option to see the answer. */
 function McqCard({ q }: { q: DailyMcq }) {
   const { locale } = useApp();
+  const { colors } = useTheme();
+  const st = useStyles();
   const hi = locale === "hi";
   const [picked, setPicked] = useState<string | null>(null);
   return (
@@ -205,6 +215,7 @@ function McqCard({ q }: { q: DailyMcq }) {
 }
 
 function BigAction({ href, icon, title, sub, tone }: { href: "/daily-quiz" | "/practice"; icon: "flash-outline" | "create-outline"; title: string; sub: string; tone: { strong: string; soft: string; ink: string } }) {
+  const st = useStyles();
   return (
     <LinkPress href={href} style={[st.big, { backgroundColor: tone.strong, borderColor: tone.strong }]} accessibilityLabel={`${title}. ${sub}`}>
       <View style={st.bigIcon}><Ionicons name={icon} size={24} color="#fff" /></View>
@@ -214,14 +225,14 @@ function BigAction({ href, icon, title, sub, tone }: { href: "/daily-quiz" | "/p
   );
 }
 
-const st = StyleSheet.create({
+const makeStyles = (c: ThemeColors) => StyleSheet.create({
   hello: { flexDirection: "row", alignItems: "center", gap: 8 },
-  greet: { fontSize: 24, fontWeight: "700", color: colors.ink },
+  greet: { fontSize: 24, fontWeight: "700", color: c.ink },
   row2: { flexDirection: "row", gap: 12 },
   stat: { flex: 1, gap: 4 },
-  statValue: { fontSize: 26, fontWeight: "700", color: colors.turmericText },
+  statValue: { fontSize: 26, fontWeight: "700", color: c.turmericText },
   dots: { flexDirection: "row", gap: 5 },
-  dot: { width: 11, height: 11, borderRadius: 6, backgroundColor: colors.paperDeep },
+  dot: { width: 11, height: 11, borderRadius: 6, backgroundColor: c.paperDeep },
   big: { flex: 1, borderRadius: 16, borderWidth: 1, padding: 14, gap: 6, minHeight: 130, elevation: 2, shadowColor: "#000", shadowOpacity: 0.12, shadowRadius: 6, shadowOffset: { width: 0, height: 2 } },
   bigIcon: { width: 40, height: 40, borderRadius: 12, backgroundColor: "rgba(255,255,255,0.18)", alignItems: "center", justifyContent: "center" },
   bigTitle: { color: "#fff", fontSize: 17, fontWeight: "700" },
@@ -229,10 +240,15 @@ const st = StyleSheet.create({
   link: { fontWeight: "700", marginTop: 4 },
   grid: { flexDirection: "row", flexWrap: "wrap", gap: 12 },
   quick: { flexDirection: "row", flexWrap: "wrap", gap: 8 },
-  quickChip: { borderWidth: 1, borderColor: colors.plum, backgroundColor: colors.plumSoft, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 8 },
-  quickText: { color: colors.plum, fontWeight: "600" },
-  opt: { borderWidth: 1, borderColor: colors.line, borderRadius: 12, padding: 11, backgroundColor: "#fff" },
-  optOk: { borderColor: colors.ok, backgroundColor: colors.okSoft },
-  optBad: { borderColor: colors.bad, backgroundColor: colors.badSoft },
-  optText: { fontSize: 15, lineHeight: 22, color: colors.ink },
+  quickChip: { borderWidth: 1, borderColor: c.plum, backgroundColor: c.plumSoft, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 8 },
+  quickText: { color: c.plum, fontWeight: "600" },
+  opt: { borderWidth: 1, borderColor: c.line, borderRadius: 12, padding: 11, backgroundColor: c.card },
+  optOk: { borderColor: c.ok, backgroundColor: c.okSoft },
+  optBad: { borderColor: c.bad, backgroundColor: c.badSoft },
+  optText: { fontSize: 15, lineHeight: 22, color: c.ink },
 });
+
+function useStyles() {
+  const { colors } = useTheme();
+  return useMemo(() => makeStyles(colors), [colors]);
+}

@@ -6,12 +6,13 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 import { NotificationsBridge } from "../src/components/notifications-bridge";
 import { AppProviders, useApp } from "../src/providers";
 import { installGlobalErrorHandler, reportError } from "../src/report-error";
-import { colors } from "../src/theme";
+import { useTheme } from "../src/theme-mode";
 
 installGlobalErrorHandler();
 
 /** Screen-level crash fallback (expo-router): report, then offer a retry. */
 export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
+  const { colors } = useTheme();
   useEffect(() => reportError(error, { fatal: true }), [error]);
   return (
     <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24, backgroundColor: colors.paper }}>
@@ -26,6 +27,7 @@ export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
 
 function RootStack() {
   const { t } = useApp();
+  const { colors } = useTheme();
   return (
     <Stack
       screenOptions={{
