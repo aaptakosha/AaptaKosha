@@ -6,6 +6,7 @@ import { LibraryRow } from "../../src/components/library-row";
 import { ComingSoon, Loading, P, Screen, Tile } from "../../src/components/ui";
 import { aiapget, assessments, practiceSubjects } from "../../src/practice-data";
 import { useApp } from "../../src/providers";
+import { useYear } from "../../src/year";
 import { scoreLine, scoreMatch } from "../../src/score";
 import { paletteFor, useColors, themed } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
@@ -25,8 +26,10 @@ export default function PracticeTab() {  const colors = useColors();
   const st = useSt();
 
   const { t, locale, data } = useApp();
+  const { year: myYear } = useYear();
   const curricula = useCurricula();
-  const [tab, setTab] = useState<TabKey>("y1");
+  // Open on the reader's own year; the other years stay one tap away on the same row of tabs.
+  const [tab, setTab] = useState<TabKey>(myYear ? (`y${myYear}` as TabKey) : "y1");
   if (!curricula) return <Loading />;
 
   const tabs: { key: TabKey; label: string }[] = [

@@ -316,6 +316,8 @@ export const space = (n: number) => n * 4;
 export const THEME_KEY = "aaptakosha:theme";
 
 type ThemeCtx = {
+  /** False until the stored choice has been read, so the first frame can be a themed blank. */
+  ready: boolean;
   choice: ThemeChoice;
   setChoice: (c: ThemeChoice) => void;
   /** the scheme actually in force, after the device and the saved choice are combined */
@@ -328,6 +330,7 @@ const ThemeContext = createContext<ThemeCtx | null>(null);
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const device = useColorScheme();
   const [choice, setChoiceState] = useState<ThemeChoice>("system");
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     let alive = true;
@@ -335,7 +338,10 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
       .then((v) => {
         if (alive && (v === "light" || v === "dark" || v === "system")) setChoiceState(v);
       })
-      .catch(() => undefined);
+      .catch(() => undefined)
+      .finally(() => {
+        if (alive) setReady(true);
+      });
     return () => {
       alive = false;
     };
@@ -347,7 +353,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const scheme: Scheme = choice === "system" ? (device === "dark" ? "dark" : "light") : choice;
-  const value = useMemo<ThemeCtx>(() => ({ choice, setChoice, scheme, colors: PALETTE[scheme] }), [choice, setChoice, scheme]);
+  const value = useMemo<ThemeCtx>(() => ({ ready, choice, setChoice, scheme, colors: PALETTE[scheme] }), [ready, choice, setChoice, scheme]);
   return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
 }
 

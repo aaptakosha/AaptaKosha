@@ -4,7 +4,7 @@ import { Link, router, type Href } from "expo-router";
 import * as WebBrowser from "expo-web-browser";
 import type { ComponentProps } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
-import { computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
+import { BAMS_YEARS, computeDashboard, deckCards, dravyaCards, TEXT_TITLES, type Locale } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
 import { Button, Card, H2, LinkPress, LinkRow, Notice, P, ProgressBar, Screen } from "../../src/components/ui";
 import { SocialLinks } from "../../src/components/social-links";
@@ -12,6 +12,8 @@ import { WeeklySummaryCard } from "../../src/components/weekly-summary";
 import { titleOf, WEB_URL } from "../../src/links";
 import { SITE_HOST } from "../../src/site";
 import { useApp } from "../../src/providers";
+import { useYear } from "../../src/year";
+import { YearChips } from "../../src/components/year-choices";
 import { useColors, useTheme, themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
@@ -28,6 +30,7 @@ export default function ProfileTab() {  const colors = useColors();
   const st = useSt();
 
   const { t, locale, setLocale, data, session, configured, sync, syncNow, signOut } = useApp();
+  const { year, choose: chooseYear } = useYear();
   const { choice, setChoice } = useTheme();
   const cardIds = useAsync(async () => {
     const decks = await content.decks();
@@ -69,6 +72,10 @@ export default function ProfileTab() {  const colors = useColors();
       </Card>
 
       <Card>
+        <H2>{t("year_your")}</H2>
+        <P muted small>{t("year_change_note")}</P>
+        <YearChips year={year} locale={locale} onChoose={chooseYear} noneLabel={t("year_your")} />
+        <P muted small>{year ? (BAMS_YEARS.find((y) => y.year === year)?.title[locale] ?? "") : t("year_not_set")}</P>
         <H2>{locale === "hi" ? "रंग" : "Appearance"}</H2>
         <P small muted>{locale === "hi" ? "यन्त्र अनुसार अपने आप, या उजला/गहरा तय करें। यह चुनाव इस फ़ोन पर याद रहता है।" : "Follow the device, or pin light or dark. The choice is remembered on this phone."}</P>
         <View style={st.row} accessibilityRole="radiogroup">
