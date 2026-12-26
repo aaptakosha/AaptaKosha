@@ -338,6 +338,8 @@ const en = {
   not_found_home: "Go to home",
   not_found_search: "Search AaptaKosha",
   count_chapter_one: "chapter",
+  count_paper_one: "paper",
+  count_paper_other: "papers",
   count_question_one: "question",
   count_verse_one: "verse",
   pyq_numbers_legend: "Numbers are the original paper's. Missing numbers are questions not added yet because their text did not extract cleanly from NTA's paper (mostly match-lists, Sanskrit quotes and option letters still being checked).",
@@ -683,6 +685,8 @@ const hi: Record<MessageKey, string> = {
   not_found_home: "मुख्य पृष्ठ पर जाएँ",
   not_found_search: "आप्तकोश में खोजें",
   count_chapter_one: "अध्याय",
+  count_paper_one: "प्रश्नपत्र",
+  count_paper_other: "प्रश्नपत्र",
   count_question_one: "प्रश्न",
   count_verse_one: "श्लोक",
   pyq_numbers_legend: "क्रमांक मूल प्रश्नपत्र के हैं। छूटे क्रमांक वे प्रश्न हैं जो अभी जोड़े नहीं गए, क्योंकि NTA के प्रश्नपत्र से उनका पाठ साफ़ नहीं निकला (अधिकतर सुमेलन-सूचियाँ, संस्कृत उद्धरण और विकल्प-अक्षर, जिनकी जाँच चल रही है)।",
@@ -712,6 +716,14 @@ export type CountNoun = keyof typeof COUNT_NOUN;
 export function countLabel(locale: Locale, n: number, noun: CountNoun): string {
   const word = n === 1 ? t(locale, COUNT_NOUN[noun]) : t(locale, noun);
   return `${n} ${word}`;
+}
+
+/**
+ * "1 paper", "2 papers", "२ प्रश्नपत्र" as one string. Hindi does not change the noun, so both forms
+ * carry प्रश्नपत्र. Kept apart from countLabel because "papers" is already a UI label ("Papers").
+ */
+export function paperLabel(locale: Locale, n: number): string {
+  return `${n} ${t(locale, n === 1 ? "count_paper_one" : "count_paper_other")}`;
 }
 
 export function isLocale(v: unknown): v is Locale {
