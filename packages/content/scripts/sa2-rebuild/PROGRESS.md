@@ -37,7 +37,8 @@ in more than 40% of items or when one option slot holds more than half the keys.
 | 8 | y2-sa2-8 | Cha.Su.20 | note.sa2.su20-maharoga-adhyaya | done — 13.7k words, 12 shlokas, set rebuilt, figure |
 | 9 | y2-sa2-9 | Cha.Su.21 | note.sa2.su21-ashtauninditiya-adhyaya | done — 15.3k words, 19 shlokas, set rebuilt, figure |
 | 10 | y2-sa2-10 | Cha.Su.22 | note.sa2.su22-langhanabrimhaniya-adhyaya | done — 9.6k words, 11 shlokas, new set, figure |
-| 11–18 | y2-sa2-11…18 | Cha.Su.23–30 | see curriculum file | pending |
+| 11 | y2-sa2-11 | Cha.Su.23 | note.sa2.su23-santarpaniya-adhyaya | done — 8.7k words, 6 shlokas, set rebuilt, figure |
+| 12–18 | y2-sa2-12…18 | Cha.Su.24–30 | see curriculum file | pending |
 | 19–26 | y2-sa2-19…26 | Cha.Ni.01–08 | see curriculum file | pending (19 needs a new set) |
 | 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
 | 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
