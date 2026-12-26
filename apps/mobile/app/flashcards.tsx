@@ -25,7 +25,8 @@ export default function FlashcardsScreen() {
 }
 
 function Review({ decks, initialDeck, dravyaIds }: { decks: Deck[]; initialDeck?: string; dravyaIds: string[] }) {
-  const GRADE_COLORS: Record<ReviewButton, string> = { again: colors.badFill, hard: colors.turmericFill, good: colors.forestFill, easy: colors.okFill };  const colors = useColors();
+  const colors = useColors();
+  const GRADE_COLORS: Record<ReviewButton, string> = { again: colors.badFill, hard: colors.turmericFill, good: colors.forestFill, easy: colors.okFill };
   const st = useSt();
 
   const { t, data, update, locale } = useApp();
