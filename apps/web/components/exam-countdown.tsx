@@ -180,8 +180,7 @@ export function ExamCountdown({ entries, curricula }: { entries: RegistryEntry[]
           }}
         >
           <div className="exam-field">
-            <label htmlFor="exam-scope">{t("exam_scope_label")}</label>
-            <select id="exam-scope" value={selectedKey} onChange={(e) => { setChosen(e.target.value); setError(false); }}>
+            <select id="exam-scope" aria-label={t("exam_scope_label")} value={selectedKey} onChange={(e) => { setChosen(e.target.value); setError(false); }}>
               {curricula
                 .slice()
                 .sort((a, b) => a.year - b.year)
