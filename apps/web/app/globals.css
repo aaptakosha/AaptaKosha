@@ -243,6 +243,7 @@ th { background: var(--neem-soft); }
 .rm-in_progress { border-left: 4px solid var(--neem); }
 .rm-next { border-left: 4px solid var(--nila); }
 .rm-planned { border-left: 4px solid var(--patra-deep); }
+.rm-shipped { border-left: 4px solid var(--sona); }
 .rm-title { font-size: 1.08rem; margin: 4px 0 0; }
 .rm-line { margin: 0; color: var(--muted); }
 .rm-when { margin: 4px 0 0; font-weight: 600; font-size: 0.9rem; color: var(--neem); }
@@ -251,6 +252,7 @@ th { background: var(--neem-soft); }
 .status-in_progress { background: var(--neem-soft); color: var(--neem); }
 .status-next { background: var(--nila-soft); color: var(--nila); }
 .status-planned { background: var(--patra-deep); color: #4f4a3d; }
+.status-shipped { background: var(--ochre-soft); color: var(--ochre-text); }
 
 /* today (signed in) */
 .today-head h1 { color: var(--neem); }
