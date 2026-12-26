@@ -123,7 +123,7 @@ const pages = [
   ["/samhita/ashtanga.hridaya.sutra.12", "पदच्छेद · अन्वय"],
   ["/curriculum", "Third (Final) Professional BAMS"],
   ["/practice", "MCQ"],
-  ["/practice", "AIAPGET PYQ"],
+  ["/practice", "P-NET (AIAPGET) PYQ"],
   ["/practice/aiapget.2024.ayurveda.01", "NTA AIAPGET 2024 Ayurveda question paper"],
   ["/practice/aiapget.2024.ayurveda.02", "Pancreatitis"],
   ["/flashcards", ""],

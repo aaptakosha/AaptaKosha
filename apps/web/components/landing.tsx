@@ -129,11 +129,11 @@ export function ExploreGrid({ counts }: { counts: ExploreCounts }) {
     {
       icon: "timer",
       tone: "tone-sindoor",
-      title: { hi: "परीक्षा · AIAPGET", en: "Exams · AIAPGET" },
+      title: { hi: "परीक्षा · P-NET (AIAPGET)", en: "Exams · P-NET (AIAPGET)" },
       line: { hi: `${n(counts.pyqQuestions)} पिछले वर्षों के प्रश्न (NTA उत्तर-कुंजी सहित) और समयबद्ध मॉक टेस्ट`, en: `${n(counts.pyqQuestions)} previous-year questions with NTA's answer keys, and a timed mock test` },
       href: "/practice/aiapget",
       links: [
-        { href: "/practice/aiapget", label: { hi: "AIAPGET PYQ", en: "AIAPGET PYQ" } },
+        { href: "/practice/aiapget", label: { hi: "P-NET (AIAPGET) PYQ", en: "P-NET (AIAPGET) PYQ" } },
         { href: "/mock", label: { hi: "मॉक टेस्ट", en: "Mock test" } },
       ],
     },

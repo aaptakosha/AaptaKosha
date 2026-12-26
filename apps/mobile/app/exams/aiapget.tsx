@@ -14,7 +14,7 @@ export default function AiapgetScreen() {
       <Card>
         <H2>{t("aiapget_pyq")}</H2>
         {aiapgetYears(pyqSets).map((y) => (
-          <LinkRow key={y.year} href={{ pathname: "/practice/aiapget/[year]", params: { year: String(y.year) } }} title={`AIAPGET ${y.year}`} right={countLabel(locale, y.questions, "questions")} />
+          <LinkRow key={y.year} href={{ pathname: "/practice/aiapget/[year]", params: { year: String(y.year) } }} title={`P-NET (AIAPGET) ${y.year}`} right={countLabel(locale, y.questions, "questions")} />
         ))}
       </Card>
       <Card style={{ paddingVertical: 4 }}>
