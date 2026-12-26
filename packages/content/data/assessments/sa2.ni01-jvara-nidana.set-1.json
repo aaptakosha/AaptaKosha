@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "content_id": "sa2.ni01-jvara-nidana.set-1",
+  "kind": "assessment",
+  "title_hi": "संहिता अध्ययन-२ — चरक निदानस्थान १: ज्वरनिदान अध्याय अभ्यास सेट (Paper I इकाई 19; AaptaKosha editorial)",
+  "subject_id": "AyUG-SA2",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-SA2"
+  ],
+  "questions": [
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q01",
+      "prompt_hi": "निदान के कितने पर्याय कहे गए हैं?",
+      "prompt_en": "How many synonyms of nidana are given?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "पाँच"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "आठ"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "छह"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दस"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. नि. १/३ — हेतु, निमित्त, आयतन, कर्ता, कारण, प्रत्यय, समुत्थान और निदान — आठ पर्याय। पाँच 'ग्रह' की संख्या है, न कि पर्यायों की।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.002"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q02",
+      "prompt_hi": "व्याधि को ग्रहण करने के कितने साधन कहे गए हैं?",
+      "prompt_en": "How many means of grasping a disease are described?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "छह"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "चार"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पाँच"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सात"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. नि. १/६ — निदान, पूर्वरूप, लिङ्ग, उपशय और सम्प्राप्ति — पाँच साधन। यही पूरे निदानस्थान की पद्धति है।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.005"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q03",
+      "prompt_hi": "ज्वर के कितने भेद कहे गए हैं?",
+      "prompt_en": "How many kinds of jwara are described?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दस"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सात"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "छह"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "आठ"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "च. नि. १/१७ — वात, पित्त, कफ, वात-पित्त, वात-कफ, पित्त-कफ, सान्निपातिक और आगन्तु — आठ। सात का उल्लेख 'सात प्रकार के ज्वरों' के रूप में आगन्तु से भिन्न करते समय आता है (नि/१/३१)।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q04",
+      "prompt_hi": "वातज ज्वर किस समय बढ़ता है?",
+      "prompt_en": "At what time does vataja jwara rise?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "मध्याह्न, अर्धरात्रि, शरद"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "जरणांत, दिनांत, निशांत"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "भोजन के बाद, पूर्वाह्न, वसंत"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल प्रातःकाल"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. नि. १/२१ — जरणांते दिनान्ते वा निशान्ते वा प्रवर्धते। यानी वात के काल में; पित्त का काल मध्याह्न-अर्धरात्रि-शरद है और कफ का भोजन के बाद-पूर्वाह्न-वसंत।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.021"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q05",
+      "prompt_hi": "पित्तज ज्वर के लक्षण कौन-से हैं?",
+      "prompt_en": "Which are the signs of pitta-born fever?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "विषम आरम्भ-विसर्ग, परुष-अरुण नख"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गौरव, अरुचि, मुख-माधुर्य और हृल्लास"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "दाह, स्वेद, अतिसार, पीत वर्ण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "शीतता, भारीपन और तन्द्रा"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. नि. १/२४ — दाहः स्वेदोऽतिसारश्च पीतता कट्वम्लकौद्गारौ तृष्णा च। गौरव-अरुचि-मुख-माधुर्य कफज के हैं (नि/१/२७), और विषम आरम्भ-विसर्ग वातज के (नि/१/२१)।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.024"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q06",
+      "prompt_hi": "कफज ज्वर किस समय बढ़ता है?",
+      "prompt_en": "At what time does kaphaja jwara rise?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "केवल संध्या के समय"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "जरणांत, दिनांत और निशांत के समय"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मध्याह्न और अर्धरात्रि"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "भोजन के बाद, पूर्वाह्न, वसंत"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "च. नि. १/२७ — विशेषाद्भुक्तसमये पूर्वाह्ने पूर्वरात्रे वा वसन्ते वा प्रवर्धते। यही कफ का काल है; शेष विकल्प वात और पित्त के समय हैं।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.023"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q07",
+      "prompt_hi": "आगन्तु ज्वर किन कारणों से होता है?",
+      "prompt_en": "From which causes does the adventitious fever arise?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रूक्ष आहार, अतिव्यायाम और जागरण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "अभिघात, अभिषङ्ग, अभिचार, अभिशाप"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अतिभोजन और दिवास्वप्न"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल क्रोध और शोक"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. नि. १/३० — अभिघाताभिषङ्गाभिचाराभिशापैर्वेदनापूर्वकमुत्पन्नोऽष्टमो ज्वर आगन्तुः। रूक्ष आहार और अतिव्यायाम वातज के हेतु हैं (नि/१/१९)।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.026"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q08",
+      "prompt_hi": "ज्वर के पूर्वरूपों में कौन आता है?",
+      "prompt_en": "Which is among the premonitory signs of fever?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "विषम आरम्भ और विसर्ग"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दाह, स्वेद और अतिसार"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मुख का वैरस्य और अरुचि"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "पीत वर्ण और कटु उद्गार"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. नि. १/३३ — रसने वैरस्यमरुचिर्गौरवं तन्द्रा जृम्भा क्लमः। दाह-स्वेद-अतिसार पित्तज ज्वर के लक्षण हैं, और विषम आरम्भ-विसर्ग वातज के।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.029"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q09",
+      "prompt_hi": "जीर्ण ज्वरों में किसका पान प्रशस्य है?",
+      "prompt_en": "What is commended in chronic fevers?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "उपवास"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वमन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "विरेचन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सिद्ध सर्पि"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "च. नि. १/३७–३८ — सर्वेषां जीर्णज्वराणां यथास्वमौषधसिद्धं सर्पिः प्रशस्यते; क्योंकि वह स्नेह से वात, संस्कार से कफ और शैत्य से पित्त को शमन करता है।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.033"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "sa2.ni01-jvara-nidana.set-1.q10",
+      "prompt_hi": "ज्वर के आरम्भ में, पूर्वरूप दिखने पर क्या हितकर है?",
+      "prompt_en": "What is beneficial at the onset of fever, when premonitory signs appear?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "लङ्घन या अपतर्पण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्नेह, स्वेद और बस्ति"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मांसरस और दूध"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "शोधन का पूरा क्रम"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. नि. १/३६ — आमाशयसमुत्थानाज्ज्वरस्य प्राग्रूपदर्शने लघुरहारो वाऽपतर्पणं वा हितम्। स्नेह-स्वेद आदि बाद के उपक्रम हैं, और मांसरस-दूध क्षय-रोगों के।",
+      "refs": [
+        "note.sa2.ni01-jvara-nidana",
+        "charaka.nidana.01.032"
+      ],
+      "points": 1
+    }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "sa2.ni01-jvara-nidana.set-1.w01",
+          "kind": "laq",
+          "prompt_hi": "निदान की परिभाषा, व्याधि-ग्रहण के पाँच साधन और व्याधि के छह विशेष समझाइए।",
+          "marks": 10,
+          "answer_points": "निदान के पर्याय — हेतु, निमित्त, आयतन, कर्ता, कारण, प्रत्यय, समुत्थान, निदान (नि/१/३); व्याधि के पर्याय — आमय, गद, आतङ्क, यक्ष्मा, ज्वर, विकार, रोग (५); पाँच ग्रह — निदान, पूर्वरूप, लिङ्ग, उपशय, सम्प्राप्ति (६); निदान = कारण (७); पूर्वरूप = उत्पत्ति से पहले का लक्षण (८); लिङ्ग = प्रकट लक्षण, पर्याय आकृति-चिह्न-संस्थान-व्यञ्जन-रूप (९); उपशय = विपरीत औषध-आहार-विहार से सुख (१०); सम्प्राप्ति = जाति-आगति (११); छह विशेष — संख्या, प्राधान्य, विधि, विकल्प, बल, काल (१२); निर्मल सत्त्व-बुद्धि वाले वैद्य को इनसे व्याधि समझनी चाहिए (१३)।",
+          "explanation_hi": "तीन भाग चाहिए: पर्याय, पाँच ग्रह, छह विशेष। उपशय छोड़ना सबसे आम भूल है — वह चिकित्सा का भी अंग है।",
+          "refs": [
+            "note.sa2.ni01-jvara-nidana",
+            "charaka.nidana.01.002",
+            "charaka.nidana.01.005",
+            "charaka.nidana.01.011"
+          ]
+        },
+        {
+          "question_id": "sa2.ni01-jvara-nidana.set-1.w02",
+          "kind": "laq",
+          "prompt_hi": "ज्वर के आठ भेद, तीनों दोषों के ज्वर के हेतु-लक्षण, पूर्वरूप और चिकित्सा-सूत्र लिखिए।",
+          "marks": 10,
+          "answer_points": "आठ — वात, पित्त, कफ, वात-पित्त, वात-कफ, पित्त-कफ, सान्निपातिक, आगन्तु (नि/१/१७); ज्वर एक भी है — सन्ताप-लक्षण, भेद अभिप्राय से (३२); वातज — रूक्ष-लघु-शीत आहार, शुद्धि-अतियोग, व्यायाम, वेग-संधारण, अनशन, अभिघात, शोक, जागरण (१९); संप्राप्ति — आमाशय में ऊष्मा से मिलकर रस तक, स्रोत-आच्छादन, अग्नि-उपघात (२०); लक्षण — विषम आरम्भ-विसर्ग, परुष-अरुण नख-नेत्र-मुख, जरणांत/दिनांत/निशांत में वृद्धि (२१); पित्तज — उष्ण-अम्ल-लवण-क्षार-कटु, अजीर्ण, आतप, क्रोध (२२–२४), लक्षण — तीव्र ज्वर, दाह, स्वेद, अतिसार, पीत वर्ण, मध्याह्न/अर्धरात्रि/शरद (२४); कफज — स्निग्ध-गुरु-मधुर-पिच्छिल-शीत, दिवास्वप्न, अव्यायाम (२६), लक्षण — भोजन के बाद/पूर्वाह्न/पूर्वरात्र/वसंत, गौरव, अरुचि, मुख-माधुर्य, हृल्लास (२७); आगन्तु — अभिघात, अभिषङ्ग, अभिचार, अभिशाप; वेदनापूर्वक, बाद में दोषानुबद्ध (३०–३१); पूर्वरूप (३३); चिकित्सा — आरम्भ में लङ्घन/अपतर्पण, फिर कषाय-पान, स्नेह, स्वेद, शोधन (३६); जीर्ण ज्वर में सिद्ध सर्पि — स्नेह से वात, संस्कार से कफ, शैत्य से पित्त (३७–४०)।",
+          "explanation_hi": "चार भाग चाहिए। तीनों दोषों का 'समय' लिखना विशेष अंक का बिंदु है, और जीर्ण ज्वर में सर्पि का तीन-गुण कारण भी।",
+          "refs": [
+            "note.sa2.ni01-jvara-nidana",
+            "charaka.nidana.01.016",
+            "charaka.nidana.01.018",
+            "charaka.nidana.01.022",
+            "charaka.nidana.01.029",
+            "charaka.nidana.01.033"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short answer",
+      "questions": [
+        {
+          "question_id": "sa2.ni01-jvara-nidana.set-1.w03",
+          "kind": "saq",
+          "prompt_hi": "व्याधि-ग्रहण के पाँच साधन लिखिए।",
+          "marks": 5,
+          "answer_points": "निदान, पूर्वरूप, लिङ्ग, उपशय, सम्प्राप्ति (च. नि. १/६); उपशय — विपरीत औषध-आहार-विहार से सुख (१०)।",
+          "explanation_hi": "पाँचों चाहिए; उपशय का अर्थ भी लिखना जरूरी है।",
+          "refs": [
+            "note.sa2.ni01-jvara-nidana",
+            "charaka.nidana.01.005"
+          ]
+        },
+        {
+          "question_id": "sa2.ni01-jvara-nidana.set-1.w04",
+          "kind": "saq",
+          "prompt_hi": "ज्वर के आठ भेद लिखिए।",
+          "marks": 5,
+          "answer_points": "वात, पित्त, कफ, वात-पित्त, वात-कफ, पित्त-कफ, सान्निपातिक, आगन्तु (नि/१/१७)।",
+          "explanation_hi": "आठों चाहिए; द्विदोषज तीनों को छोड़ना आम भूल है।",
+          "refs": [
+            "note.sa2.ni01-jvara-nidana",
+            "charaka.nidana.01.016"
+          ]
+        },
+        {
+          "question_id": "sa2.ni01-jvara-nidana.set-1.w05",
+          "kind": "saq",
+          "prompt_hi": "वातज, पित्तज और कफज ज्वर के समय लिखिए।",
+          "marks": 5,
+          "answer_points": "वात — जरणांत, दिनांत, निशांत (२१); पित्त — मध्याह्न, अर्धरात्रि, शरद (२४); कफ — भोजन के बाद, पूर्वाह्न, पूर्वरात्र, वसंत (२७)।",
+          "explanation_hi": "तीनों के तीन-तीन समय चाहिए; मिला देना त्रुटि है।",
+          "refs": [
+            "note.sa2.ni01-jvara-nidana",
+            "charaka.nidana.01.021",
+            "charaka.nidana.01.024",
+            "charaka.nidana.01.023"
+          ]
+        },
+        {
+          "question_id": "sa2.ni01-jvara-nidana.set-1.w06",
+          "kind": "saq",
+          "prompt_hi": "ज्वर के पूर्वरूप और आरम्भिक चिकित्सा लिखिए।",
+          "marks": 5,
+          "answer_points": "पूर्वरूप — रसने वैरस्य, अरुचि, गौरव, तन्द्रा, जृम्भा, क्लम, नेत्र-व्याकुलता, अश्रु, भ्रम, असम्बद्ध वचन, रोमांच (नि/१/३३); चिकित्सा — आरम्भ में लघु आहार या अपतर्पण, फिर कषाय-पान, अभ्यङ्ग, स्नेह, स्वेद, शोधन (नि/१/३६)।",
+          "explanation_hi": "पूर्वरूप और आरम्भिक उपक्रम दोनों चाहिए; 'सीधे सर्पि' कहना त्रुटि है।",
+          "refs": [
+            "note.sa2.ni01-jvara-nidana",
+            "charaka.nidana.01.029",
+            "charaka.nidana.01.032"
+          ]
+        }
+      ]
+    }
+  ]
+}
