@@ -1,3 +1,14 @@
+/**
+ * The exam's name. NTA renamed AIAPGET to P-NET in December 2026; students know it by both names, so
+ * every user-facing mention carries both. Ids ("AIAPGET", "aiapget") and paper keys stay as they are.
+ */
+export const EXAM_NAME = "P-NET (AIAPGET)";
+
+/** What to show for an exam id such as "AIAPGET": the id never changes, only the label. */
+export function examName(exam: string): string {
+  return exam === "AIAPGET" ? EXAM_NAME : exam;
+}
+
 /** UI strings in English and Hindi. Content language (Sanskrit/Hindi) is never translated by this. */
 export type Locale = "hi" | "en";
 export const LOCALES: readonly Locale[] = ["hi", "en"];
@@ -13,8 +24,8 @@ const en = {
   nav_practice: "Practice",
   nav_flashcards: "Flashcards",
   nav_dravya: "Dravya",
-  aiapget_pyq: "AIAPGET PYQ",
-  aiapget_pyq_note: "Previous-year questions from the official NTA AIAPGET Ayurveda papers, answered from NTA's final answer keys.",
+  aiapget_pyq: "P-NET (AIAPGET) PYQ",
+  aiapget_pyq_note: "Previous-year questions from the official NTA P-NET (AIAPGET) Ayurveda papers, answered from NTA's final answer keys.",
   nav_progress: "Progress",
   nav_me: "Me",
   nav_bookmarks: "Bookmarks",
@@ -305,7 +316,7 @@ const en = {
   samhita_reading: "Samhita reading",
   subject_pyq: "Previous-year papers (university)",
   exams_title: "Exams",
-  aiapget_prep: "AIAPGET preparation",
+  aiapget_prep: "P-NET (AIAPGET) preparation",
   aiapget_prep_sub: "Previous-year papers and subject-wise preparation",
   subject_notes: "Subject-wise notes",
   model_papers: "Model papers",
@@ -374,8 +385,8 @@ const hi: Record<MessageKey, string> = {
   nav_practice: "अभ्यास",
   nav_flashcards: "फ्लैशकार्ड",
   nav_dravya: "द्रव्य",
-  aiapget_pyq: "AIAPGET PYQ",
-  aiapget_pyq_note: "NTA के आधिकारिक AIAPGET आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
+  aiapget_pyq: "P-NET (AIAPGET) PYQ",
+  aiapget_pyq_note: "NTA के आधिकारिक P-NET (AIAPGET) आयुर्वेद प्रश्नपत्रों से पिछले वर्षों के प्रश्न, NTA की अंतिम उत्तर-कुंजी के अनुसार उत्तर।",
   nav_progress: "प्रगति",
   nav_me: "मैं",
   nav_bookmarks: "बुकमार्क",
@@ -666,7 +677,7 @@ const hi: Record<MessageKey, string> = {
   samhita_reading: "संहिता पाठ",
   subject_pyq: "पिछले वर्षों के प्रश्नपत्र (विश्वविद्यालय)",
   exams_title: "परीक्षा",
-  aiapget_prep: "AIAPGET तैयारी",
+  aiapget_prep: "P-NET (AIAPGET) तैयारी",
   aiapget_prep_sub: "पिछले वर्षों के प्रश्नपत्र और विषयवार तैयारी",
   subject_notes: "विषयवार नोट्स",
   model_papers: "मॉडल प्रश्नपत्र",
@@ -762,7 +773,7 @@ const SUBJECT_NAMES: Record<string, { en: string; hi: string }> = {
   "AyUG-SA2": { en: "Samhita Adhyayan-2", hi: "संहिता अध्ययन-२" },
   "AyUG-RN": { en: "Roga Nidan evam Vikriti Vijnana", hi: "रोग निदान एवं विकृति विज्ञान" },
   "AyUG-SW": { en: "Swasthavritta evam Yoga", hi: "स्वस्थवृत्त एवं योग" },
-  AIAPGET: { en: "AIAPGET PYQ (Ayurveda)", hi: "AIAPGET पिछले वर्षों के प्रश्न (आयुर्वेद)" },
+  AIAPGET: { en: "P-NET (AIAPGET) PYQ (Ayurveda)", hi: "P-NET (AIAPGET) पिछले वर्षों के प्रश्न (आयुर्वेद)" },
 };
 
 export function subjectName(subjectId: string, locale: Locale): string {

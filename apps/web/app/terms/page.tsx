@@ -43,7 +43,7 @@ export default function TermsPage() {
         </li>
         <li>
           We work to keep content correct but cannot promise it is free of errors. Check important points against your prescribed
-          textbooks and teachers. AIAPGET and university questions are reproduced for practice; the official answer keys and syllabus
+          textbooks and teachers. P-NET (AIAPGET) and university questions are reproduced for practice; the official answer keys and syllabus
           documents are the final word.
         </li>
         <li>If you spot a mistake, use <b>Report a mistake</b> on the page or the Feedback button. We review every report.</li>
