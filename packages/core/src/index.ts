@@ -8,6 +8,7 @@ export * from "./repository";
 export * from "./reader";
 export * from "./daily";
 export * from "./curriculum";
+export * from "./year";
 export * from "./flashcards";
 export * from "./dravya";
 export * from "./dashboard";
