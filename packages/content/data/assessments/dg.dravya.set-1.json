@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "content_id": "dg.dravya.set-1",
+  "kind": "assessment",
+  "title_hi": "द्रव्यगुण — द्रव्य, पाञ्चभौतिकत्व और वर्गीकरण अभ्यास सेट 1 (Paper I इकाई 2; AaptaKosha editorial)",
+  "subject_id": "AyUG-DG",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "questions": [
+    {
+      "question_id": "dg.dravya.set-1.q01",
+      "prompt_hi": "सर्वं द्रव्यं पाञ्चभौतिकम् — यह वचन किस अध्याय में है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "च. सू. २६"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "च. सू. २५"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "च. सू. १"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "च. सू. १५"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/१० में चरक कहते हैं सर्वं द्रव्यं पाञ्चभौतिकमस्मिन्नर्थे। वहीं द्रव्य को चेतन-अचेतन, उसके गुणों को शब्दादि-गुर्वादि और कर्म को वमनादि पाँच कहा गया है।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.005"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q02",
+      "prompt_hi": "द्रव्य के गुणों की दो श्रेणियाँ च. सू. २६/१० में कौन हैं?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "रसादि, विपाकादि और प्रभावादि"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "शब्दादि और गुर्वादि (द्रव तक)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उष्णादि और शीतादि"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दीपनादि और पाचनादि"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/१०: तस्य गुणाः शब्दादयो गुर्वादयश्च द्रवान्ताः। शब्दादि पाँच इन्द्रिय-गुण और गुर्वादि बीस गुण (द्रव तक) द्रव्य के गुण हैं; दीपनादि गुण नहीं, कर्म हैं।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.005"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q03",
+      "prompt_hi": "किसी द्रव्य को पार्थिव कहने का आधार क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "द्रव्य का ठोस और भारी होना"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "द्रव्य का खनिज होना"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "पृथ्वी के गुणों का बाहुल्य"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "द्रव्य का गुरु होना मात्र"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/११: द्रव्याणि गुरुखरकठिनमन्दस्थिरविशदसान्द्रस्थूलगन्धगुणबहुलानि पार्थिवानि। आधार गुणों का बाहुल्य है, ठोसपन या खनिज होना नहीं।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.006"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q04",
+      "prompt_hi": "आप्य द्रव्य का कर्म क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दाह, पाक, प्रभा, प्रकाश (अग्नि के कर्म)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "उपचय, सङ्घात, गौरव, स्थैर्य (पृथ्वी के कर्म)"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रौक्ष्य, ग्लानि, विचार, लाघव (वायु के कर्म)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उपक्लेद, स्नेह, बन्ध, विष्यन्द, मार्दव"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. सू. २६/११: आप्यानि तान्युपक्लेदस्नेहबन्धविष्यन्दमार्दवप्रह्लादकराणि। दाह-पाक आग्नेय का, उपचय-सङ्घात पार्थिव का और रौक्ष्य-लाघव वायव्य का कर्म है।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.006"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q05",
+      "prompt_hi": "वायव्य द्रव्य के गुण-समूह में कौन आते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "लघु, शीत, रूक्ष, खर, विशद, सूक्ष्म, स्पर्श"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "उष्ण, तीक्ष्ण, सूक्ष्म, लघु, रूक्ष, रूप"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "मृदु, लघु, सूक्ष्म, श्लक्ष्ण, शब्द"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "द्रव, स्निग्ध, शीत, मृदु, पिच्छिल"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/११: लघुशीतरूक्षखरविशदसूक्ष्मस्पर्शगुणबहुलानि वायव्यानि। दूसरा विकल्प आग्नेय का, तीसरा आकाशात्मक का और चौथा आप्य का समूह है।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.006"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q06",
+      "prompt_hi": "आकाशात्मक द्रव्य किन कर्मों को करते हैं?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "दाह, पाक, वर्ण"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "मार्दव, सौषिर्य, लाघव"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बन्ध, विष्यन्द, प्रह्लाद"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गौरव, स्थैर्य, सङ्घात"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/११: मृदुलघुसूक्ष्मश्लक्ष्णशब्दगुणबहुलान्याकाशात्मकानि, तानि मार्दवसौषिर्यलाघवकराणि। शेष विकल्प अग्नि, जल और पृथ्वी के कर्म हैं।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.006"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q07",
+      "prompt_hi": "च. सू. २५/३६ के अनुसार आहार द्वियोनि किस कारण है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "हित और अहित परिणाम के भेद से"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पान और भक्ष्य होने से"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्थावर और जङ्गम होने से"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "षड् रस होने से"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २५/३६: स पुनर्द्वियोनिः, स्थावरजङ्गमात्मकत्वात्। हित-अहित से द्विविध प्रभाव, पान-अशन-भक्ष्य-लेह्य से चतुर्विध उपयोग और रस से षडास्वाद होता है।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q08",
+      "prompt_hi": "चतुर्विध उपयोग में कौन सम्मिलित हैं?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "चूर्ण, क्वाथ, अवलेह, वटी"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "स्थावर, जङ्गम, चेतन, अचेतन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रस, गुण, वीर्य, विपाक"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "पान, अशन, भक्ष्य, लेह्य"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २५/३६: चतुर्विधोपयोगः, पानाशनभक्ष्यलेह्योपयोगात्। ये आहार के उपयोग-भेद हैं; चूर्ण-क्वाथ आदि कल्पना (इकाई १८) के भेद हैं।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q09",
+      "prompt_hi": "सर्वद्रव्य-औषधत्व सिद्धान्त का सही अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "युक्ति और प्रयोजन के साथ कोई द्रव्य औषध न बन सके, ऐसा नहीं"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "हर द्रव्य सदा औषध ही रहता है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल वनस्पतियाँ ही औषध होती हैं, और कुछ नहीं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "औषध केवल पाञ्चभौतिक द्रव्य होती है"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/१२ और सु. सू. ४१/५: जगत् में कोई द्रव्य ऐसा नहीं जो युक्ति और प्रयोजन के साथ औषध न बन सके। पर युक्ति के बिना कोई द्रव्य औषध नहीं होता, इसीलिए वही द्रव्य विष भी बनता है।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.007",
+        "sushruta.sutra.41.d04"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q10",
+      "prompt_hi": "सु. सू. ४६/५२६ में आहार के पाक का क्या परिणाम कहा है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "वह केवल रस और किट्ट में बँट जाता है"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "पाँचधा विपक्व होकर गुण बढ़ाता है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "वह तीन दोषों में बदल जाता है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वह ओज में परिणत होता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सु. सू. ४६/५२६: पञ्चभूतात्मके देहे ह्याहारः पाञ्चभौतिकः, विपक्वः पञ्चधा सम्यग्गुणान् स्वानभिवर्धयेत्। देह और आहार दोनों पाञ्चभौतिक हैं।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "sushruta.sutra.46.d347"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q11",
+      "prompt_hi": "स्थावर और जङ्गम का विभाजन किस आधार पर है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "रस और विपाक के आधार पर"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "वीर्य की उष्णता के आधार पर"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "गति और अगति के आधार पर"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मात्रा के आधार पर"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "स्थावर वे हैं जो चलते नहीं (वनस्पति, खनिज) और जङ्गम वे जो चलते हैं (प्राणी और उनसे प्राप्त द्रव्य)। यह योनि-भेद है, रस या वीर्य का भेद नहीं।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.dravya.set-1.q12",
+      "prompt_hi": "द्रव्य में कर्म कितने प्रकार के कहे गए हैं (च. सू. २६/१०)?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "तीन (वमन, विरेचन, बस्ति)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "चार (वमन, विरेचन, बस्ति, नस्य)"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "सात (पाँच कर्म और दो मल)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पाँच"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. सू. २६/१०: कर्म पञ्चविधमुक्तं वमनादि। वमन आदि पाँच शरीर-कर्म हैं, जिनकी विस्तृत चर्चा इकाई ९ में होती है।",
+      "refs": [
+        "note.dg.02-dravya-panchabhautika-vargikarana",
+        "charaka.sutra.26.005"
+      ],
+      "points": 1
+    }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "dg.dravya.set-1.w11",
+          "kind": "laq",
+          "prompt_hi": "पाञ्चभौतिकत्व सिद्धान्त समझाइए और पाँच भूतों के गुण तथा कर्म चरक-वचन के आधार पर लिखिए।",
+          "marks": 10,
+          "answer_points": "सर्वं द्रव्यं पाञ्चभौतिकम् (च. सू. २६/१०); चेतन-अचेतन; प्रत्येक भूत के गुण-समूह और कर्म (च. सू. २६/११); बाहुल्य का निर्णायक होना; देह और आहार दोनों की पाञ्चभौतिकता (सु. सू. ४६/५२६); उदाहरण — त्रिकटु आग्नेय, माष पार्थिव।",
+          "explanation_hi": "उत्तर में पाँचों भूतों के गुण और कर्म अलग-अलग, बाहुल्य का सिद्धान्त और एक-एक उदाहरण अपेक्षित है। केवल नाम लिखना अपूर्ण है।",
+          "refs": [
+            "note.dg.02-dravya-panchabhautika-vargikarana",
+            "charaka.sutra.26.005",
+            "charaka.sutra.26.006"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "dg.dravya.set-1.w21",
+          "kind": "saq",
+          "prompt_hi": "द्रव्य के वर्गीकरण के आधार संक्षेप में लिखिए।",
+          "marks": 5,
+          "answer_points": "योनि (स्थावर-जङ्गम), प्रभाव (हित-अहित), उपयोग (पान-अशन-भक्ष्य-लेह्य), आस्वाद (षड् रस), गुण (विंशति), कर्म, गण-वर्ग (च. सू. २५/३६)।",
+          "explanation_hi": "आधार और उनके भेद जोड़कर लिखे जाएँ, केवल सूची नहीं।",
+          "refs": [
+            "note.dg.02-dravya-panchabhautika-vargikarana",
+            "charaka.sutra.25.016"
+          ]
+        },
+        {
+          "question_id": "dg.dravya.set-1.w22",
+          "kind": "saq",
+          "prompt_hi": "आकाशात्मक द्रव्य का लक्षण और कर्म लिखिए।",
+          "marks": 5,
+          "answer_points": "मृदु, लघु, सूक्ष्म, श्लक्ष्ण और शब्द गुण का बाहुल्य; कर्म मार्दव, सौषिर्य, लाघव (च. सू. २६/११); उदाहरण — छिद्रयुक्त, शब्दवाही द्रव्य।",
+          "explanation_hi": "गुण और कर्म दोनों के साथ उदाहरण देना अपेक्षित है।",
+          "refs": [
+            "note.dg.02-dravya-panchabhautika-vargikarana",
+            "charaka.sutra.26.006"
+          ]
+        },
+        {
+          "question_id": "dg.dravya.set-1.w23",
+          "kind": "saq",
+          "prompt_hi": "सर्वद्रव्य-औषधत्व सिद्धान्त का महत्त्व लिखिए।",
+          "marks": 5,
+          "answer_points": "च. सू. २६/१२ तथा सु. सू. ४१/५; युक्ति और प्रयोजन की अनिवार्यता; अभाव-प्रतिनिधि द्रव्य और प्रतिनिधि-चयन का आधार; विष और औषध एक ही द्रव्य से।",
+          "explanation_hi": "सिद्धान्त का दोनों पक्ष (विस्तार और युक्ति) लिखना आवश्यक है।",
+          "refs": [
+            "note.dg.02-dravya-panchabhautika-vargikarana",
+            "charaka.sutra.26.007"
+          ]
+        }
+      ]
+    }
+  ]
+}

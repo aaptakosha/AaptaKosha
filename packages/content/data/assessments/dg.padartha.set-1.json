@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "content_id": "dg.padartha.set-1",
+  "kind": "assessment",
+  "title_hi": "द्रव्यगुण — द्रव्यगुण परिभाषा और सप्त पदार्थ अभ्यास सेट 1 (Paper I इकाई 1; AaptaKosha editorial)",
+  "subject_id": "AyUG-DG",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "questions": [
+    {
+      "question_id": "dg.padartha.set-1.q01",
+      "prompt_hi": "द्रव्यगुण विज्ञान के सप्त पदार्थों में कौन सम्मिलित नहीं है?",
+      "prompt_en": "Which of these is not one of the seven padarthas of Dravyaguna?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "प्रभाव"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "सामान्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "विशेष"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "समवाय"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सप्त पदार्थ हैं द्रव्य, गुण, रस, विपाक, वीर्य, प्रभाव और कर्म। सामान्य चरक के षट् पदार्थ (सामान्य, विशेष, गुण, द्रव्य, कर्म, समवाय) में आता है, सप्त पदार्थों में नहीं।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.044"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q02",
+      "prompt_hi": "च. सू. १/५१ के अनुसार द्रव्य का लक्षण क्या है?",
+      "prompt_en": "According to Charaka Su. 1/51, what defines dravya?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "जो संयोग और विभाग का कारण होता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "जिसमें गुण और कर्म आश्रित हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "जो रसना इन्द्रिय से ग्रहण होता है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "जो जठराग्नि से परिणत हो जाता है"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. १/५१: यत्राश्रिताः कर्मगुणाः ... तद्द्रव्यम्। जिसमें गुण और कर्म आश्रित रहते हैं वह द्रव्य है; संयोग-विभाग का कारण होना कर्म का लक्षण है (१/५२)।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.051",
+        "charaka.sutra.01.052"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q03",
+      "prompt_hi": "समवाय का अर्थ है —",
+      "prompt_en": "Samavaya means",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दो द्रव्यों का परस्पर संयोग"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुण का द्रव्य से अलग हो जाना"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "द्रव्य और गुण का अपृथक् भाव"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "द्रव्य का कर्म में परिणत होना"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. सू. १/५०: समवायोऽपृथग्भावः। द्रव्य और उसके गुण का जो अभिन्न, नित्य सम्बन्ध है वही समवाय है, जैसे पृथ्वी में गन्ध। मिलना-जुलना संयोग है, समवाय नहीं।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.050"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q04",
+      "prompt_hi": "गुण को \"निश्चेष्ट कारण\" किस श्लोक में कहा गया है?",
+      "prompt_en": "Which verse calls guna the motionless cause?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "च. सू. १/४४"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "च. सू. २६/१३"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "च. सू. १/१२४"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "च. सू. १/५१"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "च. सू. १/५१ की दूसरी पंक्ति: समवायी तु निश्चेष्टः कारणं गुणः। गुण द्रव्य के साथ अभिन्न है पर स्वयं क्रियारहित है; क्रिया कर्म का काम है।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.051"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q05",
+      "prompt_hi": "सामान्य और विशेष का नियम किस श्लोक में दिया है?",
+      "prompt_en": "Where is the rule of samanya and vishesha stated?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "च. सू. १/४४"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "च. सू. १/५०"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "च. सू. १/५२"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "च. सू. २६/१३"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. १/४४: सर्वदा सर्वभावानां सामान्यं वृद्धिकारणम्, ह्रासहेतुर्विशेषश्च। सामान्य से वृद्धि और विशेष से ह्रास होता है, और फल प्रवृत्ति से मिलता है।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.044"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q06",
+      "prompt_hi": "च. सू. २६/१३ में \"येन कुर्वन्ति\" किसका लक्षण है?",
+      "prompt_en": "In Charaka Su. 26/13, \"yena kurvanti\" defines which term?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "कर्म"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "वीर्य"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अधिकरण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "उपाय"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/१३: यत् कुर्वन्ति तत् कर्म, येन कुर्वन्ति तद्वीर्यम्। जिस सामर्थ्य से द्रव्य कार्य करता है वह वीर्य है, और जो वह करता है वह कर्म।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.26.008"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q07",
+      "prompt_hi": "\"यत्र कुर्वन्ति\" से किस पदार्थ का बोध होता है?",
+      "prompt_en": "\"Yatra kurvanti\" indicates which padartha?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "काल (समय)"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "फल (परिणाम)"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अधिकरण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "उपाय (विधि)"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. सू. २६/१३: यत्र कुर्वन्ति तदधिकरणम्। जहाँ कार्य होता है वह अधिकरण है; यदा कुर्वन्ति स कालः, यथा कुर्वन्ति स उपायः।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.26.008"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q08",
+      "prompt_hi": "रस का ज्ञान किस प्रकार होता है?",
+      "prompt_en": "How is rasa known?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "परिणाम से अनुमान द्वारा"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "शास्त्र-वचन से मात्र"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "जठराग्नि के बाद की अवस्था से"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रसना इन्द्रिय के सम्पर्क से"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "रस रसना इन्द्रिय के सम्पर्क (निपात) से ग्रहण होता है। परिणाम से अनुमान विपाक और वीर्य का मार्ग है, इसलिए वे \"कर्मनिष्ठ\" कहे जाते हैं।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.064"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q09",
+      "prompt_hi": "प्रभाव को \"अचिन्त्य\" क्यों कहा जाता है?",
+      "prompt_en": "Why is prabhava called achintya?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "क्योंकि वह सबसे शक्तिशाली गुण माना जाता है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "क्योंकि वह केवल वृद्धावस्था में दिखाई देता है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "क्योंकि वह प्रयोग से पहले ही जान लिया जाता है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्योंकि रसादि से उसका कारण नहीं बनता"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "प्रभाव वह विशिष्ट कर्म है जो रस, गुण, वीर्य और विपाक से सिद्ध नहीं होता, इसीलिए उसे अचिन्त्य कहते हैं। उदाहरण: गुडूची का ज्वरघ्न प्रभाव और शिलाजतु का रसायन प्रभाव।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.26.040"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q10",
+      "prompt_hi": "च. सू. १/१२४ में अविज्ञात औषध की तुलना किससे की गई है?",
+      "prompt_en": "In Charaka Su. 1/124, an unknown drug is compared to what?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "अमृत, ओषधि, रसायन और बल"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "विष, शस्त्र, अग्नि और वज्र"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "ओषधि, वीर्य और प्रभाव"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रस, गुण और विपाक"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. १/१२४: यथा विषं यथा शस्त्रं यथाग्निरशनिर्यथा, तथौषधमविज्ञातम्। अनजाना औषध विष, शस्त्र, अग्नि और वज्र के समान घातक है; जानी हुई अमृत के समान।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.124"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q11",
+      "prompt_hi": "\"औषधं ह्यनभिज्ञातं नामरूपगुणैस्त्रिभिः\" में तीन क्या हैं?",
+      "prompt_en": "What are the three in \"namarupagunaistribhih\"?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रस, गुण और वीर्य"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "द्रव्य, गुण और कर्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "नाम, रूप और गुण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वीर्य, विपाक और प्रभाव"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "च. सू. १/१२५ में नाम, रूप और गुण — ये तीन पहचान के साधन हैं। इन तीनों से अनभिज्ञ औषध, तथा जानी हुई पर दुर्युक्त औषध, दोनों अनर्थ करते हैं।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "charaka.sutra.01.125"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.padartha.set-1.q12",
+      "prompt_hi": "सु. सू. ४१/५ का सिद्धान्त क्या है?",
+      "prompt_en": "What is the principle of Sushruta Su. 41/5?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "केवल वनस्पति ही औषध होती हैं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "औषध केवल पाञ्चभौतिक द्रव्य होती है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "हर द्रव्य सदा औषध ही रहता है"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कोई द्रव्य औषध न बन सके, ऐसा नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "सु. सू. ४१/५: नानौषधीभूतं जगति किञ्चिद् द्रव्यम्। उचित युक्ति और प्रयोजन के साथ हर द्रव्य अपने वीर्य-गुण से कर्मकारी होता है; इसीलिए प्रयोग-विधि निर्णायक है।",
+      "refs": [
+        "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+        "sushruta.sutra.41.d04"
+      ],
+      "points": 1
+    }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "dg.padartha.set-1.w11",
+          "kind": "laq",
+          "prompt_hi": "द्रव्यगुण विज्ञान के सप्त पदार्थों का वर्णन कीजिए और प्रत्येक के ज्ञान का साधन बताइए।",
+          "marks": 10,
+          "answer_points": "सप्त पदार्थों की सूची (द्रव्य, गुण, रस, विपाक, वीर्य, प्रभाव, कर्म); द्रव्य का लक्षण (च. सू. १/५१); गुण निश्चेष्ट; रस का निपात-ज्ञान; विपाक और वीर्य का कर्मनिष्ठ/अनुमान; प्रभाव अचिन्त्य; कर्म फल से जाना जाता है; चरक के षट् पदार्थ से भेद।",
+          "explanation_hi": "उत्तर में सातों पदार्थ क्रम से, प्रत्येक का लक्षण और ज्ञान-साधन चाहिए। केवल सूची लिखना अपूर्ण है; द्रव्य और गुण के लक्षण चरक-वचन से देने पर ही उत्तर पूरा माना जाता है।",
+          "refs": [
+            "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+            "charaka.sutra.01.051",
+            "charaka.sutra.26.008"
+          ]
+        },
+        {
+          "question_id": "dg.padartha.set-1.w12",
+          "kind": "laq",
+          "prompt_hi": "सामान्य और विशेष सिद्धान्त को समझाइए और औषध-चयन में उसका प्रयोग उदाहरण सहित दिखाइए।",
+          "marks": 10,
+          "answer_points": "च. सू. १/४४ का अर्थ; सामान्य = समानता से वृद्धि, विशेष = विषमता से ह्रास; प्रवृत्ति की अनिवार्यता; दोष-दूष्य पर लागू करना (रूक्ष से स्निग्ध कफ, शीत से उष्ण पित्त); उदाहरण — अम्लोद्गार में मधुर-कषाय शीत द्रव्य; यही नियम Paper II के द्रव्य-चयन का आधार है।",
+          "explanation_hi": "उत्तर में नियम, उसका दोनों पक्षों पर प्रयोग और एक ठोस क्लिनिकल उदाहरण अपेक्षित है। जो उत्तर केवल श्लोक लिखता है और चयन नहीं दिखाता, वह अधूरा है।",
+          "refs": [
+            "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+            "charaka.sutra.01.044"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "dg.padartha.set-1.w21",
+          "kind": "saq",
+          "prompt_hi": "द्रव्य, गुण और कर्म के लक्षण संक्षेप में लिखिए।",
+          "marks": 5,
+          "answer_points": "द्रव्य — यत्राश्रिताः कर्मगुणाः, समवायी कारण (च. सू. १/५१); गुण — समवायी, निश्चेष्ट कारण; कर्म — संयोग-विभाग का कारण, कर्तव्य की क्रिया, नान्यदपेक्षते (१/५२)।",
+          "explanation_hi": "तीनों लक्षण चरक-वचन के आधार पर, एक-एक वाक्य में।",
+          "refs": [
+            "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+            "charaka.sutra.01.051",
+            "charaka.sutra.01.052"
+          ]
+        },
+        {
+          "question_id": "dg.padartha.set-1.w22",
+          "kind": "saq",
+          "prompt_hi": "कर्म, वीर्य, अधिकरण, काल, उपाय और फल को संक्षेप में समझाइए।",
+          "marks": 5,
+          "answer_points": "च. सू. २६/१३ के छह पद — क्या करता है, किस सामर्थ्य से, कहाँ, कब, किस प्रकार, क्या सिद्ध होता है; त्रिफला के उदाहरण से समझाना।",
+          "explanation_hi": "छहों पद एक क्रम में और एक ही द्रव्य के उदाहरण से जोड़कर लिखे जाएँ।",
+          "refs": [
+            "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+            "charaka.sutra.26.008"
+          ]
+        },
+        {
+          "question_id": "dg.padartha.set-1.w23",
+          "kind": "saq",
+          "prompt_hi": "च. सू. १/१२४–१२५ का आशय स्पष्ट कीजिए।",
+          "marks": 5,
+          "answer_points": "अविज्ञात औषध विष, शस्त्र, अग्नि, अशनि के समान; विज्ञात अमृत के समान; नाम, रूप, गुण से पहचान; दुर्युक्त औषध भी अनर्थकर; इससे औषध-सुरक्षा और फार्माकोविजिलेंस का बीज।",
+          "explanation_hi": "उत्तर में दोनों पक्ष (अज्ञान और दुर्युक्ति) और उनका व्यावहारिक अर्थ आना चाहिए।",
+          "refs": [
+            "note.dg.01-dravyaguna-paribhasha-sapta-padartha",
+            "charaka.sutra.01.124",
+            "charaka.sutra.01.125"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "content_id": "dg.guna.set-1",
+  "kind": "assessment",
+  "title_hi": "द्रव्यगुण — गुण, गुर्वादि और परादि अभ्यास सेट 1 (Paper I इकाई 3; AaptaKosha editorial)",
+  "subject_id": "AyUG-DG",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "questions": [
+    {
+      "question_id": "dg.guna.set-1.q01",
+      "prompt_hi": "च. सू. १/५१ के अनुसार गुण किस प्रकार का कारण है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "समवायी और निश्चेष्ट"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "असमवायी और सचेष्ट"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "समवायी और सचेष्ट"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "असमवायी और निश्चेष्ट"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. १/५१: समवायी तु निश्चेष्टः कारणं गुणः। गुण द्रव्य के साथ अभिन्न है पर स्वयं क्रियारहित।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.01.051"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q02",
+      "prompt_hi": "गुर्वादि गुण कितने हैं और किस श्लोक में गिनाए गए हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दस, च. सू. २६/२९"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "बीस, च. सू. २५/३६"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बीस, च. सू. २६/१३"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "पाँच, च. सू. २६/११"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २५/३६ में विंशतिगुणः कहकर गुरु से द्रव तक बीस गुण गिनाए गए हैं। दस गुण परादि सूची के हैं।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q03",
+      "prompt_hi": "गुरु का जोड़ीदार गुण कौन है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "सर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "स्थिर"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "लघु"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "द्रव"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "गुरु का विपरीत लघु है। गुरु बृंहण और भार करता है, लघु लेखन और लाघव करता है।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q04",
+      "prompt_hi": "वात के गुण-समूह में कौन नहीं है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "रूक्ष"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "शीत"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "खर"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्निग्ध"
+        }
+      ],
+      "correct_option_ids": [
+        "o4"
+      ],
+      "explanation_hi": "अ. हृ. सू. १/११: रूक्षो लघुः शीतः खरः सूक्ष्मश्चलोऽनिलः। स्निग्ध वात का गुण नहीं।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "ashtanga.hridaya.sutra.01.d10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q05",
+      "prompt_hi": "कफ के गुणों में कौन आते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "स्निग्ध, शीत, गुरु, मन्द, श्लक्ष्ण, स्थिर"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "रूक्ष, लघु, शीत, खर, सूक्ष्म"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "स्निग्ध, तीक्ष्ण, उष्ण, लघु, सर"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "लघु, रूक्ष, विशद, खर, सर"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "अ. हृ. सू. १/१२: स्निग्धः शीतो गुरुर्मन्दः श्लक्ष्णो मृत्स्नः स्थिरः कफः।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "ashtanga.hridaya.sutra.01.d10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q06",
+      "prompt_hi": "परादि गुणों की संख्या कितनी है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "आठ"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दस"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बारह"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "बीस"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/२९–३० में परादि दस गुण गिनाए गए हैं, संस्कार और अभ्यास तक।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.26.019"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q07",
+      "prompt_hi": "चिकित्सा यैरविदितैर्न यथावत् प्रवर्तते — यह किसके विषय में कहा गया है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "गुर्वादि गुणों के विषय में"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "पाँच भूतों के विषय में"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "परादि गुणों के विषय में"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "षड् रसों के विषय में"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/३५ में परादि गुणों को न जानने पर चिकित्सा ठीक से न चलने की बात कही गई है।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.26.019"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q08",
+      "prompt_hi": "संस्कार का अर्थ क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "केवल धुलाई और शुद्धि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "दो द्रव्यों का मिलना"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "मात्रा का निर्धारण"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "द्रव्य में नया गुण जोड़ने वाली प्रक्रिया"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/३४: संस्कारः करणं मतम्। शोधन, भावना, पाक आदि सभी संस्कार हैं।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.26.019"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q09",
+      "prompt_hi": "गुणा गुणाश्रया नोक्ताः — इस वचन का आशय क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "गुण द्रव्य के आश्रय में रहते हैं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "गुण केवल रस में रहते हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गुण द्रव्य से अलग किए जा सकते हैं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "गुण केवल औषध में होते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "च. सू. २६/३६: गुण सदा किसी द्रव्य के आश्रय में रहते हैं।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.26.020"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q10",
+      "prompt_hi": "उष्ण और तीक्ष्ण में क्या अंतर है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दोनों एक ही गुण के दो नाम हैं"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "उष्ण ताप का और तीक्ष्ण प्रवेश-शोधन का गुण है"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "उष्ण कर्म है और तीक्ष्ण गुण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "उष्ण केवल पित्त का और तीक्ष्ण केवल वात का गुण"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "उष्ण ताप बढ़ाता है, तीक्ष्ण सूक्ष्म-स्रोतों में प्रवेश और शोधन करता है।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q11",
+      "prompt_hi": "गुर्वादि गुण रसों में किस कारण से कहे जाते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "क्योंकि गुण रस में ही रहते हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "क्योंकि रस द्रव्य से बड़ा है"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "साहचर्य-उपचार से, वे द्रव्य के गुण"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्योंकि गुण केवल रस से जाने जाते हैं"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "भा. प्र. पूर्व ६/२१३: गुर्वादयो गुणा द्रव्ये, रसेषु व्यपदिश्यंते साहचर्योपचारतः।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "bhavaprakasha.purva.06.213"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q12",
+      "prompt_hi": "परिमाण गुण का प्रयोग किस रूप में होता है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दो द्रव्यों के संयोग में"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "द्रव्य के संस्कार में"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "द्रव्य के पृथक्त्व में"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "मात्रा के निर्धारण में"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "च. सू. २६/३४: परिमाणं पुनर्मानम्। परिमाण अर्थात् मात्रा।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.26.019"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.guna.set-1.q13",
+      "prompt_hi": "तीक्ष्ण गुण वाले द्रव्य का कार्य क्या है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "शोधन और सूक्ष्म-स्रोतों में प्रवेश"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "लेखन और शोषण"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बृंहण और पुष्टि"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "स्तम्भन और शीतलता"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "तीक्ष्ण गुण शोधन और सूक्ष्म प्रवेश करता है, जैसे त्रिवृत्त और चित्रक।",
+      "refs": [
+        "note.dg.05-guna-gurvadi-paradi",
+        "charaka.sutra.25.016"
+      ],
+      "points": 1
+    }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "dg.guna.set-1.w11",
+          "kind": "laq",
+          "prompt_hi": "गुर्वादि विंशति गुणों का वर्णन कीजिए और प्रत्येक जोड़ी के कर्म तथा उदाहरण दीजिए।",
+          "marks": 10,
+          "answer_points": "च. सू. २५/३६ की सूची; दस जोड़े — गुरु-लघु, शीत-उष्ण, स्निग्ध-रूक्ष, मन्द-तीक्ष्ण, स्थिर-सर, मृदु-कठिन, विशद-पिच्छिल, श्लक्ष्ण-खर, सूक्ष्म-स्थूल, सान्द्र-द्रव; प्रत्येक का कर्म और द्रव्य-उदाहरण; गुणा गुणाश्रया नोक्ताः का सिद्धान्त।",
+          "explanation_hi": "उत्तर में सूची, जोड़े, कर्म और उदाहरण चारों अपेक्षित हैं। केवल नाम गिनाना अपूर्ण है।",
+          "refs": [
+            "note.dg.05-guna-gurvadi-paradi",
+            "charaka.sutra.25.016",
+            "charaka.sutra.26.020"
+          ]
+        },
+        {
+          "question_id": "dg.guna.set-1.w12",
+          "kind": "laq",
+          "prompt_hi": "परादि दस गुणों का वर्णन कीजिए और चिकित्सा में उनका स्थान स्पष्ट कीजिए।",
+          "marks": 10,
+          "answer_points": "च. सू. २६/२९–३५; परत्व-अपरत्व, युक्ति, सङ्ख्या, संयोग, विभाग, पृथक्त्व, परिमाण, संस्कार, अभ्यास; प्रत्येक का लक्षण; मात्रा, संस्कार, संयोग और अभ्यास के व्यावहारिक अर्थ; चिकित्सा यैरविदितैर्न यथावत् प्रवर्तते।",
+          "explanation_hi": "दसों गुण, उनके लक्षण और चिकित्सा में उपयोग तीनों चाहिए।",
+          "refs": [
+            "note.dg.05-guna-gurvadi-paradi",
+            "charaka.sutra.26.019"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "dg.guna.set-1.w21",
+          "kind": "saq",
+          "prompt_hi": "गुण का लक्षण लिखिए और समझाइए कि गुण कर्म से कैसे भिन्न है।",
+          "marks": 5,
+          "answer_points": "च. सू. १/५१ — समवायी, निश्चेष्ट कारण; कर्म संयोग-विभाग का कारण और कर्तव्य की क्रिया (१/५२); उदाहरण उष्ण (गुण) और दीपन (कर्म)।",
+          "explanation_hi": "लक्षण और भेद दोनों एक-एक वाक्य में, उदाहरण के साथ।",
+          "refs": [
+            "note.dg.05-guna-gurvadi-paradi",
+            "charaka.sutra.01.051"
+          ]
+        },
+        {
+          "question_id": "dg.guna.set-1.w22",
+          "kind": "saq",
+          "prompt_hi": "त्रिदोषों के गुण संक्षेप में लिखिए।",
+          "marks": 5,
+          "answer_points": "वात — रूक्ष लघु शीत खर सूक्ष्म चल; पित्त — स्निग्ध तीक्ष्ण उष्ण लघु विस्र सर द्रव; कफ — स्निग्ध शीत गुरु मन्द श्लक्ष्ण मृत्स्न स्थिर (अ. हृ. सू. १/११–१२)।",
+          "explanation_hi": "तीनों दोषों के गुण अलग-अलग और क्रम में लिखें।",
+          "refs": [
+            "note.dg.05-guna-gurvadi-paradi",
+            "ashtanga.hridaya.sutra.01.d10"
+          ]
+        },
+        {
+          "question_id": "dg.guna.set-1.w23",
+          "kind": "saq",
+          "prompt_hi": "गुर्वादि और परादि गुणों में मूल भेद क्या है?",
+          "marks": 5,
+          "answer_points": "गुर्वादि (२०) द्रव्य के स्वरूप का वर्णन; परादि (१०) प्रयोग की परिस्थितियाँ — संख्या, संयोग, परिमाण, संस्कार, अभ्यास; दोनों को जोड़कर तीस नहीं किया जाता; रसों में गुर्वादि साहचर्य-उपचार से।",
+          "explanation_hi": "भेद, संख्या और उपयोग तीनों स्पष्ट हों।",
+          "refs": [
+            "note.dg.05-guna-gurvadi-paradi",
+            "charaka.sutra.26.019",
+            "bhavaprakasha.purva.06.213"
+          ]
+        }
+      ]
+    }
+  ]
+}

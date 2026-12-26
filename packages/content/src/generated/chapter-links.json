@@ -151,9 +151,10 @@
  },
  "ashtanga.hridaya.sutra.01": {
   "verses": 33,
-  "mcq": 20,
+  "mcq": 22,
   "sets": [
-   "ashtanga.hridaya.sutra.01.revision"
+   "ashtanga.hridaya.sutra.01.revision",
+   "dg.guna.set-1"
   ]
  },
  "ashtanga.hridaya.sutra.02": {
@@ -510,7 +511,11 @@
   "verses": 206
  },
  "bhavaprakasha.purva.06": {
-  "verses": 259
+  "verses": 259,
+  "mcq": 1,
+  "sets": [
+   "dg.guna.set-1"
+  ]
  },
  "charaka.chikitsa.01": {
   "verses": 21
@@ -896,10 +901,13 @@
  "charaka.sutra.01": {
   "verses": 141,
   "review_pending": 104,
-  "mcq": 34,
+  "mcq": 44,
   "sets": [
    "charaka.sutra.01.ncism-revision",
-   "dg.fundamentals.set-1"
+   "dg.fundamentals.set-1",
+   "dg.padartha.set-1",
+   "dg.guna.set-1",
+   "dg.karma.set-1"
   ]
  },
  "charaka.sutra.02": {
@@ -1086,18 +1094,23 @@
  },
  "charaka.sutra.25": {
   "verses": 28,
-  "mcq": 11,
+  "mcq": 18,
   "sets": [
    "sa2.charaka-sutra.set-2",
-   "sa2.su25-yajjahpurushiya-adhyaya.set-1"
+   "sa2.su25-yajjahpurushiya-adhyaya.set-1",
+   "dg.dravya.set-1",
+   "dg.guna.set-1"
   ]
  },
  "charaka.sutra.26": {
   "verses": 53,
-  "mcq": 11,
+  "mcq": 27,
   "sets": [
    "sa2.charaka-sutra.set-2",
-   "sa2.su26-atreyabhadrakapyiya-adhyaya.set-1"
+   "sa2.su26-atreyabhadrakapyiya-adhyaya.set-1",
+   "dg.padartha.set-1",
+   "dg.dravya.set-1",
+   "dg.guna.set-1"
   ]
  },
  "charaka.sutra.27": {
@@ -1703,9 +1716,10 @@
  },
  "sarangadhara.purva.04": {
   "verses": 35,
-  "mcq": 2,
+  "mcq": 14,
   "sets": [
-   "dg.fundamentals.set-2"
+   "dg.fundamentals.set-2",
+   "dg.karma.set-1"
   ],
   "cards": 2,
   "decks": [
@@ -2171,10 +2185,19 @@
   "verses": 14
  },
  "sushruta.sutra.41": {
-  "verses": 9
+  "verses": 9,
+  "mcq": 2,
+  "sets": [
+   "dg.padartha.set-1",
+   "dg.dravya.set-1"
+  ]
  },
  "sushruta.sutra.42": {
-  "verses": 14
+  "verses": 14,
+  "mcq": 10,
+  "sets": [
+   "dg.rasa.set-1"
+  ]
  },
  "sushruta.sutra.43": {
   "verses": 12
@@ -2186,7 +2209,11 @@
   "verses": 183
  },
  "sushruta.sutra.46": {
-  "verses": 354
+  "verses": 354,
+  "mcq": 1,
+  "sets": [
+   "dg.dravya.set-1"
+  ]
  },
  "sushruta.uttara.01": {
   "verses": 27

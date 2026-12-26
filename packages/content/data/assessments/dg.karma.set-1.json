@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "content_id": "dg.karma.set-1",
+ "kind": "assessment",
+ "title_hi": "द्रव्यगुण — कर्म, दीपन-पाचन और शोधन अभ्यास सेट 1 (Paper I इकाई 9; AaptaKosha editorial)",
+ "subject_id": "AyUG-DG",
+ "mode": "chapter_revision",
+ "status": "published",
+ "curriculum_refs": [
+  "AyUG-DG"
+ ],
+ "questions": [
+  {
+   "question_id": "dg.karma.set-1.q01",
+   "prompt_hi": "चरक के अनुसार कर्म किसे कहते हैं?",
+   "options": [
+    {
+     "option_id": "o2",
+     "text_hi": "संयोग और विभाग करने वाली क्रिया"
+    },
+    {
+     "option_id": "o1",
+     "text_hi": "द्रव्य के रूप, रस, गुण और विपाक"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "द्रव्य का रस"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "द्रव्य का विपाक"
+    }
+   ],
+   "correct_option_ids": [
+    "o2"
+   ],
+   "explanation_hi": "च. सू. १/५२ में कर्म वह क्रिया है जो संयोग और विभाग करती है और जिसे समझाने के लिए अन्य किसी पदार्थ की आवश्यकता नहीं होती।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "charaka.sutra.01"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q02",
+   "prompt_hi": "दीपन और पाचन में मूल भेद क्या है?",
+   "options": [
+    {
+     "option_id": "o2",
+     "text_hi": "दीपन ठंडा है, पाचन गर्म"
+    },
+    {
+     "option_id": "o1",
+     "text_hi": "दीपन अग्नि बढ़ाता है, पाचन नहीं"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "दीपन अम्ल है, पाचन कटु"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "दीपन मल निकालता है, पाचन नहीं निकालता"
+    }
+   ],
+   "correct_option_ids": [
+    "o1"
+   ],
+   "explanation_hi": "शा. पू. ४/१: जो आम पचाकर अग्नि भी बनाता है वह दीपन (मिशि), जो आम पचाकर अग्नि नहीं बनाता वह पाचन।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q03",
+   "prompt_hi": "चित्रक को किस नाम से जाना जाता है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "केवल दीपन"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "केवल पाचन"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "दीपन-पाचन"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "केवल ग्राही"
+    }
+   ],
+   "correct_option_ids": [
+    "o3"
+   ],
+   "explanation_hi": "चित्रक दोनों कार्य करता है, इसलिए उसे दीपन-पाचन कहा जाता है।",
+   "refs": [
+    "note.dg.09-karma-dipanadi"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q04",
+   "prompt_hi": "अनुलोमन और स्रंसन का भेद किस पर टिका है?",
+   "options": [
+    {
+     "option_id": "o2",
+     "text_hi": "दवा कड़वी है या नहीं"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "दवा ऊपर जाती है या नीचे जाती है"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "दवा गर्म है या ठंडी"
+    },
+    {
+     "option_id": "o1",
+     "text_hi": "मल का पाक होता है या नहीं"
+    }
+   ],
+   "correct_option_ids": [
+    "o1"
+   ],
+   "explanation_hi": "अनुलोमन मल का पाक करके बन्ध तोड़कर नीचे ले जाता है (हरीतकी); स्रंसन बिना पकाए नीचे ले जाता है (आरग्वध)।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q05",
+   "prompt_hi": "कटुकी किस कर्म का उदाहरण है?",
+   "options": [
+    {
+     "option_id": "o2",
+     "text_hi": "भेदन"
+    },
+    {
+     "option_id": "o1",
+     "text_hi": "रेचन"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "स्रंसन"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "लेखन"
+    }
+   ],
+   "correct_option_ids": [
+    "o2"
+   ],
+   "explanation_hi": "भेदन कठिन, पिण्डित मल को तोड़कर निकालता है; शा. पू. ४ में इसका उदाहरण कटुकी है।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q06",
+   "prompt_hi": "त्रिवृत् किस कर्म का उदाहरण है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "वमन"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "रेचन"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "भेदन"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "अनुलोमन"
+    }
+   ],
+   "correct_option_ids": [
+    "o3"
+   ],
+   "explanation_hi": "रेचन मल को द्रव करके निकालता है; त्रिवृत् इसका उदाहरण है।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q07",
+   "prompt_hi": "शमन की परिभाषा में क्या सम्मिलित है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "दोषों को शरीर से बाहर पूरी तरह निकालना"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "केवल वमन कराना"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "विषम दोषों को सम करना, बिना निकाले"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "केवल मल भेदन"
+    }
+   ],
+   "correct_option_ids": [
+    "o2"
+   ],
+   "explanation_hi": "शा. पू. ४/३: जो विषम दोषों को सम कर देता है वह शमन है, जैसे अमृता (गुडूची); यह दोष निकालता नहीं, संतुलित करता है।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q08",
+   "prompt_hi": "निम्न में से कौन ऊर्ध्व मार्ग से दोष निकालता है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "रेचन"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "भेदन"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "लेखन"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "वमन"
+    }
+   ],
+   "correct_option_ids": [
+    "o2"
+   ],
+   "explanation_hi": "वमन अपक्व पित्त और श्लेष्मा को बलपूर्वक ऊपर की ओर निकालता है; उदाहरण मदनफल।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q09",
+   "prompt_hi": "छेदन और लेखन में अंतर क्या है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "छेदन उखाड़ता है, लेखन सुखाता है"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "छेदन सुखाता है, लेखन उखाड़ता है"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "दोनों एक ही हैं"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "छेदन केवल वमन है"
+    }
+   ],
+   "correct_option_ids": [
+    "o1"
+   ],
+   "explanation_hi": "छेदन चिपके दोष को बलपूर्वक उखाड़ता है (क्षार, मरिच); लेखन खुरचकर सुखाता है (मधु, वचा)।",
+   "refs": [
+    "note.dg.09-karma-dipanadi",
+    "sarangadhara.purva.04"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q10",
+   "prompt_hi": "वाजीकरण और शुक्रल में मुख्य भेद क्या है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "वाजीकरण शुक्र-धातु बढ़ाता है, शुक्रल क्रिया सुधारता है"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "वाजीकरण क्रिया पर काम करता है, शुक्रल शुक्र-धातु पर"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "दोनों समान हैं"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "वाजीकरण रसायन का ही भाग है"
+    }
+   ],
+   "correct_option_ids": [
+    "o2"
+   ],
+   "explanation_hi": "वाजीकरण क्रियात्मक कार्य सुधारता है (नागबला, कपिकच्छु); शुक्रल शुक्र-धातु बढ़ाता है (अश्वगन्धा, मुसली, शतावरी)।",
+   "refs": [
+    "note.dg.09-karma-dipanadi"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q11",
+   "prompt_hi": "पञ्चकर्म का विरेचन किस द्रव्य-कर्म पर टिका है?",
+   "options": [
+    {
+     "option_id": "o1",
+     "text_hi": "वमन"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "लेखन"
+    },
+    {
+     "option_id": "o2",
+     "text_hi": "रेचन"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "स्तम्भन"
+    }
+   ],
+   "correct_option_ids": [
+    "o2"
+   ],
+   "explanation_hi": "विरेचन मुख्यतः रेचन कर्म पर टिका है; हल्के रूपों में भेदन और स्रंसन का भी सहारा लिया जाता है।",
+   "refs": [
+    "note.dg.09-karma-dipanadi"
+   ],
+   "points": 1
+  },
+  {
+   "question_id": "dg.karma.set-1.q12",
+   "prompt_hi": "मेध्य कर्म का मुख्य प्रभाव क्या है?",
+   "options": [
+    {
+     "option_id": "o2",
+     "text_hi": "शुक्र-धातु बढ़ाना और क्रिया सुधारना"
+    },
+    {
+     "option_id": "o3",
+     "text_hi": "मल भेदन"
+    },
+    {
+     "option_id": "o4",
+     "text_hi": "अग्नि दीपन"
+    },
+    {
+     "option_id": "o1",
+     "text_hi": "धी और स्मृति सुधारना"
+    }
+   ],
+   "correct_option_ids": [
+    "o1"
+   ],
+   "explanation_hi": "मेध्य धी, स्मृति और मन को सुधारता है; हरीतकी, ब्राह्मी, शङ्खपुष्पी आदि इसके उदाहरण हैं।",
+   "refs": [
+    "note.dg.09-karma-dipanadi"
+   ],
+   "points": 1
+  }
+ ],
+ "written": [
+  {
+   "heading": "दीर्घ उत्तरीय प्रश्न",
+   "questions": [
+    {
+     "question_id": "dg.karma.set-1.w11",
+     "kind": "laq",
+     "prompt_hi": "दीपन और पाचन की परिभाषा लिखिए और उदाहरण सहित भेद स्पष्ट कीजिए।",
+     "marks": 5,
+     "answer_points": "दीपन: आम पचाता है और अग्नि भी बनाता है — मिशि; पाचन: आम पचाता है पर अग्नि नहीं बनाता; चित्रक दोनों करता है, इसलिए दीपन-पाचन; भेद बल का नहीं, कार्य का है; क्लिनिकल: आम के साथ पाचन पहले, फिर दीपन",
+     "explanation_hi": "शा. पू. ४/१ पर आधारित उत्तर।",
+     "refs": [
+      "note.dg.09-karma-dipanadi"
+     ]
+    },
+    {
+     "question_id": "dg.karma.set-1.w12",
+     "kind": "laq",
+     "prompt_hi": "अनुलोमन, स्रंसन, भेदन और रेचन को परिभाषा और उदाहरण सहित समझाइए।",
+     "marks": 5,
+     "answer_points": "अनुलोमन: पाक करके बन्ध तोड़कर नीचे — हरीतकी; स्रंसन: बिना पकाए नीचे — आरग्वध; भेदन: कठिन पिण्ड तोड़कर निकालना — कटुकी; रेचन: मल द्रव करके निकालना — त्रिवृत्; सभी अधोमुख, बल क्रम में बढ़ते हैं",
+     "explanation_hi": "शा. पू. ४/४–७।",
+     "refs": [
+      "note.dg.09-karma-dipanadi"
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "लघु उत्तरीय प्रश्न",
+   "questions": [
+    {
+     "question_id": "dg.karma.set-1.w21",
+     "kind": "saq",
+     "prompt_hi": "शमन और शोधन का मूल अंतर एक वाक्य में लिखिए।",
+     "marks": 2,
+     "answer_points": "शमन दोष को शरीर में ही संतुलित करता है; शोधन दोष को बाहर निकालता है",
+     "explanation_hi": "शा. पू. ४/३ तथा शोधन के कर्म।",
+     "refs": [
+      "note.dg.09-karma-dipanadi"
+     ]
+    },
+    {
+     "question_id": "dg.karma.set-1.w22",
+     "kind": "saq",
+     "prompt_hi": "छेदन और लेखन के दो-दो उदाहरण दीजिए।",
+     "marks": 2,
+     "answer_points": "छेदन: क्षार, मरिच; लेखन: मधु, वचा",
+     "explanation_hi": "शा. पू. ४/१०–११।",
+     "refs": [
+      "note.dg.09-karma-dipanadi"
+     ]
+    },
+    {
+     "question_id": "dg.karma.set-1.w23",
+     "kind": "saq",
+     "prompt_hi": "पञ्चकर्म के पाँच शरीर-कर्म लिखिए।",
+     "marks": 2,
+     "answer_points": "वमन; विरेचन; आस्थापन (निरूह); अनुवासन; नस्य",
+     "explanation_hi": "पञ्चकर्म की सूची; प्रत्येक द्रव्य-कर्म पर टिका है।",
+     "refs": [
+      "note.dg.09-karma-dipanadi"
+     ]
+    }
+   ]
+  }
+ ]
+}

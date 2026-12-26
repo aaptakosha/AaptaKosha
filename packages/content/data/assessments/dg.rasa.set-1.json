@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "content_id": "dg.rasa.set-1",
+  "kind": "assessment",
+  "title_hi": "द्रव्यगुण — रस, उत्पत्ति और षड् रस अभ्यास सेट 1 (Paper I इकाई 4; AaptaKosha editorial)",
+  "subject_id": "AyUG-DG",
+  "mode": "chapter_revision",
+  "status": "published",
+  "curriculum_refs": [
+    "AyUG-DG"
+  ],
+  "questions": [
+    {
+      "question_id": "dg.rasa.set-1.q01",
+      "prompt_hi": "सु. सू. ४२/३ के अनुसार रस किस भूत का गुण है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "जल"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "पृथ्वी"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "अग्नि"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वायु"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "सु. सू. ४२/३: आकाश, वायु, अग्नि, जल और पृथ्वी में शब्द, स्पर्श, रूप, रस और गन्ध एक-एक बढ़ते हैं, इसलिए रस जल का गुण है।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d02"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q02",
+      "prompt_hi": "मधुर रस का लक्षण क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "जिह्वाग्र बाधा और उद्वेग"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "तर्पण, मुखोपलेप और कफवृद्धि"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "गलचोष, मुखवैशद्य और हर्ष"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वक्त्रशोष और जिह्वास्तम्भ"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "सु. सू. ४२/९: यः परितोषम् उत्पादयति प्रह्लादयति तर्पयति जीवयति मुखोपलेपं जनयति श्लेष्माणं चाभिवर्धयति स मधुरः।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d09"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q03",
+      "prompt_hi": "कटु रस के लक्षण में कौन आते हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दन्तहर्ष, मुखास्राव और श्रद्धा"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "भक्तरुचि, कफप्रसेक और मार्दव"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "जिह्वाग्रबाधा, उद्वेग, नासिकास्राव"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "वक्त्रशोष, जिह्वास्तम्भ, हृदयपीडा"
+        }
+      ],
+      "correct_option_ids": [
+        "o3"
+      ],
+      "explanation_hi": "सु. सू. ४२/९: यो जिह्वाग्रं बाधते उद्वेगं जनयति शिरो गृह्णीते नासिकां स्रावयति स कटुकः।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d09"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q04",
+      "prompt_hi": "कौन से रस पित्तघ्न हैं?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "मधुर, अम्ल और लवण रस"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "कटु, तिक्त, कषाय"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "कटु, अम्ल, लवण"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "मधुर, तिक्त, कषाय"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सु. सू. ४२/४: मधुरतिक्तकषायाः पित्तघ्नाः। मधुर-अम्ल-लवण वातघ्न और कटु-तिक्त-कषाय कफघ्न हैं।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d04"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q05",
+      "prompt_hi": "लवण रस किस दोष को बढ़ाता है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "कफ और पित्त"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "केवल वात दोष"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "केवल पित्त दोष"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "केवल कफ दोष"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "लवण स्निग्ध, उष्ण और गुरु है; सु. सू. ४२/६ के अनुसार वह अपनी योनि बढ़ाता है। लवण वातघ्न है, पर कफ और पित्त बढ़ाता है।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d06"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q06",
+      "prompt_hi": "षड् रसों के कुल कितने संयोग बताए गए हैं?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "छियासठ"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "तिरसठ"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बासठ"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "पचास"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "सु. सू. ४२/१२: संयोगास् त्रिषष्टिर् भवन्ति, १५ द्विक, २० त्रिक, १५ चतुष्क, ६ पञ्चक, ६ अकेले और १ षट्क।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d12"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q07",
+      "prompt_hi": "तिक्त रस का कर्म क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "संग्राहक और स्तम्भन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बृंहण और रसायन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "दीपन, शोधन, कण्डू-ज्वर-पित्तशामक"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्लेदन और मार्दव"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "तिक्त रूक्ष, शीत और लघु है; वह दीपन और शोधन करता है तथा कण्डू, ज्वर और पित्त को शांत करता है।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q08",
+      "prompt_hi": "मधुर रस के अतियोग से कौन विकार होते हैं?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "भ्रम, मद, दाह और कम्प"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "हृत्पीडा, उदराध्मान और वाक्यग्रह"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "दन्तहर्ष, नयनसंमीलन और शैथिल्य"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "कास, श्वास, अलसक, कृमि, गलगण्ड"
+        }
+      ],
+      "correct_option_ids": [
+        "o1"
+      ],
+      "explanation_hi": "सु. सू. ४२/१०: मधुर के अतियोग से कास, श्वास, अलसक, वमथु, कृमि, गलगण्ड, अर्बुद और श्लीपद आदि होते हैं।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d10"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q09",
+      "prompt_hi": "जग्धाः षड् अधिगच्छन्ति बलिनो वश्यतां रसाः का आशय क्या है?",
+      "options": [
+        {
+          "option_id": "o2",
+          "text_hi": "बलवान होकर रस वश में आ जाते हैं"
+        },
+        {
+          "option_id": "o1",
+          "text_hi": "रस सदा हानिकारक होते हैं"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "रस केवल औषध में होते हैं"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "रस का दोष से कोई सम्बन्ध नहीं"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "सु. सू. ४२/१३: सेवन किए गए रस बलवान होकर वश में आ जाते हैं, जैसे कुपित दोष बलवान के वश में आते हैं। इससे मात्रा और संयोजन का महत्त्व सिद्ध होता है।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d13"
+      ],
+      "points": 1
+    },
+    {
+      "question_id": "dg.rasa.set-1.q10",
+      "prompt_hi": "कषाय रस का मुख्य कर्म क्या है?",
+      "options": [
+        {
+          "option_id": "o1",
+          "text_hi": "दीपन, पाचन और शोधन"
+        },
+        {
+          "option_id": "o2",
+          "text_hi": "संग्राहक, रोपण और स्तम्भन"
+        },
+        {
+          "option_id": "o3",
+          "text_hi": "बृंहण, तर्पण और रसायन"
+        },
+        {
+          "option_id": "o4",
+          "text_hi": "क्लेदन, स्नेहन और विष्यन्द"
+        }
+      ],
+      "correct_option_ids": [
+        "o2"
+      ],
+      "explanation_hi": "कषाय रूक्ष, शीत और गुरु है; वह संग्राहक, रोपण, स्तम्भन, लेखन और शोषण करता है।",
+      "refs": [
+        "note.dg.03-rasa-utpatti-shad-rasa",
+        "sushruta.sutra.42.d10"
+      ],
+      "points": 1
+    }
+  ],
+  "written": [
+    {
+      "heading": "Long answer",
+      "questions": [
+        {
+          "question_id": "dg.rasa.set-1.w11",
+          "kind": "laq",
+          "prompt_hi": "षड् रसों का लक्षण, गुण, कर्म और दोषों पर प्रभाव सुश्रुत के आधार पर लिखिए।",
+          "marks": 10,
+          "answer_points": "रस की आप्यता (सु. सू. ४२/३); छहों का लक्षण (४२/९); गुण और कर्म (४२/१०); दोषघ्नता (४२/४) और स्वयोनिवर्धन (४२/६); अतियोग के विकार; रस-संयोग की संख्या (४२/१२)।",
+          "explanation_hi": "लक्षण, गुण, कर्म और दोष-प्रभाव चारों अंग अपेक्षित हैं।",
+          "refs": [
+            "note.dg.03-rasa-utpatti-shad-rasa",
+            "sushruta.sutra.42.d09",
+            "sushruta.sutra.42.d04"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Short answer (short notes)",
+      "questions": [
+        {
+          "question_id": "dg.rasa.set-1.w21",
+          "kind": "saq",
+          "prompt_hi": "रस को आप्य क्यों कहते हैं? संक्षेप में समझाइए।",
+          "marks": 5,
+          "answer_points": "पञ्चभूतों में शब्द, स्पर्श, रूप, रस, गन्ध का एकोत्तर परिवृद्ध क्रम; रस चौथा गुण है, जल का; इसलिए आप्य (सु. सू. ४२/३)।",
+          "explanation_hi": "क्रम और निष्कर्ष दोनों चाहिए।",
+          "refs": [
+            "note.dg.03-rasa-utpatti-shad-rasa",
+            "sushruta.sutra.42.d02"
+          ]
+        },
+        {
+          "question_id": "dg.rasa.set-1.w22",
+          "kind": "saq",
+          "prompt_hi": "षड् रसों के दोषघ्न सम्बन्ध लिखिए।",
+          "marks": 5,
+          "answer_points": "मधुर-अम्ल-लवण वातघ्न; मधुर-तिक्त-कषाय पित्तघ्न; कटु-तिक्त-कषाय कफघ्न; प्रत्येक रस अपनी योनि बढ़ाता है (सु. सू. ४२/४, ६)।",
+          "explanation_hi": "तीनों समूह और स्वयोनिवर्धन दोनों लिखें।",
+          "refs": [
+            "note.dg.03-rasa-utpatti-shad-rasa",
+            "sushruta.sutra.42.d04",
+            "sushruta.sutra.42.d06"
+          ]
+        },
+        {
+          "question_id": "dg.rasa.set-1.w23",
+          "kind": "saq",
+          "prompt_hi": "रस-संयोग की संख्या और उसका महत्त्व लिखिए।",
+          "marks": 5,
+          "answer_points": "तिरसठ संयोग — १५ द्विक, २० त्रिक, १५ चतुष्क, ६ पञ्चक, ६ अकेले, १ षट्क (सु. सू. ४२/१२); संयुक्त योग की भिन्नता सिद्ध होती है।",
+          "explanation_hi": "संख्याओं के साथ महत्त्व भी लिखें।",
+          "refs": [
+            "note.dg.03-rasa-utpatti-shad-rasa",
+            "sushruta.sutra.42.d12"
+          ]
+        }
+      ]
+    }
+  ]
+}
