@@ -112,6 +112,8 @@ async function asAnonPlain(sql) {
   await as(A, `insert into public.user_prefs (key, value) values ('reader', '{"layer":"tika"}')`);
   assert.equal((await as(B, "select count(*)::int as n from public.user_prefs")).rows[0].n, 0, "user_prefs: another user cannot read them");
   await rejects(() => as(B, `insert into public.user_prefs (user_id, key, value) values ('${A}', 'locale', '"hi"')`), "user_prefs for another user");
+  await as(A, `insert into public.user_prefs (key, value) values ('year', '2') on conflict (user_id, key) do update set value = excluded.value`);
+  assert.equal((await as(A, "select value from public.user_prefs where key = 'year'")).rows[0].value, 2, "the chosen professional year is stored on the account");
   await rejects(() => as(A, `insert into public.user_prefs (key, value) values ('something', '1')`), "unknown pref key");
   await rejects(() => asAnonPlain("select * from public.user_prefs"), "anonymous user_prefs read");
 }
