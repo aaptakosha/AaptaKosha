@@ -54,7 +54,9 @@ Sutra Sthana (topics 1-18) complete. Nidana Sthana begins at topic 19 (Cha.Ni.01
 | 23 | y2-sa2-23 | Cha.Ni.05 | note.sa2.ni05-kushtha-nidana | done — 14.2k words, 9 shlokas, set rebuilt, figure |
 | 24 | y2-sa2-24 | Cha.Ni.06 | note.sa2.ni06-shosha-nidana | done — 16.4k words, 11 shlokas, set rebuilt, figure |
 | 25 | y2-sa2-25 | Cha.Ni.07 | note.sa2.ni07-unmada-nidana | done — 16.6k words, 14 shlokas, set rebuilt, figure |
-| 26 | y2-sa2-26 | Cha.Ni.08 | note.sa2.ni08-apasmara-nidana | pending |
+| 26 | y2-sa2-26 | Cha.Ni.08 | note.sa2.ni08-apasmara-nidana | done — 13.0k words, 16 shlokas, set rebuilt, figure |
+
+Nidana Sthana (topics 19-26) complete. Vimana Sthana begins at topic 27 (Cha.Vi.01), which needs a new per-topic set.
 | 27–34 | y2-sa2-27…34 | Cha.Vi.01–08 | see curriculum file | pending (27 needs a new set) |
 | 35–42 | y2-sa2-35…42 | Cha.Sha.01–08 | see curriculum file | pending (35 needs a new set) |
 | 43–54 | y2-sa2-43…54 | Cha.In.1–12 | see curriculum file | pending (43 needs a new set) |
