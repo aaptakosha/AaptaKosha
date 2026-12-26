@@ -52,6 +52,7 @@ const SAMHITA_ACCENT: Record<string, PaletteKey> = {
   bhavaprakasha: "haridra",
   "tarka-sangraha": "sona",
   "rasaratna-samucchaya": "masi",
+  ashtangasangraha: "sona",
 };
 export function samhitaAccent(textId: string | undefined) {
   return palette[(textId && SAMHITA_ACCENT[textId]) || "neem"];
@@ -67,8 +68,8 @@ export const SAMHITA_SHORT: Record<string, { hi: string; en: string }> = {
   bhavaprakasha: { hi: "भा.प्र.", en: "BP" },
   "tarka-sangraha": { hi: "त.", en: "TS" },
   "rasaratna-samucchaya": { hi: "र.र.", en: "RRS" },
+  ashtangasangraha: { hi: "अ.सं.", en: "AS" },
   // Classics with an introduction but no chapters yet: their one-line "coming" rows still carry a code.
-  "ashtanga-sangraha": { hi: "अ.सं.", en: "AS" },
   bhela: { hi: "भे.", en: "Bh." },
   kashyapa: { hi: "का.", en: "Ka." },
   yogaratnakara: { hi: "यो.र.", en: "YR" },

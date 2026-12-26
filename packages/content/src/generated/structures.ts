@@ -3,6 +3,7 @@
 /* eslint-disable */
 import type { SamhitaStructure } from "@aaptakosha/core";
 import s_ashtangaHridaya from "../../structure/ashtanga-hridaya.json";
+import s_ashtangasangraha from "../../structure/ashtangasangraha.json";
 import s_bhavaprakasha from "../../structure/bhavaprakasha.json";
 import s_charaka from "../../structure/charaka.json";
 import s_madhavaNidana from "../../structure/madhava-nidana.json";
@@ -11,7 +12,7 @@ import s_sarangadhara from "../../structure/sarangadhara.json";
 import s_sushruta from "../../structure/sushruta.json";
 import s_tarkaSangraha from "../../structure/tarka-sangraha.json";
 
-const ALL = [s_ashtangaHridaya, s_bhavaprakasha, s_charaka, s_madhavaNidana, s_rasaratnaSamucchaya, s_sarangadhara, s_sushruta, s_tarkaSangraha] as unknown as SamhitaStructure[];
+const ALL = [s_ashtangaHridaya, s_ashtangasangraha, s_bhavaprakasha, s_charaka, s_madhavaNidana, s_rasaratnaSamucchaya, s_sarangadhara, s_sushruta, s_tarkaSangraha] as unknown as SamhitaStructure[];
 
 /** Every structure file in structure/, in display order. */
 export const SAMHITA_STRUCTURES: SamhitaStructure[] = ALL.slice().sort((a, b) => a.order - b.order);

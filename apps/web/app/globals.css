@@ -59,6 +59,7 @@
 .accent-bhavaprakasha { --accent: var(--haridra); --accent-ink: var(--haridra-text); --accent-soft: var(--haridra-soft); }
 .accent-tarka-sangraha { --accent: var(--sona); --accent-ink: var(--haridra-text); --accent-soft: #f4ecd9; }
 .accent-rasaratna-samucchaya { --accent: var(--masi); --accent-ink: var(--masi); --accent-soft: var(--patra-deep); }
+.accent-ashtangasangraha { --accent: var(--sona); --accent-ink: var(--haridra-text); --accent-soft: #f4ecd9; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 12px); }
