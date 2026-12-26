@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { deckCards, dravyaCards } from "@aaptakosha/core";
 import { DashboardView } from "@/components/dashboard";
 import { ExamSummaryCard } from "@/components/exam-countdown";
+import { WeeklySummaryCard } from "@/components/weekly-summary";
 import { T } from "@/components/providers";
 import { YearControl } from "@/components/year-picker";
 import { content, registry, titleOf } from "@/lib/content";
@@ -19,6 +20,7 @@ export default async function ProgressPage() {
     <div className="stack">
       <h1><T k="progress_title" /></h1>
       <YearControl />
+      <WeeklySummaryCard chapterIds={chapters.map((e) => e.content_id)} />
       <ExamSummaryCard entries={registry.entries} curricula={curricula} />
       <DashboardView chapters={chapters} cardIds={cardIds} titles={titles} />
     </div>
