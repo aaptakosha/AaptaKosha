@@ -1,0 +1,1403 @@
+{
+  "text_id": "ashtangasangraha",
+  "order": 11,
+  "title": {
+    "sa": "अष्टाङ्गसङ्ग्रहम्",
+    "en": "Ashtanga Sangraha"
+  },
+  "tagline": {
+    "en": "The larger compendium of Vāgbhaṭa — all eight branches in six sthānas",
+    "hi": "वाग्भट का बड़ा संग्रह — छह स्थानों में आठों अंग"
+  },
+  "review_status": "ai_drafted",
+  "intro": {
+    "lineage": [
+      {
+        "sa": "वाग्भट",
+        "en": "Vāgbhaṭa",
+        "role": {
+          "en": "Author, called Vṛddha Vāgbhaṭa by many historians",
+          "hi": "लेखक, जिन्हें कई इतिहासकार वृद्ध वाग्भट कहते हैं"
+        }
+      },
+      {
+        "sa": "सिंहगुप्त",
+        "en": "Siṃhagupta",
+        "role": {
+          "en": "Father of the author",
+          "hi": "लेखक के पिता"
+        }
+      },
+      {
+        "sa": "इन्दु",
+        "en": "Indu",
+        "role": {
+          "en": "Commentator (Śaśilekhā)",
+          "hi": "टीकाकार (शशिलेखा)"
+        }
+      }
+    ],
+    "period": {
+      "en": "Dating is disputed; the work is commonly placed in the 6th–7th century CE and Indu later",
+      "hi": "काल विवादित है; ग्रन्थ को सामान्यतः छठी–सातवीं शताब्दी ई. में रखा जाता है और इन्दु को बाद में"
+    },
+    "structure": {
+      "en": "Six sthānas — Sutra 40, Sharira 12, Nidana 16, Chikitsa 24, Kalpa 8 and Uttara 50 chapters, 150 in all — in mixed prose and verse",
+      "hi": "छह स्थान — सूत्र 40, शरीर 12, निदान 16, चिकित्सा 24, कल्प 8 और उत्तर 50 अध्याय, कुल 150 — गद्य-पद्य मिश्रित"
+    },
+    "importance": {
+      "en": "The fuller companion of Ashtanga Hridaya; its text with Indu's Śaśilekhā is the basis for study here",
+      "hi": "अष्टाङ्गहृदय का विस्तृत साथी ग्रन्थ; यहाँ अध्ययन इन्दु की शशिलेखा सहित इसके पाठ पर आधारित है"
+    },
+    "commentaries": [
+      {
+        "name": {
+          "sa": "शशिलेखा",
+          "en": "Śaśilekhā"
+        },
+        "author": {
+          "en": "Indu",
+          "hi": "इन्दु"
+        },
+        "period": {
+          "en": "Dating disputed",
+          "hi": "काल विवादित"
+        }
+      }
+    ],
+    "exam_points": [
+      {
+        "en": "List the six sthanas with chapter counts (150 in all)",
+        "hi": "छह स्थानों की अध्याय-गणना सहित सूची (कुल 150)"
+      },
+      {
+        "en": "Name Indu and Shashilekha, the only complete surviving commentary",
+        "hi": "इन्दु और शशिलेखा का नाम — एकमात्र पूर्ण उपलब्ध टीका"
+      },
+      {
+        "en": "State the Vriddha Vagbhata authorship question",
+        "hi": "वृद्ध वाग्भट लेखकत्व प्रश्न बताइए"
+      },
+      {
+        "en": "Compare Sangraha and Hridaya in form, size and use",
+        "hi": "संग्रह और हृदय की रूप, आकार और उपयोग में तुलना कीजिए"
+      }
+    ]
+  },
+  "divisions": [
+    {
+      "id": "sutrasthana",
+      "kind": "sthana",
+      "title": {
+        "sa": "सूत्रस्थानम्",
+        "en": "Sutrasthana"
+      },
+      "gloss": {
+        "en": "Foundations: dosha, diet, daily and seasonal regimen, ethics and the physician",
+        "hi": "आधार — दोष, आहार, दिनचर्या-ऋतुचर्या, सदाचार और वैद्य"
+      },
+      "intro": {
+        "en": "The Sutrasthana lays the foundations of the whole system — the eight branches, the three doshas, food, regimen and the qualities of the physician.",
+        "hi": "सूत्रस्थान पूरे तन्त्र की नींव रखता है — अष्टाङ्ग, त्रिदोष, आहार, दिनचर्या-ऋतुचर्या और वैद्य के गुण।"
+      },
+      "count": 40,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "ashtanga.sangraha.sutra.01",
+          "sa": "आयुष्कामीयः",
+          "iast": "Āyuṣkāmīyaḥ"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "ashtanga.sangraha.sutra.02",
+          "sa": "शिष्योपनयनीयः",
+          "iast": "Śiṣyopanayanīyaḥ"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "ashtanga.sangraha.sutra.03",
+          "sa": "दिनचर्या",
+          "iast": "Dinacaryā"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "ashtanga.sangraha.sutra.04",
+          "sa": "ऋतुचर्या",
+          "iast": "Ṛtucaryā"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "ashtanga.sangraha.sutra.05",
+          "sa": "रोगानुत्पादनीयः",
+          "iast": "Rogānutpādanīyaḥ"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "ashtanga.sangraha.sutra.06",
+          "sa": "द्रवद्रव्यविज्ञानीयः",
+          "iast": "Dravadravyavijñānīyaḥ"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "ashtanga.sangraha.sutra.07",
+          "sa": "अन्नस्वरूपविज्ञानीयः",
+          "iast": "Annasvarūpavijñānīyaḥ"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "ashtanga.sangraha.sutra.08",
+          "sa": "अन्नरक्षाविधिः",
+          "iast": "Annarakṣāvidhiḥ"
+        },
+        {
+          "no": 9,
+          "label": "9",
+          "slug": "9",
+          "id": "ashtanga.sangraha.sutra.09",
+          "sa": "विरुद्धान्नविज्ञानीयः",
+          "iast": "Viruddhānnavijñānīyaḥ"
+        },
+        {
+          "no": 10,
+          "label": "10",
+          "slug": "10",
+          "id": "ashtanga.sangraha.sutra.10",
+          "sa": "अन्नपानविधिः",
+          "iast": "Annapānavidhiḥ"
+        },
+        {
+          "no": 11,
+          "label": "11",
+          "slug": "11",
+          "id": "ashtanga.sangraha.sutra.11",
+          "sa": "मात्राशीतीयः",
+          "iast": "Mātrāśītīyaḥ"
+        },
+        {
+          "no": 12,
+          "label": "12",
+          "slug": "12",
+          "id": "ashtanga.sangraha.sutra.12",
+          "sa": "द्विविधौषधविज्ञानीयः",
+          "iast": "Dvividhauṣadhavijñānīyaḥ"
+        },
+        {
+          "no": 13,
+          "label": "13",
+          "slug": "13",
+          "id": "ashtanga.sangraha.sutra.13",
+          "sa": "अग्र्यसङ्ग्रहणीयः",
+          "iast": "Agryasaṅgrahaṇīyaḥ"
+        },
+        {
+          "no": 14,
+          "label": "14",
+          "slug": "14",
+          "id": "ashtanga.sangraha.sutra.14",
+          "sa": "शोधनादिगणसङ्ग्रहः",
+          "iast": "Śodhanādigaṇasaṅgrahaḥ"
+        },
+        {
+          "no": 15,
+          "label": "15",
+          "slug": "15",
+          "id": "ashtanga.sangraha.sutra.15",
+          "sa": "महाकषायसङ्ग्रहः",
+          "iast": "Mahākaṣāyasaṅgrahaḥ"
+        },
+        {
+          "no": 16,
+          "label": "16",
+          "slug": "16",
+          "id": "ashtanga.sangraha.sutra.16",
+          "sa": "विविधद्रव्यगणसङ्ग्रहः",
+          "iast": "Vividhadravyagaṇasaṅgrahaḥ"
+        },
+        {
+          "no": 17,
+          "label": "17",
+          "slug": "17",
+          "id": "ashtanga.sangraha.sutra.17",
+          "sa": "द्रव्यादिविज्ञानीयः",
+          "iast": "Dravyādivijñānīyaḥ"
+        },
+        {
+          "no": 18,
+          "label": "18",
+          "slug": "18",
+          "id": "ashtanga.sangraha.sutra.18",
+          "sa": "रसभेदीयः",
+          "iast": "Rasabhedīyaḥ"
+        },
+        {
+          "no": 19,
+          "label": "19",
+          "slug": "19",
+          "id": "ashtanga.sangraha.sutra.19",
+          "sa": "दोषादिविज्ञानीयः",
+          "iast": "Doṣādivijñānīyaḥ"
+        },
+        {
+          "no": 20,
+          "label": "20",
+          "slug": "20",
+          "id": "ashtanga.sangraha.sutra.20",
+          "sa": "दोषभेदीयः",
+          "iast": "Doṣabhedīyaḥ"
+        },
+        {
+          "no": 21,
+          "label": "21",
+          "slug": "21",
+          "id": "ashtanga.sangraha.sutra.21",
+          "sa": "दोषोपक्रमणीयः",
+          "iast": "Doṣopakramaṇīyaḥ"
+        },
+        {
+          "no": 22,
+          "label": "22",
+          "slug": "22",
+          "id": "ashtanga.sangraha.sutra.22",
+          "sa": "रोगभेदीयः",
+          "iast": "Rogabhedīyaḥ"
+        },
+        {
+          "no": 23,
+          "label": "23",
+          "slug": "23",
+          "id": "ashtanga.sangraha.sutra.23",
+          "sa": "भेषजावचारणीयः",
+          "iast": "Bheṣajāvacāraṇīyaḥ"
+        },
+        {
+          "no": 24,
+          "label": "24",
+          "slug": "24",
+          "id": "ashtanga.sangraha.sutra.24",
+          "sa": "द्विविधोपक्रमणीयः",
+          "iast": "Dvividhopakramaṇīyaḥ"
+        },
+        {
+          "no": 25,
+          "label": "25",
+          "slug": "25",
+          "id": "ashtanga.sangraha.sutra.25",
+          "sa": "स्नेहविधिः",
+          "iast": "Snehavidhiḥ"
+        },
+        {
+          "no": 26,
+          "label": "26",
+          "slug": "26",
+          "id": "ashtanga.sangraha.sutra.26",
+          "sa": "स्वेदविधिः",
+          "iast": "Svedavidhiḥ"
+        },
+        {
+          "no": 27,
+          "label": "27",
+          "slug": "27",
+          "id": "ashtanga.sangraha.sutra.27",
+          "sa": "वमनविरेचनविधिः",
+          "iast": "Vamanavirecanavidhiḥ"
+        },
+        {
+          "no": 28,
+          "label": "28",
+          "slug": "28",
+          "id": "ashtanga.sangraha.sutra.28",
+          "sa": "बस्तिविधिः",
+          "iast": "Bastividhiḥ"
+        },
+        {
+          "no": 29,
+          "label": "29",
+          "slug": "29",
+          "id": "ashtanga.sangraha.sutra.29",
+          "sa": "नस्यविधिः",
+          "iast": "Nasyavidhiḥ"
+        },
+        {
+          "no": 30,
+          "label": "30",
+          "slug": "30",
+          "id": "ashtanga.sangraha.sutra.30",
+          "sa": "धूमपानविधिः",
+          "iast": "Dhūmapānavidhiḥ"
+        },
+        {
+          "no": 31,
+          "label": "31",
+          "slug": "31",
+          "id": "ashtanga.sangraha.sutra.31",
+          "sa": "गण्डूषादिविधिः",
+          "iast": "Gaṇdūṣādividhiḥ"
+        },
+        {
+          "no": 32,
+          "label": "32",
+          "slug": "32",
+          "id": "ashtanga.sangraha.sutra.32",
+          "sa": "आश्च्योतनाञ्जनविधिः",
+          "iast": "Āścyotanāñjanavidhiḥ"
+        },
+        {
+          "no": 33,
+          "label": "33",
+          "slug": "33",
+          "id": "ashtanga.sangraha.sutra.33",
+          "sa": "तर्पणपुटपाकविधिः",
+          "iast": "Tarpaṇapuṭapākavidhiḥ"
+        },
+        {
+          "no": 34,
+          "label": "34",
+          "slug": "34",
+          "id": "ashtanga.sangraha.sutra.34",
+          "sa": "यन्त्रशस्त्रविधिः",
+          "iast": "Yantraśastravidhiḥ"
+        },
+        {
+          "no": 35,
+          "label": "35",
+          "slug": "35",
+          "id": "ashtanga.sangraha.sutra.35",
+          "sa": "जलौकाविधिः",
+          "iast": "Jalaukāvidhiḥ"
+        },
+        {
+          "no": 36,
+          "label": "36",
+          "slug": "36",
+          "id": "ashtanga.sangraha.sutra.36",
+          "sa": "सिराव्यधविधिः",
+          "iast": "Sirāvyadhavidhiḥ"
+        },
+        {
+          "no": 37,
+          "label": "37",
+          "slug": "37",
+          "id": "ashtanga.sangraha.sutra.37",
+          "sa": "शल्याहरणविधिः",
+          "iast": "Śalyāharaṇavidhiḥ"
+        },
+        {
+          "no": 38,
+          "label": "38",
+          "slug": "38",
+          "id": "ashtanga.sangraha.sutra.38",
+          "sa": "शस्त्रकर्मविधिः",
+          "iast": "Śastrakarmavidhiḥ"
+        },
+        {
+          "no": 39,
+          "label": "39",
+          "slug": "39",
+          "id": "ashtanga.sangraha.sutra.39",
+          "sa": "क्षारपाकविधिः",
+          "iast": "Kṣārapākavidhiḥ"
+        },
+        {
+          "no": 40,
+          "label": "40",
+          "slug": "40",
+          "id": "ashtanga.sangraha.sutra.40",
+          "sa": "अग्निकर्मविधिः",
+          "iast": "Agnikarmavidhiḥ"
+        }
+      ]
+    },
+    {
+      "id": "sharirasthana",
+      "kind": "sthana",
+      "title": {
+        "sa": "शारीरस्थानम्",
+        "en": "Sharirasthana"
+      },
+      "gloss": {
+        "en": "Anatomy, physiology, senses, mind and embryology",
+        "hi": "शरीर-रचना, क्रिया, इन्द्रिय, मन और गर्भ-विज्ञान"
+      },
+      "intro": {
+        "en": "The Sharirasthana describes the healthy body — its measures, organs, senses, mind and the formation of the embryo.",
+        "hi": "शारीरस्थान स्वस्थ शरीर का वर्णन करता है — उसके प्रमाण, अवयव, इन्द्रिय, मन और गर्भ की उत्पत्ति।"
+      },
+      "count": 12,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "ashtanga.sangraha.sharira.01",
+          "sa": "पुत्रकामीयः",
+          "iast": "Putrakāmīyaḥ"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "ashtanga.sangraha.sharira.02",
+          "sa": "गर्भावक्रान्तिः",
+          "iast": "Garbhāvakrāntiḥ"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "ashtanga.sangraha.sharira.03",
+          "sa": "गर्भोपचरणीयः",
+          "iast": "Garbhopacaraṇīyaḥ"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "ashtanga.sangraha.sharira.04",
+          "sa": "गर्भव्यापदः",
+          "iast": "Garbhavyāpadaḥ"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "ashtanga.sangraha.sharira.05",
+          "sa": "अङ्गविभागः",
+          "iast": "Aṅgavibhāgaḥ"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "ashtanga.sangraha.sharira.06",
+          "sa": "सिराविभागः",
+          "iast": "Sirāvibhāgaḥ"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "ashtanga.sangraha.sharira.07",
+          "sa": "मर्मविभागः",
+          "iast": "Marmavibhāgaḥ"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "ashtanga.sangraha.sharira.08",
+          "sa": "प्रकृतिभेदीयः",
+          "iast": "Prakṛtibhedīyaḥ"
+        },
+        {
+          "no": 9,
+          "label": "9",
+          "slug": "9",
+          "id": "ashtanga.sangraha.sharira.09",
+          "sa": "विकृतिविज्ञानीयः",
+          "iast": "Vikṛtivijñānīyaḥ"
+        },
+        {
+          "no": 10,
+          "label": "10",
+          "slug": "10",
+          "id": "ashtanga.sangraha.sharira.10",
+          "sa": "विकृतेहाविज्ञानीयः",
+          "iast": "Vikṛtehāvijñānīyaḥ"
+        },
+        {
+          "no": 11,
+          "label": "11",
+          "slug": "11",
+          "id": "ashtanga.sangraha.sharira.11",
+          "sa": "विकृतव्याधिविज्ञानीयः",
+          "iast": "Vikṛtavyādhivijñānīyaḥ"
+        },
+        {
+          "no": 12,
+          "label": "12",
+          "slug": "12",
+          "id": "ashtanga.sangraha.sharira.12",
+          "sa": "दूतादिविज्ञानीयः",
+          "iast": "Dūtādivijñānīyaḥ"
+        }
+      ]
+    },
+    {
+      "id": "nidanasthana",
+      "kind": "sthana",
+      "title": {
+        "sa": "निदानस्थानम्",
+        "en": "Nidanasthana"
+      },
+      "gloss": {
+        "en": "Causation, pathogenesis and diagnosis of disease",
+        "hi": "रोगों के कारण, सम्प्राप्ति और निदान"
+      },
+      "intro": {
+        "en": "The Nidanasthana traces how diseases arise — their causes, pathogenesis and the signs by which they are recognised.",
+        "hi": "निदानस्थान बताता है कि रोग कैसे उत्पन्न होते हैं — उनके कारण, सम्प्राप्ति और पहचान के लक्षण।"
+      },
+      "count": 16,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "ashtanga.sangraha.nidana.01",
+          "sa": "सर्वरोगनिदानम्",
+          "iast": "Sarvaroganidānam"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "ashtanga.sangraha.nidana.02",
+          "sa": "ज्वरनिदानम्",
+          "iast": "Jvaranidānam"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "ashtanga.sangraha.nidana.03",
+          "sa": "रक्तपित्तकासनिदानम्",
+          "iast": "Raktapittakāsanidānam"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "ashtanga.sangraha.nidana.04",
+          "sa": "श्वासहिध्मानिदानम्",
+          "iast": "Śvāsahidhmānidānam"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "ashtanga.sangraha.nidana.05",
+          "sa": "राजयक्ष्मादिनिदानम्",
+          "iast": "Rājayakṣmādinidānam"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "ashtanga.sangraha.nidana.06",
+          "sa": "मदात्ययादिनिदानम्",
+          "iast": "Madātyayādinidānam"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "ashtanga.sangraha.nidana.07",
+          "sa": "अर्शोनिदानम्",
+          "iast": "Arśonidānam"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "ashtanga.sangraha.nidana.08",
+          "sa": "अतीसारग्रहणीनिदानम्",
+          "iast": "Atīsāragrahaṇīnidānam"
+        },
+        {
+          "no": 9,
+          "label": "9",
+          "slug": "9",
+          "id": "ashtanga.sangraha.nidana.09",
+          "sa": "मूत्राघातनिदानम्",
+          "iast": "Mūtrāghātanidānam"
+        },
+        {
+          "no": 10,
+          "label": "10",
+          "slug": "10",
+          "id": "ashtanga.sangraha.nidana.10",
+          "sa": "प्रमेहनिदानम्",
+          "iast": "Pramehanidānam"
+        },
+        {
+          "no": 11,
+          "label": "11",
+          "slug": "11",
+          "id": "ashtanga.sangraha.nidana.11",
+          "sa": "विद्रधिवृद्धिगुल्मनिदानम्",
+          "iast": "Vidradhivṛddhigulmanidānam"
+        },
+        {
+          "no": 12,
+          "label": "12",
+          "slug": "12",
+          "id": "ashtanga.sangraha.nidana.12",
+          "sa": "उदरनिदानम्",
+          "iast": "Udaranidānam"
+        },
+        {
+          "no": 13,
+          "label": "13",
+          "slug": "13",
+          "id": "ashtanga.sangraha.nidana.13",
+          "sa": "पाण्डुशोफविसर्पनिदानम्",
+          "iast": "Pāṇduśophavisarpanidānam"
+        },
+        {
+          "no": 14,
+          "label": "14",
+          "slug": "14",
+          "id": "ashtanga.sangraha.nidana.14",
+          "sa": "कुष्ठश्वित्रकृमिनिदानम्",
+          "iast": "Kuṣṭhaśvitrakṛminidānam"
+        },
+        {
+          "no": 15,
+          "label": "15",
+          "slug": "15",
+          "id": "ashtanga.sangraha.nidana.15",
+          "sa": "वातव्याधिनिदानम्",
+          "iast": "Vātavyādhinidānam"
+        },
+        {
+          "no": 16,
+          "label": "16",
+          "slug": "16",
+          "id": "ashtanga.sangraha.nidana.16",
+          "sa": "वातशोणितनिदानम्",
+          "iast": "Vātaśoṇitanidānam"
+        }
+      ]
+    },
+    {
+      "id": "chikitsasthana",
+      "kind": "sthana",
+      "title": {
+        "sa": "चिकित्सास्थानम्",
+        "en": "Chikitsasthana"
+      },
+      "gloss": {
+        "en": "Treatment of disease, chapter by chapter",
+        "hi": "रोगों की चिकित्सा, अध्यायशः"
+      },
+      "intro": {
+        "en": "The Chikitsasthana gives the treatment of diseases in order, from fever to the disorders of the mind and senses.",
+        "hi": "चिकित्सास्थान क्रम से रोगों की चिकित्सा देता है — ज्वर से लेकर मानस और इन्द्रिय-विकारों तक।"
+      },
+      "count": 24,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "ashtanga.sangraha.chikitsa.01",
+          "sa": "ज्वरचिकित्सितम्",
+          "iast": "Jvaracikitsitam"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "ashtanga.sangraha.chikitsa.02",
+          "sa": "जीर्णज्वरचिकित्सितम्",
+          "iast": "Jīrṇajvaracikitsitam"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "ashtanga.sangraha.chikitsa.03",
+          "sa": "रक्तपित्तचिकित्सितम्",
+          "iast": "Raktapittacikitsitam"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "ashtanga.sangraha.chikitsa.04",
+          "sa": "कासचिकित्सितम्",
+          "iast": "Kāsacikitsitam"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "ashtanga.sangraha.chikitsa.05",
+          "sa": "क्षतक्षयकासचिकित्सितम्",
+          "iast": "Kṣatakṣayakāsacikitsitam"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "ashtanga.sangraha.chikitsa.06",
+          "sa": "श्वासहिध्माचिकित्सितम्",
+          "iast": "Śvāsahidhmācikitsitam"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "ashtanga.sangraha.chikitsa.07",
+          "sa": "राजयक्ष्मचिकित्सितम्",
+          "iast": "Rājayakṣmacikitsitam"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "ashtanga.sangraha.chikitsa.08",
+          "sa": "छर्दिहृद्रोगतृष्णाचिकित्सितम्",
+          "iast": "Chardihṛdrogatṛṣṇācikitsitam"
+        },
+        {
+          "no": 9,
+          "label": "9",
+          "slug": "9",
+          "id": "ashtanga.sangraha.chikitsa.09",
+          "sa": "मदात्ययचिकित्सितम्",
+          "iast": "Madātyayacikitsitam"
+        },
+        {
+          "no": 10,
+          "label": "10",
+          "slug": "10",
+          "id": "ashtanga.sangraha.chikitsa.10",
+          "sa": "अर्शश्चिकित्सितम्",
+          "iast": "Arśaścikitsitam"
+        },
+        {
+          "no": 11,
+          "label": "11",
+          "slug": "11",
+          "id": "ashtanga.sangraha.chikitsa.11",
+          "sa": "अतीसारचिकित्सितम्",
+          "iast": "Atīsāracikitsitam"
+        },
+        {
+          "no": 12,
+          "label": "12",
+          "slug": "12",
+          "id": "ashtanga.sangraha.chikitsa.12",
+          "sa": "ग्रहणीदोषचिकित्सितम्",
+          "iast": "Grahaṇīdoṣacikitsitam"
+        },
+        {
+          "no": 13,
+          "label": "13",
+          "slug": "13",
+          "id": "ashtanga.sangraha.chikitsa.13",
+          "sa": "मूत्राघातचिकित्सितम्",
+          "iast": "Mūtrāghātacikitsitam"
+        },
+        {
+          "no": 14,
+          "label": "14",
+          "slug": "14",
+          "id": "ashtanga.sangraha.chikitsa.14",
+          "sa": "प्रमेहचिकित्सितम्",
+          "iast": "Pramehacikitsitam"
+        },
+        {
+          "no": 15,
+          "label": "15",
+          "slug": "15",
+          "id": "ashtanga.sangraha.chikitsa.15",
+          "sa": "विद्रधिवृद्धिचिकित्सितम्",
+          "iast": "Vidradhivṛddhicikitsitam"
+        },
+        {
+          "no": 16,
+          "label": "16",
+          "slug": "16",
+          "id": "ashtanga.sangraha.chikitsa.16",
+          "sa": "गुल्मचिकित्सितम्",
+          "iast": "Gulmacikitsitam"
+        },
+        {
+          "no": 17,
+          "label": "17",
+          "slug": "17",
+          "id": "ashtanga.sangraha.chikitsa.17",
+          "sa": "उदरचिकित्सितम्",
+          "iast": "Udaracikitsitam"
+        },
+        {
+          "no": 18,
+          "label": "18",
+          "slug": "18",
+          "id": "ashtanga.sangraha.chikitsa.18",
+          "sa": "पाण्डुरोगचिकित्सितम्",
+          "iast": "Pāṇdurogacikitsitam"
+        },
+        {
+          "no": 19,
+          "label": "19",
+          "slug": "19",
+          "id": "ashtanga.sangraha.chikitsa.19",
+          "sa": "श्वयथुचिकित्सितम्",
+          "iast": "Śvayathucikitsitam"
+        },
+        {
+          "no": 20,
+          "label": "20",
+          "slug": "20",
+          "id": "ashtanga.sangraha.chikitsa.20",
+          "sa": "विसर्पचिकित्सितम्",
+          "iast": "Visarpacikitsitam"
+        },
+        {
+          "no": 21,
+          "label": "21",
+          "slug": "21",
+          "id": "ashtanga.sangraha.chikitsa.21",
+          "sa": "कुष्ठचिकित्सितम्",
+          "iast": "Kuṣṭhacikitsitam"
+        },
+        {
+          "no": 22,
+          "label": "22",
+          "slug": "22",
+          "id": "ashtanga.sangraha.chikitsa.22",
+          "sa": "श्वित्रकृमिचिकित्सितम्",
+          "iast": "Śvitrakṛmicikitsitam"
+        },
+        {
+          "no": 23,
+          "label": "23",
+          "slug": "23",
+          "id": "ashtanga.sangraha.chikitsa.23",
+          "sa": "वातव्याधिचिकित्सितम्",
+          "iast": "Vātavyādhicikitsitam"
+        },
+        {
+          "no": 24,
+          "label": "24",
+          "slug": "24",
+          "id": "ashtanga.sangraha.chikitsa.24",
+          "sa": "वातशोणितचिकित्सितम्",
+          "iast": "Vātaśoṇitacikitsitam"
+        }
+      ]
+    },
+    {
+      "id": "kalpasthana",
+      "kind": "sthana",
+      "title": {
+        "sa": "कल्पस्थानम्",
+        "en": "Kalpasthana"
+      },
+      "gloss": {
+        "en": "Formulations: preparation and administration of medicaments",
+        "hi": "कल्प — औषधियों का निर्माण और प्रयोग"
+      },
+      "intro": {
+        "en": "The Kalpasthana deals with medicaments — how decoctions, pastes and other preparations are made and given.",
+        "hi": "कल्पस्थान औषधियों का वर्णन करता है — क्वाथ, कल्क आदि कैसे बनाए और दिए जाते हैं।"
+      },
+      "count": 8,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "ashtanga.sangraha.kalpa.01",
+          "sa": "वमनकल्पः",
+          "iast": "Vamanakalpaḥ"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "ashtanga.sangraha.kalpa.02",
+          "sa": "विरेचनकल्पः",
+          "iast": "Virecanakalpaḥ"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "ashtanga.sangraha.kalpa.03",
+          "sa": "वमनविरेचनव्यापत्सिद्धिः",
+          "iast": "Vamanavirecanavyāpatsiddhiḥ"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "ashtanga.sangraha.kalpa.04",
+          "sa": "बस्तिकल्पः",
+          "iast": "Bastikalpaḥ"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "ashtanga.sangraha.kalpa.05",
+          "sa": "सिद्धबस्तिकल्पः",
+          "iast": "Siddhabastikalpaḥ"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "ashtanga.sangraha.kalpa.06",
+          "sa": "बस्तिव्यापत्सिद्धिः",
+          "iast": "Bastivyāpatsiddhiḥ"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "ashtanga.sangraha.kalpa.07",
+          "sa": "स्नेहादिव्यापत्सिद्धिः",
+          "iast": "Snehādivyāpatsiddhiḥ"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "ashtanga.sangraha.kalpa.08",
+          "sa": "भेषजकल्पः",
+          "iast": "Bheṣajakalpaḥ"
+        }
+      ]
+    },
+    {
+      "id": "uttarasthana",
+      "kind": "sthana",
+      "title": {
+        "sa": "उत्तरस्थानम्",
+        "en": "Uttarasthana"
+      },
+      "gloss": {
+        "en": "Later topics: children, toxicology, eye and ear disease, rasayana and vajikarana",
+        "hi": "उत्तरकालीन विषय — बालरोग, विषचिकित्सा, शालाक्य, रसायन और वाजीकरण"
+      },
+      "intro": {
+        "en": "The Uttarasthana covers the remaining branches — children, toxicology, diseases of eye, ear, nose and mouth, and finally rasayana and vajikarana.",
+        "hi": "उत्तरस्थान शेष अङ्गों का विषय है — बालरोग, विषचिकित्सा, नेत्र-कर्ण-नासा-मुख के रोग और अन्त में रसायन तथा वाजीकरण।"
+      },
+      "count": 50,
+      "chapters": [
+        {
+          "no": 1,
+          "label": "1",
+          "slug": "1",
+          "id": "ashtanga.sangraha.uttara.01",
+          "sa": "बालोपचरणीयः",
+          "iast": "Bālopacaraṇīyaḥ"
+        },
+        {
+          "no": 2,
+          "label": "2",
+          "slug": "2",
+          "id": "ashtanga.sangraha.uttara.02",
+          "sa": "बालामयप्रतिषेधः",
+          "iast": "Bālāmayapratiṣedhaḥ"
+        },
+        {
+          "no": 3,
+          "label": "3",
+          "slug": "3",
+          "id": "ashtanga.sangraha.uttara.03",
+          "sa": "बालग्रहविज्ञानीयः",
+          "iast": "Bālagrahavijñānīyaḥ"
+        },
+        {
+          "no": 4,
+          "label": "4",
+          "slug": "4",
+          "id": "ashtanga.sangraha.uttara.04",
+          "sa": "बालग्रहप्रतिषेधः",
+          "iast": "Bālagrahapratiṣedhaḥ"
+        },
+        {
+          "no": 5,
+          "label": "5",
+          "slug": "5",
+          "id": "ashtanga.sangraha.uttara.05",
+          "sa": "स्नपनविधिः",
+          "iast": "Snapanavidhiḥ"
+        },
+        {
+          "no": 6,
+          "label": "6",
+          "slug": "6",
+          "id": "ashtanga.sangraha.uttara.06",
+          "sa": "प्रत्येकग्रहप्रतिषेधः",
+          "iast": "Pratyekagrahapratiṣedhaḥ"
+        },
+        {
+          "no": 7,
+          "label": "7",
+          "slug": "7",
+          "id": "ashtanga.sangraha.uttara.07",
+          "sa": "भूतविज्ञानीयः",
+          "iast": "Bhūtavijñānīyaḥ"
+        },
+        {
+          "no": 8,
+          "label": "8",
+          "slug": "8",
+          "id": "ashtanga.sangraha.uttara.08",
+          "sa": "भूतप्रतिषेधः",
+          "iast": "Bhūtapratiṣedhaḥ"
+        },
+        {
+          "no": 9,
+          "label": "9",
+          "slug": "9",
+          "id": "ashtanga.sangraha.uttara.09",
+          "sa": "उन्मादप्रतिषेधः",
+          "iast": "Unmādapratiṣedhaḥ"
+        },
+        {
+          "no": 10,
+          "label": "10",
+          "slug": "10",
+          "id": "ashtanga.sangraha.uttara.10",
+          "sa": "अपस्मारप्रतिषेधः",
+          "iast": "Apasmārapratiṣedhaḥ"
+        },
+        {
+          "no": 11,
+          "label": "11",
+          "slug": "11",
+          "id": "ashtanga.sangraha.uttara.11",
+          "sa": "वर्त्मरोगविज्ञानीयः",
+          "iast": "Vartmarogavijñānīyaḥ"
+        },
+        {
+          "no": 12,
+          "label": "12",
+          "slug": "12",
+          "id": "ashtanga.sangraha.uttara.12",
+          "sa": "वर्त्मरोगप्रतिषेधः",
+          "iast": "Vartmarogapratiṣedhaḥ"
+        },
+        {
+          "no": 13,
+          "label": "13",
+          "slug": "13",
+          "id": "ashtanga.sangraha.uttara.13",
+          "sa": "सन्धिसितासितरोगविज्ञानीयः",
+          "iast": "Sandhisitāsitarogavijñānīyaḥ"
+        },
+        {
+          "no": 14,
+          "label": "14",
+          "slug": "14",
+          "id": "ashtanga.sangraha.uttara.14",
+          "sa": "सन्धिसितासितरोगप्रतिषेधः",
+          "iast": "Sandhisitāsitarogapratiṣedhaḥ"
+        },
+        {
+          "no": 15,
+          "label": "15",
+          "slug": "15",
+          "id": "ashtanga.sangraha.uttara.15",
+          "sa": "दृष्टिरोगविज्ञानीयः",
+          "iast": "Dṛṣṭirogavijñānīyaḥ"
+        },
+        {
+          "no": 16,
+          "label": "16",
+          "slug": "16",
+          "id": "ashtanga.sangraha.uttara.16",
+          "sa": "तिमिरप्रतिषेधः",
+          "iast": "Timirapratiṣedhaḥ"
+        },
+        {
+          "no": 17,
+          "label": "17",
+          "slug": "17",
+          "id": "ashtanga.sangraha.uttara.17",
+          "sa": "लिङ्गनाशप्रतिषेधः",
+          "iast": "Liṅganāśapratiṣedhaḥ"
+        },
+        {
+          "no": 18,
+          "label": "18",
+          "slug": "18",
+          "id": "ashtanga.sangraha.uttara.18",
+          "sa": "सर्वगाक्षिरोगविज्ञानीयः",
+          "iast": "Sarvagākṣirogavijñānīyaḥ"
+        },
+        {
+          "no": 19,
+          "label": "19",
+          "slug": "19",
+          "id": "ashtanga.sangraha.uttara.19",
+          "sa": "अभिष्यन्दप्रतिषेधः",
+          "iast": "Abhiṣyandapratiṣedhaḥ"
+        },
+        {
+          "no": 20,
+          "label": "20",
+          "slug": "20",
+          "id": "ashtanga.sangraha.uttara.20",
+          "sa": "अक्षिपाकपिल्लप्रतिषेधः",
+          "iast": "Akṣipākapillapratiṣedhaḥ"
+        },
+        {
+          "no": 21,
+          "label": "21",
+          "slug": "21",
+          "id": "ashtanga.sangraha.uttara.21",
+          "sa": "कर्णरोगविज्ञानीयः",
+          "iast": "Karṇarogavijñānīyaḥ"
+        },
+        {
+          "no": 22,
+          "label": "22",
+          "slug": "22",
+          "id": "ashtanga.sangraha.uttara.22",
+          "sa": "कर्णरोगप्रतिषेधः",
+          "iast": "Karṇarogapratiṣedhaḥ"
+        },
+        {
+          "no": 23,
+          "label": "23",
+          "slug": "23",
+          "id": "ashtanga.sangraha.uttara.23",
+          "sa": "नासारोगविज्ञानीयः",
+          "iast": "Nāsārogavijñānīyaḥ"
+        },
+        {
+          "no": 24,
+          "label": "24",
+          "slug": "24",
+          "id": "ashtanga.sangraha.uttara.24",
+          "sa": "नासारोगप्रतिषेधः",
+          "iast": "Nāsārogapratiṣedhaḥ"
+        },
+        {
+          "no": 25,
+          "label": "25",
+          "slug": "25",
+          "id": "ashtanga.sangraha.uttara.25",
+          "sa": "मुखरोगविज्ञानीयः",
+          "iast": "Mukharogavijñānīyaḥ"
+        },
+        {
+          "no": 26,
+          "label": "26",
+          "slug": "26",
+          "id": "ashtanga.sangraha.uttara.26",
+          "sa": "मुखरोगप्रतिषेधः",
+          "iast": "Mukharogapratiṣedhaḥ"
+        },
+        {
+          "no": 27,
+          "label": "27",
+          "slug": "27",
+          "id": "ashtanga.sangraha.uttara.27",
+          "sa": "शिरोरोगविज्ञानीयः",
+          "iast": "Śirorogavijñānīyaḥ"
+        },
+        {
+          "no": 28,
+          "label": "28",
+          "slug": "28",
+          "id": "ashtanga.sangraha.uttara.28",
+          "sa": "शिरोरोगप्रतिषेधः",
+          "iast": "Śirorogapratiṣedhaḥ"
+        },
+        {
+          "no": 29,
+          "label": "29",
+          "slug": "29",
+          "id": "ashtanga.sangraha.uttara.29",
+          "sa": "व्रणविभक्तिपरिज्ञानीयः",
+          "iast": "Vraṇavibhaktiparijñānīyaḥ"
+        },
+        {
+          "no": 30,
+          "label": "30",
+          "slug": "30",
+          "id": "ashtanga.sangraha.uttara.30",
+          "sa": "व्रणप्रतिषेधः",
+          "iast": "Vraṇapratiṣedhaḥ"
+        },
+        {
+          "no": 31,
+          "label": "31",
+          "slug": "31",
+          "id": "ashtanga.sangraha.uttara.31",
+          "sa": "सद्योव्रणप्रतिषेधः",
+          "iast": "Sadyovraṇapratiṣedhaḥ"
+        },
+        {
+          "no": 32,
+          "label": "32",
+          "slug": "32",
+          "id": "ashtanga.sangraha.uttara.32",
+          "sa": "भङ्गप्रतिषेधः",
+          "iast": "Bhaṅgapratiṣedhaḥ"
+        },
+        {
+          "no": 33,
+          "label": "33",
+          "slug": "33",
+          "id": "ashtanga.sangraha.uttara.33",
+          "sa": "भगन्दरप्रतिषेधः",
+          "iast": "Bhagandarapratiṣedhaḥ"
+        },
+        {
+          "no": 34,
+          "label": "34",
+          "slug": "34",
+          "id": "ashtanga.sangraha.uttara.34",
+          "sa": "ग्रन्थ्यर्बुदश्लीपदापचीनाडीविज्ञानीयः",
+          "iast": "Granthyarbudaślīpadāpacīnādīvijñānīyaḥ"
+        },
+        {
+          "no": 35,
+          "label": "35",
+          "slug": "35",
+          "id": "ashtanga.sangraha.uttara.35",
+          "sa": "ग्रन्थ्यर्बुदश्लीपदापचीनाडीप्रतिषेधः",
+          "iast": "Granthyarbudaślīpadāpacīnādīpratiṣedhaḥ"
+        },
+        {
+          "no": 36,
+          "label": "36",
+          "slug": "36",
+          "id": "ashtanga.sangraha.uttara.36",
+          "sa": "क्षुद्ररोगविज्ञानीयः",
+          "iast": "Kṣudrarogavijñānīyaḥ"
+        },
+        {
+          "no": 37,
+          "label": "37",
+          "slug": "37",
+          "id": "ashtanga.sangraha.uttara.37",
+          "sa": "क्षुद्ररोगप्रतिषेधः",
+          "iast": "Kṣudrarogapratiṣedhaḥ"
+        },
+        {
+          "no": 38,
+          "label": "38",
+          "slug": "38",
+          "id": "ashtanga.sangraha.uttara.38",
+          "sa": "गुह्यरोगविज्ञानीयः",
+          "iast": "Guhyarogavijñānīyaḥ"
+        },
+        {
+          "no": 39,
+          "label": "39",
+          "slug": "39",
+          "id": "ashtanga.sangraha.uttara.39",
+          "sa": "गुह्यरोगप्रतिषेधः",
+          "iast": "Guhyarogapratiṣedhaḥ"
+        },
+        {
+          "no": 40,
+          "label": "40",
+          "slug": "40",
+          "id": "ashtanga.sangraha.uttara.40",
+          "sa": "विषप्रतिषेधः",
+          "iast": "Viṣapratiṣedhaḥ"
+        },
+        {
+          "no": 41,
+          "label": "41",
+          "slug": "41",
+          "id": "ashtanga.sangraha.uttara.41",
+          "sa": "सर्पविषविज्ञानीयः",
+          "iast": "Sarpaviṣavijñānīyaḥ"
+        },
+        {
+          "no": 42,
+          "label": "42",
+          "slug": "42",
+          "id": "ashtanga.sangraha.uttara.42",
+          "sa": "सर्पविषप्रतिषेधः",
+          "iast": "Sarpaviṣapratiṣedhaḥ"
+        },
+        {
+          "no": 43,
+          "label": "43",
+          "slug": "43",
+          "id": "ashtanga.sangraha.uttara.43",
+          "sa": "कीटविषप्रतिषेधः",
+          "iast": "Kīṭaviṣapratiṣedhaḥ"
+        },
+        {
+          "no": 44,
+          "label": "44",
+          "slug": "44",
+          "id": "ashtanga.sangraha.uttara.44",
+          "sa": "लूताप्रतिषेधः",
+          "iast": "Lūtāpratiṣedhaḥ"
+        },
+        {
+          "no": 45,
+          "label": "45",
+          "slug": "45",
+          "id": "ashtanga.sangraha.uttara.45",
+          "sa": "प्रत्येकलूताप्रतिषेधः",
+          "iast": "Pratyekalūtāpratiṣedhaḥ"
+        },
+        {
+          "no": 46,
+          "label": "46",
+          "slug": "46",
+          "id": "ashtanga.sangraha.uttara.46",
+          "sa": "मूषिकालर्कप्रतिषेधः",
+          "iast": "Mūṣikālarkapratiṣedhaḥ"
+        },
+        {
+          "no": 47,
+          "label": "47",
+          "slug": "47",
+          "id": "ashtanga.sangraha.uttara.47",
+          "sa": "विषोपद्रवप्रतिषेधः",
+          "iast": "Viṣopadravapratiṣedhaḥ"
+        },
+        {
+          "no": 48,
+          "label": "48",
+          "slug": "48",
+          "id": "ashtanga.sangraha.uttara.48",
+          "sa": "विषोपयोगीयः",
+          "iast": "Viṣopayogīyaḥ"
+        },
+        {
+          "no": 49,
+          "label": "49",
+          "slug": "49",
+          "id": "ashtanga.sangraha.uttara.49",
+          "sa": "रसायनविधिः",
+          "iast": "Rasāyanavidhiḥ"
+        },
+        {
+          "no": 50,
+          "label": "50",
+          "slug": "50",
+          "id": "ashtanga.sangraha.uttara.50",
+          "sa": "वाजीकरणविधिः",
+          "iast": "Vājīkaraṇavidhiḥ"
+        }
+      ]
+    }
+  ]
+}

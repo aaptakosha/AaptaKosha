@@ -26,7 +26,7 @@ export const LIBRARY_GROUPS: readonly LibraryGroup[] = [
     id: "other",
     label: { en: "Other texts", hi: "अन्य ग्रन्थ" },
     texts: [
-      "ashtanga-sangraha",
+      "ashtangasangraha",
       "bhela",
       "kashyapa",
       "vangasena",

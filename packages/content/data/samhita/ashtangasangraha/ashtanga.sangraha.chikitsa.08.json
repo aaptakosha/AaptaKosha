@@ -1,0 +1,5218 @@
+{
+  "schema_version": 1,
+  "content_id": "ashtanga.sangraha.chikitsa.08",
+  "kind": "samhita_chapter",
+  "text_id": "ashtangasangraha",
+  "text_title_hi": "अष्टाङ्गसङ्ग्रह",
+  "section_id": "chikitsasthana",
+  "section_title_hi": "चिकित्सास्थान",
+  "chapter_no": 8,
+  "title_hi": "छर्दिहृद्रोगतृष्णाचिकित्सितम् अध्याय",
+  "title_sa": "छर्दिहृद्रोगतृष्णाचिकित्सितम्",
+  "title_en": "Chardihṛdrogatṛṣṇācikitsitam",
+  "completeness": "full",
+  "academic_only": true,
+  "sources": [
+    {
+      "name": "e-Ashtanga Sangraha (SARIT, Athavale 1980)",
+      "role": "मूल श्लोक का स्रोत"
+    },
+    {
+      "name": "संहितालय — अष्टाङ्गसङ्ग्रह",
+      "role": "पदच्छेद, शब्दार्थ, हिन्दी अनुवाद और टीका-हिन्दी का स्रोत"
+    }
+  ],
+  "editorial_notes": [
+    "मूल श्लोक e-Ashtanga Sangraha (SARIT/Athavale 1980) से लिया गया है और संहितालय से सत्यापित है।",
+    "पदच्छेद, शब्दार्थ, हिन्दी अनुवाद और टीका-हिन्दी उसी प्रामाणिक पाठ पर आधारित हैं (शशिलेखा — इन्दु)।",
+    "इस अध्याय के कुछ अंशों के लिए शशिलेखा-टीका का पृथक् वाक्य प्राप्त नहीं है; उन अंशों के लिए टीका-हिन्दी यहाँ नहीं है, शेष अंशों में जहाँ टीका प्राप्त है वहाँ उसका हिन्दी अनुवाद दिया गया है, कुछ भी काल्पनिक नहीं जोड़ा गया है।"
+  ],
+  "units": [
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-01",
+      "title_hi": "छर्दि चिकित्सा आरंभ",
+      "range": "1–6",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d01",
+        "ashtanga.sangraha.chikitsa.08.d02",
+        "ashtanga.sangraha.chikitsa.08.d03",
+        "ashtanga.sangraha.chikitsa.08.d04",
+        "ashtanga.sangraha.chikitsa.08.d05",
+        "ashtanga.sangraha.chikitsa.08.d06"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-02",
+      "title_hi": "सुगन्ध शीताम्बु सेवन",
+      "range": "7–12",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d07",
+        "ashtanga.sangraha.chikitsa.08.d08",
+        "ashtanga.sangraha.chikitsa.08.d09",
+        "ashtanga.sangraha.chikitsa.08.d10",
+        "ashtanga.sangraha.chikitsa.08.d11",
+        "ashtanga.sangraha.chikitsa.08.d12"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-03",
+      "title_hi": "मृद्भृष्ट जल द्राक्षारस",
+      "range": "13–18",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d13",
+        "ashtanga.sangraha.chikitsa.08.d14",
+        "ashtanga.sangraha.chikitsa.08.d15",
+        "ashtanga.sangraha.chikitsa.08.d16",
+        "ashtanga.sangraha.chikitsa.08.d17",
+        "ashtanga.sangraha.chikitsa.08.d18"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-04",
+      "title_hi": "सारिवा मूर्वा मधुक",
+      "range": "19–24",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d19",
+        "ashtanga.sangraha.chikitsa.08.d20",
+        "ashtanga.sangraha.chikitsa.08.d21",
+        "ashtanga.sangraha.chikitsa.08.d22",
+        "ashtanga.sangraha.chikitsa.08.d23",
+        "ashtanga.sangraha.chikitsa.08.d24"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-05",
+      "title_hi": "दुरालभा कपित्थ त्र्यूषण",
+      "range": "25–30",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d25",
+        "ashtanga.sangraha.chikitsa.08.d26",
+        "ashtanga.sangraha.chikitsa.08.d27",
+        "ashtanga.sangraha.chikitsa.08.d28",
+        "ashtanga.sangraha.chikitsa.08.d29",
+        "ashtanga.sangraha.chikitsa.08.d30"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-06",
+      "title_hi": "हृद्रोग वातज तैलपान",
+      "range": "31–36",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d31",
+        "ashtanga.sangraha.chikitsa.08.d32",
+        "ashtanga.sangraha.chikitsa.08.d33",
+        "ashtanga.sangraha.chikitsa.08.d34",
+        "ashtanga.sangraha.chikitsa.08.d35",
+        "ashtanga.sangraha.chikitsa.08.d36"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-07",
+      "title_hi": "पुष्कर कल्क विकर्तिकाहर",
+      "range": "37–42",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d37",
+        "ashtanga.sangraha.chikitsa.08.d38",
+        "ashtanga.sangraha.chikitsa.08.d39",
+        "ashtanga.sangraha.chikitsa.08.d40",
+        "ashtanga.sangraha.chikitsa.08.d41",
+        "ashtanga.sangraha.chikitsa.08.d42"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-08",
+      "title_hi": "तित्तिरि क्रौञ्च बलातैल",
+      "range": "43–48",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d43",
+        "ashtanga.sangraha.chikitsa.08.d44",
+        "ashtanga.sangraha.chikitsa.08.d45",
+        "ashtanga.sangraha.chikitsa.08.d46",
+        "ashtanga.sangraha.chikitsa.08.d47",
+        "ashtanga.sangraha.chikitsa.08.d48"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-09",
+      "title_hi": "वातिक हृद्रोग हित",
+      "range": "49–54",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d49",
+        "ashtanga.sangraha.chikitsa.08.d50",
+        "ashtanga.sangraha.chikitsa.08.d51",
+        "ashtanga.sangraha.chikitsa.08.d52",
+        "ashtanga.sangraha.chikitsa.08.d53",
+        "ashtanga.sangraha.chikitsa.08.d54"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-10",
+      "title_hi": "मधुक तैल बस्ति",
+      "range": "55–60",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d55",
+        "ashtanga.sangraha.chikitsa.08.d56",
+        "ashtanga.sangraha.chikitsa.08.d57",
+        "ashtanga.sangraha.chikitsa.08.d58",
+        "ashtanga.sangraha.chikitsa.08.d59",
+        "ashtanga.sangraha.chikitsa.08.d60"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-11",
+      "title_hi": "शिलाह्र ब्राह्म रसायन",
+      "range": "61–66",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d61",
+        "ashtanga.sangraha.chikitsa.08.d62",
+        "ashtanga.sangraha.chikitsa.08.d63",
+        "ashtanga.sangraha.chikitsa.08.d64",
+        "ashtanga.sangraha.chikitsa.08.d65",
+        "ashtanga.sangraha.chikitsa.08.d66"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-12",
+      "title_hi": "दिव्य जल निर्वापण",
+      "range": "67–72",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d67",
+        "ashtanga.sangraha.chikitsa.08.d68",
+        "ashtanga.sangraha.chikitsa.08.d69",
+        "ashtanga.sangraha.chikitsa.08.d70",
+        "ashtanga.sangraha.chikitsa.08.d71",
+        "ashtanga.sangraha.chikitsa.08.d72"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-13",
+      "title_hi": "गण्डूष लेप निरीहता",
+      "range": "73–78",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d73",
+        "ashtanga.sangraha.chikitsa.08.d74",
+        "ashtanga.sangraha.chikitsa.08.d75",
+        "ashtanga.sangraha.chikitsa.08.d76",
+        "ashtanga.sangraha.chikitsa.08.d77",
+        "ashtanga.sangraha.chikitsa.08.d78"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-14",
+      "title_hi": "द्राक्षा पञ्चसाराम्बु",
+      "range": "79–84",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d79",
+        "ashtanga.sangraha.chikitsa.08.d80",
+        "ashtanga.sangraha.chikitsa.08.d81",
+        "ashtanga.sangraha.chikitsa.08.d82",
+        "ashtanga.sangraha.chikitsa.08.d83",
+        "ashtanga.sangraha.chikitsa.08.d84"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-15",
+      "title_hi": "शीतस्नान मद्य गुडाम्बु",
+      "range": "85–90",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d85",
+        "ashtanga.sangraha.chikitsa.08.d86",
+        "ashtanga.sangraha.chikitsa.08.d87",
+        "ashtanga.sangraha.chikitsa.08.d88",
+        "ashtanga.sangraha.chikitsa.08.d89",
+        "ashtanga.sangraha.chikitsa.08.d90"
+      ]
+    },
+    {
+      "unit_id": "ashtanga.sangraha.chikitsa.08.unit-16",
+      "title_hi": "सात्म्य अन्नपान जय",
+      "range": "91–91",
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d91",
+        "ashtanga.sangraha.chikitsa.08.d92"
+      ]
+    }
+  ],
+  "verses": [
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d01",
+      "label": "1",
+      "kind": "verse",
+      "section_hi": "छर्दि चिकित्सा आरंभ",
+      "sanskrit": "अथातः छर्दिहृद्रोगतृष्णाचिकित्सितं व्याख्यास्यामः । इति ह स्माहुरात्रेयादयो महर्षयः ।।",
+      "anuvad_hi": "अब इसके बाद छर्दि, हृद्रोग और तृष्णा की चिकित्सा की व्याख्या करेंगे — ऐसा आत्रेय आदि महर्षियों ने कहा है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "अथातः छर्दिहृद्रोगतृष्णाचिकित्सितं व्याख्यास्यामः । इति ह स्माहुरात्रेयादयो महर्षयः ।।",
+      "shabdartha": [
+        {
+          "pada": "अथातः",
+          "artha_hi": "अब इसके बाद"
+        },
+        {
+          "pada": "छर्दिहृद्रोगतृष्णाचिकित्सितं",
+          "artha_hi": "छर्दि हृद्रोग तृष्णा की चिकित्सा"
+        },
+        {
+          "pada": "व्याख्यास्यामः",
+          "artha_hi": "व्याख्या करेंगे"
+        },
+        {
+          "pada": "स्माहुरात्रेयादयो",
+          "artha_hi": "कहा आत्रेय आदि ने"
+        },
+        {
+          "pada": "महर्षयः",
+          "artha_hi": "महर्षिगणों ने"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "क्रम से प्राप्त छर्दि आदि की चिकित्सा दिखाने के लिए अध्याय का आरंभ है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d02",
+      "label": "2",
+      "kind": "verse",
+      "section_hi": "छर्दि लङ्घन वमन",
+      "sanskrit": "आमाशयोत्क्लेशभवाः प्रायश्छर्द्यो हितं ततः । लङ्घनं प्रागृते वायोः वमनं तत्र योजयेत् ।।",
+      "anuvad_hi": "प्रायः छर्दियाँ आमाशय में दोषों के उक्लेश से उत्पन्न होती हैं, इसलिए लङ्घन हितकर है; वायु से उत्पन्न छर्दि को छोड़कर वहाँ वमन की योजना करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "आमाशयोत्क्लेशभवाः प्रायश्छर्द्यो हितं ततः । लङ्घनं प्रागृते वायोः वमनं तत्र योजयेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "आमाशयोत्क्लेशभवाः",
+          "artha_hi": "आमाशय में दोषों के उक्लेश से उत्पन्न"
+        },
+        {
+          "pada": "प्रायश्छर्द्यो",
+          "artha_hi": "प्रायः छर्दियाँ"
+        },
+        {
+          "pada": "हितं",
+          "artha_hi": "हितकर"
+        },
+        {
+          "pada": "लङ्घनं",
+          "artha_hi": "लङ्घन"
+        },
+        {
+          "pada": "प्रागृते",
+          "artha_hi": "को छोड़कर पहले"
+        },
+        {
+          "pada": "वायोः",
+          "artha_hi": "वायु से उत्पन्न (छर्दि) के"
+        },
+        {
+          "pada": "वमनं",
+          "artha_hi": "वमन"
+        },
+        {
+          "pada": "योजयेत्",
+          "artha_hi": "योजना करे"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "सभी छर्दियों में पहले सर्वप्रकार लङ्घन इष्ट है, वायु से उत्पन्न छर्दि को छोड़कर। क्योंकि प्रायः छर्दियाँ आमाशय में दोषों के उक्लेश से उत्पन्न होती हैं—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d03",
+      "label": "3",
+      "kind": "verse",
+      "section_hi": "बलवान विरेक क्रम",
+      "sanskrit": "बलिनो बहुदोषस्य वमतः प्रततं बहु । ततो विरेकं क्रमशो हृद्यं मद्यैः फलाम्बुभिः ।।",
+      "anuvad_hi": "बलवान, बहुदोष वाले, निरन्तर बहुत वमन करते हुए के लिए तत्पश्चात् क्रमशः विरेचन दे; हृदय के लिए हितकर मद्य और फलों के जलों के साथ दे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "बलिनो बहुदोषस्य वमतः प्रततं बहु । ततो विरेकं क्रमशो हृद्यं मद्यैः फलाम्बुभिः ।।",
+      "shabdartha": [
+        {
+          "pada": "बलिनो",
+          "artha_hi": "बलवान के"
+        },
+        {
+          "pada": "बहुदोषस्य",
+          "artha_hi": "बहुदोष वाले के"
+        },
+        {
+          "pada": "वमतः",
+          "artha_hi": "वमन करते हुए के"
+        },
+        {
+          "pada": "प्रततं",
+          "artha_hi": "निरन्तर"
+        },
+        {
+          "pada": "बहु",
+          "artha_hi": "बहुत"
+        },
+        {
+          "pada": "विरेकं",
+          "artha_hi": "विरेचन"
+        },
+        {
+          "pada": "क्रमशो",
+          "artha_hi": "क्रमशः"
+        },
+        {
+          "pada": "हृद्यं",
+          "artha_hi": "हृदय के लिए हितकर"
+        },
+        {
+          "pada": "मद्यैः",
+          "artha_hi": "मद्यों के साथ"
+        },
+        {
+          "pada": "फलाम्बुभिः",
+          "artha_hi": "फलों के जल के साथ"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘वमनं तत्र’ आदि से अवस्थाविशेषों में लङ्घन-विशेष कहे गए हैं। ‘तत इति’ का अर्थ है वमन की योजना किए जाने पर।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d04",
+      "label": "4",
+      "kind": "verse",
+      "section_hi": "क्षीर विरेक शमन",
+      "sanskrit": "क्षीरैर्वा सह स ह्यूर्ध्वं गतं दोषं नयत्यधः । शमनं चौषधं रूक्षदुर्बलस्य तदेव तु ।।",
+      "anuvad_hi": "अथवा दूधों के साथ दिया हुआ (विरेचन) ऊपर गए दोष को नीचे ले जाता है; रूक्ष और दुर्बल के लिए वही औषध शमन है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "क्षीरैर्वा सह स ह्यूर्ध्वं गतं दोषं नयत्यधः । शमनं चौषधं रूक्षदुर्बलस्य तदेव तु ।।",
+      "shabdartha": [
+        {
+          "pada": "क्षीरैर्वा",
+          "artha_hi": "दूधों के साथ अथवा"
+        },
+        {
+          "pada": "सह",
+          "artha_hi": "साथ"
+        },
+        {
+          "pada": "ह्यूर्ध्वं",
+          "artha_hi": "ऊपर"
+        },
+        {
+          "pada": "गतं",
+          "artha_hi": "गए हुए"
+        },
+        {
+          "pada": "दोषं",
+          "artha_hi": "दोष को"
+        },
+        {
+          "pada": "नयत्यधः",
+          "artha_hi": "नीचे ले जाता है"
+        },
+        {
+          "pada": "शमनं",
+          "artha_hi": "शमन"
+        },
+        {
+          "pada": "चौषधं",
+          "artha_hi": "और औषध"
+        },
+        {
+          "pada": "रूक्षदुर्बलस्य",
+          "artha_hi": "रूक्ष और दुर्बल के"
+        },
+        {
+          "pada": "तदेव",
+          "artha_hi": "वही"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘स हीति’ से (तात्पर्य है) विरेचनों से। रूक्ष और दुर्बल के लिए वही शमन ही है। बलवान के लिए कहा गया शोधन नहीं है। बलवान के लिए तो—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d05",
+      "label": "5",
+      "kind": "verse",
+      "section_hi": "शुष्क लघु अन्न",
+      "sanskrit": "परिशुष्कं प्रियं सात्म्यमन्नं लघु च शस्यते । उपवासस्तथा यूषा रसाः काम्बलिकाः खलाः ।।",
+      "anuvad_hi": "रस-रहित, प्रिय, सात्म्य और हल्का अन्न प्रशस्त है; तथा उपवास, यूष, रस, काम्बलिक और खल प्रशस्त हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "परिशुष्कं प्रियं सात्म्यमन्नं लघु च शस्यते । उपवासस्तथा यूषा रसाः काम्बलिकाः खलाः ।।",
+      "shabdartha": [
+        {
+          "pada": "परिशुष्कं",
+          "artha_hi": "रस-रहित सूखा"
+        },
+        {
+          "pada": "प्रियं",
+          "artha_hi": "प्रिय"
+        },
+        {
+          "pada": "सात्म्यमन्नं",
+          "artha_hi": "सात्म्य अन्न"
+        },
+        {
+          "pada": "लघु",
+          "artha_hi": "हल्का"
+        },
+        {
+          "pada": "शस्यते",
+          "artha_hi": "प्रशस्त है"
+        },
+        {
+          "pada": "उपवासस्तथा",
+          "artha_hi": "तथा उपवास"
+        },
+        {
+          "pada": "यूषा",
+          "artha_hi": "यूष"
+        },
+        {
+          "pada": "रसाः",
+          "artha_hi": "मांसरस"
+        },
+        {
+          "pada": "काम्बलिकाः",
+          "artha_hi": "काम्बलिक"
+        },
+        {
+          "pada": "खलाः",
+          "artha_hi": "खल"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘परिशुष्कं’ का अर्थ है रस-रहित। रस आदि के लक्षण कृतान्न में कहे गए हैं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d06",
+      "label": "6",
+      "kind": "verse",
+      "section_hi": "शाक लेह स्नानघर्षण",
+      "sanskrit": "शाकानि लेहा भोज्यानि रागषाडवपानकाः । भक्ष्याः शुष्का विचित्राश्च फलानि स्नानघर्षणम् ।।",
+      "anuvad_hi": "शाक, लेह, भोज्य, राग, षाडव, पानक, शुष्क और विचित्र भक्ष्य, फल, स्नान और घर्षण प्रशस्त हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "शाकानि लेहा भोज्यानि रागषाडवपानकाः । भक्ष्याः शुष्का विचित्राश्च फलानि स्नानघर्षणम् ।।",
+      "shabdartha": [
+        {
+          "pada": "शाकानि",
+          "artha_hi": "शाक"
+        },
+        {
+          "pada": "लेहा",
+          "artha_hi": "लेह"
+        },
+        {
+          "pada": "भोज्यानि",
+          "artha_hi": "भोज्य"
+        },
+        {
+          "pada": "रागषाडवपानकाः",
+          "artha_hi": "राग षाडव पानक"
+        },
+        {
+          "pada": "भक्ष्याः",
+          "artha_hi": "भक्ष्य"
+        },
+        {
+          "pada": "शुष्का",
+          "artha_hi": "शुष्क"
+        },
+        {
+          "pada": "विचित्राश्च",
+          "artha_hi": "और विचित्र"
+        },
+        {
+          "pada": "फलानि",
+          "artha_hi": "फल"
+        },
+        {
+          "pada": "स्नानघर्षणम्",
+          "artha_hi": "स्नान और घर्षण"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "घर्षण वह है जिस चूर्ण से अङ्ग घर्षित किया जाता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d07",
+      "label": "7",
+      "kind": "verse",
+      "section_hi": "सुगन्ध शीताम्बु सेवन",
+      "sanskrit": "गन्धाः सुगन्धयो गन्धफलपुष्पान्न पानजाः । भुक्तमात्रस्य सहसा मुखे शीताम्बुसेचनम् ।।",
+      "anuvad_hi": "गन्ध, फल, पुष्प, अन्न और पान से उत्पन्न सुगन्ध गन्ध-द्रव्य प्रशस्त हैं; भोजन किए मात्र के तुरंत सहसा मुख पर शीतल जल का सेवन प्रशस्त है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "गन्धाः सुगन्धयो गन्धफलपुष्पान्न पानजाः । भुक्तमात्रस्य सहसा मुखे शीताम्बुसेचनम् ।।",
+      "shabdartha": [
+        {
+          "pada": "गन्धाः",
+          "artha_hi": "गन्ध-द्रव्य"
+        },
+        {
+          "pada": "सुगन्धयो",
+          "artha_hi": "सुगन्ध"
+        },
+        {
+          "pada": "गन्धफलपुष्पान्न",
+          "artha_hi": "गन्ध फल पुष्प अन्न से उत्पन्न"
+        },
+        {
+          "pada": "पानजाः",
+          "artha_hi": "और पान से उत्पन्न"
+        },
+        {
+          "pada": "भुक्तमात्रस्य",
+          "artha_hi": "भोजन किए मात्र के तुरंत"
+        },
+        {
+          "pada": "सहसा",
+          "artha_hi": "अचानक"
+        },
+        {
+          "pada": "मुखे",
+          "artha_hi": "मुख पर"
+        },
+        {
+          "pada": "शीताम्बुसेचनम्",
+          "artha_hi": "शीतल जल का सेवन"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘गन्धाः’ का अर्थ है सुगन्ध, अर्थात् सुरभियुक्त ही गन्ध आदि से उत्पन्न। गन्ध-शब्द से गन्ध-द्रव्य कहे जाते हैं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d08",
+      "label": "8",
+      "kind": "verse",
+      "section_hi": "वातज छर्दि सर्पि",
+      "sanskrit": "हन्ति मारुतजां छर्दिं सर्पिः पीतं ससैन्धवम् । किञ्चिदुष्णं विशेषेण सकासहृदयद्रवाम् ।।",
+      "anuvad_hi": "सैन्धव सहित पीया हुआ घृत, कुछ उष्ण, वायु से उत्पन्न छर्दि को नष्ट करता है, विशेष रूप से कास और हृदय-द्रव सहित छर्दि को।",
+      "tier": "unimportant",
+      "padaccheda_sa": "हन्ति मारुतजां छर्दिं सर्पिः पीतं ससैन्धवम् । किञ्चिदुष्णं विशेषेण सकासहृदयद्रवाम् ।।",
+      "shabdartha": [
+        {
+          "pada": "हन्ति",
+          "artha_hi": "नष्ट करता है"
+        },
+        {
+          "pada": "मारुतजां",
+          "artha_hi": "वायु से उत्पन्न"
+        },
+        {
+          "pada": "छर्दिं",
+          "artha_hi": "छर्दि को"
+        },
+        {
+          "pada": "सर्पिः",
+          "artha_hi": "घृत"
+        },
+        {
+          "pada": "पीतं",
+          "artha_hi": "पीया हुआ"
+        },
+        {
+          "pada": "ससैन्धवम्",
+          "artha_hi": "सैन्धव सहित"
+        },
+        {
+          "pada": "किञ्चिदुष्णं",
+          "artha_hi": "कुछ उष्ण"
+        },
+        {
+          "pada": "विशेषेण",
+          "artha_hi": "विशेष रूप से"
+        },
+        {
+          "pada": "सकासहृदयद्रवाम्",
+          "artha_hi": "कास और हृदय-द्रव सहित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "सैन्धव सहित घृत वातज छर्दि को नष्ट करता है। वह कास आदि सहित छर्दि को विशेष रूप से नष्ट करता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d09",
+      "label": "9",
+      "kind": "verse",
+      "section_hi": "दाडिमाम्बु सिद्ध सर्पि",
+      "sanskrit": "व्योषत्रिलवणाढ्यं वा सिद्धं वा दाडिमाम्बुना । सशुण्ठीदधिधान्येन पीतं तुल्याम्बु वा पयः ।।",
+      "anuvad_hi": "व्योष और त्रिलवण से युक्त घृत, अथवा दाडिमाम्बु से सिद्ध घृत, शुण्ठी-दधि-धनिया सहित पीया हुआ, अथवा जल के बराबर जल मिला दूध उपयोगी है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "व्योषत्रिलवणाढ्यं वा सिद्धं वा दाडिमाम्बुना । सशुण्ठीदधिधान्येन पीतं तुल्याम्बु वा पयः ।।",
+      "shabdartha": [
+        {
+          "pada": "व्योषत्रिलवणाढ्यं",
+          "artha_hi": "व्योष और त्रिलवण से युक्त"
+        },
+        {
+          "pada": "सिद्धं",
+          "artha_hi": "सिद्ध"
+        },
+        {
+          "pada": "दाडिमाम्बुना",
+          "artha_hi": "दाडिम के जल से"
+        },
+        {
+          "pada": "सशुण्ठीदधिधान्येन",
+          "artha_hi": "शुण्ठी दधि धनिया सहित"
+        },
+        {
+          "pada": "पीतं",
+          "artha_hi": "पीया हुआ"
+        },
+        {
+          "pada": "तुल्याम्बु",
+          "artha_hi": "जल के बराबर"
+        },
+        {
+          "pada": "पयः",
+          "artha_hi": "दूध"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "दाडिम के क्वाथ से, शुण्ठी आदि सहित से घृत सिद्ध किया जाए। जल के बराबर जल मिला दूध पीया हुआ वातज छर्दि को नष्ट करता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d10",
+      "label": "10",
+      "kind": "verse",
+      "section_hi": "वैष्किर रस स्नेहविरेचन",
+      "sanskrit": "व्यक्तसैन्धवसर्पिर्वा फलाम्लो वैष्किरो रसः । स्निग्धं च भोजनं शुण्ठीदधिदाडिमसाधितम् । कोष्णं सलवणं चात्र हितं स्नेहविरेचनम् ।।",
+      "anuvad_hi": "अथवा प्रचुर सैन्धव और सर्पि वाला फलाम्ल वैष्किर रस; शुण्ठी, दधि और दाडिम से साधित स्निग्ध भोजन; यहाँ गुनगुना, लवण सहित स्नेह-विरेचन हितकर है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "व्यक्तसैन्धवसर्पिर्वा फलाम्लो वैष्किरो रसः । स्निग्धं च भोजनं शुण्ठीदधिदाडिमसाधितम् । कोष्णं सलवणं चात्र हितं स्नेहविरेचनम् ।।",
+      "shabdartha": [
+        {
+          "pada": "व्यक्तसैन्धवसर्पिर्वा",
+          "artha_hi": "अथवा प्रचुर सैन्धव और सर्पि वाला"
+        },
+        {
+          "pada": "फलाम्लो",
+          "artha_hi": "फलाम्ल"
+        },
+        {
+          "pada": "वैष्किरो",
+          "artha_hi": "वैष्किर"
+        },
+        {
+          "pada": "रसः",
+          "artha_hi": "रस"
+        },
+        {
+          "pada": "स्निग्धं",
+          "artha_hi": "स्निग्ध"
+        },
+        {
+          "pada": "भोजनं",
+          "artha_hi": "भोजन"
+        },
+        {
+          "pada": "शुण्ठीदधिदाडिमसाधितम्",
+          "artha_hi": "शुण्ठी दधि दाडिम से साधित"
+        },
+        {
+          "pada": "कोष्णं",
+          "artha_hi": "गुनगुना"
+        },
+        {
+          "pada": "सलवणं",
+          "artha_hi": "लवण सहित"
+        },
+        {
+          "pada": "हितं",
+          "artha_hi": "हितकर"
+        },
+        {
+          "pada": "स्नेहविरेचनम्",
+          "artha_hi": "स्नेह-विरेचन"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "जिसमें वैष्किर रस में प्रचुर सैन्धव और सर्पि हों, वह वैष्किर रस है। ‘कोष्णं सलवणं च’ यह भोजन का विशेषण है। यहाँ वातज छर्दि में स्नेह-विरेचन हितकर है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d11",
+      "label": "11",
+      "kind": "verse",
+      "section_hi": "पित्तज विरेकार्थ त्रिवृत्",
+      "sanskrit": "पित्तजायां विरेकार्थः द्राक्षेक्षुस्वरसैस्त्रिवृत् । सर्पिर्वा तैल्वकं योज्यं वृद्धं च श्लेष्मधामगम् ।।",
+      "anuvad_hi": "पित्त से उत्पन्न छर्दि में विरेचन के लिए द्राक्षा और इक्षु के स्वरसों के साथ त्रिवृत्त, अथवा घृत, अथवा तैल्वक योजना करे; श्लेष्म-स्थान को गए हुए वृद्ध पित्त में भी वही योजना करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पित्तजायां विरेकार्थः द्राक्षेक्षुस्वरसैस्त्रिवृत् । सर्पिर्वा तैल्वकं योज्यं वृद्धं च श्लेष्मधामगम् ।।",
+      "shabdartha": [
+        {
+          "pada": "पित्तजायां",
+          "artha_hi": "पित्त से उत्पन्न (छर्दि) में"
+        },
+        {
+          "pada": "विरेकार्थः",
+          "artha_hi": "विरेचन के लिए"
+        },
+        {
+          "pada": "द्राक्षेक्षुस्वरसैस्त्रिवृत्",
+          "artha_hi": "द्राक्षा और इक्षु के स्वरसों के साथ त्रिवृत्त"
+        },
+        {
+          "pada": "सर्पिर्वा",
+          "artha_hi": "अथवा घृत"
+        },
+        {
+          "pada": "तैल्वकं",
+          "artha_hi": "तैल्वक"
+        },
+        {
+          "pada": "योज्यं",
+          "artha_hi": "योजना करे"
+        },
+        {
+          "pada": "वृद्धं",
+          "artha_hi": "वृद्ध"
+        },
+        {
+          "pada": "श्लेष्मधामगम्",
+          "artha_hi": "श्लेष्म-स्थान को गए हुए (पित्त में)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘पित्तजायां’ सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d12",
+      "label": "12",
+      "kind": "verse",
+      "section_hi": "पित्त ऊर्ध्वहरण मन्थ",
+      "sanskrit": "ऊर्ध्वमेव हरेत् पित्तं स्वादुतिक्तैर्विशुद्धिमान् । पिबेन्मन्थं यवागूं वा लाजैः समधुशर्करैः । मुद्गजाङ्गलजैरद्याद्व्यञ्जनैः शालिषष्टिकम् ।।",
+      "anuvad_hi": "शुद्ध हुआ रोगी स्वादु और तिक्त द्रव्यों से पित्त का ऊपर ही हरण करे; मधु और शर्करा सहित लाजों के साथ मन्थ अथवा यवागू पिए; मुद्ग और जाङ्गल व्यञ्जनों के साथ शालि और षष्टिक खाए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "ऊर्ध्वमेव हरेत् पित्तं स्वादुतिक्तैर्विशुद्धिमान् । पिबेन्मन्थं यवागूं वा लाजैः समधुशर्करैः । मुद्गजाङ्गलजैरद्याद्व्यञ्जनैः शालिषष्टिकम् ।।",
+      "shabdartha": [
+        {
+          "pada": "ऊर्ध्वमेव",
+          "artha_hi": "ऊपर ही"
+        },
+        {
+          "pada": "हरेत्",
+          "artha_hi": "हरण करे"
+        },
+        {
+          "pada": "पित्तं",
+          "artha_hi": "पित्त को"
+        },
+        {
+          "pada": "स्वादुतिक्तैर्विशुद्धिमान्",
+          "artha_hi": "स्वादु और तिक्त से शुद्ध हुआ"
+        },
+        {
+          "pada": "पिबेन्मन्थं",
+          "artha_hi": "मन्थ पिए"
+        },
+        {
+          "pada": "यवागूं",
+          "artha_hi": "यवागू"
+        },
+        {
+          "pada": "लाजैः",
+          "artha_hi": "लाजों के साथ"
+        },
+        {
+          "pada": "समधुशर्करैः",
+          "artha_hi": "मधु और शर्करा सहित"
+        },
+        {
+          "pada": "मुद्गजाङ्गलजैरद्याद्व्यञ्जनैः",
+          "artha_hi": "मुद्ग और जाङ्गल वाले व्यञ्जनों के साथ"
+        },
+        {
+          "pada": "शालिषष्टिकम्",
+          "artha_hi": "शालि और षष्टिक"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "वृद्ध, श्लेष्म-स्थान को गए हुए पित्त को स्वादु और तिक्त औषधों से ऊपर ही हरण करे, अर्थात् वमन ही कराए, परन्तु विरेचन न कराए। और जो इस प्रकार विशुद्ध हुआ है, वह उसी दिन मधु और शर्करा सहित लाजों के साथ मन्थ अथवा यवागू पिए। सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d13",
+      "label": "13",
+      "kind": "verse",
+      "section_hi": "मृद्भृष्ट जल द्राक्षारस",
+      "sanskrit": "मृद्भृष्टलोष्टप्रभवं सुशीतं सलिलं पिबेत् । मुद्गोशीरकणाधान्यैः सह वा संस्थितं निशाम् । द्राक्षारसं रसञ्चेक्षोर्गुडूच्यम्बु पयोऽपि ।।",
+      "anuvad_hi": "मृद्भृष्ट लोष्ट से उत्पन्न अत्यन्त शीतल जल पिए; अथवा मुद्ग, उशीर, कणा और धनिया के साथ रात भर रखा हुआ जल पिए; द्राक्षा का रस, इक्षु का रस, गुडूची का जल, दूध भी पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "मृद्भृष्टलोष्टप्रभवं सुशीतं सलिलं पिबेत् । मुद्गोशीरकणाधान्यैः सह वा संस्थितं निशाम् । द्राक्षारसं रसञ्चेक्षोर्गुडूच्यम्बु पयः अपि ।।",
+      "shabdartha": [
+        {
+          "pada": "मृद्भृष्टलोष्टप्रभवं",
+          "artha_hi": "मृद्भृष्ट लोष्ट से उत्पन्न"
+        },
+        {
+          "pada": "सुशीतं",
+          "artha_hi": "अत्यन्त शीत"
+        },
+        {
+          "pada": "सलिलं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        },
+        {
+          "pada": "मुद्गोशीरकणाधान्यैः",
+          "artha_hi": "मुद्ग उशीर कणा धनिया के साथ"
+        },
+        {
+          "pada": "संस्थितं",
+          "artha_hi": "रखा हुआ"
+        },
+        {
+          "pada": "निशाम्",
+          "artha_hi": "रात भर"
+        },
+        {
+          "pada": "द्राक्षारसं",
+          "artha_hi": "द्राक्षा का रस"
+        },
+        {
+          "pada": "रसञ्चेक्षोर्गुडूच्यम्बु",
+          "artha_hi": "और इक्षु का रस गुडूची का जल"
+        },
+        {
+          "pada": "पयोऽपि",
+          "artha_hi": "दूध भी"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "तप्त मृल्लोष्टों से तपाकर शीतल किया हुआ जल पिए। मुद्ग आदि के साथ रात भर स्थित जल दूसरे दिन पिए।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d14",
+      "label": "14",
+      "kind": "verse",
+      "section_hi": "जम्ब्वाम्र क्वाथ क्षौद्रयुत",
+      "sanskrit": "जम्ब्वाम्रपल्लवोशीरवटाश्वत्थाङ्कुरोद्भवः । क्वाथः क्षौद्रयुतः पीतः शीतो वा विनियच्छति ।।",
+      "anuvad_hi": "जम्बू और आम्र के पल्लवों, उशीर, वट और अश्वत्थ के अङ्कुरों से उत्पन्न क्वाथ, मधु से युक्त पीया हुआ अथवा शीतल पीया हुआ निवारण करता है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "जम्ब्वाम्रपल्लवोशीरवटाश्वत्थाङ्कुरोद्भवः । क्वाथः क्षौद्रयुतः पीतः शीतो वा विनियच्छति ।।",
+      "shabdartha": [
+        {
+          "pada": "जम्ब्वाम्रपल्लवोशीरवटाश्वत्थाङ्कुरोद्भवः",
+          "artha_hi": "जम्बू आम्र पल्लव उशीर वट अश्वत्थ अङ्कुरों से उत्पन्न"
+        },
+        {
+          "pada": "क्वाथः",
+          "artha_hi": "क्वाथ"
+        },
+        {
+          "pada": "क्षौद्रयुतः",
+          "artha_hi": "मधु से युक्त"
+        },
+        {
+          "pada": "पीतः",
+          "artha_hi": "पीया हुआ"
+        },
+        {
+          "pada": "शीतो",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "विनियच्छति",
+          "artha_hi": "निवारण करता है"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "जम्बू, आम्र आदि से बना क्वाथ अथवा शीत कषाय पीया हुआ छर्दि आदि को निवारण करता है, अर्थात् नष्ट करता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d15",
+      "label": "15",
+      "kind": "verse",
+      "section_hi": "धात्रीरस मुद्गदलाम्बु",
+      "sanskrit": "छर्दिं ज्वरमतीसारं मूर्छां तृष्णां च दुर्जयाम् । धात्रीरसेन शीतं वा पिबेन्मुद्गदलाम्बु वा ।।",
+      "anuvad_hi": "छर्दि, ज्वर, अतिसार, मूर्छा और दुर्जय तृष्णा को निवारण हेतु शीतल धात्री-रस के साथ पिए, अथवा मुद्गदल का जल पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "छर्दिं ज्वरमतीसारं मूर्छां तृष्णां च दुर्जयाम् । धात्रीरसेन शीतं वा पिबेन्मुद्गदलाम्बु वा ।।",
+      "shabdartha": [
+        {
+          "pada": "छर्दिं",
+          "artha_hi": "छर्दि को"
+        },
+        {
+          "pada": "ज्वरमतीसारं",
+          "artha_hi": "ज्वर और अतिसार को"
+        },
+        {
+          "pada": "मूर्छां",
+          "artha_hi": "मूर्छा को"
+        },
+        {
+          "pada": "तृष्णां",
+          "artha_hi": "तृष्णा को"
+        },
+        {
+          "pada": "दुर्जयाम्",
+          "artha_hi": "दुर्जय"
+        },
+        {
+          "pada": "धात्रीरसेन",
+          "artha_hi": "धात्री के रस के साथ"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "पिबेन्मुद्गदलाम्बु",
+          "artha_hi": "मुद्गदल का जल"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "एक भी प्रयोग मधु के साथ दूसरे में भी है। सुबोध है। चन्दन आदि को पीसकर शीतल जल के साथ पिए।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d16",
+      "label": "16",
+      "kind": "verse",
+      "section_hi": "कोलमज्जा अञ्जन रजांसि",
+      "sanskrit": "कोलमज्जासितालाजमक्षिकाविट्कणाञ्जनम् । कोलास्थिमज्जास्रोतोजलाजोत्पलरजांसि वा ।।",
+      "anuvad_hi": "कोल की मज्जा, सिता, लाजा, माक्षिक, विट्कणा और अञ्जन; अथवा कोल की अस्थि-मज्जा, स्रोतोजल और उत्पल-रज चाटने के द्रव्य हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कोलमज्जासितालाजमक्षिकाविट्कणाञ्जनम् । कोलास्थिमज्जास्रोतोजलाजोत्पलरजांसि वा ।।",
+      "shabdartha": [
+        {
+          "pada": "कोलमज्जासितालाजमक्षिकाविट्कणाञ्जनम्",
+          "artha_hi": "कोल की मज्जा सिता लाजा माक्षिक विट्कणा अञ्जन"
+        },
+        {
+          "pada": "कोलास्थिमज्जास्रोतोजलाजोत्पलरजांसि",
+          "artha_hi": "कोल की अस्थि-मज्जा स्रोतोजल उत्पल-रज"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-8 से समूह-10 के एकरूप टीका-समुच्चय के प्रथम वाक्य (एक भी प्रयोग मधु के साथ दूसरे में भी) में है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d17",
+      "label": "17",
+      "kind": "verse",
+      "section_hi": "हरड़ द्राक्षा बदर",
+      "sanskrit": "लिह्यात् क्षौद्रेण पथ्यां वा द्राक्षां वा बदराणि वा । पिबेच्छीताम्बुना शालिस्वर्णगैरिकजं रजः । पिष्टं वा चन्दनद्राक्षामांसीसेव्याम्बुगैरिकम् ।।",
+      "anuvad_hi": "हरड़, द्राक्षा अथवा बेरों को मधु के साथ चाटे; शीतल जल के साथ शालि, स्वर्ण और गैरिक से उत्पन्न रज पिए; अथवा चन्दन, द्राक्षा, मांसी, सेव्य, जल और गैरिक को पीसकर पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "लिह्यात् क्षौद्रेण पथ्यां वा द्राक्षां वा बदराणि वा । पिबेच्छीताम्बुना शालिस्वर्णगैरिकजं रजः । पिष्टं वा चन्दनद्राक्षामांसीसेव्याम्बुगैरिकम् ।।",
+      "shabdartha": [
+        {
+          "pada": "लिह्यात्",
+          "artha_hi": "चाटे"
+        },
+        {
+          "pada": "क्षौद्रेण",
+          "artha_hi": "मधु के साथ"
+        },
+        {
+          "pada": "पथ्यां",
+          "artha_hi": "हरड़ को"
+        },
+        {
+          "pada": "द्राक्षां",
+          "artha_hi": "द्राक्षा को"
+        },
+        {
+          "pada": "बदराणि",
+          "artha_hi": "बेरों को"
+        },
+        {
+          "pada": "पिबेच्छीताम्बुना",
+          "artha_hi": "शीतल जल के साथ पिए"
+        },
+        {
+          "pada": "शालिस्वर्णगैरिकजं",
+          "artha_hi": "शालि स्वर्ण गैरिक से उत्पन्न"
+        },
+        {
+          "pada": "रजः",
+          "artha_hi": "रज चूर्ण"
+        },
+        {
+          "pada": "पिष्टं",
+          "artha_hi": "पीसा हुआ"
+        },
+        {
+          "pada": "चन्दनद्राक्षामांसीसेव्याम्बुगैरिकम्",
+          "artha_hi": "चन्दन द्राक्षा मांसी सेव्य जल गैरिक"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-8 से समूह-10 के एकरूप टीका-समुच्चय के अंतिम वाक्य (चन्दन आदि को पीसकर शीतल जल के साथ पिए) तथा प्रथम वाक्य (मधु के साथ चाटने) में है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d18",
+      "label": "18",
+      "kind": "verse",
+      "section_hi": "शालितण्डुल जल मधूकादि",
+      "sanskrit": "शालितण्डुलतोयेन पिबेद्वा ससितामधु । मधूकमधुकद्राक्षाकमलामलकाम्बुदम् ।।",
+      "anuvad_hi": "अथवा सिता और मधु सहित शालि-तण्डुल-जल से पिए; मधूक, मधुक, द्राक्षा, कमल, आमलक और अम्बुद पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "शालितण्डुलतोयेन पिबेद्वा ससितामधु । मधूकमधुकद्राक्षाकमलामलकाम्बुदम् ।।",
+      "shabdartha": [
+        {
+          "pada": "शालितण्डुलतोयेन",
+          "artha_hi": "शालि-तण्डुल के जल से"
+        },
+        {
+          "pada": "पिबेद्वा",
+          "artha_hi": "अथवा पिए"
+        },
+        {
+          "pada": "ससितामधु",
+          "artha_hi": "सिता और मधु सहित"
+        },
+        {
+          "pada": "मधूकमधुकद्राक्षाकमलामलकाम्बुदम्",
+          "artha_hi": "मधूक मधुक द्राक्षा कमल आमलक अम्बुद"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "मधूक आदि को सिता और मधु सहित शालि-तण्डुल के प्रक्षालन-जल से पिए; मूर्वा का प्रयोग माक्षिक सहित है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d19",
+      "label": "19",
+      "kind": "verse",
+      "section_hi": "सारिवा मूर्वा मधुक",
+      "sanskrit": "ससारिवापरूषाक्षं मूर्वां वा माक्षिकान्विताम् । मधुकं सात्मगुप्तं वा शीतं धात्रीरसेन वा ।।",
+      "anuvad_hi": "सारिवा और परूषक सहित पिए; अथवा मूर्वा को माक्षिक से युक्त पिए; अथवा मधुक का कपिकच्छु सहित प्रयोग करे; अथवा शीतल धात्री-रस के साथ पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "ससारिवापरूषाक्षं मूर्वां वा माक्षिकान्विताम् । मधुकं सात्मगुप्तं वा शीतं धात्रीरसेन वा ।।",
+      "shabdartha": [
+        {
+          "pada": "ससारिवापरूषाक्षं",
+          "artha_hi": "सारिवा और परूषक सहित"
+        },
+        {
+          "pada": "मूर्वां",
+          "artha_hi": "मूर्वा को"
+        },
+        {
+          "pada": "माक्षिकान्विताम्",
+          "artha_hi": "माक्षिक से युक्त"
+        },
+        {
+          "pada": "मधुकं",
+          "artha_hi": "मधुक"
+        },
+        {
+          "pada": "सात्मगुप्तं",
+          "artha_hi": "कपिकच्छु सहित"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "धात्रीरसेन",
+          "artha_hi": "धात्री के रस के साथ"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "मधुक कपिकच्छु सहित माक्षिक से युक्त है। शीतल चन्दन धात्री के फल के रस के साथ—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d20",
+      "label": "20",
+      "kind": "verse",
+      "section_hi": "कफज वमन उपवास",
+      "sanskrit": "कफजायां वमेन्निम्बकृष्णापिण्डीतसर्षपैः । युक्तेन कोष्णतोयेन दुर्बलं चोपवासयेत् ।।",
+      "anuvad_hi": "कफ से उत्पन्न छर्दि में निम्ब, कृष्णा, पिण्डीत और सर्षप से युक्त गुनगुने जल से वमन करे; दुर्बल को उपवास कराए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कफजायां वमेन्निम्बकृष्णापिण्डीतसर्षपैः । युक्तेन कोष्णतोयेन दुर्बलं चोपवासयेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "कफजायां",
+          "artha_hi": "कफ से उत्पन्न (छर्दि) में"
+        },
+        {
+          "pada": "वमेन्निम्बकृष्णापिण्डीतसर्षपैः",
+          "artha_hi": "निम्ब कृष्णा पिण्डीत सर्षप से वमन करे"
+        },
+        {
+          "pada": "युक्तेन",
+          "artha_hi": "युक्त"
+        },
+        {
+          "pada": "कोष्णतोयेन",
+          "artha_hi": "गुनगुने जल से"
+        },
+        {
+          "pada": "दुर्बलं",
+          "artha_hi": "दुर्बल को"
+        },
+        {
+          "pada": "चोपवासयेत्",
+          "artha_hi": "और उपवास कराए"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "निम्ब आदि के रस से युक्त गुनगुने जल से कफज छर्दि में वमन करे। दुर्बल के लिए उपवास है, वमन नहीं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d21",
+      "label": "21",
+      "kind": "verse",
+      "section_hi": "आरग्वध निर्यूह त्रिफला",
+      "sanskrit": "आरग्वधादेर्निर्यूहं शीतं क्षौद्रयुतं पिबेत् । त्रिफलाकणचव्याद्वा पेयां पत्रैः करञ्जजैः ।।",
+      "anuvad_hi": "आरग्वध आदि का शीतल निर्यूह मधु से युक्त पिए; अथवा त्रिफला, कणा और चव्य आदि से बनी पेया करञ्ज के पत्रों के साथ पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "आरग्वधादेर्निर्यूहं शीतं क्षौद्रयुतं पिबेत् । त्रिफलाकणचव्याद्वा पेयां पत्रैः करञ्जजैः ।।",
+      "shabdartha": [
+        {
+          "pada": "आरग्वधादेर्निर्यूहं",
+          "artha_hi": "आरग्वध आदि का निर्यूह"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "क्षौद्रयुतं",
+          "artha_hi": "मधु से युक्त"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        },
+        {
+          "pada": "त्रिफलाकणचव्याद्वा",
+          "artha_hi": "अथवा त्रिफला कणा चव्य आदि से"
+        },
+        {
+          "pada": "पेयां",
+          "artha_hi": "पेया"
+        },
+        {
+          "pada": "पत्रैः",
+          "artha_hi": "पत्रों के साथ"
+        },
+        {
+          "pada": "करञ्जजैः",
+          "artha_hi": "करञ्ज से उत्पन्न"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आरग्वध आदि का निर्यूह कषाय है, अत्यन्त शीतल। त्रिफला आदि का निर्यूह पिए। करञ्ज के पत्रों के साथ पेया, छर्दि को नष्ट करने वाले औषध दे।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d22",
+      "label": "22",
+      "kind": "verse",
+      "section_hi": "मन्थ कफघ्न राग",
+      "sanskrit": "मन्थान्यवैर्वा बहुशश्छर्दिघ्नौषधभावितैः । कफघ्नमन्नं हृद्यं च रागाः सार्जकभूस्तृणाः ।।",
+      "anuvad_hi": "अथवा बहुत बार छर्दि-निवारक औषधों से भावित यवों के मन्थों से उपवास कराए; कफ को नष्ट करने वाला और हृदय के लिए हितकर अन्न, अर्जक और भूस्तृण सहित राग दे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "मन्थान्यवैर्वा बहुशश्छर्दिघ्नौषधभावितैः । कफघ्नमन्नं हृद्यं च रागाः सार्जकभूस्तृणाः ।।",
+      "shabdartha": [
+        {
+          "pada": "मन्थान्यवैर्वा",
+          "artha_hi": "अथवा यवों के मन्थों से"
+        },
+        {
+          "pada": "बहुशश्छर्दिघ्नौषधभावितैः",
+          "artha_hi": "बहुत बार छर्दिनिवारक औषधों से भावित"
+        },
+        {
+          "pada": "कफघ्नमन्नं",
+          "artha_hi": "कफ को नष्ट करने वाला अन्न"
+        },
+        {
+          "pada": "हृद्यं",
+          "artha_hi": "हृदय के लिए हितकर"
+        },
+        {
+          "pada": "रागाः",
+          "artha_hi": "राग"
+        },
+        {
+          "pada": "सार्जकभूस्तृणाः",
+          "artha_hi": "अर्जक और भूस्तृण सहित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "जालाम्ल, बदर, दाडिम, यव, षष्टिक, मातुलुङ्ग और सेव्य द्रव्य हैं। जम्बू और आम्र के पल्लव तथा मृत्तिका भी वमन को रोकने वाले हैं। इनके क्वाथ से शुष्क यव बार-बार भावित किए जाते हैं। उनसे सक्तू किए जाते हैं। अर्जक कुठेरक है। भूस्तृण सूक्ष्म पत्रों वाला है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d23",
+      "label": "23",
+      "kind": "verse",
+      "section_hi": "मनःशिला कपित्थ स्वरस",
+      "sanskrit": "लीढं मनश्शिलाकृष्णामरिचं बीजपूरकात् । स्वरसेन कपित्थाच्च सक्षौद्रेण वमिं जयेत् ।।",
+      "anuvad_hi": "मनःशिला, कृष्णा और मरिच का चाटा हुआ प्रयोग बीजपूर के स्वरस से और कपित्थ के स्वरस से, मधु सहित, वमन को जीते।",
+      "tier": "unimportant",
+      "padaccheda_sa": "लीढं मनश्शिलाकृष्णामरिचं बीजपूरकात् । स्वरसेन कपित्थाच्च सक्षौद्रेण वमिं जयेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "लीढं",
+          "artha_hi": "चाटा हुआ"
+        },
+        {
+          "pada": "मनश्शिलाकृष्णामरिचं",
+          "artha_hi": "मनःशिला कृष्णा मरिच"
+        },
+        {
+          "pada": "बीजपूरकात्",
+          "artha_hi": "बीजपूर से"
+        },
+        {
+          "pada": "स्वरसेन",
+          "artha_hi": "स्वरस से"
+        },
+        {
+          "pada": "कपित्थाच्च",
+          "artha_hi": "और कपित्थ से"
+        },
+        {
+          "pada": "सक्षौद्रेण",
+          "artha_hi": "मधु सहित"
+        },
+        {
+          "pada": "वमिं",
+          "artha_hi": "वमन को"
+        },
+        {
+          "pada": "जयेत्",
+          "artha_hi": "जीते"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "मनःशिला आदि का प्रयोग कपित्थ और बीजपूर के स्वरस तथा माक्षिक के साथ करे।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d24",
+      "label": "24",
+      "kind": "verse",
+      "section_hi": "मुस्ता शृङ्गी कोलाम्ल",
+      "sanskrit": "समुस्तां मधुना शृङ्गीं कोलाम्लं वा सजाम्बवम् । तद्वद्विडङ्गत्रिफलाकृमिघ्नपरिपेलवम् ।।",
+      "anuvad_hi": "मुस्ता सहित शृङ्गी को मधु के साथ दे; अथवा जाम्बव सहित कोलाम्ल को मधु के साथ दे; उसी प्रकार विडङ्ग, त्रिफला, कृमिघ्न और परिपेलव मधु के साथ दे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "समुस्तां मधुना शृङ्गीं कोलाम्लं वा सजाम्बवम् । तद्वत्विडङ्गत्रिफलाकृमिघ्नपरिपेलवम् ।।",
+      "shabdartha": [
+        {
+          "pada": "समुस्तां",
+          "artha_hi": "मुस्ता सहित"
+        },
+        {
+          "pada": "मधुना",
+          "artha_hi": "मधु के साथ"
+        },
+        {
+          "pada": "शृङ्गीं",
+          "artha_hi": "शृङ्गी को"
+        },
+        {
+          "pada": "कोलाम्लं",
+          "artha_hi": "कोलाम्ल को"
+        },
+        {
+          "pada": "सजाम्बवम्",
+          "artha_hi": "जाम्बव सहित"
+        },
+        {
+          "pada": "तद्वद्विडङ्गत्रिफलाकृमिघ्नपरिपेलवम्",
+          "artha_hi": "उसी प्रकार विडङ्ग त्रिफला कृमिघ्न परिपेलव"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "कोलाम्ल जाम्बव सहित मधु के साथ दे। ‘तद्वद्’ से तात्पर्य है मधु के साथ विडङ्ग और त्रिफला एक प्रयोग है। दूसरा प्रयोग विडङ्ग परिपेलव के साथ है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d25",
+      "label": "25",
+      "kind": "verse",
+      "section_hi": "दुरालभा कपित्थ त्र्यूषण",
+      "sanskrit": "तद्वद्दुरालभां खादेत् कपित्थं त्र्यूषणेन वा । अनुकूलोपचारेण याति द्विष्टार्थजा शमम् ।।",
+      "anuvad_hi": "उसी प्रकार दुरालभा को खाए; अथवा कपित्थ को त्र्यूषण के साथ खाए; अप्रिय पदार्थ से उत्पन्न छर्दि अनुकूल उपचार से शान्ति को प्राप्त होती है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "तद्वत्दुरालभां खादेत् कपित्थं त्र्यूषणेन वा । अनुकूलोपचारेण याति द्विष्टार्थजा शमम् ।।",
+      "shabdartha": [
+        {
+          "pada": "तद्वद्दुरालभां",
+          "artha_hi": "उसी प्रकार दुरालभा को"
+        },
+        {
+          "pada": "खादेत्",
+          "artha_hi": "खाए"
+        },
+        {
+          "pada": "कपित्थं",
+          "artha_hi": "कपित्थ को"
+        },
+        {
+          "pada": "त्र्यूषणेन",
+          "artha_hi": "त्र्यूषण के साथ"
+        },
+        {
+          "pada": "अनुकूलोपचारेण",
+          "artha_hi": "अनुकूल उपचार से"
+        },
+        {
+          "pada": "याति",
+          "artha_hi": "जाता है"
+        },
+        {
+          "pada": "द्विष्टार्थजा",
+          "artha_hi": "अप्रिय पदार्थ से उत्पन्न"
+        },
+        {
+          "pada": "शमम्",
+          "artha_hi": "शान्ति को"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "दुरालभा को उसी प्रकार, अर्थात् मधु के साथ, खाए। त्र्यूषण के साथ कपित्थ को खाए। ‘अनुकूलोपचारेण’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d26",
+      "label": "26",
+      "kind": "verse",
+      "section_hi": "कृमिजा परिशेष तद्भव",
+      "sanskrit": "कृमिजा कृमिहृद्रोगगदितैश्च भिषग्जितैः । यथास्वं परिशिष्टाश्च तत्कृताश्च तथामयाः ।।",
+      "anuvad_hi": "कृमियों से उत्पन्न छर्दि कृमि-हृद्रोग में कहे गए चिकित्सकों द्वारा निर्दिष्ट उपायों से शान्त होती है; यथास्व उपचार से परिशिष्ट छर्दियाँ और उससे उत्पन्न रोग भी शान्त होते हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कृमिजा कृमिहृद्रोगगदितैश्च भिषग्जितैः । यथास्वं परिशिष्टाश्च तत्कृताश्च तथामयाः ।।",
+      "shabdartha": [
+        {
+          "pada": "कृमिजा",
+          "artha_hi": "कृमियों से उत्पन्न"
+        },
+        {
+          "pada": "कृमिहृद्रोगगदितैश्च",
+          "artha_hi": "और कृमि-हृद्रोग में कहे गए"
+        },
+        {
+          "pada": "भिषग्जितैः",
+          "artha_hi": "चिकित्सकों द्वारा निर्दिष्ट (उपायों से)"
+        },
+        {
+          "pada": "यथास्वं",
+          "artha_hi": "यथास्व अपने-अपने (उपचार से)"
+        },
+        {
+          "pada": "परिशिष्टाश्च",
+          "artha_hi": "और परिशिष्ट"
+        },
+        {
+          "pada": "तत्कृताश्च",
+          "artha_hi": "और उससे उत्पन्न"
+        },
+        {
+          "pada": "तथामयाः",
+          "artha_hi": "तथा रोग"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "शेष छर्दियाँ तृष्णा, मद और दौर्हृद से उत्पन्न हैं, वे यथास्व वात आदि के औषध से शान्ति को प्राप्त होती हैं। उससे उत्पन्न तृष्णा-छर्दि आदि से उत्पन्न रोग यथास्व औषधों से शान्ति को प्राप्त होते हैं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d27",
+      "label": "27",
+      "kind": "verse",
+      "section_hi": "प्रसक्त छर्दि जय",
+      "sanskrit": "त्वरमाणो जयेच्छर्दिं प्रसक्तामनुबन्धिनीम् । कोष्ठाश्रयमहामर्मपीडाकरतरा हि सा ।।",
+      "anuvad_hi": "प्रसक्त और अनुबन्धिनी छर्दि को शीघ्रता करता हुआ जीते, क्योंकि वह कोष्ठ में स्थित महामर्म हृदय को पीड़ा पहुँचाने वाली होने से अधिक पीड़ाकारक है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "त्वरमाणो जयेच्छर्दिं प्रसक्तामनुबन्धिनीम् । कोष्ठाश्रयमहामर्मपीडाकरतरा हि सा ।।",
+      "shabdartha": [
+        {
+          "pada": "त्वरमाणो",
+          "artha_hi": "शीघ्रता करता हुआ"
+        },
+        {
+          "pada": "जयेच्छर्दिं",
+          "artha_hi": "छर्दि को जीते"
+        },
+        {
+          "pada": "प्रसक्तामनुबन्धिनीम्",
+          "artha_hi": "प्रसक्त और अनुबन्धिनी"
+        },
+        {
+          "pada": "कोष्ठाश्रयमहामर्मपीडाकरतरा",
+          "artha_hi": "कोष्ठ में स्थित महामर्म को पीड़ा पहुँचाने वाली होने से अधिक पीड़ाकारक"
+        },
+        {
+          "pada": "हि",
+          "artha_hi": "क्योंकि"
+        },
+        {
+          "pada": "सा",
+          "artha_hi": "वह"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "प्रसक्त, अर्थात् अनुबन्ध को ग्रहण किए हुए छर्दि को शीघ्रता करता हुआ जीते, क्योंकि वह छर्दि महामर्म हृदय के कोष्ठ में स्थित होने से अधिक पीड़ा करने वाली होती है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d28",
+      "label": "28",
+      "kind": "verse",
+      "section_hi": "अन्न अभाव धातुक्षय",
+      "sanskrit": "नचान्नेन विना कायस्तन्मयो वर्ततेऽपि च । धातुक्षयोऽतिवमथौ समीरणसमीरणात् ।।",
+      "anuvad_hi": "और अन्न के बिना तन्मय शरीर रहता भी है; अतिवमन में वात-प्रकोप से धातुओं का क्षय होता है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "नचान्नेन विना कायस्तन्मयो वर्तते अपि च । धातुक्षयः अतिवमथौ समीरणसमीरणात् ।।",
+      "shabdartha": [
+        {
+          "pada": "नचान्नेन",
+          "artha_hi": "और अन्न के बिना"
+        },
+        {
+          "pada": "विना",
+          "artha_hi": "बिना"
+        },
+        {
+          "pada": "कायस्तन्मयो",
+          "artha_hi": "तन्मय शरीर"
+        },
+        {
+          "pada": "वर्ततेऽपि",
+          "artha_hi": "रहता भी है"
+        },
+        {
+          "pada": "धातुक्षयोऽतिवमथौ",
+          "artha_hi": "धातुओं का क्षय"
+        },
+        {
+          "pada": "धातुक्षयोऽतिवमथौ",
+          "artha_hi": "अतिवमन में"
+        },
+        {
+          "pada": "समीरणसमीरणात्",
+          "artha_hi": "वात-प्रकोप से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "अन्न के वमन से तन्मय शरीर नहीं रहता। ‘अपि च’ समुच्चय में है। सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d29",
+      "label": "29",
+      "kind": "verse",
+      "section_hi": "वमनातियोग क्रम स्तम्भन",
+      "sanskrit": "नियतं जायते तस्माद्द्रुतं तत्र प्रयोजयेत् । प्रच्छर्दनातियोगोक्तं क्रमं स्तम्भनबृंहणम् ।।",
+      "anuvad_hi": "इसलिए निश्चित रूप से धातुक्षय उत्पन्न होता है; इसलिए वहाँ शीघ्र वमनातियोग में कहे गए स्तम्भन और बृंहण क्रम की योजना करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "नियतं जायते तस्माद्द्रुतं तत्र प्रयोजयेत् । प्रच्छर्दनातियोगोक्तं क्रमं स्तम्भनबृंहणम् ।।",
+      "shabdartha": [
+        {
+          "pada": "नियतं",
+          "artha_hi": "निश्चित रूप से"
+        },
+        {
+          "pada": "जायते",
+          "artha_hi": "उत्पन्न होता है"
+        },
+        {
+          "pada": "तस्माद्द्रुतं",
+          "artha_hi": "इसलिए शीघ्र"
+        },
+        {
+          "pada": "तत्र",
+          "artha_hi": "वहाँ"
+        },
+        {
+          "pada": "प्रयोजयेत्",
+          "artha_hi": "योजना करे"
+        },
+        {
+          "pada": "प्रच्छर्दनातियोगोक्तं",
+          "artha_hi": "वमनातियोग में कहे गए"
+        },
+        {
+          "pada": "क्रमं",
+          "artha_hi": "क्रम को"
+        },
+        {
+          "pada": "स्तम्भनबृंहणम्",
+          "artha_hi": "स्तम्भन और बृंहण"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "वहाँ वमन में वमनातियोग में कहे गए क्रम को शीघ्र योजना करे।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d30",
+      "label": "30",
+      "kind": "verse",
+      "section_hi": "सर्पिगुड क्षीर विधान",
+      "sanskrit": "सर्पिर्गुडान् रसान् क्षीरं घृतं कल्याणजीवनम् । धान्वन्तरं त्र्यूषणं वा दोषदेहानुरोधतः ।।",
+      "anuvad_hi": "दोष और देह के अनुसार घृत, गुड़, रस, दूध, घृत, कल्याणक, जीवन, अथवा धान्वन्तर, अथवा त्र्यूषण की योजना करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सर्पिर्गुडान् रसान् क्षीरं घृतं कल्याणजीवनम् । धान्वन्तरं त्र्यूषणं वा दोषदेहानुरोधतः ।।",
+      "shabdartha": [
+        {
+          "pada": "सर्पिर्गुडान्",
+          "artha_hi": "घृत और गुड़"
+        },
+        {
+          "pada": "रसान्",
+          "artha_hi": "रसों को"
+        },
+        {
+          "pada": "क्षीरं",
+          "artha_hi": "दूध"
+        },
+        {
+          "pada": "घृतं",
+          "artha_hi": "घृत"
+        },
+        {
+          "pada": "कल्याणजीवनम्",
+          "artha_hi": "कल्याणक और जीवन (घृत)"
+        },
+        {
+          "pada": "धान्वन्तरं",
+          "artha_hi": "धान्वन्तर"
+        },
+        {
+          "pada": "त्र्यूषणं",
+          "artha_hi": "त्र्यूषण"
+        },
+        {
+          "pada": "दोषदेहानुरोधतः",
+          "artha_hi": "दोष और देह के अनुसार"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘सर्पिर्गुडान् रसान् क्षीरं’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d31",
+      "label": "31",
+      "kind": "verse",
+      "section_hi": "हृद्रोग वातज तैलपान",
+      "sanskrit": "हृद्रोगचिकित्सितम् । हृद्रोगे वातजे तैलं मस्तुसौवीरतक्रवत् । पिबेत् सुखोष्णं सबिडं गुल्मानाहार्तिजिच्च तत् ।।",
+      "anuvad_hi": "हृद्रोग की चिकित्सा — वात से उत्पन्न हृद्रोग में तैल मस्तु, सौवीर और तक्र के साथ पिए, सुखोष्ण, विड सहित; वह गुल्म, आनाह और आर्ति को जीतने वाला है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "हृद्रोगचिकित्सितम् । हृद्रोगे वातजे तैलं मस्तुसौवीरतक्रवत् । पिबेत् सुखोष्णं सबिडं गुल्मानाहार्तिजिच्च तत् ।।",
+      "shabdartha": [
+        {
+          "pada": "हृद्रोगचिकित्सितम्",
+          "artha_hi": "हृद्रोग की चिकित्सा"
+        },
+        {
+          "pada": "हृद्रोगे",
+          "artha_hi": "हृद्रोग में"
+        },
+        {
+          "pada": "वातजे",
+          "artha_hi": "वात से उत्पन्न (हृद्रोग) में"
+        },
+        {
+          "pada": "तैलं",
+          "artha_hi": "तैल"
+        },
+        {
+          "pada": "मस्तुसौवीरतक्रवत्",
+          "artha_hi": "मस्तु सौवीर तक्र के साथ"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        },
+        {
+          "pada": "सुखोष्णं",
+          "artha_hi": "सुखोष्ण"
+        },
+        {
+          "pada": "सबिडं",
+          "artha_hi": "विड सहित"
+        },
+        {
+          "pada": "गुल्मानाहार्तिजिच्च",
+          "artha_hi": "और गुल्म आनाह आर्ति को जीतने वाला"
+        },
+        {
+          "pada": "तत्",
+          "artha_hi": "वह तैल"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘हृद्रोग’ आदि से हृद्रोग की चिकित्सा आरंभ होती है। वातज हृद्रोग में मस्तु आदि से युक्त तैल पिए। वह गुल्म आदि को जीतने वाला होता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d32",
+      "label": "32",
+      "kind": "verse",
+      "section_hi": "लवणसिद्ध तैल बिल्वादि",
+      "sanskrit": "तैलं च लवणैः सिद्धं समूत्राम्लं तथागुणम् । बिल्वं रास्नां यवान् कोलं देवदारु पुनर्नवम् ।।",
+      "anuvad_hi": "तैल लवणों से सिद्ध, मूत्र और अम्ल सहित, उसी गुण वाला होता है; बिल्व, रास्ना, यव, कोल, देवदारु, पुनर्नवा आदि द्रव्यों से सिद्ध तैल का निर्देश आगे है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "तैलं च लवणैः सिद्धं समूत्राम्लं तथागुणम् । बिल्वं रास्नां यवान् कोलं देवदारु पुनर्नवम् ।।",
+      "shabdartha": [
+        {
+          "pada": "तैलं",
+          "artha_hi": "तैल"
+        },
+        {
+          "pada": "लवणैः",
+          "artha_hi": "लवणों के साथ"
+        },
+        {
+          "pada": "सिद्धं",
+          "artha_hi": "सिद्ध"
+        },
+        {
+          "pada": "समूत्राम्लं",
+          "artha_hi": "मूत्र और अम्ल सहित"
+        },
+        {
+          "pada": "तथागुणम्",
+          "artha_hi": "उसी गुण वाला"
+        },
+        {
+          "pada": "बिल्वं",
+          "artha_hi": "बिल्व को"
+        },
+        {
+          "pada": "रास्नां",
+          "artha_hi": "रास्ना को"
+        },
+        {
+          "pada": "यवान्",
+          "artha_hi": "यवों को"
+        },
+        {
+          "pada": "कोलं",
+          "artha_hi": "कोल को"
+        },
+        {
+          "pada": "देवदारु",
+          "artha_hi": "देवदारु नामक वृक्ष"
+        },
+        {
+          "pada": "पुनर्नवम्",
+          "artha_hi": "पुनर्नवा को"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "गोमूत्र से, अम्ल से अर्थात् काञ्जिक आदि से और सभी लवणों से पक्व तैल पूर्वगुण वाला होता है। पृथक् स्नेह के सम जल करे। पाँच से आरंभ करके तो द्रव है—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d33",
+      "label": "33",
+      "kind": "verse",
+      "section_hi": "बिल्वादि तैल नावनपान",
+      "sanskrit": "कुलत्थान् पञ्चमूलं च पक्त्वा तस्मिन् जले पचेत् । तैलं तन्नावने पाने बस्तौ च विनियोजयेत् ।।",
+      "anuvad_hi": "कुलत्थ और पञ्चमूल को पकाकर उस जल में तैल पकाए; उस तैल की नावन, पान और बस्ति में योजना करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कुलत्थान् पञ्चमूलं च पक्त्वा तस्मिन् जले पचेत् । तैलं तन्नावने पाने बस्तौ च विनियोजयेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "कुलत्थान्",
+          "artha_hi": "कुलत्थों को"
+        },
+        {
+          "pada": "पञ्चमूलं",
+          "artha_hi": "पञ्चमूल को"
+        },
+        {
+          "pada": "पक्त्वा",
+          "artha_hi": "पकाकर"
+        },
+        {
+          "pada": "तस्मिन्",
+          "artha_hi": "उस"
+        },
+        {
+          "pada": "जले",
+          "artha_hi": "जल में"
+        },
+        {
+          "pada": "पचेत्",
+          "artha_hi": "पकाए"
+        },
+        {
+          "pada": "तैलं",
+          "artha_hi": "तैल"
+        },
+        {
+          "pada": "तन्नावने",
+          "artha_hi": "उसको नावन में"
+        },
+        {
+          "pada": "पाने",
+          "artha_hi": "पान में"
+        },
+        {
+          "pada": "बस्तौ",
+          "artha_hi": "बस्ति में"
+        },
+        {
+          "pada": "विनियोजयेत्",
+          "artha_hi": "योजना करे"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "बिल्व आदि के क्वाथ में, तैल के चारगुणे क्वाथ में सिद्ध तैल को हृद्रोग वाले के नावन आदि में योजना करे।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d34",
+      "label": "34",
+      "kind": "verse",
+      "section_hi": "शुण्ठी पथ्या घृत",
+      "sanskrit": "शुण्ठीवयस्थालवणकायस्थाहिङ्गुपौष्करैः । पथ्यया च शृतं पार्श्वहृद्रुजागुल्मजिद्घृतम् ।।",
+      "anuvad_hi": "शुण्ठी, वयस्था, लवण, कायस्था, हिङ्गु और पौष्कर के साथ, पथ्या के साथ भी, पक्व घृत पार्श्व-हृद्रुक् और गुल्म को जीतने वाला है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "शुण्ठीवयस्थालवणकायस्थाहिङ्गुपौष्करैः । पथ्यया च शृतं पार्श्वहृद्रुजागुल्मजिद्घृतम् ।।",
+      "shabdartha": [
+        {
+          "pada": "शुण्ठीवयस्थालवणकायस्थाहिङ्गुपौष्करैः",
+          "artha_hi": "शुण्ठी वयस्था लवण कायस्था हिङ्गु पौष्कर के साथ"
+        },
+        {
+          "pada": "पथ्यया",
+          "artha_hi": "पथ्या के साथ"
+        },
+        {
+          "pada": "शृतं",
+          "artha_hi": "पक्व"
+        },
+        {
+          "pada": "पार्श्वहृद्रुजागुल्मजिद्घृतम्",
+          "artha_hi": "पार्श्व-हृद्रुक् और गुल्म को जीतने वाला घृत"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "शुण्ठी आदि के कल्क से, अकथित भी जल से, स्नेह के सम जल से पक्व घृत पार्श्व-हृद्रुक् और गुल्म को जीतने वाला है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d35",
+      "label": "35",
+      "kind": "verse",
+      "section_hi": "सौवर्चल घृत प्रस्थ",
+      "sanskrit": "सौवर्चलस्य द्विपले पथ्यापञ्चाशदन्विते । घृतस्य साधितः प्रस्था हृद्रोगश्वासगुल्मनुत् ।।",
+      "anuvad_hi": "सौवर्चल के दो पल में पचास पथ्याओं से युक्त द्रव्य से घृत का एक प्रस्थ साधित किया जाए; यह हृद्रोग, श्वास और गुल्म को नष्ट करने वाला है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सौवर्चलस्य द्विपले पथ्यापञ्चाशदन्विते । घृतस्य साधितः प्रस्था हृद्रोगश्वासगुल्मनुत् ।।",
+      "shabdartha": [
+        {
+          "pada": "सौवर्चलस्य",
+          "artha_hi": "सौवर्चल के"
+        },
+        {
+          "pada": "द्विपले",
+          "artha_hi": "दो पल प्रमाण में"
+        },
+        {
+          "pada": "पथ्यापञ्चाशदन्विते",
+          "artha_hi": "पचास पथ्याओं से युक्त"
+        },
+        {
+          "pada": "घृतस्य",
+          "artha_hi": "घृत का"
+        },
+        {
+          "pada": "साधितः",
+          "artha_hi": "साधित"
+        },
+        {
+          "pada": "प्रस्था",
+          "artha_hi": "एक प्रस्थ प्रमाण"
+        },
+        {
+          "pada": "हृद्रोगश्वासगुल्मनुत्",
+          "artha_hi": "हृद्रोग श्वास गुल्म को नष्ट करने वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘सौवर्चलस्य द्विपले’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d36",
+      "label": "36",
+      "kind": "verse",
+      "section_hi": "दाडिम चूर्ण अपतन्त्रकघ्न",
+      "sanskrit": "दाडिमं कृष्णलवणं हिङ्गुशुण्ठ्यम्लवेतसम् । अपतन्त्रकहृद्रोगश्वासघ्नं चूर्णमुत्तमम् ।।",
+      "anuvad_hi": "दाडिम, कृष्णलवण, हिङ्गु, शुण्ठी और अम्लवेतस का चूर्ण उत्तम है, अपतन्त्रक, हृद्रोग और श्वास को नष्ट करने वाला है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "दाडिमं कृष्णलवणं हिङ्गुशुण्ठ्यम्लवेतसम् । अपतन्त्रकहृद्रोगश्वासघ्नं चूर्णमुत्तमम् ।।",
+      "shabdartha": [
+        {
+          "pada": "दाडिमं",
+          "artha_hi": "दाडिम"
+        },
+        {
+          "pada": "कृष्णलवणं",
+          "artha_hi": "कृष्णलवण"
+        },
+        {
+          "pada": "हिङ्गुशुण्ठ्यम्लवेतसम्",
+          "artha_hi": "हिङ्गु शुण्ठी अम्लवेतस"
+        },
+        {
+          "pada": "अपतन्त्रकहृद्रोगश्वासघ्नं",
+          "artha_hi": "अपतन्त्रक हृद्रोग श्वास को नष्ट करने वाला"
+        },
+        {
+          "pada": "चूर्णमुत्तमम्",
+          "artha_hi": "उत्तम चूर्ण"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-22 तथा समूह-23 के एकरूप सुबोध वाक्य (‘सौवर्चलस्य द्विपले’ आदि सुबोध है) में है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d37",
+      "label": "37",
+      "kind": "verse",
+      "section_hi": "पुष्कर कल्क विकर्तिकाहर",
+      "sanskrit": "पुष्कराह्वशठीशुण्ठीबीजपूरजटाभयाः । पीताः कल्कीकृताः क्षारघृताम्ललवणैर्युताः । विकर्तिकाशूलहरा क्वाथः कोष्णश्च तद्गुणः ।।",
+      "anuvad_hi": "पुष्कराह्व, शठी, शुण्ठी, बीजपूर की जटा और अभया कल्क किए हुए, पीए हुए, क्षार, घृत, अम्ल और लवणों से युक्त विकर्तिका-शूल को हरने वाले हैं; गुनगुना क्वाथ भी उसी गुण वाला है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पुष्कराह्वशठीशुण्ठीबीजपूरजटाभयाः । पीताः कल्कीकृताः क्षारघृताम्ललवणैर्युताः । विकर्तिकाशूलहरा क्वाथः कोष्णश्च तद्गुणः ।।",
+      "shabdartha": [
+        {
+          "pada": "पुष्कराह्वशठीशुण्ठीबीजपूरजटाभयाः",
+          "artha_hi": "पुष्कराह्व शठी शुण्ठी बीजपूर की जटा अभया"
+        },
+        {
+          "pada": "पीताः",
+          "artha_hi": "पीए हुए"
+        },
+        {
+          "pada": "कल्कीकृताः",
+          "artha_hi": "कल्क किए हुए"
+        },
+        {
+          "pada": "क्षारघृताम्ललवणैर्युताः",
+          "artha_hi": "क्षार घृत अम्ल लवणों से युक्त"
+        },
+        {
+          "pada": "विकर्तिकाशूलहरा",
+          "artha_hi": "विकर्तिका-शूल को हरने वाला"
+        },
+        {
+          "pada": "क्वाथः",
+          "artha_hi": "क्वाथ"
+        },
+        {
+          "pada": "कोष्णश्च",
+          "artha_hi": "और गुनगुना"
+        },
+        {
+          "pada": "तद्गुणः",
+          "artha_hi": "उसके गुण वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "पुष्करमूल आदि का कल्क क्षार आदि से युक्त विकर्तिका-शूल को हरने वाला है। विकर्तिका का अर्थ है जठर में काटने जैसा शूल—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d38",
+      "label": "38",
+      "kind": "verse",
+      "section_hi": "यवानी क्वाथ गुण",
+      "sanskrit": "यवानीलवणक्षारवचाजाज्यौषधैः कृतः । सपीतदारुबीजाह्वपलाशशठिपौष्करैः ।।",
+      "anuvad_hi": "यवानी, लवण, क्षार, वचा, अजाजी और औषधों से किया गया क्वाथ पीतदारु, बीजाह्व, पलाश, शठी और पौष्कर सहित है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "यवानीलवणक्षारवचाजाज्यौषधैः कृतः । सपीतदारुबीजाह्वपलाशशठिपौष्करैः ।।",
+      "shabdartha": [
+        {
+          "pada": "यवानीलवणक्षारवचाजाज्यौषधैः",
+          "artha_hi": "यवानी लवण क्षार वचा अजाजी औषधों से"
+        },
+        {
+          "pada": "कृतः",
+          "artha_hi": "किया गया"
+        },
+        {
+          "pada": "सपीतदारुबीजाह्वपलाशशठिपौष्करैः",
+          "artha_hi": "पीतदारु बीजाह्व पलाश शठी पौष्कर सहित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "यवानी आदि का, पौष्कर तक के द्रव्यों का क्वाथ गुनगुना उसी गुण वाला है—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d39",
+      "label": "39",
+      "kind": "verse",
+      "section_hi": "पञ्चकोल वारुणी यमक",
+      "sanskrit": "पञ्चकोलशठीपथ्यागुडबीजाह्वपौष्करम् । वारुणीकल्कितं भृष्टं यमके लवणान्वितम् ।।",
+      "anuvad_hi": "पञ्चकोल, शठी, पथ्या, गुड़, बीजाह्व और पौष्कर वारुणी से कल्कित, भुना हुआ, यमक में, लवण से युक्त है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पञ्चकोलशठीपथ्यागुडबीजाह्वपौष्करम् । वारुणीकल्कितं भृष्टं यमके लवणान्वितम् ।।",
+      "shabdartha": [
+        {
+          "pada": "पञ्चकोलशठीपथ्यागुडबीजाह्वपौष्करम्",
+          "artha_hi": "पञ्चकोल शठी पथ्या गुड़ बीजाह्व पौष्कर"
+        },
+        {
+          "pada": "वारुणीकल्कितं",
+          "artha_hi": "वारुणी से कल्कित"
+        },
+        {
+          "pada": "भृष्टं",
+          "artha_hi": "भुना हुआ"
+        },
+        {
+          "pada": "यमके",
+          "artha_hi": "यमक में"
+        },
+        {
+          "pada": "लवणान्वितम्",
+          "artha_hi": "लवण से युक्त"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘पञ्चकोलशठीपथ्या’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d40",
+      "label": "40",
+      "kind": "verse",
+      "section_hi": "हृत्पार्श्व शूल स्नेहस्वेद",
+      "sanskrit": "हृत्पार्श्वयोनिशूलेषु खादेत् गुल्मोदरेषु च । स्निग्धाश्चेह हिताः स्वेदाः संस्कृतानि घृतानि च ।।",
+      "anuvad_hi": "हृदय, पार्श्व और योनि के शूलों में यह खाए, गुल्म और उदर रोगों में भी; यहाँ स्निग्ध स्वेद और संस्कृत घृत भी हितकर हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "हृत्पार्श्वयोनिशूलेषु खादेत् गुल्मोदरेषु च । स्निग्धाश्चेह हिताः स्वेदाः संस्कृतानि घृतानि च ।।",
+      "shabdartha": [
+        {
+          "pada": "हृत्पार्श्वयोनिशूलेषु",
+          "artha_hi": "हृदय पार्श्व योनि के शूलों में"
+        },
+        {
+          "pada": "खादेत्",
+          "artha_hi": "खाए"
+        },
+        {
+          "pada": "गुल्मोदरेषु",
+          "artha_hi": "गुल्म और उदर रोगों में"
+        },
+        {
+          "pada": "स्निग्धाश्चेह",
+          "artha_hi": "और यहाँ स्निग्ध"
+        },
+        {
+          "pada": "हिताः",
+          "artha_hi": "हितकर"
+        },
+        {
+          "pada": "स्वेदाः",
+          "artha_hi": "स्वेद"
+        },
+        {
+          "pada": "संस्कृतानि",
+          "artha_hi": "संस्कृत"
+        },
+        {
+          "pada": "घृतानि",
+          "artha_hi": "घृत"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-25 से समूह-27 के एकरूप सुबोध वाक्य (‘पञ्चकोलशठीपथ्या’ आदि सुबोध है) में है, जो इन शूलों के अंशों तक जाता है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d41",
+      "label": "41",
+      "kind": "verse",
+      "section_hi": "पञ्चमूल जल वारुणीदधि",
+      "sanskrit": "लघुना पञ्चमूलेन शुण्ठ्या वा साधितं जलम् । वारुणीदधिमण्डं वा धान्याम्लं वा पिबेत्तृषि ।।",
+      "anuvad_hi": "लघु पञ्चमूल से अथवा शुण्ठी से साधित जल, अथवा वारुणी, दधिमण्ड अथवा धान्याम्ल तृष्णा में पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "लघुना पञ्चमूलेन शुण्ठ्या वा साधितं जलम् । वारुणीदधिमण्डं वा धान्याम्लं वा पिबेत्तृषि ।।",
+      "shabdartha": [
+        {
+          "pada": "लघुना",
+          "artha_hi": "लघु"
+        },
+        {
+          "pada": "पञ्चमूलेन",
+          "artha_hi": "पञ्चमूल से"
+        },
+        {
+          "pada": "शुण्ठ्या",
+          "artha_hi": "शुण्ठी से"
+        },
+        {
+          "pada": "साधितं",
+          "artha_hi": "साधित"
+        },
+        {
+          "pada": "जलम्",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "वारुणीदधिमण्डं",
+          "artha_hi": "वारुणी और दधिमण्ड"
+        },
+        {
+          "pada": "धान्याम्लं",
+          "artha_hi": "धान्याम्ल"
+        },
+        {
+          "pada": "पिबेत्तृषि",
+          "artha_hi": "तृष्णा में पिए"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.39 में रखे समूह-25 से समूह-27 के एकरूप सुबोध वाक्य में है, जो इस जल के अंशों तक जाता है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d42",
+      "label": "42",
+      "kind": "verse",
+      "section_hi": "मारुतदूषित हृदय रस",
+      "sanskrit": "सायामस्तम्भशूलामे हृदि मारुतदूषिते । क्रियैषा सद्रवायामपमोहे तु हिता रसाः ।।",
+      "anuvad_hi": "वेदना, स्तम्भ और शूल से युक्त, वायु से दूषित हृदय में यह क्रिया हितकर है; सद्रव और अपमोह में तो रस हितकर हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सायामस्तम्भशूलामे हृदि मारुतदूषिते । क्रियैषा सद्रवायामपमोहे तु हिता रसाः ।।",
+      "shabdartha": [
+        {
+          "pada": "सायामस्तम्भशूलामे",
+          "artha_hi": "वेदना स्तम्भ शूल से युक्त"
+        },
+        {
+          "pada": "हृदि",
+          "artha_hi": "हृदय में"
+        },
+        {
+          "pada": "मारुतदूषिते",
+          "artha_hi": "वायु से दूषित (हृदय) में"
+        },
+        {
+          "pada": "क्रियैषा",
+          "artha_hi": "यह क्रिया"
+        },
+        {
+          "pada": "सद्रवायामपमोहे",
+          "artha_hi": "सद्रव और अपमोह में"
+        },
+        {
+          "pada": "हिता",
+          "artha_hi": "हितकर"
+        },
+        {
+          "pada": "रसाः",
+          "artha_hi": "रस"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.39 में रखे समूह-25 से समूह-27 के एकरूप सुबोध वाक्य में है, जिसमें समूह-26 का ‘सद्रवायामपमोहे तु हिता रसाः’ अंश भी सम्मिलित है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d43",
+      "label": "43",
+      "kind": "verse",
+      "section_hi": "तित्तिरि क्रौञ्च बलातैल",
+      "sanskrit": "स्नेहाढ्यास्तित्तिरिक्रौञ्चशिखिवर्तकदक्षजाः । बलात्तैलं सहृद्रोगी पिबेद्वा सुकुमारकम् ।।",
+      "anuvad_hi": "स्नेह से युक्त तित्तिरि, क्रौञ्च, शिखि, वर्तक और दक्ष से उत्पन्न रस दे; अथवा बलातैल हृद्रोग सहित सुकुमार रोगी पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "स्नेहाढ्यास्तित्तिरिक्रौञ्चशिखिवर्तकदक्षजाः । बलात्तैलं सहृद्रोगी पिबेद्वा सुकुमारकम् ।।",
+      "shabdartha": [
+        {
+          "pada": "स्नेहाढ्यास्तित्तिरिक्रौञ्चशिखिवर्तकदक्षजाः",
+          "artha_hi": "स्नेह से युक्त तित्तिरि क्रौञ्च शिखि वर्तक दक्ष से उत्पन्न"
+        },
+        {
+          "pada": "बलात्तैलं",
+          "artha_hi": "बलातैल"
+        },
+        {
+          "pada": "सहृद्रोगी",
+          "artha_hi": "हृद्रोग सहित (रोगी)"
+        },
+        {
+          "pada": "पिबेद्वा",
+          "artha_hi": "अथवा पिए"
+        },
+        {
+          "pada": "सुकुमारकम्",
+          "artha_hi": "सुकुमार (के लिए उपयुक्त)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.39 में रखे समूह-25 से समूह-27 के एकरूप सुबोध वाक्य में है, जिसमें समूह-27 का ‘बलात्तैलं’ अंश भी सम्मिलित है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d44",
+      "label": "44",
+      "kind": "verse",
+      "section_hi": "यष्ट्याह्व महास्नेह पाक",
+      "sanskrit": "यष्ट्याह्वशतपाकं वा महास्नेहं तथोत्तमम् । रास्नाजीवकजीवन्तीबलाव्याघ्रीपुनर्नवैः ।।",
+      "anuvad_hi": "अथवा यष्ट्याह्व का शतपाक स्नेह, तथा उत्तम महास्नेह दे; रास्ना, जीवक, जीवन्ती, बला, व्याघ्री और पुनर्नवा से सिद्ध करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "यष्ट्याह्वशतपाकं वा महास्नेहं तथोत्तमम् । रास्नाजीवकजीवन्तीबलाव्याघ्रीपुनर्नवैः ।।",
+      "shabdartha": [
+        {
+          "pada": "यष्ट्याह्वशतपाकं",
+          "artha_hi": "यष्ट्याह्व का शतपाक"
+        },
+        {
+          "pada": "महास्नेहं",
+          "artha_hi": "महास्नेह"
+        },
+        {
+          "pada": "तथोत्तमम्",
+          "artha_hi": "तथा उत्तम"
+        },
+        {
+          "pada": "रास्नाजीवकजीवन्तीबलाव्याघ्रीपुनर्नवैः",
+          "artha_hi": "रास्ना जीवक जीवन्ती बला व्याघ्री पुनर्नवा से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.39 में रखे समूह-25 से समूह-27 के एकरूप सुबोध वाक्य में है, जिसमें समूह-27 का महास्नेह-द्रव्य अंश भी सम्मिलित है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d45",
+      "label": "45",
+      "kind": "verse",
+      "section_hi": "भार्ङ्गी महास्नेह वातहृद्रोग",
+      "sanskrit": "भार्ङ्गीस्थिरावचाव्योषैर्महास्नेहं विपाचयेत् । दधिपादं तथाम्लैश्च लाभतः स निषेवितः । तर्पणो बृंहणो बल्यो वातहृद्रोगनाशनः ।।",
+      "anuvad_hi": "भार्ङ्गी, स्थिरा, वचा और व्योष से महास्नेह को पकाए; दधिपाद और अम्लों के साथ भी, लाभ अनुसार सेवित वह तर्पण, बृंहण, बलदायक और वातज हृद्रोग को नष्ट करने वाला है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "भार्ङ्गीस्थिरावचाव्योषैर्महास्नेहं विपाचयेत् । दधिपादं तथाम्लैश्च लाभतः स निषेवितः । तर्पणो बृंहणो बल्यो वातहृद्रोगनाशनः ।।",
+      "shabdartha": [
+        {
+          "pada": "भार्ङ्गीस्थिरावचाव्योषैर्महास्नेहं",
+          "artha_hi": "भार्ङ्गी स्थिरा वचा व्योष से महास्नेह को"
+        },
+        {
+          "pada": "विपाचयेत्",
+          "artha_hi": "पकाए"
+        },
+        {
+          "pada": "दधिपादं",
+          "artha_hi": "दधिपाद चौथाई दधि"
+        },
+        {
+          "pada": "तथाम्लैश्च",
+          "artha_hi": "और अम्लों के साथ भी"
+        },
+        {
+          "pada": "लाभतः",
+          "artha_hi": "लाभ अनुसार"
+        },
+        {
+          "pada": "तर्पणो",
+          "artha_hi": "तर्पण"
+        },
+        {
+          "pada": "बृंहणो",
+          "artha_hi": "बृंहण"
+        },
+        {
+          "pada": "बल्यो",
+          "artha_hi": "बलदायक"
+        },
+        {
+          "pada": "वातहृद्रोगनाशनः",
+          "artha_hi": "वातज हृद्रोग को नष्ट करने वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.39 में रखे समूह-25 से समूह-27 के एकरूप सुबोध वाक्य में है, जिसमें समूह-27 का ‘तर्पणो बृंहणो बल्यो वातहृद्रोगनाशनः’ अंश भी सम्मिलित है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d46",
+      "label": "46",
+      "kind": "verse",
+      "section_hi": "त्र्यूषण घृत द्रव्य",
+      "sanskrit": "त्र्यूषणत्रिफलापाठमधूकं मधुकं त्रुटी । पञ्चमूलं लघु बले मेदे ऋद्धिः शतावरी ।।",
+      "anuvad_hi": "त्र्यूषण, त्रिफला, पाठा, मधूक, मधुक, त्रुटी, पञ्चमूल, लघु-पञ्चमूल, बला, मेदा, ऋद्धि और शतावरी — ये द्रव्य (घृत-साधन के लिए) कहे गए हैं।",
+      "tier": "unimportant",
+      "padaccheda_sa": "त्र्यूषणत्रिफलापाठमधूकं मधुकं त्रुटी । पञ्चमूलं लघु बले मेदे ऋद्धिः शतावरी ।।",
+      "shabdartha": [
+        {
+          "pada": "त्र्यूषणत्रिफलापाठमधूकं",
+          "artha_hi": "त्र्यूषण त्रिफला पाठा मधूक (द्रव्य-समूह)"
+        },
+        {
+          "pada": "मधुकं",
+          "artha_hi": "मधुक (यष्टी)"
+        },
+        {
+          "pada": "त्रुटी",
+          "artha_hi": "त्रुटी नाम द्रव्य"
+        },
+        {
+          "pada": "पञ्चमूलं",
+          "artha_hi": "पाँच मूलों का समूह"
+        },
+        {
+          "pada": "ऋद्धिः",
+          "artha_hi": "ऋद्धि नामक औषध"
+        },
+        {
+          "pada": "शतावरी",
+          "artha_hi": "शतावरी नामक औषध"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘त्र्यूषण’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d47",
+      "label": "47",
+      "kind": "verse",
+      "section_hi": "माहिष दधि पाक",
+      "sanskrit": "कण्डूकरी तामलकी जीवकं चाक्षसंमितैः । तैः पचेत् सर्पिषः प्रस्थं दध्नः प्रस्थेन माहिषात् ।।",
+      "anuvad_hi": "कण्डूकरी, तामलकी और जीवक अक्ष के सम प्रमाण से लिए जाएँ; उनसे भैंस के दधि के एक प्रस्थ से घृत का एक प्रस्थ पकाए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कण्डूकरी तामलकी जीवकं चाक्षसंमितैः । तैः पचेत् सर्पिषः प्रस्थं दध्नः प्रस्थेन माहिषात् ।।",
+      "shabdartha": [
+        {
+          "pada": "कण्डूकरी",
+          "artha_hi": "कण्डूकरी नामक औषध"
+        },
+        {
+          "pada": "तामलकी",
+          "artha_hi": "तामलकी नामक औषध"
+        },
+        {
+          "pada": "जीवकं",
+          "artha_hi": "जीवक"
+        },
+        {
+          "pada": "चाक्षसंमितैः",
+          "artha_hi": "और अक्ष के सम प्रमाण से"
+        },
+        {
+          "pada": "सर्पिषः",
+          "artha_hi": "घृत का"
+        },
+        {
+          "pada": "प्रस्थं",
+          "artha_hi": "एक प्रस्थ"
+        },
+        {
+          "pada": "दध्नः",
+          "artha_hi": "दधि का"
+        },
+        {
+          "pada": "प्रस्थेन",
+          "artha_hi": "एक प्रस्थ से"
+        },
+        {
+          "pada": "माहिषात्",
+          "artha_hi": "भैंस के (दधि) से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-28 के प्रथम वाक्य (‘त्र्यूषण’ आदि सुबोध है) में है, जो इन द्रव्यों के अक्षसंमित प्रमाण तथा प्रस्थ-दधि से साधन के अंशों तक जाता है; साधन के पश्चात् का वाक्य अगले अनुच्छेद में रखा गया है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d48",
+      "label": "48",
+      "kind": "verse",
+      "section_hi": "मधुयुक्त सिद्ध घृत",
+      "sanskrit": "युक्तं सिद्धं च मधुना तन्निहन्ति निषेवितम् । हृत्पाण्डुग्रहणीदोषकासश्वासहलीमकान् ।।",
+      "anuvad_hi": "मधु के साथ युक्त सिद्ध (घृत) सेवन किया गया हृद्रोग, पाण्डु, ग्रहणी-दोष, कास, श्वास और हलीमक को नष्ट करता है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "युक्तं सिद्धं च मधुना तन्निहन्ति निषेवितम् । हृत्पाण्डुग्रहणीदोषकासश्वासहलीमकान् ।।",
+      "shabdartha": [
+        {
+          "pada": "युक्तं",
+          "artha_hi": "युक्त"
+        },
+        {
+          "pada": "सिद्धं",
+          "artha_hi": "सिद्ध"
+        },
+        {
+          "pada": "मधुना",
+          "artha_hi": "मधु के साथ"
+        },
+        {
+          "pada": "तन्निहन्ति",
+          "artha_hi": "वह नष्ट करता है"
+        },
+        {
+          "pada": "निषेवितम्",
+          "artha_hi": "सेवन किया गया"
+        },
+        {
+          "pada": "हृत्पाण्डुग्रहणीदोषकासश्वासहलीमकान्",
+          "artha_hi": "हृद्रोग पाण्डु ग्रहणी-दोष कास श्वास हलीमक को"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "और वह सिद्ध (घृत) उस मधु के साथ योजित किया जाता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d49",
+      "label": "49",
+      "kind": "verse",
+      "section_hi": "वातिक हृद्रोग हित",
+      "sanskrit": "दीप्तेऽग्नौ सद्रवायामे हृद्रोगे वातिके हितम् । क्षीरं दधि गुडः सर्पिरौदकानूपमामिषम् ।।",
+      "anuvad_hi": "अग्नि के दीप्त होने पर, आम के साथ द्रव होने पर, वातिक हृद्रोग में हितकर है — दूध, दधि, गुड़, घृत और औदक-आनूप मांस।",
+      "tier": "unimportant",
+      "padaccheda_sa": "दीप्ते अग्नौ सद्रवायामे हृद्रोगे वातिके हितम् । क्षीरं दधि गुडः सर्पिरौदकानूपमामिषम् ।।",
+      "shabdartha": [
+        {
+          "pada": "दीप्तेऽग्नौ",
+          "artha_hi": "अग्नि दीप्त होने पर"
+        },
+        {
+          "pada": "सद्रवायामे",
+          "artha_hi": "आम के साथ द्रव होने पर"
+        },
+        {
+          "pada": "हृद्रोगे",
+          "artha_hi": "हृद्रोग में"
+        },
+        {
+          "pada": "वातिके",
+          "artha_hi": "वात से उत्पन्न में"
+        },
+        {
+          "pada": "हितम्",
+          "artha_hi": "हितकर"
+        },
+        {
+          "pada": "क्षीरं",
+          "artha_hi": "दूध"
+        },
+        {
+          "pada": "दधि",
+          "artha_hi": "दही"
+        },
+        {
+          "pada": "गुडः",
+          "artha_hi": "गुड़"
+        },
+        {
+          "pada": "सर्पिरौदकानूपमामिषम्",
+          "artha_hi": "घृत और औदक-आनूप मांस"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.51 में रखे समूह-29 तथा समूह-30 के एकरूप टीका-समूह में है, जो यहाँ के वातिक हृद्रोग में दीप्ताग्नि, सद्रव आम तथा क्षीर-दधि-गुड-सर्पि-आमिष के हित अंशों तक नहीं जाता है, इसलिए वह समूह वहाँ रखकर यहाँ स्पष्टतः अंकित किया गया है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d50",
+      "label": "50",
+      "kind": "verse",
+      "section_hi": "वर्ज्य घृत कफानुबन्ध",
+      "sanskrit": "घृतान्येव च वर्ज्यानि हृद्रोगेषु चतुर्ष्वपि । शेषेषु स्तम्भजाड्यामसंयुक्तेऽपि च वातिके । कफानुबन्धे तस्मिंस्तु रूक्षोष्णामाचरेत् क्रियाम् ।।",
+      "anuvad_hi": "चारों हृद्रोगों में घृत ही वर्जनीय है; शेष (हृद्रोगों) में स्तम्भ, जाड्य और आम से युक्त न होने पर भी वातिक (हृद्रोग में) — यदि उसमें कफ का अनुबन्ध हो तो रूक्ष और उष्ण क्रिया करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "घृतान्येव च वर्ज्यानि हृद्रोगेषु चतुर्ष्वपि । शेषेषु स्तम्भजाड्यामसंयुक्ते अपि च वातिके । कफानुबन्धे तस्मिंस्तु रूक्षोष्णामाचरेत् क्रियाम् ।।",
+      "shabdartha": [
+        {
+          "pada": "घृतान्येव",
+          "artha_hi": "घृत ही"
+        },
+        {
+          "pada": "वर्ज्यानि",
+          "artha_hi": "वर्जनीय"
+        },
+        {
+          "pada": "हृद्रोगेषु",
+          "artha_hi": "हृद्रोगों में"
+        },
+        {
+          "pada": "चतुर्ष्वपि",
+          "artha_hi": "चारों में भी"
+        },
+        {
+          "pada": "स्तम्भजाड्यामसंयुक्तेऽपि",
+          "artha_hi": "स्तम्भ जाड्य आम से युक्त न होने पर भी"
+        },
+        {
+          "pada": "कफानुबन्धे",
+          "artha_hi": "कफ का अनुबन्ध होने पर"
+        },
+        {
+          "pada": "तस्मिंस्तु",
+          "artha_hi": "उसमें तो"
+        },
+        {
+          "pada": "रूक्षोष्णामाचरेत्",
+          "artha_hi": "रूक्ष और उष्ण (क्रिया) करे"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d51",
+      "label": "51",
+      "kind": "verse",
+      "section_hi": "पैत्तिक विरेक द्राक्षा",
+      "sanskrit": "पैत्ते द्राक्षेक्षुनिर्याससिताक्षौद्रपरूषकैः । युक्तो विरेको हृद्यः स्यात् क्रमः शुद्धे च पित्तहा ।।",
+      "anuvad_hi": "पित्त से उत्पन्न (हृद्रोग) में द्राक्षा, इक्षु-निर्यास, सिता, क्षौद्र और परूषक से युक्त विरेक हृद्य होता है; शुद्ध होने पर क्रम पित्त को नष्ट करने वाला होता है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पैत्ते द्राक्षेक्षुनिर्याससिताक्षौद्रपरूषकैः । युक्तो विरेको हृद्यः स्यात् क्रमः शुद्धे च पित्तहा ।।",
+      "shabdartha": [
+        {
+          "pada": "पैत्ते",
+          "artha_hi": "पित्त से उत्पन्न (हृद्रोग) में"
+        },
+        {
+          "pada": "द्राक्षेक्षुनिर्याससिताक्षौद्रपरूषकैः",
+          "artha_hi": "द्राक्षा इक्षु-निर्यास सिता क्षौद्र परूषक से"
+        },
+        {
+          "pada": "युक्तो",
+          "artha_hi": "युक्त"
+        },
+        {
+          "pada": "विरेको",
+          "artha_hi": "विरेक"
+        },
+        {
+          "pada": "हृद्यः",
+          "artha_hi": "हृदय के लिए हितकर"
+        },
+        {
+          "pada": "स्यात्",
+          "artha_hi": "होता है"
+        },
+        {
+          "pada": "क्रमः",
+          "artha_hi": "क्रम"
+        },
+        {
+          "pada": "शुद्धे",
+          "artha_hi": "शुद्ध होने पर"
+        },
+        {
+          "pada": "पित्तहा",
+          "artha_hi": "पित्त को नष्ट करने वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "पैत्तिक अर्थात् पित्त से उत्पन्न हृद्रोग में। कल्प में आगे कहे जाने वाले द्राक्षा-निर्यास आदि से युक्त विरेक हृदय के लिए हितकर होता है। क्षत में कहा गया और पित्तज्वर में कहा गया (क्रम)। बाह्य परिमार्जन अभ्यङ्ग आदि है। आन्तरिक शोधन सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d52",
+      "label": "52",
+      "kind": "verse",
+      "section_hi": "क्षतपित्तज्वर परिमार्जन",
+      "sanskrit": "क्षतपित्तज्वरोक्तं च बाह्यान्तःपरिमार्जनम् । कट्वीमधुककल्कं च पिबेत् ससितमम्भसा ।।",
+      "anuvad_hi": "क्षत और पित्तज्वर में कहा गया बाह्य-आन्तरिक परिमार्जन (करे); कट्वी और मधुक का कल्क सिता सहित जल के साथ पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "क्षतपित्तज्वरोक्तं च बाह्यान्तःपरिमार्जनम् । कट्वीमधुककल्कं च पिबेत् ससितमम्भसा ।।",
+      "shabdartha": [
+        {
+          "pada": "क्षतपित्तज्वरोक्तं",
+          "artha_hi": "क्षत और पित्तज्वर में कहे गए"
+        },
+        {
+          "pada": "बाह्यान्तःपरिमार्जनम्",
+          "artha_hi": "बाह्य और आन्तरिक परिमार्जन"
+        },
+        {
+          "pada": "कट्वीमधुककल्कं",
+          "artha_hi": "कट्वी और मधुक का कल्क"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        },
+        {
+          "pada": "ससितमम्भसा",
+          "artha_hi": "सिता सहित जल के साथ"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे एकरूप टीका-समूह के इन वाक्यों में है — ‘क्षतोक्तं पित्तज्वरोक्तं च’, ‘बाह्यपरिमार्जनमभ्यङ्गादि’ तथा ‘अन्तःपरिषोधनं सुबोधम्’ — इसलिए वह समूह वहाँ रखकर यहाँ स्पष्टतः अंकित किया गया है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d53",
+      "label": "53",
+      "kind": "verse",
+      "section_hi": "श्रेयसी घृत साधन",
+      "sanskrit": "श्रेयसीशर्कराद्राक्षाजीवकर्षभकोत्पलैः । बलाखर्जूरकाकोलीमेदायुग्मैश्च साधितम् ।।",
+      "anuvad_hi": "श्रेयसी, शर्करा, द्राक्षा, जीवक, ऋषभक और उत्पल से, तथा बला, खर्जूर, काकोली और मेदा-युग्म से (घृत) साधित किया जाए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "श्रेयसीशर्कराद्राक्षाजीवकर्षभकोत्पलैः । बलाखर्जूरकाकोलीमेदायुग्मैश्च साधितम् ।।",
+      "shabdartha": [
+        {
+          "pada": "श्रेयसीशर्कराद्राक्षाजीवकर्षभकोत्पलैः",
+          "artha_hi": "श्रेयसी शर्करा द्राक्षा जीवक ऋषभक उत्पल से"
+        },
+        {
+          "pada": "बलाखर्जूरकाकोलीमेदायुग्मैश्च",
+          "artha_hi": "बला खर्जूर काकोली मेदा-युग्म से भी"
+        },
+        {
+          "pada": "साधितम्",
+          "artha_hi": "साधित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "श्रेयसी आदि का कल्क, समान माहिष क्षीर के साथ, माहिष घृत है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d54",
+      "label": "54",
+      "kind": "verse",
+      "section_hi": "माहिष घृत पित्तहृद्रोग",
+      "sanskrit": "सक्षीरं माहिषं सर्पिः पित्तहृद्रोगनाशनम् । प्रपौण्डरीकमधुकबिसग्रन्थिकशेरुकाः ।।",
+      "anuvad_hi": "क्षीर सहित माहिष घृत पित्तज हृद्रोग को नष्ट करने वाला है; प्रपौण्डरीक, मधुक, बिस, ग्रन्थिक और शेरुक (द्रव्य हैं)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सक्षीरं माहिषं सर्पिः पित्तहृद्रोगनाशनम् । प्रपौण्डरीकमधुकबिसग्रन्थिकशेरुकाः ।।",
+      "shabdartha": [
+        {
+          "pada": "सक्षीरं",
+          "artha_hi": "क्षीर सहित"
+        },
+        {
+          "pada": "माहिषं",
+          "artha_hi": "भैंस का"
+        },
+        {
+          "pada": "सर्पिः",
+          "artha_hi": "घृत"
+        },
+        {
+          "pada": "पित्तहृद्रोगनाशनम्",
+          "artha_hi": "पित्तज हृद्रोग को नष्ट करने वाला"
+        },
+        {
+          "pada": "प्रपौण्डरीकमधुकबिसग्रन्थिकशेरुकाः",
+          "artha_hi": "प्रपौण्डरीक मधुक बिस ग्रन्थिक शेरुक (द्रव्य)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘सक्षीरं माहिषं सर्पिः’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d55",
+      "label": "55",
+      "kind": "verse",
+      "section_hi": "मधुक तैल बस्ति",
+      "sanskrit": "सशुण्ठीशैवलास्ताभिः सक्षीरं विपचेत् घृतम् । शीतं समधु तच्चेष्टं स्वादुवर्गकृतं च यत् । बस्तिं च दद्यात् सक्षौद्रं तैलं मधुकसाधितम् ।।",
+      "anuvad_hi": "शुण्ठी और शैवल सहित उन (प्रपौण्डरीक आदि) से क्षीर सहित घृत पकाए; शीतल, मधु सहित, वह इष्ट है, और जो स्वादु वर्ग से किया गया है (वह भी); मधुक से साधित तैल मधु सहित बस्ति के रूप में दे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सशुण्ठीशैवलास्ताभिः सक्षीरं विपचेत् घृतम् । शीतं समधु तच्चेष्टं स्वादुवर्गकृतं च यत् । बस्तिं च दद्यात् सक्षौद्रं तैलं मधुकसाधितम् ।।",
+      "shabdartha": [
+        {
+          "pada": "सशुण्ठीशैवलास्ताभिः",
+          "artha_hi": "शुण्ठी और शैवल सहित उन (द्रव्यों) से"
+        },
+        {
+          "pada": "सक्षीरं",
+          "artha_hi": "क्षीर सहित"
+        },
+        {
+          "pada": "विपचेत्",
+          "artha_hi": "पकाए"
+        },
+        {
+          "pada": "घृतम्",
+          "artha_hi": "घृत"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "समधु",
+          "artha_hi": "मधु सहित"
+        },
+        {
+          "pada": "तच्चेष्टं",
+          "artha_hi": "और वह इष्ट है"
+        },
+        {
+          "pada": "स्वादुवर्गकृतं",
+          "artha_hi": "स्वादु वर्ग से किया गया"
+        },
+        {
+          "pada": "बस्तिं",
+          "artha_hi": "बस्ति"
+        },
+        {
+          "pada": "दद्यात्",
+          "artha_hi": "दे"
+        },
+        {
+          "pada": "सक्षौद्रं",
+          "artha_hi": "मधु सहित"
+        },
+        {
+          "pada": "तैलं",
+          "artha_hi": "तैल"
+        },
+        {
+          "pada": "मधुकसाधितम्",
+          "artha_hi": "मधुक से साधित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "स्वादु वर्ग मधुर स्कन्ध है। मधुयष्टी के कल्क से साधित, मधु सहित तैल बस्ति है—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d56",
+      "label": "56",
+      "kind": "verse",
+      "section_hi": "कफज हृद्रोग वमन",
+      "sanskrit": "कफोद्भवे वमेत् स्विन्नः पिचुमन्दवचाम्भसा । कुलत्थधन्वोत्थरसतीक्ष्णमद्ययवाशनः ।।",
+      "anuvad_hi": "कफ से उत्पन्न (हृद्रोग) में स्विन्न हुआ पिचुमन्द और वचा के जल से वमन करे; कुलत्थ, धन्वोत्थ रस, तीक्ष्ण मद्य और यव का आहार करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कफोद्भवे वमेत् स्विन्नः पिचुमन्दवचाम्भसा । कुलत्थधन्वोत्थरसतीक्ष्णमद्ययवाशनः ।।",
+      "shabdartha": [
+        {
+          "pada": "कफोद्भवे",
+          "artha_hi": "कफ से उत्पन्न (हृद्रोग) में"
+        },
+        {
+          "pada": "वमेत्",
+          "artha_hi": "वमन करे"
+        },
+        {
+          "pada": "स्विन्नः",
+          "artha_hi": "स्विन्न हुआ"
+        },
+        {
+          "pada": "पिचुमन्दवचाम्भसा",
+          "artha_hi": "पिचुमन्द और वचा के जल से"
+        },
+        {
+          "pada": "कुलत्थधन्वोत्थरसतीक्ष्णमद्ययवाशनः",
+          "artha_hi": "कुलत्थ धन्वोत्थ रस तीक्ष्ण मद्य यव का आहार करने वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "कफ से उत्पन्न हृद्रोग में तो स्विन्न हुआ (रोगी) वचा आदि का चूर्ण सुखाम्बु, फल, धान्य आदि में से किसी एक के साथ पिए।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d57",
+      "label": "57",
+      "kind": "verse",
+      "section_hi": "चूर्ण पान सुखाम्बु",
+      "sanskrit": "पिबेच्चूर्णं वचाहिङ्गुलवणद्वयनागरात् । सैला यवानककणा यवक्षारात् सुखाम्बुना ।।",
+      "anuvad_hi": "वचा, हिङ्गु, लवण-द्वय और नागर का चूर्ण एला सहित, यव, आनक, कणा और यवक्षार से सुखोष्ण जल के साथ पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पिबेच्चूर्णं वचाहिङ्गुलवणद्वयनागरात् । सैला यवानककणा यवक्षारात् सुखाम्बुना ।।",
+      "shabdartha": [
+        {
+          "pada": "पिबेच्चूर्णं",
+          "artha_hi": "चूर्ण पिए"
+        },
+        {
+          "pada": "वचाहिङ्गुलवणद्वयनागरात्",
+          "artha_hi": "वचा हिङ्गु लवण-द्वय नागर से"
+        },
+        {
+          "pada": "सैला",
+          "artha_hi": "एला सहित"
+        },
+        {
+          "pada": "यवानककणा",
+          "artha_hi": "यव आनक कणा"
+        },
+        {
+          "pada": "यवक्षारात्",
+          "artha_hi": "यवक्षार से"
+        },
+        {
+          "pada": "सुखाम्बुना",
+          "artha_hi": "सुखोष्ण जल के साथ"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-32 के प्रथम वाक्य में है, जो वचा आदि के चूर्ण को सुखाम्बु, फल, धान्य आदि में से किसी एक के साथ पीने के अंशों तक जाता है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d58",
+      "label": "58",
+      "kind": "verse",
+      "section_hi": "पुष्कर क्वाथ अभया",
+      "sanskrit": "फलधान्याम्लकौलत्थयूषमूत्रासवैस्तथा । पुष्कराह्वाभयाशुण्ठीशठीरास्नावचाकणात् । क्वाथं तथाभयाशुण्ठीमाद्रीपीतद्रुकट्फलात् ।।",
+      "anuvad_hi": "फल, धान्याम्ल, कौलत्थ यूष, मूत्र और आसव से भी (दे); पुष्कराह्व, अभया, शुण्ठी, शठी, रास्ना, वचा और कणा से क्वाथ (दे); तथा अभया, शुण्ठी, माद्री, पीतद्रु और कट्फल से (दूसरा क्वाथ दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "फलधान्याम्लकौलत्थयूषमूत्रासवैस्तथा । पुष्कराह्वाभयाशुण्ठीशठीरास्नावचाकणात् । क्वाथं तथाभयाशुण्ठीमाद्रीपीतद्रुकट्फलात् ।।",
+      "shabdartha": [
+        {
+          "pada": "फलधान्याम्लकौलत्थयूषमूत्रासवैस्तथा",
+          "artha_hi": "फल धान्याम्ल कौलत्थ यूष मूत्र आसव से भी"
+        },
+        {
+          "pada": "पुष्कराह्वाभयाशुण्ठीशठीरास्नावचाकणात्",
+          "artha_hi": "पुष्कराह्व अभया शुण्ठी शठी रास्ना वचा कणा से"
+        },
+        {
+          "pada": "क्वाथं",
+          "artha_hi": "क्वाथ"
+        },
+        {
+          "pada": "तथाभयाशुण्ठीमाद्रीपीतद्रुकट्फलात्",
+          "artha_hi": "तथा अभया शुण्ठी माद्री पीतद्रु कट्फल से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "एक (क्वाथ) पुष्कर आदि का है, दूसरा अभया आदि का। माद्री अतिविषा है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d59",
+      "label": "59",
+      "kind": "verse",
+      "section_hi": "रौहीतक लेह सुखोदक",
+      "sanskrit": "क्वाथे रौहीतकाश्वत्थखदिरोदुम्बरार्जुने । सपलाशवटे व्योषत्रिवृच्चूर्णान्विते कृतः ।।",
+      "anuvad_hi": "रौहीतक, अश्वत्थ, खदिर, उदुम्बर और अर्जुन के क्वाथ में, पलाश और वट सहित, व्योष और त्रिवृत् के चूर्ण से युक्त (लेह) किया गया है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "क्वाथे रौहीतकाश्वत्थखदिरोदुम्बरार्जुने । सपलाशवटे व्योषत्रिवृच्चूर्णान्विते कृतः ।।",
+      "shabdartha": [
+        {
+          "pada": "क्वाथे",
+          "artha_hi": "क्वाथ में"
+        },
+        {
+          "pada": "रौहीतकाश्वत्थखदिरोदुम्बरार्जुने",
+          "artha_hi": "रौहीतक अश्वत्थ खदिर उदुम्बर अर्जुन के"
+        },
+        {
+          "pada": "सपलाशवटे",
+          "artha_hi": "पलाश और वट सहित"
+        },
+        {
+          "pada": "व्योषत्रिवृच्चूर्णान्विते",
+          "artha_hi": "व्योष और त्रिवृत् के चूर्ण से युक्त"
+        },
+        {
+          "pada": "कृतः",
+          "artha_hi": "किया गया"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "रौहीतक आदि के क्वाथ में, त्रिकटु और त्रिवृत् के चूर्ण से युक्त (क्वाथ) में किया गया लेह, सुखोदक अनुपान वाले का श्लेष्म विकार को नष्ट करने वाला होता है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d60",
+      "label": "60",
+      "kind": "verse",
+      "section_hi": "कफविकारहा लेह घृत",
+      "sanskrit": "सुखोदकानुपानः स्याल्लेहः कफविकारहा । श्लेष्मगुल्मोदिताज्यानि क्षारांश्च विविधान् पिबेत् ।।",
+      "anuvad_hi": "सुखोष्ण जल अनुपान वाला लेह कफ विकार को नष्ट करने वाला होता है; श्लेष्म-गुल्म में कहे गए घृत और विविध क्षारों को पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सुखोदकानुपानः स्याल्लेहः कफविकारहा । श्लेष्मगुल्मोदिताज्यानि क्षारांश्च विविधान् पिबेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "सुखोदकानुपानः",
+          "artha_hi": "सुखोष्ण जल अनुपान वाला"
+        },
+        {
+          "pada": "स्याल्लेहः",
+          "artha_hi": "लेह होता है"
+        },
+        {
+          "pada": "कफविकारहा",
+          "artha_hi": "कफ विकार को नष्ट करने वाला"
+        },
+        {
+          "pada": "श्लेष्मगुल्मोदिताज्यानि",
+          "artha_hi": "श्लेष्म-गुल्म में कहे गए घृत"
+        },
+        {
+          "pada": "क्षारांश्च",
+          "artha_hi": "और क्षारों को"
+        },
+        {
+          "pada": "विविधान्",
+          "artha_hi": "विविध"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘सुखोदकानुपानः स्याल्लेहः कफविकारहा’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d61",
+      "label": "61",
+      "kind": "verse",
+      "section_hi": "शिलाह्र ब्राह्म रसायन",
+      "sanskrit": "प्रयोजयेच्छिलाह्रं वा ब्राह्मं चात्र रसायनम् । तथामलकलेहं वा प्राशं वागस्त्यनिर्मितम् ।।",
+      "anuvad_hi": "अथवा शिलाह्र की योजना करे, और यहाँ ब्राह्म रसायन की भी; तथा आमलक लेह, अथवा अगस्त्य-निर्मित प्राश की योजना करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "प्रयोजयेच्छिलाह्रं वा ब्राह्मं चात्र रसायनम् । तथामलकलेहं वा प्राशं वागस्त्यनिर्मितम् ।।",
+      "shabdartha": [
+        {
+          "pada": "प्रयोजयेच्छिलाह्रं",
+          "artha_hi": "शिलाह्र की योजना करे"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "ब्राह्मं",
+          "artha_hi": "ब्राह्म (रसायन)"
+        },
+        {
+          "pada": "चात्र",
+          "artha_hi": "और यहाँ"
+        },
+        {
+          "pada": "रसायनम्",
+          "artha_hi": "रसायन"
+        },
+        {
+          "pada": "तथामलकलेहं",
+          "artha_hi": "तथा आमलक लेह"
+        },
+        {
+          "pada": "प्राशं",
+          "artha_hi": "प्राश"
+        },
+        {
+          "pada": "वागस्त्यनिर्मितम्",
+          "artha_hi": "अगस्त्य-निर्मित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "शिलाह्र और ब्राह्म — ये दोनों रसायन विधियाँ आगे कही जाएँगी। आमलक लेह अर्थात् च्यवनप्राश है—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d62",
+      "label": "62",
+      "kind": "verse",
+      "section_hi": "भुक्त शूल चूर्ण",
+      "sanskrit": "स्याच्छूलं यस्य भुक्तेऽपि जीर्यत्यल्पं जरां गते । शाम्येत् सकुष्ठकृमिजिल्लवणद्वयतिल्वकैः ।।",
+      "anuvad_hi": "जिसके भोजन करने पर भी शूल होता है, अल्प जीर्ण होने पर (शूल) होता है, जरा को प्राप्त होने पर शान्त हो जाता है — (वह) कुष्ठ, कृमिजित्, लवण-द्वय और तिल्वक सहित (चूर्ण से) शान्त होता है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "स्याच्छूलं यस्य भुक्ते अपि जीर्यत्यल्पं जरां गते । शाम्येत् सकुष्ठकृमिजिल्लवणद्वयतिल्वकैः ।।",
+      "shabdartha": [
+        {
+          "pada": "स्याच्छूलं",
+          "artha_hi": "शूल होता है"
+        },
+        {
+          "pada": "यस्य",
+          "artha_hi": "जिसके"
+        },
+        {
+          "pada": "भुक्तेऽपि",
+          "artha_hi": "भोजन करने पर भी"
+        },
+        {
+          "pada": "जीर्यत्यल्पं",
+          "artha_hi": "थोड़ा जीर्ण होने पर"
+        },
+        {
+          "pada": "जरां",
+          "artha_hi": "जरा (पाचन) को"
+        },
+        {
+          "pada": "गते",
+          "artha_hi": "प्राप्त होने पर"
+        },
+        {
+          "pada": "शाम्येत्",
+          "artha_hi": "शान्त होता है"
+        },
+        {
+          "pada": "सकुष्ठकृमिजिल्लवणद्वयतिल्वकैः",
+          "artha_hi": "कुष्ठ कृमिजित् लवण-द्वय तिल्वक सहित"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "जिसको भोजन करने पर भी शूल होता है, अन्न के जीर्ण होने पर (शूल) मन्द हो जाता है, जरा को प्राप्त होने पर शान्त हो जाता है, वह पुरुष कुष्ठ आदि से (बने) चूर्ण को उष्ण जल के साथ पिए।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d63",
+      "label": "63",
+      "kind": "verse",
+      "section_hi": "जीर्ण शूल विरेचन",
+      "sanskrit": "सदेवदार्वतिविषैश्चूर्णमुष्णाम्बुना पिबेत् । यस्य जीर्णेऽधिकं स्नेहैः स विरेच्यः फलैःपुनः ।।",
+      "anuvad_hi": "देवदारु और अतिविषा सहित चूर्ण उष्ण जल के साथ पिए; जिसके जीर्ण होने पर (शूल) अधिक हो, वह स्नेहों से और फलों से पुनः विरेचन कराने योग्य है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सदेवदार्वतिविषैश्चूर्णमुष्णाम्बुना पिबेत् । यस्य जीर्णे अधिकं स्नेहैः स विरेच्यः फलैःपुनः ।।",
+      "shabdartha": [
+        {
+          "pada": "सदेवदार्वतिविषैश्चूर्णमुष्णाम्बुना",
+          "artha_hi": "देवदारु और अतिविषा सहित चूर्ण उष्ण जल के साथ"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        },
+        {
+          "pada": "यस्य",
+          "artha_hi": "जिसके"
+        },
+        {
+          "pada": "जीर्णेऽधिकं",
+          "artha_hi": "जीर्ण होने पर अधिक (शूल होने पर)"
+        },
+        {
+          "pada": "स्नेहैः",
+          "artha_hi": "स्नेहों से"
+        },
+        {
+          "pada": "स",
+          "artha_hi": "वह"
+        },
+        {
+          "pada": "विरेच्यः",
+          "artha_hi": "विरेचन कराने योग्य"
+        },
+        {
+          "pada": "फलैःपुनः",
+          "artha_hi": "फलों से पुनः"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "जिसके जीर्ण होने पर शूल अधिक हो, वह एरण्ड आदि स्नेहों से (विरेच्य है)—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d64",
+      "label": "64",
+      "kind": "verse",
+      "section_hi": "सदाधिक शूल मूल",
+      "sanskrit": "जीर्यत्यन्ने तथा मूलैस्तीक्ष्णैः शूले सदाधिके । प्रायोऽनिलो रुद्धगतिः कुप्यत्यामाशये यतः ।।",
+      "anuvad_hi": "तथा अन्न के जीर्ण होने पर, सदा अधिक शूल होने पर, तीक्ष्ण मूलों से (विरेचन करे); क्योंकि प्रायः रुद्ध गति वाला वायु आमाशय में कुपित होता है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "जीर्यत्यन्ने तथा मूलैस्तीक्ष्णैः शूले सदाधिके । प्रायः अनिलो रुद्धगतिः कुप्यत्यामाशये यतः ।।",
+      "shabdartha": [
+        {
+          "pada": "जीर्यत्यन्ने",
+          "artha_hi": "अन्न के जीर्ण होने पर"
+        },
+        {
+          "pada": "तथा",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "मूलैस्तीक्ष्णैः",
+          "artha_hi": "तीक्ष्ण मूलों से"
+        },
+        {
+          "pada": "शूले",
+          "artha_hi": "शूल होने पर"
+        },
+        {
+          "pada": "सदाधिके",
+          "artha_hi": "सदा अधिक होने पर"
+        },
+        {
+          "pada": "प्रायोऽनिलो",
+          "artha_hi": "प्रायः वायु"
+        },
+        {
+          "pada": "रुद्धगतिः",
+          "artha_hi": "रुद्ध गति वाला"
+        },
+        {
+          "pada": "कुप्यत्यामाशये",
+          "artha_hi": "आमाशय में कुपित होता है"
+        },
+        {
+          "pada": "यतः",
+          "artha_hi": "क्योंकि"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "अन्न के जीर्ण होने पर अधिक शूल होने पर हरीतकी आदि से विरेचन करे। सदा अधिक शूल होने पर तीक्ष्ण मूलों से विरेचन करे।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d65",
+      "label": "65",
+      "kind": "verse",
+      "section_hi": "अनुलोमन कृमिघ्न क्रिया",
+      "sanskrit": "तस्यानुलोमनं कार्यं शुद्धिलङ्घनपाचनैः । कृमिघ्नमौषधं सर्वं कृमिजे हृदयामये ।।",
+      "anuvad_hi": "उसका अनुलोमन शुद्धि, लङ्घन और पाचन से करना चाहिए; कृमियों से उत्पन्न हृदयामय में सभी कृमिघ्न औषध (देनी चाहिए)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "तस्यानुलोमनं कार्यं शुद्धिलङ्घनपाचनैः । कृमिघ्नमौषधं सर्वं कृमिजे हृदयामये ।।",
+      "shabdartha": [
+        {
+          "pada": "तस्यानुलोमनं",
+          "artha_hi": "उसका अनुलोमन"
+        },
+        {
+          "pada": "कार्यं",
+          "artha_hi": "करना चाहिए"
+        },
+        {
+          "pada": "शुद्धिलङ्घनपाचनैः",
+          "artha_hi": "शुद्धि लङ्घन पाचन से"
+        },
+        {
+          "pada": "कृमिघ्नमौषधं",
+          "artha_hi": "कृमियों को नष्ट करने वाली औषध"
+        },
+        {
+          "pada": "सर्वं",
+          "artha_hi": "सभी"
+        },
+        {
+          "pada": "कृमिजे",
+          "artha_hi": "कृमियों से उत्पन्न"
+        },
+        {
+          "pada": "हृदयामये",
+          "artha_hi": "हृदयामय में"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेदों में रखे समूह-33 के वाक्यों में है — भुक्त शूल में चूर्ण-पान का वाक्य 8.62 में, जीर्णाधिक शूल का अपूर्ण वाक्यांश 8.63 में, तथा अन्नजीर्णाधिक और सदाधिक शूल में विरेचन के वाक्य 8.64 में हैं — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d66",
+      "label": "66",
+      "kind": "verse",
+      "section_hi": "तृष्णा सामान्य विधि",
+      "sanskrit": "तृष्णाचिकित्सितम् । तृष्णासु वातपित्तघ्नो विधिः प्रायेण शस्यते । सर्वासु शीतो बाह्यान्तस्तथा शमनशोधनः ।।",
+      "anuvad_hi": "तृष्णा की चिकित्सा — तृष्णाओं में वात और पित्त को नष्ट करने वाला विधि प्रायः प्रशंसित है; सभी (तृष्णाओं) में शीतल, बाह्य और आन्तरिक तथा शमन और शोधन करने वाला (विधि) है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "तृष्णाचिकित्सितम् । तृष्णासु वातपित्तघ्नो विधिः प्रायेण शस्यते । सर्वासु शीतो बाह्यान्तस्तथा शमनशोधनः ।।",
+      "shabdartha": [
+        {
+          "pada": "तृष्णाचिकित्सितम्",
+          "artha_hi": "तृष्णा की चिकित्सा"
+        },
+        {
+          "pada": "तृष्णासु",
+          "artha_hi": "तृष्णाओं में"
+        },
+        {
+          "pada": "वातपित्तघ्नो",
+          "artha_hi": "वात और पित्त को नष्ट करने वाला"
+        },
+        {
+          "pada": "विधिः",
+          "artha_hi": "विधि"
+        },
+        {
+          "pada": "प्रायेण",
+          "artha_hi": "प्रायः"
+        },
+        {
+          "pada": "शस्यते",
+          "artha_hi": "प्रशंसित है"
+        },
+        {
+          "pada": "सर्वासु",
+          "artha_hi": "सभी (तृष्णाओं) में"
+        },
+        {
+          "pada": "शीतो",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "बाह्यान्तस्तथा",
+          "artha_hi": "बाह्य और आन्तरिक तथा"
+        },
+        {
+          "pada": "शमनशोधनः",
+          "artha_hi": "शमन और शोधन करने वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘तृष्णासु’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d67",
+      "label": "67",
+      "kind": "verse",
+      "section_hi": "दिव्य जल निर्वापण",
+      "sanskrit": "दिव्याम्बु शीतं सक्षौद्रं तद्वद्भौमं च तद्गुणम् । निर्वापितं तप्तलोष्टकपालसिकतादिभिः ।।",
+      "anuvad_hi": "दिव्य जल शीतल, मधु सहित (दे); उसी प्रकार भूमि-जल भी उसी गुण वाला है; तप्त लौष्ट, कपाल, सिकता आदि से निर्वापित (जल दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "दिव्याम्बु शीतं सक्षौद्रं तद्वत्भौमं च तद्गुणम् । निर्वापितं तप्तलोष्टकपालसिकतादिभिः ।।",
+      "shabdartha": [
+        {
+          "pada": "दिव्याम्बु",
+          "artha_hi": "दिव्य जल"
+        },
+        {
+          "pada": "शीतं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "सक्षौद्रं",
+          "artha_hi": "मधु सहित"
+        },
+        {
+          "pada": "तद्वद्भौमं",
+          "artha_hi": "उसी प्रकार भूमि-जल"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "तद्गुणम्",
+          "artha_hi": "उसके गुण वाला"
+        },
+        {
+          "pada": "निर्वापितं",
+          "artha_hi": "निर्वापित"
+        },
+        {
+          "pada": "तप्तलोष्टकपालसिकतादिभिः",
+          "artha_hi": "तप्त लौष्ट कपाल सिकता आदि से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "तप्त लौष्ट आदि से निर्वापित, जिसमें वे मग्न हों—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d68",
+      "label": "68",
+      "kind": "verse",
+      "section_hi": "पञ्चमूल जल मन्थ",
+      "sanskrit": "सशर्करं वा क्वथितं पञ्चमूलेन वा जलम् । दर्भपूर्वेण मन्थश्च प्रशस्तो लाजसक्तुभिः ।।",
+      "anuvad_hi": "अथवा शर्करा सहित क्वथित जल, अथवा पञ्चमूल से (क्वथित) जल (दे); दर्भपूर्व (पञ्चमूल) से मन्थ भी लाज सक्तुओं से प्रशस्त है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सशर्करं वा क्वथितं पञ्चमूलेन वा जलम् । दर्भपूर्वेण मन्थश्च प्रशस्तो लाजसक्तुभिः ।।",
+      "shabdartha": [
+        {
+          "pada": "सशर्करं",
+          "artha_hi": "शर्करा सहित"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "क्वथितं",
+          "artha_hi": "क्वथित"
+        },
+        {
+          "pada": "पञ्चमूलेन",
+          "artha_hi": "पञ्चमूल से"
+        },
+        {
+          "pada": "जलम्",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "दर्भपूर्वेण",
+          "artha_hi": "दर्भपूर्व (पञ्चमूल) से"
+        },
+        {
+          "pada": "मन्थश्च",
+          "artha_hi": "और मन्थ"
+        },
+        {
+          "pada": "प्रशस्तो",
+          "artha_hi": "प्रशस्त"
+        },
+        {
+          "pada": "लाजसक्तुभिः",
+          "artha_hi": "लाज सक्तुओं से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "दर्भपूर्व पञ्चमूल से क्वथित, सशर्कर—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d69",
+      "label": "69",
+      "kind": "verse",
+      "section_hi": "यव वाट्य यवागू",
+      "sanskrit": "वाट्यश्चामयवैः शीतः शर्करामाक्षिकान्वितः । यवागूः शालिभिस्तद्वत् कोद्रवैश्च चिरन्तनैः ।।",
+      "anuvad_hi": "वाट्य और आम यवों से शीतल (अन्न) शर्करा और माक्षिक से युक्त (दे); शालियों से उसी प्रकार यवागू, और पुराने कोद्रवों से भी (दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "वाट्यश्चामयवैः शीतः शर्करामाक्षिकान्वितः । यवागूः शालिभिस्तद्वत् कोद्रवैश्च चिरन्तनैः ।।",
+      "shabdartha": [
+        {
+          "pada": "वाट्यश्चामयवैः",
+          "artha_hi": "वाट्य और आम यवों से"
+        },
+        {
+          "pada": "शीतः",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "शर्करामाक्षिकान्वितः",
+          "artha_hi": "शर्करा और माक्षिक से युक्त"
+        },
+        {
+          "pada": "यवागूः",
+          "artha_hi": "यवागू"
+        },
+        {
+          "pada": "शालिभिस्तद्वत्",
+          "artha_hi": "शालियों से उसी प्रकार"
+        },
+        {
+          "pada": "कोद्रवैश्च",
+          "artha_hi": "और कोद्रवों से"
+        },
+        {
+          "pada": "चिरन्तनैः",
+          "artha_hi": "पुराने"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "वाट्य अर्थात् यव का ओदन है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d70",
+      "label": "70",
+      "kind": "verse",
+      "section_hi": "शीत द्रव्य भोजन",
+      "sanskrit": "शीतेन शीतवीर्यैश्च द्रव्यैः सिद्धेन भोजनम् । हिमाम्बुपरिषिक्तस्य पयसा ससितामधु ।।",
+      "anuvad_hi": "शीत तथा शीतवीर्य द्रव्यों से सिद्ध भोजन (दे); हिमाम्बु से अभिषिक्त (के लिए) दूध सहित सिता-मधु (दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "शीतेन शीतवीर्यैश्च द्रव्यैः सिद्धेन भोजनम् । हिमाम्बुपरिषिक्तस्य पयसा ससितामधु ।।",
+      "shabdartha": [
+        {
+          "pada": "शीतेन",
+          "artha_hi": "शीत (द्रव्य) से"
+        },
+        {
+          "pada": "शीतवीर्यैश्च",
+          "artha_hi": "और शीतवीर्य"
+        },
+        {
+          "pada": "द्रव्यैः",
+          "artha_hi": "द्रव्यों से"
+        },
+        {
+          "pada": "सिद्धेन",
+          "artha_hi": "सिद्ध"
+        },
+        {
+          "pada": "भोजनम्",
+          "artha_hi": "भोजन"
+        },
+        {
+          "pada": "हिमाम्बुपरिषिक्तस्य",
+          "artha_hi": "हिमाम्बु से अभिषिक्त के लिए"
+        },
+        {
+          "pada": "पयसा",
+          "artha_hi": "दूध के साथ"
+        },
+        {
+          "pada": "ससितामधु",
+          "artha_hi": "सिता सहित मधु"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘शीतेन’ आदि पयस् का विशेषण है। हिमाम्बु से अभिषिक्त पुरुष के लिए ससिता मधु (सहित) भोजन है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d71",
+      "label": "71",
+      "kind": "verse",
+      "section_hi": "जाङ्गल रस यूष",
+      "sanskrit": "रसैश्चानम्ललवणैर्जाङ्गलैर्घृतभर्जितैः । मुद्गादीनां तथा यूषैर्जीवनीयरसान्वितैः ।।",
+      "anuvad_hi": "और अम्ल तथा लवण से रहित जाङ्गल रस, घृत में भुने हुए (दे); तथा मुद्ग आदि के यूष, जीवनीय रसों से युक्त (दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "रसैश्चानम्ललवणैर्जाङ्गलैर्घृतभर्जितैः । मुद्गादीनां तथा यूषैर्जीवनीयरसान्वितैः ।।",
+      "shabdartha": [
+        {
+          "pada": "रसैश्चानम्ललवणैर्जाङ्गलैर्घृतभर्जितैः",
+          "artha_hi": "और अम्ल-लवणरहित जाङ्गल रसों से, घृत में भुने हुए"
+        },
+        {
+          "pada": "मुद्गादीनां",
+          "artha_hi": "मुद्ग आदि के"
+        },
+        {
+          "pada": "तथा",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "यूषैर्जीवनीयरसान्वितैः",
+          "artha_hi": "जीवनीय रसों से युक्त यूषों से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-36 के वाक्यों में है — ‘शीतेन’ आदि का विशेषण-वाक्य तथा हिमाम्बुपरिषिक्त पुरुष के ससिता-मधु भोजन का वाक्य — जो यहाँ के रस और यूष के अंशों तक जाते हैं — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d72",
+      "label": "72",
+      "kind": "verse",
+      "section_hi": "क्षीरघृत नस्य इक्षु",
+      "sanskrit": "नस्यं क्षीरघृतं सिद्धं शीतैरिक्षोस्तथा रसः । नारीक्षीरेण वा घृष्टमुष्ट्रास्थि ससितं हितम् ।।",
+      "anuvad_hi": "शीत (द्रव्यों) से सिद्ध क्षीर-घृत नस्य (दे); तथा इक्षु का रस (दे); अथवा नारी-क्षीर से घिसा हुआ ऊँट की अस्थि सिता सहित हितकर है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "नस्यं क्षीरघृतं सिद्धं शीतैरिक्षोस्तथा रसः । नारीक्षीरेण वा घृष्टमुष्ट्रास्थि ससितं हितम् ।।",
+      "shabdartha": [
+        {
+          "pada": "नस्यं",
+          "artha_hi": "नस्य"
+        },
+        {
+          "pada": "क्षीरघृतं",
+          "artha_hi": "क्षीर-घृत"
+        },
+        {
+          "pada": "सिद्धं",
+          "artha_hi": "सिद्ध"
+        },
+        {
+          "pada": "शीतैरिक्षोस्तथा",
+          "artha_hi": "तथा शीत (द्रव्यों) से इक्षु का"
+        },
+        {
+          "pada": "रसः",
+          "artha_hi": "रस"
+        },
+        {
+          "pada": "नारीक्षीरेण",
+          "artha_hi": "नारी-क्षीर से"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "घृष्टमुष्ट्रास्थि",
+          "artha_hi": "घिसा हुआ ऊँट की अस्थि"
+        },
+        {
+          "pada": "ससितं",
+          "artha_hi": "सिता सहित"
+        },
+        {
+          "pada": "हितम्",
+          "artha_hi": "हितकर"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "शीत औषधों से सिद्ध क्षीर से उत्पन्न घृत नस्य है। इक्षु रस अकेला एक है। सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d73",
+      "label": "73",
+      "kind": "verse",
+      "section_hi": "गण्डूष लेप निरीहता",
+      "sanskrit": "निर्वापणाश्च गण्डूषाः सूत्रस्थानोदिता हिताः । दाहज्वरोक्ता लेपाद्या निरीहत्वं मनोरतिः ।।",
+      "anuvad_hi": "और सूत्रस्थान में कहे गए निर्वापण गण्डूष हितकर हैं; दाह और ज्वर में कहे गए लेप आदि (हितकर हैं); निरीहता और मन की रति (हितकर है)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "निर्वापणाश्च गण्डूषाः सूत्रस्थानोदिता हिताः । दाहज्वरोक्ता लेपाद्या निरीहत्वं मनोरतिः ।।",
+      "shabdartha": [
+        {
+          "pada": "निर्वापणाश्च",
+          "artha_hi": "और निर्वापण"
+        },
+        {
+          "pada": "गण्डूषाः",
+          "artha_hi": "गण्डूष"
+        },
+        {
+          "pada": "सूत्रस्थानोदिता",
+          "artha_hi": "सूत्रस्थान में कहे गए"
+        },
+        {
+          "pada": "हिताः",
+          "artha_hi": "हितकर"
+        },
+        {
+          "pada": "दाहज्वरोक्ता",
+          "artha_hi": "दाह और ज्वर में कहे गए"
+        },
+        {
+          "pada": "लेपाद्या",
+          "artha_hi": "लेप आदि"
+        },
+        {
+          "pada": "निरीहत्वं",
+          "artha_hi": "निरीहता (कुछ न चाहना)"
+        },
+        {
+          "pada": "मनोरतिः",
+          "artha_hi": "मन की रति (प्रसन्नता)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "निर्वापण संशमन करने वाले होते हैं। ज्वरघ्न लेप-सेक आदि हैं। निरीहता आस्यासुख है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d74",
+      "label": "74",
+      "kind": "verse",
+      "section_hi": "वायुज तृष्णा दधि",
+      "sanskrit": "महासरिद्धृदादीनां दर्शनस्मरणादि च । तृष्णायां पवनोत्थायां सगुडं दधि शस्यते । रसाश्च बृंहणाः शीता विदार्यादिगणाम्बु च ।।",
+      "anuvad_hi": "महानदियों, हृदों आदि का दर्शन, स्मरण आदि (स्मरण करना) (हितकर है); वायु से उत्पन्न तृष्णा में गुड़ सहित दधि प्रशंसित है; और बृंहण करने वाले शीतल रस तथा विदारी आदि गण का जल (प्रशंसित है)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "महासरिद्धृदादीनां दर्शनस्मरणादि च । तृष्णायां पवनोत्थायां सगुडं दधि शस्यते । रसाश्च बृंहणाः शीता विदार्यादिगणाम्बु च ।।",
+      "shabdartha": [
+        {
+          "pada": "महासरिद्धृदादीनां",
+          "artha_hi": "महानदियों हृदों आदि के"
+        },
+        {
+          "pada": "दर्शनस्मरणादि",
+          "artha_hi": "दर्शन स्मरण आदि"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "तृष्णायां",
+          "artha_hi": "तृष्णा में"
+        },
+        {
+          "pada": "पवनोत्थायां",
+          "artha_hi": "वायु से उत्पन्न (तृष्णा) में"
+        },
+        {
+          "pada": "सगुडं",
+          "artha_hi": "गुड़ सहित"
+        },
+        {
+          "pada": "दधि",
+          "artha_hi": "दही"
+        },
+        {
+          "pada": "शस्यते",
+          "artha_hi": "प्रशंसित है"
+        },
+        {
+          "pada": "रसाश्च",
+          "artha_hi": "और रस"
+        },
+        {
+          "pada": "बृंहणाः",
+          "artha_hi": "बृंहण करने वाले"
+        },
+        {
+          "pada": "शीता",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "विदार्यादिगणाम्बु",
+          "artha_hi": "विदारी आदि गण का जल"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘तृष्णायां पवनोत्थायां’ आदि सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d75",
+      "label": "75",
+      "kind": "verse",
+      "section_hi": "पित्तज तृष्णा उदुम्बर",
+      "sanskrit": "पित्तजायां सितायुक्तः पक्वोदुम्बरजो रसः । तत्क्वाथो वा हिमस्तद्वत्सारिवादिगणाम्बु वा ।।",
+      "anuvad_hi": "पित्त से उत्पन्न (तृष्णा) में सिता से युक्त पके उदुम्बर से उत्पन्न रस (दे); अथवा उसका शीतल क्वाथ उसी प्रकार (दे); अथवा सारिवा आदि गण का जल (दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पित्तजायां सितायुक्तः पक्वोदुम्बरजो रसः । तत्क्वाथो वा हिमस्तद्वत्सारिवादिगणाम्बु वा ।।",
+      "shabdartha": [
+        {
+          "pada": "पित्तजायां",
+          "artha_hi": "पित्त से उत्पन्न (तृष्णा) में"
+        },
+        {
+          "pada": "सितायुक्तः",
+          "artha_hi": "सिता से युक्त"
+        },
+        {
+          "pada": "पक्वोदुम्बरजो",
+          "artha_hi": "पके उदुम्बर से उत्पन्न"
+        },
+        {
+          "pada": "रसः",
+          "artha_hi": "रस"
+        },
+        {
+          "pada": "तत्क्वाथो",
+          "artha_hi": "उसका क्वाथ"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "हिमस्तद्वत्सारिवादिगणाम्बु",
+          "artha_hi": "शीतल उसी प्रकार अथवा सारिवा आदि गण का जल"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘तत्’ से उदुम्बर का परामर्श है। तद्विध गण सारिवा आदि के सम हैं, दाह आदि को शान्त करने वाले हैं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d76",
+      "label": "76",
+      "kind": "verse",
+      "section_hi": "शीत कषाय ससितामधु",
+      "sanskrit": "तद्विधैश्च गणः शीतकषायान् ससितामधून् । मधुरैरौषधैस्तद्वत् क्षीरिवृक्षैश्च कल्पितान् ।।",
+      "anuvad_hi": "और उसी प्रकार के गणों से शीत कषाय सिता-मधु सहित (दे); मधुर औषधों से उसी प्रकार, और क्षीरिवृक्षों से कल्पित (कषाय दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "तद्विधैश्च गणः शीतकषायान् ससितामधून् । मधुरैरौषधैस्तद्वत् क्षीरिवृक्षैश्च कल्पितान् ।।",
+      "shabdartha": [
+        {
+          "pada": "तद्विधैश्च",
+          "artha_hi": "और उसी प्रकार के"
+        },
+        {
+          "pada": "गणः",
+          "artha_hi": "गण"
+        },
+        {
+          "pada": "शीतकषायान्",
+          "artha_hi": "शीत कषायों को"
+        },
+        {
+          "pada": "ससितामधून्",
+          "artha_hi": "सिता-मधु सहित"
+        },
+        {
+          "pada": "मधुरैरौषधैस्तद्वत्",
+          "artha_hi": "मधुर औषधों से उसी प्रकार"
+        },
+        {
+          "pada": "क्षीरिवृक्षैश्च",
+          "artha_hi": "और क्षीरिवृक्षों से"
+        },
+        {
+          "pada": "कल्पितान्",
+          "artha_hi": "कल्पित (कषायों को)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "मधुर औषधों से ‘तद्वत्’ से शीत कषाय ससित मधु सहित— क्षीरिवृक्षों से, वट आदि से।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d77",
+      "label": "77",
+      "kind": "verse",
+      "section_hi": "बीजपूर पल्लव क्वाथ",
+      "sanskrit": "बीजपूरकमृद्वीकावटवेतसपल्लवान् । मूलानि कुशकाशानां यष्ट्याह्वं च जले शृतम् ।।",
+      "anuvad_hi": "बीजपूर, मृद्वीका, वट और वेतस के पल्लवों को, कुश और काश के मूलों को, और यष्टी को जल में पकाकर (दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "बीजपूरकमृद्वीकावटवेतसपल्लवान् । मूलानि कुशकाशानां यष्ट्याह्वं च जले शृतम् ।।",
+      "shabdartha": [
+        {
+          "pada": "बीजपूरकमृद्वीकावटवेतसपल्लवान्",
+          "artha_hi": "बीजपूर मृद्वीका वट वेतस के पल्लवों को"
+        },
+        {
+          "pada": "मूलानि",
+          "artha_hi": "मूलों को"
+        },
+        {
+          "pada": "कुशकाशानां",
+          "artha_hi": "कुश और काश के"
+        },
+        {
+          "pada": "यष्ट्याह्वं",
+          "artha_hi": "यष्टी (मधुक)"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "जले",
+          "artha_hi": "जल में"
+        },
+        {
+          "pada": "शृतम्",
+          "artha_hi": "पक्व"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "बीजपूर के पल्लव आदि का क्वाथ है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d78",
+      "label": "78",
+      "kind": "verse",
+      "section_hi": "कार्पासी कल्क क्षीर",
+      "sanskrit": "अपाकशर्कराच्छिन्नरुहालोद्ध्राञ्जनाम्बु वा । कार्पसीफलकल्कं वा ससितक्षीरभोजनः ।।",
+      "anuvad_hi": "अथवा अपाक शर्करा, छिन्नरुहा, लोध्र और अञ्जन का जल (दे); अथवा कार्पासी फल का कल्क (दे); सिता सहित क्षीर भोजन वाला (रहे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "अपाकशर्कराच्छिन्नरुहालोद्ध्राञ्जनाम्बु वा । कार्पसीफलकल्कं वा ससितक्षीरभोजनः ।।",
+      "shabdartha": [
+        {
+          "pada": "अपाकशर्कराच्छिन्नरुहालोद्ध्राञ्जनाम्बु",
+          "artha_hi": "अपाक शर्करा छिन्नरुहा लोध्र अञ्जन का जल"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "कार्पसीफलकल्कं",
+          "artha_hi": "कार्पासी फल का कल्क"
+        },
+        {
+          "pada": "ससितक्षीरभोजनः",
+          "artha_hi": "सिता सहित क्षीर भोजन वाला"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "सुबोध है। अपाक शर्करा, कुम्भकार की चुल्ली में पक्व लौष्ट और पक्व लौष्ट हैं। बालिश शर्करा है — ऐसा अन्य कहते हैं।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d79",
+      "label": "79",
+      "kind": "verse",
+      "section_hi": "द्राक्षा पञ्चसाराम्बु",
+      "sanskrit": "ज्वरोदितं वा द्राक्षादिपञ्चसाराम्बु वा पिबेत् ।।",
+      "anuvad_hi": "अथवा ज्वर से उदित द्राक्षा आदि का पञ्चसाराम्बु पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "ज्वरोदितं वा द्राक्षादिपञ्चसाराम्बु वा पिबेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "ज्वरोदितं",
+          "artha_hi": "ज्वर से उदित"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "द्राक्षादिपञ्चसाराम्बु",
+          "artha_hi": "द्राक्षा आदि का पञ्चसाराम्बु"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "ज्वर से उदित द्राक्षा आदि शीत कषाय है। पञ्चसाराम्बु मधु खर्जूर आदि रक्तपित्त में पढ़ा (वर्णित) है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d80",
+      "label": "80",
+      "kind": "verse",
+      "section_hi": "कफज तृष्णा वमन",
+      "sanskrit": "कफोद्भवायां वमनं निम्बप्रसववारिणा । बिल्वाढकीपञ्चकोलदर्भपञ्चकसाधितम् ।।",
+      "anuvad_hi": "कफ से उत्पन्न (तृष्णा) में निम्ब के फूलों के जल से वमन (कराए); बिल्व, आढकी, पञ्चकोल और दर्भ-पञ्चक से साधित (जल दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "कफोद्भवायां वमनं निम्बप्रसववारिणा । बिल्वाढकीपञ्चकोलदर्भपञ्चकसाधितम् ।।",
+      "shabdartha": [
+        {
+          "pada": "कफोद्भवायां",
+          "artha_hi": "कफ से उत्पन्न (तृष्णा) में"
+        },
+        {
+          "pada": "वमनं",
+          "artha_hi": "वमन"
+        },
+        {
+          "pada": "निम्बप्रसववारिणा",
+          "artha_hi": "निम्ब के फूलों के जल से"
+        },
+        {
+          "pada": "बिल्वाढकीपञ्चकोलदर्भपञ्चकसाधितम्",
+          "artha_hi": "बिल्व आढकी पञ्चकोल दर्भ-पञ्चक से साधित (जल)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘कफोद्भवायाम्’ आदि सुबोध है। बिल्व आदि से साधित जल पिए। आढकी तुवरी है—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d81",
+      "label": "81",
+      "kind": "verse",
+      "section_hi": "मुद्गयूष यव अन्न",
+      "sanskrit": "जलं पिबेद्रजन्या वा सिद्धं सक्षौद्रशर्करम् । मुद्गयूषं च सव्योषपटोलीनिम्बपल्लवम् । यवान्नं तीक्ष्णकवलनस्यलेहांश्च शीलयेत् ।।",
+      "anuvad_hi": "अथवा हल्दी के साथ सिद्ध जल मधु-शर्करा सहित पिए; और मुद्ग यूष व्योष, पटोली और निम्ब-पल्लव सहित (दे); यव अन्न और तीक्ष्ण कवल, नस्य तथा लेहों का सेवन करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "जलं पिबेद्रजन्या वा सिद्धं सक्षौद्रशर्करम् । मुद्गयूषं च सव्योषपटोलीनिम्बपल्लवम् । यवान्नं तीक्ष्णकवलनस्यलेहांश्च शीलयेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "जलं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "पिबेद्रजन्या",
+          "artha_hi": "हल्दी के साथ पिए"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "सिद्धं",
+          "artha_hi": "सिद्ध"
+        },
+        {
+          "pada": "सक्षौद्रशर्करम्",
+          "artha_hi": "मधु-शर्करा सहित"
+        },
+        {
+          "pada": "मुद्गयूषं",
+          "artha_hi": "मुद्ग यूष"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "सव्योषपटोलीनिम्बपल्लवम्",
+          "artha_hi": "व्योष पटोली निम्ब-पल्लव सहित"
+        },
+        {
+          "pada": "यवान्नं",
+          "artha_hi": "यव अन्न"
+        },
+        {
+          "pada": "तीक्ष्णकवलनस्यलेहांश्च",
+          "artha_hi": "और तीक्ष्ण कवल नस्य लेहों को"
+        },
+        {
+          "pada": "शीलयेत्",
+          "artha_hi": "सेवन करे"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे समूह-41 के वाक्यों में है — ‘कफोद्भवायाम्’ आदि का सुबोध वाक्य तथा बिल्व आदि से साधित जल का वाक्य — जो यहाँ के ‘बिल्वाढकी’ आदि से साधित जल तथा मुद्ग यूष के अंशों तक जाते हैं — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d82",
+      "label": "82",
+      "kind": "verse",
+      "section_hi": "सन्निपात आम तृष्णा",
+      "sanskrit": "सर्वैरामाच्च तद्धन्त्री क्रियेष्टा वमनं तथा । त्र्यूषणारुष्करवचाफलाम्लोष्णाम्बुमस्तुभिः ।।",
+      "anuvad_hi": "सभी (दोषों) से और आम से (उत्पन्न तृष्णा) में उसको नष्ट करने वाली क्रिया इष्ट है, तथा वमन भी; त्र्यूषण, अरुष्कर, वचा, फलाम्ल, उष्णाम्बु और मस्तु से (वमन कराए)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सर्वैरामाच्च तद्धन्त्री क्रियेष्टा वमनं तथा । त्र्यूषणारुष्करवचाफलाम्लोष्णाम्बुमस्तुभिः ।।",
+      "shabdartha": [
+        {
+          "pada": "सर्वैरामाच्च",
+          "artha_hi": "सभी (दोषों) से और आम से"
+        },
+        {
+          "pada": "तद्धन्त्री",
+          "artha_hi": "उसको नष्ट करने वाली"
+        },
+        {
+          "pada": "क्रियेष्टा",
+          "artha_hi": "क्रिया इष्ट है"
+        },
+        {
+          "pada": "वमनं",
+          "artha_hi": "वमन"
+        },
+        {
+          "pada": "तथा",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "त्र्यूषणारुष्करवचाफलाम्लोष्णाम्बुमस्तुभिः",
+          "artha_hi": "त्र्यूषण अरुष्कर वचा फलाम्ल उष्णाम्बु मस्तु से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "सभी दोषों से और आम से जो तृष्णा होती है, उसमें उसको नष्ट करने वाली, सन्निपात को नष्ट करने वाली और आम को नष्ट करने वाली क्रिया हितकर है। त्र्यूषण आदि का फलाम्ल आदि में से किसी एक से वमन (कराए)। अन्नात्यय से अर्थात् अन्न के अभाव से तृष्णा होती है। ‘कालवित्’ से ग्रीष्म आदि काल में, अथवा पित्तकफ आदि में। सभी पञ्चमी-अन्त शब्दों को वहाँ हेतु समझना चाहिए। सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d83",
+      "label": "83",
+      "kind": "verse",
+      "section_hi": "अन्नात्यय मण्ड मन्थ",
+      "sanskrit": "अन्नात्ययान्मण्डमुष्णं हिमं मन्थं च कालवित् । तृषि श्रमान्मांसरसं मन्थं वा ससितं पिबेत् ।।",
+      "anuvad_hi": "अन्नात्यय से उष्ण मण्ड (दे), और शीतल मन्थ (दे) — काल को जानने वाला (ऐसा करे); तृष्णा में श्रम से मांस रस, अथवा सिता सहित मन्थ पिए।",
+      "tier": "unimportant",
+      "padaccheda_sa": "अन्नात्ययान्मण्डमुष्णं हिमं मन्थं च कालवित् । तृषि श्रमान्मांसरसं मन्थं वा ससितं पिबेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "अन्नात्ययान्मण्डमुष्णं",
+          "artha_hi": "अन्नात्यय से उष्ण मण्ड"
+        },
+        {
+          "pada": "हिमं",
+          "artha_hi": "शीतल"
+        },
+        {
+          "pada": "मन्थं",
+          "artha_hi": "मन्थ"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "कालवित्",
+          "artha_hi": "काल को जानने वाला"
+        },
+        {
+          "pada": "तृषि",
+          "artha_hi": "तृष्णा में"
+        },
+        {
+          "pada": "श्रमान्मांसरसं",
+          "artha_hi": "श्रम से मांस रस"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "ससितं",
+          "artha_hi": "सिता सहित"
+        },
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद में रखे एकरूप टीका-समूह के इन वाक्यों में है — ‘अन्नात्ययादन्नस्याभावात्तृष्णा’ तथा ‘कालविदिति ग्रीष्मादिके पित्तकफादिके वा’ — इसलिए वह समूह वहाँ रखकर यहाँ स्पष्टतः अंकित किया गया है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d84",
+      "label": "84",
+      "kind": "verse",
+      "section_hi": "आतप मन्थ लेप",
+      "sanskrit": "आतपात् ससितं मन्थं यवकोलजसक्तुभिः । सर्वाण्यङ्गानि लिम्पेच्च तिलपिण्याककाञ्जिकैः ।।",
+      "anuvad_hi": "आतप से (उत्पन्न तृष्णा) में सिता सहित मन्थ यव और कोल से बने सक्तुओं से (दे); सभी अङ्गों को तिल पिण्याक और काञ्जिक से लेप करे।",
+      "tier": "unimportant",
+      "padaccheda_sa": "आतपात् ससितं मन्थं यवकोलजसक्तुभिः । सर्वाण्यङ्गानि लिम्पेच्च तिलपिण्याककाञ्जिकैः ।।",
+      "shabdartha": [
+        {
+          "pada": "आतपात्",
+          "artha_hi": "आतप से (उत्पन्न तृष्णा) में"
+        },
+        {
+          "pada": "ससितं",
+          "artha_hi": "सिता सहित"
+        },
+        {
+          "pada": "मन्थं",
+          "artha_hi": "मन्थ"
+        },
+        {
+          "pada": "यवकोलजसक्तुभिः",
+          "artha_hi": "यव और कोल से बने सक्तुओं से"
+        },
+        {
+          "pada": "सर्वाण्यङ्गानि",
+          "artha_hi": "सभी अङ्गों को"
+        },
+        {
+          "pada": "लिम्पेच्च",
+          "artha_hi": "और लेप करे"
+        },
+        {
+          "pada": "तिलपिण्याककाञ्जिकैः",
+          "artha_hi": "तिल पिण्याक और काञ्जिक से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेद-पूर्व 8.82 में रखे एकरूप टीका-समूह के वाक्य ‘सर्वं पञ्चम्यन्तं तत्र हेतुर्विज्ञेयः’ में है, जो यहाँ के ‘आतपात्’ पञ्चमी-अन्त हेतु के अंश तक जाता है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d85",
+      "label": "85",
+      "kind": "verse",
+      "section_hi": "शीतस्नान मद्य गुडाम्बु",
+      "sanskrit": "शीतस्नानाच्च मद्याम्बु पिबेत्तृड्वान् गुडाम्बु वा । मद्यादर्धजलं मद्यं स्नातोऽम्ललवणैर्युतम् ।।",
+      "anuvad_hi": "और शीतस्नान से (उत्पन्न तृष्णा) में तृष्णा वाला मद्य-जल पिए, अथवा गुड़-जल (पिए); मद्य में आधा जल मिलाकर, अम्ल-लवणों से युक्त मद्य स्नान किया हुआ (व्यक्ति पिए)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "शीतस्नानाच्च मद्याम्बु पिबेत्तृड्वान् गुडाम्बु वा । मद्यादर्धजलं मद्यं स्नातः अम्ललवणैर्युतम् ।।",
+      "shabdartha": [
+        {
+          "pada": "शीतस्नानाच्च",
+          "artha_hi": "और शीतस्नान से"
+        },
+        {
+          "pada": "मद्याम्बु",
+          "artha_hi": "मद्य-जल"
+        },
+        {
+          "pada": "पिबेत्तृड्वान्",
+          "artha_hi": "तृष्णा वाला पिए"
+        },
+        {
+          "pada": "गुडाम्बु",
+          "artha_hi": "गुड़-जल"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "मद्यादर्धजलं",
+          "artha_hi": "मद्य में आधा जल मिला"
+        },
+        {
+          "pada": "मद्यं",
+          "artha_hi": "मद्य"
+        },
+        {
+          "pada": "स्नातोऽम्ललवणैर्युतम्",
+          "artha_hi": "स्नान किया हुआ अम्ल-लवणों से युक्त"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय 8.82 में रखे एकरूप टीका-समूह के ‘सर्वं पञ्चम्यन्तं तत्र हेतुर्विज्ञेयः’ वाक्य में है, जो यहाँ के ‘शीतस्नानात्’ तथा ‘मद्याद्’ पञ्चमी-अन्त हेतुओं के अंशों तक जाता है — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d86",
+      "label": "86",
+      "kind": "verse",
+      "section_hi": "स्नेह अजीर्ण मण्ड",
+      "sanskrit": "स्नेहतीक्ष्णतराग्निस्तु स्वभावशिशिरं जलम् । स्नेहादुष्णाम्ब्वजीर्णात्तु जीर्णान्मण्डं पिपासितः ।।",
+      "anuvad_hi": "स्नेह से जिसकी अग्नि तीक्ष्णतर हो गई हो वह स्वभाव से शिशिर जल (पिए); स्नेह के अजीर्ण से (प्यासा हो तो) उष्ण जल (पिए), जीर्ण होने पर प्यासा हुआ मण्ड (पिए)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "स्नेहतीक्ष्णतराग्निस्तु स्वभावशिशिरं जलम् । स्नेहादुष्णाम्ब्वजीर्णात्तु जीर्णान्मण्डं पिपासितः ।।",
+      "shabdartha": [
+        {
+          "pada": "स्नेहतीक्ष्णतराग्निस्तु",
+          "artha_hi": "स्नेह से (जिसकी) अग्नि तीक्ष्णतर है वह तो"
+        },
+        {
+          "pada": "स्वभावशिशिरं",
+          "artha_hi": "स्वभाव से शिशिर (शीतल)"
+        },
+        {
+          "pada": "जलम्",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "स्नेहादुष्णाम्ब्वजीर्णात्तु",
+          "artha_hi": "स्नेह के अजीर्ण से तो उष्ण जल"
+        },
+        {
+          "pada": "जीर्णान्मण्डं",
+          "artha_hi": "जीर्ण होने पर मण्ड"
+        },
+        {
+          "pada": "पिपासितः",
+          "artha_hi": "प्यासा हुआ"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "‘स्नेह’ आदि से स्नेह आदि से संस्कृत (अन्न) के तृष्णा में (जल) कहा गया है। अजीर्ण स्नेह से प्यासा हुआ उष्ण जल पिए। जीर्ण होने पर मण्ड पिए।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d87",
+      "label": "87",
+      "kind": "verse",
+      "section_hi": "स्निग्धान्न गुडोदक वमन",
+      "sanskrit": "पिबेत् स्निग्धान्नतृषितो हिमस्पर्धि गुडोदकम् । गुर्वाद्यन्नेन तृषितः पीत्वोष्णाम्बु तदुल्लिखेत् ।।",
+      "anuvad_hi": "स्निग्ध अन्न से तृषित हुआ हिम के समान गुड़-जल पिए; गुरु आदि अन्न से तृषित हुआ उष्ण जल पीकर उसको उलिखे (वमन करे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "पिबेत् स्निग्धान्नतृषितो हिमस्पर्धि गुडोदकम् । गुर्वाद्यन्नेन तृषितः पीत्वोष्णाम्बु तदुल्लिखेत् ।।",
+      "shabdartha": [
+        {
+          "pada": "पिबेत्",
+          "artha_hi": "पिए"
+        },
+        {
+          "pada": "स्निग्धान्नतृषितो",
+          "artha_hi": "स्निग्ध अन्न से तृषित हुआ"
+        },
+        {
+          "pada": "हिमस्पर्धि",
+          "artha_hi": "हिम के समान"
+        },
+        {
+          "pada": "गुडोदकम्",
+          "artha_hi": "गुड़-जल"
+        },
+        {
+          "pada": "गुर्वाद्यन्नेन",
+          "artha_hi": "गुरु आदि अन्न से"
+        },
+        {
+          "pada": "तृषितः",
+          "artha_hi": "तृषित हुआ"
+        },
+        {
+          "pada": "पीत्वोष्णाम्बु",
+          "artha_hi": "उष्ण जल पीकर"
+        },
+        {
+          "pada": "तदुल्लिखेत्",
+          "artha_hi": "उसको उलिखे (वमन करे)"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "स्निग्ध अन्न मांसान्न क्षीर पेया आदि है। ‘तत्’ से गुरु आदि अन्न है। उल्लिखेत् अर्थात् वमन करे—।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d88",
+      "label": "88",
+      "kind": "verse",
+      "section_hi": "क्षयज तृष्णा बृंहण",
+      "sanskrit": "क्षयजायां क्षयहितं सर्वं बृंहणमौषधम् । कृशदुर्बलरूक्षाणां क्षीरं छागो रसोऽथवा । क्षीरं च सोर्ध्ववातायां क्षयकासहरैः शृतम् ।।",
+      "anuvad_hi": "क्षय से उत्पन्न (तृष्णा) में क्षय के लिए हितकर सभी बृंहण औषध (दे); कृश, दुर्बल और रूक्षों के लिए दूध, अथवा छाग रस (दे); और ऊर्ध्ववात सहित (तृष्णा) में क्षय-कास को हरने वालों से पक्व किया हुआ दूध (दे)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "क्षयजायां क्षयहितं सर्वं बृंहणमौषधम् । कृशदुर्बलरूक्षाणां क्षीरं छागो रसः अथवा । क्षीरं च सोर्ध्ववातायां क्षयकासहरैः शृतम् ।।",
+      "shabdartha": [
+        {
+          "pada": "क्षयजायां",
+          "artha_hi": "क्षय से उत्पन्न (तृष्णा) में"
+        },
+        {
+          "pada": "क्षयहितं",
+          "artha_hi": "क्षय के लिए हितकर"
+        },
+        {
+          "pada": "सर्वं",
+          "artha_hi": "सभी"
+        },
+        {
+          "pada": "बृंहणमौषधम्",
+          "artha_hi": "बृंहण औषध"
+        },
+        {
+          "pada": "कृशदुर्बलरूक्षाणां",
+          "artha_hi": "कृश दुर्बल और रूक्षों के लिए"
+        },
+        {
+          "pada": "क्षीरं",
+          "artha_hi": "दूध"
+        },
+        {
+          "pada": "छागो",
+          "artha_hi": "छाग (बकरा)"
+        },
+        {
+          "pada": "रसोऽथवा",
+          "artha_hi": "अथवा रस"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "सोर्ध्ववातायां",
+          "artha_hi": "ऊर्ध्ववात सहित (तृष्णा) में"
+        },
+        {
+          "pada": "क्षयकासहरैः",
+          "artha_hi": "क्षय-कास को हरने वालों से"
+        },
+        {
+          "pada": "शृतम्",
+          "artha_hi": "पक्व"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "आशय पिछले अनुच्छेदों में रखे समूह-47 के वाक्यों में है, जो स्नेह-अजीर्ण तथा स्निग्धान्न-गुरु अन्न के अंशों तक जाते हैं और क्षयजा तृष्णा के अंश तक नहीं जाते हैं — टीका की पूर्ति नहीं की गई है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d89",
+      "label": "89",
+      "kind": "verse",
+      "section_hi": "रोगोपसर्ग धान्याम्बु पान",
+      "sanskrit": "रोगोपसर्गजातायां धान्याम्बु ससितामधु । पाने प्रशस्तं सर्वा च क्रिया रोगाद्यपेक्षया ।।",
+      "anuvad_hi": "रोगोपसर्ग से उत्पन्न (तृष्णा) में धान्याम्बु सिता सहित मधु पान में प्रशस्त है; और सभी क्रिया रोग आदि की अपेक्षा से (करनी चाहिए)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "रोगोपसर्गजातायां धान्याम्बु ससितामधु । पाने प्रशस्तं सर्वा च क्रिया रोगाद्यपेक्षया ।।",
+      "shabdartha": [
+        {
+          "pada": "रोगोपसर्गजातायां",
+          "artha_hi": "रोगोपसर्ग से उत्पन्न (तृष्णा) में"
+        },
+        {
+          "pada": "धान्याम्बु",
+          "artha_hi": "धान्य का जल"
+        },
+        {
+          "pada": "ससितामधु",
+          "artha_hi": "सिता सहित मधु"
+        },
+        {
+          "pada": "पाने",
+          "artha_hi": "पान में"
+        },
+        {
+          "pada": "प्रशस्तं",
+          "artha_hi": "प्रशस्त"
+        },
+        {
+          "pada": "सर्वा",
+          "artha_hi": "सभी"
+        },
+        {
+          "pada": "च",
+          "artha_hi": "और"
+        },
+        {
+          "pada": "क्रिया",
+          "artha_hi": "कार्य-विधि"
+        },
+        {
+          "pada": "रोगाद्यपेक्षया",
+          "artha_hi": "रोग आदि की अपेक्षा से"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "रोगोपसर्ग से उत्पन्न (तृष्णा) में ससित मधु धान्याम्बु का पान सुबोध है।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d90",
+      "label": "90",
+      "kind": "verse",
+      "section_hi": "पूर्वामय क्षीण तृष्णा",
+      "sanskrit": "तृष्णक् पूर्वामयक्षीणो न लभेत जलं यदि । मरणं दीर्घरोगं वा प्राप्नुयात् त्वरितं ततः ।।",
+      "anuvad_hi": "यदि पूर्वामय से क्षीण तृष्णा वाला जल प्राप्त न करे, तो शीघ्र ही मृत्यु अथवा दीर्घरोग को प्राप्त होगा — इसलिए (उसे जल और उपाय शीघ्र देना चाहिए)।",
+      "tier": "unimportant",
+      "padaccheda_sa": "तृष्णक् पूर्वामयक्षीणो न लभेत जलं यदि । मरणं दीर्घरोगं वा प्राप्नुयात् त्वरितं ततः ।।",
+      "shabdartha": [
+        {
+          "pada": "तृष्णक्",
+          "artha_hi": "तृष्णा वाला"
+        },
+        {
+          "pada": "पूर्वामयक्षीणो",
+          "artha_hi": "पूर्वामय से क्षीण"
+        },
+        {
+          "pada": "न",
+          "artha_hi": "नहीं"
+        },
+        {
+          "pada": "लभेत",
+          "artha_hi": "प्राप्त करे"
+        },
+        {
+          "pada": "जलं",
+          "artha_hi": "जल"
+        },
+        {
+          "pada": "यदि",
+          "artha_hi": "अगर"
+        },
+        {
+          "pada": "मरणं",
+          "artha_hi": "मृत्यु"
+        },
+        {
+          "pada": "दीर्घरोगं",
+          "artha_hi": "दीर्घ रोग"
+        },
+        {
+          "pada": "वा",
+          "artha_hi": "अथवा"
+        },
+        {
+          "pada": "प्राप्नुयात्",
+          "artha_hi": "प्राप्त होगा"
+        },
+        {
+          "pada": "त्वरितं",
+          "artha_hi": "शीघ्र"
+        },
+        {
+          "pada": "ततः",
+          "artha_hi": "इसलिए"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "वहाँ उपसर्ग से उत्पन्न तृष्णा में पूर्वामय से क्षीण (व्यक्ति) — जिसकी उपसर्ग से तृषा उत्पन्न हुई — यदि वह जल न प्राप्त करे तो अवश्य ही मृत्यु अथवा दीर्घरोग को प्राप्त होगा।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d91",
+      "label": "91",
+      "kind": "verse",
+      "section_hi": "सात्म्य अन्नपान जय",
+      "sanskrit": "सात्म्यान्नपानभौषज्यैस्तृष्णां तस्य जयेत्पुरः । तस्यां जितायामन्योऽपि व्याधिः शक्यश्चिकित्सितुम् ।।",
+      "anuvad_hi": "सात्म्य अन्न-पान और औषधों से उसकी तृष्णा को पहले जीते; उसके जीतने पर अन्य भी व्याधि की चिकित्सा करने योग्य (होती) है।",
+      "tier": "unimportant",
+      "padaccheda_sa": "सात्म्यान्नपानभौषज्यैस्तृष्णां तस्य जयेत्पुरः । तस्यां जितायामन्यः अपि व्याधिः शक्यश्चिकित्सितुम् ।।",
+      "shabdartha": [
+        {
+          "pada": "सात्म्यान्नपानभौषज्यैस्तृष्णां",
+          "artha_hi": "सात्म्य अन्न-पान और औषधों से तृष्णा को"
+        },
+        {
+          "pada": "तस्य",
+          "artha_hi": "उसकी"
+        },
+        {
+          "pada": "जयेत्पुरः",
+          "artha_hi": "पहले जीते"
+        },
+        {
+          "pada": "तस्यां",
+          "artha_hi": "उसके"
+        },
+        {
+          "pada": "जितायामन्योऽपि",
+          "artha_hi": "जीतने पर अन्य भी"
+        },
+        {
+          "pada": "व्याधिः",
+          "artha_hi": "व्याधि"
+        },
+        {
+          "pada": "शक्यश्चिकित्सितुम्",
+          "artha_hi": "चिकित्सा करने योग्य है"
+        }
+      ],
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "अतः उस तृषा को शीघ्र ही सात्म्य अन्न-पान आदि से जीते।"
+        }
+      ]
+    },
+    {
+      "verse_id": "ashtanga.sangraha.chikitsa.08.d92",
+      "label": "समाप्ति",
+      "kind": "colophon",
+      "section_hi": "चिकित्सास्थान संहिता समाप्ति",
+      "sanskrit": "इति वैद्यपतिसिंहगुप्तस्य सूनोर्वाग्भटस्य कृतावष्टाङ्गसंग्रहसंहितायां चिकित्सितस्थाने छर्दिहृद्रोगतृष्णाचिकित्सितन्नामाष्टमोऽध्यायः ॥",
+      "anuvad_hi": "इस प्रकार श्रीमन् महामहोपाध्याय इन्दु द्वारा रचित अष्टाङ्गसङ्ग्रहव्याख्या शशिलेखा में चिकित्सास्थान का अष्टम अध्याय (सम्पूर्ण) हुआ।",
+      "tier": "unimportant",
+      "tika": [
+        {
+          "commentary_id": "shashilekha",
+          "label_hi": "टीका (शशिलेखा — इन्दु)",
+          "author": "इन्दु",
+          "edition": "शशिलेखा",
+          "text_hi": "इस प्रकार श्रीमन् महामहोपाध्याय इन्दु द्वारा रचित अष्टाङ्गसङ्ग्रहव्याख्या शशिलेखा में चिकित्सास्थान का अष्टम अध्याय (सम्पूर्ण) हुआ।"
+        }
+      ]
+    }
+  ],
+  "study_aids": [
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-01",
+      "type": "comparison_table",
+      "title_hi": "छर्दि शोधन क्रम सारांश",
+      "columns": [
+        "छर्दि शोधन क्रम सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "शोधन-पूर्व क्रम (8.2)",
+          "स्नेहन-स्वेदन किए हुए के अल्पदोष में वमन; बहुदोष में स्नेहन-स्वेदन, शोधन, शीतल जल से वमन"
+        ],
+        [
+          "वमनातियोग-निवारण (8.3)",
+          "अतिवमन में रूक्ष, दुर्बल के लिए वमन नहीं; बलवान के लिए विरेक-अर्थ शोधन"
+        ],
+        [
+          "अजीर्ण-शोधन क्रम (8.4)",
+          "शोधन के पश्चात् अजीर्णोपपन्न में वमन का क्रम; बलवान-बहुदोष में स्नेह-सहित शोधन"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d04"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-02",
+      "type": "comparison_table",
+      "title_hi": "वातज छर्दि सारांश",
+      "columns": [
+        "वातज छर्दि सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "वातज छर्दि निदान-चिह्न (8.8)",
+          "वातज छर्दि में वात की प्रबलता; तद्धि-कारण से वमन-वेग"
+        ],
+        [
+          "दाडिम-क्वाथ आदि (8.9)",
+          "दाडिम क्वाथ, तुल्य जल अथवा दूध; सैन्धवयुक्त कोष्ण जल"
+        ],
+        [
+          "प्रभूत सैन्धव भोजन (8.10)",
+          "व्यक्त प्रभूत सैन्धव से युक्त, कोष्ण सलवण भोजन; वातजायां स्नेह-विरेचन हित"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d10"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-03",
+      "type": "comparison_table",
+      "title_hi": "पित्तज छर्दि सारांश",
+      "columns": [
+        "पित्तज छर्दि सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "पित्तज विरेकार्थ (8.11)",
+          "पित्तजायां छर्दि में विरेकार्थ शोधन; सुबोध-पाठ"
+        ],
+        [
+          "कफस्थानाश्रित पित्त (8.12)",
+          "वृद्ध पित्त श्लेष्मस्थानाश्रित हो तो विशुद्ध के लिए मुद्ग-जाङ्गल अन्न"
+        ],
+        [
+          "शीतल उपचार (8.13–8.19)",
+          "सुशीत जल, मुद्गोशीरकणा; मधूकादि, मूर्वा समाक्षिक, मधुक-सात्मगुप्त मक्षिकान्वित प्रयोग"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d19"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-04",
+      "type": "comparison_table",
+      "title_hi": "कफज-कृमिज छर्दि सारांश",
+      "columns": [
+        "कफज-कृमिज छर्दि सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "कफज वमन-उपवास (8.20)",
+          "निम्ब-कृष्णा-पिण्डीत-सर्षप युक्त कोष्णतोय से वमन; दुर्बल को उपवास"
+        ],
+        [
+          "आरग्वध निर्यूह (8.21–8.22)",
+          "आरग्वधादि निर्यूह शीतल क्षौद्रयुत; त्रिफला कणा चव्य पेया करञ्जपत्र; यवमन्थ भावित"
+        ],
+        [
+          "मनःशिला स्वरस (8.23–8.25)",
+          "मनःशिला कृष्णा मरिच बीजपूर-कपित्थ स्वरस सक्षौद्र; कोलाम्ल सजाम्बव मधुना; दुरालभा, कपित्थ त्र्यूषण सहित"
+        ],
+        [
+          "कृमिज परिशेष (8.26)",
+          "कृमिहृद्रोगगदित भिषग्जित उपचार; यथास्व परिशिष्ट और तत्कृत रोग"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d26"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-05",
+      "type": "comparison_table",
+      "title_hi": "अतिवमन क्रम सारांश",
+      "columns": [
+        "अतिवमन क्रम सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "प्रसक्त छर्दि जय (8.27)",
+          "त्वरमाणः प्रसक्ता अनुबन्धिनी छर्दि को जीते; कोष्ठाश्रय महामर्म पीड़ा अधिक"
+        ],
+        [
+          "धातुक्षय चेतावनी (8.28)",
+          "अन्नाभावे तन्मय काय नहीं रहता; अतिवमन में वातप्रकोप से धातुक्षय"
+        ],
+        [
+          "स्तम्भन-बृंहण क्रम (8.29–8.30)",
+          "वमनातियोगोक्त स्तम्भन-बृंहण क्रम शीघ्र योजयेत्; सर्पिगुड रस क्षीर घृत कल्याण जीवन धान्वन्तर त्र्यूषण दोषदेहानुरोधतः"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d30"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-06",
+      "type": "comparison_table",
+      "title_hi": "वातज हृद्रोग योग सारांश",
+      "columns": [
+        "वातज हृद्रोग योग सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "वातज तैलपान (8.31–8.33)",
+          "हृद्रोगे वातजे तैलं मस्तु-सौवीर-तक्रवत् सुखोष्णं सबिडं; लवणसिद्ध समूत्राम्ल; बिल्वादि तैल नावन-पान-बस्ति"
+        ],
+        [
+          "शुण्ठी घृत (8.34–8.36)",
+          "शुण्ठी वयस्था लवण कायस्था हिङ्गु पौष्कर पथ्या शृत घृत पार्श्वहृद्रुजागुल्मजित्; सौवर्चल द्विपल पथ्यापञ्चाशत् घृतप्रस्थ; दाडिम चूर्ण अपतन्त्रकघ्न"
+        ],
+        [
+          "पुष्करादि क्वाथ (8.37–8.39)",
+          "पुष्कराह्व शठी शुण्ठी बीजपूरजटा अभया कल्क क्षारघृताम्ललवणयुक्त विकर्तिकाशूलहर; यवानी क्वाथ कोष्ण; पञ्चकोल वारुणी कल्क यमक लवणान्वित"
+        ],
+        [
+          "स्नेहस्वेद घृत (8.40–8.45)",
+          "हृत्पार्श्वयोनिशूल गुल्मोदर में स्निग्ध स्वेद संस्कृत घृत हित; लघु पञ्चमूल शुण्ठी साधित जल वारुणीदधिमण्ड धान्याम्ल; तित्तिरिक्रौञ्चादि रस बलातैल; यष्ट्याह्व शतपाक महास्नेह रास्नादिसिद्ध"
+        ],
+        [
+          "त्र्यूषण घृत (8.46–8.48)",
+          "त्र्यूषण त्रिफला पाठा मधूक मधुक त्रुटी पञ्चमूल लघु बला मेदा ऋद्धिः शतावरी; कण्डूकरी तामलकी जीवक अक्षसंमित माहिषदधि प्रस्थ पाक; मधुना युक्त सिद्ध निषेवित हृत्पाण्डुग्रहणीदोषकासश्वासहलीमकघ्न"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d48"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-07",
+      "type": "comparison_table",
+      "title_hi": "पैत्तिक हृद्रोग सारांश",
+      "columns": [
+        "पैत्तिक हृद्रोग सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "वातिक हित अन्न (8.49)",
+          "दीप्ताग्नौ सद्रवायामे वातिके हृद्रोगे क्षीर दधि गुड सर्पि औदकानूपामिष हितम्"
+        ],
+        [
+          "वर्ज्य घृत (8.50)",
+          "चतुर्ष्वपि हृद्रोगेषु घृतान्येव वर्ज्यानि; स्तम्भजाड्यामासंयुक्ते वातिके कफानुबन्धे रूक्षोष्ण क्रिया"
+        ],
+        [
+          "पैत्तिक विरेक (8.51–8.52)",
+          "पैत्ते द्राक्षेक्षुनिर्याससिताक्षौद्रपरूषकैर्युक्तो विरेको हृद्यः; क्षतपित्तज्वरोक्त बाह्यान्तःपरिमार्जन; कट्वीमधुककल्क ससिताम्भसा"
+        ],
+        [
+          "श्रेयसी माहिष घृत (8.53–8.54)",
+          "श्रेयसी शर्करा द्राक्षा जीवकर्षभकोत्पल बला खर्जूर काकोली मेदायुग्म साधित सक्षीर माहिषं सर्पिः पित्तहृद्रोगनाशनम्"
+        ],
+        [
+          "मधुक बस्ति (8.55)",
+          "प्रपौण्डरीकादि सशुण्ठीशैवल सक्षीर घृत; शीतं समधु स्वादुवर्गकृतं चेष्टम्; मधुकसाधितं सक्षौद्रं तैलं बस्तिः"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d55"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-08",
+      "type": "comparison_table",
+      "title_hi": "कफज हृद्रोग सारांश",
+      "columns": [
+        "कफज हृद्रोग सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "स्विन्न वमन (8.56)",
+          "कफोद्भवे स्विन्नः पिचुमन्दवचाम्भसा वमेत्; कुलत्थ धन्वोत्थरस तीक्ष्णमद्य यवाशनः"
+        ],
+        [
+          "चूर्ण सुखाम्बु (8.57)",
+          "वचाहिङ्गुलवणद्वयनागरचूर्णं सैला यवानककणा यवक्षारात् सुखाम्बुना पिबेत्"
+        ],
+        [
+          "पुष्कर-अभया क्वाथ (8.58)",
+          "फलधान्याम्लकौलत्थयूषमूत्रासव; पुष्कराह्वाभयाशुण्ठीशठीरास्नावचाकणा क्वाथ; अभयाशुण्ठीमाद्रीपीतद्रुकट्फल क्वाथ"
+        ],
+        [
+          "रौहीतक लेह (8.59–8.60)",
+          "रौहीतकाश्वत्थखदिरोदुम्बरार्जुन सपलाशवट क्वाथे व्योषत्रिवृच्चूर्णान्विते कृतो लेहः सुखोदकानुपानः कफविकारहा; श्लेष्मगुल्मोदिताज्यानि विविधक्षाराः"
+        ],
+        [
+          "रसायन (8.61)",
+          "शिलाह्रं ब्राह्मं च रसायनं प्रयोजयेत्; आमलकलेहं वागस्त्यनिर्मितं प्राशं वा"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d61"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-09",
+      "type": "comparison_table",
+      "title_hi": "हृद्रोग शूल प्रकार सारांश",
+      "columns": [
+        "हृद्रोग शूल प्रकार सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "भुक्ते शूल (8.62)",
+          "यस्य भुक्तेऽपि शूलं जीर्यत्यल्पं जरां गते शाम्येत् — सकुष्ठकृमिजिल्लवणद्वयतिल्वकैः शाम्येत्"
+        ],
+        [
+          "सदेवदारु चूर्ण (8.63)",
+          "सदेवदार्वतिविषैश्चूर्णमुष्णाम्बुना पिबेत्; यस्य जीर्णेऽधिकं स स्नेहैः फलैः पुनर्विरेच्यः"
+        ],
+        [
+          "सदाधिक शूल (8.64)",
+          "जीर्यत्यन्ने शूले सदाधिके तीक्ष्णैर्मूलैर्विरेच्यः; प्रायोऽनिलो रुद्धगति आमाशये कुप्यति"
+        ],
+        [
+          "अनुलोमन कृमिघ्न (8.65)",
+          "तस्यानुलोमनं शुद्धिलङ्घनपाचनैः कार्यम्; कृमिजे हृदयामये कृमिघ्नमौषधं सर्वम्"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d65"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-10",
+      "type": "comparison_table",
+      "title_hi": "सामान्य तृष्णा सारांश",
+      "columns": [
+        "सामान्य तृष्णा सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "वातपित्तघ्न विधि (8.66)",
+          "तृष्णासु वातपित्तघ्नो विधिः प्रायेण शस्यते; सर्वासु शीतो बाह्यान्तः शमनशोधनः"
+        ],
+        [
+          "दिव्य-भौम जल (8.67–8.68)",
+          "दिव्याम्बु शीतं सक्षौद्रं तद्वद्भौमं तद्गुणम्; तप्तलोष्टकपालसिकतादिनिर्वापितम्; सशर्करं क्वथितं पञ्चमूलजलं दर्भपूर्वेण मन्थो लाजसक्तुभिः प्रशस्तः"
+        ],
+        [
+          "वाट्य यवागू (8.69–8.70)",
+          "वाट्यश्चामयवैः शीतः शर्करामाक्षिकान्वितः; शालिभिस्तद्वत् यवागूः कोद्रवैश्च चिरन्तनैः; शीतेन शीतवीर्यैश्च सिद्धेन भोजनं हिमाम्बुपरिषिक्तस्य पयसा ससितामधु"
+        ],
+        [
+          "रस-यूष नस्य (8.71–8.73)",
+          "अनम्ललवणौर्जाङ्गलैर्घृतभर्जितै रसैः मुद्गादियूषैर्जीवन्तीरसान्वितैः; क्षीरघृतं नस्यं शीतैः सिद्धम् इक्षुरसः नारीक्षीरेण घृष्टं ससितम् उष्ट्रास्थि; सूत्रस्थानोदिता गण्डूषाः दाहज्वरोक्ता लेपाद्याः"
+        ],
+        [
+          "वायुज तृष्णा (8.74)",
+          "सरित्हृदादीनां दर्शनस्मरणादि; पवनोत्थायां सगुडं दधि शस्यते; बृंहणाः शीता रसाः विदार्यादिगणाम्बु च"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d74"
+      ]
+    },
+    {
+      "aid_id": "ashtanga.sangraha.chikitsa.08.aid-11",
+      "type": "comparison_table",
+      "title_hi": "तृष्णा-उपसर्ग सारांश",
+      "columns": [
+        "तृष्णा-उपसर्ग सारांश",
+        "सारांश"
+      ],
+      "rows": [
+        [
+          "पित्तज तृष्णा (8.75–8.79)",
+          "पित्तजायां सितायुक्तः पक्वोदुम्बरजो रसः तत्क्वाथो वा हिमः सारिवादिगणाम्बु वा; तद्विधैर्गणैः शीतकषायाः ससितामधवः; बीजपूरादिपल्लवकुशकाशमूलयष्ट्याह्वजलशृतम्; अपाकशर्करादिजलं कार्पासीफलकल्कं ससितक्षीरो भोजनम्; ज्वरोदितं द्राक्षादिपञ्चसाराम्बु पिबेत्"
+        ],
+        [
+          "कफज तृष्णा (8.80–8.81)",
+          "कफोद्भवायां निम्बप्रसववारिणा वमनं बिल्वाढकीपञ्चकोलदर्भपञ्चकसाधितं च; रजन्या सिद्धं सक्षौद्रशर्करं जलं मुद्गयूषं सव्योषपटोलीनिम्बपल्लवं यवान्नं तीक्ष्णकवलनस्यलेहाश्च"
+        ],
+        [
+          "सन्निपात आम (8.82)",
+          "सर्वैरामाच्च तृष्णायां तद्धन्त्री क्रिया हिता वमनं च त्र्यूषणारुष्करवचाफलाम्लोष्णाम्बुमस्तुभिः"
+        ],
+        [
+          "काल-हेतु तृष्णा (8.83–8.85)",
+          "अन्नात्ययान्मण्डमुष्णं हिमं मन्थं च कालवित्; तृषि श्रमान्मांसरसं मन्थं वा ससितं पिबेत्; आतपात् ससितं मन्थं यवकोलजसक्तुभिः सर्वाण्यङ्गानि तिलपिण्याककाञ्जिकैर्लिम्पेत्; शीतस्नानात् मद्याम्बु मद्यादर्धजलं मद्यं स्नातोऽम्ललवणयुतम्"
+        ],
+        [
+          "स्नेह-अजीर्ण (8.86–8.88)",
+          "स्नेहतीक्ष्णतराग्निः स्वभावशिशिरं जलं पिबेत्; स्नेहादुष्णाम्ब्वजीर्णात् जीर्णान्मण्डं पिपासितः; स्निग्धान्नतृषितो हिमस्पर्धि गुडोदकं पिबेत्; गुर्वाद्यन्नेन तृषितः पीत्वोष्णाम्बु तदुल्लिखेत्; क्षयजायां क्षयहितं बृंहणमौषधं सर्वं कृशदुर्बलरूक्षाणां क्षीरं छागो रसोऽथवा"
+        ],
+        [
+          "रोगोपसर्ग उपसर्गज (8.89–8.91)",
+          "रोगोपसर्गजातायां धान्याम्बु ससितामधु पाने प्रशस्तं सर्वा च क्रिया रोगाद्यपेक्षया; पूर्वामयक्षीणस्तृष्णक् जलं न लभेत यदि मरणं दीर्घरोगं वा त्वरितं ततः प्राप्नुयात्; सात्म्यान्नपानभौषज्यैस्तां तृष्णां पुरो जयेत् तस्यां जितायामन्योऽपि व्याधिः शक्यश्चिकित्सितुम्"
+        ]
+      ],
+      "verse_ids": [
+        "ashtanga.sangraha.chikitsa.08.d91"
+      ]
+    }
+  ]
+}
