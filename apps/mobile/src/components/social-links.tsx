@@ -10,7 +10,7 @@ import type { ComponentProps } from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
 import { useApp } from "../providers";
 import { SOCIAL_LINKS, type SocialPlatform } from "../site";
-import { colors } from "../theme";
+import { useColors, themed } from "../theme";
 
 /** Ionicons has no Telegram logo, so that one comes from FontAwesome5 (already installed, brand set). */
 const IONICONS: Record<Exclude<SocialPlatform, "telegram">, ComponentProps<typeof Ionicons>["name"]> = {
@@ -19,7 +19,9 @@ const IONICONS: Record<Exclude<SocialPlatform, "telegram">, ComponentProps<typeo
   youtube: "logo-youtube",
 };
 
-export function SocialLinks() {
+export function SocialLinks() {  const colors = useColors();
+  const s = useS();
+
   const { t } = useApp();
   return (
     <View style={s.wrap}>
@@ -46,9 +48,9 @@ export function SocialLinks() {
   );
 }
 
-const s = StyleSheet.create({
+const useS = themed((colors) => StyleSheet.create({
   wrap: { gap: 6 },
   label: { fontSize: 13, fontWeight: "600", color: colors.muted },
   row: { flexDirection: "row", gap: 10 },
   btn: { width: 44, height: 44, borderRadius: 999, borderWidth: 1, borderColor: colors.line, backgroundColor: colors.card, alignItems: "center", justifyContent: "center" },
-});
+}));

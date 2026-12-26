@@ -13,7 +13,7 @@ import { P } from "../src/components/ui";
 import { titleOf } from "../src/links";
 import { useApp } from "../src/providers";
 import { SITE_URL } from "../src/site";
-import { colors } from "../src/theme";
+import { useColors, themed } from "../src/theme";
 import { appHref } from "../src/web-routes";
 
 const TYPE_KEYS: Record<SearchResultType, MessageKey> = {
@@ -40,7 +40,9 @@ function localDocs(): SearchDoc[] {
   return searchDocs({ items });
 }
 
-export default function SearchScreen() {
+export default function SearchScreen() {  const colors = useColors();
+  const st = useSt();
+
   const params = useLocalSearchParams<{ q?: string }>();
   const { t } = useApp();
   const [query, setQuery] = useState(params.q ?? "");
@@ -117,12 +119,12 @@ export default function SearchScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.paper, padding: 16, gap: 10 },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 11, fontSize: 16, backgroundColor: "#fff", color: colors.ink },
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 12, paddingHorizontal: 14, paddingVertical: 11, fontSize: 16, backgroundColor: colors.fieldBg, color: colors.ink },
   result: { backgroundColor: colors.card, borderRadius: 14, borderWidth: 1, borderColor: colors.line, padding: 12, gap: 4 },
   pill: { alignSelf: "flex-start", fontSize: 11, paddingHorizontal: 8, paddingVertical: 2, borderRadius: 999, backgroundColor: colors.forestSoft, color: colors.forest, overflow: "hidden" },
   title: { fontSize: 16, fontWeight: "700", color: colors.ink },
   sub: { fontSize: 13, lineHeight: 19, color: colors.muted },
   sanskrit: { fontSize: 15, lineHeight: 24, color: colors.sanskrit },
-});
+}));

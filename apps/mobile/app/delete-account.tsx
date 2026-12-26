@@ -4,13 +4,14 @@ import { StyleSheet, Text, TextInput, View } from "react-native";
 import { DELETE_CONFIRM_WORD, isDeleteConfirmed } from "@aaptakosha/core";
 import { Button, Card, Notice, P, Screen } from "../src/components/ui";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { themed } from "../src/theme";
 
 /**
  * Me → Delete account. Typed confirmation, then public.delete_my_account()
  * runs as the signed-in user; the app signs out and clears AsyncStorage data.
  */
-export default function DeleteAccountScreen() {
+export default function DeleteAccountScreen() {  const st = useSt();
+
   const { t, session, deleteAccount } = useApp();
   const [typed, setTyped] = useState("");
   const [state, setState] = useState<"idle" | "deleting" | "done" | "error">("idle");
@@ -77,9 +78,9 @@ export default function DeleteAccountScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   label: { fontWeight: "700", color: colors.ink },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: "#fff", fontSize: 16, color: colors.ink },
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, backgroundColor: colors.fieldBg, fontSize: 16, color: colors.ink },
   bad: { color: colors.bad, fontWeight: "600" },
   row: { flexDirection: "row", gap: 10, flexWrap: "wrap", alignItems: "center" },
-});
+}));

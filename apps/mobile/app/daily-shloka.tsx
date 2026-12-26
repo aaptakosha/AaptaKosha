@@ -2,14 +2,16 @@ import { Link } from "expo-router";
 import { Pressable, Text } from "react-native";
 import { dayKey, pickDailyShloka, TEXT_TITLES } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { Card, Eyebrow, Loading, P, Sanskrit, Screen, s } from "../src/components/ui";
+import { Card, Eyebrow, Loading, P, Sanskrit, Screen, useS } from "../src/components/ui";
 import { VerseActions } from "../src/components/verse-actions";
 import { useApp } from "../src/providers";
-import { samhitaAccent } from "../src/theme";
+import { samhitaAccent, useColors } from "../src/theme";
 import { useAsync } from "../src/use-content";
 
 /** Shloka of the day: श्लोक → हिन्दी अनुवाद → व्याख्या, then a link into the chapter. */
 export default function DailyShlokaScreen() {
+  const colors = useColors();
+  const s = useS();
   const { t } = useApp();
   const today = dayKey();
   const daily = useAsync(async () => {
@@ -18,7 +20,7 @@ export default function DailyShlokaScreen() {
   }, [today]);
   if (!daily) return <Loading />;
   const { chapter, verse } = daily;
-  const accent = samhitaAccent(chapter.text_id);
+  const accent = samhitaAccent(colors, chapter.text_id);
   return (
     <Screen>
       <Card style={{ borderLeftWidth: 4, borderLeftColor: accent.strong }}>

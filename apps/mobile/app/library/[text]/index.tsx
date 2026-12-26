@@ -4,20 +4,23 @@ import { findText, readProgress, textSummary } from "@aaptakosha/core";
 import { chapterLinks, content, samhitaStructures } from "@aaptakosha/content";
 import { LinkPress, P, Screen, SoonBadge } from "../../../src/components/ui";
 import { useApp } from "../../../src/providers";
-import { libraryStyles as st } from "../../../src/components/library-styles";
-import { colors, samhitaAccent } from "../../../src/theme";
+import { useLibraryStyles as useSt } from "../../../src/components/library-styles";
+import { samhitaAccent, useColors } from "../../../src/theme";
 import { titleLines } from "../../../src/title-pair";
 
 const has = (id: string) => content.has(id);
 
 /** One Samhita: intro card (lineage, period, structure, importance, commentaries, exam points) + Sthana/Khanda cards. */
 export default function TextScreen() {
+  const st = useSt();
+  const colors = useColors();
+
   const { text } = useLocalSearchParams<{ text: string }>();
   const { locale, data } = useApp();
   const t = text ? findText(samhitaStructures, text) : undefined;
   if (!t) return <Screen><P>Not found: {text}</P></Screen>;
   const s = textSummary(t, has, chapterLinks);
-  const accent = samhitaAccent(t.text_id);
+  const accent = samhitaAccent(colors, t.text_id);
   const L = (b: { en: string; hi: string }) => b[locale];
   const p = readProgress(s.writtenIds, data.progress);
   const intro = content.introNote(t.text_id);

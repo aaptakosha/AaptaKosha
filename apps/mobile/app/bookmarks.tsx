@@ -5,10 +5,11 @@ import { content } from "@aaptakosha/content";
 import { Card, P, Screen } from "../src/components/ui";
 import { hrefForId, titleOf } from "../src/links";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { themed } from "../src/theme";
 
 /** Saved shlokas / chapters / dravya, newest first. */
-export default function BookmarksScreen() {
+export default function BookmarksScreen() {  const st = useSt();
+
   const { t, data, update } = useApp();
   const items = liveBookmarks(data);
   return (
@@ -30,7 +31,7 @@ export default function BookmarksScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   title: { fontSize: 16, fontWeight: "700", color: colors.forest },
   del: { color: colors.bad, textDecorationLine: "underline", fontSize: 13, alignSelf: "flex-start" },
-});
+}));

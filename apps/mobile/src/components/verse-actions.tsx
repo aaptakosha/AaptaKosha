@@ -3,11 +3,13 @@ import { useState } from "react";
 import { Pressable, StyleSheet, Text, TextInput, View } from "react-native";
 import { deleteNote, isBookmarked, liveNotes, toggleBookmark, upsertNote } from "@aaptakosha/core";
 import { useApp } from "../providers";
-import { colors } from "../theme";
+import { useColors, themed } from "../theme";
 import { Button } from "./ui";
 
 /** Bookmark + note controls (and "Report a mistake") shown under each shloka / content item. */
-export function VerseActions({ contentId, verseId, label }: { contentId: string; verseId?: string; label?: string }) {
+export function VerseActions({ contentId, verseId, label }: { contentId: string; verseId?: string; label?: string }) {  const colors = useColors();
+  const st = useSt();
+
   const { t, data, update } = useApp();
   const marked = isBookmarked(data, contentId, verseId);
   const notes = liveNotes(data, contentId).filter((n) => n.verse_id === verseId);
@@ -62,7 +64,7 @@ export function VerseActions({ contentId, verseId, label }: { contentId: string;
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   wrap: { marginTop: 8, gap: 8 },
   row: { flexDirection: "row", gap: 8, flexWrap: "wrap", alignItems: "center" },
   chip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 5 },
@@ -71,5 +73,5 @@ const st = StyleSheet.create({
   note: { backgroundColor: colors.turmericSoft, borderRadius: 10, padding: 10, gap: 4 },
   noteText: { fontSize: 15, color: colors.ink },
   link: { color: colors.forest, textDecorationLine: "underline", fontSize: 13 },
-  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, minHeight: 80, backgroundColor: "#fff", fontSize: 15, textAlignVertical: "top" },
-});
+  input: { borderWidth: 1, borderColor: colors.line, borderRadius: 10, padding: 10, minHeight: 80, backgroundColor: colors.fieldBg, fontSize: 15, textAlignVertical: "top" },
+}));

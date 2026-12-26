@@ -5,7 +5,7 @@ import { ComingRow, LibraryGroupHead, LibraryRow } from "../../src/components/li
 import { Screen } from "../../src/components/ui";
 import { LIBRARY_GROUPS, libraryGroupOf, libraryRankOf, type LibraryGroupId } from "../../src/library-texts";
 import { useApp } from "../../src/providers";
-import { colors, SAMHITA_SHORT, samhitaAccent } from "../../src/theme";
+import { SAMHITA_SHORT, samhitaAccent, useColors, themed } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
 
 const chapters = content.list("samhita_chapter");
@@ -23,6 +23,8 @@ const fmt = (template: string, a: string | number, b?: string | number) =>
  * under the group they belong to. Groups and their order live in src/library-texts.ts.
  */
 export default function SamhitaTab() {
+  const colors = useColors();  const st = useSt();
+
   const { t, locale, data } = useApp();
 
   const rows: Row[] = [];
@@ -79,7 +81,7 @@ export default function SamhitaTab() {
                   state={r.done === 0 ? t("not_started") : fmt(t("read_progress"), r.done, r.held)}
                   main={pair.sa}
                   sub={pair.en}
-                  accent={samhitaAccent(r.id).strong}
+                  accent={samhitaAccent(colors, r.id).strong}
                   progress={{ done: r.done, total: r.held }}
                 />
               );
@@ -91,9 +93,9 @@ export default function SamhitaTab() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   head: { flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: 10, marginBottom: 2 },
   headSub: { flexShrink: 1, fontSize: 12.5, color: colors.muted },
   headCount: { fontSize: 11.5, fontWeight: "700", color: colors.muted },
   group: { marginTop: 4 },
-});
+}));

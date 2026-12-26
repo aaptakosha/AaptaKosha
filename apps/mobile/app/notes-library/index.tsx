@@ -4,11 +4,12 @@ import { LevelCard } from "../../src/components/level-card";
 import { Screen } from "../../src/components/ui";
 import { notesBySubject } from "../../src/notes-data";
 import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
+import { useColors } from "../../src/theme";
 import { titlePair } from "../../src/title-pair";
 
 /** Study notes grouped by subject, as cards. */
-export default function NotesLibrary() {
+export default function NotesLibrary() {  const colors = useColors();
+
   const { t, locale } = useApp();
   return (
     <Screen>

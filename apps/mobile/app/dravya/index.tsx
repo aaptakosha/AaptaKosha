@@ -18,7 +18,7 @@ import { content } from "@aaptakosha/content";
 import { Loading, Notice, P } from "../../src/components/ui";
 import { useApp } from "../../src/providers";
 import { SITE_URL } from "../../src/site";
-import { colors } from "../../src/theme";
+import { useColors, themed } from "../../src/theme";
 import { useAsync } from "../../src/use-content";
 
 const FACET_LABEL: Record<DravyaFacet, MessageKey> = {
@@ -36,7 +36,9 @@ const FACET_LABEL: Record<DravyaFacet, MessageKey> = {
  * Dravya: photo cards (2 per row) → dossier. Search, one-value-per-facet filters, and a selection
  * bar to compare up to three or revise the selected dravya as flashcards. Photos load from the website.
  */
-export default function DravyaScreen() {
+export default function DravyaScreen() {  const colors = useColors();
+  const st = useSt();
+
   const { t, locale } = useApp();
   const sets = useAsync<DravyaSet[]>(() => content.getMany("dravya_set"), []);
   const set = sets?.[0];
@@ -147,13 +149,13 @@ export default function DravyaScreen() {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.paper },
-  search: { backgroundColor: "#fff", borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 10, fontSize: 15, color: colors.ink },
+  search: { backgroundColor: colors.fieldBg, borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 10, fontSize: 15, color: colors.ink },
   filterToggle: { alignSelf: "flex-start", paddingVertical: 4 },
   filterToggleText: { color: colors.forest, fontWeight: "700" },
   facetLabel: { fontSize: 12, fontWeight: "700", color: colors.turmericText },
-  fchip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 11, paddingVertical: 5, backgroundColor: "#fff" },
+  fchip: { borderWidth: 1, borderColor: colors.line, borderRadius: 999, paddingHorizontal: 11, paddingVertical: 5, backgroundColor: colors.fieldBg },
   fchipOn: { borderColor: colors.forest, backgroundColor: colors.forestSoft },
   fchipText: { color: colors.muted, fontSize: 13 },
   card: { flex: 1, maxWidth: "50%", backgroundColor: colors.card, borderWidth: 1, borderColor: colors.line, borderRadius: 14, overflow: "hidden" },
@@ -161,7 +163,7 @@ const st = StyleSheet.create({
   photo: { width: "100%", aspectRatio: 4 / 3, backgroundColor: colors.paperDeep },
   photoSoon: { alignItems: "center", justifyContent: "center" },
   soonText: { color: colors.muted, fontSize: 12 },
-  no: { position: "absolute", top: 6, left: 6, minWidth: 24, textAlign: "center", paddingHorizontal: 5, paddingVertical: 2, borderRadius: 999, overflow: "hidden", backgroundColor: "rgba(251,247,236,0.92)", color: colors.forest, fontWeight: "700", fontSize: 12 },
+  no: { position: "absolute", top: 6, left: 6, minWidth: 24, textAlign: "center", paddingHorizontal: 5, paddingVertical: 2, borderRadius: 999, overflow: "hidden", backgroundColor: colors.chipOnPhoto, color: colors.forest, fontWeight: "700", fontSize: 12 },
   body: { padding: 10, gap: 3 },
   sa: { fontSize: 20, fontWeight: "700", color: colors.forest },
   en: { fontSize: 12, color: colors.muted },
@@ -169,7 +171,7 @@ const st = StyleSheet.create({
   chip: { fontSize: 11.5, color: colors.turmericText, backgroundColor: colors.turmericSoft, paddingHorizontal: 7, paddingVertical: 2, borderRadius: 999, overflow: "hidden" },
   chipSoon: { color: colors.muted, backgroundColor: colors.paperDeep },
   pick: { flexDirection: "row", alignItems: "center", gap: 6, paddingHorizontal: 10, paddingBottom: 10, minHeight: 36 },
-  pickBox: { width: 20, height: 20, borderRadius: 5, borderWidth: 1.5, borderColor: colors.muted, textAlign: "center", color: "#fff", fontWeight: "700", fontSize: 13, overflow: "hidden" },
+  pickBox: { width: 20, height: 20, borderRadius: 5, borderWidth: 1.5, borderColor: colors.muted, textAlign: "center", color: colors.onForest, fontWeight: "700", fontSize: 13, overflow: "hidden" },
   pickBoxOn: { backgroundColor: colors.forest, borderColor: colors.forest },
   pickText: { fontSize: 12.5, color: colors.muted },
   tray: { position: "absolute", left: 10, right: 10, bottom: 14, backgroundColor: colors.card, borderWidth: 1, borderColor: colors.forest, borderRadius: 16, padding: 12, gap: 8, elevation: 6 },
@@ -177,6 +179,6 @@ const st = StyleSheet.create({
   ghost: { borderWidth: 1, borderColor: colors.forest, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 9 },
   ghostText: { color: colors.forest, fontWeight: "700" },
   primary: { backgroundColor: colors.forest, borderRadius: 999, paddingHorizontal: 14, paddingVertical: 9, flexShrink: 1 },
-  primaryText: { color: "#fff", fontWeight: "700" },
+  primaryText: { color: colors.onForest, fontWeight: "700" },
   clear: { color: colors.muted, fontSize: 18, paddingHorizontal: 6 },
-});
+}));

@@ -17,7 +17,7 @@ import { Quiz } from "../src/components/quiz";
 import { Button, Card, Eyebrow, H1, H2, Loading, Notice, P, Screen } from "../src/components/ui";
 import { titleOf } from "../src/links";
 import { useApp } from "../src/providers";
-import { colors } from "../src/theme";
+import { themed } from "../src/theme";
 
 /** Exam material the note points at through related.assessment: MCQs and SAQ/LAQ/viva blocks. */
 type Set = { questions: PoolQuestion[]; written: WrittenBlock[] };
@@ -135,7 +135,8 @@ export default function NoteExamScreen() {
  * SAQ / LAQ / viva practice carried by the note's assessment set (assessment.written), the same
  * shape the website renders. The answer stays collapsed so the question can be attempted first.
  */
-function WrittenBlocks({ blocks }: { blocks: WrittenBlock[] }) {
+function WrittenBlocks({ blocks }: { blocks: WrittenBlock[] }) {  const st = useSt();
+
   const { locale } = useApp();
   const hi = locale === "hi";
   const [open, setOpen] = useState<Record<string, boolean>>({});
@@ -191,7 +192,7 @@ function WrittenBlocks({ blocks }: { blocks: WrittenBlock[] }) {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   q: { gap: 4, borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 8, marginTop: 4 },
   kind: { fontWeight: "700", fontSize: 11, color: colors.nila },
   n: { fontWeight: "700", color: colors.muted },
@@ -200,4 +201,4 @@ const st = StyleSheet.create({
   answer: { backgroundColor: colors.forestSoft, borderRadius: 8, padding: 10, gap: 4 },
   answerLabel: { fontWeight: "700", color: colors.forest },
   todo: { fontSize: 12, color: colors.muted, fontStyle: "italic" },
-});
+}));

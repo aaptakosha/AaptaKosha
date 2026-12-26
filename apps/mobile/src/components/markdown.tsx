@@ -4,19 +4,20 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { groupSections, isShlokaGlossLine, parseMarkdown, pngTwin, type Block, type CalloutKind, type SectionLabel, type Span, type TableBlock } from "@aaptakosha/core";
 import { useApp } from "../providers";
 import { SITE_URL } from "../site";
-import { colors } from "../theme";
+import { useColors, themed, type Colors } from "../theme";
 
-/** Callout palette (matches apps/web/app/globals.css .callout-*). */
-const CALLOUT: Record<CalloutKind, { icon: string; label: string; c: string; soft: string; text: string }> = {
+/** Callout palette (matches apps/web/app/globals.css .callout-*), resolved for the scheme in force. */
+const calloutFor = (colors: Colors): Record<CalloutKind, { icon: string; label: string; c: string; soft: string; text: string }> => ({
   shloka: { icon: "ॐ", label: "श्लोक", c: colors.turmeric, soft: colors.turmericSoft, text: colors.turmericText },
-  key: { icon: "★", label: "KEY POINT", c: colors.ok, soft: colors.okSoft, text: "#1f5a37" },
+  key: { icon: "★", label: "KEY POINT", c: colors.ok, soft: colors.okSoft, text: colors.okText },
   memory: { icon: "◆", label: "MEMORY AID", c: colors.plum, soft: colors.plumSoft, text: colors.plum },
-  mistake: { icon: "⚠", label: "COMMON MISTAKE", c: colors.sindoor, soft: colors.sindoorSoft, text: "#8e3423" },
+  mistake: { icon: "⚠", label: "COMMON MISTAKE", c: colors.sindoor, soft: colors.sindoorSoft, text: colors.badText },
   exam: { icon: "✎", label: "EXAM", c: colors.nila, soft: colors.nilaSoft, text: colors.nila },
-  clinical: { icon: "✚", label: "CLINICAL", c: "#1f8a86", soft: "#e2f4f3", text: "#146663" },
-};
+  clinical: { icon: "✚", label: "CLINICAL", c: colors.teal, soft: colors.tealSoft, text: colors.tealText },
+});
 
-function Spans({ spans }: { spans: Span[] }) {
+function Spans({ spans }: { spans: Span[] }) {  const st = useSt();
+
   return (
     <>
       {spans.map((sp, i) => (
@@ -42,7 +43,8 @@ const FULL_SCALE = 3; // full-size view starts at 3x the column, then zooms from
 const ZOOM_MIN = 0.5;
 const ZOOM_MAX = 2;
 
-function NoteImage({ src, alt }: { src: string; alt: string }) {
+function NoteImage({ src, alt }: { src: string; alt: string }) {  const st = useSt();
+
   const [ratio, setRatio] = useState(4 / 3);
   const [failed, setFailed] = useState(false);
   // True once the source has loaded. Until then the figure renders at width:100% + aspectRatio, so a
@@ -126,14 +128,17 @@ function NoteImage({ src, alt }: { src: string; alt: string }) {
   );
 }
 
-const LABEL: Record<SectionLabel, { text: string; bg: string; fg: string }> = {
-  must: { text: "MUST KNOW", bg: colors.sindoorSoft, fg: "#8e3423" },
+const labelFor = (colors: Colors): Record<SectionLabel, { text: string; bg: string; fg: string }> => ({
+  must: { text: "MUST KNOW", bg: colors.sindoorSoft, fg: colors.badText },
   good: { text: "GOOD TO KNOW", bg: colors.forestSoft, fg: colors.forest },
-};
+});
 
 function Label({ label }: { label?: SectionLabel }) {
+  const st = useSt();
+  const colors = useColors();
+
   if (!label) return null;
-  const l = LABEL[label];
+  const l = labelFor(colors)[label];
   return <Text style={[st.label, { backgroundColor: l.bg, color: l.fg }]}>{l.text}</Text>;
 }
 
@@ -144,7 +149,8 @@ const headingSize = (level: number) => (level <= 1 ? 24 : level === 2 ? 20 : 17)
  * Notes with 3+ `## ` sections show each section collapsed behind a tappable header (first / "In one look"
  * open) with an "Expand all" toggle, matching the web <details>; shorter notes render flat as before.
  */
-export function Markdown({ source }: { source: string }) {
+export function Markdown({ source }: { source: string }) {  const st = useSt();
+
   const layout = useMemo(() => groupSections(parseMarkdown(source)), [source]);
   const [open, setOpen] = useState<boolean[]>(() => layout.sections.map((s) => s.open));
   if (!layout.collapsible) return <BlockList blocks={layout.head} />;
@@ -181,7 +187,9 @@ export function Markdown({ source }: { source: string }) {
   );
 }
 
-function Table({ b }: { b: TableBlock }) {
+function Table({ b }: { b: TableBlock }) {  const colors = useColors();
+  const st = useSt();
+
   return (
     <View style={st.table}>
       {[b.header, ...b.rows].map((row, r) => (
@@ -195,7 +203,9 @@ function Table({ b }: { b: TableBlock }) {
   );
 }
 
-function BlockList({ blocks }: { blocks: Block[] }) {
+function BlockList({ blocks }: { blocks: Block[] }) {  const colors = useColors();
+  const st = useSt();
+
   return (
     <View style={{ gap: 10 }}>
       {blocks.map((b, i) => {
@@ -229,7 +239,7 @@ function BlockList({ blocks }: { blocks: Block[] }) {
               </View>
             );
           case "callout": {
-            const k = CALLOUT[b.kind];
+            const k = calloutFor(colors)[b.kind];
             const shloka = b.kind === "shloka";
             return (
               <View key={i} style={[st.callout, { borderLeftColor: k.c, backgroundColor: k.soft }]} accessibilityRole="summary">
@@ -263,7 +273,7 @@ function BlockList({ blocks }: { blocks: Block[] }) {
   );
 }
 
-const st = StyleSheet.create({
+const useSt = themed((colors) => StyleSheet.create({
   h: { fontWeight: "700", color: colors.forest, marginTop: 8 },
   p: { fontSize: 16, lineHeight: 26, color: colors.ink },
   quote: { borderLeftWidth: 4, borderLeftColor: colors.turmeric, backgroundColor: colors.turmericSoft, padding: 10, borderRadius: 6 },
@@ -272,20 +282,20 @@ const st = StyleSheet.create({
   td: { flex: 1, padding: 6, fontSize: 14, color: colors.ink },
   code: { fontFamily: "monospace", backgroundColor: colors.forestSoft, padding: 4 },
   bold: { fontWeight: "700" },
-  mark: { backgroundColor: "#fdeeb0" },
+  mark: { backgroundColor: colors.markBg },
   callout: { borderLeftWidth: 4, padding: 10, borderRadius: 8, gap: 4 },
   calloutHead: { fontSize: 14, fontWeight: "700" },
   calloutLabel: { fontSize: 12, letterSpacing: 0.5 },
   figure: { backgroundColor: colors.card, borderRadius: 10, overflow: "hidden", gap: 4 },
   zoomHint: { fontSize: 11, fontWeight: "700", color: colors.muted, textAlign: "right", paddingHorizontal: 8, paddingVertical: 2 },
-  lightbox: { flex: 1, backgroundColor: "#0d0c0a" },
+  lightbox: { flex: 1, backgroundColor: colors.lightboxBg },
   lightboxBar: { flexDirection: "row", alignItems: "center", gap: 8, paddingHorizontal: 12, paddingVertical: 8 },
-  lightboxTitle: { flex: 1, color: "#f6efdf", fontSize: 13, lineHeight: 18 },
-  lightboxBtn: { width: 34, height: 34, borderRadius: 8, borderWidth: 1, borderColor: "#4a453c", alignItems: "center", justifyContent: "center" },
-  lightboxBtnText: { color: "#f6efdf", fontSize: 18, fontWeight: "700", lineHeight: 22 },
-  lightboxZoom: { color: "#cfc6b0", fontSize: 12, minWidth: 38, textAlign: "center" },
-  lightboxClose: { paddingHorizontal: 10, paddingVertical: 8, borderRadius: 8, backgroundColor: "#1f5a43" },
-  lightboxCloseText: { color: "#f6efdf", fontSize: 13, fontWeight: "700" },
+  lightboxTitle: { flex: 1, color: colors.lightboxInk, fontSize: 13, lineHeight: 18 },
+  lightboxBtn: { width: 34, height: 34, borderRadius: 8, borderWidth: 1, borderColor: colors.lightboxLine, alignItems: "center", justifyContent: "center" },
+  lightboxBtnText: { color: colors.lightboxInk, fontSize: 18, fontWeight: "700", lineHeight: 22 },
+  lightboxZoom: { color: colors.lightboxMuted, fontSize: 12, minWidth: 38, textAlign: "center" },
+  lightboxClose: { paddingHorizontal: 10, paddingVertical: 8, borderRadius: 8, backgroundColor: colors.lightboxClose },
+  lightboxCloseText: { color: colors.lightboxInk, fontSize: 13, fontWeight: "700" },
   lightboxBody: { flex: 1 },
   lightboxBodyContent: { flexGrow: 1, justifyContent: "center" },
   caption: { fontSize: 13, color: colors.muted, textAlign: "center", paddingHorizontal: 6, paddingBottom: 4 },
@@ -297,4 +307,4 @@ const st = StyleSheet.create({
   section: { borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 6, gap: 10 },
   sectionHead: { flexDirection: "row", alignItems: "center", gap: 8, paddingVertical: 4 },
   chevron: { fontSize: 16, color: colors.forest, width: 14 },
-});
+}));

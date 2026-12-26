@@ -5,8 +5,8 @@ import { chapterState, findDivision, findText } from "@aaptakosha/core";
 import { chapterLinks, content, samhitaStructures } from "@aaptakosha/content";
 import { Button, LinkRow, P, Screen } from "../../../../src/components/ui";
 import { useApp } from "../../../../src/providers";
-import { colors, samhitaAccent } from "../../../../src/theme";
-import { libraryStyles as st } from "../../../../src/components/library-styles";
+import { samhitaAccent, useColors } from "../../../../src/theme";
+import { useLibraryStyles as useSt } from "../../../../src/components/library-styles";
 import { titleLines } from "../../../../src/title-pair";
 
 const has = (id: string) => content.has(id);
@@ -14,6 +14,9 @@ type Tab = "read" | "notes" | "practice";
 
 /** Chapter hub: Read (opens the reader) · Notes (linked study notes) · Practice (MCQ sets and flashcard decks). */
 export default function ChapterHubScreen() {
+  const st = useSt();
+  const colors = useColors();
+
   const { text, sthana, chapter } = useLocalSearchParams<{ text: string; sthana: string; chapter: string }>();
   const { locale, data } = useApp();
   const [tab, setTab] = useState<Tab>("read");
@@ -23,7 +26,7 @@ export default function ChapterHubScreen() {
   const c = d?.chapters.find((x) => x.slug === chapter);
   if (!t || !d || !c) return <Screen><P>Not found</P></Screen>;
   const cs = chapterState(c, has, chapterLinks);
-  const accent = samhitaAccent(t.text_id);
+  const accent = samhitaAccent(colors, t.text_id);
   const hi = locale === "hi";
   const p = data.progress[c.id];
   const label = { read: hi ? "पढ़ें" : "Read", notes: hi ? "नोट्स" : "Notes", practice: hi ? "अभ्यास" : "Practice" } as const;

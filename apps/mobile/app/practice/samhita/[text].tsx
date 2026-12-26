@@ -5,16 +5,17 @@ import { P, Screen } from "../../../src/components/ui";
 import { samhitaPractice } from "../../../src/practice-data";
 import { useApp } from "../../../src/providers";
 import { scoreLine, scoreMatch } from "../../../src/score";
-import { samhitaAccent } from "../../../src/theme";
+import { samhitaAccent, useColors } from "../../../src/theme";
 import { titlePair } from "../../../src/title-pair";
 
 /** Samhita-wise practice: chapters of one text that have MCQs; a card opens the chapter hub. */
 export default function SamhitaPracticeScreen() {
+  const colors = useColors();
   const { text } = useLocalSearchParams<{ text: string }>();
   const { t, locale, data } = useApp();
   const x = samhitaPractice.find((p) => p.text.text_id === text);
   if (!x) return <Screen><P>Not found</P></Screen>;
-  const accent = samhitaAccent(x.text.text_id).strong;
+  const accent = samhitaAccent(colors, x.text.text_id).strong;
   return (
     <Screen>
       <Stack.Screen options={{ title: locale === "hi" ? x.text.title.sa : x.text.title.en }} />

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import * as SystemUI from "expo-system-ui";
 import { Pressable, Text, View } from "react-native";
 import { Stack, type ErrorBoundaryProps } from "expo-router";
 import { StatusBar } from "expo-status-bar";
@@ -6,25 +7,27 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 import { NotificationsBridge } from "../src/components/notifications-bridge";
 import { AppProviders, useApp } from "../src/providers";
 import { installGlobalErrorHandler, reportError } from "../src/report-error";
-import { colors } from "../src/theme";
+import { ThemeProvider, useColors, useScheme } from "../src/theme";
 
 installGlobalErrorHandler();
 
 /** Screen-level crash fallback (expo-router): report, then offer a retry. */
-export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {
+export function ErrorBoundary({ error, retry }: ErrorBoundaryProps) {  const colors = useColors();
+
   useEffect(() => reportError(error, { fatal: true }), [error]);
   return (
     <View style={{ flex: 1, alignItems: "center", justifyContent: "center", padding: 24, backgroundColor: colors.paper }}>
       <Text style={{ fontSize: 18, fontWeight: "700", color: colors.forest, textAlign: "center" }}>कुछ गड़बड़ हुई · Something went wrong</Text>
       <Text style={{ marginTop: 8, textAlign: "center" }}>This error has been reported automatically.</Text>
-      <Pressable onPress={() => void retry()} accessibilityRole="button" style={{ marginTop: 16, paddingVertical: 10, paddingHorizontal: 20, borderRadius: 8, backgroundColor: colors.forest }}>
-        <Text style={{ color: colors.paper, fontWeight: "700" }}>फिर प्रयास करें · Try again</Text>
+      <Pressable onPress={() => void retry()} accessibilityRole="button" style={{ marginTop: 16, paddingVertical: 10, paddingHorizontal: 20, borderRadius: 8, backgroundColor: colors.forestFill }}>
+        <Text style={{ color: colors.onForest, fontWeight: "700" }}>फिर प्रयास करें · Try again</Text>
       </Pressable>
     </View>
   );
 }
 
-function RootStack() {
+function RootStack() {  const colors = useColors();
+
   const { t } = useApp();
   return (
     <Stack
@@ -64,14 +67,33 @@ function RootStack() {
   );
 }
 
+/**
+ * The chrome follows the scheme: the status bar icons flip, and the window background (which the Android
+ * navigation bar sits over) is painted with the page paper, so neither strip stays white in dark mode.
+ */
+function ThemedShell() {
+  const scheme = useScheme();
+  const colors = useColors();
+  useEffect(() => {
+    void SystemUI.setBackgroundColorAsync(colors.paper).catch(() => undefined);
+  }, [colors.paper]);
+  return (
+    <>
+      <StatusBar style={scheme === "dark" ? "light" : "dark"} />
+      <RootStack />
+      <NotificationsBridge />
+    </>
+  );
+}
+
 export default function RootLayout() {
   return (
     <SafeAreaProvider>
-      <AppProviders>
-        <StatusBar style="dark" />
-        <RootStack />
-        <NotificationsBridge />
-      </AppProviders>
+      <ThemeProvider>
+        <AppProviders>
+          <ThemedShell />
+        </AppProviders>
+      </ThemeProvider>
     </SafeAreaProvider>
   );
 }
