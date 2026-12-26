@@ -55,14 +55,14 @@ export function EntityCard({
   size = "subject",
   accessibilityLabel,
 }: EntityCardProps) {
-  const { colors } = useTheme();
+  const { colors, mode } = useTheme();
   const isSoon = soon ?? !href;
   const pct = progress && progress.total ? Math.round((progress.done / progress.total) * 100) : 0;
   const label = accessibilityLabel ?? [title, subtitle, code, meta, ...chips].filter(Boolean).join(". ");
 
   const body = (
     <View style={[s.card, { backgroundColor: isSoon ? colors.paper : colors.card, borderColor: isSoon ? colors.soonLine : colors.line, borderStyle: isSoon ? "dashed" : "solid" }]}>
-      <View style={[s.panel, { backgroundColor: accent, opacity: isSoon ? 0.42 : 1 }]}>
+      <View style={[s.panel, { backgroundColor: accent, opacity: isSoon ? (mode === "dark" ? 0.72 : 0.5) : 1 }]}>
         <Text style={s.mono} numberOfLines={1}>{monogram}</Text>
       </View>
       <View style={s.body}>

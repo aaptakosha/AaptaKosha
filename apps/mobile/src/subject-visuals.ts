@@ -9,42 +9,37 @@
  * subject a fixed colour for life and guarantees no screen shows the same colour twice (the largest
  * year has nine subjects). Adding a subject means appending it here, not renumbering the others.
  *
- * Every tile is checked: white monogram on the tile is 5.0:1 or better in both themes, and the title
- * colour is 6.5:1 or better on the card it sits on.
+ * Four values per colour, all measured:
+ *   tile          white monogram on it is 5.0:1 or better
+ *   ink           the title on the light card, 6.5:1
+ *   inkDark       the title on the dark card, 6.5:1
+ *   inkDarkSoon   the title of a subject with nothing written yet: 4.6:1, so it reads quieter than a
+ *                 live subject instead of louder
  */
-export type SubjectColour = { name: string; tile: string; ink: string; inkDark: string };
+export type SubjectColour = { name: string; tile: string; ink: string; inkDark: string; inkDarkSoon: string };
 
 export const SUBJECT_COLOURS: Record<string, SubjectColour> = {
-  // 1 Teal
-  "AyUG-SN-AI": { name: "teal", tile: "#0f7c75", ink: "#0b615b", inkDark: "#16b6ab" },
-  // 2 Azure
-  "AyUG-PV": { name: "azure", tile: "#1b74b4", ink: "#155d90", inkDark: "#24a4db" },
-  // 3 Indigo
-  "AyUG-SA1": { name: "indigo", tile: "#6063d1", ink: "#4a4cae", inkDark: "#8a95dd" },
-  // 4 Violet
-  "AyUG-RS": { name: "violet", tile: "#8858bf", ink: "#6d44a0", inkDark: "#a78ed4" },
-  // 5 Orchid
-  "AyUG-KS": { name: "orchid", tile: "#b23cb2", ink: "#8f2d8f", inkDark: "#d37ac9" },
-  // 6 Rose
-  "AyUG-DG": { name: "rose", tile: "#c73672", ink: "#a02a5b", inkDark: "#dc7e95" },
-  // 7 Olive
-  "AyUG-RB": { name: "olive", tile: "#717422", ink: "#5a5c1b", inkDark: "#93a22f" },
-  // 8 Moss
-  "AyUG-RN": { name: "moss", tile: "#4f7b2f", ink: "#3f6226", inkDark: "#64ab41" },
-  // 9 Graphite
-  "AyUG-AT": { name: "graphite", tile: "#67707e", ink: "#525a66", inkDark: "#919aa8" },
+  "AyUG-SN-AI": { name: "teal", tile: "#0f7c75", ink: "#0c645f", inkDark: "#16b6ab", inkDarkSoon: "#438b86" },
+  "AyUG-PV": { name: "azure", tile: "#1b74b4", ink: "#165d91", inkDark: "#51a8e5", inkDarkSoon: "#5484a7" },
+  "AyUG-SA1": { name: "indigo", tile: "#6063d1", ink: "#4449c9", inkDark: "#989be1", inkDarkSoon: "#7a7bae" },
+  "AyUG-RS": { name: "violet", tile: "#8858bf", ink: "#7140aa", inkDark: "#b393d6", inkDarkSoon: "#8c76a4" },
+  "AyUG-KS": { name: "orchid", tile: "#b23cb2", ink: "#903090", inkDark: "#d683d5", inkDarkSoon: "#a26da2" },
+  "AyUG-DG": { name: "rose", tile: "#c73672", ink: "#a02c5d", inkDark: "#de85aa", inkDarkSoon: "#a96e86" },
+  "AyUG-RB": { name: "olive", tile: "#717422", ink: "#5b5d1b", inkDark: "#a3a630", inkDarkSoon: "#81824f" },
+  "AyUG-RN": { name: "moss", tile: "#4f7b2f", ink: "#3f6325", inkDark: "#71b143", inkDarkSoon: "#6c875a" },
+  "AyUG-AT": { name: "crimson", tile: "#c73c53", ink: "#a22f42", inkDark: "#dd8897", inkDarkSoon: "#a97079" },
   // cycling: Samhita Adhyayan-2 back to teal
-  "AyUG-SA2": { name: "teal", tile: "#0f7c75", ink: "#0b615b", inkDark: "#16b6ab" },
-  "AyUG-SW": { name: "azure", tile: "#1b74b4", ink: "#155d90", inkDark: "#24a4db" },
-  "AyUG-KC": { name: "indigo", tile: "#6063d1", ink: "#4a4cae", inkDark: "#8a95dd" },
-  "AyUG-PK": { name: "violet", tile: "#8858bf", ink: "#6d44a0", inkDark: "#a78ed4" },
-  "AyUG-ST": { name: "orchid", tile: "#b23cb2", ink: "#8f2d8f", inkDark: "#d37ac9" },
-  "AyUG-SL": { name: "rose", tile: "#c73672", ink: "#a02a5b", inkDark: "#dc7e95" },
-  "AyUG-PS": { name: "olive", tile: "#717422", ink: "#5a5c1b", inkDark: "#93a22f" },
-  "AyUG-KB": { name: "moss", tile: "#4f7b2f", ink: "#3f6226", inkDark: "#64ab41" },
-  "AyUG-SA3": { name: "graphite", tile: "#67707e", ink: "#525a66", inkDark: "#919aa8" },
-  "AyUG-EM": { name: "teal", tile: "#0f7c75", ink: "#0b615b", inkDark: "#16b6ab" },
-  "AyUG-RM": { name: "azure", tile: "#1b74b4", ink: "#155d90", inkDark: "#24a4db" },
+  "AyUG-SA2": { name: "teal", tile: "#0f7c75", ink: "#0c645f", inkDark: "#16b6ab", inkDarkSoon: "#438b86" },
+  "AyUG-SW": { name: "azure", tile: "#1b74b4", ink: "#165d91", inkDark: "#51a8e5", inkDarkSoon: "#5484a7" },
+  "AyUG-KC": { name: "indigo", tile: "#6063d1", ink: "#4449c9", inkDark: "#989be1", inkDarkSoon: "#7a7bae" },
+  "AyUG-PK": { name: "violet", tile: "#8858bf", ink: "#7140aa", inkDark: "#b393d6", inkDarkSoon: "#8c76a4" },
+  "AyUG-ST": { name: "orchid", tile: "#b23cb2", ink: "#903090", inkDark: "#d683d5", inkDarkSoon: "#a26da2" },
+  "AyUG-SL": { name: "rose", tile: "#c73672", ink: "#a02c5d", inkDark: "#de85aa", inkDarkSoon: "#a96e86" },
+  "AyUG-PS": { name: "olive", tile: "#717422", ink: "#5b5d1b", inkDark: "#a3a630", inkDarkSoon: "#81824f" },
+  "AyUG-KB": { name: "moss", tile: "#4f7b2f", ink: "#3f6325", inkDark: "#71b143", inkDarkSoon: "#6c875a" },
+  "AyUG-SA3": { name: "crimson", tile: "#c73c53", ink: "#a22f42", inkDark: "#dd8897", inkDarkSoon: "#a97079" },
+  "AyUG-EM": { name: "teal", tile: "#0f7c75", ink: "#0c645f", inkDark: "#16b6ab", inkDarkSoon: "#438b86" },
+  "AyUG-RM": { name: "azure", tile: "#1b74b4", ink: "#165d91", inkDark: "#51a8e5", inkDarkSoon: "#5484a7" },
 };
 
 /** Two letters from the subject's own name, checked for collisions across all twenty subjects. */
@@ -71,12 +66,16 @@ export const SUBJECT_MONO: Record<string, { en: string; hi: string }> = {
   "AyUG-RM": { en: "Rm", hi: "अनु." },
 };
 
-const FALLBACK: SubjectColour = { name: "graphite", tile: "#67707e", ink: "#525a66", inkDark: "#919aa8" };
+const FALLBACK: SubjectColour = { name: "crimson", tile: "#c73c53", ink: "#a22f42", inkDark: "#dd8897", inkDarkSoon: "#a97079" };
 
-/** Tile colour and the title colour that goes with it, for the current theme. */
-export function subjectColour(subjectId: string | undefined, mode: "light" | "dark") {
+/**
+ * Tile colour and the title colour that goes with it, for the current theme. A subject with nothing
+ * written yet passes `soon`, which takes the quieter dark tint: an empty subject should read quieter
+ * than one with content, not louder.
+ */
+export function subjectColour(subjectId: string | undefined, mode: "light" | "dark", soon = false) {
   const c = (subjectId && SUBJECT_COLOURS[subjectId]) || FALLBACK;
-  return { tile: c.tile, ink: mode === "dark" ? c.inkDark : c.ink };
+  return { tile: c.tile, ink: mode === "dark" ? (soon ? c.inkDarkSoon : c.inkDark) : c.ink };
 }
 
 export function subjectMonogram(subjectId: string | undefined, locale: "en" | "hi") {

@@ -39,7 +39,7 @@ export default function YearScreen() {
             const chips = [paperLabel(locale, s.papers.length), locale === "hi" ? `${s.liveUnits}/${s.units} इकाइयाँ` : `${s.liveUnits}/${s.units} units`];
             if (s.notes) chips.push(locale === "hi" ? `नोट्स ${s.notes}` : `Notes ${s.notes}`);
             else if (s.mcq) chips.push(`MCQ ${s.mcq}`);
-            const { tile, ink } = subjectColour(s.subject.subject_id, mode);
+            const { tile, ink } = subjectColour(s.subject.subject_id, mode, !s.live);
             const pair = titlePair(locale, s.subject.name_hi, s.subject.name_en);
             return (
               <EntityCard
