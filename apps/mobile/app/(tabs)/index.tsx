@@ -69,7 +69,7 @@ export default function HomeTab() {
           monogram={SAMHITA_SHORT[latestEntry.text_id ?? ""]?.[locale] ?? "·"}
           accent={themePalette[samhitaAccentKey(latestEntry.text_id)].strong}
           accentInk={themePalette[samhitaAccentKey(latestEntry.text_id)].ink}
-          title={TEXT_TITLES[latestEntry.text_id]?.en ?? latestEntry.text_id ?? ""}
+          title={TEXT_TITLES[latestEntry.text_id ?? ""]?.en ?? latestEntry.text_id ?? ""}
           subtitle={latestEntry.title_hi}
           meta={`${t("continue_reading")} · ${Math.round(latest.percent)}%`}
           progress={{ done: latest.percent, total: 100 }}
@@ -159,7 +159,7 @@ export default function HomeTab() {
       <SectionTitle>{t("explore")}</SectionTitle>
       <View style={st.grid}>
         {EXPLORE_SECTIONS.map((sec) => {
-          const tone = palette[sec.color];
+          const tone = themePalette[sec.color];
           return (
             <Tile
               key={sec.id}

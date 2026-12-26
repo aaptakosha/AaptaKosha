@@ -18,6 +18,7 @@ export function LibraryGroupHead({ label }: { label: string }) {
 
 /** A text the library has an introduction for but no chapters yet: one line, code, both names, and its mark. */
 export function ComingRow({ code, main, sub, mark }: { code: string; main: string; sub?: string; mark: string }) {
+  const { colors: t } = useTheme();
   return (
     <View style={s.rowSoon} accessible accessibilityLabel={[main, sub, mark].filter(Boolean).join(". ")}>
       <Text style={s.codeSoon}>{code}</Text>
