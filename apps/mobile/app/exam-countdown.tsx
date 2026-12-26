@@ -21,10 +21,10 @@ import {
   type MessageKey,
 } from "@aaptakosha/core";
 import { content } from "@aaptakosha/content";
-import { Button, Card, Eyebrow, H2, Loading, Notice, P, ProgressBar, Screen, SectionTitle } from "../../src/components/ui";
-import { useApp } from "../../src/providers";
-import { colors } from "../../src/theme";
-import { useAsync } from "../../src/use-content";
+import { Button, Card, Eyebrow, H2, Loading, Notice, P, ProgressBar, Screen, SectionTitle } from "../src/components/ui";
+import { useApp } from "../src/providers";
+import { colors } from "../src/theme";
+import { useAsync } from "../src/use-content";
 
 type T = (k: MessageKey) => string;
 
